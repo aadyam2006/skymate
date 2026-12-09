@@ -11,6 +11,7 @@
     "./packages/goa_in_v1.json",
     "./packages/india_in_v1.json",
     "./packages/london_uk_v1.json",
+    "./packages/mexico_es_v1.json",
     "./packages/nyc_us_v1.json",
     "./packages/paris_fr_v1.json",
     "./packages/rome_it_v1.json",
@@ -441,6 +442,20 @@
           "checksum_sha256": "9b98c47be81e7692d7b6252250384e7a5b0427c97d606e9896c79b686105bc61"
         }
       ]
+    },
+    {
+      "destination_id": "mexico",
+      "package_id": "mexico_es_v1",
+      "name": "Mexico",
+      "country": "Mexico",
+      "region": null,
+      "version": 1,
+      "folder": "mexico",
+      "manifest_file": "mexico_es_v1.json",
+      "database_file": "mexico_es_v1.sqlite",
+      "checksum_sha256": "f59bf12cbe79b052878272ad57158e4cf2c2a22a967b34bcfef2de42e437ed89",
+      "size_bytes": 143360,
+      "image_assets": []
     },
     {
       "destination_id": "nyc",
