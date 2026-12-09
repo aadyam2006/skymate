@@ -4,17 +4,18 @@
     "destination_id": "goa",
     "name": "Goa",
     "country": "India",
-    "version": 4,
+    "version": 6,
     "schema_version": "1.0.0",
     "created_at": "2026-11-19T12:00:00Z",
-    "size_bytes": 160000,
-    "checksum_sha256": "goa_sha256_verified",
+    "size_bytes": 122880,
+    "checksum_sha256": "233a0b40b8e55277fb44cb9f7702781f6ce24cf6369fcf8643d775a5b628a868",
     "capabilities": {
       "offline_fts": true,
       "offline_slm_rag": true,
       "offline_maps": true,
       "audio_phrases": false
-    }
+    },
+    "checksum_file": "goa_in_v1.sqlite"
   },
   "overview": {
     "tagline": "Golden palm-fringed coastlines, Portuguese colonial architecture, and aromatic seafood curries.",
@@ -36,12 +37,16 @@
       "dos": [
         "Embrace 'Susegad'—the relaxed, contented, laid-back Goan way of living.",
         "Always wear a helmet and carry an active driving license when renting scooters.",
-        "Remove shoes when entering Hindu temples and dress respectfully in churches."
+        "Remove shoes when entering Hindu temples and dress respectfully in churches.",
+        "Dress appropriately when visiting churches, temples, and other places of worship.",
+        "Use licensed transport and agree on the fare or meter before starting a trip."
       ],
       "donts": [
         "Never swim in the sea where red hazard flags are posted by lifeguards.",
         "Do not drink alcohol on public beaches outside licensed beach shacks (punishable by fines).",
-        "Do not litter on pristine beach shores or marine sanctuaries."
+        "Do not litter on pristine beach shores or marine sanctuaries.",
+        "Do not leave litter on beaches or in protected natural areas.",
+        "Do not fly drones or enter restricted areas without checking local rules."
       ]
     },
     "best_time_to_visit": "The cooler dry season is generally November–February; monsoon rains affect summer travel.",
@@ -110,6 +115,71 @@
       "nearest_transit": "Badem road, Assagao",
       "description": "A stylishly restored Portuguese mansion with an art gallery, pool, and French bistro in Assagao—Goa's hippest village.",
       "tips": "Rent an electric bicycle to explore Assagao's designer cafes, bakeries, and heritage homes."
+    },
+    {
+      "id": "stay_area_goa_panaji",
+      "name": "Stay in Panaji",
+      "neighborhood": "Panaji",
+      "tier": "Neighborhood guide",
+      "guide_type": "area",
+      "price_night": "Compare current provider rates",
+      "rating": null,
+      "airport_distance": "Varies by property; check the current route from your airport.",
+      "nearest_transit": "Choose a property near the transit line that fits your itinerary.",
+      "description": "A practical base for the capital’s riverfront, markets, and nearby heritage neighborhoods.",
+      "tips": "Check drive times to beaches; North and South Goa are not close together."
+    },
+    {
+      "id": "stay_area_goa_calangute",
+      "name": "Stay in Calangute",
+      "neighborhood": "Calangute",
+      "tier": "Neighborhood guide",
+      "guide_type": "area",
+      "price_night": "Compare current provider rates",
+      "rating": null,
+      "airport_distance": "Varies by property; check the current route from your airport.",
+      "nearest_transit": "Choose a property near the transit line that fits your itinerary.",
+      "description": "A busy North Goa beach base with many restaurants and visitor services.",
+      "tips": "Read recent reviews for noise and check the beach access route."
+    },
+    {
+      "id": "stay_area_goa_candolim",
+      "name": "Stay in Candolim",
+      "neighborhood": "Candolim",
+      "tier": "Neighborhood guide",
+      "guide_type": "area",
+      "price_night": "Compare current provider rates",
+      "rating": null,
+      "airport_distance": "Varies by property; check the current route from your airport.",
+      "nearest_transit": "Choose a property near the transit line that fits your itinerary.",
+      "description": "A North Goa coastal area with restaurants and access to nearby beaches.",
+      "tips": "Check transport options for late evenings and day trips."
+    },
+    {
+      "id": "stay_area_goa_palolem",
+      "name": "Stay in Palolem",
+      "neighborhood": "Palolem",
+      "tier": "Neighborhood guide",
+      "guide_type": "area",
+      "price_night": "Compare current provider rates",
+      "rating": null,
+      "airport_distance": "Varies by property; check the current route from your airport.",
+      "nearest_transit": "Choose a property near the transit line that fits your itinerary.",
+      "description": "A South Goa beach area suited to a slower coastal stay.",
+      "tips": "Confirm seasonal operating dates and transfers from the airport or rail station."
+    },
+    {
+      "id": "stay_area_goa_margao",
+      "name": "Stay in Margao",
+      "neighborhood": "Margao",
+      "tier": "Neighborhood guide",
+      "guide_type": "area",
+      "price_night": "Compare current provider rates",
+      "rating": null,
+      "airport_distance": "Varies by property; check the current route from your airport.",
+      "nearest_transit": "Choose a property near the transit line that fits your itinerary.",
+      "description": "A South Goa town useful for rail connections, markets, and inland travel.",
+      "tips": "Choose this base for transport convenience rather than immediate beach access."
     }
   ],
   "landmarks": [
@@ -235,40 +305,30 @@
       "name": "Goan Fish Curry Thali",
       "local_name": "Xitt Kodi",
       "category": "Coastal Delicacy",
-      "price_estimate": "₹180 - ₹350 ($2 - $4)",
       "description": "Fresh catch of Kingfish or Pomfret simmered in coconut milk, dried Kashmiri chilies, coriander, and tangy kokum.",
-      "recommended_spots": [
-        "Vinayak Family Restaurant (Assagao)",
-        "Ritz Classic (Panaji)"
-      ],
-      "dietary": [
-        "Seafood",
-        "Gluten-Free"
-      ],
       "image_asset": "assets/images/goa_fish_curry_rice.jpg",
       "food_attributes": {
         "key_ingredients": "Fish, coconut, spices, and often kokum",
         "flavor_profile": "Tangy, rich, and spicy",
-        "dietary_note": "Contains fish; ask about chili and shellfish cross-contact."
-      }
+        "dietary_note": "Seafood; Gluten-Free; Seafood; Gluten-Free"
+      },
+      "where_to_try": "Vinayak Family Restaurant (Assagao), Ritz Classic (Panaji)",
+      "price_range": "₹180 - ₹350 ($2 - $4)",
+      "dietary_notes": "Seafood; Gluten-Free; Seafood; Gluten-Free"
     },
     {
       "id": "bebinca",
       "name": "Bebinca",
       "local_name": "Goan layered dessert",
       "category": "Dessert",
-      "price_estimate": "Varies by bakery",
       "price_range": "Varies by bakery",
       "description": "A rich, layered Goan pudding traditionally made with coconut milk, egg yolks, sugar, and ghee.",
       "where_to_try": "Goan bakeries and restaurants serving traditional sweets.",
-      "recommended_spots": [
-        "Traditional bakeries in Panjim and Margao"
-      ],
       "dietary_notes": "Contains egg and dairy; recipes vary.",
       "food_attributes": {
         "key_ingredients": "Layered baked dessert with coconut milk, egg, and sugar",
         "flavor_profile": "Rich, sweet, and buttery",
-        "dietary_note": "Usually contains egg, dairy, and gluten."
+        "dietary_note": "Contains egg and dairy; recipes vary."
       },
       "image_asset": "assets/images/guide_bebinca.jpg",
       "image_credit": "Elingunnur · CC BY-SA 4.0 · Wikimedia Commons",
@@ -280,18 +340,14 @@
       "name": "Goan Vindaloo",
       "local_name": "Vindalho",
       "category": "Goan Curry",
-      "price_estimate": "Varies by venue",
       "price_range": "Varies by venue",
       "description": "A tangy, spiced curry shaped by Goan and Portuguese culinary history; versions use pork or other proteins.",
       "where_to_try": "Goan restaurants and family-run eateries.",
-      "recommended_spots": [
-        "Local Goan restaurants"
-      ],
       "dietary_notes": "Ask about meat, heat level, and allergens.",
       "food_attributes": {
         "key_ingredients": "Pork with vinegar, garlic, and spice paste",
         "flavor_profile": "Tangy, hot, and aromatic",
-        "dietary_note": "Contains pork; chili heat varies by kitchen."
+        "dietary_note": "Ask about meat, heat level, and allergens."
       },
       "image_asset": "assets/images/guide_pork_vindaloo.jpg",
       "image_credit": "The original uploader was Elitre at Italian Wikipedia. · CC BY 2.0 · Wikimedia Commons",
@@ -303,18 +359,14 @@
       "name": "Chicken Xacuti",
       "local_name": "Xacuti",
       "category": "Goan Curry",
-      "price_estimate": "Varies by venue",
       "price_range": "Varies by venue",
       "description": "A fragrant Goan curry made with a toasted spice and coconut-based masala.",
       "where_to_try": "Goan restaurants, often served with rice or bread.",
-      "recommended_spots": [
-        "Local Goan restaurants"
-      ],
       "dietary_notes": "Ask whether the masala contains nuts or shellfish.",
       "food_attributes": {
         "key_ingredients": "Chicken with toasted spices, coconut, and poppy seed",
         "flavor_profile": "Deeply spiced and savory",
-        "dietary_note": "Ask about seeds/nuts and chili level."
+        "dietary_note": "Ask whether the masala contains nuts or shellfish."
       },
       "image_asset": "assets/images/guide_xacuti.jpg",
       "image_credit": "Ramakrishna Reddy Yekulla · CC BY-SA 2.0 · Wikimedia Commons",
@@ -325,15 +377,19 @@
   "phrases": [
     {
       "english": "Hello / How are you?",
-      "phrase": "Koshi asa? (Konkani)",
-      "pronunciation": "Koh-shee ah-sah?",
-      "category": "Greetings"
+      "category": "Greetings",
+      "translated": "Koshi asa? (Konkani)",
+      "phonetic": "Koh-shee ah-sah?",
+      "context_tip": "",
+      "id": "phrase_goa_hello_how_are_you"
     },
     {
       "english": "Thank you",
-      "phrase": "Dev borem korum",
-      "pronunciation": "Dev boh-rem koh-room",
-      "category": "Gratitude"
+      "category": "Gratitude",
+      "translated": "Dev borem korum",
+      "phonetic": "Dev boh-rem koh-room",
+      "context_tip": "",
+      "id": "phrase_goa_thank_you"
     },
     {
       "id": "phrase_goa_03",
@@ -412,7 +468,7 @@
     {
       "id": "quiz_goa_guide",
       "title": "Goa Travel & Culture Quiz",
-      "difficulty": "mixed",
+      "difficulty": "medium",
       "questions": [
         {
           "id": "q_goa_1",
@@ -509,6 +565,54 @@
           ],
           "correct_index": 0,
           "explanation": "Susegad is often used to describe a relaxed Goan outlook."
+        },
+        {
+          "id": "q_goa_09",
+          "question": "Which sea lies along Goa’s coast?",
+          "options": [
+            "Arabian Sea",
+            "Aegean Sea",
+            "Red Sea",
+            "Coral Sea"
+          ],
+          "correct_index": 0,
+          "explanation": "Goa lies on India’s western coast along the Arabian Sea."
+        },
+        {
+          "id": "q_goa_10",
+          "question": "Which country is Goa a state of?",
+          "options": [
+            "India",
+            "Sri Lanka",
+            "Nepal",
+            "Bangladesh"
+          ],
+          "correct_index": 0,
+          "explanation": "Goa is a state on India’s western coast."
+        },
+        {
+          "id": "q_goa_11",
+          "question": "Which currency is used in Goa?",
+          "options": [
+            "Indian rupee",
+            "Indonesian rupiah",
+            "Euro",
+            "UAE dirham"
+          ],
+          "correct_index": 0,
+          "explanation": "Goa uses India’s currency, the Indian rupee."
+        },
+        {
+          "id": "q_goa_12",
+          "question": "Which river flows by Panaji?",
+          "options": [
+            "Mandovi",
+            "Ganges",
+            "Yamuna",
+            "Brahmaputra"
+          ],
+          "correct_index": 0,
+          "explanation": "Panaji sits by the Mandovi River estuary."
         }
       ]
     }
@@ -538,6 +642,21 @@
       "id": "fact_goa_5",
       "topic": "Kokum",
       "fact": "Kokum is a souring ingredient used in coastal dishes."
+    },
+    {
+      "id": "fact_goa_06",
+      "topic": "Panaji",
+      "fact": "Panaji, also called Panjim, is the capital of Goa."
+    },
+    {
+      "id": "fact_goa_07",
+      "topic": "Mandovi",
+      "fact": "The Mandovi River flows past Panaji and reaches the Arabian Sea."
+    },
+    {
+      "id": "fact_goa_08",
+      "topic": "Heritage",
+      "fact": "Goa’s built heritage reflects a mix of local, Indian, and Portuguese influences."
     }
   ]
 }

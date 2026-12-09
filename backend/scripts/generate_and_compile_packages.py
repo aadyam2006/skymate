@@ -7,6 +7,7 @@ with rich Hotels, Airport Transit, Sights, Food, Etiquette, and Safety for Tokyo
 import json
 from pathlib import Path
 import sys
+import subprocess
 
 BASE_DIR = Path(__file__).resolve().parent.parent.parent
 sys.path.insert(0, str(BASE_DIR))
@@ -992,6 +993,13 @@ def main():
             compile_package_to_sqlite(json_file, sqlite_file)
             size_kb = sqlite_file.stat().st_size / 1024
             print(f"[OK] Re-compiled {sqlite_file.name} ({size_kb:.1f} KB SQLite with Hotels & Airports)")
+
+    # Apply the canonical schema, enrich each pack, recalculate its SQLite
+    # artifact checksum, and copy identical bundles into the mobile app assets.
+    subprocess.run(
+        [sys.executable, str(BASE_DIR / "backend" / "scripts" / "enrich_destination_guides.py")],
+        check=True,
+    )
 
     print("\nAll 8 global destination packages compiled with Hotels & Airport Logistics successfully!")
 

@@ -1,5 +1,10 @@
 """Bring all bundled destination packs up to a consistent mobile-guide depth."""
+import hashlib
 import json
+import re
+import sqlite3
+import shutil
+import sys
 from pathlib import Path
 
 PACKAGES = Path(__file__).resolve().parents[2] / "shared" / "packages"
@@ -242,10 +247,217 @@ FACT_BANKS = {
 "tokyo":[("Escalators","In Tokyo, people commonly stand on the left side of escalators."),("Tipping","Tipping is generally not customary in Japan."),("Akihabara","Akihabara is known for electronics, anime, manga, and gaming culture."),("Tsukiji","The wholesale market moved to Toyosu; Tsukiji Outer Market remains a food destination."),("Language","Japanese is the main language; simple phrases can help visitors.")],
 }
 
+# Keep each small offline pack useful without inventing live prices or ratings.
+# These are neighborhood guides, not hotel endorsements; users should check
+# current property availability and routes with providers.
+STAY_AREAS = {
+"bali": [
+    ("Ubud", "Central Ubud and nearby villages", "Inland base for arts, temples, rice terraces, and day trips. Distances can be longer than they look on a map.", "Check road times and whether your stay includes transport; traffic varies."),
+    ("Sanur", "Sanur beachfront and town centre", "A quieter coastal base with a walkable seafront and access to boat departures.", "Confirm boat pier and transfer details with the operator before travel."),
+    ("Seminyak", "Seminyak", "A lively coastal area with restaurants, shops, and beach clubs.", "Compare the exact address and late-night noise before booking."),
+    ("Canggu", "Canggu", "A popular coastal area with cafés, surf schools, and a spread-out layout.", "Allow extra road time and check how far the property is from the places you plan to visit."),
+    ("Nusa Dua", "Nusa Dua", "A resort-oriented peninsula with beaches and larger hotel properties.", "Check whether meals, beach access, and transfers are included in the listed rate."),
+],
+"dubai": [
+    ("Downtown Dubai", "Downtown Dubai", "Convenient for the Burj Khalifa, Dubai Mall, and central attractions.", "Check walking distances and event-day traffic around the main venues."),
+    ("Deira", "Deira", "An older commercial district near Dubai Creek, souks, and the airport side of the city.", "Compare the nearest Metro station and airport route for your arrival time."),
+    ("Dubai Marina", "Dubai Marina", "A waterfront district with restaurants, tram, and Metro connections.", "Check the distance to a station; the district is larger than it may appear."),
+    ("Jumeirah", "Jumeirah", "A coastal residential area with beach access and attractions spread along the shore.", "Plan for taxi or bus connections if you are not staying near a Metro stop."),
+    ("Bur Dubai", "Bur Dubai", "A central area near Dubai Creek, museums, and older neighborhoods.", "Confirm the exact transit station and current construction or service notices."),
+    ("Jumeirah Lakes Towers", "Jumeirah Lakes Towers", "A high-rise area across from Dubai Marina with Metro and tram access nearby.", "Check the nearest station and whether your route needs a transfer."),
+],
+"goa": [
+    ("Panaji", "Panaji", "A practical base for the capital’s riverfront, markets, and nearby heritage neighborhoods.", "Check drive times to beaches; North and South Goa are not close together."),
+    ("Calangute", "Calangute", "A busy North Goa beach base with many restaurants and visitor services.", "Read recent reviews for noise and check the beach access route."),
+    ("Candolim", "Candolim", "A North Goa coastal area with restaurants and access to nearby beaches.", "Check transport options for late evenings and day trips."),
+    ("Palolem", "Palolem", "A South Goa beach area suited to a slower coastal stay.", "Confirm seasonal operating dates and transfers from the airport or rail station."),
+    ("Margao", "Margao", "A South Goa town useful for rail connections, markets, and inland travel.", "Choose this base for transport convenience rather than immediate beach access."),
+],
+"london": [
+    ("Westminster", "Westminster", "Central for Parliament, Westminster Abbey, and major visitor sights.", "Compare rates carefully and check walking distance to the nearest Tube station."),
+    ("South Bank", "South Bank", "A riverside base near cultural venues, bridges, and central walking routes.", "Check event calendars and evening transport for your exact address."),
+    ("King’s Cross", "King’s Cross", "A major rail and Tube hub with direct links across London and beyond.", "Look at recent street-level reviews and distance from the station entrance."),
+    ("Paddington", "Paddington", "Convenient for rail connections and western central London.", "Check whether the hotel is close to the station and confirm your airport route."),
+    ("Bloomsbury", "Bloomsbury", "A central neighborhood near museums, university buildings, and several Tube lines.", "Compare the exact station and walking route, especially with luggage."),
+],
+"nyc": [
+    ("Midtown Manhattan", "Midtown Manhattan", "Central for major sights, theater, and multiple subway lines.", "Rates and street noise vary widely by block; check recent reviews."),
+    ("Lower Manhattan", "Lower Manhattan", "Useful for the Financial District, ferries, and southern Manhattan sights.", "Check weekend services and the walk to your nearest subway entrance."),
+    ("Long Island City", "Queens — Long Island City", "A Queens base with subway connections to Manhattan.", "Verify the exact subway line and late-night route before booking."),
+    ("Downtown Brooklyn", "Brooklyn", "A transit-connected base for Brooklyn and Manhattan visits.", "Check which subway lines are closest to the property and your planned stops."),
+    ("Upper West Side", "Manhattan — Upper West Side", "A residential-feeling base near Central Park and several subway routes.", "Compare commute times to your evening plans and check current rates."),
+],
+"rome": [
+    ("Centro Storico", "Historic centre", "Walkable for many central sights, piazzas, and historic streets.", "Check restricted traffic zones, luggage access, and the exact address."),
+    ("Trastevere", "Trastevere", "A lively neighborhood known for dining and evening atmosphere.", "Read recent reviews for nighttime noise and confirm transit after dinner."),
+    ("Monti", "Monti", "A central neighborhood convenient for the Colosseum area and Termini connections.", "Check hills, stairs, and walking distance if carrying luggage."),
+    ("Prati", "Prati", "A residential base near the Vatican area with shops and restaurants.", "Confirm your preferred Metro or bus route and venue opening arrangements."),
+    ("Termini", "Around Roma Termini", "Practical for rail arrivals and connections across the city.", "Compare the precise street, recent reviews, and late-night arrival route."),
+],
+"paris": [
+    ("Le Marais", "3rd and 4th arrondissements", "Central for historic streets, museums, shops, and dining.", "Check room size, stairs, and noise in the exact building listing."),
+    ("Latin Quarter", "5th arrondissement", "A central base near the Seine, universities, and Left Bank sights.", "Compare the nearest Metro/RER entrance and evening street noise."),
+    ("Saint-Germain-des-Prés", "6th arrondissement", "A well-connected Left Bank area with cafés and galleries.", "Check current rates and whether the property is near your planned transit line."),
+    ("Montmartre", "18th arrondissement", "A hilltop neighborhood known for village-like streets and Sacré-Cœur.", "Account for hills and stairs; verify the walk from transit with luggage."),
+    ("Gare de Lyon area", "12th arrondissement", "Convenient for rail arrivals and eastern/southern connections.", "Check the precise station entrance and route to your booked property."),
+],
+"tokyo": [
+    ("Shinjuku", "Shinjuku", "A major transport hub with shopping, dining, and many rail connections.", "The station is large; check which exit is closest to your property."),
+    ("Asakusa", "Asakusa", "A traditional-feeling area near Sensō-ji and the Sumida River.", "Check evening train routes if you plan to stay out late elsewhere."),
+    ("Ueno", "Ueno", "A practical base near major rail connections, parks, and museums.", "Compare the exact station and line for your airport and day-trip plans."),
+    ("Ginza", "Ginza", "A central shopping and dining district with several nearby rail stations.", "Rates can vary considerably; check the specific station and property access."),
+    ("Shibuya", "Shibuya", "A lively base for shopping, nightlife, and western Tokyo connections.", "Check recent reviews for noise and use the property’s recommended station exit."),
+],
+}
+
+ETIQUETTE_ADDITIONS = {
+"bali": {
+    "dos": ["Use your right hand when giving or receiving items where practical.", "Ask before photographing people or ceremonies, and follow temple staff guidance."],
+    "donts": ["Do not enter a temple space or sacred area that is closed to visitors.", "Do not touch or move offerings; walk around them respectfully."],
+},
+"dubai": {
+    "dos": ["Dress respectfully in places of worship and follow posted visitor guidance.", "Ask permission before photographing people, especially in private settings."],
+    "donts": ["Do not photograph security sites or people without permission.", "Do not assume public behavior rules are identical across venues; follow local signs."],
+},
+"goa": {
+    "dos": ["Dress appropriately when visiting churches, temples, and other places of worship.", "Use licensed transport and agree on the fare or meter before starting a trip."],
+    "donts": ["Do not leave litter on beaches or in protected natural areas.", "Do not fly drones or enter restricted areas without checking local rules."],
+},
+"london": {
+    "dos": ["Queue patiently and let passengers leave trains before boarding.", "Stand on the right side of Underground escalators and keep the left side clear."],
+    "donts": ["Do not block station gates or walkways while checking your phone.", "Do not assume a tip is required everywhere; check the bill and venue policy."],
+},
+"nyc": {
+    "dos": ["Let people exit subway cars before boarding and keep clear of closing doors.", "Use marked crosswalks and follow pedestrian signals at busy intersections."],
+    "donts": ["Do not stop suddenly in crowded sidewalks or station entrances.", "Do not leave bags unattended in public places or transit stations."],
+},
+"rome": {
+    "dos": ["Cover shoulders and knees when required by a church or other religious site.", "Validate paper transit tickets where required and keep them until your trip ends."],
+    "donts": ["Do not sit on or climb historic monuments and fountains where prohibited.", "Do not enter restricted church or archaeological areas."],
+},
+"paris": {
+    "dos": ["Greet shop and restaurant staff with Bonjour before asking for help.", "Keep to the right on busy escalators and let people pass on the left."],
+    "donts": ["Do not assume a service charge is absent; check the bill before tipping extra.", "Do not block Metro doors or station passageways while taking photos."],
+},
+"tokyo": {
+    "dos": ["Keep conversations quiet on public transport and follow priority-seat signs.", "Carry a small bag for rubbish when public bins are not available."],
+    "donts": ["Do not take photos where signs prohibit it, including some shops and shrines.", "Do not leave luggage unattended in stations or public spaces."],
+},
+}
+
+FACT_ADDITIONS = {
+"bali": [("Ngurah Rai Airport", "Ngurah Rai International Airport serves Bali near the island’s southern resort areas."), ("Kecak", "Kecak is a Balinese performance tradition featuring a rhythmic vocal chorus."), ("Subak", "Subak is the traditional cooperative irrigation system associated with Bali’s rice terraces.")],
+"dubai": [("Metro", "Dubai Metro connects parts of the city; check the current operating hours and route map."), ("Creek", "Dubai Creek historically linked trading communities on both sides of the water."), ("Palm Jumeirah", "Palm Jumeirah is an artificial archipelago built in the shape of a palm tree.")],
+"goa": [("Panaji", "Panaji, also called Panjim, is the capital of Goa."), ("Mandovi", "The Mandovi River flows past Panaji and reaches the Arabian Sea."), ("Heritage", "Goa’s built heritage reflects a mix of local, Indian, and Portuguese influences.")],
+"london": [("River Thames", "The River Thames runs through central London and past many well-known landmarks."), ("Westminster", "The Palace of Westminster is the meeting place of the UK Parliament."), ("Museum", "The British Museum’s collection spans cultures and periods from around the world.")],
+"nyc": [("Broadway", "Broadway is a major theatre district in Manhattan, though the street itself runs much farther."), ("Ellis Island", "Ellis Island served as a major US immigration inspection station from 1892 to 1954."), ("Harbor", "The Staten Island Ferry is a public ferry service across New York Harbor.")],
+"rome": [("Tiber", "The Tiber River runs through Rome and passes near several historic districts."), ("Vatican City", "Vatican City is an independent city-state enclosed within Rome."), ("Pantheon", "The Pantheon’s concrete dome has a central opening called an oculus.")],
+"paris": [("Eiffel Tower", "The Eiffel Tower was built for the 1889 Exposition Universelle."), ("Louvre Pyramid", "The glass pyramid at the Louvre opened in 1989 as part of the museum’s entrance complex."), ("Île de la Cité", "Île de la Cité is one of the natural islands in the Seine at the historic centre of Paris.")],
+"tokyo": [("Tokyo wards", "Tokyo’s central area includes 23 special wards, each with its own local administration."), ("Toyosu", "Toyosu is the current site of Tokyo’s wholesale fish market."), ("Yamanote Line", "JR East’s Yamanote Line links many major districts in central Tokyo.")],
+}
+
+# Four extra questions per pack take the quizzes beyond the minimum eight.
+# question, options, correct option index, explanation
+QUIZ_EXTRAS = {
+"bali": [
+    ("What is a warung?", ["A small local shop or eatery", "A temple tower", "A ferry ticket", "A rice terrace"], 0, "Warung is a common term for a small local shop or food place."),
+    ("Which currency is used in Bali?", ["Indonesian rupiah", "Thai baht", "Malaysian ringgit", "US dollar"], 0, "Bali is part of Indonesia, which uses the Indonesian rupiah."),
+    ("Which sea borders Bali to the south?", ["Indian Ocean", "Baltic Sea", "Mediterranean Sea", "Black Sea"], 0, "Bali’s southern coast faces the Indian Ocean."),
+    ("Which airport serves Bali?", ["Ngurah Rai International Airport", "Juanda International Airport", "Soekarno-Hatta only", "Lombok International Airport"], 0, "Ngurah Rai International Airport is Bali’s main airport."),
+],
+"dubai": [
+    ("Dubai is part of which country?", ["United Arab Emirates", "Oman", "Qatar", "Bahrain"], 0, "Dubai is one of the seven emirates of the United Arab Emirates."),
+    ("What is the capital of the United Arab Emirates?", ["Abu Dhabi", "Dubai", "Sharjah", "Ajman"], 0, "Abu Dhabi is the UAE’s capital; Dubai is another emirate."),
+    ("What does AED refer to?", ["UAE dirham", "Egyptian pound", "Saudi riyal", "Jordanian dinar"], 0, "AED is the currency code for the UAE dirham."),
+    ("What is a souk?", ["A traditional market", "A metro line", "A desert tent", "A ferry"], 0, "Souk is a term for a traditional market."),
+],
+"goa": [
+    ("Which sea lies along Goa’s coast?", ["Arabian Sea", "Aegean Sea", "Red Sea", "Coral Sea"], 0, "Goa lies on India’s western coast along the Arabian Sea."),
+    ("Which country is Goa a state of?", ["India", "Sri Lanka", "Nepal", "Bangladesh"], 0, "Goa is a state on India’s western coast."),
+    ("Which currency is used in Goa?", ["Indian rupee", "Indonesian rupiah", "Euro", "UAE dirham"], 0, "Goa uses India’s currency, the Indian rupee."),
+    ("Which river flows by Panaji?", ["Mandovi", "Ganges", "Yamuna", "Brahmaputra"], 0, "Panaji sits by the Mandovi River estuary."),
+],
+"london": [
+    ("Which river runs through London?", ["Thames", "Seine", "Tiber", "Danube"], 0, "The Thames runs through central London."),
+    ("Where does the UK Parliament meet?", ["Palace of Westminster", "Tower of London", "Buckingham Palace", "St Paul’s Cathedral"], 0, "The Houses of Parliament meet at the Palace of Westminster."),
+    ("What does ‘cheers’ commonly mean in casual British English?", ["Thanks", "Good morning only", "Excuse me only", "Where is the station?"], 0, "In informal conversation, cheers is often used as a casual thank-you."),
+    ("What is a classic London black cab?", ["A licensed city taxi", "A river boat", "A Tube train", "A bicycle hire station"], 0, "Black cab is a familiar term for London’s licensed taxi service."),
+],
+"nyc": [
+    ("New York City is in which US state?", ["New York", "New Jersey", "Connecticut", "Massachusetts"], 0, "New York City is in New York State."),
+    ("Times Square is in which borough?", ["Manhattan", "Queens", "Brooklyn", "Staten Island"], 0, "Times Square is in Midtown Manhattan."),
+    ("What was Ellis Island historically used for?", ["Immigration inspection station", "City hall", "Railway terminal", "Public beach"], 0, "Ellis Island was a major immigration inspection station from 1892 to 1954."),
+    ("What is Broadway especially associated with?", ["Theatre", "Surfing", "Skiing", "Wine production"], 0, "Broadway is widely associated with professional theatre in Manhattan."),
+],
+"rome": [
+    ("Which river runs through Rome?", ["Tiber", "Thames", "Seine", "Po only"], 0, "The Tiber passes through Rome."),
+    ("Which independent city-state is enclosed within Rome?", ["Vatican City", "San Marino", "Monaco", "Andorra"], 0, "Vatican City is an independent state located within Rome."),
+    ("What does ‘piazza’ mean in Italian?", ["Public square", "Train station", "Market receipt", "Museum ticket"], 0, "A piazza is a public square or open town space."),
+    ("What type of structure is the Colosseum?", ["Ancient amphitheatre", "Aqueduct", "Palace garden", "Rail station"], 0, "The Colosseum is an ancient Roman amphitheatre."),
+],
+"paris": [
+    ("Which currency is used in Paris?", ["Euro", "Pound sterling", "Swiss franc", "US dollar"], 0, "France uses the euro."),
+    ("Which language is the primary official language of France?", ["French", "Italian", "German", "Dutch"], 0, "French is the official language of France."),
+    ("The Eiffel Tower was built for which event?", ["1889 Exposition Universelle", "1900 Olympic Games", "World Cup final", "Paris Peace Conference"], 0, "The Eiffel Tower was built for the 1889 Exposition Universelle."),
+    ("What is the Arc de Triomphe?", ["A monument at Place Charles de Gaulle", "A Metro station only", "A palace in Versailles", "A bridge over the Seine"], 0, "The Arc de Triomphe stands at Place Charles de Gaulle at the western end of the Champs-Élysées."),
+],
+"tokyo": [
+    ("Which currency is used in Tokyo?", ["Japanese yen", "Korean won", "Chinese yuan", "Thai baht"], 0, "Japan’s currency is the yen."),
+    ("What does ‘konbini’ usually mean in Japan?", ["Convenience store", "Temple gate", "Bullet train", "Fish market"], 0, "Konbini is a common Japanese term for a convenience store."),
+    ("How many special wards are in central Tokyo’s 23-ward area?", ["23", "12", "40", "5"], 0, "Tokyo’s central area includes 23 special wards."),
+    ("Which Tokyo airport is located within the city?", ["Haneda", "Narita", "Kansai", "Chubu"], 0, "Haneda Airport is in Tokyo; Narita is in neighboring Chiba Prefecture."),
+],
+}
+
+
+def write_package(path, data):
+    # Hash the compiled SQLite payload; keep artifact metadata out of SQLite
+    # itself so the digest can live in this JSON manifest without a cycle.
+    data["manifest"]["checksum_sha256"] = ""
+    data["manifest"]["checksum_file"] = path.with_suffix(".sqlite").name
+    data["manifest"]["size_bytes"] = 0
+    rendered = json.dumps(data, ensure_ascii=False, indent=2) + "\n"
+    path.write_text(rendered, encoding="utf-8", newline="\n")
+
+
+def stamp_artifact_checksum(path, data, sqlite_path):
+    data["manifest"]["checksum_sha256"] = hashlib.sha256(sqlite_path.read_bytes()).hexdigest()
+    data["manifest"]["checksum_file"] = sqlite_path.name
+    data["manifest"]["size_bytes"] = sqlite_path.stat().st_size
+    rendered = json.dumps(data, ensure_ascii=False, indent=2) + "\n"
+    path.write_text(rendered, encoding="utf-8", newline="\n")
+
+
+def canonicalize_rows(city, data):
+    for index, phrase in enumerate(data.setdefault("phrases", []), start=1):
+        phrase["translated"] = phrase.get("translated") or phrase.pop("phrase", "")
+        phrase["phonetic"] = phrase.get("phonetic") or phrase.pop("pronunciation", "") or phrase.pop("romaji", "")
+        phrase["context_tip"] = phrase.get("context_tip") or phrase.pop("tip", "") or phrase.pop("usage", "")
+        slug = re.sub(r"[^a-z0-9]+", "_", str(phrase.get("english") or phrase["translated"]).casefold()).strip("_")[:32]
+        phrase["id"] = phrase.get("id") or f"phrase_{city}_{slug or index}"
+        phrase.pop("phrase", None); phrase.pop("pronunciation", None); phrase.pop("romaji", None); phrase.pop("tip", None); phrase.pop("usage", None)
+
+    for food in data.setdefault("foods", []):
+        food["where_to_try"] = food.get("where_to_try") or food.get("recommended_spots") or "Ask locally for a nearby specialist venue."
+        if isinstance(food["where_to_try"], list):
+            food["where_to_try"] = ", ".join(food["where_to_try"])
+        food["price_range"] = food.get("price_range") or food.get("price_estimate") or food.get("price") or "Check current local menus."
+        attrs = food.get("food_attributes") or {}
+        dietary = food.get("dietary_notes") or food.get("dietary") or attrs.get("dietary_note")
+        if isinstance(dietary, list):
+            dietary = "; ".join(str(note) for note in dietary if note)
+        food["dietary_notes"] = dietary or "Ingredients and allergens vary by venue; ask staff before ordering."
+        food["id"] = food.get("id") or f"food_{city}_{re.sub(r'[^a-z0-9]+','_',str(food.get('name','dish')).casefold()).strip('_')}"
+        if isinstance(food.get("dietary"), list):
+            food["dietary_notes"] = "; ".join(dict.fromkeys([food["dietary_notes"], *food["dietary"]]))
+        for alias in ("recommended_spots", "price_estimate", "price", "dietary"):
+            food.pop(alias, None)
+        food.setdefault("food_attributes", {})["dietary_note"] = food["dietary_notes"]
+
 for city, basics in TRIP_BASICS.items():
     path = next((PACKAGES / city).glob("*_v1.json"))
     data = json.loads(path.read_text(encoding="utf-8"))
-    data.setdefault("manifest", {})["version"] = 4
+    data.setdefault("manifest", {})["version"] = max(int(data.get("manifest", {}).get("version", 1)), 6)
     overview = data.setdefault("overview", {})
     overview["best_time_to_visit"], overview["getting_around"], overview["local_payment_tip"] = basics
     if not overview.get("climate_by_season"):
@@ -272,25 +484,111 @@ for city, basics in TRIP_BASICS.items():
             attrs.setdefault("key_ingredients", food.get("description", "Ingredients vary by venue."))
             attrs.setdefault("flavor_profile", "Local specialty; preparation varies by venue.")
             attrs.setdefault("dietary_note", "Ask the venue about allergens and ingredients; recipes can vary.")
-    # Keep existing phrase content and append the destination's missing practical phrases.
+    canonicalize_rows(city, data)
+
+    # Add neighborhood stay guidance to bring each offline pack to eight stay
+    # options without inventing live hotel ratings, rates, or endorsements.
+    stays = data.setdefault("hotels", [])
+    known_stay_areas = {str(item.get("neighborhood", "")).casefold() for item in stays}
+    for area, neighborhood, description, tip in STAY_AREAS[city]:
+        if len(stays) >= 8:
+            break
+        if neighborhood.casefold() in known_stay_areas:
+            continue
+        area_slug = re.sub(r"[^a-z0-9]+", "_", neighborhood.casefold()).strip("_")
+        stays.append({
+            "id": f"stay_area_{city}_{area_slug}",
+            "name": f"Stay in {area}",
+            "neighborhood": neighborhood,
+            "tier": "Neighborhood guide",
+            "guide_type": "area",
+            "price_night": "Compare current provider rates",
+            "rating": None,
+            "airport_distance": "Varies by property; check the current route from your airport.",
+            "nearest_transit": "Choose a property near the transit line that fits your itinerary.",
+            "description": description,
+            "tips": tip,
+        })
+        known_stay_areas.add(neighborhood.casefold())
+
+    # Keep existing phrase content, append practical phrases, then normalize
+    # every record to the schema's single canonical key set.
     rows = data.setdefault("phrases", [])
     existing = {str(row.get("english", "")).casefold() for row in rows}
     for english, translated, phonetic, tip, category in PHRASES[city]:
         if english.casefold() not in existing:
             rows.append({"id":f"phrase_{city}_{len(rows)+1:02}","category":category,"english":english,"translated":translated,"phonetic":phonetic,"context_tip":tip})
             existing.add(english.casefold())
-    # Normalize legacy single-question quizzes; all destinations finish with eight questions.
+    # Normalize quizzes and provide twelve questions per destination.
     questions = []
     for quiz in data.get("quizzes", []):
         if quiz.get("questions"):
             questions.extend(quiz["questions"])
         elif quiz.get("question"):
             questions.append({"id":quiz.get("id"),"question":quiz["question"],"options":quiz.get("options",[]),"correct_index":quiz.get("correct_index",quiz.get("correct_option_index",quiz.get("correct",0))),"explanation":quiz.get("explanation",quiz.get("exp",""))})
-    for q, options, correct, explanation in QUIZ[city]:
-        if len(questions) >= 8: break
+    question_texts = {str(question.get("question", "")).strip().casefold() for question in questions}
+    for q, options, correct, explanation in [*QUIZ[city], *QUIZ_EXTRAS[city]]:
+        if len(questions) >= 12: break
+        if q.strip().casefold() in question_texts: continue
         questions.append({"id":f"q_{city}_{len(questions)+1:02}","question":q,"options":options,"correct_index":correct,"explanation":explanation})
-    data["quizzes"] = [{"id":f"quiz_{city}_guide","title":f"{data['manifest']['name']} Travel & Culture Quiz","difficulty":"mixed","questions":questions}]
-    if not data.get("facts"):
-        data["facts"] = [{"id":f"fact_{city}_{i+1}","topic":topic,"fact":fact} for i,(topic,fact) in enumerate(FACT_BANKS[city])]
-    path.write_text(json.dumps(data, ensure_ascii=False, indent=2)+"\n", encoding="utf-8")
-    print(f"{city}: {len(rows)} phrases, {len(questions)} quiz questions, {len(data.get('facts',[]))} facts")
+        question_texts.add(q.strip().casefold())
+    for index, question in enumerate(questions, start=1):
+        question["id"] = question.get("id") or f"q_{city}_{index:02}"
+        question["correct_index"] = question.get("correct_index", question.get("correct_option_index", question.get("correct", 0)))
+        question["explanation"] = question.get("explanation") or question.get("exp", "")
+        question.pop("correct_option_index", None); question.pop("correct", None); question.pop("exp", None)
+    data["quizzes"] = [{"id":f"quiz_{city}_guide","title":f"{data['manifest']['name']} Travel & Culture Quiz","difficulty":"medium","questions":questions}]
+
+    # Preserve existing facts and top them up to eight unique, stable entries.
+    facts = data.setdefault("facts", [])
+    fact_keys = {(str(f.get("topic", "")).casefold(), str(f.get("fact", "")).casefold()) for f in facts}
+    for topic, fact in [*FACT_BANKS[city], *FACT_ADDITIONS[city]]:
+        if len(facts) >= 8: break
+        key = (topic.casefold(), fact.casefold())
+        if key in fact_keys: continue
+        facts.append({"id":f"fact_{city}_{len(facts)+1:02}","topic":topic,"fact":fact})
+        fact_keys.add(key)
+
+    # Keep at least five practical dos and don'ts in every destination pack.
+    etiquette = overview.setdefault("cultural_dos_and_donts", {})
+    for kind in ("dos", "donts"):
+        rows_for_kind = etiquette.setdefault(kind, [])
+        additions = ETIQUETTE_ADDITIONS[city][kind]
+        for item in additions:
+            if len(rows_for_kind) >= 5: break
+            if item not in rows_for_kind: rows_for_kind.append(item)
+
+    write_package(path, data)
+    sqlite_path = path.with_suffix(".sqlite")
+    sys_path = str(PACKAGES.parents[1])
+    if sys_path not in sys.path:
+        sys.path.insert(0, sys_path)
+    from backend.app.services.package_compiler import compile_package_to_sqlite
+    compile_package_to_sqlite(path, sqlite_path)
+    stamp_artifact_checksum(path, data, sqlite_path)
+    verified = json.loads(path.read_text(encoding="utf-8"))
+    actual_hash = hashlib.sha256(sqlite_path.read_bytes()).hexdigest()
+    if verified["manifest"]["checksum_sha256"] != actual_hash:
+        raise ValueError(f"SQLite SHA-256 mismatch for {city}")
+    if verified["manifest"]["size_bytes"] != sqlite_path.stat().st_size:
+        raise ValueError(f"SQLite size mismatch for {city}")
+    if any(not phrase.get("id") for phrase in verified.get("phrases", [])):
+        raise ValueError(f"Phrase without ID in {city}")
+    if any(not food.get("dietary_notes") for food in verified.get("foods", [])):
+        raise ValueError(f"Food without dietary notes in {city}")
+    with sqlite3.connect(sqlite_path) as connection:
+        missing_dietary = connection.execute(
+            "SELECT COUNT(*) FROM foods WHERE dietary_notes IS NULL OR trim(dietary_notes) = ''"
+        ).fetchone()[0]
+    if missing_dietary:
+        raise ValueError(f"SQLite food dietary notes missing in {city}: {missing_dietary}")
+    if len(verified.get("facts", [])) < 8 or len(verified.get("hotels", [])) < 8:
+        raise ValueError(f"Content depth target not met for {city}")
+    rules = verified.get("overview", {}).get("cultural_dos_and_donts", {})
+    if len(rules.get("dos", [])) < 5 or len(rules.get("donts", [])) < 5:
+        raise ValueError(f"Etiquette depth target not met for {city}")
+    mobile_dir = PACKAGES.parents[1] / "apps" / "mobile" / "assets" / "packages"
+    mobile_dir.mkdir(parents=True, exist_ok=True)
+    shutil.copy2(path, mobile_dir / path.name)
+    shutil.copy2(sqlite_path, mobile_dir / sqlite_path.name)
+    print(f"{city}: {len(data['landmarks'])} landmarks, {len(data['foods'])} foods, {len(data['phrases'])} phrases, {len(questions)} quiz questions, {len(stays)} stays, {len(facts)} facts; SHA-256 {data['manifest']['checksum_sha256'][:12]}…")

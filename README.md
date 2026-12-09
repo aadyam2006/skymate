@@ -3,7 +3,7 @@
 [![Architecture: Offline-First](https://img.shields.io/badge/Architecture-Offline--First-sky)](https://github.com)
 [![Platform](https://img.shields.io/badge/Platform-Web%20PWA%20%7C%20Flutter%20source-indigo)](https://github.com)
 [![AI Engine](https://img.shields.io/badge/AI-SQLite%20FTS5%20%2B%20BM25-emerald)](https://github.com)
-[![Coverage](https://img.shields.io/badge/Destinations-Global%20%2B%20Custom%20Generator-amber)](https://github.com)
+[![Coverage](https://img.shields.io/badge/Offline%20guides-8%20curated-amber)](https://github.com)
 
 > **SkyMate** is an offline-first travel-guide project with a web PWA and Flutter mobile source. Eight curated destination guides, planning tools, phrases, and quizzes are bundled for offline use. Photos and server sync may require a connection. Android and iOS release builds still need platform setup and device testing.
 
@@ -14,13 +14,13 @@ Unlike standard travel apps that freeze or display blank cached screens without 
 1. **Modular On-Demand Packages (`.skypack`):** Travelers pre-cache lightweight (~150 KB) SQLite bundles before departure rather than burdening device storage with 50+ GB of worldwide data.
 2. **True In-Flight Autonomy:** Sub-10ms lexical BM25 retrieval over SQLite FTS5 virtual tables delivers instant contextual Q&A, localized etiquette rules, phrase phonetics, and interactive trivia with **0 ms network latency**.
 3. **Local-First Idempotency:** An append-only event queue captures user interactions (saved wishlist places, quiz streaks, itinerary changes) and reconciles them with the server upon landing with UUID deduplication.
-4. **Fly Anywhere Generator:** Travelers heading to *any* country, state, or province (e.g. *Switzerland*, *California*, *Hawaii*, *Sydney*, *Iceland*) can generate and activate an offline pack in seconds.
+4. **Custom Trip Drafts:** Travelers can create a personal workspace for another destination, but it does not automatically create verified local facts or a curated offline guide.
 
 ---
 
 ## 🌍 Supported Global Destinations
 
-SkyMate comes pre-compiled with 8 major worldwide destination packages, plus an on-demand generator for any city, state, or country on Earth:
+SkyMate currently comes with eight curated city guides across eight countries. Other destinations can be saved as personal trip drafts; curated guides for additional countries and cities need to be researched, authored, and added as packs before SkyMate can claim offline coverage there.
 
 | Flag & Destination | Country / State | Pre-Compiled Package ID | Flight Route | Offline Features Included |
 | :--- | :--- | :--- | :--- | :--- |
@@ -32,7 +32,8 @@ SkyMate comes pre-compiled with 8 major worldwide destination packages, plus an 
 | 🇦🇪 **Dubai** | UAE | `dubai_ae_v1.sqlite` | `EK-512 (BOM → DXB)` | Burj Khalifa, Old Creek, Shawarma, Modest attire customs |
 | 🇮🇳 **Goa** | Goa State, India | `goa_in_v1.sqlite` | `6E-621 (DEL → GOI)` | Basilica Bom Jesus, Beach Shacks, Goan Fish Curry, Susegad lifestyle |
 | 🇬🇧 **London** | United Kingdom | `london_uk_v1.sqlite` | `BA-178 (JFK → LHR)` | Big Ben, Tower of London, Fish & Chips, Tube escalator etiquette |
-| 🌐 **Any Destination** | Any Country / State | `*_custom_v1` (Dynamic) | `SKY-700 (Transit)` | On-the-fly offline compilation with sights, safety, and food |
+
+The long-term catalog can expand toward the 195 countries commonly counted as 193 UN members plus two UN observer states. Internal states, provinces, and territories do not have one global total; they should be treated as regional destinations where travelers need them. New guides should be released in reviewed, downloadable packs rather than presented as covered before their content is ready.
 
 ---
 
@@ -122,5 +123,5 @@ python backend/app/server_flask.py
 ### 3. Open the In-Flight Web App:
 Navigate to `http://127.0.0.1:8000` in your browser:
 - **Switch Destinations:** Use the top header dropdown or click **"Offline Packs"** to activate Tokyo, Paris, New York, Bali, Rome, Dubai, Goa, or London.
-- **Add Any Country / State:** Go to **"Offline Packs"**, click one of the quick chips (`🇨🇭 Switzerland`, `🇺🇸 California`, `🇦🇺 Sydney`, etc.) or type any custom destination to instantly compile and activate.
+- **Create a trip draft:** Use the custom destination form to save a trip workspace. Drafts are not curated offline guides and do not contain verified destination facts.
 - **Airplane Mode Simulation:** Click the **"Flight Mode: ACTIVE"** pill to simulate toggling offline/online states and test sync queue reconciliation.

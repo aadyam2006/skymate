@@ -4,17 +4,18 @@
     "destination_id": "tokyo",
     "name": "Tokyo",
     "country": "Japan",
-    "version": 4,
+    "version": 6,
     "schema_version": "1.0.0",
     "created_at": "2026-11-19T10:00:00Z",
-    "size_bytes": 145020,
-    "checksum_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "size_bytes": 131072,
+    "checksum_sha256": "aec2ff7e62d7ae729ae821a927faa10746508f1c40956d23606b0460d27c26a5",
     "capabilities": {
       "offline_fts": true,
       "offline_slm_rag": true,
       "offline_maps": false,
       "audio_phrases": false
-    }
+    },
+    "checksum_file": "tokyo_jp_v1.sqlite"
   },
   "overview": {
     "tagline": "The neon-lit metropolis where ancient tradition embraces the futuristic horizon.",
@@ -42,12 +43,16 @@
       "dos": [
         "Stand on the left side of escalators in Tokyo (walk on the right).",
         "Keep your phone on silent mode ('manner mode') on trains and avoid taking calls.",
-        "Carry a small bag for your trash—public trash cans are rare, so people carry waste home."
+        "Carry a small bag for your trash—public trash cans are rare, so people carry waste home.",
+        "Keep conversations quiet on public transport and follow priority-seat signs.",
+        "Carry a small bag for rubbish when public bins are not available."
       ],
       "donts": [
         "Do not stick chopsticks vertically into a bowl of rice (resembles funeral incense rituals).",
         "Do not walk and eat at the same time in busy public streets; consume food near the shop where you bought it.",
-        "Do not wear shoes inside traditional tatami rooms or temples."
+        "Do not wear shoes inside traditional tatami rooms or temples.",
+        "Do not take photos where signs prohibit it, including some shops and shrines.",
+        "Do not leave luggage unattended in stations or public spaces."
       ]
     },
     "best_time_to_visit": "Spring and autumn are often comfortable; summer is hot and humid.",
@@ -231,7 +236,7 @@
       "food_attributes": {
         "key_ingredients": "Wheat noodles, broth, and toppings such as pork, egg, and nori",
         "flavor_profile": "Rich and savory",
-        "dietary_note": "Traditional broth may contain pork, chicken, fish, soy, egg, and wheat."
+        "dietary_note": "Traditional broths contain pork/chicken/fish. Vegan ramen is increasingly available at specialty shops like T's TanTan."
       }
     },
     {
@@ -247,7 +252,7 @@
       "food_attributes": {
         "key_ingredients": "Seasoned rice with seafood or other toppings",
         "flavor_profile": "Fresh, savory, lightly tangy",
-        "dietary_note": "Contains fish and sometimes shellfish; ask about raw ingredients."
+        "dietary_note": "Contains raw seafood. Veggie options include kappa-maki (cucumber roll) and inari (sweet tofu skin)."
       }
     },
     {
@@ -263,7 +268,7 @@
       "food_attributes": {
         "key_ingredients": "Grilled chicken skewers with salt or tare sauce",
         "flavor_profile": "Smoky and savory",
-        "dietary_note": "Ask if tare contains soy, wheat, or alcohol."
+        "dietary_note": "Meat-based. Often accompanied by edamame and cabbage."
       }
     }
   ],
@@ -369,7 +374,7 @@
     {
       "id": "quiz_tokyo_guide",
       "title": "Tokyo Travel & Culture Quiz",
-      "difficulty": "mixed",
+      "difficulty": "medium",
       "questions": [
         {
           "id": "q1",
@@ -466,6 +471,54 @@
           ],
           "correct_index": 0,
           "explanation": "Tipping is not customary in Japan and may cause confusion."
+        },
+        {
+          "id": "q_tokyo_09",
+          "question": "Which currency is used in Tokyo?",
+          "options": [
+            "Japanese yen",
+            "Korean won",
+            "Chinese yuan",
+            "Thai baht"
+          ],
+          "correct_index": 0,
+          "explanation": "Japan’s currency is the yen."
+        },
+        {
+          "id": "q_tokyo_10",
+          "question": "What does ‘konbini’ usually mean in Japan?",
+          "options": [
+            "Convenience store",
+            "Temple gate",
+            "Bullet train",
+            "Fish market"
+          ],
+          "correct_index": 0,
+          "explanation": "Konbini is a common Japanese term for a convenience store."
+        },
+        {
+          "id": "q_tokyo_11",
+          "question": "How many special wards are in central Tokyo’s 23-ward area?",
+          "options": [
+            "23",
+            "12",
+            "40",
+            "5"
+          ],
+          "correct_index": 0,
+          "explanation": "Tokyo’s central area includes 23 special wards."
+        },
+        {
+          "id": "q_tokyo_12",
+          "question": "Which Tokyo airport is located within the city?",
+          "options": [
+            "Haneda",
+            "Narita",
+            "Kansai",
+            "Chubu"
+          ],
+          "correct_index": 0,
+          "explanation": "Haneda Airport is in Tokyo; Narita is in neighboring Chiba Prefecture."
         }
       ]
     }
@@ -485,6 +538,31 @@
       "id": "fact_michelin_stars",
       "topic": "Gastronomy",
       "fact": "Tokyo has more Michelin-starred restaurants than any other city on Earth, consistently outpacing Paris and New York."
+    },
+    {
+      "id": "fact_tokyo_04",
+      "topic": "Escalators",
+      "fact": "In Tokyo, people commonly stand on the left side of escalators."
+    },
+    {
+      "id": "fact_tokyo_05",
+      "topic": "Tipping",
+      "fact": "Tipping is generally not customary in Japan."
+    },
+    {
+      "id": "fact_tokyo_06",
+      "topic": "Akihabara",
+      "fact": "Akihabara is known for electronics, anime, manga, and gaming culture."
+    },
+    {
+      "id": "fact_tokyo_07",
+      "topic": "Tsukiji",
+      "fact": "The wholesale market moved to Toyosu; Tsukiji Outer Market remains a food destination."
+    },
+    {
+      "id": "fact_tokyo_08",
+      "topic": "Language",
+      "fact": "Japanese is the main language; simple phrases can help visitors."
     }
   ],
   "airports": [
@@ -555,6 +633,58 @@
       "nearest_transit": "Haneda Airport Terminal 3 Station (Monorail & Keikyu Line)",
       "description": "Integrated directly into Terminal 3. Step off your long-haul flight and check straight into a quiet luxury bed without taking any trains or taxis.",
       "tips": "Perfect for late night arrivals or early morning domestic transfers to Kyoto or Hokkaido."
+    },
+    {
+      "id": "stay_area_tokyo_asakusa",
+      "name": "Stay in Asakusa",
+      "neighborhood": "Asakusa",
+      "tier": "Neighborhood guide",
+      "guide_type": "area",
+      "price_night": "Compare current provider rates",
+      "rating": null,
+      "airport_distance": "Varies by property; check the current route from your airport.",
+      "nearest_transit": "Choose a property near the transit line that fits your itinerary.",
+      "description": "A traditional-feeling area near Sensō-ji and the Sumida River.",
+      "tips": "Check evening train routes if you plan to stay out late elsewhere."
+    },
+    {
+      "id": "stay_area_tokyo_ueno",
+      "name": "Stay in Ueno",
+      "neighborhood": "Ueno",
+      "tier": "Neighborhood guide",
+      "guide_type": "area",
+      "price_night": "Compare current provider rates",
+      "rating": null,
+      "airport_distance": "Varies by property; check the current route from your airport.",
+      "nearest_transit": "Choose a property near the transit line that fits your itinerary.",
+      "description": "A practical base near major rail connections, parks, and museums.",
+      "tips": "Compare the exact station and line for your airport and day-trip plans."
+    },
+    {
+      "id": "stay_area_tokyo_ginza",
+      "name": "Stay in Ginza",
+      "neighborhood": "Ginza",
+      "tier": "Neighborhood guide",
+      "guide_type": "area",
+      "price_night": "Compare current provider rates",
+      "rating": null,
+      "airport_distance": "Varies by property; check the current route from your airport.",
+      "nearest_transit": "Choose a property near the transit line that fits your itinerary.",
+      "description": "A central shopping and dining district with several nearby rail stations.",
+      "tips": "Rates can vary considerably; check the specific station and property access."
+    },
+    {
+      "id": "stay_area_tokyo_shibuya",
+      "name": "Stay in Shibuya",
+      "neighborhood": "Shibuya",
+      "tier": "Neighborhood guide",
+      "guide_type": "area",
+      "price_night": "Compare current provider rates",
+      "rating": null,
+      "airport_distance": "Varies by property; check the current route from your airport.",
+      "nearest_transit": "Choose a property near the transit line that fits your itinerary.",
+      "description": "A lively base for shopping, nightlife, and western Tokyo connections.",
+      "tips": "Check recent reviews for noise and use the property’s recommended station exit."
     }
   ]
 }

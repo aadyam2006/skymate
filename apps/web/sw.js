@@ -2,12 +2,13 @@
  * SkyMate Service Worker — offline app shell and viewed-asset cache.
  * The shell and local images are pre-cached; remote photos cache when first viewed online.
  */
-const CACHE_NAME = "skymate-offline-v11";
+const CACHE_NAME = "skymate-offline-v12";
 const APP_SHELL = [
   "./",
   "./index.html",
   "./app.js",
   "./styles.css",
+  "./packages/index.json",
   "./manifest.json",
   "./favicon.png",
   "./icons/icon-192.png",
@@ -33,6 +34,17 @@ self.addEventListener("install", (event) => {
   event.waitUntil(
     caches.open(CACHE_NAME)
       .then((cache) => cache.addAll(APP_SHELL))
+      .then(async () => {
+        try {
+          const indexResponse = await fetch("./packages/index.json");
+          if (!indexResponse.ok) return;
+          const index = await indexResponse.json();
+          const assets = [...(index.files || []), ...(index.assets || [])];
+          if (assets.length) await (await caches.open(CACHE_NAME)).addAll(assets);
+        } catch (error) {
+          // Keep app shell installable even if a destination asset is unavailable.
+        }
+      })
       .then(() => self.skipWaiting())
   );
 });

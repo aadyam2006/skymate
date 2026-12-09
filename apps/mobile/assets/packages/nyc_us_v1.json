@@ -4,17 +4,18 @@
     "destination_id": "nyc",
     "name": "New York City",
     "country": "USA",
-    "version": 4,
+    "version": 6,
     "schema_version": "1.0.0",
     "created_at": "2026-11-19T12:00:00Z",
-    "size_bytes": 172000,
-    "checksum_sha256": "nyc_sha256_verified",
+    "size_bytes": 131072,
+    "checksum_sha256": "ad0e02e3177cde4ea5adb4f977ddcc09b062b354010eb0fab31ff17178a83055",
     "capabilities": {
       "offline_fts": true,
       "offline_slm_rag": true,
       "offline_maps": true,
       "audio_phrases": false
-    }
+    },
+    "checksum_file": "nyc_us_v1.sqlite"
   },
   "overview": {
     "tagline": "The City That Never Sleeps: iconic skylines, world-class theater, and endless culture across five boroughs.",
@@ -36,12 +37,16 @@
       "dos": [
         "Walk briskly and keep to the right on sidewalks and subway stairs.",
         "Tip 18-20% at restaurants, diners, and yellow cabs.",
-        "Use OMNY contactless payment by tapping your phone or credit card at subway turnstiles."
+        "Use OMNY contactless payment by tapping your phone or credit card at subway turnstiles.",
+        "Let people exit subway cars before boarding and keep clear of closing doors.",
+        "Use marked crosswalks and follow pedestrian signals at busy intersections."
       ],
       "donts": [
         "Do not stop abruptly in the middle of busy Manhattan sidewalks to look at your phone.",
         "Do not enter an empty subway car on a crowded train—it usually means the AC is broken or there is a strong odor.",
-        "Do not accept rides from unlicensed gypsy cab touts inside JFK or LGA airport terminals; always use the official taxi dispatch stand."
+        "Do not accept rides from unlicensed gypsy cab touts inside JFK or LGA airport terminals; always use the official taxi dispatch stand.",
+        "Do not stop suddenly in crowded sidewalks or station entrances.",
+        "Do not leave bags unattended in public places or transit stations."
       ]
     },
     "best_time_to_visit": "Spring and autumn are often comfortable for walking; summer can be hot and winter cold.",
@@ -122,6 +127,58 @@
       "nearest_transit": "JFK AirTrain (Terminal 5 station)",
       "description": "Eero Saarinen's 1962 flight center transformed into a retro masterpiece with a rooftop infinity pool overlooking active jet runways, and cocktail lounge inside a 1958 Lockheed Constellation 'Connie'.",
       "tips": "Book runway-view rooms for floor-to-ceiling ultra-thick glass that blocks 100% of jet engine noise."
+    },
+    {
+      "id": "stay_area_nyc_midtown_manhattan",
+      "name": "Stay in Midtown Manhattan",
+      "neighborhood": "Midtown Manhattan",
+      "tier": "Neighborhood guide",
+      "guide_type": "area",
+      "price_night": "Compare current provider rates",
+      "rating": null,
+      "airport_distance": "Varies by property; check the current route from your airport.",
+      "nearest_transit": "Choose a property near the transit line that fits your itinerary.",
+      "description": "Central for major sights, theater, and multiple subway lines.",
+      "tips": "Rates and street noise vary widely by block; check recent reviews."
+    },
+    {
+      "id": "stay_area_nyc_lower_manhattan",
+      "name": "Stay in Lower Manhattan",
+      "neighborhood": "Lower Manhattan",
+      "tier": "Neighborhood guide",
+      "guide_type": "area",
+      "price_night": "Compare current provider rates",
+      "rating": null,
+      "airport_distance": "Varies by property; check the current route from your airport.",
+      "nearest_transit": "Choose a property near the transit line that fits your itinerary.",
+      "description": "Useful for the Financial District, ferries, and southern Manhattan sights.",
+      "tips": "Check weekend services and the walk to your nearest subway entrance."
+    },
+    {
+      "id": "stay_area_nyc_queens_long_island_city",
+      "name": "Stay in Long Island City",
+      "neighborhood": "Queens — Long Island City",
+      "tier": "Neighborhood guide",
+      "guide_type": "area",
+      "price_night": "Compare current provider rates",
+      "rating": null,
+      "airport_distance": "Varies by property; check the current route from your airport.",
+      "nearest_transit": "Choose a property near the transit line that fits your itinerary.",
+      "description": "A Queens base with subway connections to Manhattan.",
+      "tips": "Verify the exact subway line and late-night route before booking."
+    },
+    {
+      "id": "stay_area_nyc_brooklyn",
+      "name": "Stay in Downtown Brooklyn",
+      "neighborhood": "Brooklyn",
+      "tier": "Neighborhood guide",
+      "guide_type": "area",
+      "price_night": "Compare current provider rates",
+      "rating": null,
+      "airport_distance": "Varies by property; check the current route from your airport.",
+      "nearest_transit": "Choose a property near the transit line that fits your itinerary.",
+      "description": "A transit-connected base for Brooklyn and Manhattan visits.",
+      "tips": "Check which subway lines are closest to the property and your planned stops."
     }
   ],
   "landmarks": [
@@ -273,61 +330,46 @@
       "name": "New York Style Pizza",
       "local_name": "NY Slice",
       "category": "Iconic Street Food",
-      "price_estimate": "$3.00 - $5.00 per slice",
       "description": "Wide, thin-crust, foldable slices topped with tomato sauce and shredded mozzarella cheese, baked in gas deck ovens.",
-      "recommended_spots": [
-        "Joe's Pizza (Greenwich Village)",
-        "Scarr's Pizza (Lower East Side)"
-      ],
-      "dietary": [
-        "Vegetarian option readily available"
-      ],
       "image_asset": "assets/images/nyc_ny_pizza.jpg",
       "food_attributes": {
         "key_ingredients": "Thin, foldable crust with tomato and mozzarella",
         "flavor_profile": "Savory and cheesy",
-        "dietary_note": "Contains gluten and dairy; toppings vary."
-      }
+        "dietary_note": "Vegetarian option readily available"
+      },
+      "where_to_try": "Joe's Pizza (Greenwich Village), Scarr's Pizza (Lower East Side)",
+      "price_range": "$3.00 - $5.00 per slice",
+      "dietary_notes": "Vegetarian option readily available"
     },
     {
       "id": "ny_bagel",
       "name": "New York Bagel with Schmear & Lox",
       "local_name": "Bagel and Lox",
       "category": "Breakfast & Deli",
-      "price_estimate": "$5.00 - $16.00",
       "description": "Kettle-boiled then baked malt bagel with cream cheese, thinly sliced smoked salmon, capers, and red onion.",
-      "recommended_spots": [
-        "Ess-a-Bagel",
-        "Russ & Daughters (Houston St)"
-      ],
-      "dietary": [
-        "Pescatarian",
-        "Dairy"
-      ],
       "image_asset": "assets/images/nyc_ny_bagel.jpg",
       "food_attributes": {
         "key_ingredients": "Boiled-then-baked bread with cream cheese and optional smoked fish",
         "flavor_profile": "Chewy and savory",
-        "dietary_note": "Ask about fish, dairy, sesame, and shared preparation."
-      }
+        "dietary_note": "Pescatarian; Dairy; Pescatarian; Dairy"
+      },
+      "where_to_try": "Ess-a-Bagel, Russ & Daughters (Houston St)",
+      "price_range": "$5.00 - $16.00",
+      "dietary_notes": "Pescatarian; Dairy; Pescatarian; Dairy"
     },
     {
       "id": "ny_hot_dog",
       "name": "New York Street Hot Dog",
       "local_name": "Hot dog with city toppings",
       "category": "Street Food",
-      "price_estimate": "Varies by cart",
       "price_range": "Varies by cart",
       "description": "A griddled or steamed frankfurter in a soft bun, often topped with mustard, sauerkraut, or onion sauce.",
       "where_to_try": "Licensed street carts; check the posted price before ordering.",
-      "recommended_spots": [
-        "Licensed street carts across Manhattan"
-      ],
       "dietary_notes": "Ask about ingredients if you have dietary restrictions.",
       "food_attributes": {
         "key_ingredients": "Sausage in a soft bun with optional toppings",
         "flavor_profile": "Savory and salty",
-        "dietary_note": "Ask what meat is used and whether toppings contain allergens."
+        "dietary_note": "Ask about ingredients if you have dietary restrictions."
       },
       "image_asset": "assets/images/guide_ny_hot_dog.jpg",
       "image_credit": "Julian Lupyan · CC0 · Wikimedia Commons",
@@ -339,18 +381,14 @@
       "name": "New York Cheesecake",
       "local_name": "NY cheesecake",
       "category": "Dessert",
-      "price_estimate": "Varies by bakery",
       "price_range": "Varies by bakery",
       "description": "Dense, smooth baked cheesecake traditionally made with cream cheese and served in a simple slice.",
       "where_to_try": "Neighborhood bakeries and classic diners.",
-      "recommended_spots": [
-        "Junior’s Restaurant & Bakery (Brooklyn and Times Square)"
-      ],
       "dietary_notes": "Contains dairy, eggs, and usually wheat.",
       "food_attributes": {
         "key_ingredients": "Cream cheese, eggs, sugar, and a crumb base",
         "flavor_profile": "Dense, creamy, sweet",
-        "dietary_note": "Usually contains dairy, egg, and gluten."
+        "dietary_note": "Contains dairy, eggs, and usually wheat."
       },
       "image_asset": "assets/images/guide_ny_cheesecake.jpg",
       "image_credit": "Famartin · CC BY-SA 4.0 · Wikimedia Commons",
@@ -372,21 +410,27 @@
   "phrases": [
     {
       "english": "Regular coffee",
-      "phrase": "Coffee with milk and sugar",
-      "pronunciation": "In NYC diners, 'regular' implies milk and two sugars",
-      "category": "Diner Slang"
+      "category": "Diner Slang",
+      "translated": "Coffee with milk and sugar",
+      "phonetic": "In NYC diners, 'regular' implies milk and two sugars",
+      "context_tip": "",
+      "id": "phrase_nyc_regular_coffee"
     },
     {
       "english": "Where is the subway?",
-      "phrase": "Where's the nearest train station?",
-      "pronunciation": "New Yorkers say 'train' or 'subway', not 'metro'",
-      "category": "Transit"
+      "category": "Transit",
+      "translated": "Where's the nearest train station?",
+      "phonetic": "New Yorkers say 'train' or 'subway', not 'metro'",
+      "context_tip": "",
+      "id": "phrase_nyc_where_is_the_subway"
     },
     {
       "english": "To go or for here?",
-      "phrase": "Take out or dine in?",
-      "pronunciation": "Standard question at deli and bodega counters",
-      "category": "Dining"
+      "category": "Dining",
+      "translated": "Take out or dine in?",
+      "phonetic": "Standard question at deli and bodega counters",
+      "context_tip": "",
+      "id": "phrase_nyc_to_go_or_for_here"
     },
     {
       "id": "phrase_nyc_04",
@@ -473,7 +517,7 @@
     {
       "id": "quiz_nyc_guide",
       "title": "New York City Travel & Culture Quiz",
-      "difficulty": "mixed",
+      "difficulty": "medium",
       "questions": [
         {
           "id": "q_nyc_1",
@@ -570,6 +614,54 @@
           ],
           "correct_index": 0,
           "explanation": "Many New York pizzerias sell pizza by the slice."
+        },
+        {
+          "id": "q_nyc_09",
+          "question": "New York City is in which US state?",
+          "options": [
+            "New York",
+            "New Jersey",
+            "Connecticut",
+            "Massachusetts"
+          ],
+          "correct_index": 0,
+          "explanation": "New York City is in New York State."
+        },
+        {
+          "id": "q_nyc_10",
+          "question": "Times Square is in which borough?",
+          "options": [
+            "Manhattan",
+            "Queens",
+            "Brooklyn",
+            "Staten Island"
+          ],
+          "correct_index": 0,
+          "explanation": "Times Square is in Midtown Manhattan."
+        },
+        {
+          "id": "q_nyc_11",
+          "question": "What was Ellis Island historically used for?",
+          "options": [
+            "Immigration inspection station",
+            "City hall",
+            "Railway terminal",
+            "Public beach"
+          ],
+          "correct_index": 0,
+          "explanation": "Ellis Island was a major immigration inspection station from 1892 to 1954."
+        },
+        {
+          "id": "q_nyc_12",
+          "question": "What is Broadway especially associated with?",
+          "options": [
+            "Theatre",
+            "Surfing",
+            "Skiing",
+            "Wine production"
+          ],
+          "correct_index": 0,
+          "explanation": "Broadway is widely associated with professional theatre in Manhattan."
         }
       ]
     }
@@ -599,6 +691,21 @@
       "id": "fact_nyc_5",
       "topic": "Central Park",
       "fact": "Central Park is a large public park in Manhattan."
+    },
+    {
+      "id": "fact_nyc_06",
+      "topic": "Broadway",
+      "fact": "Broadway is a major theatre district in Manhattan, though the street itself runs much farther."
+    },
+    {
+      "id": "fact_nyc_07",
+      "topic": "Ellis Island",
+      "fact": "Ellis Island served as a major US immigration inspection station from 1892 to 1954."
+    },
+    {
+      "id": "fact_nyc_08",
+      "topic": "Harbor",
+      "fact": "The Staten Island Ferry is a public ferry service across New York Harbor."
     }
   ]
 }

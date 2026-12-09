@@ -1,8 +1,55 @@
 import 'dart:convert';
+import 'dart:ui';
 import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
 import 'core/database/offline_database_service.dart';
 import 'core/sync/sync_queue_manager.dart';
+
+class LiquidGlassSurface extends StatelessWidget {
+  const LiquidGlassSurface({
+    super.key,
+    required this.child,
+    this.margin = EdgeInsets.zero,
+    this.padding = EdgeInsets.zero,
+    this.radius = 18,
+    this.fill = const Color(0xAA14261C),
+  });
+
+  final Widget child;
+  final EdgeInsetsGeometry margin;
+  final EdgeInsetsGeometry padding;
+  final double radius;
+  final Color fill;
+
+  @override
+  Widget build(BuildContext context) => ClipRRect(
+        borderRadius: BorderRadius.circular(radius),
+        child: BackdropFilter(
+          filter: ImageFilter.blur(sigmaX: 18, sigmaY: 18),
+          child: Container(
+            margin: margin,
+            padding: padding,
+            decoration: BoxDecoration(
+              color: fill,
+              gradient: LinearGradient(
+                begin: Alignment.topLeft,
+                end: Alignment.bottomRight,
+                colors: [Colors.white.withOpacity(.105), fill.withOpacity(.84)],
+              ),
+              borderRadius: BorderRadius.circular(radius),
+              border: Border.all(color: Colors.white.withOpacity(.16)),
+              boxShadow: const [
+                BoxShadow(
+                    color: Color(0x33000000),
+                    blurRadius: 22,
+                    offset: Offset(0, 10)),
+              ],
+            ),
+            child: child,
+          ),
+        ),
+      );
+}
 
 class SkyMateCompassMark extends StatelessWidget {
   const SkyMateCompassMark({super.key, this.size = 30});
@@ -43,11 +90,11 @@ class _SkyMateCompassPainter extends CustomPainter {
         center,
         scale * .27,
         Paint()
-          ..color = const Color(0xFFD08A5A)
+          ..color = const Color(0xFF83D7A2)
           ..style = PaintingStyle.stroke
           ..strokeWidth = scale * .025);
     final tick = Paint()
-      ..color = const Color(0xFFE8BD8C)
+      ..color = const Color(0xFFB6E8C8)
       ..strokeWidth = scale * .035
       ..strokeCap = StrokeCap.round;
     for (final pair in [
@@ -58,7 +105,7 @@ class _SkyMateCompassPainter extends CustomPainter {
     ]) {
       canvas.drawLine(pair[0], pair[1], tick);
     }
-    final route = Paint()..color = const Color(0xFFD08A5A);
+    final route = Paint()..color = const Color(0xFF83D7A2);
     for (var i = 0; i < 5; i++) {
       final t = i / 5;
       final x = .30 + (.67 - .30) * t;
@@ -102,12 +149,12 @@ class SkyMateApp extends StatelessWidget {
       debugShowCheckedModeBanner: false,
       theme: ThemeData(
         brightness: Brightness.dark,
-        scaffoldBackgroundColor: const Color(0xFF121B16),
-        primaryColor: const Color(0xFF526D56),
+        scaffoldBackgroundColor: const Color(0xFF0A1510),
+        primaryColor: const Color(0xFF407A56),
         colorScheme: const ColorScheme.dark(
-          primary: Color(0xFFD08A5A),
-          secondary: Color(0xFFC99B58),
-          surface: Color(0xFF25352B),
+          primary: Color(0xFF83D7A2),
+          secondary: Color(0xFFB6E8C8),
+          surface: Color(0xCC14261C),
         ),
       ),
       home: const MainNavigationShell(),
@@ -141,7 +188,7 @@ class _MainNavigationShellState extends State<MainNavigationShell> {
   Widget build(BuildContext context) {
     return Scaffold(
       appBar: AppBar(
-        backgroundColor: const Color(0xFF1B2820),
+        backgroundColor: const Color(0xCC0C1912),
         elevation: 0,
         title: Row(
           children: [
@@ -179,7 +226,7 @@ class _MainNavigationShellState extends State<MainNavigationShell> {
               _isInFlightMode
                   ? Icons.airplanemode_active
                   : Icons.airplanemode_inactive,
-              color: _isInFlightMode ? const Color(0xFFD08A5A) : Colors.grey,
+              color: _isInFlightMode ? const Color(0xFF83D7A2) : Colors.grey,
             ),
             tooltip: 'Toggle In-Flight Mode',
             onPressed: () async {
@@ -207,28 +254,43 @@ class _MainNavigationShellState extends State<MainNavigationShell> {
           ),
         ],
       ),
-      body: IndexedStack(index: _currentIndex, children: _buildScreens()),
+      body: Stack(
+        children: [
+          const Positioned.fill(
+            child: DecoratedBox(
+              decoration: BoxDecoration(
+                gradient: RadialGradient(
+                  center: Alignment(-.85, -.9),
+                  radius: 1.35,
+                  colors: [Color(0xFF193D2B), Color(0xFF0A1510)],
+                ),
+              ),
+            ),
+          ),
+          IndexedStack(index: _currentIndex, children: _buildScreens()),
+        ],
+      ),
       bottomNavigationBar: NavigationBar(
         selectedIndex: _currentIndex,
         onDestinationSelected: (idx) => setState(() => _currentIndex = idx),
-        backgroundColor: const Color(0xFF1B2820),
-        indicatorColor: const Color(0xFF526D56).withOpacity(0.2),
+        backgroundColor: const Color(0xCC0C1912),
+        indicatorColor: const Color(0xFF4BA575).withOpacity(0.32),
         destinations: const [
           NavigationDestination(
               icon: Icon(Icons.explore_outlined),
-              selectedIcon: Icon(Icons.explore, color: Color(0xFFD08A5A)),
+              selectedIcon: Icon(Icons.explore, color: Color(0xFF83D7A2)),
               label: 'Explore'),
           NavigationDestination(
               icon: Icon(Icons.auto_awesome_outlined),
-              selectedIcon: Icon(Icons.auto_awesome, color: Color(0xFFD08A5A)),
+              selectedIcon: Icon(Icons.auto_awesome, color: Color(0xFF83D7A2)),
               label: 'AI Copilot'),
           NavigationDestination(
               icon: Icon(Icons.translate_outlined),
-              selectedIcon: Icon(Icons.translate, color: Color(0xFFD08A5A)),
+              selectedIcon: Icon(Icons.translate, color: Color(0xFF83D7A2)),
               label: 'Phrases'),
           NavigationDestination(
               icon: Icon(Icons.quiz_outlined),
-              selectedIcon: Icon(Icons.quiz, color: Color(0xFFD08A5A)),
+              selectedIcon: Icon(Icons.quiz, color: Color(0xFF83D7A2)),
               label: 'Quiz'),
         ],
       ),
@@ -323,23 +385,15 @@ class _ExploreScreenState extends State<ExploreScreen> {
           padding: const EdgeInsets.all(16),
           children: [
             // Destination Banner
-            Container(
+            LiquidGlassSurface(
               padding: const EdgeInsets.all(16),
-              decoration: BoxDecoration(
-                gradient: const LinearGradient(
-                  colors: [Color(0xFF25352B), Color(0xFF1B2820)],
-                  begin: Alignment.topLeft,
-                  end: Alignment.bottomRight,
-                ),
-                borderRadius: BorderRadius.circular(16),
-                border: Border.all(color: Colors.white10),
-              ),
+              radius: 16,
               child: Column(
                 crossAxisAlignment: CrossAxisAlignment.start,
                 children: [
                   const Text('CURRENT DESTINATION',
                       style: TextStyle(
-                          color: Color(0xFFD08A5A),
+                          color: Color(0xFF83D7A2),
                           fontSize: 11,
                           fontWeight: FontWeight.bold,
                           letterSpacing: 1.2)),
@@ -525,7 +579,7 @@ class _ExploreScreenState extends State<ExploreScreen> {
                             ? Icons.castle
                             : Icons.location_city;
     const palettes = [
-      [Color(0xFF526D56), Color(0xFF293B2E)],
+      [Color(0xFF407A56), Color(0xFF293B2E)],
       [Color(0xFF6D6847), Color(0xFF373A2B)],
       [Color(0xFF815C49), Color(0xFF3D3028)],
     ];
@@ -629,7 +683,7 @@ class _ExploreScreenState extends State<ExploreScreen> {
                       const SizedBox(height: 6),
                       Text(area,
                           style: const TextStyle(
-                              color: Color(0xFFD08A5A), fontSize: 13)),
+                              color: Color(0xFF83D7A2), fontSize: 13)),
                     ],
                     const SizedBox(height: 12),
                     Text(description,
@@ -646,7 +700,7 @@ class _ExploreScreenState extends State<ExploreScreen> {
                       const SizedBox(height: 12),
                       Text('Local tip: $tip',
                           style: const TextStyle(
-                              color: Color(0xFFE8BD8C), height: 1.4)),
+                              color: Color(0xFFB6E8C8), height: 1.4)),
                     ],
                     if (imageCredit != null && imageCredit.isNotEmpty) ...[
                       const SizedBox(height: 8),
@@ -711,13 +765,9 @@ class _ExploreScreenState extends State<ExploreScreen> {
         attributes: attributes,
       ),
       borderRadius: BorderRadius.circular(14),
-      child: Container(
+      child: LiquidGlassSurface(
         margin: const EdgeInsets.only(bottom: 12),
-        decoration: BoxDecoration(
-          color: const Color(0xFF25352B),
-          borderRadius: BorderRadius.circular(12),
-          border: Border.all(color: Colors.white10),
-        ),
+        radius: 12,
         child: Column(
           crossAxisAlignment: CrossAxisAlignment.start,
           children: [
@@ -745,7 +795,7 @@ class _ExploreScreenState extends State<ExploreScreen> {
                               color: Colors.white)),
                       Text(area,
                           style: const TextStyle(
-                              color: Color(0xFFD08A5A), fontSize: 12)),
+                              color: Color(0xFF83D7A2), fontSize: 12)),
                     ],
                   ),
                   const SizedBox(height: 6),
@@ -794,13 +844,9 @@ class _ExploreScreenState extends State<ExploreScreen> {
         attributes: attributes,
       ),
       borderRadius: BorderRadius.circular(14),
-      child: Container(
+      child: LiquidGlassSurface(
         margin: const EdgeInsets.only(bottom: 10),
-        decoration: BoxDecoration(
-          color: const Color(0xFF25352B),
-          borderRadius: BorderRadius.circular(12),
-          border: Border.all(color: Colors.white10),
-        ),
+        radius: 12,
         child: Column(
           crossAxisAlignment: CrossAxisAlignment.start,
           children: [
@@ -983,7 +1029,7 @@ class _AICopilotScreenState extends State<AICopilotScreen> {
                       maxWidth: MediaQuery.of(context).size.width * 0.78),
                   decoration: BoxDecoration(
                     color: isUser
-                        ? const Color(0xFF526D56)
+                        ? const Color(0xFF407A56)
                         : const Color(0xFF25352B),
                     borderRadius: BorderRadius.circular(14),
                     border: isUser ? null : Border.all(color: Colors.white10),
@@ -1011,7 +1057,7 @@ class _AICopilotScreenState extends State<AICopilotScreen> {
                     child: Text(
                       'QUICK QUESTIONS · WORKS OFFLINE',
                       style: TextStyle(
-                        color: Color(0xFFD08A5A),
+                        color: Color(0xFF83D7A2),
                         fontSize: 10,
                         fontWeight: FontWeight.bold,
                       ),
@@ -1126,7 +1172,7 @@ class _PhrasesScreenState extends State<PhrasesScreen> {
                         padding: const EdgeInsets.symmetric(
                             horizontal: 9, vertical: 4),
                         decoration: BoxDecoration(
-                          color: const Color(0xFF526D56).withOpacity(0.3),
+                          color: const Color(0xFF407A56).withOpacity(0.3),
                           borderRadius: BorderRadius.circular(20),
                         ),
                         child: Text(category,
@@ -1138,7 +1184,7 @@ class _PhrasesScreenState extends State<PhrasesScreen> {
                     Text('${p['english'] ?? 'Phrase'}',
                         style: const TextStyle(
                             fontSize: 12,
-                            color: Color(0xFFD08A5A),
+                            color: Color(0xFF83D7A2),
                             fontWeight: FontWeight.w600)),
                     const SizedBox(height: 4),
                     Text('$translated',

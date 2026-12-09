@@ -35,7 +35,12 @@ def compile_package_to_sqlite(json_path: Path, output_sqlite_path: Path):
         );
     """)
     manifest = data.get("manifest", {})
+    # These describe the compiled SQLite artifact itself. Omitting them from
+    # the database metadata keeps its bytes stable so the SHA-256 can be
+    # embedded in the source JSON manifest without a circular hash.
     for k, v in manifest.items():
+        if k in {"checksum_sha256", "checksum_file", "size_bytes"}:
+            continue
         cur.execute("INSERT INTO package_metadata VALUES (?, ?)", (k, json.dumps(v) if isinstance(v, (dict, list)) else str(v)))
 
     # 2. Overview table
@@ -222,7 +227,7 @@ def compile_package_to_sqlite(json_path: Path, output_sqlite_path: Path):
             h.get("neighborhood"),
             h.get("tier"),
             h.get("price_night"),
-            h.get("rating", 4.8),
+            h.get("rating"),
             h.get("airport_distance"),
             h.get("nearest_transit"),
             h.get("description"),

@@ -173,11 +173,11 @@ window.addEventListener("DOMContentLoaded", async () => {
     isOfflineMode = !isOfflineMode;
     if (isOfflineMode) {
       toggleBtn.classList.remove("text-slate-300");
-      toggleBtn.classList.add("text-sky-300", "border-sky-400/40");
+      toggleBtn.classList.add("text-emerald-300", "border-emerald-400/40");
       label.textContent = "Sync paused";
     } else {
       toggleBtn.classList.add("text-slate-300");
-      toggleBtn.classList.remove("text-sky-300", "border-sky-400/40");
+      toggleBtn.classList.remove("text-emerald-300", "border-emerald-400/40");
       label.textContent = "Sync enabled";
       flushSyncQueue();
     }
@@ -1330,6 +1330,89 @@ async function loadPackageData() {
       ]
     }
   };
+  await loadSharedDestinationPackages();
+}
+
+async function loadSharedDestinationPackages() {
+  const packageFiles = {
+    tokyo: "tokyo_jp_v1.json",
+    paris: "paris_fr_v1.json",
+    nyc: "nyc_us_v1.json",
+    bali: "bali_id_v1.json",
+    rome: "rome_it_v1.json",
+    dubai: "dubai_ae_v1.json",
+    goa: "goa_in_v1.json",
+    london: "london_uk_v1.json"
+  };
+
+  for (const [id, filename] of Object.entries(packageFiles)) {
+    try {
+      const response = await fetch(`./packages/${filename}`);
+      if (!response.ok) continue;
+      const pack = await response.json();
+      const manifest = pack.manifest || {};
+      const source = destinations[id] || {};
+      const overview = pack.overview || {};
+      const currency = overview.currency || {};
+      const emergency = overview.emergency_numbers || {};
+      const customs = overview.cultural_dos_and_donts || {};
+      const localImage = (asset, fallback = "") => {
+        if (!asset) return fallback;
+        const filenameOnly = String(asset).split(/[\\/]/).pop();
+        return `./guide-images/${encodeURIComponent(filenameOnly)}`;
+      };
+      const adapted = {
+        ...source,
+        destination: manifest.name || source.destination || id,
+        country: manifest.country || source.country || "",
+        packageId: manifest.package_id || source.packageId || id,
+        packageSize: manifest.size_bytes ? `${Math.max(1, Math.round(manifest.size_bytes / 1024))} KB Offline` : source.packageSize,
+        tipping: currency.tipping_culture || source.tipping,
+        timezone: overview.timezone || source.timezone,
+        emergency: Object.entries(emergency).map(([label, value]) => `${label}: ${value}`).join(" · ") || source.emergency,
+        overview: {
+          ...source.overview,
+          ...overview,
+          currency: [currency.name, currency.code, currency.symbol].filter(Boolean).join(" · "),
+          emergency: Object.entries(emergency).map(([label, value]) => `${label}: ${value}`).join(" · "),
+          etiquette: [...(customs.dos || []), ...(customs.donts || [])]
+        },
+        landmarks: (pack.landmarks || []).map((landmark) => ({
+          ...landmark,
+          image: localImage(landmark.image_asset, source.landmarks?.find((item) => item.id === landmark.id)?.image || ""),
+          tips: Array.isArray(landmark.tips) ? landmark.tips.join(" ") : (landmark.tips || "Check current visitor guidance."),
+        })),
+        foods: (pack.foods || []).map((food) => ({
+          ...food,
+          local_name: food.local_name || food.name,
+          price: food.price_range || "Check current local menus",
+          where: Array.isArray(food.where_to_try) ? food.where_to_try.join(", ") : (food.where_to_try || "Ask locally for a nearby specialist venue."),
+          image: localImage(food.image_asset, source.foods?.find((item) => item.id === food.id)?.image || ""),
+        })),
+        phrases: (pack.phrases || []).map((phrase) => ({
+          ...phrase,
+          en: phrase.english,
+          jp: phrase.translated,
+          romaji: phrase.phonetic,
+          tip: phrase.context_tip || "Use this phrase politely; show the written text if needed.",
+        })),
+        quizzes: (pack.quizzes || []).flatMap((quiz) => (quiz.questions || []).map((question) => ({
+          ...question,
+          id: question.id || `${quiz.id}_${question.question}`.replace(/[^a-z0-9]+/gi, "_").toLowerCase(),
+          correct: question.correct_index,
+          exp: question.explanation,
+        }))),
+        hotels: pack.hotels || [],
+        airports: pack.airports || []
+      };
+
+      destinations[id] = adapted;
+      if (id === "tokyo") tokyoData = adapted;
+      if (id === "paris") parisData = adapted;
+    } catch (error) {
+      // Keep the embedded fallback guide when the shared package is unavailable.
+    }
+  }
 }
 
 // Custom trip drafts for destinations without a curated offline package.
@@ -1472,7 +1555,7 @@ function renderLogisticsEmptyState(kind, data) {
   const isHotel = kind === "hotel";
   const place = [data.destination, data.country].filter(Boolean).map(escapeHTML).join(", ") || "this destination";
   const label = isHotel ? "hotel and stay" : "airport and transit";
-  const icon = isHotel ? "fa-hotel text-pink-400" : "fa-plane text-sky-400";
+  const icon = isHotel ? "fa-hotel text-pink-400" : "fa-plane text-emerald-400";
   return `
     <div class="col-span-full p-6 sm:p-8 rounded-3xl glass-pill border border-white/10 text-center">
       <i class="fa-solid ${icon} text-2xl mb-3 block"></i>
@@ -1481,7 +1564,7 @@ function renderLogisticsEmptyState(kind, data) {
         Custom trip drafts don’t include verified ${label} details. Add information you’ve checked with official providers to Trip Notes, or open a curated offline destination guide.
       </p>
       <div class="mt-5 flex flex-wrap justify-center gap-3">
-        <button type="button" onclick="switchTab('planner')" class="px-4 py-2 rounded-xl bg-sky-500/15 border border-sky-400/30 text-sky-200 hover:bg-sky-500/25 text-xs font-bold transition">Add details in Trip Notes</button>
+        <button type="button" onclick="switchTab('planner')" class="px-4 py-2 rounded-xl bg-emerald-500/15 border border-emerald-400/30 text-emerald-200 hover:bg-emerald-500/25 text-xs font-bold transition">Add details in Trip Notes</button>
         <button type="button" onclick="switchTab('downloads')" class="px-4 py-2 rounded-xl bg-white/5 border border-white/10 text-slate-200 hover:bg-white/10 text-xs font-bold transition">Browse curated guides</button>
       </div>
     </div>
@@ -1510,10 +1593,10 @@ function renderHotels() {
             ${h.tier}
           </span>
         </div>
-        <span title="Remote reference images may not show this exact property." class="absolute top-12 left-3 text-[10px] px-2 py-1 rounded-full bg-slate-950/80 text-slate-200 border border-white/15">${imageSourceLabel(h.image)}</span>
+        ${h.image ? `<span title="Reference images may not show this exact property." class="absolute top-12 left-3 text-[10px] px-2 py-1 rounded-full bg-slate-950/80 text-slate-200 border border-white/15">${imageSourceLabel(h.image)}</span>` : ""}
 
         <div class="absolute bottom-3 left-3 right-3 flex items-center justify-between text-xs">
-          <span class="text-emerald-300 font-bold">Indicative price: ${h.price_night}</span>
+          <span class="text-emerald-300 font-bold">${h.guide_type === "area" ? "Check current provider rates" : "Indicative range: " + (h.price_night || "Check provider")}</span>
           <span class="text-slate-300 text-[11px] font-medium"><i class="fa-solid fa-map-pin mr-1 text-pink-400"></i>${h.neighborhood}</span>
         </div>
       </div>
@@ -1523,8 +1606,8 @@ function renderHotels() {
           <h4 class="font-bold text-base text-white group-hover:text-pink-300 transition">${h.name}</h4>
           
           <!-- Airport Distance Pill -->
-          <div class="mt-2 p-2 rounded-xl bg-slate-900/90 border border-white/5 flex items-center space-x-2 text-[11px] text-sky-300">
-            <i class="fa-solid fa-plane-departure text-sky-400 shrink-0"></i>
+          <div class="mt-2 p-2 rounded-xl bg-slate-900/90 border border-white/5 flex items-center space-x-2 text-[11px] text-emerald-300">
+            <i class="fa-solid fa-plane-departure text-emerald-400 shrink-0"></i>
             <span class="truncate">${h.airport_distance}</span>
           </div>
 
@@ -1567,9 +1650,9 @@ function renderAirports() {
         <div>
           <div class="flex items-center space-x-2">
             <h4 class="font-extrabold text-white text-lg">${ap.name}</h4>
-            <span class="text-xs px-2.5 py-0.5 rounded-full bg-sky-500/20 text-sky-300 font-mono font-bold border border-sky-500/30">${ap.code}</span>
+            <span class="text-xs px-2.5 py-0.5 rounded-full bg-emerald-500/20 text-emerald-300 font-mono font-bold border border-emerald-500/30">${ap.code}</span>
           </div>
-          <p class="text-xs text-slate-400 mt-1"><i class="fa-solid fa-location-arrow text-sky-400 mr-1"></i>Distance to center: <b class="text-slate-200">${ap.distance_to_center}</b></p>
+          <p class="text-xs text-slate-400 mt-1"><i class="fa-solid fa-location-arrow text-emerald-400 mr-1"></i>Distance to center: <b class="text-slate-200">${ap.distance_to_center}</b></p>
         </div>
       </div>
 
@@ -1585,13 +1668,13 @@ function renderAirports() {
         <div class="p-3 rounded-2xl bg-slate-900/80 border border-white/5 space-y-1">
           <div class="flex items-center space-x-1.5 text-amber-400 font-bold">
             <i class="fa-solid fa-taxi"></i>
-            <span>Official Taxi Rates</span>
+            <span>Taxi fare estimate</span>
           </div>
           <p class="text-slate-300 leading-relaxed">${ap.taxi_estimate}</p>
         </div>
 
-        <div class="p-3 rounded-2xl bg-sky-500/10 border border-sky-500/20 space-y-1">
-          <div class="flex items-center space-x-1.5 text-sky-300 font-bold">
+        <div class="p-3 rounded-2xl bg-emerald-500/10 border border-emerald-500/20 space-y-1">
+          <div class="flex items-center space-x-1.5 text-emerald-300 font-bold">
             <i class="fa-solid fa-circle-info"></i>
             <span>Arrival Tip</span>
           </div>
@@ -1685,7 +1768,7 @@ function changeActiveDestination(destId) {
     const chip = document.getElementById(`destChip-${id}`);
     if (chip) {
       if (id === destId) {
-        chip.className = "dest-chip px-3.5 py-2 rounded-xl text-xs font-bold transition shrink-0 bg-sky-500 text-white shadow-md shadow-sky-500/25";
+        chip.className = "dest-chip px-3.5 py-2 rounded-xl text-xs font-bold transition shrink-0 bg-emerald-500 text-white shadow-md shadow-emerald-500/25";
       } else {
         chip.className = "dest-chip px-3.5 py-2 rounded-xl text-xs font-bold transition shrink-0 glass-pill text-slate-300 hover:text-white hover:bg-white/10";
       }
@@ -1759,16 +1842,16 @@ function changeActiveDestination(destId) {
       <div class="pt-1">
         <p class="text-xs text-slate-400 mb-2 font-medium">Quick suggestions to ask:</p>
         <div class="flex flex-wrap gap-2">
-          <button onclick="askPrompt(${escapeHTMLAttribute(JSON.stringify(`What are the rules for tipping and etiquette in ${destName}?`))})" class="text-xs px-3 py-1.5 rounded-full glass-pill hover:bg-sky-500/20 hover:text-sky-300 text-slate-300 transition">💡 Tipping & Etiquette?</button>
-          <button onclick="askPrompt(${escapeHTMLAttribute(JSON.stringify(`Tell me about ${firstLm}`))})" class="text-xs px-3 py-1.5 rounded-full glass-pill hover:bg-sky-500/20 hover:text-sky-300 text-slate-300 transition">🏛️ ${escapeHTML(firstLm)} tips?</button>
-          <button onclick="askPrompt(${escapeHTMLAttribute(JSON.stringify(`Where can I try ${firstFood}?`))})" class="text-xs px-3 py-1.5 rounded-full glass-pill hover:bg-sky-500/20 hover:text-sky-300 text-slate-300 transition">🍴 Must-try ${escapeHTML(firstFood)}?</button>
-          <button onclick="askPrompt(${escapeHTMLAttribute(JSON.stringify(`Essential phrases and greeting in ${destName}`))})" class="text-xs px-3 py-1.5 rounded-full glass-pill hover:bg-sky-500/20 hover:text-sky-300 text-slate-300 transition">🗣️ Essential phrases?</button>
+          <button onclick="askPrompt(${escapeHTMLAttribute(JSON.stringify(`What are the rules for tipping and etiquette in ${destName}?`))})" class="text-xs px-3 py-1.5 rounded-full glass-pill hover:bg-emerald-500/20 hover:text-emerald-300 text-slate-300 transition">💡 Tipping & Etiquette?</button>
+          <button onclick="askPrompt(${escapeHTMLAttribute(JSON.stringify(`Tell me about ${firstLm}`))})" class="text-xs px-3 py-1.5 rounded-full glass-pill hover:bg-emerald-500/20 hover:text-emerald-300 text-slate-300 transition">🏛️ ${escapeHTML(firstLm)} tips?</button>
+          <button onclick="askPrompt(${escapeHTMLAttribute(JSON.stringify(`Where can I try ${firstFood}?`))})" class="text-xs px-3 py-1.5 rounded-full glass-pill hover:bg-emerald-500/20 hover:text-emerald-300 text-slate-300 transition">🍴 Must-try ${escapeHTML(firstFood)}?</button>
+          <button onclick="askPrompt(${escapeHTMLAttribute(JSON.stringify(`Essential phrases and greeting in ${destName}`))})" class="text-xs px-3 py-1.5 rounded-full glass-pill hover:bg-emerald-500/20 hover:text-emerald-300 text-slate-300 transition">🗣️ Essential phrases?</button>
         </div>
       </div>`;
 
     history.innerHTML = `
       <div class="flex items-start space-x-3 max-w-xl">
-        <div class="w-8 h-8 rounded-xl bg-indigo-600 flex items-center justify-center shrink-0 mt-1 shadow-md">
+        <div class="w-8 h-8 rounded-xl bg-teal-600 flex items-center justify-center shrink-0 mt-1 shadow-md">
           <i class="fa-solid fa-robot text-xs text-white"></i>
         </div>
         <div class="glass-card p-4 rounded-3xl rounded-tl-sm border border-white/10 text-slate-200 text-sm space-y-3 leading-relaxed">
@@ -1788,7 +1871,7 @@ function switchTab(tab) {
     const content = document.getElementById(`content-${t}`);
     if (btn) {
       if (t === tab) {
-        btn.className = "tab-btn active-pill px-5 py-2.5 rounded-full text-xs font-semibold transition flex items-center space-x-2 bg-sky-500 text-white shadow-lg shadow-sky-500/25";
+        btn.className = "tab-btn active-pill px-5 py-2.5 rounded-full text-xs font-semibold transition flex items-center space-x-2 bg-emerald-500 text-white shadow-lg shadow-emerald-500/25";
       } else {
         btn.className = "tab-btn px-5 py-2.5 rounded-full text-xs font-semibold text-slate-400 hover:text-white glass-pill transition flex items-center space-x-2";
       }
@@ -1823,7 +1906,7 @@ function selectPlannerDay(dayNum) {
     const btn = document.getElementById(`dayTab-${d}`);
     if (btn) {
       if (d === dayNum) {
-        btn.className = "planner-day-btn active-day-tab px-4 py-2 rounded-2xl text-xs font-bold bg-sky-500 text-white shadow-lg shadow-sky-500/20 transition";
+        btn.className = "planner-day-btn active-day-tab px-4 py-2 rounded-2xl text-xs font-bold bg-emerald-500 text-white shadow-lg shadow-emerald-500/20 transition";
       } else {
         btn.className = "planner-day-btn px-4 py-2 rounded-2xl text-xs font-bold glass-pill text-slate-400 hover:text-white transition";
       }
@@ -1846,7 +1929,7 @@ function renderPlannerDay(dayNum) {
   if (!container) return;
 
   if (!day.stops.length) {
-    container.innerHTML = '<div class="p-7 rounded-2xl bg-slate-900/70 border border-white/10 text-center"><p class="text-sm text-slate-200 font-semibold">Nothing planned for this day yet</p><p class="mt-1 text-sm text-slate-300">Add a stop to start building your itinerary.</p><button type="button" onclick="toggleAddStopModal()" class="mt-4 px-4 py-2 rounded-xl bg-sky-500/20 border border-sky-400/30 text-sky-200 hover:bg-sky-500/30 text-sm font-bold">Add your first stop</button></div>';
+    container.innerHTML = '<div class="p-7 rounded-2xl bg-slate-900/70 border border-white/10 text-center"><p class="text-sm text-slate-200 font-semibold">Nothing planned for this day yet</p><p class="mt-1 text-sm text-slate-300">Add a stop to start building your itinerary.</p><button type="button" onclick="toggleAddStopModal()" class="mt-4 px-4 py-2 rounded-xl bg-emerald-500/20 border border-emerald-400/30 text-emerald-200 hover:bg-emerald-500/30 text-sm font-bold">Add your first stop</button></div>';
     return;
   }
 
@@ -1856,13 +1939,13 @@ function renderPlannerDay(dayNum) {
     return `
     <div class="glass-pill rounded-2xl p-4 border border-white/10 flex items-center justify-between gap-4 group hover:border-white/20 transition ${stop.done ? 'opacity-60 bg-slate-900/40' : ''}">
       <div class="flex items-center space-x-3.5">
-        <button onclick="toggleStopDone(${stopId})" class="w-6 h-6 rounded-lg border ${stop.done ? 'bg-emerald-500 border-emerald-400 text-white' : 'border-slate-500 hover:border-sky-400 text-transparent'} flex items-center justify-center transition shrink-0" title="Mark as visited">
+        <button onclick="toggleStopDone(${stopId})" class="w-6 h-6 rounded-lg border ${stop.done ? 'bg-emerald-500 border-emerald-400 text-white' : 'border-slate-500 hover:border-emerald-400 text-transparent'} flex items-center justify-center transition shrink-0" title="Mark as visited">
           ${stop.done ? "✓" : ""}
         </button>
         <img src="${escapeHTMLAttribute(stop.img || imageFallbackDataUri(stop.title))}" onerror="this.onerror=null;this.src='${imageFallbackDataUri(stop.title)}'" class="w-12 h-12 rounded-xl object-cover shrink-0 border border-white/10" alt="Illustration for ${escapeHTMLAttribute(stop.title)}">
         <div>
           <div class="flex items-center space-x-2">
-            <span class="text-[10px] font-mono text-sky-400 font-bold">${escapeHTML(stop.time)}</span>
+            <span class="text-[10px] font-mono text-emerald-400 font-bold">${escapeHTML(stop.time)}</span>
             <span class="text-[9px] px-2 py-0.2 rounded-full bg-slate-800 text-slate-300 font-semibold uppercase">${escapeHTML(stop.category)}</span>
           </div>
           <h4 class="font-bold text-sm text-white ${stop.done ? 'line-through text-slate-400' : ''}">${escapeHTML(stop.title)}</h4>
@@ -1870,7 +1953,7 @@ function renderPlannerDay(dayNum) {
         </div>
       </div>
       <div class="flex items-center space-x-2 shrink-0">
-        <button onclick="askPrompt(${prompt})" class="px-2.5 h-8 rounded-full glass-pill flex items-center justify-center text-sky-300 hover:bg-sky-500/20 transition text-[11px] font-bold" title="Ask AI About This Stop" aria-label="Ask AI about ${escapeHTMLAttribute(stop.title)}">
+        <button onclick="askPrompt(${prompt})" class="px-2.5 h-8 rounded-full glass-pill flex items-center justify-center text-emerald-300 hover:bg-emerald-500/20 transition text-[11px] font-bold" title="Ask AI About This Stop" aria-label="Ask AI about ${escapeHTMLAttribute(stop.title)}">
           Ask AI
         </button>
         <button onclick="deletePlannerStop(${stopId})" class="w-8 h-8 rounded-full glass-pill flex items-center justify-center text-slate-400 hover:text-rose-400 transition" title="Remove Stop">
@@ -2285,7 +2368,7 @@ function initPlannerMap() {
     <!-- Selected Landmark Drawer Card -->
     <div id="selectedMapCard" class="mt-3 p-3 rounded-xl bg-slate-900 border border-white/10 flex items-center justify-between">
       <div class="flex items-center space-x-3">
-        <div id="mapPinIcon" class="w-8 h-8 rounded-lg bg-sky-500/20 text-sky-400 flex items-center justify-center font-bold text-sm">
+        <div id="mapPinIcon" class="w-8 h-8 rounded-lg bg-emerald-500/20 text-emerald-400 flex items-center justify-center font-bold text-sm">
           ${Object.values(currentMapPins)[0]?.icon || "📍"}
         </div>
         <div>
@@ -2293,7 +2376,7 @@ function initPlannerMap() {
           <p id="mapPinDesc" class="text-[11px] text-slate-400">${Object.values(currentMapPins)[0]?.desc || "Click any pin on radar"}</p>
         </div>
       </div>
-      <button id="mapPinActionBtn" onclick="askPrompt('${Object.values(currentMapPins)[0]?.prompt || "Tell me about this city"}')" class="px-3 py-1 rounded-full bg-sky-500/20 hover:bg-sky-500 text-sky-300 hover:text-white text-[10px] font-semibold transition">
+      <button id="mapPinActionBtn" onclick="askPrompt('${Object.values(currentMapPins)[0]?.prompt || "Tell me about this city"}')" class="px-3 py-1 rounded-full bg-emerald-500/20 hover:bg-emerald-500 text-emerald-300 hover:text-white text-[10px] font-semibold transition">
         Ask AI
       </button>
     </div>
@@ -2340,7 +2423,7 @@ function renderCurrencyTab() {
       <div class="p-3 rounded-xl bg-slate-950/80 border border-white/5 space-y-1.5">
         <div class="flex items-center justify-between">
           <span class="text-slate-400 font-semibold">Payment Culture:</span>
-          <span class="text-sky-300 font-bold">Payment tips</span>
+          <span class="text-emerald-300 font-bold">Payment tips</span>
         </div>
         <p class="text-[11px] text-slate-400">${cfg.cardVsCash}</p>
       </div>
@@ -2355,7 +2438,7 @@ function renderCurrencyTab() {
         <div>
           <div class="text-[11px] text-slate-400 font-medium leading-tight">${b.name}</div>
           <div class="text-base font-extrabold text-white mt-1">${b.local}</div>
-          <div class="text-[10px] text-sky-400 font-mono">≈ ${b.usd} USD</div>
+          <div class="text-[10px] text-emerald-400 font-mono">≈ ${b.usd} USD</div>
         </div>
       </div>
     `).join("");
@@ -2442,14 +2525,14 @@ function setSpeechSpeed(speed) {
   const btnNorm = document.getElementById("speedBtnNormal");
   const btnSlow = document.getElementById("speedBtnSlow");
   if (speed === 1.0) {
-    btnNorm?.classList.add("bg-sky-500", "text-white", "font-bold");
+    btnNorm?.classList.add("bg-emerald-500", "text-white", "font-bold");
     btnNorm?.classList.remove("bg-white/5", "text-slate-300");
-    btnSlow?.classList.remove("bg-sky-500", "text-white", "font-bold");
+    btnSlow?.classList.remove("bg-emerald-500", "text-white", "font-bold");
     btnSlow?.classList.add("bg-white/5", "text-slate-300");
   } else {
-    btnSlow?.classList.add("bg-sky-500", "text-white", "font-bold");
+    btnSlow?.classList.add("bg-emerald-500", "text-white", "font-bold");
     btnSlow?.classList.remove("bg-white/5", "text-slate-300");
-    btnNorm?.classList.remove("bg-sky-500", "text-white", "font-bold");
+    btnNorm?.classList.remove("bg-emerald-500", "text-white", "font-bold");
     btnNorm?.classList.add("bg-white/5", "text-slate-300");
   }
 }
@@ -2476,7 +2559,7 @@ function speakPhrase(text, btnEl) {
 
   if (btnEl) {
     const icon = btnEl.querySelector("i") || btnEl;
-    icon.className = "fa-solid fa-volume-high text-sky-400 scale-125 transition duration-200 animate-pulse";
+    icon.className = "fa-solid fa-volume-high text-emerald-400 scale-125 transition duration-200 animate-pulse";
     utterance.onend = () => {
       icon.className = "fa-solid fa-volume-high text-slate-400";
     };
@@ -2599,14 +2682,14 @@ function renderLandmarks() {
 
         <!-- Rating & Neighborhood -->
         <div class="absolute bottom-3 left-3 right-3 flex items-center justify-between text-xs">
-          <span class="text-sky-300 font-semibold"><i class="fa-solid fa-location-dot mr-1 text-sky-400"></i>${l.neighborhood}</span>
+          <span class="text-emerald-300 font-semibold"><i class="fa-solid fa-location-dot mr-1 text-emerald-400"></i>${l.neighborhood}</span>
           <span title="Remote reference images may not show this exact place." class="glass-pill px-2 py-0.5 rounded-full text-slate-200 text-[10px]">${imageSourceLabel(l.image)}</span>
         </div>
       </div>
 
       <div class="p-5 flex-1 flex flex-col justify-between space-y-3">
         <div>
-          <h3 class="font-bold text-lg text-white group-hover:text-sky-300 transition">${l.name}</h3>
+          <h3 class="font-bold text-lg text-white group-hover:text-emerald-300 transition">${l.name}</h3>
           <p class="text-sm text-slate-300 mt-1 leading-relaxed">${l.description}</p>
         </div>
 
@@ -2614,7 +2697,7 @@ function renderLandmarks() {
           <span class="text-amber-200 text-xs leading-relaxed mr-2 min-w-0 flex-1 break-words">
             <i class="fa-solid fa-lightbulb text-amber-400 mr-1"></i>${l.tips}
           </span>
-          <button onclick="askPrompt('Tell me about ${l.name}')" class="shrink-0 px-3 py-1.5 rounded-full glass-pill hover:bg-sky-500/20 text-sky-300 text-[11px] font-semibold transition">
+          <button onclick="askPrompt('Tell me about ${l.name}')" class="shrink-0 px-3 py-1.5 rounded-full glass-pill hover:bg-emerald-500/20 text-emerald-300 text-[11px] font-semibold transition">
             Ask AI
           </button>
         </div>
@@ -2652,8 +2735,9 @@ function renderFoods() {
       <div class="p-5 space-y-2">
         <h3 class="font-bold text-lg text-white">${f.name} <span class="text-xs text-slate-400 font-normal">(${f.local_name})</span></h3>
         <p class="text-sm text-slate-300 leading-relaxed">${f.description}</p>
+        <p class="text-xs text-emerald-100/75 leading-relaxed"><span class="font-semibold text-emerald-300">Dietary:</span> ${f.dietary_notes || "Ask the venue about ingredients and allergens."}</p>
         <div class="pt-2 text-xs text-slate-300">
-          <span class="text-sky-400 font-semibold">Where:</span> ${f.where}
+          <span class="text-emerald-400 font-semibold">Where:</span> ${f.where}
         </div>
       </div>
     </div>
@@ -2681,18 +2765,18 @@ function renderPhrases() {
   container.innerHTML = (data.phrases || []).map(p => `
     <div class="glass-card rounded-2xl p-5 border border-white/10 flex flex-col justify-between hover:border-white/20 transition group">
       <div>
-        <div class="flex items-center justify-between text-xs text-sky-400 font-medium">
+        <div class="flex items-center justify-between text-xs text-emerald-400 font-medium">
           <span>${p.en}</span>
-          <button onclick="speakPhrase('${p.jp.replace(/'/g, "\\'")}', this)" class="w-8 h-8 rounded-full glass-pill flex items-center justify-center text-slate-400 hover:text-white hover:bg-sky-500/20 transition shadow-sm" title="Play using an installed device voice">
+          <button onclick="speakPhrase('${p.jp.replace(/'/g, "\\'")}', this)" class="w-8 h-8 rounded-full glass-pill flex items-center justify-center text-slate-400 hover:text-white hover:bg-emerald-500/20 transition shadow-sm" title="Play using an installed device voice">
             <i class="fa-solid fa-volume-high text-xs"></i>
           </button>
         </div>
-        <div class="text-xl font-bold text-white mt-1 group-hover:text-sky-300 transition">${p.jp}</div>
+        <div class="text-xl font-bold text-white mt-1 group-hover:text-emerald-300 transition">${p.jp}</div>
         <div class="text-xs text-amber-400 font-mono mt-0.5">${p.romaji}</div>
       </div>
       <div class="mt-3 text-xs text-slate-400 pt-2 border-t border-white/5 flex items-center justify-between">
         <span><i class="fa-solid fa-circle-info mr-1 text-slate-500"></i> ${p.tip}</span>
-        <span class="text-[10px] text-sky-400 font-semibold cursor-pointer hover:underline" onclick="speakPhrase('${p.jp.replace(/'/g, "\\'")}', this.parentElement.parentElement.querySelector('button'))">🔊 Play</span>
+        <span class="text-[10px] text-emerald-400 font-semibold cursor-pointer hover:underline" onclick="speakPhrase('${p.jp.replace(/'/g, "\\'")}', this.parentElement.parentElement.querySelector('button'))">🔊 Play</span>
       </div>
     </div>
   `).join("");
@@ -2711,7 +2795,7 @@ function renderQuiz() {
   container.innerHTML = (data.quizzes || []).map((q, qIdx) => `
     <div class="glass-card rounded-3xl p-6 border border-white/10 space-y-4">
       <div class="flex items-center space-x-2">
-        <span class="w-6 h-6 rounded-full bg-sky-500/20 text-sky-400 text-xs font-bold flex items-center justify-center">
+        <span class="w-6 h-6 rounded-full bg-emerald-500/20 text-emerald-400 text-xs font-bold flex items-center justify-center">
           ${qIdx + 1}
         </span>
         <h3 class="text-base font-bold text-white">${q.question}</h3>
@@ -2862,13 +2946,13 @@ async function askPrompt(question) {
       const data = await res.json();
       if (data.sources && data.sources.length > 0) {
         let replyHtml = `<div class="space-y-3">
-          <div class="text-[11px] font-bold text-sky-400 uppercase tracking-wider flex items-center">
+          <div class="text-[11px] font-bold text-emerald-400 uppercase tracking-wider flex items-center">
             <i class="fa-solid fa-bolt mr-1.5 text-amber-400"></i> Guide results (${currentDestination.toUpperCase()})
           </div>` + 
           data.sources.slice(0, 3).map(s => `
             <div class="p-3.5 rounded-2xl glass-pill border border-white/10 text-xs">
               <div class="flex items-center space-x-2 mb-1">
-                <span class="text-[9px] font-extrabold px-2 py-0.5 rounded-full bg-sky-500/20 text-sky-300 uppercase">${escapeHTML(s.entity_type)}</span>
+                <span class="text-[9px] font-extrabold px-2 py-0.5 rounded-full bg-emerald-500/20 text-emerald-300 uppercase">${escapeHTML(s.entity_type)}</span>
                 <b class="text-white text-sm">${escapeHTML(s.title)}</b>
               </div>
               <p class="text-slate-300 leading-relaxed">${escapeHTML(s.body)}</p>
@@ -2885,13 +2969,13 @@ async function askPrompt(question) {
     let replyText = "";
     if (hits.length > 0) {
       replyText = `<div class="space-y-3">
-        <div class="text-[11px] font-bold text-sky-400 uppercase tracking-wider flex items-center">
+        <div class="text-[11px] font-bold text-emerald-400 uppercase tracking-wider flex items-center">
           <i class="fa-solid fa-bolt mr-1.5 text-amber-400"></i> Offline guide matches
         </div>` + 
         hits.slice(0, 3).map(h => `
           <div class="p-3.5 rounded-2xl glass-pill border border-white/10 text-xs">
             <div class="flex items-center space-x-2 mb-1">
-              <span class="text-[9px] font-extrabold px-2 py-0.5 rounded-full bg-sky-500/20 text-sky-300 uppercase">${escapeHTML(h.type)}</span>
+              <span class="text-[9px] font-extrabold px-2 py-0.5 rounded-full bg-emerald-500/20 text-emerald-300 uppercase">${escapeHTML(h.type)}</span>
               <b class="text-white text-sm">${escapeHTML(h.title)}</b>
             </div>
             <p class="text-slate-300 leading-relaxed">${escapeHTML(h.body)}</p>
@@ -2912,7 +2996,7 @@ function appendUserMessage(text) {
   const div = document.createElement("div");
   div.className = "flex items-start justify-end space-x-3";
   div.innerHTML = `
-    <div class="bg-gradient-to-r from-sky-500 to-indigo-600 text-white rounded-3xl rounded-tr-sm p-4 text-sm max-w-lg shadow-lg">
+    <div class="bg-gradient-to-r from-emerald-500 to-teal-600 text-white rounded-3xl rounded-tr-sm p-4 text-sm max-w-lg shadow-lg">
       <p>${escapeHTML(text)}</p>
     </div>
   `;
@@ -2925,7 +3009,7 @@ function appendBotMessage(html) {
   const div = document.createElement("div");
   div.className = "flex items-start space-x-3 max-w-xl";
   div.innerHTML = `
-    <div class="w-8 h-8 rounded-xl bg-indigo-600 flex items-center justify-center shrink-0 mt-1 shadow-md">
+    <div class="w-8 h-8 rounded-xl bg-teal-600 flex items-center justify-center shrink-0 mt-1 shadow-md">
       <i class="fa-solid fa-robot text-xs text-white"></i>
     </div>
     <div class="glass-card p-4 rounded-3xl rounded-tl-sm border border-white/10 text-slate-200 text-sm w-full leading-relaxed">

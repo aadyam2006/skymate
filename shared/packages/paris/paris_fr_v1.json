@@ -4,17 +4,18 @@
     "destination_id": "paris",
     "name": "Paris",
     "country": "France",
-    "version": 4,
+    "version": 6,
     "schema_version": "1.0.0",
     "created_at": "2026-11-19T12:00:00Z",
-    "size_bytes": 158400,
-    "checksum_sha256": "f4c92b7194602f741ecfbc4a3ad92a6c117b189ff705b67a14e91bb40fce1023",
+    "size_bytes": 131072,
+    "checksum_sha256": "28487bbaf9a4f2f3e86eab3a761c0726f79c7201e1be359114a10c3cda9204dd",
     "capabilities": {
       "offline_fts": true,
       "offline_slm_rag": true,
       "offline_maps": true,
       "audio_phrases": false
-    }
+    },
+    "checksum_file": "paris_fr_v1.sqlite"
   },
   "overview": {
     "tagline": "The City of Light where timeless art, romantic boulevards, and culinary masteries converge.",
@@ -42,12 +43,16 @@
       "dos": [
         "Always greet shopkeepers with 'Bonjour Madame/Monsieur' when entering, and 'Au revoir, bonne journée' when leaving.",
         "Keep voice levels moderate on metro trains and in cozy bistro dining rooms.",
-        "Take your time at meals—waiters will not bring the bill ('l'addition') until you explicitly ask for it."
+        "Take your time at meals—waiters will not bring the bill ('l'addition') until you explicitly ask for it.",
+        "Greet shop and restaurant staff with Bonjour before asking for help.",
+        "Keep to the right on busy escalators and let people pass on the left."
       ],
       "donts": [
         "Do not ask for ice cubes in fine wine or request food substitutions in traditional French restaurants.",
         "Do not touch produce directly at open-air food markets unless the vendor invites you to.",
-        "Do not enter conversations directly in English without first attempting a polite 'Bonjour, parlez-vous anglais?'."
+        "Do not enter conversations directly in English without first attempting a polite 'Bonjour, parlez-vous anglais?'.",
+        "Do not assume a service charge is absent; check the bill before tipping extra.",
+        "Do not block Metro doors or station passageways while taking photos."
       ]
     },
     "best_time_to_visit": "Spring and autumn are popular for walking; crowds and weather vary by season.",
@@ -219,7 +224,7 @@
       "food_attributes": {
         "key_ingredients": "Butter-rich laminated pastry",
         "flavor_profile": "Flaky and buttery",
-        "dietary_note": "Contains gluten and dairy."
+        "dietary_note": "Contains butter and gluten. Vegan alternatives available in specialized shops like Land & Monkeys."
       }
     },
     {
@@ -235,7 +240,7 @@
       "food_attributes": {
         "key_ingredients": "Beef braised with wine, mushrooms, and vegetables",
         "flavor_profile": "Rich and savory",
-        "dietary_note": "Contains beef; confirm ingredients with the restaurant."
+        "dietary_note": "Contains red meat and wine broth."
       }
     },
     {
@@ -251,7 +256,7 @@
       "food_attributes": {
         "key_ingredients": "Almond meringue shells with a filling",
         "flavor_profile": "Sweet and delicate",
-        "dietary_note": "Contains almond; fillings may include dairy or other nuts."
+        "dietary_note": "Naturally gluten-free (made with almond flour), but contains egg whites and dairy."
       }
     }
   ],
@@ -357,7 +362,7 @@
     {
       "id": "quiz_paris_guide",
       "title": "Paris Travel & Culture Quiz",
-      "difficulty": "mixed",
+      "difficulty": "medium",
       "questions": [
         {
           "id": "qp1",
@@ -454,6 +459,54 @@
           ],
           "correct_index": 0,
           "explanation": "Paris is divided into 20 arrondissements."
+        },
+        {
+          "id": "q_paris_09",
+          "question": "Which currency is used in Paris?",
+          "options": [
+            "Euro",
+            "Pound sterling",
+            "Swiss franc",
+            "US dollar"
+          ],
+          "correct_index": 0,
+          "explanation": "France uses the euro."
+        },
+        {
+          "id": "q_paris_10",
+          "question": "Which language is the primary official language of France?",
+          "options": [
+            "French",
+            "Italian",
+            "German",
+            "Dutch"
+          ],
+          "correct_index": 0,
+          "explanation": "French is the official language of France."
+        },
+        {
+          "id": "q_paris_11",
+          "question": "The Eiffel Tower was built for which event?",
+          "options": [
+            "1889 Exposition Universelle",
+            "1900 Olympic Games",
+            "World Cup final",
+            "Paris Peace Conference"
+          ],
+          "correct_index": 0,
+          "explanation": "The Eiffel Tower was built for the 1889 Exposition Universelle."
+        },
+        {
+          "id": "q_paris_12",
+          "question": "What is the Arc de Triomphe?",
+          "options": [
+            "A monument at Place Charles de Gaulle",
+            "A Metro station only",
+            "A palace in Versailles",
+            "A bridge over the Seine"
+          ],
+          "correct_index": 0,
+          "explanation": "The Arc de Triomphe stands at Place Charles de Gaulle at the western end of the Champs-Élysées."
         }
       ]
     }
@@ -473,6 +526,31 @@
       "id": "fact_baguette_law",
       "topic": "French Law",
       "fact": "By French law (The 1993 Bread Decree), a traditional baguette can contain only 4 ingredients: wheat flour, water, yeast (or sourdough), and salt. No additives or freezing allowed."
+    },
+    {
+      "id": "fact_paris_04",
+      "topic": "Seine",
+      "fact": "The Seine flows through central Paris."
+    },
+    {
+      "id": "fact_paris_05",
+      "topic": "Arrondissements",
+      "fact": "Paris is divided into 20 arrondissements."
+    },
+    {
+      "id": "fact_paris_06",
+      "topic": "Louvre",
+      "fact": "The Louvre is one of the world’s largest art museums."
+    },
+    {
+      "id": "fact_paris_07",
+      "topic": "Etiquette",
+      "fact": "A greeting such as Bonjour is a useful courtesy when entering a shop."
+    },
+    {
+      "id": "fact_paris_08",
+      "topic": "Transit",
+      "fact": "Paris has Metro, RER, bus, and tram services; check current notices."
     }
   ],
   "airports": [
@@ -543,6 +621,58 @@
       "nearest_transit": "Aéroport Charles de Gaulle 1 (RER B & CDGVAL shuttle)",
       "description": "Ultra-convenient transit base connected to all CDG terminals via free 24/7 automated CDGVAL shuttle. Soundproof windows with plush bedding.",
       "tips": "Ideal for overnight flight stopovers or crack-of-dawn morning flights from CDG."
+    },
+    {
+      "id": "stay_area_paris_3rd_and_4th_arrondissements",
+      "name": "Stay in Le Marais",
+      "neighborhood": "3rd and 4th arrondissements",
+      "tier": "Neighborhood guide",
+      "guide_type": "area",
+      "price_night": "Compare current provider rates",
+      "rating": null,
+      "airport_distance": "Varies by property; check the current route from your airport.",
+      "nearest_transit": "Choose a property near the transit line that fits your itinerary.",
+      "description": "Central for historic streets, museums, shops, and dining.",
+      "tips": "Check room size, stairs, and noise in the exact building listing."
+    },
+    {
+      "id": "stay_area_paris_5th_arrondissement",
+      "name": "Stay in Latin Quarter",
+      "neighborhood": "5th arrondissement",
+      "tier": "Neighborhood guide",
+      "guide_type": "area",
+      "price_night": "Compare current provider rates",
+      "rating": null,
+      "airport_distance": "Varies by property; check the current route from your airport.",
+      "nearest_transit": "Choose a property near the transit line that fits your itinerary.",
+      "description": "A central base near the Seine, universities, and Left Bank sights.",
+      "tips": "Compare the nearest Metro/RER entrance and evening street noise."
+    },
+    {
+      "id": "stay_area_paris_6th_arrondissement",
+      "name": "Stay in Saint-Germain-des-Prés",
+      "neighborhood": "6th arrondissement",
+      "tier": "Neighborhood guide",
+      "guide_type": "area",
+      "price_night": "Compare current provider rates",
+      "rating": null,
+      "airport_distance": "Varies by property; check the current route from your airport.",
+      "nearest_transit": "Choose a property near the transit line that fits your itinerary.",
+      "description": "A well-connected Left Bank area with cafés and galleries.",
+      "tips": "Check current rates and whether the property is near your planned transit line."
+    },
+    {
+      "id": "stay_area_paris_18th_arrondissement",
+      "name": "Stay in Montmartre",
+      "neighborhood": "18th arrondissement",
+      "tier": "Neighborhood guide",
+      "guide_type": "area",
+      "price_night": "Compare current provider rates",
+      "rating": null,
+      "airport_distance": "Varies by property; check the current route from your airport.",
+      "nearest_transit": "Choose a property near the transit line that fits your itinerary.",
+      "description": "A hilltop neighborhood known for village-like streets and Sacré-Cœur.",
+      "tips": "Account for hills and stairs; verify the walk from transit with luggage."
     }
   ]
 }

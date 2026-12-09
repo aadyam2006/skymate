@@ -6,7 +6,7 @@
   "properties": {
     "manifest": {
       "type": "object",
-      "required": ["package_id", "destination_id", "name", "country", "version", "schema_version", "created_at", "checksum_sha256"],
+      "required": ["package_id", "destination_id", "name", "country", "version", "schema_version", "created_at", "checksum_sha256", "checksum_file", "size_bytes"],
       "properties": {
         "package_id": { "type": "string" },
         "destination_id": { "type": "string" },
@@ -15,8 +15,9 @@
         "version": { "type": "integer" },
         "schema_version": { "type": "string" },
         "created_at": { "type": "string" },
-        "size_bytes": { "type": "integer" },
-        "checksum_sha256": { "type": "string" },
+        "size_bytes": { "type": "integer", "description": "Exact byte size of checksum_file." },
+        "checksum_sha256": { "type": "string", "pattern": "^[a-f0-9]{64}$", "description": "SHA-256 digest of checksum_file." },
+        "checksum_file": { "type": "string", "description": "Compiled SQLite artifact whose size and SHA-256 are recorded in this manifest." },
         "capabilities": {
           "type": "object",
           "properties": {

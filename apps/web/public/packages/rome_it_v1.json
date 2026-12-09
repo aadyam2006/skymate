@@ -1,0 +1,667 @@
+{
+  "manifest": {
+    "package_id": "rome_it_v1",
+    "destination_id": "rome",
+    "name": "Rome",
+    "country": "Italy",
+    "version": 6,
+    "schema_version": "1.0.0",
+    "created_at": "2026-11-19T12:00:00Z",
+    "size_bytes": 122880,
+    "checksum_sha256": "c7c27e8ef72937b568c20402cddae059ac4d606f9d86215fc358c9a62d0956c8",
+    "capabilities": {
+      "offline_fts": true,
+      "offline_slm_rag": true,
+      "offline_maps": true,
+      "audio_phrases": false
+    },
+    "checksum_file": "rome_it_v1.sqlite"
+  },
+  "overview": {
+    "tagline": "The Eternal City: gladiators, ancient ruins, renaissance palazzos, and authentic pasta.",
+    "summary": "Rome, Italy’s capital, is a sprawling city with nearly 3,000 years of globally influential art, architecture and culture on display.",
+    "currency": {
+      "name": "Euro",
+      "code": "EUR",
+      "symbol": "€",
+      "tipping_culture": "Coperto (cover charge for bread and service) is common. Leaving 1 to 2 Euros per person or rounding up is customary for good service."
+    },
+    "language": "Italian",
+    "timezone": "CET (UTC+1)",
+    "emergency_numbers": {
+      "police": "112 / 113",
+      "ambulance": "118",
+      "tourist_helpline": "+39-06-0608"
+    },
+    "cultural_dos_and_donts": {
+      "dos": [
+        "Drink from the free 'Nasone' public drinking fountains found across Rome.",
+        "Dress respectfully when visiting churches: shoulders and knees must be covered.",
+        "Enjoy an evening 'Passeggiata' stroll through the historic piazza squares.",
+        "Cover shoulders and knees when required by a church or other religious site.",
+        "Validate paper transit tickets where required and keep them until your trip ends."
+      ],
+      "donts": [
+        "Never order a cappuccino after 11:00 AM; Italians drink espresso only after midday.",
+        "Never cut spaghetti with a knife or ask for cream in authentic Roman carbonara.",
+        "Do not sit on the Spanish Steps; it is legally prohibited and carries fines.",
+        "Do not sit on or climb historic monuments and fountains where prohibited.",
+        "Do not enter restricted church or archaeological areas."
+      ]
+    },
+    "best_time_to_visit": "Spring and autumn are usually pleasant for walking; midsummer can be very hot.",
+    "getting_around": "Metro and buses cover longer trips; the historic centre is often easiest on foot.",
+    "local_payment_tip": "Use official ticket channels and validate paper transit tickets as required.",
+    "climate_by_season": {
+      "spring": "Milder days are common; pack a light layer and check the forecast.",
+      "summer": "Plan for warmer weather; take water and check local heat or rain advisories.",
+      "autumn": "Often comfortable for walking; bring a light layer.",
+      "winter": "Expect cooler conditions; check the forecast before outdoor plans."
+    }
+  },
+  "airports": [
+    {
+      "id": "fco_rome",
+      "name": "Leonardo da Vinci–Fiumicino Airport",
+      "code": "FCO",
+      "distance_to_center": "30 km southwest of Rome center",
+      "express_train": "Leonardo Express non-stop direct train to Roma Termini station (32 mins, €14.00, departs every 15 minutes).",
+      "taxi_estimate": "Official flat legal taxi fare to inside the Aurelian Walls: €50.00 (fixed by city law).",
+      "arrival_tips": "Do not buy Leonardo Express tickets from third-party scalpers; buy directly from red Trenitalia touch-screens or validate paper tickets before boarding."
+    },
+    {
+      "id": "cia_rome",
+      "name": "Rome Ciampino Airport",
+      "code": "CIA",
+      "distance_to_center": "15 km southeast of Rome",
+      "express_train": "Terravision / SIT airport coach direct to Roma Termini (40 mins, €6.00).",
+      "taxi_estimate": "Official fixed legal taxi fare to central Rome: €31.00.",
+      "arrival_tips": "Ciampino handles low-cost carriers like Ryanair and Wizz Air; queue at the official taxi rank outside the single terminal."
+    }
+  ],
+  "hotels": [
+    {
+      "id": "singer_palace",
+      "name": "Singer Palace Hotel Rome",
+      "neighborhood": "Via del Corso / Pantheon",
+      "tier": "Heritage Boutique Luxury • 5-Star",
+      "price_night": "€350 - €650",
+      "rating": 4.9,
+      "airport_distance": "30 km from FCO (35m via Leonardo Express to Termini + short taxi) | 16 km from CIA",
+      "nearest_transit": "Spagna Metro (Line A) or Barberini (Line A)",
+      "description": "A 20th-century Art Deco palace built by the Singer sewing machine company, converted into a 30-room luxury hotel with rooftop restaurant overlooking Roman domes.",
+      "tips": "5-minute walk to Trevi Fountain and the Pantheon."
+    },
+    {
+      "id": "citizenm_tiberina",
+      "name": "citizenM Rome Isola Tiberina",
+      "neighborhood": "Jewish Ghetto / Tiber Island",
+      "tier": "Design Smart Luxury • 4-Star",
+      "price_night": "€160 - €280",
+      "rating": 4.8,
+      "airport_distance": "28 km from FCO (35m taxi) | 18 km from CIA",
+      "nearest_transit": "Arenula/Cairoli Tram 8 stop (1m walk)",
+      "description": "Contemporary tech hotel on the riverbank across from Tiber Island and Trastevere, filled with designer furniture and cocktail bar.",
+      "tips": "Walk 3 minutes across the bridge into Trastevere for Rome's best evening pasta trattorias."
+    },
+    {
+      "id": "the_romehello",
+      "name": "The RomeHello",
+      "neighborhood": "Repubblica / Termini",
+      "tier": "Social Creative Budget • $",
+      "price_night": "€45 - €130",
+      "rating": 4.8,
+      "airport_distance": "31 km from FCO (direct 32m Leonardo Express to Termini, then 5m walk)",
+      "nearest_transit": "Repubblica Metro (Line A, 2m walk) or Roma Termini (5m walk)",
+      "description": "Vibrant street-art filled hostel and hotel offering private double rooms and dorms, beer garden, and live acoustic nights.",
+      "tips": "Extremely convenient for arrival and departure via train to Fiumicino Airport."
+    },
+    {
+      "id": "stay_area_rome_historic_centre",
+      "name": "Stay in Centro Storico",
+      "neighborhood": "Historic centre",
+      "tier": "Neighborhood guide",
+      "guide_type": "area",
+      "price_night": "Compare current provider rates",
+      "rating": null,
+      "airport_distance": "Varies by property; check the current route from your airport.",
+      "nearest_transit": "Choose a property near the transit line that fits your itinerary.",
+      "description": "Walkable for many central sights, piazzas, and historic streets.",
+      "tips": "Check restricted traffic zones, luggage access, and the exact address."
+    },
+    {
+      "id": "stay_area_rome_trastevere",
+      "name": "Stay in Trastevere",
+      "neighborhood": "Trastevere",
+      "tier": "Neighborhood guide",
+      "guide_type": "area",
+      "price_night": "Compare current provider rates",
+      "rating": null,
+      "airport_distance": "Varies by property; check the current route from your airport.",
+      "nearest_transit": "Choose a property near the transit line that fits your itinerary.",
+      "description": "A lively neighborhood known for dining and evening atmosphere.",
+      "tips": "Read recent reviews for nighttime noise and confirm transit after dinner."
+    },
+    {
+      "id": "stay_area_rome_monti",
+      "name": "Stay in Monti",
+      "neighborhood": "Monti",
+      "tier": "Neighborhood guide",
+      "guide_type": "area",
+      "price_night": "Compare current provider rates",
+      "rating": null,
+      "airport_distance": "Varies by property; check the current route from your airport.",
+      "nearest_transit": "Choose a property near the transit line that fits your itinerary.",
+      "description": "A central neighborhood convenient for the Colosseum area and Termini connections.",
+      "tips": "Check hills, stairs, and walking distance if carrying luggage."
+    },
+    {
+      "id": "stay_area_rome_prati",
+      "name": "Stay in Prati",
+      "neighborhood": "Prati",
+      "tier": "Neighborhood guide",
+      "guide_type": "area",
+      "price_night": "Compare current provider rates",
+      "rating": null,
+      "airport_distance": "Varies by property; check the current route from your airport.",
+      "nearest_transit": "Choose a property near the transit line that fits your itinerary.",
+      "description": "A residential base near the Vatican area with shops and restaurants.",
+      "tips": "Confirm your preferred Metro or bus route and venue opening arrangements."
+    },
+    {
+      "id": "stay_area_rome_around_roma_termini",
+      "name": "Stay in Termini",
+      "neighborhood": "Around Roma Termini",
+      "tier": "Neighborhood guide",
+      "guide_type": "area",
+      "price_night": "Compare current provider rates",
+      "rating": null,
+      "airport_distance": "Varies by property; check the current route from your airport.",
+      "nearest_transit": "Choose a property near the transit line that fits your itinerary.",
+      "description": "Practical for rail arrivals and connections across the city.",
+      "tips": "Compare the precise street, recent reviews, and late-night arrival route."
+    }
+  ],
+  "landmarks": [
+    {
+      "id": "colosseum",
+      "name": "The Colosseum (Colosseo)",
+      "local_name": "Anfiteatro Flavio",
+      "category": "Ancient Roman Monument",
+      "neighborhood": "Piazza del Colosseo",
+      "description": "Massive stone amphitheater commissioned around AD 70-72 by Emperor Vespasian for gladiator combats.",
+      "coordinates": {
+        "lat": 41.8902,
+        "lng": 12.4922
+      },
+      "tips": [
+        "Book combined Colosseum + Roman Forum + Palatine Hill tickets well in advance."
+      ],
+      "tags": [
+        "ancient",
+        "gladiator",
+        "history",
+        "monument"
+      ],
+      "image_asset": "assets/images/rome_colosseum.jpg",
+      "visitor_attributes": {
+        "best_time_to_visit": "Early in the day",
+        "time_needed": "About 1.5 hours; allow extra time for queues and walking.",
+        "planning_note": "Check the official venue’s latest opening, access, and ticket information.",
+        "photography_tip": "Book combined Colosseum + Roman Forum + Palatine Hill tickets well in advance."
+      }
+    },
+    {
+      "id": "trevi_fountain",
+      "name": "Trevi Fountain",
+      "local_name": "Fontana di Trevi",
+      "category": "Baroque Fountain",
+      "neighborhood": "Trevi",
+      "description": "A monumental Baroque fountain at the end of the Aqua Virgo aqueduct, one of Rome’s best-known public landmarks.",
+      "coordinates": {
+        "lat": 41.9009,
+        "lng": 12.4833
+      },
+      "tips": [
+        "Visit early or later in the evening for smaller crowds; follow posted rules around the fountain."
+      ],
+      "tags": [
+        "baroque",
+        "fountain",
+        "historic center"
+      ],
+      "image_asset": "assets/images/rome_trevi_fountain.jpg",
+      "visitor_attributes": {
+        "best_time_to_visit": "Early morning",
+        "time_needed": "About 1.5 hours; allow extra time for queues and walking.",
+        "planning_note": "Check the official venue’s latest opening, access, and ticket information.",
+        "photography_tip": "Visit early or later in the evening for smaller crowds; follow posted rules around the fountain."
+      }
+    },
+    {
+      "id": "pantheon_rome",
+      "name": "The Pantheon",
+      "local_name": "Pantheon",
+      "category": "Ancient Roman Temple",
+      "neighborhood": "Piazza della Rotonda",
+      "description": "An exceptionally preserved ancient Roman building, now a church, famous for its domed interior and central oculus.",
+      "coordinates": {
+        "lat": 41.8986,
+        "lng": 12.4769
+      },
+      "tips": [
+        "Check current entry and service requirements; dress respectfully inside."
+      ],
+      "tags": [
+        "ancient rome",
+        "architecture",
+        "church"
+      ],
+      "image_asset": "assets/images/rome_pantheon_rome.jpg",
+      "visitor_attributes": {
+        "best_time_to_visit": "Morning",
+        "time_needed": "About 1.5 hours; allow extra time for queues and walking.",
+        "planning_note": "Check the official venue’s latest opening, access, and ticket information.",
+        "photography_tip": "Check current entry and service requirements; dress respectfully inside."
+      }
+    },
+    {
+      "id": "roman_forum",
+      "name": "Roman Forum",
+      "local_name": "Foro Romano",
+      "category": "Archaeological Site",
+      "neighborhood": "Monti / Ancient Rome",
+      "description": "The remains of the civic center of ancient Rome, located beside the Colosseum and Palatine Hill.",
+      "coordinates": {
+        "lat": 41.8925,
+        "lng": 12.4853
+      },
+      "tips": [
+        "Wear comfortable shoes and check combined-ticket rules for the archaeological park."
+      ],
+      "tags": [
+        "ancient rome",
+        "ruins",
+        "history"
+      ],
+      "visitor_attributes": {
+        "best_time_to_visit": "Early in the day",
+        "time_needed": "About 1.5 hours; allow extra time for queues and walking.",
+        "planning_note": "Check the official venue’s latest opening, access, and ticket information.",
+        "photography_tip": "Wear comfortable shoes and check combined-ticket rules for the archaeological park."
+      },
+      "image_asset": "assets/images/guide_roman_forum.jpg",
+      "image_credit": "Wilfredo Rodríguez (Wilfredor) · CC0 · Wikimedia Commons",
+      "image_source": "https://commons.wikimedia.org/wiki/File:Colosseum_of_Rome_and_Roman_forum.jpg",
+      "image_license": "CC0"
+    }
+  ],
+  "foods": [
+    {
+      "id": "cacio_e_pepe",
+      "name": "Cacio e Pepe & Carbonara",
+      "local_name": "Primi Piatti Romani",
+      "category": "Pasta",
+      "description": "Classic Roman pastas: Cacio e Pepe uses Pecorino Romano and cracked black pepper. Carbonara uses egg yolk, Pecorino, and guanciale (never cream).",
+      "image_asset": "assets/images/rome_cacio_e_pepe.jpg",
+      "food_attributes": {
+        "key_ingredients": "Pasta, Pecorino Romano, and black pepper",
+        "flavor_profile": "Salty, peppery, creamy-textured",
+        "dietary_note": "Dairy; Pork in Carbonara; Dairy; Pork in Carbonara"
+      },
+      "where_to_try": "Da Enzo al 29 (Trastevere), Felice a Testaccio",
+      "price_range": "€10 - €16",
+      "dietary_notes": "Dairy; Pork in Carbonara; Dairy; Pork in Carbonara"
+    },
+    {
+      "id": "suppli",
+      "name": "Supplì",
+      "local_name": "Supplì al telefono",
+      "category": "Roman Street Food",
+      "price_range": "Varies by venue",
+      "description": "A fried rice croquette, traditionally filled with tomato-seasoned rice and mozzarella.",
+      "where_to_try": "Roman pizza-by-the-slice shops and neighborhood friggitorie.",
+      "dietary_notes": "Usually contains dairy; ask about fillings.",
+      "food_attributes": {
+        "key_ingredients": "Rice croquette with tomato and often mozzarella",
+        "flavor_profile": "Crisp outside, soft centre",
+        "dietary_note": "Usually contains dairy; ask about fillings."
+      },
+      "image_asset": "assets/images/guide_suppli.jpg",
+      "image_credit": "FrederikBianko · CC BY-SA 3.0 · Wikimedia Commons",
+      "image_source": "https://commons.wikimedia.org/wiki/File:Supplì.jpg",
+      "image_license": "CC BY-SA 3.0"
+    },
+    {
+      "id": "maritozzo",
+      "name": "Maritozzo",
+      "local_name": "Roman cream bun",
+      "category": "Pastry",
+      "price_range": "Varies by bakery",
+      "description": "A soft sweet bun, often split and filled with whipped cream, traditionally enjoyed at breakfast.",
+      "where_to_try": "Roman pasticcerie and cafes.",
+      "dietary_notes": "Contains wheat and dairy; recipes may include egg.",
+      "food_attributes": {
+        "key_ingredients": "Soft sweet bun, often filled with whipped cream",
+        "flavor_profile": "Light, sweet, creamy",
+        "dietary_note": "Contains wheat and dairy; recipes may include egg."
+      },
+      "image_asset": "assets/images/guide_maritozzo.jpg",
+      "image_credit": "Ensahequ · CC BY-SA 4.0 · Wikimedia Commons",
+      "image_source": "https://commons.wikimedia.org/wiki/File:Maritozzo_presso_Caffè_delle_colline,_Reggio_Emilia.jpg",
+      "image_license": "CC BY-SA 4.0"
+    },
+    {
+      "id": "pizza_tonda_roma",
+      "name": "Roman Thin-Crust Pizza",
+      "local_name": "Pizza tonda romana",
+      "category": "Roman Classic",
+      "price_range": "Varies by pizzeria",
+      "description": "A round Roman-style pizza with a thin, crisp base, usually eaten seated at a pizzeria.",
+      "where_to_try": "Neighborhood pizzerias; check menus for current prices.",
+      "dietary_notes": "Ask about toppings and allergens.",
+      "food_attributes": {
+        "key_ingredients": "Thin round Roman-style pizza with varied toppings",
+        "flavor_profile": "Crisp, light base",
+        "dietary_note": "Ask about toppings and allergens."
+      },
+      "image_asset": "assets/images/guide_pizza_tonda_roma.jpg",
+      "image_credit": "Dr-john · CC BY-SA 4.0 · Wikimedia Commons",
+      "image_source": "https://commons.wikimedia.org/wiki/File:Thin_crust_Roman_style_pizza_on_table.jpg",
+      "image_license": "CC BY-SA 4.0"
+    }
+  ],
+  "phrases": [
+    {
+      "english": "Hello / Good day",
+      "category": "Greetings",
+      "translated": "Buongiorno",
+      "phonetic": "Bwohn-johr-noh",
+      "context_tip": "",
+      "id": "phrase_rome_hello_good_day"
+    },
+    {
+      "english": "Thank you very much",
+      "category": "Gratitude",
+      "translated": "Grazie mille",
+      "phonetic": "Graht-see-eh meel-leh",
+      "context_tip": "",
+      "id": "phrase_rome_thank_you_very_much"
+    },
+    {
+      "id": "phrase_rome_03",
+      "category": "Greetings",
+      "english": "Good morning / good day",
+      "translated": "Buongiorno",
+      "phonetic": "bwohn-JOR-noh",
+      "context_tip": "Use when greeting staff during the day."
+    },
+    {
+      "id": "phrase_rome_04",
+      "category": "Greetings",
+      "english": "Good evening",
+      "translated": "Buonasera",
+      "phonetic": "bwoh-nah-SEH-rah",
+      "context_tip": "Polite evening greeting."
+    },
+    {
+      "id": "phrase_rome_05",
+      "category": "Polite basics",
+      "english": "Please",
+      "translated": "Per favore",
+      "phonetic": "per fah-VOH-reh",
+      "context_tip": "Add this to requests for a polite tone."
+    },
+    {
+      "id": "phrase_rome_06",
+      "category": "Polite basics",
+      "english": "Excuse me",
+      "translated": "Mi scusi",
+      "phonetic": "mee SKOO-zee",
+      "context_tip": "Formal way to get attention."
+    },
+    {
+      "id": "phrase_rome_07",
+      "category": "Shopping",
+      "english": "How much does it cost?",
+      "translated": "Quanto costa?",
+      "phonetic": "KWAN-toh KOH-stah",
+      "context_tip": "Ask before ordering or buying."
+    },
+    {
+      "id": "phrase_rome_08",
+      "category": "Getting around",
+      "english": "Where is the bathroom?",
+      "translated": "Dov’è il bagno?",
+      "phonetic": "doh-VEH eel BAH-nyoh",
+      "context_tip": "Useful in cafes, stations, and museums."
+    },
+    {
+      "id": "phrase_rome_09",
+      "category": "Dining",
+      "english": "The bill, please",
+      "translated": "Il conto, per favore",
+      "phonetic": "eel KON-toh per fah-VOH-reh",
+      "context_tip": "Ask when ready to leave a restaurant."
+    },
+    {
+      "id": "phrase_rome_10",
+      "category": "Polite basics",
+      "english": "No, thank you",
+      "translated": "No, grazie",
+      "phonetic": "noh GRAHT-see-eh",
+      "context_tip": "Courteous way to decline."
+    },
+    {
+      "id": "phrase_rome_11",
+      "category": "Safety",
+      "english": "Could you help me?",
+      "translated": "Mi può aiutare?",
+      "phonetic": "mee pwoh eye-yoo-TAH-reh",
+      "context_tip": "Formal request for assistance."
+    },
+    {
+      "id": "phrase_rome_12",
+      "category": "Getting around",
+      "english": "Do you speak English?",
+      "translated": "Parla inglese?",
+      "phonetic": "PAR-lah een-GLEH-zeh",
+      "context_tip": "Ask before switching languages."
+    }
+  ],
+  "quizzes": [
+    {
+      "id": "quiz_rome_guide",
+      "title": "Rome Travel & Culture Quiz",
+      "difficulty": "medium",
+      "questions": [
+        {
+          "id": "q_rome_1",
+          "question": "What is considered a culinary faux pas in Italian coffee culture?",
+          "options": [
+            "Drinking espresso standing at the bar",
+            "Ordering a cappuccino after 11:00 AM",
+            "Adding brown sugar",
+            "Drinking water before coffee"
+          ],
+          "correct_index": 1,
+          "explanation": "In Italy, milk-based coffees like cappuccino are strictly morning beverages. Italians drink black espresso after lunch or dinner."
+        },
+        {
+          "id": "q_rome_02",
+          "question": "What does ‘coperto’ usually refer to on a restaurant bill?",
+          "options": [
+            "A cover charge",
+            "A taxi fare",
+            "A museum ticket",
+            "A tip percentage"
+          ],
+          "correct_index": 0,
+          "explanation": "A coperto is a cover charge some restaurants list separately; check the menu."
+        },
+        {
+          "id": "q_rome_03",
+          "question": "Which are four classic Roman pasta dishes?",
+          "options": [
+            "Carbonara, cacio e pepe, amatriciana, gricia",
+            "Ramen, soba, udon, yakisoba",
+            "Paella, fideuà, tapas, pinchos",
+            "Pho, bun cha, cao lau, com tam"
+          ],
+          "correct_index": 0,
+          "explanation": "These are the well-known Roman pasta quartet."
+        },
+        {
+          "id": "q_rome_04",
+          "question": "What is supplì?",
+          "options": [
+            "A fried rice croquette",
+            "A cream-filled pastry",
+            "A coffee",
+            "A flatbread"
+          ],
+          "correct_index": 0,
+          "explanation": "Supplì are Roman fried rice croquettes, often filled with mozzarella."
+        },
+        {
+          "id": "q_rome_05",
+          "question": "Which ancient building has a central oculus in its dome?",
+          "options": [
+            "The Pantheon",
+            "The Colosseum",
+            "Trevi Fountain",
+            "Castel Sant’Angelo"
+          ],
+          "correct_index": 0,
+          "explanation": "The Pantheon’s dome is famous for its open oculus."
+        },
+        {
+          "id": "q_rome_06",
+          "question": "Which currency is used in Rome?",
+          "options": [
+            "Euro",
+            "Pound",
+            "Dollar",
+            "Krona"
+          ],
+          "correct_index": 0,
+          "explanation": "Italy uses the euro (EUR)."
+        },
+        {
+          "id": "q_rome_07",
+          "question": "What is a maritozzo?",
+          "options": [
+            "A sweet bun often filled with cream",
+            "A meat stew",
+            "A fountain",
+            "A museum"
+          ],
+          "correct_index": 0,
+          "explanation": "A maritozzo is a soft sweet bun, commonly filled with whipped cream."
+        },
+        {
+          "id": "q_rome_08",
+          "question": "What is the general emergency number in Italy?",
+          "options": [
+            "112",
+            "999",
+            "311",
+            "101"
+          ],
+          "correct_index": 0,
+          "explanation": "112 is the general emergency number; local services may also list direct numbers."
+        },
+        {
+          "id": "q_rome_09",
+          "question": "Which river runs through Rome?",
+          "options": [
+            "Tiber",
+            "Thames",
+            "Seine",
+            "Po only"
+          ],
+          "correct_index": 0,
+          "explanation": "The Tiber passes through Rome."
+        },
+        {
+          "id": "q_rome_10",
+          "question": "Which independent city-state is enclosed within Rome?",
+          "options": [
+            "Vatican City",
+            "San Marino",
+            "Monaco",
+            "Andorra"
+          ],
+          "correct_index": 0,
+          "explanation": "Vatican City is an independent state located within Rome."
+        },
+        {
+          "id": "q_rome_11",
+          "question": "What does ‘piazza’ mean in Italian?",
+          "options": [
+            "Public square",
+            "Train station",
+            "Market receipt",
+            "Museum ticket"
+          ],
+          "correct_index": 0,
+          "explanation": "A piazza is a public square or open town space."
+        },
+        {
+          "id": "q_rome_12",
+          "question": "What type of structure is the Colosseum?",
+          "options": [
+            "Ancient amphitheatre",
+            "Aqueduct",
+            "Palace garden",
+            "Rail station"
+          ],
+          "correct_index": 0,
+          "explanation": "The Colosseum is an ancient Roman amphitheatre."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "id": "fact_rome_1",
+      "topic": "Roman Forum",
+      "fact": "The Roman Forum was a civic centre in ancient Rome."
+    },
+    {
+      "id": "fact_rome_2",
+      "topic": "Pantheon",
+      "fact": "The Pantheon is known for its domed roof and central oculus."
+    },
+    {
+      "id": "fact_rome_3",
+      "topic": "Supplì",
+      "fact": "Supplì are fried rice croquettes commonly filled with mozzarella."
+    },
+    {
+      "id": "fact_rome_4",
+      "topic": "Cuisine",
+      "fact": "Roman pasta specialities include carbonara, cacio e pepe, amatriciana, and gricia."
+    },
+    {
+      "id": "fact_rome_5",
+      "topic": "Emergency",
+      "fact": "112 is the general emergency number in Italy."
+    },
+    {
+      "id": "fact_rome_06",
+      "topic": "Tiber",
+      "fact": "The Tiber River runs through Rome and passes near several historic districts."
+    },
+    {
+      "id": "fact_rome_07",
+      "topic": "Vatican City",
+      "fact": "Vatican City is an independent city-state enclosed within Rome."
+    },
+    {
+      "id": "fact_rome_08",
+      "topic": "Pantheon",
+      "fact": "The Pantheon’s concrete dome has a central opening called an oculus."
+    }
+  ]
+}

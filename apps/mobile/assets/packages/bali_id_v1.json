@@ -4,17 +4,18 @@
     "destination_id": "bali",
     "name": "Bali",
     "country": "Indonesia",
-    "version": 4,
+    "version": 6,
     "schema_version": "1.0.0",
     "created_at": "2026-11-19T12:00:00Z",
-    "size_bytes": 165000,
-    "checksum_sha256": "bali_sha256_verified",
+    "size_bytes": 122880,
+    "checksum_sha256": "aa1f7c4eaed1625f9c661af1aa7f0a654e958a716b69e885b7d8e301dd7f3429",
     "capabilities": {
       "offline_fts": true,
       "offline_slm_rag": true,
       "offline_maps": true,
       "audio_phrases": false
-    }
+    },
+    "checksum_file": "bali_id_v1.sqlite"
   },
   "overview": {
     "tagline": "Island of the Gods: emerald rice terraces, sacred Hindu sea temples, and sunset beaches.",
@@ -36,12 +37,16 @@
       "dos": [
         "Always wear a sarong and waist sash when entering any Hindu temple (pura).",
         "Use your right hand to give or receive items, money, or food.",
-        "Be mindful of small woven palm-leaf Canang Sari offerings placed on sidewalks and doorsteps."
+        "Be mindful of small woven palm-leaf Canang Sari offerings placed on sidewalks and doorsteps.",
+        "Use your right hand when giving or receiving items where practical.",
+        "Ask before photographing people or ceremonies, and follow temple staff guidance."
       ],
       "donts": [
         "Do not step on or kick daily Canang Sari floral offerings on the ground.",
         "Do not touch someone's head, which Balinese consider the sacred seat of the soul.",
-        "Do not swim at beaches marked with red danger flags due to strong undercurrents."
+        "Do not swim at beaches marked with red danger flags due to strong undercurrents.",
+        "Do not enter a temple space or sacred area that is closed to visitors.",
+        "Do not touch or move offerings; walk around them respectfully."
       ]
     },
     "best_time_to_visit": "The drier period is generally around April–October; wet-season showers can affect plans.",
@@ -101,6 +106,71 @@
       "nearest_transit": "Dewi Sri (scooter hub)",
       "description": "Boho-chic oasis with a pool, tropical greenery, onsite good food cafe, offering both private ensuite rooms and pristine dorm pods.",
       "tips": "Rent a scooter directly from the front desk for ~Rp 70,000 ($4.50) per day."
+    },
+    {
+      "id": "stay_area_bali_central_ubud_and_nearby_villages",
+      "name": "Stay in Ubud",
+      "neighborhood": "Central Ubud and nearby villages",
+      "tier": "Neighborhood guide",
+      "guide_type": "area",
+      "price_night": "Compare current provider rates",
+      "rating": null,
+      "airport_distance": "Varies by property; check the current route from your airport.",
+      "nearest_transit": "Choose a property near the transit line that fits your itinerary.",
+      "description": "Inland base for arts, temples, rice terraces, and day trips. Distances can be longer than they look on a map.",
+      "tips": "Check road times and whether your stay includes transport; traffic varies."
+    },
+    {
+      "id": "stay_area_bali_sanur_beachfront_and_town_centre",
+      "name": "Stay in Sanur",
+      "neighborhood": "Sanur beachfront and town centre",
+      "tier": "Neighborhood guide",
+      "guide_type": "area",
+      "price_night": "Compare current provider rates",
+      "rating": null,
+      "airport_distance": "Varies by property; check the current route from your airport.",
+      "nearest_transit": "Choose a property near the transit line that fits your itinerary.",
+      "description": "A quieter coastal base with a walkable seafront and access to boat departures.",
+      "tips": "Confirm boat pier and transfer details with the operator before travel."
+    },
+    {
+      "id": "stay_area_bali_seminyak",
+      "name": "Stay in Seminyak",
+      "neighborhood": "Seminyak",
+      "tier": "Neighborhood guide",
+      "guide_type": "area",
+      "price_night": "Compare current provider rates",
+      "rating": null,
+      "airport_distance": "Varies by property; check the current route from your airport.",
+      "nearest_transit": "Choose a property near the transit line that fits your itinerary.",
+      "description": "A lively coastal area with restaurants, shops, and beach clubs.",
+      "tips": "Compare the exact address and late-night noise before booking."
+    },
+    {
+      "id": "stay_area_bali_canggu",
+      "name": "Stay in Canggu",
+      "neighborhood": "Canggu",
+      "tier": "Neighborhood guide",
+      "guide_type": "area",
+      "price_night": "Compare current provider rates",
+      "rating": null,
+      "airport_distance": "Varies by property; check the current route from your airport.",
+      "nearest_transit": "Choose a property near the transit line that fits your itinerary.",
+      "description": "A popular coastal area with cafés, surf schools, and a spread-out layout.",
+      "tips": "Allow extra road time and check how far the property is from the places you plan to visit."
+    },
+    {
+      "id": "stay_area_bali_nusa_dua",
+      "name": "Stay in Nusa Dua",
+      "neighborhood": "Nusa Dua",
+      "tier": "Neighborhood guide",
+      "guide_type": "area",
+      "price_night": "Compare current provider rates",
+      "rating": null,
+      "airport_distance": "Varies by property; check the current route from your airport.",
+      "nearest_transit": "Choose a property near the transit line that fits your itinerary.",
+      "description": "A resort-oriented peninsula with beaches and larger hotel properties.",
+      "tips": "Check whether meals, beach access, and transfers are included in the listed rate."
     }
   ],
   "landmarks": [
@@ -253,38 +323,30 @@
       "name": "Nasi Goreng & Mie Goreng",
       "local_name": "Nasi Goreng Spesial",
       "category": "Indonesian Classic",
-      "price_estimate": "Rp 25,000 - Rp 60,000 ($2 - $4)",
       "description": "Fragrant wok-fried rice cooked with sweet kecap manis, garlic, shallots, egg, chicken satay skewers, and crispy kerupuk crackers.",
-      "recommended_spots": [
-        "Local Warungs across Ubud and Canggu"
-      ],
-      "dietary": [
-        "Can be ordered vegetarian (say 'tanpa daging')"
-      ],
       "image_asset": "assets/images/bali_nasi_goreng.jpg",
       "food_attributes": {
         "key_ingredients": "Rice, kecap manis, aromatics, and often egg or meat",
         "flavor_profile": "Savory-sweet; recipes vary",
-        "dietary_note": "Ask about egg, soy, seafood, and meat."
-      }
+        "dietary_note": "Can be ordered vegetarian (say 'tanpa daging')"
+      },
+      "where_to_try": "Local Warungs across Ubud and Canggu",
+      "price_range": "Rp 25,000 - Rp 60,000 ($2 - $4)",
+      "dietary_notes": "Can be ordered vegetarian (say 'tanpa daging')"
     },
     {
       "id": "sate_lilit",
       "name": "Sate Lilit",
       "local_name": "Balinese minced satay",
       "category": "Balinese Speciality",
-      "price_estimate": "Varies by venue",
       "price_range": "Varies by venue",
       "description": "Seasoned minced seafood or meat wrapped around lemongrass or bamboo skewers and grilled.",
       "where_to_try": "Balinese warungs and local market food stalls.",
-      "recommended_spots": [
-        "Local warungs in Denpasar and Ubud"
-      ],
       "dietary_notes": "Ask whether the version contains fish, meat, coconut, or shrimp paste.",
       "food_attributes": {
         "key_ingredients": "Minced fish or meat with coconut and spices, wrapped on a skewer",
         "flavor_profile": "Herby, aromatic, grilled",
-        "dietary_note": "Ask which protein is used and whether sauces contain seafood or peanuts."
+        "dietary_note": "Ask whether the version contains fish, meat, coconut, or shrimp paste."
       },
       "image_asset": "assets/images/guide_sate_lilit.jpg",
       "image_credit": "Crisco 1492 · CC BY-SA 3.0 · Wikimedia Commons",
@@ -296,18 +358,14 @@
       "name": "Babi Guling",
       "local_name": "Balinese roast pork",
       "category": "Traditional Meal",
-      "price_estimate": "Varies by venue",
       "price_range": "Varies by venue",
       "description": "Balinese spit-roasted pork served with rice and a selection of spiced sides.",
       "where_to_try": "Specialist babi guling restaurants; availability varies by area.",
-      "recommended_spots": [
-        "Local babi guling restaurants in Ubud"
-      ],
       "dietary_notes": "Contains pork; not suitable for halal diets.",
       "food_attributes": {
         "key_ingredients": "Slow-roasted pork with Balinese spice paste",
         "flavor_profile": "Savory and spiced with crisp skin",
-        "dietary_note": "Contains pork; often served with spicy sides."
+        "dietary_note": "Contains pork; not suitable for halal diets."
       },
       "image_asset": "assets/images/guide_babi_guling.jpg",
       "image_credit": "Alex Anderson from Taipei, Taiwan · CC BY-SA 2.0 · Wikimedia Commons",
@@ -319,18 +377,14 @@
       "name": "Lawar",
       "local_name": "Balinese mixed salad",
       "category": "Traditional Side",
-      "price_estimate": "Varies by venue",
       "price_range": "Varies by venue",
       "description": "A finely chopped Balinese mixture of vegetables, grated coconut, herbs, and spices; recipes vary.",
       "where_to_try": "Traditional Balinese restaurants and warungs.",
-      "recommended_spots": [
-        "Local warungs across Bali"
-      ],
       "dietary_notes": "Ask about meat, blood, and shrimp paste in the specific recipe.",
       "food_attributes": {
         "key_ingredients": "Chopped vegetables, coconut, herbs, and sometimes meat",
         "flavor_profile": "Herbal, savory, sometimes spicy",
-        "dietary_note": "Recipes may contain meat or blood; ask before ordering."
+        "dietary_note": "Ask about meat, blood, and shrimp paste in the specific recipe."
       },
       "image_asset": "assets/images/guide_lawar.jpg",
       "image_credit": "Komang arie · CC BY-SA 3.0 · Wikimedia Commons",
@@ -341,15 +395,19 @@
   "phrases": [
     {
       "english": "Thank you",
-      "phrase": "Terima kasih",
-      "pronunciation": "Te-ree-mah kah-see",
-      "category": "Greetings"
+      "category": "Greetings",
+      "translated": "Terima kasih",
+      "phonetic": "Te-ree-mah kah-see",
+      "context_tip": "",
+      "id": "phrase_bali_thank_you"
     },
     {
       "english": "Good morning",
-      "phrase": "Selamat pagi",
-      "pronunciation": "Seh-lah-mat pah-gee",
-      "category": "Greetings"
+      "category": "Greetings",
+      "translated": "Selamat pagi",
+      "phonetic": "Seh-lah-mat pah-gee",
+      "context_tip": "",
+      "id": "phrase_bali_good_morning"
     },
     {
       "id": "phrase_bali_03",
@@ -436,7 +494,7 @@
     {
       "id": "quiz_bali_guide",
       "title": "Bali Travel & Culture Quiz",
-      "difficulty": "mixed",
+      "difficulty": "medium",
       "questions": [
         {
           "id": "q_bali_1",
@@ -533,6 +591,54 @@
           ],
           "correct_index": 0,
           "explanation": "Avoid touching or stepping on offerings; walk around respectfully."
+        },
+        {
+          "id": "q_bali_09",
+          "question": "What is a warung?",
+          "options": [
+            "A small local shop or eatery",
+            "A temple tower",
+            "A ferry ticket",
+            "A rice terrace"
+          ],
+          "correct_index": 0,
+          "explanation": "Warung is a common term for a small local shop or food place."
+        },
+        {
+          "id": "q_bali_10",
+          "question": "Which currency is used in Bali?",
+          "options": [
+            "Indonesian rupiah",
+            "Thai baht",
+            "Malaysian ringgit",
+            "US dollar"
+          ],
+          "correct_index": 0,
+          "explanation": "Bali is part of Indonesia, which uses the Indonesian rupiah."
+        },
+        {
+          "id": "q_bali_11",
+          "question": "Which sea borders Bali to the south?",
+          "options": [
+            "Indian Ocean",
+            "Baltic Sea",
+            "Mediterranean Sea",
+            "Black Sea"
+          ],
+          "correct_index": 0,
+          "explanation": "Bali’s southern coast faces the Indian Ocean."
+        },
+        {
+          "id": "q_bali_12",
+          "question": "Which airport serves Bali?",
+          "options": [
+            "Ngurah Rai International Airport",
+            "Juanda International Airport",
+            "Soekarno-Hatta only",
+            "Lombok International Airport"
+          ],
+          "correct_index": 0,
+          "explanation": "Ngurah Rai International Airport is Bali’s main airport."
         }
       ]
     }
@@ -562,6 +668,21 @@
       "id": "fact_bali_5",
       "topic": "Language",
       "fact": "Bahasa Indonesia is the national language; Balinese is also spoken on the island."
+    },
+    {
+      "id": "fact_bali_06",
+      "topic": "Ngurah Rai Airport",
+      "fact": "Ngurah Rai International Airport serves Bali near the island’s southern resort areas."
+    },
+    {
+      "id": "fact_bali_07",
+      "topic": "Kecak",
+      "fact": "Kecak is a Balinese performance tradition featuring a rhythmic vocal chorus."
+    },
+    {
+      "id": "fact_bali_08",
+      "topic": "Subak",
+      "fact": "Subak is the traditional cooperative irrigation system associated with Bali’s rice terraces."
     }
   ]
 }

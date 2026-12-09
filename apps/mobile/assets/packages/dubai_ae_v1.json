@@ -4,17 +4,18 @@
     "destination_id": "dubai",
     "name": "Dubai",
     "country": "UAE",
-    "version": 4,
+    "version": 6,
     "schema_version": "1.0.0",
     "created_at": "2026-11-19T12:00:00Z",
-    "size_bytes": 162000,
-    "checksum_sha256": "dubai_sha256_verified",
+    "size_bytes": 122880,
+    "checksum_sha256": "74e4525dfd478c6d2923ea913ade278e9425fc0823aecfdd35f7c9a4a9523a14",
     "capabilities": {
       "offline_fts": true,
       "offline_slm_rag": true,
       "offline_maps": true,
       "audio_phrases": false
-    }
+    },
+    "checksum_file": "dubai_ae_v1.sqlite"
   },
   "overview": {
     "tagline": "Ultramodern architecture, desert adventures, luxury shopping, and golden coastlines.",
@@ -36,12 +37,16 @@
       "dos": [
         "Dress modestly in malls, government buildings, and sacred areas (shoulders and knees covered).",
         "Take the traditional wooden Abra boat across Dubai Creek for just 1 AED.",
-        "Enjoy the Dubai Fountain show outside the Dubai Mall in the evenings."
+        "Enjoy the Dubai Fountain show outside the Dubai Mall in the evenings.",
+        "Dress respectfully in places of worship and follow posted visitor guidance.",
+        "Ask permission before photographing people, especially in private settings."
       ],
       "donts": [
         "Do not drink alcohol in public outside licensed hotels, restaurants, and lounges.",
         "Do not engage in public displays of affection in conservative public areas.",
-        "During the holy month of Ramadan, do not eat, drink, or chew gum in public between sunrise and sunset."
+        "During the holy month of Ramadan, do not eat, drink, or chew gum in public between sunrise and sunset.",
+        "Do not photograph security sites or people without permission.",
+        "Do not assume public behavior rules are identical across venues; follow local signs."
       ]
     },
     "best_time_to_visit": "The cooler months are generally more comfortable outdoors; summer heat can be intense.",
@@ -101,6 +106,71 @@
       "nearest_transit": "Emirates Metro Station (5m walk)",
       "description": "Rooftop swimming pool and whirlpool, soundproofed bedrooms, Costa Coffee in the lobby, and shuttle connections to airport and city attractions.",
       "tips": "Best budget stay for transit passengers and short overnight layovers."
+    },
+    {
+      "id": "stay_area_dubai_deira",
+      "name": "Stay in Deira",
+      "neighborhood": "Deira",
+      "tier": "Neighborhood guide",
+      "guide_type": "area",
+      "price_night": "Compare current provider rates",
+      "rating": null,
+      "airport_distance": "Varies by property; check the current route from your airport.",
+      "nearest_transit": "Choose a property near the transit line that fits your itinerary.",
+      "description": "An older commercial district near Dubai Creek, souks, and the airport side of the city.",
+      "tips": "Compare the nearest Metro station and airport route for your arrival time."
+    },
+    {
+      "id": "stay_area_dubai_dubai_marina",
+      "name": "Stay in Dubai Marina",
+      "neighborhood": "Dubai Marina",
+      "tier": "Neighborhood guide",
+      "guide_type": "area",
+      "price_night": "Compare current provider rates",
+      "rating": null,
+      "airport_distance": "Varies by property; check the current route from your airport.",
+      "nearest_transit": "Choose a property near the transit line that fits your itinerary.",
+      "description": "A waterfront district with restaurants, tram, and Metro connections.",
+      "tips": "Check the distance to a station; the district is larger than it may appear."
+    },
+    {
+      "id": "stay_area_dubai_jumeirah",
+      "name": "Stay in Jumeirah",
+      "neighborhood": "Jumeirah",
+      "tier": "Neighborhood guide",
+      "guide_type": "area",
+      "price_night": "Compare current provider rates",
+      "rating": null,
+      "airport_distance": "Varies by property; check the current route from your airport.",
+      "nearest_transit": "Choose a property near the transit line that fits your itinerary.",
+      "description": "A coastal residential area with beach access and attractions spread along the shore.",
+      "tips": "Plan for taxi or bus connections if you are not staying near a Metro stop."
+    },
+    {
+      "id": "stay_area_dubai_bur_dubai",
+      "name": "Stay in Bur Dubai",
+      "neighborhood": "Bur Dubai",
+      "tier": "Neighborhood guide",
+      "guide_type": "area",
+      "price_night": "Compare current provider rates",
+      "rating": null,
+      "airport_distance": "Varies by property; check the current route from your airport.",
+      "nearest_transit": "Choose a property near the transit line that fits your itinerary.",
+      "description": "A central area near Dubai Creek, museums, and older neighborhoods.",
+      "tips": "Confirm the exact transit station and current construction or service notices."
+    },
+    {
+      "id": "stay_area_dubai_jumeirah_lakes_towers",
+      "name": "Stay in Jumeirah Lakes Towers",
+      "neighborhood": "Jumeirah Lakes Towers",
+      "tier": "Neighborhood guide",
+      "guide_type": "area",
+      "price_night": "Compare current provider rates",
+      "rating": null,
+      "airport_distance": "Varies by property; check the current route from your airport.",
+      "nearest_transit": "Choose a property near the transit line that fits your itinerary.",
+      "description": "A high-rise area across from Dubai Marina with Metro and tram access nearby.",
+      "tips": "Check the nearest station and whether your route needs a transfer."
     }
   ],
   "landmarks": [
@@ -228,39 +298,30 @@
       "name": "Authentic Arabic Shawarma",
       "local_name": "شاورما",
       "category": "Street Food",
-      "price_estimate": "AED 8 - AED 18 ($2 - $5)",
       "description": "Slowly spit-roasted marinated chicken or lamb shaved into warm flatbread with toum garlic sauce, pickles, and crispy fries.",
-      "recommended_spots": [
-        "Al Mallah (2nd December Street)",
-        "Operation: Falafel"
-      ],
-      "dietary": [
-        "Halal"
-      ],
       "image_asset": "assets/images/dubai_shawarma.jpg",
       "food_attributes": {
         "key_ingredients": "Seasoned spit-roasted meat, flatbread, pickles, and sauce",
         "flavor_profile": "Savory, garlicky, warmly spiced",
-        "dietary_note": "Ask about dairy in sauces and the meat type."
-      }
+        "dietary_note": "Halal"
+      },
+      "where_to_try": "Al Mallah (2nd December Street), Operation: Falafel",
+      "price_range": "AED 8 - AED 18 ($2 - $5)",
+      "dietary_notes": "Halal"
     },
     {
       "id": "machboos",
       "name": "Chicken Machboos",
       "local_name": "Machboos",
       "category": "Emirati Rice Dish",
-      "price_estimate": "Varies by venue",
       "price_range": "Varies by venue",
       "description": "Spiced rice cooked with chicken or other protein, often flavored with dried lime and warm spices.",
       "where_to_try": "Emirati restaurants and traditional eateries.",
-      "recommended_spots": [
-        "Local Emirati restaurants in Dubai"
-      ],
       "dietary_notes": "Ask about meat, nuts, and spice blends.",
       "food_attributes": {
         "key_ingredients": "Spiced rice with chicken, lamb, or seafood",
         "flavor_profile": "Fragrant and warmly spiced",
-        "dietary_note": "Confirm the protein and any nuts or dairy."
+        "dietary_note": "Ask about meat, nuts, and spice blends."
       },
       "image_asset": "assets/images/guide_machboos.jpg",
       "image_credit": "Miansari66 · CC0 · Wikimedia Commons",
@@ -272,18 +333,14 @@
       "name": "Luqaimat",
       "local_name": "Luqaimat",
       "category": "Emirati Sweet",
-      "price_estimate": "Varies by venue",
       "price_range": "Varies by venue",
       "description": "Small fried dough dumplings served warm, commonly drizzled with date syrup.",
       "where_to_try": "Emirati cafes, dessert shops, and seasonal markets.",
-      "recommended_spots": [
-        "Traditional Emirati cafes"
-      ],
       "dietary_notes": "Usually contains wheat; ask about dairy and toppings.",
       "food_attributes": {
         "key_ingredients": "Fried dough dumplings, often finished with date syrup",
         "flavor_profile": "Sweet, crisp outside and soft inside",
-        "dietary_note": "Ask about gluten, dairy, and shared fryers."
+        "dietary_note": "Usually contains wheat; ask about dairy and toppings."
       },
       "image_asset": "assets/images/guide_luqaimat.jpg",
       "image_credit": "Pshahma · CC BY-SA 4.0 · Wikimedia Commons",
@@ -295,18 +352,14 @@
       "name": "Karak Chai",
       "local_name": "Karak",
       "category": "Tea",
-      "price_estimate": "Varies by cafe",
       "price_range": "Varies by cafe",
       "description": "Strong black tea simmered with milk and spices, a popular everyday drink in the UAE.",
       "where_to_try": "Tea shops and cafeterias across the city.",
-      "recommended_spots": [
-        "Neighborhood cafeterias"
-      ],
       "dietary_notes": "Ask for a non-dairy option if needed.",
       "food_attributes": {
         "key_ingredients": "Strong tea, milk, and spice; recipes vary",
         "flavor_profile": "Sweet, creamy, cardamom-forward",
-        "dietary_note": "Usually contains milk; ask about sweetness."
+        "dietary_note": "Ask for a non-dairy option if needed."
       },
       "image_asset": "assets/images/guide_karak_chai.jpg",
       "image_credit": "Carole Marxer · CC BY-SA 4.0 · Wikimedia Commons",
@@ -317,15 +370,19 @@
   "phrases": [
     {
       "english": "Hello",
-      "phrase": "Marhaba (مرحبا)",
-      "pronunciation": "Mar-hah-bah",
-      "category": "Greetings"
+      "category": "Greetings",
+      "translated": "Marhaba (مرحبا)",
+      "phonetic": "Mar-hah-bah",
+      "context_tip": "",
+      "id": "phrase_dubai_hello"
     },
     {
       "english": "Thank you",
-      "phrase": "Shukran (شكرا)",
-      "pronunciation": "Shook-ran",
-      "category": "Gratitude"
+      "category": "Gratitude",
+      "translated": "Shukran (شكرا)",
+      "phonetic": "Shook-ran",
+      "context_tip": "",
+      "id": "phrase_dubai_thank_you"
     },
     {
       "id": "phrase_dubai_03",
@@ -404,7 +461,7 @@
     {
       "id": "quiz_dubai_guide",
       "title": "Dubai Travel & Culture Quiz",
-      "difficulty": "mixed",
+      "difficulty": "medium",
       "questions": [
         {
           "id": "q_dubai_1",
@@ -501,6 +558,54 @@
           ],
           "correct_index": 0,
           "explanation": "Machboos is a Gulf rice dish served with meat or seafood."
+        },
+        {
+          "id": "q_dubai_09",
+          "question": "Dubai is part of which country?",
+          "options": [
+            "United Arab Emirates",
+            "Oman",
+            "Qatar",
+            "Bahrain"
+          ],
+          "correct_index": 0,
+          "explanation": "Dubai is one of the seven emirates of the United Arab Emirates."
+        },
+        {
+          "id": "q_dubai_10",
+          "question": "What is the capital of the United Arab Emirates?",
+          "options": [
+            "Abu Dhabi",
+            "Dubai",
+            "Sharjah",
+            "Ajman"
+          ],
+          "correct_index": 0,
+          "explanation": "Abu Dhabi is the UAE’s capital; Dubai is another emirate."
+        },
+        {
+          "id": "q_dubai_11",
+          "question": "What does AED refer to?",
+          "options": [
+            "UAE dirham",
+            "Egyptian pound",
+            "Saudi riyal",
+            "Jordanian dinar"
+          ],
+          "correct_index": 0,
+          "explanation": "AED is the currency code for the UAE dirham."
+        },
+        {
+          "id": "q_dubai_12",
+          "question": "What is a souk?",
+          "options": [
+            "A traditional market",
+            "A metro line",
+            "A desert tent",
+            "A ferry"
+          ],
+          "correct_index": 0,
+          "explanation": "Souk is a term for a traditional market."
         }
       ]
     }
@@ -530,6 +635,21 @@
       "id": "fact_dubai_5",
       "topic": "Language",
       "fact": "Arabic is the UAE’s official language; English is common in visitor settings."
+    },
+    {
+      "id": "fact_dubai_06",
+      "topic": "Metro",
+      "fact": "Dubai Metro connects parts of the city; check the current operating hours and route map."
+    },
+    {
+      "id": "fact_dubai_07",
+      "topic": "Creek",
+      "fact": "Dubai Creek historically linked trading communities on both sides of the water."
+    },
+    {
+      "id": "fact_dubai_08",
+      "topic": "Palm Jumeirah",
+      "fact": "Palm Jumeirah is an artificial archipelago built in the shape of a palm tree."
     }
   ]
 }

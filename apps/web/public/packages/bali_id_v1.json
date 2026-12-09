@@ -1,0 +1,688 @@
+{
+  "manifest": {
+    "package_id": "bali_id_v1",
+    "destination_id": "bali",
+    "name": "Bali",
+    "country": "Indonesia",
+    "version": 6,
+    "schema_version": "1.0.0",
+    "created_at": "2026-11-19T12:00:00Z",
+    "size_bytes": 122880,
+    "checksum_sha256": "aa1f7c4eaed1625f9c661af1aa7f0a654e958a716b69e885b7d8e301dd7f3429",
+    "capabilities": {
+      "offline_fts": true,
+      "offline_slm_rag": true,
+      "offline_maps": true,
+      "audio_phrases": false
+    },
+    "checksum_file": "bali_id_v1.sqlite"
+  },
+  "overview": {
+    "tagline": "Island of the Gods: emerald rice terraces, sacred Hindu sea temples, and sunset beaches.",
+    "summary": "Bali is an Indonesian province renowned for forested volcanic mountains, iconic rice paddies, beaches, coral reefs, and vibrant Hindu spiritual heritage.",
+    "currency": {
+      "name": "Indonesian Rupiah",
+      "code": "IDR",
+      "symbol": "Rp",
+      "tipping_culture": "Tipping is not strictly customary, but 5% to 10% is greatly appreciated in tourist restaurants and for private drivers."
+    },
+    "language": "Indonesian / Balinese",
+    "timezone": "WITA (UTC+8)",
+    "emergency_numbers": {
+      "police": "110",
+      "ambulance": "118",
+      "tourist_helpline": "+62-361-224600"
+    },
+    "cultural_dos_and_donts": {
+      "dos": [
+        "Always wear a sarong and waist sash when entering any Hindu temple (pura).",
+        "Use your right hand to give or receive items, money, or food.",
+        "Be mindful of small woven palm-leaf Canang Sari offerings placed on sidewalks and doorsteps.",
+        "Use your right hand when giving or receiving items where practical.",
+        "Ask before photographing people or ceremonies, and follow temple staff guidance."
+      ],
+      "donts": [
+        "Do not step on or kick daily Canang Sari floral offerings on the ground.",
+        "Do not touch someone's head, which Balinese consider the sacred seat of the soul.",
+        "Do not swim at beaches marked with red danger flags due to strong undercurrents.",
+        "Do not enter a temple space or sacred area that is closed to visitors.",
+        "Do not touch or move offerings; walk around them respectfully."
+      ]
+    },
+    "best_time_to_visit": "The drier period is generally around April–October; wet-season showers can affect plans.",
+    "getting_around": "Use a pre-booked driver or ride-hailing where available; traffic can make short trips slow.",
+    "local_payment_tip": "Agree the ride fare or check the app before starting; keep small rupiah notes.",
+    "climate_by_season": {
+      "spring": "Milder days are common; pack a light layer and check the forecast.",
+      "summer": "Plan for warmer weather; take water and check local heat or rain advisories.",
+      "autumn": "Often comfortable for walking; bring a light layer.",
+      "winter": "Expect cooler conditions; check the forecast before outdoor plans."
+    }
+  },
+  "airports": [
+    {
+      "id": "dps_bali",
+      "name": "Ngurah Rai International Airport (Denpasar)",
+      "code": "DPS",
+      "distance_to_center": "Located in Tuban/Kuta (12 km south of Seminyak, 38 km south of Ubud)",
+      "express_train": "No rail link available. Official Grab/Gojek rideshare pick-up lounge located in the multi-story parking structure.",
+      "taxi_estimate": "Fixed/Metered Bluebird Taxi to Kuta: Rp 80,000 (~$5); Seminyak: Rp 150,000–220,000 (~$10–$14); Ubud: Rp 350,000–450,000 (~$22–$30, 75-90 mins).",
+      "arrival_tips": "Do not follow informal aggressive touts shouting 'Taxi Boss' in arrival exit; walk 2 minutes to the official Grab Lounge or Bluebird counter."
+    }
+  ],
+  "hotels": [
+    {
+      "id": "alila_seminyak",
+      "name": "Alila Seminyak",
+      "neighborhood": "Seminyak Beachfront",
+      "tier": "Eco-Luxury Beach Resort • 5-Star",
+      "price_night": "$280 - $550",
+      "rating": 4.9,
+      "airport_distance": "12 km from DPS Airport (35m taxi)",
+      "nearest_transit": "Petitenget Beach road (private car/scooter)",
+      "description": "Stunning contemporary beachfront resort on Petitenget Beach with three tiered infinity pools, beach bar, and sunset views.",
+      "tips": "Book direct ocean rooms on the higher floors for panoramic sunset ocean views."
+    },
+    {
+      "id": "bisma_eight_ubud",
+      "name": "Bisma Eight Ubud",
+      "neighborhood": "Ubud Central / Monkey Forest",
+      "tier": "Jungle Artisan Boutique • 5-Star",
+      "price_night": "$180 - $320",
+      "rating": 4.8,
+      "airport_distance": "38 km from DPS Airport (75-90m private transfer)",
+      "nearest_transit": "Jalan Bisma (10m walk to Ubud Market)",
+      "description": "Sensory sanctuary nestled in the central Ubud jungle canopy featuring Japanese soaking cedar tubs, heated rooftop pool, and organic culinary farm.",
+      "tips": "Free yoga sessions on the rooftop every morning with mist rising over the jungle trees."
+    },
+    {
+      "id": "kosta_hostel_seminyak",
+      "name": "Kosta Hostel Seminyak",
+      "neighborhood": "Seminyak / Sunset Road",
+      "tier": "Chic Design Budget • $",
+      "price_night": "$25 - $65",
+      "rating": 4.7,
+      "airport_distance": "10 km from DPS Airport (25m taxi)",
+      "nearest_transit": "Dewi Sri (scooter hub)",
+      "description": "Boho-chic oasis with a pool, tropical greenery, onsite good food cafe, offering both private ensuite rooms and pristine dorm pods.",
+      "tips": "Rent a scooter directly from the front desk for ~Rp 70,000 ($4.50) per day."
+    },
+    {
+      "id": "stay_area_bali_central_ubud_and_nearby_villages",
+      "name": "Stay in Ubud",
+      "neighborhood": "Central Ubud and nearby villages",
+      "tier": "Neighborhood guide",
+      "guide_type": "area",
+      "price_night": "Compare current provider rates",
+      "rating": null,
+      "airport_distance": "Varies by property; check the current route from your airport.",
+      "nearest_transit": "Choose a property near the transit line that fits your itinerary.",
+      "description": "Inland base for arts, temples, rice terraces, and day trips. Distances can be longer than they look on a map.",
+      "tips": "Check road times and whether your stay includes transport; traffic varies."
+    },
+    {
+      "id": "stay_area_bali_sanur_beachfront_and_town_centre",
+      "name": "Stay in Sanur",
+      "neighborhood": "Sanur beachfront and town centre",
+      "tier": "Neighborhood guide",
+      "guide_type": "area",
+      "price_night": "Compare current provider rates",
+      "rating": null,
+      "airport_distance": "Varies by property; check the current route from your airport.",
+      "nearest_transit": "Choose a property near the transit line that fits your itinerary.",
+      "description": "A quieter coastal base with a walkable seafront and access to boat departures.",
+      "tips": "Confirm boat pier and transfer details with the operator before travel."
+    },
+    {
+      "id": "stay_area_bali_seminyak",
+      "name": "Stay in Seminyak",
+      "neighborhood": "Seminyak",
+      "tier": "Neighborhood guide",
+      "guide_type": "area",
+      "price_night": "Compare current provider rates",
+      "rating": null,
+      "airport_distance": "Varies by property; check the current route from your airport.",
+      "nearest_transit": "Choose a property near the transit line that fits your itinerary.",
+      "description": "A lively coastal area with restaurants, shops, and beach clubs.",
+      "tips": "Compare the exact address and late-night noise before booking."
+    },
+    {
+      "id": "stay_area_bali_canggu",
+      "name": "Stay in Canggu",
+      "neighborhood": "Canggu",
+      "tier": "Neighborhood guide",
+      "guide_type": "area",
+      "price_night": "Compare current provider rates",
+      "rating": null,
+      "airport_distance": "Varies by property; check the current route from your airport.",
+      "nearest_transit": "Choose a property near the transit line that fits your itinerary.",
+      "description": "A popular coastal area with cafés, surf schools, and a spread-out layout.",
+      "tips": "Allow extra road time and check how far the property is from the places you plan to visit."
+    },
+    {
+      "id": "stay_area_bali_nusa_dua",
+      "name": "Stay in Nusa Dua",
+      "neighborhood": "Nusa Dua",
+      "tier": "Neighborhood guide",
+      "guide_type": "area",
+      "price_night": "Compare current provider rates",
+      "rating": null,
+      "airport_distance": "Varies by property; check the current route from your airport.",
+      "nearest_transit": "Choose a property near the transit line that fits your itinerary.",
+      "description": "A resort-oriented peninsula with beaches and larger hotel properties.",
+      "tips": "Check whether meals, beach access, and transfers are included in the listed rate."
+    }
+  ],
+  "landmarks": [
+    {
+      "id": "uluwatu_temple",
+      "name": "Uluwatu Temple (Pura Luhur Uluwatu)",
+      "local_name": "Pura Luhur Uluwatu",
+      "category": "Cliffside Sea Temple",
+      "neighborhood": "South Kuta (Bukit Peninsula)",
+      "description": "An awe-inspiring Balinese Hindu temple built atop an almost perpendicular cliff 70 meters above the roaring Indian Ocean.",
+      "coordinates": {
+        "lat": -8.8291,
+        "lng": 115.0849
+      },
+      "tips": [
+        "Watch the Kecak Fire Dance performance at 6:00 PM sunset. Guard loose glasses and phones from wild macaques."
+      ],
+      "tags": [
+        "temple",
+        "sunset",
+        "ocean",
+        "views"
+      ],
+      "image_asset": "assets/images/bali_uluwatu_temple.jpg",
+      "visitor_attributes": {
+        "best_time_to_visit": "Late afternoon",
+        "time_needed": "About 1.5 hours; allow extra time for queues and walking.",
+        "planning_note": "Check the official venue’s latest opening, access, and ticket information.",
+        "photography_tip": "Watch the Kecak Fire Dance performance at 6:00 PM sunset. Guard loose glasses and phones from wild macaques."
+      }
+    },
+    {
+      "id": "tegallalang_rice",
+      "name": "Tegallalang Rice Terraces",
+      "local_name": "Ceking Tegallalang",
+      "category": "Cultural Landscape",
+      "neighborhood": "Ubud",
+      "description": "Steep terraced emerald valley utilizing the ancient Subak cooperative irrigation system dating back to the 8th century.",
+      "coordinates": {
+        "lat": -8.4312,
+        "lng": 115.2776
+      },
+      "tips": [
+        "Arrive at sunrise (6:30 AM) to experience the morning mist with zero crowds."
+      ],
+      "tags": [
+        "nature",
+        "rice",
+        "scenic"
+      ],
+      "image_asset": "assets/images/bali_tegallalang_rice.jpg",
+      "visitor_attributes": {
+        "best_time_to_visit": "Early morning",
+        "time_needed": "About 1.5 hours; allow extra time for queues and walking.",
+        "planning_note": "Check the official venue’s latest opening, access, and ticket information.",
+        "photography_tip": "Arrive at sunrise (6:30 AM) to experience the morning mist with zero crowds."
+      }
+    },
+    {
+      "id": "tanah_lot",
+      "name": "Tanah Lot Temple",
+      "local_name": "Pura Tanah Lot",
+      "category": "Sea Temple",
+      "neighborhood": "Beraban, Tabanan",
+      "description": "A Hindu sea temple on a rocky offshore formation, known for its ocean setting and sunset views. Access to the rock itself depends on tides and visitor rules.",
+      "coordinates": {
+        "lat": -8.6212,
+        "lng": 115.0868
+      },
+      "tips": [
+        "Check tide conditions and temple access before visiting; dress respectfully."
+      ],
+      "tags": [
+        "temple",
+        "coast",
+        "sunset"
+      ],
+      "image_asset": "assets/images/bali_tanah_lot.jpg",
+      "visitor_attributes": {
+        "best_time_to_visit": "Late afternoon near sunset",
+        "time_needed": "About 1.5 hours; allow extra time for queues and walking.",
+        "planning_note": "Check the official venue’s latest opening, access, and ticket information.",
+        "photography_tip": "Check tide conditions and temple access before visiting; dress respectfully."
+      }
+    },
+    {
+      "id": "ubud_monkey_forest",
+      "name": "Sacred Monkey Forest Sanctuary",
+      "local_name": "Mandala Suci Wenara Wana",
+      "category": "Nature and Cultural Sanctuary",
+      "neighborhood": "Ubud",
+      "description": "A forest sanctuary with temple structures and long-tailed macaques within central Ubud.",
+      "coordinates": {
+        "lat": -8.5186,
+        "lng": 115.2588
+      },
+      "tips": [
+        "Keep food and loose belongings secured and follow staff directions around the macaques."
+      ],
+      "tags": [
+        "nature",
+        "temple",
+        "ubud"
+      ],
+      "visitor_attributes": {
+        "best_time_to_visit": "Morning",
+        "time_needed": "About 1.5 hours; allow extra time for queues and walking.",
+        "planning_note": "Check the official venue’s latest opening, access, and ticket information.",
+        "photography_tip": "Keep food and loose belongings secured and follow staff directions around the macaques."
+      },
+      "image_asset": "assets/images/guide_ubud_monkey_forest.jpg",
+      "image_credit": "Jakub Hałun · CC BY-SA 4.0 · Wikimedia Commons",
+      "image_source": "https://commons.wikimedia.org/wiki/File:Crab-eating_macaque_robbing_a_tourist%27s_backpack,_Ubud_Monkey_Forest,_Bali,_20220822_1034_0003.jpg",
+      "image_license": "CC BY-SA 4.0"
+    },
+    {
+      "id": "ulun_danu_beratan",
+      "name": "Ulun Danu Beratan Temple",
+      "local_name": "Pura Ulun Danu Beratan",
+      "category": "Lake Temple",
+      "neighborhood": "Bedugul",
+      "description": "A lakeside temple complex on Lake Beratan in Bali’s cooler central highlands.",
+      "coordinates": {
+        "lat": -8.275,
+        "lng": 115.1668
+      },
+      "tips": [
+        "Bring a light layer; the highland weather can feel cooler than the coast."
+      ],
+      "tags": [
+        "temple",
+        "lake",
+        "highlands"
+      ],
+      "visitor_attributes": {
+        "best_time_to_visit": "Morning",
+        "time_needed": "About 1.5 hours; allow extra time for queues and walking.",
+        "planning_note": "Check the official venue’s latest opening, access, and ticket information.",
+        "photography_tip": "Bring a light layer; the highland weather can feel cooler than the coast."
+      },
+      "image_asset": "assets/images/guide_ulun_danu_beratan.jpg",
+      "image_credit": "Anandajoti · CC BY-SA 4.0 · Wikimedia Commons",
+      "image_source": "https://commons.wikimedia.org/wiki/File:001_Walls_and_Temple,_Pura_Ulun_Danu_Beratan,_Bali,_photograph_by_Anandajoti_Bhikkhu.jpg",
+      "image_license": "CC BY-SA 4.0"
+    }
+  ],
+  "foods": [
+    {
+      "id": "nasi_goreng",
+      "name": "Nasi Goreng & Mie Goreng",
+      "local_name": "Nasi Goreng Spesial",
+      "category": "Indonesian Classic",
+      "description": "Fragrant wok-fried rice cooked with sweet kecap manis, garlic, shallots, egg, chicken satay skewers, and crispy kerupuk crackers.",
+      "image_asset": "assets/images/bali_nasi_goreng.jpg",
+      "food_attributes": {
+        "key_ingredients": "Rice, kecap manis, aromatics, and often egg or meat",
+        "flavor_profile": "Savory-sweet; recipes vary",
+        "dietary_note": "Can be ordered vegetarian (say 'tanpa daging')"
+      },
+      "where_to_try": "Local Warungs across Ubud and Canggu",
+      "price_range": "Rp 25,000 - Rp 60,000 ($2 - $4)",
+      "dietary_notes": "Can be ordered vegetarian (say 'tanpa daging')"
+    },
+    {
+      "id": "sate_lilit",
+      "name": "Sate Lilit",
+      "local_name": "Balinese minced satay",
+      "category": "Balinese Speciality",
+      "price_range": "Varies by venue",
+      "description": "Seasoned minced seafood or meat wrapped around lemongrass or bamboo skewers and grilled.",
+      "where_to_try": "Balinese warungs and local market food stalls.",
+      "dietary_notes": "Ask whether the version contains fish, meat, coconut, or shrimp paste.",
+      "food_attributes": {
+        "key_ingredients": "Minced fish or meat with coconut and spices, wrapped on a skewer",
+        "flavor_profile": "Herby, aromatic, grilled",
+        "dietary_note": "Ask whether the version contains fish, meat, coconut, or shrimp paste."
+      },
+      "image_asset": "assets/images/guide_sate_lilit.jpg",
+      "image_credit": "Crisco 1492 · CC BY-SA 3.0 · Wikimedia Commons",
+      "image_source": "https://commons.wikimedia.org/wiki/File:Babi_Guling_with_Sate_Lilit.JPG",
+      "image_license": "CC BY-SA 3.0"
+    },
+    {
+      "id": "babi_guling",
+      "name": "Babi Guling",
+      "local_name": "Balinese roast pork",
+      "category": "Traditional Meal",
+      "price_range": "Varies by venue",
+      "description": "Balinese spit-roasted pork served with rice and a selection of spiced sides.",
+      "where_to_try": "Specialist babi guling restaurants; availability varies by area.",
+      "dietary_notes": "Contains pork; not suitable for halal diets.",
+      "food_attributes": {
+        "key_ingredients": "Slow-roasted pork with Balinese spice paste",
+        "flavor_profile": "Savory and spiced with crisp skin",
+        "dietary_note": "Contains pork; not suitable for halal diets."
+      },
+      "image_asset": "assets/images/guide_babi_guling.jpg",
+      "image_credit": "Alex Anderson from Taipei, Taiwan · CC BY-SA 2.0 · Wikimedia Commons",
+      "image_source": "https://commons.wikimedia.org/wiki/File:Babi_Guling_-_Roasted_Suckling_Pig.jpg",
+      "image_license": "CC BY-SA 2.0"
+    },
+    {
+      "id": "lawar",
+      "name": "Lawar",
+      "local_name": "Balinese mixed salad",
+      "category": "Traditional Side",
+      "price_range": "Varies by venue",
+      "description": "A finely chopped Balinese mixture of vegetables, grated coconut, herbs, and spices; recipes vary.",
+      "where_to_try": "Traditional Balinese restaurants and warungs.",
+      "dietary_notes": "Ask about meat, blood, and shrimp paste in the specific recipe.",
+      "food_attributes": {
+        "key_ingredients": "Chopped vegetables, coconut, herbs, and sometimes meat",
+        "flavor_profile": "Herbal, savory, sometimes spicy",
+        "dietary_note": "Ask about meat, blood, and shrimp paste in the specific recipe."
+      },
+      "image_asset": "assets/images/guide_lawar.jpg",
+      "image_credit": "Komang arie · CC BY-SA 3.0 · Wikimedia Commons",
+      "image_source": "https://commons.wikimedia.org/wiki/File:Lawar_getih(balinese_culture_food)_.jpg",
+      "image_license": "CC BY-SA 3.0"
+    }
+  ],
+  "phrases": [
+    {
+      "english": "Thank you",
+      "category": "Greetings",
+      "translated": "Terima kasih",
+      "phonetic": "Te-ree-mah kah-see",
+      "context_tip": "",
+      "id": "phrase_bali_thank_you"
+    },
+    {
+      "english": "Good morning",
+      "category": "Greetings",
+      "translated": "Selamat pagi",
+      "phonetic": "Seh-lah-mat pah-gee",
+      "context_tip": "",
+      "id": "phrase_bali_good_morning"
+    },
+    {
+      "id": "phrase_bali_03",
+      "category": "Greetings",
+      "english": "Hello",
+      "translated": "Halo",
+      "phonetic": "HAH-loh",
+      "context_tip": "Friendly everyday greeting in Indonesian."
+    },
+    {
+      "id": "phrase_bali_04",
+      "category": "Polite basics",
+      "english": "Please / go ahead",
+      "translated": "Silakan",
+      "phonetic": "see-LAH-kahn",
+      "context_tip": "Invite someone to proceed or offer something."
+    },
+    {
+      "id": "phrase_bali_05",
+      "category": "Polite basics",
+      "english": "Excuse me",
+      "translated": "Permisi",
+      "phonetic": "per-MEE-see",
+      "context_tip": "Get past someone or politely get attention."
+    },
+    {
+      "id": "phrase_bali_06",
+      "category": "Shopping",
+      "english": "How much is this?",
+      "translated": "Berapa harganya?",
+      "phonetic": "buh-RAH-pah har-GAH-nyah",
+      "context_tip": "Useful at markets; confirm the price first."
+    },
+    {
+      "id": "phrase_bali_07",
+      "category": "Getting around",
+      "english": "Where is the toilet?",
+      "translated": "Di mana toilet?",
+      "phonetic": "dee MAH-nah toy-LET",
+      "context_tip": "Straightforward question in Indonesian."
+    },
+    {
+      "id": "phrase_bali_08",
+      "category": "Polite basics",
+      "english": "No, thank you",
+      "translated": "Tidak, terima kasih",
+      "phonetic": "TEE-dahk tuh-REE-mah KAH-see",
+      "context_tip": "Polite way to decline an offer."
+    },
+    {
+      "id": "phrase_bali_09",
+      "category": "Dining",
+      "english": "That is delicious",
+      "translated": "Enak sekali",
+      "phonetic": "EH-nahk suh-KAH-lee",
+      "context_tip": "A warm compliment for a meal."
+    },
+    {
+      "id": "phrase_bali_10",
+      "category": "Safety",
+      "english": "I need help",
+      "translated": "Saya perlu bantuan",
+      "phonetic": "SAH-yah PER-loo ban-TOO-ahn",
+      "context_tip": "Use when asking for assistance."
+    },
+    {
+      "id": "phrase_bali_11",
+      "category": "Getting around",
+      "english": "Do you speak English?",
+      "translated": "Apakah Anda bisa berbahasa Inggris?",
+      "phonetic": "ah-PAH-kah AHN-dah BEE-sah ING-gris",
+      "context_tip": "Polite standard Indonesian."
+    },
+    {
+      "id": "phrase_bali_12",
+      "category": "Getting around",
+      "english": "Please call a taxi",
+      "translated": "Tolong panggilkan taksi",
+      "phonetic": "TOH-long pang-GEEL-kahn TAK-see",
+      "context_tip": "Ask hotel or restaurant staff to arrange a ride."
+    }
+  ],
+  "quizzes": [
+    {
+      "id": "quiz_bali_guide",
+      "title": "Bali Travel & Culture Quiz",
+      "difficulty": "medium",
+      "questions": [
+        {
+          "id": "q_bali_1",
+          "question": "What is mandatory to wear before entering any sacred Balinese temple?",
+          "options": [
+            "A swimming rashguard",
+            "A traditional sarong and waist sash",
+            "Hiking boots",
+            "Formal suit"
+          ],
+          "correct_index": 1,
+          "explanation": "Wearing a sarong (kain) and waist sash (selendang) is strictly mandatory for both men and women at Balinese Hindu temples."
+        },
+        {
+          "id": "q_bali_02",
+          "question": "Which town is a major centre for Balinese arts and performances?",
+          "options": [
+            "Ubud",
+            "Kuta",
+            "Gilimanuk",
+            "Singaraja"
+          ],
+          "correct_index": 0,
+          "explanation": "Ubud is known for arts, crafts, performances, and surrounding villages."
+        },
+        {
+          "id": "q_bali_03",
+          "question": "What are small palm-leaf offerings commonly called?",
+          "options": [
+            "Canang Sari",
+            "Bebinca",
+            "Kecak",
+            "Kopitiam"
+          ],
+          "correct_index": 0,
+          "explanation": "Canang Sari offerings are part of daily Balinese Hindu practice; avoid stepping on them."
+        },
+        {
+          "id": "q_bali_04",
+          "question": "Which is a coastal temple on a rocky sea formation?",
+          "options": [
+            "Tanah Lot",
+            "Borobudur",
+            "Prambanan",
+            "Istiqlal Mosque"
+          ],
+          "correct_index": 0,
+          "explanation": "Tanah Lot is a well-known coastal temple; sea access depends on tides."
+        },
+        {
+          "id": "q_bali_05",
+          "question": "What should visitors wear at many Balinese temples?",
+          "options": [
+            "Sarong and sash",
+            "Swim fins",
+            "Helmet",
+            "Suit and tie"
+          ],
+          "correct_index": 0,
+          "explanation": "Temple dress rules vary; follow the particular site’s posted guidance."
+        },
+        {
+          "id": "q_bali_06",
+          "question": "What is Indonesia’s national language?",
+          "options": [
+            "Indonesian",
+            "Balinese only",
+            "Javanese only",
+            "English"
+          ],
+          "correct_index": 0,
+          "explanation": "Bahasa Indonesia is the national language; Balinese is also spoken on the island."
+        },
+        {
+          "id": "q_bali_07",
+          "question": "Which dish is wok-fried rice often seasoned with kecap manis?",
+          "options": [
+            "Nasi goreng",
+            "Bebinca",
+            "Luqaimat",
+            "Supplì"
+          ],
+          "correct_index": 0,
+          "explanation": "Nasi goreng is Indonesian fried rice, commonly served with accompaniments."
+        },
+        {
+          "id": "q_bali_08",
+          "question": "How should you treat a small offering placed on the ground?",
+          "options": [
+            "Walk around it",
+            "Move it with your foot",
+            "Step over it",
+            "Pick it up for a photo"
+          ],
+          "correct_index": 0,
+          "explanation": "Avoid touching or stepping on offerings; walk around respectfully."
+        },
+        {
+          "id": "q_bali_09",
+          "question": "What is a warung?",
+          "options": [
+            "A small local shop or eatery",
+            "A temple tower",
+            "A ferry ticket",
+            "A rice terrace"
+          ],
+          "correct_index": 0,
+          "explanation": "Warung is a common term for a small local shop or food place."
+        },
+        {
+          "id": "q_bali_10",
+          "question": "Which currency is used in Bali?",
+          "options": [
+            "Indonesian rupiah",
+            "Thai baht",
+            "Malaysian ringgit",
+            "US dollar"
+          ],
+          "correct_index": 0,
+          "explanation": "Bali is part of Indonesia, which uses the Indonesian rupiah."
+        },
+        {
+          "id": "q_bali_11",
+          "question": "Which sea borders Bali to the south?",
+          "options": [
+            "Indian Ocean",
+            "Baltic Sea",
+            "Mediterranean Sea",
+            "Black Sea"
+          ],
+          "correct_index": 0,
+          "explanation": "Bali’s southern coast faces the Indian Ocean."
+        },
+        {
+          "id": "q_bali_12",
+          "question": "Which airport serves Bali?",
+          "options": [
+            "Ngurah Rai International Airport",
+            "Juanda International Airport",
+            "Soekarno-Hatta only",
+            "Lombok International Airport"
+          ],
+          "correct_index": 0,
+          "explanation": "Ngurah Rai International Airport is Bali’s main airport."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "id": "fact_bali_1",
+      "topic": "Ubud",
+      "fact": "Ubud is an inland town known for arts, performances, and surrounding villages."
+    },
+    {
+      "id": "fact_bali_2",
+      "topic": "Tanah Lot",
+      "fact": "Tanah Lot is a coastal temple on a rocky sea formation; sea access depends on tides."
+    },
+    {
+      "id": "fact_bali_3",
+      "topic": "Uluwatu",
+      "fact": "Uluwatu Temple stands on a cliff above the Indian Ocean."
+    },
+    {
+      "id": "fact_bali_4",
+      "topic": "Canang Sari",
+      "fact": "Palm-leaf offerings are part of daily Balinese Hindu practice."
+    },
+    {
+      "id": "fact_bali_5",
+      "topic": "Language",
+      "fact": "Bahasa Indonesia is the national language; Balinese is also spoken on the island."
+    },
+    {
+      "id": "fact_bali_06",
+      "topic": "Ngurah Rai Airport",
+      "fact": "Ngurah Rai International Airport serves Bali near the island’s southern resort areas."
+    },
+    {
+      "id": "fact_bali_07",
+      "topic": "Kecak",
+      "fact": "Kecak is a Balinese performance tradition featuring a rhythmic vocal chorus."
+    },
+    {
+      "id": "fact_bali_08",
+      "topic": "Subak",
+      "fact": "Subak is the traditional cooperative irrigation system associated with Bali’s rice terraces."
+    }
+  ]
+}

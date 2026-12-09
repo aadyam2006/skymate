@@ -4,17 +4,18 @@
     "destination_id": "london",
     "name": "London",
     "country": "United Kingdom",
-    "version": 4,
+    "version": 6,
     "schema_version": "1.0.0",
     "created_at": "2026-11-19T12:00:00Z",
-    "size_bytes": 175000,
-    "checksum_sha256": "london_sha256_verified",
+    "size_bytes": 126976,
+    "checksum_sha256": "145f38c9ca89577a2acf2e3b7432c6f7db49d4c6e83eeab15e50619803da418a",
     "capabilities": {
       "offline_fts": true,
       "offline_slm_rag": true,
       "offline_maps": true,
       "audio_phrases": false
-    }
+    },
+    "checksum_file": "london_uk_v1.sqlite"
   },
   "overview": {
     "tagline": "A historic global crossroads of royal heritage, West End theater, and iconic red double-decker buses.",
@@ -36,12 +37,16 @@
       "dos": [
         "Always stand on the RIGHT on London Underground (Tube) escalators—the left is strictly for walking.",
         "Queue politely in single file at bus stops, ticket counters, and cafes.",
-        "Mind the Gap between the train and the platform when boarding the Tube."
+        "Mind the Gap between the train and the platform when boarding the Tube.",
+        "Queue patiently and let passengers leave trains before boarding.",
+        "Stand on the right side of Underground escalators and keep the left side clear."
       ],
       "donts": [
         "Never try to engage in loud conversation in the quiet carriages on commuter trains.",
         "Do not stand on the left of Tube escalators unless you want commuters calling out 'excuse me!'",
-        "Do not call Big Ben a clock tower; Big Ben is technically the 13.7-ton bell inside the Elizabeth Tower."
+        "Do not call Big Ben a clock tower; Big Ben is technically the 13.7-ton bell inside the Elizabeth Tower.",
+        "Do not block station gates or walkways while checking your phone.",
+        "Do not assume a tip is required everywhere; check the bill and venue policy."
       ]
     },
     "best_time_to_visit": "Spring and early autumn are often comfortable for walking; weather changes quickly.",
@@ -122,6 +127,58 @@
       "nearest_transit": "Heathrow Terminal 5 station (Elizabeth Line & Heathrow Express)",
       "description": "Directly connected to Terminal 5. Award-winning French luxury spa, soundproof rooms with thick blackout curtains, and upscale dining.",
       "tips": "Step off a transatlantic flight and be in a hot hydrotherapy pool in 15 minutes."
+    },
+    {
+      "id": "stay_area_london_westminster",
+      "name": "Stay in Westminster",
+      "neighborhood": "Westminster",
+      "tier": "Neighborhood guide",
+      "guide_type": "area",
+      "price_night": "Compare current provider rates",
+      "rating": null,
+      "airport_distance": "Varies by property; check the current route from your airport.",
+      "nearest_transit": "Choose a property near the transit line that fits your itinerary.",
+      "description": "Central for Parliament, Westminster Abbey, and major visitor sights.",
+      "tips": "Compare rates carefully and check walking distance to the nearest Tube station."
+    },
+    {
+      "id": "stay_area_london_south_bank",
+      "name": "Stay in South Bank",
+      "neighborhood": "South Bank",
+      "tier": "Neighborhood guide",
+      "guide_type": "area",
+      "price_night": "Compare current provider rates",
+      "rating": null,
+      "airport_distance": "Varies by property; check the current route from your airport.",
+      "nearest_transit": "Choose a property near the transit line that fits your itinerary.",
+      "description": "A riverside base near cultural venues, bridges, and central walking routes.",
+      "tips": "Check event calendars and evening transport for your exact address."
+    },
+    {
+      "id": "stay_area_london_king_s_cross",
+      "name": "Stay in King’s Cross",
+      "neighborhood": "King’s Cross",
+      "tier": "Neighborhood guide",
+      "guide_type": "area",
+      "price_night": "Compare current provider rates",
+      "rating": null,
+      "airport_distance": "Varies by property; check the current route from your airport.",
+      "nearest_transit": "Choose a property near the transit line that fits your itinerary.",
+      "description": "A major rail and Tube hub with direct links across London and beyond.",
+      "tips": "Look at recent street-level reviews and distance from the station entrance."
+    },
+    {
+      "id": "stay_area_london_bloomsbury",
+      "name": "Stay in Bloomsbury",
+      "neighborhood": "Bloomsbury",
+      "tier": "Neighborhood guide",
+      "guide_type": "area",
+      "price_night": "Compare current provider rates",
+      "rating": null,
+      "airport_distance": "Varies by property; check the current route from your airport.",
+      "nearest_transit": "Choose a property near the transit line that fits your itinerary.",
+      "description": "A central neighborhood near museums, university buildings, and several Tube lines.",
+      "tips": "Compare the exact station and walking route, especially with luggage."
     }
   ],
   "landmarks": [
@@ -244,39 +301,30 @@
       "name": "Traditional Fish and Chips",
       "local_name": "Chippy Fish & Chips",
       "category": "British Classic",
-      "price_estimate": "£9 - £16",
       "description": "Crisp beer-battered cod or haddock served with thick-cut chips, tartar sauce, mushy peas, and malt vinegar.",
-      "recommended_spots": [
-        "Poppies Fish & Chips (Spitalfields)",
-        "The Golden Hind (Marylebone)"
-      ],
-      "dietary": [
-        "Pescatarian"
-      ],
       "image_asset": "assets/images/london_fish_and_chips.jpg",
       "food_attributes": {
         "key_ingredients": "Battered fish and fried potatoes",
         "flavor_profile": "Crisp and savory",
-        "dietary_note": "Contains fish and often gluten; ask about fryer sharing."
-      }
+        "dietary_note": "Pescatarian"
+      },
+      "where_to_try": "Poppies Fish & Chips (Spitalfields), The Golden Hind (Marylebone)",
+      "price_range": "£9 - £16",
+      "dietary_notes": "Pescatarian"
     },
     {
       "id": "sunday_roast",
       "name": "Sunday Roast",
       "local_name": "Roast dinner",
       "category": "British Pub Classic",
-      "price_estimate": "Varies by pub",
       "price_range": "Varies by pub",
       "description": "A roast meal typically served with potatoes, vegetables, gravy, and often Yorkshire pudding.",
       "where_to_try": "Many pubs serve it on Sundays; menus and reservation needs vary.",
-      "recommended_spots": [
-        "Traditional pubs across London"
-      ],
       "dietary_notes": "Vegetarian and vegan roasts are widely offered; check menus.",
       "food_attributes": {
         "key_ingredients": "Roasted meat or vegetarian centre, potatoes, vegetables, and gravy",
         "flavor_profile": "Comforting and savory",
-        "dietary_note": "Ask whether gravy contains meat and if Yorkshire pudding is included."
+        "dietary_note": "Vegetarian and vegan roasts are widely offered; check menus."
       },
       "image_asset": "assets/images/guide_sunday_roast.jpg",
       "image_credit": "Acabashi · CC BY-SA 4.0 · Wikimedia Commons",
@@ -288,18 +336,14 @@
       "name": "Pie and Mash",
       "local_name": "Pie and mash",
       "category": "London Comfort Food",
-      "price_estimate": "Varies by shop",
       "price_range": "Varies by shop",
       "description": "A traditional London meal of savory pie and mashed potato, often served with parsley liquor.",
       "where_to_try": "Pie-and-mash shops and traditional cafes.",
-      "recommended_spots": [
-        "Traditional pie-and-mash shops in East London"
-      ],
       "dietary_notes": "Ask about meat, dairy, and gravy ingredients.",
       "food_attributes": {
         "key_ingredients": "Savory pie, mashed potato, and parsley liquor",
         "flavor_profile": "Mild, hearty, savory",
-        "dietary_note": "Ask about meat, gluten, and dairy."
+        "dietary_note": "Ask about meat, dairy, and gravy ingredients."
       },
       "image_asset": "assets/images/guide_pie_mash.jpg",
       "image_credit": "Goddards Pies Limited · CC BY-SA 4.0 · Wikimedia Commons",
@@ -311,18 +355,14 @@
       "name": "Afternoon Tea",
       "local_name": "Cream tea service",
       "category": "Tea and Sweets",
-      "price_estimate": "Varies by venue",
       "price_range": "Varies by venue",
       "description": "A tea service commonly featuring tea, finger sandwiches, scones, and small cakes.",
       "where_to_try": "Hotel lounges, tea rooms, and cafes; bookings are often useful.",
-      "recommended_spots": [
-        "Tea rooms and hotel lounges"
-      ],
       "dietary_notes": "Ask about dietary substitutions when booking.",
       "food_attributes": {
         "key_ingredients": "Tea, small sandwiches, scones, and pastries",
         "flavor_profile": "A mix of savory and sweet",
-        "dietary_note": "Check dietary options and whether booking is needed."
+        "dietary_note": "Ask about dietary substitutions when booking."
       },
       "image_asset": "assets/images/guide_afternoon_tea.jpg",
       "image_credit": "Funknendai · CC0 · Wikimedia Commons",
@@ -333,9 +373,11 @@
   "phrases": [
     {
       "english": "Thank you / goodbye",
-      "phrase": "Cheers",
-      "pronunciation": "Used casually for thanks, parting, or toast",
-      "category": "British Slang"
+      "category": "British Slang",
+      "translated": "Cheers",
+      "phonetic": "Used casually for thanks, parting, or toast",
+      "context_tip": "",
+      "id": "phrase_london_thank_you_goodbye"
     },
     {
       "id": "phrase_london_02",
@@ -422,7 +464,7 @@
     {
       "id": "quiz_london_guide",
       "title": "London Travel & Culture Quiz",
-      "difficulty": "mixed",
+      "difficulty": "medium",
       "questions": [
         {
           "id": "q_london_1",
@@ -519,6 +561,54 @@
           ],
           "correct_index": 0,
           "explanation": "The British Museum is in Bloomsbury, central London."
+        },
+        {
+          "id": "q_london_09",
+          "question": "Which river runs through London?",
+          "options": [
+            "Thames",
+            "Seine",
+            "Tiber",
+            "Danube"
+          ],
+          "correct_index": 0,
+          "explanation": "The Thames runs through central London."
+        },
+        {
+          "id": "q_london_10",
+          "question": "Where does the UK Parliament meet?",
+          "options": [
+            "Palace of Westminster",
+            "Tower of London",
+            "Buckingham Palace",
+            "St Paul’s Cathedral"
+          ],
+          "correct_index": 0,
+          "explanation": "The Houses of Parliament meet at the Palace of Westminster."
+        },
+        {
+          "id": "q_london_11",
+          "question": "What does ‘cheers’ commonly mean in casual British English?",
+          "options": [
+            "Thanks",
+            "Good morning only",
+            "Excuse me only",
+            "Where is the station?"
+          ],
+          "correct_index": 0,
+          "explanation": "In informal conversation, cheers is often used as a casual thank-you."
+        },
+        {
+          "id": "q_london_12",
+          "question": "What is a classic London black cab?",
+          "options": [
+            "A licensed city taxi",
+            "A river boat",
+            "A Tube train",
+            "A bicycle hire station"
+          ],
+          "correct_index": 0,
+          "explanation": "Black cab is a familiar term for London’s licensed taxi service."
         }
       ]
     }
@@ -548,6 +638,21 @@
       "id": "fact_london_5",
       "topic": "Emergency",
       "fact": "999 is the UK emergency number; 112 also works."
+    },
+    {
+      "id": "fact_london_06",
+      "topic": "River Thames",
+      "fact": "The River Thames runs through central London and past many well-known landmarks."
+    },
+    {
+      "id": "fact_london_07",
+      "topic": "Westminster",
+      "fact": "The Palace of Westminster is the meeting place of the UK Parliament."
+    },
+    {
+      "id": "fact_london_08",
+      "topic": "Museum",
+      "fact": "The British Museum’s collection spans cultures and periods from around the world."
     }
   ]
 }
