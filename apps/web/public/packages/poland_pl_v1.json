@@ -1,0 +1,810 @@
+{
+  "manifest": {
+    "package_id": "poland_pl_v1",
+    "destination_id": "poland",
+    "name": "Poland",
+    "country": "Poland",
+    "version": 1,
+    "schema_version": "1.0.0",
+    "created_at": "2026-12-10T00:00:00Z",
+    "size_bytes": 122880,
+    "checksum_sha256": "54a974213ca2a79e5833b8827b326a5e777789591ebf8291afdb8c7f9dc76e05",
+    "checksum_file": "poland_pl_v1.sqlite",
+    "coverage_scope": "country",
+    "capabilities": {
+      "offline_fts": true,
+      "offline_maps": true,
+      "audio_phrases": false
+    }
+  },
+  "overview": {
+    "tagline": "Historic cities, regional food and landscapes from coast to mountains.",
+    "summary": "Country-level starter guide spanning Warsaw, Kraków, the Baltic coast, western cities, forests and southern mountains. Distances are substantial; use intercity rail and buses and check schedules. At memorial sites, follow visitor rules and behave respectfully. Check entry requirements and seasonal mountain and park guidance.",
+    "currency": {
+      "name": "Polish złoty",
+      "code": "PLN",
+      "symbol": "zł",
+      "tipping_culture": "Tipping is discretionary; check the bill and local expectations."
+    },
+    "language": "Polish is the official language. English is used in many visitor settings, especially larger cities, but availability varies. Phrases use standard Polish.",
+    "timezone": "Central European Time with seasonal daylight saving.",
+    "emergency_numbers": {
+      "national_emergency": "112 (general emergency); 999 ambulance; 998 fire; 997 police",
+      "note": "112 is the general emergency number."
+    },
+    "getting_around": "Intercity trains and buses link major cities; local transit varies by region. Check current schedules, platform information and mountain transport.",
+    "travel_permits": "Entry requirements depend on nationality; check current Polish and Schengen rules. Some museums and memorials require timed entry; follow site-specific visitor guidance.",
+    "cultural_dos_and_donts": {
+      "dos": [
+        "Reserve timed-entry sites where required.",
+        "Follow visitor rules and behave respectfully at memorial sites.",
+        "Check mountain weather and use marked trails.",
+        "Ask about allergens; dishes vary by region and recipe."
+      ],
+      "donts": [
+        "Do not take photos where prohibited or behave disrespectfully at memorials.",
+        "Do not leave marked routes in national parks.",
+        "Do not assume regional transport or hours are the same everywhere."
+      ]
+    }
+  },
+  "landmarks": [
+    {
+      "id": "pl_warsaw",
+      "name": "Warsaw Old Town",
+      "category": "UNESCO historic centre",
+      "description": "Rebuilt historic centre and castle square in Poland’s capital.",
+      "neighborhood": "Mazovia",
+      "coordinates": {
+        "lat": 52.249,
+        "lng": 21.012
+      },
+      "estimated_duration_hours": 4,
+      "tips": [
+        "Check current opening, transport and booking information.",
+        "Follow site-specific visitor and safety guidance."
+      ],
+      "tags": [
+        "Mazovia",
+        "UNESCO historic centre"
+      ],
+      "source_id": "unesco"
+    },
+    {
+      "id": "pl_wawel",
+      "name": "Wawel Hill and Castle",
+      "category": "Royal heritage",
+      "description": "Historic castle and cathedral complex above the Vistula in Kraków.",
+      "neighborhood": "Lesser Poland",
+      "coordinates": {
+        "lat": 50.054,
+        "lng": 19.936
+      },
+      "estimated_duration_hours": 4,
+      "tips": [
+        "Check current opening, transport and booking information.",
+        "Follow site-specific visitor and safety guidance."
+      ],
+      "tags": [
+        "Lesser Poland",
+        "Royal heritage"
+      ],
+      "source_id": "tourism"
+    },
+    {
+      "id": "pl_krakow",
+      "name": "Kraków Old Town",
+      "category": "Historic centre",
+      "description": "Medieval central square, historic streets and cultural institutions.",
+      "neighborhood": "Lesser Poland",
+      "coordinates": {
+        "lat": 50.062,
+        "lng": 19.937
+      },
+      "estimated_duration_hours": 4,
+      "tips": [
+        "Check current opening, transport and booking information.",
+        "Follow site-specific visitor and safety guidance."
+      ],
+      "tags": [
+        "Lesser Poland",
+        "Historic centre"
+      ],
+      "source_id": "tourism"
+    },
+    {
+      "id": "pl_wieliczka",
+      "name": "Wieliczka Salt Mine",
+      "category": "UNESCO mine",
+      "description": "Historic underground mine near Kraków with chambers carved in salt.",
+      "neighborhood": "Lesser Poland",
+      "coordinates": {
+        "lat": 49.983,
+        "lng": 20.055
+      },
+      "estimated_duration_hours": 4,
+      "tips": [
+        "Check current opening, transport and booking information.",
+        "Follow site-specific visitor and safety guidance."
+      ],
+      "tags": [
+        "Lesser Poland",
+        "UNESCO mine"
+      ],
+      "source_id": "unesco"
+    },
+    {
+      "id": "pl_gdansk",
+      "name": "Gdańsk Main Town",
+      "category": "Historic port",
+      "description": "Reconstructed historic streets and waterfront in a Baltic port city.",
+      "neighborhood": "Pomerania",
+      "coordinates": {
+        "lat": 54.349,
+        "lng": 18.653
+      },
+      "estimated_duration_hours": 4,
+      "tips": [
+        "Check current opening, transport and booking information.",
+        "Follow site-specific visitor and safety guidance."
+      ],
+      "tags": [
+        "Pomerania",
+        "Historic port"
+      ],
+      "source_id": "tourism"
+    },
+    {
+      "id": "pl_malbork",
+      "name": "Malbork Castle",
+      "category": "UNESCO castle",
+      "description": "Large medieval brick castle complex built by the Teutonic Order.",
+      "neighborhood": "Pomerania",
+      "coordinates": {
+        "lat": 54.04,
+        "lng": 19.027
+      },
+      "estimated_duration_hours": 4,
+      "tips": [
+        "Check current opening, transport and booking information.",
+        "Follow site-specific visitor and safety guidance."
+      ],
+      "tags": [
+        "Pomerania",
+        "UNESCO castle"
+      ],
+      "source_id": "unesco"
+    },
+    {
+      "id": "pl_wroclaw",
+      "name": "Wrocław old town",
+      "category": "Historic city",
+      "description": "Market square, islands and historic architecture on the Oder River.",
+      "neighborhood": "Lower Silesia",
+      "coordinates": {
+        "lat": 51.11,
+        "lng": 17.032
+      },
+      "estimated_duration_hours": 4,
+      "tips": [
+        "Check current opening, transport and booking information.",
+        "Follow site-specific visitor and safety guidance."
+      ],
+      "tags": [
+        "Lower Silesia",
+        "Historic city"
+      ],
+      "source_id": "tourism"
+    },
+    {
+      "id": "pl_torun",
+      "name": "Toruń Old Town",
+      "category": "UNESCO medieval town",
+      "description": "Medieval centre associated with Copernicus and gingerbread traditions.",
+      "neighborhood": "Kuyavia-Pomerania",
+      "coordinates": {
+        "lat": 53.01,
+        "lng": 18.605
+      },
+      "estimated_duration_hours": 4,
+      "tips": [
+        "Check current opening, transport and booking information.",
+        "Follow site-specific visitor and safety guidance."
+      ],
+      "tags": [
+        "Kuyavia-Pomerania",
+        "UNESCO medieval town"
+      ],
+      "source_id": "unesco"
+    },
+    {
+      "id": "pl_bialowieza",
+      "name": "Białowieża National Park",
+      "category": "Primeval forest",
+      "description": "Protected forest landscape part of a transnational UNESCO property.",
+      "neighborhood": "Podlaskie",
+      "coordinates": {
+        "lat": 52.7,
+        "lng": 23.85
+      },
+      "estimated_duration_hours": 4,
+      "tips": [
+        "Check current opening, transport and booking information.",
+        "Follow site-specific visitor and safety guidance."
+      ],
+      "tags": [
+        "Podlaskie",
+        "Primeval forest"
+      ],
+      "source_id": "unesco"
+    },
+    {
+      "id": "pl_tatras",
+      "name": "Tatra National Park",
+      "category": "Mountain park",
+      "description": "High mountain region around Zakopane, with marked routes and variable conditions.",
+      "neighborhood": "Lesser Poland",
+      "coordinates": {
+        "lat": 49.27,
+        "lng": 19.98
+      },
+      "estimated_duration_hours": 4,
+      "tips": [
+        "Check current opening, transport and booking information.",
+        "Follow site-specific visitor and safety guidance."
+      ],
+      "tags": [
+        "Lesser Poland",
+        "Mountain park"
+      ],
+      "source_id": "tourism"
+    },
+    {
+      "id": "pl_poznan",
+      "name": "Poznań Old Market Square",
+      "category": "Historic city",
+      "description": "Central square and historic city core in western Poland.",
+      "neighborhood": "Greater Poland",
+      "coordinates": {
+        "lat": 52.408,
+        "lng": 16.934
+      },
+      "estimated_duration_hours": 4,
+      "tips": [
+        "Check current opening, transport and booking information.",
+        "Follow site-specific visitor and safety guidance."
+      ],
+      "tags": [
+        "Greater Poland",
+        "Historic city"
+      ],
+      "source_id": "tourism"
+    },
+    {
+      "id": "pl_lodz",
+      "name": "Łódź city centre",
+      "category": "Industrial heritage",
+      "description": "Former textile city with industrial architecture and a long pedestrian high street.",
+      "neighborhood": "Łódź Voivodeship",
+      "coordinates": {
+        "lat": 51.759,
+        "lng": 19.456
+      },
+      "estimated_duration_hours": 4,
+      "tips": [
+        "Check current opening, transport and booking information.",
+        "Follow site-specific visitor and safety guidance."
+      ],
+      "tags": [
+        "Łódź Voivodeship",
+        "Industrial heritage"
+      ],
+      "source_id": "tourism"
+    }
+  ],
+  "foods": [
+    {
+      "id": "pl_pierogi",
+      "name": "Pierogi",
+      "category": "Dumplings",
+      "description": "Dumplings filled with potato and cheese, cabbage, meat, vegetables or fruit.",
+      "where_to_try": "Restaurants and milk bars",
+      "dietary_notes": "Wheat dough; fillings may contain dairy, meat or other allergens.",
+      "source_id": "food"
+    },
+    {
+      "id": "pl_zurek",
+      "name": "Żurek",
+      "category": "Soup",
+      "description": "Sour rye-based soup often served with sausage or egg.",
+      "where_to_try": "Traditional restaurants",
+      "dietary_notes": "May contain rye/gluten, meat, egg and dairy.",
+      "source_id": "food"
+    },
+    {
+      "id": "pl_bigos",
+      "name": "Bigos",
+      "category": "Stew",
+      "description": "Slow-cooked stew with sauerkraut, cabbage and assorted meats.",
+      "where_to_try": "Home-style restaurants",
+      "dietary_notes": "Contains meat; recipe varies.",
+      "source_id": "food"
+    },
+    {
+      "id": "pl_oscypek",
+      "name": "Oscypek",
+      "category": "Smoked cheese",
+      "description": "Smoked sheep-milk cheese associated with the Podhale mountain region.",
+      "where_to_try": "Mountain markets",
+      "dietary_notes": "Contains dairy.",
+      "source_id": "food"
+    },
+    {
+      "id": "pl_obwarzanek",
+      "name": "Obwarzanek krakowski",
+      "category": "Bread ring",
+      "description": "Braided ring bread associated with Kraków and sold by street vendors.",
+      "where_to_try": "Kraków street stalls",
+      "dietary_notes": "Contains wheat/gluten; toppings may include sesame.",
+      "source_id": "food"
+    },
+    {
+      "id": "pl_pyry",
+      "name": "Pyry z gzikiem",
+      "category": "Potato dish",
+      "description": "Potatoes served with seasoned curd cheese, associated with Poznań.",
+      "where_to_try": "Poznań restaurants",
+      "dietary_notes": "Contains dairy.",
+      "source_id": "food"
+    },
+    {
+      "id": "pl_golabki",
+      "name": "Gołąbki",
+      "category": "Stuffed cabbage",
+      "description": "Cabbage leaves filled with rice and meat or other mixtures.",
+      "where_to_try": "Traditional restaurants",
+      "dietary_notes": "May contain meat, rice and tomato.",
+      "source_id": "food"
+    },
+    {
+      "id": "pl_barszcz",
+      "name": "Barszcz czerwony",
+      "category": "Beet soup",
+      "description": "Clear beet soup served plain or with small dumplings.",
+      "where_to_try": "Restaurants and holiday menus",
+      "dietary_notes": "May be vegetarian or meat-based; ask about stock.",
+      "source_id": "food"
+    },
+    {
+      "id": "pl_paczek",
+      "name": "Pączki",
+      "category": "Filled doughnut",
+      "description": "Fried doughnut commonly filled with jam or custard.",
+      "where_to_try": "Bakeries nationwide",
+      "dietary_notes": "Usually contains wheat, dairy and egg.",
+      "source_id": "food"
+    },
+    {
+      "id": "pl_sernik",
+      "name": "Sernik",
+      "category": "Cheesecake",
+      "description": "Baked cheesecake with regional variations in base and toppings.",
+      "where_to_try": "Cafés and bakeries",
+      "dietary_notes": "Contains dairy, egg and often wheat.",
+      "source_id": "food"
+    }
+  ],
+  "phrases": [
+    {
+      "id": "pl_phrase_01",
+      "category": "Polish",
+      "english": "Hello",
+      "translated": "Cześć",
+      "phonetic": "",
+      "context_tip": "Informal greeting."
+    },
+    {
+      "id": "pl_phrase_02",
+      "category": "Polish",
+      "english": "Good morning",
+      "translated": "Dzień dobry",
+      "phonetic": "",
+      "context_tip": "Polite daytime greeting."
+    },
+    {
+      "id": "pl_phrase_03",
+      "category": "Polish",
+      "english": "Goodbye",
+      "translated": "Do widzenia",
+      "phonetic": "",
+      "context_tip": "Polite farewell."
+    },
+    {
+      "id": "pl_phrase_04",
+      "category": "Polish",
+      "english": "Thank you",
+      "translated": "Dziękuję",
+      "phonetic": "",
+      "context_tip": "Common thanks."
+    },
+    {
+      "id": "pl_phrase_05",
+      "category": "Polish",
+      "english": "Please / here you are",
+      "translated": "Proszę",
+      "phonetic": "",
+      "context_tip": "Meaning depends on context."
+    },
+    {
+      "id": "pl_phrase_06",
+      "category": "Polish",
+      "english": "Excuse me",
+      "translated": "Przepraszam",
+      "phonetic": "",
+      "context_tip": "Apologize or get attention."
+    },
+    {
+      "id": "pl_phrase_07",
+      "category": "Polish",
+      "english": "Do you speak English?",
+      "translated": "Czy mówi Pan/Pani po angielsku?",
+      "phonetic": "",
+      "context_tip": "Formal singular; choose an appropriate form."
+    },
+    {
+      "id": "pl_phrase_08",
+      "category": "Polish",
+      "english": "Where is the station?",
+      "translated": "Gdzie jest dworzec?",
+      "phonetic": "",
+      "context_tip": "Useful for directions."
+    },
+    {
+      "id": "pl_phrase_09",
+      "category": "Polish",
+      "english": "Where is the toilet?",
+      "translated": "Gdzie jest toaleta?",
+      "phonetic": "",
+      "context_tip": "Useful at a venue."
+    },
+    {
+      "id": "pl_phrase_10",
+      "category": "Polish",
+      "english": "Could I have the menu?",
+      "translated": "Czy mogę prosić o menu?",
+      "phonetic": "",
+      "context_tip": "Polite restaurant request."
+    },
+    {
+      "id": "pl_phrase_11",
+      "category": "Polish",
+      "english": "Does this contain nuts?",
+      "translated": "Czy to zawiera orzechy?",
+      "phonetic": "",
+      "context_tip": "Name allergy and ask about cross-contact."
+    },
+    {
+      "id": "pl_phrase_12",
+      "category": "Polish",
+      "english": "I need help",
+      "translated": "Potrzebuję pomocy",
+      "phonetic": "",
+      "context_tip": "Call 112 for emergencies."
+    }
+  ],
+  "facts": [
+    {
+      "id": "pl_fact_01",
+      "topic": "Geography",
+      "fact": "Poland stretches from the Baltic coast through plains to southern mountain regions."
+    },
+    {
+      "id": "pl_fact_02",
+      "topic": "Language",
+      "fact": "Polish is the official language."
+    },
+    {
+      "id": "pl_fact_03",
+      "topic": "Currency",
+      "fact": "Poland uses the złoty (PLN), not the euro."
+    },
+    {
+      "id": "pl_fact_04",
+      "topic": "Emergency",
+      "fact": "112 is the general emergency number."
+    },
+    {
+      "id": "pl_fact_05",
+      "topic": "Transport",
+      "fact": "Rail and buses link major cities; check current timetables."
+    },
+    {
+      "id": "pl_fact_06",
+      "topic": "Food",
+      "fact": "Polish cuisine varies regionally; pierogi have many savory and sweet fillings."
+    },
+    {
+      "id": "pl_fact_07",
+      "topic": "Heritage",
+      "fact": "Poland has UNESCO-listed historic centres, castles and natural landscapes."
+    },
+    {
+      "id": "pl_fact_08",
+      "topic": "Outdoors",
+      "fact": "Mountain and forest trips need current weather and safety information."
+    }
+  ],
+  "hotels": [
+    {
+      "id": "pl_area_1",
+      "name": "Warsaw and Mazovia",
+      "neighborhood": "Warsaw and Mazovia",
+      "tier": "Area guide",
+      "price_night": "Compare current rates with providers",
+      "rating": null,
+      "airport_distance": "Confirm route and journey time for the exact address",
+      "nearest_transit": "Check current local operator information",
+      "description": "Capital museums and major rail connections.",
+      "tips": "Book popular museums and check transit."
+    },
+    {
+      "id": "pl_area_2",
+      "name": "Kraków and Lesser Poland",
+      "neighborhood": "Kraków and Lesser Poland",
+      "tier": "Area guide",
+      "price_night": "Compare current rates with providers",
+      "rating": null,
+      "airport_distance": "Confirm route and journey time for the exact address",
+      "nearest_transit": "Check current local operator information",
+      "description": "Historic centre, nearby salt mine and mountain access.",
+      "tips": "Reserve timed entry and plan mountain transport."
+    },
+    {
+      "id": "pl_area_3",
+      "name": "Gdańsk and Pomerania",
+      "neighborhood": "Gdańsk and Pomerania",
+      "tier": "Area guide",
+      "price_night": "Compare current rates with providers",
+      "rating": null,
+      "airport_distance": "Confirm route and journey time for the exact address",
+      "nearest_transit": "Check current local operator information",
+      "description": "Baltic port heritage and coast.",
+      "tips": "Check seasonal coastal schedules."
+    },
+    {
+      "id": "pl_area_4",
+      "name": "Wrocław and Lower Silesia",
+      "neighborhood": "Wrocław and Lower Silesia",
+      "tier": "Area guide",
+      "price_night": "Compare current rates with providers",
+      "rating": null,
+      "airport_distance": "Confirm route and journey time for the exact address",
+      "nearest_transit": "Check current local operator information",
+      "description": "Historic city base for architecture and nature.",
+      "tips": "Check intercity rail and local transit."
+    }
+  ],
+  "airports": [
+    {
+      "id": "pl_air_waw",
+      "name": "Warsaw Chopin Airport",
+      "code": "WAW",
+      "distance_to_center": "Rail and bus connect Warsaw; confirm journey time.",
+      "express_train": "Check current airport rail and bus services.",
+      "taxi_estimate": "Use official ranks or licensed providers; confirm fare and destination.",
+      "arrival_tips": "Confirm terminal and city-bound route."
+    },
+    {
+      "id": "pl_air_krk",
+      "name": "Kraków John Paul II Airport",
+      "code": "KRK",
+      "distance_to_center": "Rail and bus serve Kraków; check current services.",
+      "express_train": "Check current train and bus schedules.",
+      "taxi_estimate": "Use official ranks or licensed providers; confirm fare and destination.",
+      "arrival_tips": "Verify schedule and ticketing."
+    },
+    {
+      "id": "pl_air_gdn",
+      "name": "Gdańsk Lech Wałęsa Airport",
+      "code": "GDN",
+      "distance_to_center": "Serves the Tri-City region; confirm route.",
+      "express_train": "Check current rail and bus connections.",
+      "taxi_estimate": "Use official ranks or licensed providers; confirm fare and destination.",
+      "arrival_tips": "Confirm city destination."
+    },
+    {
+      "id": "pl_air_wro",
+      "name": "Wrocław Airport",
+      "code": "WRO",
+      "distance_to_center": "Journey to centre varies by service.",
+      "express_train": "Check current bus information.",
+      "taxi_estimate": "Use official ranks or licensed providers; confirm fare and destination.",
+      "arrival_tips": "Verify current airport bus service."
+    }
+  ],
+  "content_sources": [
+    {
+      "id": "tourism",
+      "title": "Poland Travel",
+      "url": "https://www.poland.travel/en/",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "food",
+      "title": "Poland Travel: Flavours of Polish cuisine",
+      "url": "https://www.poland.travel/en/flavours-of-polish-cuisine/",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "unesco",
+      "title": "UNESCO: Poland",
+      "url": "https://whc.unesco.org/en/statesparties/pl/",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "trains",
+      "title": "Poland Travel: Timetables",
+      "url": "https://www.poland.travel/en/timetables/",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "emergency",
+      "title": "Poland Travel: Travel tips",
+      "url": "https://herway.poland.travel/travel-tips-for-poland/",
+      "checked_on": "2026-12-10"
+    }
+  ],
+  "quizzes": [
+    {
+      "id": "poland_travel_quiz_v1",
+      "title": "Poland Places, Food & Travel Basics",
+      "difficulty": "medium",
+      "questions": [
+        {
+          "id": "pl_q01",
+          "question": "What is Poland’s general emergency number?",
+          "options": [
+            "112",
+            "911",
+            "999 only",
+            "110"
+          ],
+          "correct_index": 0,
+          "explanation": "112 is the general emergency number."
+        },
+        {
+          "id": "pl_q02",
+          "question": "Which city is Poland’s capital?",
+          "options": [
+            "Warsaw",
+            "Kraków",
+            "Gdańsk",
+            "Wrocław"
+          ],
+          "correct_index": 0,
+          "explanation": "Warsaw is the capital."
+        },
+        {
+          "id": "pl_q03",
+          "question": "What are pierogi?",
+          "options": [
+            "Filled dumplings",
+            "Soup",
+            "Bread rings",
+            "Cheese"
+          ],
+          "correct_index": 0,
+          "explanation": "Pierogi are dumplings with varied fillings."
+        },
+        {
+          "id": "pl_q04",
+          "question": "Where is Wawel Castle?",
+          "options": [
+            "Kraków",
+            "Warsaw",
+            "Gdańsk",
+            "Poznań"
+          ],
+          "correct_index": 0,
+          "explanation": "Wawel is in Kraków."
+        },
+        {
+          "id": "pl_q05",
+          "question": "What does “Dziękuję” mean?",
+          "options": [
+            "Thank you",
+            "Goodbye",
+            "Station",
+            "Help"
+          ],
+          "correct_index": 0,
+          "explanation": "Dziękuję means thank you."
+        },
+        {
+          "id": "pl_q06",
+          "question": "What is important at memorial sites?",
+          "options": [
+            "Follow site rules and act respectfully",
+            "Ignore signs",
+            "Touch artifacts",
+            "Use flash everywhere"
+          ],
+          "correct_index": 0,
+          "explanation": "Memorials require respectful conduct."
+        },
+        {
+          "id": "pl_q07",
+          "question": "Which food is associated with Kraków street vendors?",
+          "options": [
+            "Obwarzanek krakowski",
+            "Sklandrausis",
+            "Smørrebrød",
+            "Kanelbulle"
+          ],
+          "correct_index": 0,
+          "explanation": "Obwarzanek is a Kraków bread ring."
+        },
+        {
+          "id": "pl_q08",
+          "question": "Which region is associated with oscypek?",
+          "options": [
+            "Podhale",
+            "Mazovia",
+            "Pomerania",
+            "Łódź"
+          ],
+          "correct_index": 0,
+          "explanation": "Oscypek is a smoked sheep cheese from the mountains."
+        },
+        {
+          "id": "pl_q09",
+          "question": "What is żurek?",
+          "options": [
+            "Sour rye-based soup",
+            "Berry cake",
+            "Potato pancake",
+            "Fish sandwich"
+          ],
+          "correct_index": 0,
+          "explanation": "Żurek is a sour soup."
+        },
+        {
+          "id": "pl_q10",
+          "question": "What should hikers check before a Tatra trip?",
+          "options": [
+            "Weather and trail conditions",
+            "Only city transit",
+            "Nothing",
+            "An old forecast"
+          ],
+          "correct_index": 0,
+          "explanation": "Mountain conditions vary quickly."
+        },
+        {
+          "id": "pl_q11",
+          "question": "What is bigos?",
+          "options": [
+            "Cabbage and meat stew",
+            "Cheese pastry",
+            "Cold beet soup",
+            "Dumpling"
+          ],
+          "correct_index": 0,
+          "explanation": "Bigos is a slow-cooked stew."
+        },
+        {
+          "id": "pl_q12",
+          "question": "What does “Proszę” often mean?",
+          "options": [
+            "Please / here you are",
+            "Good morning",
+            "Station",
+            "I am lost"
+          ],
+          "correct_index": 0,
+          "explanation": "Meaning depends on context."
+        }
+      ]
+    }
+  ]
+}
