@@ -1,0 +1,862 @@
+{
+  "manifest": {
+    "package_id": "thailand_th_v1",
+    "destination_id": "thailand",
+    "name": "Thailand",
+    "country": "Thailand",
+    "version": 1,
+    "schema_version": "1.0.0",
+    "created_at": "2026-12-09T00:00:00Z",
+    "size_bytes": 143360,
+    "checksum_sha256": "c274e92fc9a6a349bb4495152d4ff747088d5126c497a7b33a3008344b2b9198",
+    "checksum_file": "thailand_th_v1.sqlite",
+    "capabilities": {
+      "offline_fts": true,
+      "offline_maps": true,
+      "audio_phrases": false
+    }
+  },
+  "overview": {
+    "tagline": "Temple cities, northern highlands, island coastlines, and distinctive regional food.",
+    "summary": "A country-level starter guide spanning Thailand's central, northern and southern regions. Routes, weather, local customs and food vary across the country. Confirm current access, transport, opening information and local conditions before travelling.",
+    "currency": {
+      "name": "Thai baht",
+      "code": "THB",
+      "symbol": "฿",
+      "tipping_culture": "Tipping is not uniform across every service or venue. Check for service charges and use your judgment; this guide does not prescribe a universal percentage."
+    },
+    "language": "Thai is the national language; regional languages and dialects are also used. These phrases use standard Thai with polite particles shown in common variants. Pronunciation is approximate.",
+    "timezone": "Thailand uses Indochina Time (UTC+7) year-round; confirm local time for your travel plans.",
+    "emergency_numbers": {
+      "police": "191 (emergency police)",
+      "ambulance": "1669 (emergency medical service)",
+      "fire": "199 (fire service)",
+      "tourist_police": "1155 (Tourist Police)",
+      "tourism_assistance": "1672 (Tourism Authority of Thailand assistance)"
+    },
+    "getting_around": "Thailand has domestic flights, intercity rail and buses, urban transit in some cities, ferries on selected routes and licensed taxis. Check current timetables, fares, weather and service notices with the operator, especially for island transfers and mountain routes.",
+    "travel_permits": "Entry rules depend on nationality, passport and trip details; check current Thai government and airline guidance. National parks and cultural sites can have separate entry, conservation or seasonal rules; check the relevant authority before travelling.",
+    "cultural_dos_and_donts": {
+      "dos": [
+        "Use a polite greeting and the appropriate polite particle when speaking Thai; when unsure, keep interactions respectful.",
+        "Dress modestly and follow posted rules at temples and royal sites; some places require covered shoulders and knees.",
+        "Remove shoes where signs or local practice require it, especially in temple buildings and homes.",
+        "Ask before photographing people, ceremonies or private property.",
+        "Use licensed taxis or official transport and confirm the destination before departure.",
+        "Check current marine-park, trail and weather guidance before outdoor excursions."
+      ],
+      "donts": [
+        "Do not touch religious objects or climb on monuments unless a site explicitly permits it.",
+        "Do not point your feet toward people or sacred images when sitting in a temple.",
+        "Do not touch anyone's head; follow local cues for respectful interaction.",
+        "Do not assume a Thai dish is mild, vegetarian or allergy-safe from its name alone.",
+        "Do not ride or handle wildlife attractions without checking animal-welfare standards and local rules.",
+        "Do not rely on old screenshots for park closures, ferry schedules, fares or opening times."
+      ]
+    }
+  },
+  "landmarks": [
+    {
+      "id": "grand_palace_bangkok",
+      "name": "The Grand Palace",
+      "category": "Royal palace and temple complex",
+      "description": "A major Bangkok landmark with royal ceremonial buildings and the Temple of the Emerald Buddha within its compound.",
+      "neighborhood": "Phra Nakhon, Bangkok",
+      "coordinates": {
+        "lat": 13.75,
+        "lng": 100.4913
+      },
+      "estimated_duration_hours": 3,
+      "tips": [
+        "Check the Royal Household or Tourism Authority information for current access and dress rules.",
+        "Allow time for security and queues; avoid unofficial ticket sellers."
+      ],
+      "tags": [
+        "Bangkok",
+        "palace",
+        "temple",
+        "heritage"
+      ],
+      "source_id": "tat_grand_palace"
+    },
+    {
+      "id": "wat_arun",
+      "name": "Wat Arun (Temple of Dawn)",
+      "category": "Buddhist temple",
+      "description": "A prominent riverside temple in Bangkok, noted by Thailand's Tourism Authority among the city's important religious landmarks.",
+      "neighborhood": "Bangkok Yai, Bangkok",
+      "coordinates": {
+        "lat": 13.7437,
+        "lng": 100.4889
+      },
+      "estimated_duration_hours": 2,
+      "tips": [
+        "Dress modestly and follow signs and staff instructions in temple areas.",
+        "Check current opening and river-crossing information before your visit."
+      ],
+      "tags": [
+        "Bangkok",
+        "temple",
+        "Chao Phraya"
+      ],
+      "source_id": "tat_bangkok"
+    },
+    {
+      "id": "ayutthaya_historical_park",
+      "name": "Ayutthaya Historical Park",
+      "category": "Historic archaeological city",
+      "description": "The ruins of a former Siamese capital surrounded by rivers and recognized as a UNESCO World Heritage property.",
+      "neighborhood": "Phra Nakhon Si Ayutthaya",
+      "coordinates": {
+        "lat": 14.3567,
+        "lng": 100.5684
+      },
+      "estimated_duration_hours": 5,
+      "tips": [
+        "The park is spread across a broad area; plan transfers between monuments.",
+        "Check current access and conservation rules before entering individual sites."
+      ],
+      "tags": [
+        "Ayutthaya",
+        "historic city",
+        "UNESCO"
+      ],
+      "source_id": "unesco_ayutthaya"
+    },
+    {
+      "id": "sukhothai_historical_park",
+      "name": "Sukhothai Historical Park",
+      "category": "Historic archaeological city",
+      "description": "The central part of a UNESCO-listed serial property of historic towns associated with the early Sukhothai kingdom.",
+      "neighborhood": "Sukhothai Province",
+      "coordinates": {
+        "lat": 17.0166,
+        "lng": 99.7036
+      },
+      "estimated_duration_hours": 4,
+      "tips": [
+        "Consider the size of the park when planning how to move between monuments.",
+        "Check the official site for current opening and bicycle or tram availability."
+      ],
+      "tags": [
+        "Sukhothai",
+        "historic town",
+        "UNESCO"
+      ],
+      "source_id": "unesco_sukhothai"
+    },
+    {
+      "id": "si_thep_historical_park",
+      "name": "Ancient Town of Si Thep",
+      "category": "Archaeological town",
+      "description": "A three-part UNESCO World Heritage property representing Dvaravati cultural traditions in central Thailand.",
+      "neighborhood": "Si Thep District, Phetchabun",
+      "coordinates": {
+        "lat": 15.462,
+        "lng": 101.149
+      },
+      "estimated_duration_hours": 3,
+      "tips": [
+        "Check current access and transport options for the archaeological area and associated monuments.",
+        "Follow conservation boundaries and site guidance."
+      ],
+      "tags": [
+        "Si Thep",
+        "Dvaravati",
+        "UNESCO"
+      ],
+      "source_id": "unesco_si_thep"
+    },
+    {
+      "id": "doi_suthep_temple",
+      "name": "Wat Phra That Doi Suthep",
+      "category": "Buddhist temple",
+      "description": "A major Chiang Mai temple on Doi Suthep, known for Lanna architecture and its hilltop setting.",
+      "neighborhood": "Mueang Chiang Mai, Chiang Mai",
+      "coordinates": {
+        "lat": 18.8049,
+        "lng": 98.9213
+      },
+      "estimated_duration_hours": 3,
+      "tips": [
+        "Dress respectfully and check current transport options up the hill.",
+        "The site includes stairs and elevation; allow time and take care in wet weather."
+      ],
+      "tags": [
+        "Chiang Mai",
+        "Lanna",
+        "temple",
+        "mountain"
+      ],
+      "source_id": "tat_doi_suthep"
+    },
+    {
+      "id": "wat_rong_khun",
+      "name": "Wat Rong Khun (White Temple)",
+      "category": "Contemporary temple and art site",
+      "description": "A distinctive white temple complex in Chiang Rai designed by Thai artist Chalermchai Kositpipat.",
+      "neighborhood": "Mueang Chiang Rai, Chiang Rai",
+      "coordinates": {
+        "lat": 19.824,
+        "lng": 99.763
+      },
+      "estimated_duration_hours": 2,
+      "tips": [
+        "Check visitor access, photography restrictions and dress expectations before arrival.",
+        "Treat the temple as an active religious and cultural site, not only a photo stop."
+      ],
+      "tags": [
+        "Chiang Rai",
+        "temple",
+        "contemporary art"
+      ],
+      "source_id": "tat_chiang_rai"
+    },
+    {
+      "id": "phuket_old_town",
+      "name": "Phuket Old Town",
+      "category": "Historic town district",
+      "description": "A historic urban district with Sino-European architecture and a mix of community, museum and food experiences.",
+      "neighborhood": "Mueang Phuket, Phuket",
+      "coordinates": {
+        "lat": 7.8844,
+        "lng": 98.3923
+      },
+      "estimated_duration_hours": 3,
+      "tips": [
+        "Explore on foot and watch for traffic on narrow streets.",
+        "Check museum days and community tour availability before setting out."
+      ],
+      "tags": [
+        "Phuket",
+        "historic district",
+        "architecture"
+      ],
+      "source_id": "tat_phuket"
+    },
+    {
+      "id": "phang_nga_bay",
+      "name": "Phang Nga Bay",
+      "category": "Coastal and marine landscape",
+      "description": "A coastal national-park landscape with mangroves, islands, caves and distinctive limestone formations.",
+      "neighborhood": "Phang Nga Province",
+      "coordinates": {
+        "lat": 8.277,
+        "lng": 98.51
+      },
+      "estimated_duration_hours": 5,
+      "tips": [
+        "Use authorized boat operators and check marine-park rules and weather conditions.",
+        "Protect mangroves and wildlife and follow local boating guidance."
+      ],
+      "tags": [
+        "Phang Nga",
+        "islands",
+        "mangrove",
+        "national park"
+      ],
+      "source_id": "tat_phang_nga"
+    },
+    {
+      "id": "khao_yai_forest_complex",
+      "name": "Dong Phayayen-Khao Yai Forest Complex",
+      "category": "Protected forest landscape",
+      "description": "A large protected forest complex in Thailand's World Heritage list, encompassing connected forest and national-park areas.",
+      "neighborhood": "Nakhon Ratchasima and neighboring provinces",
+      "coordinates": {
+        "lat": 14.43,
+        "lng": 101.37
+      },
+      "estimated_duration_hours": 6,
+      "tips": [
+        "Check park notices, access points and trail conditions with the responsible park authority.",
+        "Stay on marked routes and follow wildlife safety instructions."
+      ],
+      "tags": [
+        "Khao Yai",
+        "national park",
+        "forest",
+        "UNESCO"
+      ],
+      "source_id": "unesco_thailand"
+    }
+  ],
+  "foods": [
+    {
+      "id": "pad_thai",
+      "name": "Pad Thai",
+      "category": "Stir-fried rice noodles",
+      "description": "Stir-fried rice noodles with a sweet-sour-savory sauce and a range of additions that vary by vendor.",
+      "where_to_try": "Street-food stalls and restaurants; specify your preferred protein and ask about sauce ingredients.",
+      "dietary_notes": "May include egg, fish sauce, dried shrimp, peanuts or other allergens; ask about shared woks and substitutions.",
+      "source_id": "tat_world_class_culinary"
+    },
+    {
+      "id": "tom_yum_kung",
+      "name": "Tom Yum Kung",
+      "category": "Spicy and sour prawn soup",
+      "description": "A fragrant hot-and-sour soup featuring prawns and herbs, with recipes and heat levels varying by region and cook.",
+      "where_to_try": "Thai restaurants and regional kitchens; ask how spicy the serving is.",
+      "dietary_notes": "Usually contains shellfish and may include fish sauce; confirm allergens and spice level.",
+      "source_id": "tat_tomyum"
+    },
+    {
+      "id": "som_tam",
+      "name": "Som Tam",
+      "category": "Green papaya salad",
+      "description": "A salad of shredded green papaya with a pounded dressing; ingredients and spice levels vary widely.",
+      "where_to_try": "Isan and Thai restaurants, markets and food stalls.",
+      "dietary_notes": "Often contains fish sauce, fermented seafood or peanuts and may be very spicy; ask about ingredients and preparation.",
+      "source_id": "tat_world_class_culinary"
+    },
+    {
+      "id": "mango_sticky_rice",
+      "name": "Mango sticky rice",
+      "category": "Dessert",
+      "description": "Ripe mango served with sweet sticky rice and coconut milk.",
+      "where_to_try": "Dessert stalls and restaurants when mango is in season; availability varies by season.",
+      "dietary_notes": "Often contains coconut and may include dairy or shared utensils; confirm ingredients and allergens.",
+      "source_id": "tat_world_class_culinary"
+    },
+    {
+      "id": "massaman_curry",
+      "name": "Massaman curry",
+      "category": "Coconut-based curry",
+      "description": "A southern Thai curry style commonly prepared with coconut milk, spices and potatoes; ingredients vary.",
+      "where_to_try": "Thai restaurants; ask about protein and spice level.",
+      "dietary_notes": "May contain peanuts, coconut, fish sauce or meat; confirm ingredients and cross-contact.",
+      "source_id": "tat_world_class_culinary"
+    },
+    {
+      "id": "ayutthaya_river_prawn",
+      "name": "Ayutthaya river prawns",
+      "category": "Freshwater seafood",
+      "description": "A regional specialty highlighted by the Tourism Authority of Thailand, often grilled and served with a dipping sauce.",
+      "where_to_try": "Restaurants in Phra Nakhon Si Ayutthaya; ask about the day's catch and preparation.",
+      "dietary_notes": "Contains shellfish; sauces may contain fish sauce, soy or other allergens. Confirm before ordering.",
+      "source_id": "tat_ayutthaya"
+    },
+    {
+      "id": "sukhothai_noodles",
+      "name": "Sukhothai noodles",
+      "category": "Noodle soup",
+      "description": "A local noodle dish described by TAT's foodie guide with broth, noodles, pork and regional toppings.",
+      "where_to_try": "Sukhothai noodle shops and markets; ask which version is served.",
+      "dietary_notes": "Common versions contain pork, peanuts, chili or fish sauce; confirm ingredients and allergies.",
+      "source_id": "tat_culinary"
+    },
+    {
+      "id": "khao_kriap_pak_mor",
+      "name": "Khao Kriap Pak Mor",
+      "category": "Steamed rice dumplings",
+      "description": "Steamed rice-flour dumplings described in TAT's Sukhothai food guide; fillings and toppings vary.",
+      "where_to_try": "Local Sukhothai restaurants and markets.",
+      "dietary_notes": "May contain pork, egg, sesame or coconut milk depending on style; confirm the filling and preparation.",
+      "source_id": "tat_culinary"
+    },
+    {
+      "id": "phuket_hokkien_noodles",
+      "name": "Phuket Hokkien noodles",
+      "category": "Wheat noodle dish",
+      "description": "A Phuket noodle dish featured in TAT's account of Old Phuket Town's Hokkien food tradition.",
+      "where_to_try": "Phuket Old Town noodle restaurants; ask about the broth and toppings.",
+      "dietary_notes": "Contains wheat and may include egg, seafood, pork or soy; ask about broth ingredients and cross-contact.",
+      "source_id": "tat_phuket"
+    },
+    {
+      "id": "kalamae",
+      "name": "Kalamae",
+      "category": "Coconut dessert",
+      "description": "A soft, chewy coconut sweet featured by TAT's foodie guide in Surin province.",
+      "where_to_try": "Surin markets and local sweet shops; recipes vary by maker.",
+      "dietary_notes": "May contain coconut, rice flour or other ingredients; check product labeling for allergens and cross-contact.",
+      "source_id": "tat_culinary"
+    }
+  ],
+  "phrases": [
+    {
+      "id": "th_phrase_01",
+      "category": "Greetings",
+      "english": "Hello / goodbye",
+      "translated": "สวัสดีค่ะ / สวัสดีครับ",
+      "phonetic": "sawatdee kha / khrap",
+      "context_tip": "Kha and khrap are polite particles commonly used by women and men respectively; use the form appropriate to you."
+    },
+    {
+      "id": "th_phrase_02",
+      "category": "Polite basics",
+      "english": "Thank you",
+      "translated": "ขอบคุณค่ะ / ขอบคุณครับ",
+      "phonetic": "khop khun kha / khrap",
+      "context_tip": "A polite expression of thanks; particle choice follows the speaker."
+    },
+    {
+      "id": "th_phrase_03",
+      "category": "Polite basics",
+      "english": "Excuse me / sorry",
+      "translated": "ขอโทษค่ะ / ขอโทษครับ",
+      "phonetic": "kho thot kha / khrap",
+      "context_tip": "Use to apologize or politely get someone's attention."
+    },
+    {
+      "id": "th_phrase_04",
+      "category": "Shopping",
+      "english": "How much is this?",
+      "translated": "อันนี้ราคาเท่าไหร่",
+      "phonetic": "an ni raakhaa thao rai?",
+      "context_tip": "Ask before buying and confirm the total amount in baht."
+    },
+    {
+      "id": "th_phrase_05",
+      "category": "Getting around",
+      "english": "Where is the restroom?",
+      "translated": "ห้องน้ำอยู่ที่ไหน",
+      "phonetic": "hong nam yu thi nai?",
+      "context_tip": "A practical question in a restaurant, station or public venue."
+    },
+    {
+      "id": "th_phrase_06",
+      "category": "Dining",
+      "english": "Not spicy, please",
+      "translated": "ไม่เผ็ดค่ะ / ไม่เผ็ดครับ",
+      "phonetic": "mai phet kha / khrap",
+      "context_tip": "This asks for no chili heat, but it may not guarantee a dish is mild; clarify with staff."
+    },
+    {
+      "id": "th_phrase_07",
+      "category": "Dining",
+      "english": "I do not eat…",
+      "translated": "ฉันไม่กิน…",
+      "phonetic": "chan mai kin…",
+      "context_tip": "Name the food you avoid and ask about sauces, broth and shared cooking surfaces."
+    },
+    {
+      "id": "th_phrase_08",
+      "category": "Dining",
+      "english": "The bill, please",
+      "translated": "เก็บเงินด้วยค่ะ / เก็บเงินด้วยครับ",
+      "phonetic": "kep ngoen duay kha / khrap",
+      "context_tip": "A polite way to ask for the bill in a restaurant."
+    },
+    {
+      "id": "th_phrase_09",
+      "category": "Getting around",
+      "english": "Please take me to…",
+      "translated": "ไป…ค่ะ / ไป…ครับ",
+      "phonetic": "pai…kha / khrap",
+      "context_tip": "Show the destination name or address in Thai to help avoid confusion."
+    },
+    {
+      "id": "th_phrase_10",
+      "category": "Getting around",
+      "english": "Does this go to…?",
+      "translated": "ไป…ไหม",
+      "phonetic": "pai…mai?",
+      "context_tip": "Name or show the destination and confirm with the driver or staff before boarding."
+    },
+    {
+      "id": "th_phrase_11",
+      "category": "Safety",
+      "english": "Please help me",
+      "translated": "ช่วยด้วยค่ะ / ช่วยด้วยครับ",
+      "phonetic": "chuay duay kha / khrap",
+      "context_tip": "For urgent situations, contact the relevant emergency service or Tourist Police."
+    },
+    {
+      "id": "th_phrase_12",
+      "category": "Safety",
+      "english": "Where is the hospital?",
+      "translated": "โรงพยาบาลอยู่ที่ไหน",
+      "phonetic": "rong phayaban yu thi nai?",
+      "context_tip": "Ask someone to point to or write the hospital name; call 1669 for emergency medical service."
+    },
+    {
+      "id": "th_phrase_13",
+      "category": "Shopping",
+      "english": "Can I pay by card?",
+      "translated": "จ่ายบัตรได้ไหม",
+      "phonetic": "chai bat dai mai?",
+      "context_tip": "Ask before ordering; payment options vary by business."
+    },
+    {
+      "id": "th_phrase_14",
+      "category": "Polite basics",
+      "english": "No, thank you",
+      "translated": "ไม่ค่ะ / ไม่ครับ ขอบคุณ",
+      "phonetic": "mai kha / khrap, khop khun",
+      "context_tip": "A polite way to decline an offer; particle choice varies with the speaker."
+    }
+  ],
+  "quizzes": [
+    {
+      "id": "thailand_travel_quiz_v1",
+      "title": "Thailand Places, Food & Travel Basics",
+      "difficulty": "medium",
+      "questions": [
+        {
+          "id": "th_q01",
+          "question": "Which number does Thailand's Tourism Authority list for tourist police?",
+          "options": [
+            "1155",
+            "191",
+            "1669",
+            "199"
+          ],
+          "correct_index": 0,
+          "explanation": "The Tourism Authority of Thailand lists 1155 for Tourist Police."
+        },
+        {
+          "id": "th_q02",
+          "question": "Which city was the former capital whose historic park is a UNESCO World Heritage site?",
+          "options": [
+            "Phuket",
+            "Ayutthaya",
+            "Chiang Rai",
+            "Pattaya"
+          ],
+          "correct_index": 1,
+          "explanation": "Ayutthaya's historic city and archaeological remains are on UNESCO's World Heritage List."
+        },
+        {
+          "id": "th_q03",
+          "question": "Which landmark is on a hill near Chiang Mai?",
+          "options": [
+            "Wat Phra That Doi Suthep",
+            "The Grand Palace",
+            "Wat Rong Khun",
+            "Ayutthaya Historical Park"
+          ],
+          "correct_index": 0,
+          "explanation": "Wat Phra That Doi Suthep is a Chiang Mai temple on Doi Suthep Hill."
+        },
+        {
+          "id": "th_q04",
+          "question": "What is a key ingredient in som tam?",
+          "options": [
+            "Green papaya",
+            "Sticky rice only",
+            "Wheat noodles",
+            "Coconut custard"
+          ],
+          "correct_index": 0,
+          "explanation": "Som tam is a green papaya salad; ingredients and heat vary by recipe."
+        },
+        {
+          "id": "th_q05",
+          "question": "Which dessert pairs mango with sticky rice and coconut milk?",
+          "options": [
+            "Kalamae",
+            "Khao kriap pak mor",
+            "Mango sticky rice",
+            "Sukhothai noodles"
+          ],
+          "correct_index": 2,
+          "explanation": "Mango sticky rice is served with sweet sticky rice and coconut milk."
+        },
+        {
+          "id": "th_q06",
+          "question": "Which Thai dish is a hot-and-sour prawn soup?",
+          "options": [
+            "Tom Yum Kung",
+            "Massaman curry",
+            "Pad Thai",
+            "Som Tam"
+          ],
+          "correct_index": 0,
+          "explanation": "Tom Yum Kung is a hot-and-sour soup commonly prepared with prawns."
+        },
+        {
+          "id": "th_q07",
+          "question": "What is a respectful action when entering a temple?",
+          "options": [
+            "Follow posted dress and visitor rules",
+            "Climb on monuments for photos",
+            "Touch religious objects",
+            "Ignore staff instructions"
+          ],
+          "correct_index": 0,
+          "explanation": "Temple visitors should dress respectfully and follow the site's specific rules."
+        },
+        {
+          "id": "th_q08",
+          "question": "Which UNESCO-listed property includes Sukhothai and associated historic towns?",
+          "options": [
+            "Historic Town of Sukhothai and Associated Historic Towns",
+            "Dong Phayayen-Khao Yai Forest Complex",
+            "Historic City of Ayutthaya",
+            "Ban Chiang Archaeological Site"
+          ],
+          "correct_index": 0,
+          "explanation": "UNESCO lists Sukhothai and associated historic towns as a serial property."
+        },
+        {
+          "id": "th_q09",
+          "question": "What should travelers do before a boat trip in Phang Nga Bay?",
+          "options": [
+            "Check weather and park rules with an authorized operator",
+            "Assume every island is open",
+            "Ignore marine notices",
+            "Board any unmarked boat"
+          ],
+          "correct_index": 0,
+          "explanation": "Conditions and protected-area rules can change; use authorized operators and check current notices."
+        },
+        {
+          "id": "th_q10",
+          "question": "Which dish is a Phuket Old Town noodle specialty noted by TAT?",
+          "options": [
+            "Phuket Hokkien noodles",
+            "Pad Thai",
+            "Koshari",
+            "Khao soi"
+          ],
+          "correct_index": 0,
+          "explanation": "TAT's Phuket Old Town guide describes a local Hokkien noodle tradition."
+        },
+        {
+          "id": "th_q11",
+          "question": "Which number is listed for emergency medical service in Thailand?",
+          "options": [
+            "1669",
+            "1672",
+            "1155",
+            "1111"
+          ],
+          "correct_index": 0,
+          "explanation": "TAT and Thailand government information list 1669 for emergency medical service."
+        },
+        {
+          "id": "th_q12",
+          "question": "What is a safe way to handle a food allergy while ordering?",
+          "options": [
+            "Ask about ingredients and shared cooking surfaces",
+            "Assume a dish name is sufficient",
+            "Only avoid visible ingredients",
+            "Trust a generic translation without confirming"
+          ],
+          "correct_index": 0,
+          "explanation": "Recipes and preparation vary; explain the allergy and confirm ingredients and cross-contact directly."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "id": "th_fact_01",
+      "topic": "Heritage",
+      "fact": "Thailand has nine properties inscribed on UNESCO's World Heritage List, including Ayutthaya and Sukhothai."
+    },
+    {
+      "id": "th_fact_02",
+      "topic": "Heritage",
+      "fact": "The Historic Town of Sukhothai and Associated Historic Towns is a serial property of three historic towns."
+    },
+    {
+      "id": "th_fact_03",
+      "topic": "Heritage",
+      "fact": "The Ancient Town of Si Thep property includes three component archaeological areas associated with Dvaravati culture."
+    },
+    {
+      "id": "th_fact_04",
+      "topic": "Food",
+      "fact": "Thailand's tourism authority describes regional food traditions across different provinces and cities."
+    },
+    {
+      "id": "th_fact_05",
+      "topic": "Food",
+      "fact": "Ayutthaya is known in TAT's visitor guide for river prawns, fish, noodles and local sweets."
+    },
+    {
+      "id": "th_fact_06",
+      "topic": "Food",
+      "fact": "Mango sticky rice pairs mango with sweet sticky rice and coconut milk."
+    },
+    {
+      "id": "th_fact_07",
+      "topic": "Travel",
+      "fact": "Thailand's Tourism Authority lists tourist police at 1155 and emergency medical service at 1669."
+    },
+    {
+      "id": "th_fact_08",
+      "topic": "Travel",
+      "fact": "Thailand's tourism authority describes destinations across north, central, south, east, northeast and west regions."
+    }
+  ],
+  "hotels": [
+    {
+      "id": "th_stay_bangkok",
+      "name": "Old City / Riverside area guide",
+      "neighborhood": "Bangkok",
+      "tier": "Area guide",
+      "price_night": "Compare current rates with providers",
+      "rating": null,
+      "airport_distance": "Route and journey time vary with traffic and destination",
+      "nearest_transit": "Check current rail, bus and river transport operator information",
+      "description": "A starting area for historic temples, river connections and central Bangkok visits.",
+      "tips": "Compare your itinerary with the exact property location, access and arrival route before booking."
+    },
+    {
+      "id": "th_stay_chiang_mai",
+      "name": "Old City area guide",
+      "neighborhood": "Chiang Mai",
+      "tier": "Area guide",
+      "price_night": "Compare current rates with providers",
+      "rating": null,
+      "airport_distance": "Confirm current route and journey time",
+      "nearest_transit": "Check current local transport and songthaew options for your route",
+      "description": "A possible base for Chiang Mai's old city, markets and cultural sites.",
+      "tips": "Check access to your planned sites and current transport options before choosing accommodation."
+    },
+    {
+      "id": "th_stay_phuket",
+      "name": "Phuket Old Town area guide",
+      "neighborhood": "Phuket",
+      "tier": "Area guide",
+      "price_night": "Compare current rates with providers",
+      "rating": null,
+      "airport_distance": "Journey time varies by traffic and route",
+      "nearest_transit": "Check current local bus, taxi and airport transfer options",
+      "description": "An area guide for historic streets, local food and city services in Phuket Town.",
+      "tips": "Phuket is large; compare your planned beaches and departure points with the property's location."
+    },
+    {
+      "id": "th_stay_ayutthaya",
+      "name": "Ayutthaya city area guide",
+      "neighborhood": "Phra Nakhon Si Ayutthaya",
+      "tier": "Area guide",
+      "price_night": "Compare current rates with providers",
+      "rating": null,
+      "airport_distance": "Confirm current rail, road and transfer routes",
+      "nearest_transit": "Check current State Railway and local transport information",
+      "description": "A possible base for the historic park and nearby city sites.",
+      "tips": "The archaeological area is spread out; plan local transport and check property details directly."
+    }
+  ],
+  "airports": [
+    {
+      "id": "th_airport_bkk",
+      "name": "Suvarnabhumi Airport",
+      "code": "BKK",
+      "distance_to_center": "Journey time depends on traffic, transit service and destination.",
+      "express_train": "Check current Airport Rail Link and airport operator information for services and fares.",
+      "taxi_estimate": "Use official airport taxi queues or licensed providers; confirm fare and destination before travel.",
+      "arrival_tips": "Confirm terminal, current rail service hours and onward route before setting out."
+    },
+    {
+      "id": "th_airport_cnx",
+      "name": "Chiang Mai International Airport",
+      "code": "CNX",
+      "distance_to_center": "Confirm current route and travel time to your accommodation.",
+      "express_train": "Check airport and local operator information for current transport options.",
+      "taxi_estimate": "Use official airport taxi or licensed transfer services and confirm your destination.",
+      "arrival_tips": "Check local transport availability and seasonal weather for onward mountain travel."
+    },
+    {
+      "id": "th_airport_hkt",
+      "name": "Phuket International Airport",
+      "code": "HKT",
+      "distance_to_center": "Travel time varies substantially by destination and traffic.",
+      "express_train": "Check current airport bus, local transport and operator routes for your destination.",
+      "taxi_estimate": "Use authorized airport transport or licensed providers; confirm destination and fare first.",
+      "arrival_tips": "Phuket Town, beaches and piers are in different directions; identify the correct onward destination before travel."
+    }
+  ],
+  "content_sources": [
+    {
+      "id": "unesco_thailand",
+      "title": "UNESCO: Thailand World Heritage Convention page",
+      "url": "https://whc.unesco.org/en/statesparties/th",
+      "checked_on": "2026-12-09"
+    },
+    {
+      "id": "unesco_ayutthaya",
+      "title": "UNESCO: Historic City of Ayutthaya",
+      "url": "https://whc.unesco.org/en/list/576",
+      "checked_on": "2026-12-09"
+    },
+    {
+      "id": "unesco_sukhothai",
+      "title": "UNESCO: Historic Town of Sukhothai and Associated Historic Towns",
+      "url": "https://whc.unesco.org/en/list/574",
+      "checked_on": "2026-12-09"
+    },
+    {
+      "id": "unesco_si_thep",
+      "title": "UNESCO: Ancient Town of Si Thep",
+      "url": "https://whc.unesco.org/en/list/1662",
+      "checked_on": "2026-12-09"
+    },
+    {
+      "id": "tat_grand_palace",
+      "title": "Tourism Authority of Thailand: The Grand Palace",
+      "url": "https://www.tourismthailand.org/Attraction/the-grand-palace",
+      "checked_on": "2026-12-09"
+    },
+    {
+      "id": "tat_bangkok",
+      "title": "Tourism Authority of Thailand: Bangkok",
+      "url": "https://www.tourismthailand.org/Destinations/Provinces/bangkok/219",
+      "checked_on": "2026-12-09"
+    },
+    {
+      "id": "tat_ayutthaya",
+      "title": "Tourism Authority of Thailand: Phra Nakhon Si Ayutthaya",
+      "url": "https://www.tourismthailand.org/Destinations/Provinces/Phra%20Nakhon%20Si%20Ayutthaya/229",
+      "checked_on": "2026-12-09"
+    },
+    {
+      "id": "tat_sukhothai",
+      "title": "Tourism Authority of Thailand: Sukhothai",
+      "url": "https://www.tourismthailand.org/Destinations/Provinces/Sukhothai/114",
+      "checked_on": "2026-12-09"
+    },
+    {
+      "id": "tat_doi_suthep",
+      "title": "Tourism Authority of Thailand: Wat Phra That Doi Suthep",
+      "url": "https://www.tourismthailand.org/Attraction/wat-phra-that-doi-suthep",
+      "checked_on": "2026-12-09"
+    },
+    {
+      "id": "tat_chiang_rai",
+      "title": "Tourism Authority of Thailand: Chiang Rai",
+      "url": "https://www.tourismthailand.org/Destinations/Provinces/Chiang-Rai/102",
+      "checked_on": "2026-12-09"
+    },
+    {
+      "id": "tat_phuket",
+      "title": "Tourism Authority of Thailand: Phuket Old Town",
+      "url": "https://www.tourismthailand.org/Articles/phuket",
+      "checked_on": "2026-12-09"
+    },
+    {
+      "id": "tat_phang_nga",
+      "title": "Tourism Authority of Thailand: Phang Nga Bay",
+      "url": "https://www.tourismthailand.org/Destinations/Provinces/Phang%20Nga/348",
+      "checked_on": "2026-12-09"
+    },
+    {
+      "id": "tat_culinary",
+      "title": "Tourism Authority of Thailand: Explore Thai Taste food guide",
+      "url": "https://www.tourismthailand.org/Articles/explore-thai-taste-thai-foodie-map-2-0-en",
+      "checked_on": "2026-12-09"
+    },
+    {
+      "id": "tat_world_class_culinary",
+      "title": "Tourism Authority of Thailand: World Class Culinary Heritage Cities",
+      "url": "https://tourismproduct.tourismthailand.org/wp-content/uploads/2022/10/ASEAN-World-Class-Culinary-Heritage-Cities.pdf",
+      "checked_on": "2026-12-09"
+    },
+    {
+      "id": "tat_tomyum",
+      "title": "Tourism Authority of Thailand: Tom Yum Kung",
+      "url": "https://www.tourismthailand.org/Articles/must-taste-tomyum-kung-in-thailand",
+      "checked_on": "2026-12-09"
+    },
+    {
+      "id": "tat_emergency",
+      "title": "Tourism Authority of Thailand: Useful calls and emergency numbers",
+      "url": "https://www.tourismthailand.org/Plan-Your-Trip/Useful-Call",
+      "checked_on": "2026-12-09"
+    }
+  ]
+}

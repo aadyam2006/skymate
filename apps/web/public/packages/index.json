@@ -17,6 +17,7 @@
     "./packages/paris_fr_v1.json",
     "./packages/rome_it_v1.json",
     "./packages/spain_es_v1.json",
+    "./packages/thailand_th_v1.json",
     "./packages/tokyo_jp_v1.json"
   ],
   "assets": [
@@ -679,6 +680,20 @@
       "database_file": "spain_es_v1.sqlite",
       "checksum_sha256": "23fa4596613914818e8a70258c276fff85e2ba59a869f3c9581b26ec57bf4b0f",
       "size_bytes": 131072,
+      "image_assets": []
+    },
+    {
+      "destination_id": "thailand",
+      "package_id": "thailand_th_v1",
+      "name": "Thailand",
+      "country": "Thailand",
+      "region": null,
+      "version": 1,
+      "folder": "thailand",
+      "manifest_file": "thailand_th_v1.json",
+      "database_file": "thailand_th_v1.sqlite",
+      "checksum_sha256": "c274e92fc9a6a349bb4495152d4ff747088d5126c497a7b33a3008344b2b9198",
+      "size_bytes": 143360,
       "image_assets": []
     },
     {
