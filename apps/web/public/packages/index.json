@@ -3,6 +3,7 @@
     "./packages/andhra_pradesh_in_v1.json",
     "./packages/arunachal_pradesh_in_v1.json",
     "./packages/bali_id_v1.json",
+    "./packages/brazil_br_v1.json",
     "./packages/canada_ca_v1.json",
     "./packages/dubai_ae_v1.json",
     "./packages/germany_de_v1.json",
@@ -179,6 +180,20 @@
           "checksum_sha256": "1abcccd5c3c2477689f18cce06ffd54d41b807cdcdc44857bedc57a0d4457ee2"
         }
       ]
+    },
+    {
+      "destination_id": "brazil",
+      "package_id": "brazil_br_v1",
+      "name": "Brazil",
+      "country": "Brazil",
+      "region": null,
+      "version": 1,
+      "folder": "brazil",
+      "manifest_file": "brazil_br_v1.json",
+      "database_file": "brazil_br_v1.sqlite",
+      "checksum_sha256": "bc0d6f089112157d3bedddb3d99e902eae99c2ee9e92985da0bfa6b213bef10d",
+      "size_bytes": 139264,
+      "image_assets": []
     },
     {
       "destination_id": "canada",
