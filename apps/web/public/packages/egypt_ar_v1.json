@@ -1,0 +1,820 @@
+{
+  "manifest": {
+    "package_id": "egypt_ar_v1",
+    "destination_id": "egypt",
+    "name": "Egypt",
+    "country": "Egypt",
+    "version": 1,
+    "schema_version": "1.0.0",
+    "created_at": "2026-12-09T00:00:00Z",
+    "size_bytes": 131072,
+    "checksum_sha256": "a1619eec4f9c4b30538f7fc362572b3d5b6b4579535f31175284117073ca93cd",
+    "checksum_file": "egypt_ar_v1.sqlite",
+    "capabilities": {
+      "offline_fts": true,
+      "offline_maps": true,
+      "audio_phrases": false
+    }
+  },
+  "overview": {
+    "tagline": "Nile cities, ancient monuments, desert landscapes, and a rich food culture.",
+    "summary": "A country-level starter guide sampling destinations from Cairo and Giza to Luxor, Aswan, Alexandria and the Western Desert. Distances are large and conditions vary by region and season. Confirm access, transport, weather and current local guidance before each trip.",
+    "currency": {
+      "name": "Egyptian pound",
+      "code": "EGP",
+      "symbol": "E£",
+      "tipping_culture": "Tipping customs vary by service and venue. Ask about included service charges and use your judgment; there is no single rate that applies everywhere."
+    },
+    "language": "Arabic is the main language. This phrase list uses common Egyptian Arabic expressions with approximate pronunciation; dialect, formality and local usage vary. English is understood in some visitor settings, but availability is not universal.",
+    "timezone": "Confirm local time for the destination and date, as seasonal time rules may apply.",
+    "emergency_numbers": {
+      "police": "122 (Police Help; Egyptian Ministry of Interior)",
+      "ambulance": "123 (Egyptian Ambulance Organization)",
+      "fire": "180 (Civil Protection / fire service; verify locally)"
+    },
+    "getting_around": "Egypt has domestic flights, intercity rail and buses, urban transit, ferries on selected routes, and licensed taxi or transfer services. Availability, timetables and access vary; check current operator information, especially for long-distance and desert travel.",
+    "travel_permits": "Entry requirements depend on nationality, passport and trip details. Check current Egyptian government and airline guidance. Archaeological sites, museums, protected areas and desert trips can have separate entry rules; check the responsible authority before setting out.",
+    "cultural_dos_and_donts": {
+      "dos": [
+        "Greet people politely and use a respectful form of address when unsure.",
+        "Ask permission before photographing people, religious services or private property.",
+        "Dress respectfully when visiting religious sites and follow posted visitor rules.",
+        "Use official ticket sources and follow site staff directions at monuments and museums.",
+        "Agree on the route and fare with a licensed transport provider before a ride.",
+        "For an emergency, call the relevant official service and state your location clearly."
+      ],
+      "donts": [
+        "Do not climb, touch or mark ancient structures or cross conservation barriers.",
+        "Do not assume all venues accept the same payment methods or currencies.",
+        "Do not enter desert or remote areas without checking current access and qualified transport arrangements.",
+        "Do not photograph people or sensitive sites without permission.",
+        "Do not assume a dish is vegetarian or allergy-safe based on its name alone.",
+        "Do not rely on old screenshots for fares, opening hours, access or travel advice."
+      ]
+    }
+  },
+  "landmarks": [
+    {
+      "id": "giza_pyramid_fields",
+      "name": "Pyramid Fields of Giza",
+      "category": "Ancient monument complex",
+      "description": "Part of the UNESCO-listed Memphis and its Necropolis property, the pyramid fields extend from Giza toward Dahshur.",
+      "neighborhood": "Giza Governorate",
+      "coordinates": {
+        "lat": 29.9792,
+        "lng": 31.1342
+      },
+      "estimated_duration_hours": 4,
+      "tips": [
+        "Check the official site for current access, ticket and photography rules.",
+        "Plan for sun exposure and follow marked routes and conservation barriers."
+      ],
+      "tags": [
+        "Giza",
+        "pyramids",
+        "ancient Egypt",
+        "UNESCO"
+      ],
+      "source_id": "unesco_giza"
+    },
+    {
+      "id": "historic_cairo",
+      "name": "Historic Cairo",
+      "category": "Historic urban district",
+      "description": "A UNESCO-listed historic area with layers of architecture and living religious and commercial communities.",
+      "neighborhood": "Cairo",
+      "coordinates": {
+        "lat": 30.0478,
+        "lng": 31.2622
+      },
+      "estimated_duration_hours": 4,
+      "tips": [
+        "Choose a small number of sites and leave time for traffic and walking.",
+        "Check current visiting rules for mosques, churches and museums; dress respectfully."
+      ],
+      "tags": [
+        "Cairo",
+        "historic district",
+        "UNESCO"
+      ],
+      "source_id": "unesco_egypt"
+    },
+    {
+      "id": "luxor_temple",
+      "name": "Luxor Temple",
+      "category": "Ancient temple",
+      "description": "A major monument in Luxor within the broader Ancient Thebes with its Necropolis UNESCO property.",
+      "neighborhood": "Luxor, Luxor Governorate",
+      "coordinates": {
+        "lat": 25.6995,
+        "lng": 32.6391
+      },
+      "estimated_duration_hours": 2,
+      "tips": [
+        "Confirm current opening information and admission with the official site authority.",
+        "Consider heat and walking distance when planning a visit."
+      ],
+      "tags": [
+        "Luxor",
+        "temple",
+        "Ancient Thebes",
+        "UNESCO"
+      ],
+      "source_id": "unesco_thebes"
+    },
+    {
+      "id": "karnak_temple_complex",
+      "name": "Karnak Temple Complex",
+      "category": "Ancient temple complex",
+      "description": "An extensive temple precinct at Thebes and a key part of the Ancient Thebes heritage landscape.",
+      "neighborhood": "Karnak, Luxor",
+      "coordinates": {
+        "lat": 25.7188,
+        "lng": 32.6573
+      },
+      "estimated_duration_hours": 3,
+      "tips": [
+        "Allow time for the large site and check access to individual areas.",
+        "Use sun protection and follow current conservation guidance."
+      ],
+      "tags": [
+        "Karnak",
+        "Luxor",
+        "temple",
+        "UNESCO"
+      ],
+      "source_id": "unesco_thebes"
+    },
+    {
+      "id": "abu_simbel",
+      "name": "Abu Simbel Temples",
+      "category": "Nubian monuments",
+      "description": "The temples at Abu Simbel form part of the UNESCO-listed Nubian Monuments from Abu Simbel to Philae.",
+      "neighborhood": "Abu Simbel, Aswan Governorate",
+      "coordinates": {
+        "lat": 22.3372,
+        "lng": 31.6258
+      },
+      "estimated_duration_hours": 3,
+      "tips": [
+        "This is a remote destination; verify current transport and site access before booking.",
+        "Check conditions and official site rules for your travel date."
+      ],
+      "tags": [
+        "Abu Simbel",
+        "Nubia",
+        "temple",
+        "UNESCO"
+      ],
+      "source_id": "unesco_nubia"
+    },
+    {
+      "id": "philae_temple",
+      "name": "Philae Temple",
+      "category": "Island temple",
+      "description": "The sanctuary of Philae is among the Nubian monuments recognized by UNESCO; the site is reached by boat from the Aswan area.",
+      "neighborhood": "Agilkia Island, Aswan",
+      "coordinates": {
+        "lat": 24.0259,
+        "lng": 32.8845
+      },
+      "estimated_duration_hours": 3,
+      "tips": [
+        "Confirm boat arrangements, ticketing and operating hours with official providers.",
+        "Keep the boat transfer and return timing in mind when planning the visit."
+      ],
+      "tags": [
+        "Aswan",
+        "Philae",
+        "Isis",
+        "UNESCO"
+      ],
+      "source_id": "unesco_nubia"
+    },
+    {
+      "id": "alexandria_qaitbay",
+      "name": "Citadel of Qaitbay",
+      "category": "Historic coastal fortress",
+      "description": "A historic fortress at Alexandria's harbor entrance, highlighted in Egypt's official visitor guide.",
+      "neighborhood": "Alexandria",
+      "coordinates": {
+        "lat": 31.2139,
+        "lng": 29.885
+      },
+      "estimated_duration_hours": 2,
+      "tips": [
+        "Check current visitor access and site notices before travelling.",
+        "Combine with nearby waterfront areas only after checking local transport and opening times."
+      ],
+      "tags": [
+        "Alexandria",
+        "fortress",
+        "Mediterranean"
+      ],
+      "source_id": "egypt_tourism_guide"
+    },
+    {
+      "id": "aswan_nile",
+      "name": "Aswan and the Nile waterfront",
+      "category": "City and cultural landscape",
+      "description": "A southern Nile city and gateway to nearby Nubian monuments, islands and historic sites.",
+      "neighborhood": "Aswan",
+      "coordinates": {
+        "lat": 24.0889,
+        "lng": 32.8998
+      },
+      "estimated_duration_hours": 3,
+      "tips": [
+        "Confirm current boat routes and landing points before boarding.",
+        "Respect local communities and ask before photographing people or homes."
+      ],
+      "tags": [
+        "Aswan",
+        "Nile",
+        "Nubia"
+      ],
+      "source_id": "egypt_tourism_guide"
+    },
+    {
+      "id": "siwa_oasis",
+      "name": "Siwa Oasis",
+      "category": "Desert oasis",
+      "description": "A remote oasis in Egypt's Western Desert with a distinctive local landscape and community.",
+      "neighborhood": "Siwa, Matrouh Governorate",
+      "coordinates": {
+        "lat": 29.2032,
+        "lng": 25.5195
+      },
+      "estimated_duration_hours": 5,
+      "tips": [
+        "Plan long-distance transport in advance and check current road and access guidance.",
+        "Use locally qualified guides for remote excursions and respect community customs."
+      ],
+      "tags": [
+        "Siwa",
+        "oasis",
+        "Western Desert"
+      ],
+      "source_id": "egypt_tourism_guide"
+    },
+    {
+      "id": "white_desert",
+      "name": "White Desert near Farafra",
+      "category": "Desert landscape",
+      "description": "A protected desert landscape with wind-sculpted pale rock formations near Farafra, featured in Egypt's official visitor guide.",
+      "neighborhood": "Farafra, New Valley Governorate",
+      "coordinates": {
+        "lat": 27.26,
+        "lng": 28.2
+      },
+      "estimated_duration_hours": 6,
+      "tips": [
+        "Do not travel into remote desert terrain independently; use authorized, qualified local operators.",
+        "Check current access, weather and conservation guidance before setting out."
+      ],
+      "tags": [
+        "White Desert",
+        "Farafra",
+        "nature",
+        "Western Desert"
+      ],
+      "source_id": "egypt_tourism_guide"
+    }
+  ],
+  "foods": [
+    {
+      "id": "koshari",
+      "name": "Koshari",
+      "category": "Rice, pasta and lentil dish",
+      "description": "A popular combination of rice, pasta, lentils and chickpeas with tomato-garlic sauce and fried onions.",
+      "where_to_try": "Koshari shops and street counters in cities; choose a busy, clean venue.",
+      "dietary_notes": "Often meat-free by recipe, but preparation and toppings vary; ask about shared utensils, sauces and allergens.",
+      "source_id": "egypt_cuisine"
+    },
+    {
+      "id": "ful_medames",
+      "name": "Ful medames",
+      "category": "Fava bean dish",
+      "description": "Slow-cooked fava beans served with varied seasonings and accompaniments; a common traditional dish.",
+      "where_to_try": "Breakfast cafes and local eateries; ask which toppings are included.",
+      "dietary_notes": "Usually bean-based, but recipes may include butter, oil or other additions. Confirm ingredients and cross-contact.",
+      "source_id": "egypt_cuisine"
+    },
+    {
+      "id": "taameya",
+      "name": "Ta'ameya (Egyptian falafel)",
+      "category": "Fried herb and bean patties",
+      "description": "Herb-seasoned bean patties commonly served with bread and vegetables; recipes vary.",
+      "where_to_try": "Breakfast counters and local sandwich shops.",
+      "dietary_notes": "May be fried in shared oil and served with sesame, wheat or other allergens; ask the vendor.",
+      "source_id": "egypt_cuisine"
+    },
+    {
+      "id": "baba_ghanoug",
+      "name": "Baba ghanoug",
+      "category": "Eggplant dip",
+      "description": "A dip made with pureed eggplant, served with meals and bread in varied preparations.",
+      "where_to_try": "Mezze counters and restaurants; ask whether it is made in-house.",
+      "dietary_notes": "May contain sesame or other ingredients; often served with wheat flatbread. Confirm allergens.",
+      "source_id": "egypt_cuisine"
+    },
+    {
+      "id": "hummus_tahini",
+      "name": "Hummus and tahini",
+      "category": "Dips",
+      "description": "Bean and sesame-based dips commonly served alongside meals; ingredients and texture differ by kitchen.",
+      "where_to_try": "Restaurants and mezze counters.",
+      "dietary_notes": "Tahini contains sesame; ask about ingredients, bread and shared serving utensils.",
+      "source_id": "egypt_cuisine"
+    },
+    {
+      "id": "grilled_fish",
+      "name": "Grilled fish (samak)",
+      "category": "Seafood",
+      "description": "Fresh fish may be grilled or served with rice in coastal and Nile Valley restaurants; species and preparation vary.",
+      "where_to_try": "Seafood restaurants in Alexandria and other coastal destinations; ask about today's catch.",
+      "dietary_notes": "Contains fish; preparation may use shared grills and sauces. Confirm species and cross-contact.",
+      "source_id": "egypt_cuisine"
+    },
+    {
+      "id": "stuffed_vine_leaves",
+      "name": "Stuffed vine leaves",
+      "category": "Stuffed vegetables",
+      "description": "Vine leaves can be filled with rice or other mixtures; recipes and accompaniments vary.",
+      "where_to_try": "Restaurant mezze menus and home-style kitchens.",
+      "dietary_notes": "May contain meat, rice, herbs or oil depending on recipe. Confirm ingredients and preparation.",
+      "source_id": "egypt_cuisine"
+    },
+    {
+      "id": "egyptian_rice_pudding",
+      "name": "Rice pudding",
+      "category": "Dessert",
+      "description": "A familiar dessert in Egypt, sometimes scented with rosewater or spices according to the official visitor guide.",
+      "where_to_try": "Bakeries, dessert counters and restaurant menus.",
+      "dietary_notes": "Usually contains dairy and may contain nuts or other allergens; confirm ingredients.",
+      "source_id": "egypt_cuisine"
+    },
+    {
+      "id": "date_pastries",
+      "name": "Date and nut pastries",
+      "category": "Dessert",
+      "description": "Sweet pastries and desserts may feature dates, figs, nuts or honey; varieties change by region and bakery.",
+      "where_to_try": "Local bakeries and dessert shops; ask which pastries are freshly prepared.",
+      "dietary_notes": "May contain wheat, nuts, dairy or honey. Ask staff about specific allergens and ingredients.",
+      "source_id": "egypt_cuisine"
+    },
+    {
+      "id": "egyptian_flatbread",
+      "name": "Aish baladi",
+      "category": "Flatbread",
+      "description": "A local flatbread served with meals and dips; bread style and ingredients can vary.",
+      "where_to_try": "Bakeries, markets and restaurants.",
+      "dietary_notes": "Typically wheat-based and may contain gluten; ask about ingredients and cross-contact.",
+      "source_id": "egypt_cuisine"
+    }
+  ],
+  "phrases": [
+    {
+      "id": "eg_phrase_01",
+      "category": "Greetings",
+      "english": "Good morning",
+      "translated": "صباح الخير",
+      "phonetic": "sabaah el-kheir",
+      "context_tip": "A polite daytime greeting; pronunciation is approximate."
+    },
+    {
+      "id": "eg_phrase_02",
+      "category": "Greetings",
+      "english": "Good evening",
+      "translated": "مساء الخير",
+      "phonetic": "masa el-kheir",
+      "context_tip": "A common evening greeting."
+    },
+    {
+      "id": "eg_phrase_03",
+      "category": "Polite basics",
+      "english": "Thank you",
+      "translated": "شكراً",
+      "phonetic": "shokran",
+      "context_tip": "A useful polite expression after receiving help or service."
+    },
+    {
+      "id": "eg_phrase_04",
+      "category": "Polite basics",
+      "english": "Please",
+      "translated": "من فضلك",
+      "phonetic": "min fadlak / min fadlik",
+      "context_tip": "The final vowel can vary with whom you address; a respectful phrase for requests."
+    },
+    {
+      "id": "eg_phrase_05",
+      "category": "Polite basics",
+      "english": "Excuse me",
+      "translated": "لو سمحت",
+      "phonetic": "law samaht",
+      "context_tip": "Useful for politely getting attention; usage can vary by context."
+    },
+    {
+      "id": "eg_phrase_06",
+      "category": "Shopping",
+      "english": "How much is this?",
+      "translated": "بكام ده؟",
+      "phonetic": "bikam da?",
+      "context_tip": "Ask before buying and confirm the price and currency."
+    },
+    {
+      "id": "eg_phrase_07",
+      "category": "Dining",
+      "english": "The bill, please",
+      "translated": "الحساب من فضلك",
+      "phonetic": "el-hisaab min fadlak",
+      "context_tip": "Use when you are ready to pay at a restaurant."
+    },
+    {
+      "id": "eg_phrase_08",
+      "category": "Getting around",
+      "english": "Where is the restroom?",
+      "translated": "فين الحمام؟",
+      "phonetic": "fein el-hammam?",
+      "context_tip": "Common colloquial Egyptian Arabic wording."
+    },
+    {
+      "id": "eg_phrase_09",
+      "category": "Getting around",
+      "english": "Where is the Metro station?",
+      "translated": "فين محطة المترو؟",
+      "phonetic": "fein mahatet el-metro?",
+      "context_tip": "You can show the destination or station name on a map."
+    },
+    {
+      "id": "eg_phrase_10",
+      "category": "Getting around",
+      "english": "Does this go to…?",
+      "translated": "ده بيروح…؟",
+      "phonetic": "da byerouh…?",
+      "context_tip": "Name or show the place; the sentence is a colloquial question."
+    },
+    {
+      "id": "eg_phrase_11",
+      "category": "Dining",
+      "english": "I do not eat meat",
+      "translated": "أنا لا آكل لحماً",
+      "phonetic": "ana la akol lahma",
+      "context_tip": "State dietary needs clearly and confirm ingredients, broth and cooking surfaces."
+    },
+    {
+      "id": "eg_phrase_12",
+      "category": "Safety",
+      "english": "I need a doctor",
+      "translated": "محتاج دكتور",
+      "phonetic": "mehtaag doktor",
+      "context_tip": "If urgent, ask someone nearby to contact the appropriate emergency service."
+    },
+    {
+      "id": "eg_phrase_13",
+      "category": "Shopping",
+      "english": "Can I pay by card?",
+      "translated": "ممكن أدفع بالكارت؟",
+      "phonetic": "momken adfa' bel-kart?",
+      "context_tip": "Ask before ordering or shopping; payment methods vary by business."
+    },
+    {
+      "id": "eg_phrase_14",
+      "category": "Polite basics",
+      "english": "No, thank you",
+      "translated": "لا، شكراً",
+      "phonetic": "la', shokran",
+      "context_tip": "A polite way to decline an offer."
+    }
+  ],
+  "quizzes": [
+    {
+      "id": "egypt_travel_quiz_v1",
+      "title": "Egypt Places, Food & Travel Basics",
+      "difficulty": "medium",
+      "questions": [
+        {
+          "id": "eg_q01",
+          "question": "Which emergency number reaches Egypt's ambulance service?",
+          "options": [
+            "123",
+            "112",
+            "911",
+            "999"
+          ],
+          "correct_index": 0,
+          "explanation": "The Egyptian Ambulance Organization lists 123 as its contact number."
+        },
+        {
+          "id": "eg_q02",
+          "question": "Which UNESCO property includes the pyramid fields from Giza to Dahshur?",
+          "options": [
+            "Historic Cairo",
+            "Memphis and its Necropolis",
+            "Ancient Thebes",
+            "Wadi Al-Hitan"
+          ],
+          "correct_index": 1,
+          "explanation": "UNESCO lists Memphis and its Necropolis, including pyramid fields from Giza to Dahshur."
+        },
+        {
+          "id": "eg_q03",
+          "question": "Where is Karnak located?",
+          "options": [
+            "Luxor",
+            "Alexandria",
+            "Siwa",
+            "Cairo"
+          ],
+          "correct_index": 0,
+          "explanation": "Karnak is in the Luxor area and belongs to the Ancient Thebes heritage landscape."
+        },
+        {
+          "id": "eg_q04",
+          "question": "Which food combines pasta, rice, lentils and chickpeas in the tourism guide's description?",
+          "options": [
+            "Ful medames",
+            "Koshari",
+            "Ta'ameya",
+            "Aish baladi"
+          ],
+          "correct_index": 1,
+          "explanation": "Koshari combines pasta, rice, lentils and chickpeas with sauce and toppings."
+        },
+        {
+          "id": "eg_q05",
+          "question": "Which pair forms part of the UNESCO-listed Nubian Monuments?",
+          "options": [
+            "Abu Simbel and Philae",
+            "Giza and Dahshur",
+            "Cairo and Alexandria",
+            "Siwa and Fayoum"
+          ],
+          "correct_index": 0,
+          "explanation": "UNESCO lists Nubian Monuments from Abu Simbel to Philae."
+        },
+        {
+          "id": "eg_q06",
+          "question": "What should visitors do before a remote desert excursion?",
+          "options": [
+            "Set out alone without checking access",
+            "Check current conditions and use qualified local arrangements",
+            "Rely only on an old map screenshot",
+            "Ignore weather notices"
+          ],
+          "correct_index": 1,
+          "explanation": "Remote access, weather and transport can change; check current guidance and use qualified operators."
+        },
+        {
+          "id": "eg_q07",
+          "question": "Which city is Egypt's Mediterranean port city highlighted in the official visitor guide?",
+          "options": [
+            "Aswan",
+            "Alexandria",
+            "Luxor",
+            "Farafra"
+          ],
+          "correct_index": 1,
+          "explanation": "The official visitor guide describes Alexandria as a historic port city on the Mediterranean."
+        },
+        {
+          "id": "eg_q08",
+          "question": "What is ful medames primarily made from?",
+          "options": [
+            "Fava beans",
+            "Wheat noodles",
+            "Grilled fish",
+            "Eggplant"
+          ],
+          "correct_index": 0,
+          "explanation": "Ful medames is a dish of beans, often served with varied toppings."
+        },
+        {
+          "id": "eg_q09",
+          "question": "Which local dish is a bean-based patty commonly called Egyptian falafel?",
+          "options": [
+            "Ta'ameya",
+            "Koshari",
+            "Mahshi",
+            "Aish baladi"
+          ],
+          "correct_index": 0,
+          "explanation": "Ta'ameya is an Egyptian version of falafel made with beans and herbs; recipes vary."
+        },
+        {
+          "id": "eg_q10",
+          "question": "What is a respectful step before photographing someone?",
+          "options": [
+            "Ask permission",
+            "Assume all photos are welcome",
+            "Photograph during worship",
+            "Ignore posted rules"
+          ],
+          "correct_index": 0,
+          "explanation": "Ask permission before photographing people, religious services or private property."
+        },
+        {
+          "id": "eg_q11",
+          "question": "Which Egyptian oasis is described in the official visitor guide as being in the Western Desert?",
+          "options": [
+            "Siwa",
+            "Philae",
+            "Karnak",
+            "Qaitbay"
+          ],
+          "correct_index": 0,
+          "explanation": "Siwa is a remote oasis in Egypt's Western Desert."
+        },
+        {
+          "id": "eg_q12",
+          "question": "Which ingredient is a potential allergen in tahini?",
+          "options": [
+            "Sesame",
+            "Rice",
+            "Lentils",
+            "Tomato"
+          ],
+          "correct_index": 0,
+          "explanation": "Tahini is sesame paste; travelers should confirm ingredients and cross-contact."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "id": "eg_fact_01",
+      "topic": "Heritage",
+      "fact": "UNESCO lists seven World Heritage properties in Egypt, including Historic Cairo and Ancient Thebes with its Necropolis."
+    },
+    {
+      "id": "eg_fact_02",
+      "topic": "Heritage",
+      "fact": "The Pyramid Fields from Giza to Dahshur are part of the UNESCO property Memphis and its Necropolis."
+    },
+    {
+      "id": "eg_fact_03",
+      "topic": "Heritage",
+      "fact": "The Nubian Monuments property runs from Abu Simbel to Philae."
+    },
+    {
+      "id": "eg_fact_04",
+      "topic": "Food",
+      "fact": "Koshari combines pasta, rice, lentils and chickpeas with tomato-garlic sauce and toppings."
+    },
+    {
+      "id": "eg_fact_05",
+      "topic": "Food",
+      "fact": "Ful medames is a traditional bean dish, while ta'ameya is an herb-seasoned bean patty."
+    },
+    {
+      "id": "eg_fact_06",
+      "topic": "Travel",
+      "fact": "Egypt's official visitor guide describes Alexandria as a historic Mediterranean port and Aswan as a southern Nile city."
+    },
+    {
+      "id": "eg_fact_07",
+      "topic": "Nature",
+      "fact": "Egypt's official visitor guide features desert destinations including Siwa Oasis and the White Desert near Farafra."
+    },
+    {
+      "id": "eg_fact_08",
+      "topic": "Safety",
+      "fact": "Egypt's official sources list ambulance at 123 and Police Help at 122; confirm local emergency arrangements during travel."
+    }
+  ],
+  "hotels": [
+    {
+      "id": "eg_stay_cairo",
+      "name": "Downtown / central Cairo area guide",
+      "neighborhood": "Cairo",
+      "tier": "Area guide",
+      "price_night": "Compare current rates with booking providers",
+      "rating": null,
+      "airport_distance": "Route and travel time depend on traffic and destination",
+      "nearest_transit": "Check current Metro, rail and bus operator information",
+      "description": "An area guide for access to central Cairo's museums, historic areas and city services.",
+      "tips": "Compare the precise location and arrival route; verify rates, accessibility and availability with the property."
+    },
+    {
+      "id": "eg_stay_giza",
+      "name": "Giza area guide",
+      "neighborhood": "Giza",
+      "tier": "Area guide",
+      "price_night": "Compare current rates with booking providers",
+      "rating": null,
+      "airport_distance": "Journey time varies with traffic and exact location",
+      "nearest_transit": "Check current transport connections for your specific accommodation",
+      "description": "A possible base for the Giza plateau and western Cairo destinations.",
+      "tips": "Check site access, traffic and transport for the exact property before booking."
+    },
+    {
+      "id": "eg_stay_luxor",
+      "name": "East Bank area guide",
+      "neighborhood": "Luxor",
+      "tier": "Area guide",
+      "price_night": "Compare current rates with booking providers",
+      "rating": null,
+      "airport_distance": "Confirm current route and journey time",
+      "nearest_transit": "Check local transport and river crossing arrangements",
+      "description": "A starting area for Luxor's East Bank attractions and local services.",
+      "tips": "Plan transport separately for East and West Bank visits; check current crossing and tour information."
+    },
+    {
+      "id": "eg_stay_aswan",
+      "name": "Aswan city area guide",
+      "neighborhood": "Aswan",
+      "tier": "Area guide",
+      "price_night": "Compare current rates with booking providers",
+      "rating": null,
+      "airport_distance": "Confirm current route and journey time",
+      "nearest_transit": "Check local transport and boat connections for planned visits",
+      "description": "An area guide for city services, Nile access and excursions around Aswan.",
+      "tips": "Verify boat, excursion and accommodation details directly with current local providers."
+    }
+  ],
+  "airports": [
+    {
+      "id": "eg_airport_cai",
+      "name": "Cairo International Airport",
+      "code": "CAI",
+      "distance_to_center": "Traffic and destination affect journey time; check a current route.",
+      "express_train": "Check the airport's official information and current transit operator routes.",
+      "taxi_estimate": "Use official airport taxi or licensed transfer services; confirm the fare and destination before departure.",
+      "arrival_tips": "Check your terminal and current airport transport information before travelling."
+    },
+    {
+      "id": "eg_airport_lxr",
+      "name": "Luxor International Airport",
+      "code": "LXR",
+      "distance_to_center": "Confirm current route and journey time to your accommodation.",
+      "express_train": "Check current local transport options with the airport or operator.",
+      "taxi_estimate": "Use an authorized taxi or licensed transfer and agree the destination and price before departure.",
+      "arrival_tips": "Confirm local transport availability and onward plans in advance."
+    },
+    {
+      "id": "eg_airport_asw",
+      "name": "Aswan International Airport",
+      "code": "ASW",
+      "distance_to_center": "Confirm current route and journey time to your accommodation.",
+      "express_train": "Check current local transport options with the airport or operator.",
+      "taxi_estimate": "Use an authorized taxi or licensed transfer and confirm the fare before departure.",
+      "arrival_tips": "Plan onward connections ahead, especially for river and remote-area excursions."
+    }
+  ],
+  "content_sources": [
+    {
+      "id": "unesco_egypt",
+      "title": "UNESCO: Egypt World Heritage Convention page",
+      "url": "https://whc.unesco.org/en/statesparties/eg",
+      "checked_on": "2026-12-09"
+    },
+    {
+      "id": "unesco_giza",
+      "title": "UNESCO: Egypt World Heritage Convention page (Memphis and its Necropolis)",
+      "url": "https://whc.unesco.org/en/statesparties/eg",
+      "checked_on": "2026-12-09"
+    },
+    {
+      "id": "unesco_thebes",
+      "title": "UNESCO: Egypt World Heritage Convention page (Ancient Thebes)",
+      "url": "https://whc.unesco.org/en/statesparties/eg",
+      "checked_on": "2026-12-09"
+    },
+    {
+      "id": "unesco_nubia",
+      "title": "UNESCO: Egypt World Heritage Convention page (Nubian Monuments)",
+      "url": "https://whc.unesco.org/en/statesparties/eg",
+      "checked_on": "2026-12-09"
+    },
+    {
+      "id": "egypt_tourism_guide",
+      "title": "Experience Egypt: Egypt Map and Guide",
+      "url": "https://www.experienceegypt.eg/files/Egypt%20Map-Eng.pdf",
+      "checked_on": "2026-12-09"
+    },
+    {
+      "id": "egypt_cuisine",
+      "title": "Experience Egypt: Egyptian Cuisine",
+      "url": "https://www.experienceegypt.eg/files/Nile%20Valley-Eng.pdf#page=17",
+      "checked_on": "2026-12-09"
+    },
+    {
+      "id": "egypt_ambulance",
+      "title": "Egyptian Ambulance Organization",
+      "url": "https://eao.gov.eg/",
+      "checked_on": "2026-12-09"
+    },
+    {
+      "id": "egypt_police",
+      "title": "Egyptian Ministry of Interior: Emergency numbers",
+      "url": "https://www.moi.gov.eg/home/",
+      "checked_on": "2026-12-09"
+    },
+    {
+      "id": "egypt_emergency_directory",
+      "title": "Egypt Expo & Convention Authority: International Visitor Information",
+      "url": "https://eeca.gov.eg/glance.html",
+      "checked_on": "2026-12-09"
+    }
+  ]
+}

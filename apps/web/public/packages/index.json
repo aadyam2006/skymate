@@ -7,6 +7,7 @@
     "./packages/brazil_br_v1.json",
     "./packages/canada_ca_v1.json",
     "./packages/dubai_ae_v1.json",
+    "./packages/egypt_ar_v1.json",
     "./packages/germany_de_v1.json",
     "./packages/goa_in_v1.json",
     "./packages/india_in_v1.json",
@@ -288,6 +289,20 @@
           "checksum_sha256": "ef3beb4dec77af97931e4659ae84d530dec4ed5c1727875a8b19cd467ae93d23"
         }
       ]
+    },
+    {
+      "destination_id": "egypt",
+      "package_id": "egypt_ar_v1",
+      "name": "Egypt",
+      "country": "Egypt",
+      "region": null,
+      "version": 1,
+      "folder": "egypt",
+      "manifest_file": "egypt_ar_v1.json",
+      "database_file": "egypt_ar_v1.sqlite",
+      "checksum_sha256": "a1619eec4f9c4b30538f7fc362572b3d5b6b4579535f31175284117073ca93cd",
+      "size_bytes": 131072,
+      "image_assets": []
     },
     {
       "destination_id": "germany",
