@@ -7,6 +7,7 @@
     "./packages/bali_id_v1.json",
     "./packages/brazil_br_v1.json",
     "./packages/canada_ca_v1.json",
+    "./packages/czechia_cs_v1.json",
     "./packages/denmark_da_v1.json",
     "./packages/dubai_ae_v1.json",
     "./packages/egypt_ar_v1.json",
@@ -15,6 +16,7 @@
     "./packages/france_fr_v1.json",
     "./packages/germany_de_v1.json",
     "./packages/goa_in_v1.json",
+    "./packages/greece_el_v1.json",
     "./packages/iceland_is_v1.json",
     "./packages/india_in_v1.json",
     "./packages/ireland_en_v1.json",
@@ -267,6 +269,21 @@
       "image_assets": []
     },
     {
+      "destination_id": "czechia",
+      "package_id": "czechia_cs_v1",
+      "name": "Czechia",
+      "country": "Czechia",
+      "region": null,
+      "coverage_scope": "country",
+      "version": 1,
+      "folder": "czechia",
+      "manifest_file": "czechia_cs_v1.json",
+      "database_file": "czechia_cs_v1.sqlite",
+      "checksum_sha256": "bf78eec1b9738fdc91282d16d713ffd23a572ef0e4b2e5a8d4f56cc79537d3b7",
+      "size_bytes": 122880,
+      "image_assets": []
+    },
+    {
       "destination_id": "denmark",
       "package_id": "denmark_da_v1",
       "name": "Denmark",
@@ -483,6 +500,21 @@
           "checksum_sha256": "a900e4e2f6c450990eea89715801ad69ac4315735cbb2848d1a9d38df510ffea"
         }
       ]
+    },
+    {
+      "destination_id": "greece",
+      "package_id": "greece_el_v1",
+      "name": "Greece",
+      "country": "Greece",
+      "region": null,
+      "coverage_scope": "country",
+      "version": 1,
+      "folder": "greece",
+      "manifest_file": "greece_el_v1.json",
+      "database_file": "greece_el_v1.sqlite",
+      "checksum_sha256": "1ebac3e967c7b14c9ef818c3cdcae339056bc70612b39327639690f35c995e87",
+      "size_bytes": 126976,
+      "image_assets": []
     },
     {
       "destination_id": "iceland",

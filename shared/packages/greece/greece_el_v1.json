@@ -1,0 +1,835 @@
+{
+  "manifest": {
+    "package_id": "greece_el_v1",
+    "destination_id": "greece",
+    "name": "Greece",
+    "country": "Greece",
+    "version": 1,
+    "schema_version": "1.0.0",
+    "created_at": "2026-12-10T00:00:00Z",
+    "size_bytes": 126976,
+    "checksum_sha256": "1ebac3e967c7b14c9ef818c3cdcae339056bc70612b39327639690f35c995e87",
+    "checksum_file": "greece_el_v1.sqlite",
+    "coverage_scope": "country",
+    "capabilities": {
+      "offline_fts": true,
+      "offline_maps": true,
+      "audio_phrases": false
+    }
+  },
+  "overview": {
+    "tagline": "Ancient sites, island communities and a varied regional food culture.",
+    "summary": "Country-level starter guide to Greece, covering Athens, mainland heritage, northern cities and selected Aegean and Ionian islands. Distances and island ferry routes can be substantial; check current schedules, heat and fire notices, and site opening hours. Summer conditions can be very hot; plan water and shade. Respect archaeological sites and local communities.",
+    "currency": {
+      "name": "Euro",
+      "code": "EUR",
+      "symbol": "€",
+      "tipping_culture": "Tipping is discretionary; service practices vary. Check the bill and use your judgment."
+    },
+    "language": "Greek is the official language. English is common in many visitor areas but availability varies. Phrases use standard Modern Greek.",
+    "timezone": "Eastern European Time with seasonal daylight saving.",
+    "emergency_numbers": {
+      "national_emergency": "112 (general emergency); 166 ambulance; 199 fire; 100 police",
+      "note": "112 is the general emergency number."
+    },
+    "getting_around": "Ferries connect many islands; flights, buses and trains serve mainland routes. Confirm ferry ports, dates and operator schedules and allow buffer time for connections.",
+    "travel_permits": "Entry rules depend on nationality; check current Greek and Schengen guidance. Archaeological sites and museums may use timed entry or seasonal schedules.",
+    "cultural_dos_and_donts": {
+      "dos": [
+        "Carry water and sun protection in hot weather.",
+        "Check ferry schedules and port details before island trips.",
+        "Dress respectfully at religious sites and follow posted rules.",
+        "Ask about allergens; recipes and oil use vary.",
+        "Follow fire-risk, heat and archaeological site notices."
+      ],
+      "donts": [
+        "Do not touch or remove archaeological material.",
+        "Do not enter closed trails, beaches or sites during fire or weather alerts.",
+        "Do not assume ferry connections run daily year-round."
+      ]
+    }
+  },
+  "landmarks": [
+    {
+      "id": "gr_acropolis",
+      "name": "Acropolis of Athens",
+      "category": "UNESCO archaeological site",
+      "description": "Ancient citadel above Athens with major classical monuments.",
+      "neighborhood": "Attica",
+      "coordinates": {
+        "lat": 37.972,
+        "lng": 23.726
+      },
+      "estimated_duration_hours": 4,
+      "tips": [
+        "Check current hours, heat conditions and transport before travel.",
+        "Respect protected heritage and follow site rules."
+      ],
+      "tags": [
+        "Attica",
+        "UNESCO archaeological site"
+      ],
+      "source_id": "unesco"
+    },
+    {
+      "id": "gr_ancient_agora",
+      "name": "Ancient Agora of Athens",
+      "category": "Archaeological site",
+      "description": "Archaeological area that formed a civic and commercial centre of ancient Athens.",
+      "neighborhood": "Attica",
+      "coordinates": {
+        "lat": 37.975,
+        "lng": 23.722
+      },
+      "estimated_duration_hours": 4,
+      "tips": [
+        "Check current hours, heat conditions and transport before travel.",
+        "Respect protected heritage and follow site rules."
+      ],
+      "tags": [
+        "Attica",
+        "Archaeological site"
+      ],
+      "source_id": "tourism"
+    },
+    {
+      "id": "gr_delphi",
+      "name": "Delphi",
+      "category": "UNESCO archaeological site",
+      "description": "Sanctuary and archaeological complex on Mount Parnassus.",
+      "neighborhood": "Central Greece",
+      "coordinates": {
+        "lat": 38.482,
+        "lng": 22.501
+      },
+      "estimated_duration_hours": 4,
+      "tips": [
+        "Check current hours, heat conditions and transport before travel.",
+        "Respect protected heritage and follow site rules."
+      ],
+      "tags": [
+        "Central Greece",
+        "UNESCO archaeological site"
+      ],
+      "source_id": "unesco"
+    },
+    {
+      "id": "gr_meteora",
+      "name": "Meteora",
+      "category": "UNESCO monastic landscape",
+      "description": "Monasteries built atop dramatic rock formations in Thessaly.",
+      "neighborhood": "Thessaly",
+      "coordinates": {
+        "lat": 39.721,
+        "lng": 21.63
+      },
+      "estimated_duration_hours": 4,
+      "tips": [
+        "Check current hours, heat conditions and transport before travel.",
+        "Respect protected heritage and follow site rules."
+      ],
+      "tags": [
+        "Thessaly",
+        "UNESCO monastic landscape"
+      ],
+      "source_id": "unesco"
+    },
+    {
+      "id": "gr_thessaloniki",
+      "name": "Thessaloniki waterfront and monuments",
+      "category": "Historic city",
+      "description": "Northern Greece’s second city, with Byzantine monuments, a waterfront and diverse food culture.",
+      "neighborhood": "Central Macedonia",
+      "coordinates": {
+        "lat": 40.64,
+        "lng": 22.944
+      },
+      "estimated_duration_hours": 4,
+      "tips": [
+        "Check current hours, heat conditions and transport before travel.",
+        "Respect protected heritage and follow site rules."
+      ],
+      "tags": [
+        "Central Macedonia",
+        "Historic city"
+      ],
+      "source_id": "thessaloniki"
+    },
+    {
+      "id": "gr_olympia",
+      "name": "Ancient Olympia",
+      "category": "UNESCO archaeological site",
+      "description": "Sanctuary and archaeological site associated with the ancient Olympic Games.",
+      "neighborhood": "Peloponnese",
+      "coordinates": {
+        "lat": 37.638,
+        "lng": 21.63
+      },
+      "estimated_duration_hours": 4,
+      "tips": [
+        "Check current hours, heat conditions and transport before travel.",
+        "Respect protected heritage and follow site rules."
+      ],
+      "tags": [
+        "Peloponnese",
+        "UNESCO archaeological site"
+      ],
+      "source_id": "unesco"
+    },
+    {
+      "id": "gr_mycenae",
+      "name": "Mycenae",
+      "category": "UNESCO archaeological site",
+      "description": "Bronze Age citadel and archaeological site in the Argolid.",
+      "neighborhood": "Peloponnese",
+      "coordinates": {
+        "lat": 37.73,
+        "lng": 22.756
+      },
+      "estimated_duration_hours": 4,
+      "tips": [
+        "Check current hours, heat conditions and transport before travel.",
+        "Respect protected heritage and follow site rules."
+      ],
+      "tags": [
+        "Peloponnese",
+        "UNESCO archaeological site"
+      ],
+      "source_id": "unesco"
+    },
+    {
+      "id": "gr_epidaurus",
+      "name": "Epidaurus Theatre",
+      "category": "UNESCO archaeological site",
+      "description": "Ancient theatre within the Sanctuary of Asklepios at Epidaurus.",
+      "neighborhood": "Peloponnese",
+      "coordinates": {
+        "lat": 37.596,
+        "lng": 23.079
+      },
+      "estimated_duration_hours": 4,
+      "tips": [
+        "Check current hours, heat conditions and transport before travel.",
+        "Respect protected heritage and follow site rules."
+      ],
+      "tags": [
+        "Peloponnese",
+        "UNESCO archaeological site"
+      ],
+      "source_id": "unesco"
+    },
+    {
+      "id": "gr_santorini",
+      "name": "Santorini caldera and villages",
+      "category": "Island landscape",
+      "description": "Aegean island with caldera views, villages and volcanic geology.",
+      "neighborhood": "South Aegean",
+      "coordinates": {
+        "lat": 36.393,
+        "lng": 25.461
+      },
+      "estimated_duration_hours": 4,
+      "tips": [
+        "Check current hours, heat conditions and transport before travel.",
+        "Respect protected heritage and follow site rules."
+      ],
+      "tags": [
+        "South Aegean",
+        "Island landscape"
+      ],
+      "source_id": "tourism"
+    },
+    {
+      "id": "gr_knossos",
+      "name": "Knossos Palace",
+      "category": "Minoan archaeological site",
+      "description": "Major Bronze Age archaeological site near Heraklion on Crete.",
+      "neighborhood": "Crete",
+      "coordinates": {
+        "lat": 35.298,
+        "lng": 25.163
+      },
+      "estimated_duration_hours": 4,
+      "tips": [
+        "Check current hours, heat conditions and transport before travel.",
+        "Respect protected heritage and follow site rules."
+      ],
+      "tags": [
+        "Crete",
+        "Minoan archaeological site"
+      ],
+      "source_id": "tourism"
+    },
+    {
+      "id": "gr_rhodes",
+      "name": "Medieval City of Rhodes",
+      "category": "UNESCO historic city",
+      "description": "Walled medieval city shaped by the Knights Hospitaller and later history.",
+      "neighborhood": "Dodecanese",
+      "coordinates": {
+        "lat": 36.445,
+        "lng": 28.224
+      },
+      "estimated_duration_hours": 4,
+      "tips": [
+        "Check current hours, heat conditions and transport before travel.",
+        "Respect protected heritage and follow site rules."
+      ],
+      "tags": [
+        "Dodecanese",
+        "UNESCO historic city"
+      ],
+      "source_id": "unesco"
+    },
+    {
+      "id": "gr_corfu_old_town",
+      "name": "Corfu Old Town",
+      "category": "UNESCO historic centre",
+      "description": "Historic Ionian island town with fortifications and Venetian-influenced architecture.",
+      "neighborhood": "Ionian Islands",
+      "coordinates": {
+        "lat": 39.624,
+        "lng": 19.922
+      },
+      "estimated_duration_hours": 4,
+      "tips": [
+        "Check current hours, heat conditions and transport before travel.",
+        "Respect protected heritage and follow site rules."
+      ],
+      "tags": [
+        "Ionian Islands",
+        "UNESCO historic centre"
+      ],
+      "source_id": "unesco"
+    }
+  ],
+  "foods": [
+    {
+      "id": "gr_moussaka",
+      "name": "Moussaka",
+      "category": "Baked main dish",
+      "description": "Layered dish commonly made with eggplant, minced meat and béchamel.",
+      "where_to_try": "Tavernas nationwide",
+      "dietary_notes": "Usually contains meat, dairy and wheat; recipes vary.",
+      "source_id": "food"
+    },
+    {
+      "id": "gr_souvlaki",
+      "name": "Souvlaki",
+      "category": "Grilled street food",
+      "description": "Grilled meat skewers or pita wraps with accompaniments.",
+      "where_to_try": "Grills and casual restaurants",
+      "dietary_notes": "May contain meat, wheat, dairy and sauces; ask about ingredients.",
+      "source_id": "food"
+    },
+    {
+      "id": "gr_horiatiki",
+      "name": "Greek village salad",
+      "category": "Salad",
+      "description": "Tomato, cucumber, olive, onion and feta dressed with olive oil.",
+      "where_to_try": "Tavernas and cafés",
+      "dietary_notes": "Contains dairy; ingredients vary.",
+      "source_id": "food"
+    },
+    {
+      "id": "gr_spanakopita",
+      "name": "Spanakopita",
+      "category": "Savory pastry",
+      "description": "Phyllo pastry filled with spinach and often feta or other cheese.",
+      "where_to_try": "Bakeries and cafés",
+      "dietary_notes": "Contains wheat; may contain dairy and egg.",
+      "source_id": "food"
+    },
+    {
+      "id": "gr_dolmades",
+      "name": "Dolmades",
+      "category": "Stuffed leaves",
+      "description": "Vine leaves filled with rice and herbs; some versions include meat.",
+      "where_to_try": "Meze menus",
+      "dietary_notes": "May contain meat; ask about lemon, egg and sauces.",
+      "source_id": "food"
+    },
+    {
+      "id": "gr_fasolada",
+      "name": "Fasolada",
+      "category": "Bean soup",
+      "description": "Bean soup with vegetables and olive oil, with regional variations.",
+      "where_to_try": "Traditional restaurants",
+      "dietary_notes": "Usually plant-based but check stock and toppings.",
+      "source_id": "food"
+    },
+    {
+      "id": "gr_fava",
+      "name": "Santorini fava",
+      "category": "Legume purée",
+      "description": "Yellow split-pea purée associated with Santorini, served with oil or toppings.",
+      "where_to_try": "Santorini tavernas",
+      "dietary_notes": "Usually plant-based; toppings vary.",
+      "source_id": "food"
+    },
+    {
+      "id": "gr_bougatsa",
+      "name": "Bougatsa",
+      "category": "Phyllo pastry",
+      "description": "Layered pastry with custard, cheese or savory filling, especially associated with northern Greece.",
+      "where_to_try": "Thessaloniki bakeries",
+      "dietary_notes": "Contains wheat; custard versions contain dairy and egg.",
+      "source_id": "food"
+    },
+    {
+      "id": "gr_loukoumades",
+      "name": "Loukoumades",
+      "category": "Fried pastry",
+      "description": "Small fried dough balls often drizzled with honey or syrup.",
+      "where_to_try": "Sweet shops and festivals",
+      "dietary_notes": "Contains wheat; may share fryers.",
+      "source_id": "food"
+    },
+    {
+      "id": "gr_baklava",
+      "name": "Baklava",
+      "category": "Dessert",
+      "description": "Layered phyllo pastry with nuts and syrup.",
+      "where_to_try": "Bakeries and cafés",
+      "dietary_notes": "Contains nuts, wheat and often dairy.",
+      "source_id": "food"
+    },
+    {
+      "id": "gr_pastitsio",
+      "name": "Pastitsio",
+      "category": "Baked pasta",
+      "description": "Pasta layered with meat sauce and béchamel.",
+      "where_to_try": "Home-style restaurants",
+      "dietary_notes": "Contains wheat, dairy and meat.",
+      "source_id": "food"
+    },
+    {
+      "id": "gr_grilled_octopus",
+      "name": "Grilled octopus",
+      "category": "Seafood",
+      "description": "Octopus grilled or marinated and served as a meze or main.",
+      "where_to_try": "Coastal tavernas",
+      "dietary_notes": "Contains mollusc; preparation varies.",
+      "source_id": "food"
+    }
+  ],
+  "phrases": [
+    {
+      "id": "el_phrase_01",
+      "category": "Greek",
+      "english": "Hello (polite)",
+      "translated": "Γεια σας",
+      "phonetic": "",
+      "context_tip": "Polite greeting."
+    },
+    {
+      "id": "el_phrase_02",
+      "category": "Greek",
+      "english": "Good morning",
+      "translated": "Καλημέρα",
+      "phonetic": "",
+      "context_tip": "Morning greeting."
+    },
+    {
+      "id": "el_phrase_03",
+      "category": "Greek",
+      "english": "Goodbye",
+      "translated": "Αντίο",
+      "phonetic": "",
+      "context_tip": "Common farewell."
+    },
+    {
+      "id": "el_phrase_04",
+      "category": "Greek",
+      "english": "Thank you",
+      "translated": "Ευχαριστώ",
+      "phonetic": "",
+      "context_tip": "Common thanks."
+    },
+    {
+      "id": "el_phrase_05",
+      "category": "Greek",
+      "english": "Please / you’re welcome",
+      "translated": "Παρακαλώ",
+      "phonetic": "",
+      "context_tip": "Meaning depends on context."
+    },
+    {
+      "id": "el_phrase_06",
+      "category": "Greek",
+      "english": "Excuse me / sorry",
+      "translated": "Συγγνώμη",
+      "phonetic": "",
+      "context_tip": "Get attention or apologize."
+    },
+    {
+      "id": "el_phrase_07",
+      "category": "Greek",
+      "english": "Do you speak English?",
+      "translated": "Μιλάτε αγγλικά;",
+      "phonetic": "",
+      "context_tip": "Polite question; availability varies."
+    },
+    {
+      "id": "el_phrase_08",
+      "category": "Greek",
+      "english": "Where is the station?",
+      "translated": "Πού είναι ο σταθμός;",
+      "phonetic": "",
+      "context_tip": "Useful for directions."
+    },
+    {
+      "id": "el_phrase_09",
+      "category": "Greek",
+      "english": "Where is the toilet?",
+      "translated": "Πού είναι η τουαλέτα;",
+      "phonetic": "",
+      "context_tip": "Useful at a venue."
+    },
+    {
+      "id": "el_phrase_10",
+      "category": "Greek",
+      "english": "Could I see the menu?",
+      "translated": "Μπορώ να δω το μενού;",
+      "phonetic": "",
+      "context_tip": "Polite restaurant request."
+    },
+    {
+      "id": "el_phrase_11",
+      "category": "Greek",
+      "english": "Does this contain nuts?",
+      "translated": "Περιέχει αυτό ξηρούς καρπούς;",
+      "phonetic": "",
+      "context_tip": "Name allergy and ask about cross-contact."
+    },
+    {
+      "id": "el_phrase_12",
+      "category": "Greek",
+      "english": "I need help",
+      "translated": "Χρειάζομαι βοήθεια",
+      "phonetic": "",
+      "context_tip": "Call 112 for emergencies."
+    }
+  ],
+  "facts": [
+    {
+      "id": "el_fact_01",
+      "topic": "Geography",
+      "fact": "Greece includes mainland regions and many inhabited islands across the Aegean and Ionian seas."
+    },
+    {
+      "id": "el_fact_02",
+      "topic": "Language",
+      "fact": "Greek is the official language."
+    },
+    {
+      "id": "el_fact_03",
+      "topic": "Currency",
+      "fact": "Greece uses the euro."
+    },
+    {
+      "id": "el_fact_04",
+      "topic": "Emergency",
+      "fact": "112 is the general emergency number."
+    },
+    {
+      "id": "el_fact_05",
+      "topic": "Transport",
+      "fact": "Island travel often requires ferry planning and port transfers."
+    },
+    {
+      "id": "el_fact_06",
+      "topic": "Climate",
+      "fact": "Summer heat and wildfire risk can affect outdoor plans."
+    },
+    {
+      "id": "el_fact_07",
+      "topic": "Food",
+      "fact": "Greek cuisine includes regional dishes, olive oil, vegetables and seafood."
+    },
+    {
+      "id": "el_fact_08",
+      "topic": "Heritage",
+      "fact": "Greece has archaeological sites and historic places across many regions."
+    }
+  ],
+  "hotels": [
+    {
+      "id": "gr_area_1",
+      "name": "Athens and Attica",
+      "neighborhood": "Athens and Attica",
+      "tier": "Area guide",
+      "price_night": "Compare current rates with providers",
+      "rating": null,
+      "airport_distance": "Confirm route and journey time for the exact address",
+      "nearest_transit": "Check current local operator information",
+      "description": "Capital heritage, museums and coastal day trips.",
+      "tips": "Check timed entry and heat conditions."
+    },
+    {
+      "id": "gr_area_2",
+      "name": "Thessaloniki and the north",
+      "neighborhood": "Thessaloniki and the north",
+      "tier": "Area guide",
+      "price_night": "Compare current rates with providers",
+      "rating": null,
+      "airport_distance": "Confirm route and journey time for the exact address",
+      "nearest_transit": "Check current local operator information",
+      "description": "Urban food culture, Byzantine heritage and northern landscapes.",
+      "tips": "Verify rail and regional bus schedules."
+    },
+    {
+      "id": "gr_area_3",
+      "name": "Cyclades and Aegean islands",
+      "neighborhood": "Cyclades and Aegean islands",
+      "tier": "Area guide",
+      "price_night": "Compare current rates with providers",
+      "rating": null,
+      "airport_distance": "Confirm route and journey time for the exact address",
+      "nearest_transit": "Check current local operator information",
+      "description": "Island villages, beaches and ferry-connected routes.",
+      "tips": "Book ferries and confirm port details."
+    },
+    {
+      "id": "gr_area_4",
+      "name": "Crete and the south",
+      "neighborhood": "Crete and the south",
+      "tier": "Area guide",
+      "price_night": "Compare current rates with providers",
+      "rating": null,
+      "airport_distance": "Confirm route and journey time for the exact address",
+      "nearest_transit": "Check current local operator information",
+      "description": "Large island with archaeological sites, mountain villages and beaches.",
+      "tips": "Plan long drives and check local heat/fire notices."
+    }
+  ],
+  "airports": [
+    {
+      "id": "gr_air_ath",
+      "name": "Athens International Airport",
+      "code": "ATH",
+      "distance_to_center": "Connected to Athens by metro and rail; check current journey.",
+      "express_train": "Check current metro, rail and bus schedules.",
+      "taxi_estimate": "Use official ranks or licensed providers; confirm fare and destination.",
+      "arrival_tips": "Confirm the correct line and terminal."
+    },
+    {
+      "id": "gr_air_skg",
+      "name": "Thessaloniki Airport",
+      "code": "SKG",
+      "distance_to_center": "About 15 km from city centre; route time varies.",
+      "express_train": "Check current airport bus and taxi services.",
+      "taxi_estimate": "Use official ranks or licensed providers; confirm fare and destination.",
+      "arrival_tips": "Confirm city-bound bus and stop."
+    },
+    {
+      "id": "gr_air_her",
+      "name": "Heraklion International Airport",
+      "code": "HER",
+      "distance_to_center": "Serves Heraklion and central Crete; confirm onward route.",
+      "express_train": "Check current local bus connections.",
+      "taxi_estimate": "Use official ranks or licensed providers; confirm fare and destination.",
+      "arrival_tips": "Plan transfers for destinations across Crete."
+    },
+    {
+      "id": "gr_air_cfu",
+      "name": "Corfu International Airport",
+      "code": "CFU",
+      "distance_to_center": "Near Corfu Town; journey time varies.",
+      "express_train": "Check current local bus and transfer options.",
+      "taxi_estimate": "Use official ranks or licensed providers; confirm fare and destination.",
+      "arrival_tips": "Verify seasonal service."
+    }
+  ],
+  "content_sources": [
+    {
+      "id": "tourism",
+      "title": "Visit Greece: Official travel information",
+      "url": "https://www.visitgreece.gr/",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "food",
+      "title": "Visit Greece: Cherished Greek dishes",
+      "url": "https://www.visitgreece.gr/en/experiences/culture/archaeological-sites-monuments/cherished-greek-dishes",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "athens_food",
+      "title": "Visit Greece: Eating in Athens",
+      "url": "https://www.visitgreece.gr/en/experiences/gastronomy/beverages/eating-in-athens",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "thessaloniki",
+      "title": "Visit Greece: Thessaloniki",
+      "url": "https://www.visitgreece.gr/en/islands/eastern-aegean/thessaloniki",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "unesco",
+      "title": "UNESCO: Greece",
+      "url": "https://whc.unesco.org/en/statesparties/gr/",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "emergency",
+      "title": "European emergency number 112 Greece",
+      "url": "https://civilprotection.gov.gr/en/112",
+      "checked_on": "2026-12-10"
+    }
+  ],
+  "quizzes": [
+    {
+      "id": "greece_travel_quiz_v1",
+      "title": "Greece Places, Food & Travel Basics",
+      "difficulty": "medium",
+      "questions": [
+        {
+          "id": "el_q01",
+          "question": "What is Greece’s general emergency number?",
+          "options": [
+            "112",
+            "911",
+            "999",
+            "111"
+          ],
+          "correct_index": 0,
+          "explanation": "112 is the general emergency number."
+        },
+        {
+          "id": "el_q02",
+          "question": "Which city is Greece’s capital?",
+          "options": [
+            "Athens",
+            "Thessaloniki",
+            "Heraklion",
+            "Patras"
+          ],
+          "correct_index": 0,
+          "explanation": "Athens is the capital."
+        },
+        {
+          "id": "el_q03",
+          "question": "What is moussaka commonly made with?",
+          "options": [
+            "Eggplant, meat and béchamel",
+            "Fish and rice",
+            "Lentils and bread",
+            "Only cheese"
+          ],
+          "correct_index": 0,
+          "explanation": "Common versions layer eggplant, meat and béchamel."
+        },
+        {
+          "id": "el_q04",
+          "question": "What should visitors plan for on island trips?",
+          "options": [
+            "Ferry schedules and port connections",
+            "Only city metro",
+            "No transport",
+            "Mountain rail"
+          ],
+          "correct_index": 0,
+          "explanation": "Island routes and service frequency vary."
+        },
+        {
+          "id": "el_q05",
+          "question": "What does “Ευχαριστώ” mean?",
+          "options": [
+            "Thank you",
+            "Goodbye",
+            "Station",
+            "Help"
+          ],
+          "correct_index": 0,
+          "explanation": "It means thank you."
+        },
+        {
+          "id": "el_q06",
+          "question": "Where is Meteora?",
+          "options": [
+            "Thessaly",
+            "Crete",
+            "Attica",
+            "Rhodes"
+          ],
+          "correct_index": 0,
+          "explanation": "Meteora is a monastic landscape in Thessaly."
+        },
+        {
+          "id": "el_q07",
+          "question": "What is spanakopita?",
+          "options": [
+            "Spinach phyllo pie",
+            "Bean soup",
+            "Grilled fish",
+            "Sweet yogurt"
+          ],
+          "correct_index": 0,
+          "explanation": "It is a spinach-filled phyllo pastry."
+        },
+        {
+          "id": "el_q08",
+          "question": "What is important in summer heat?",
+          "options": [
+            "Water, shade and checking heat advice",
+            "Avoid drinking water",
+            "Hike at midday",
+            "Ignore warnings"
+          ],
+          "correct_index": 0,
+          "explanation": "Heat can be severe; plan hydration and shade."
+        },
+        {
+          "id": "el_q09",
+          "question": "Which ancient site is linked to the Olympic Games?",
+          "options": [
+            "Olympia",
+            "Knossos",
+            "Delphi",
+            "Rhodes"
+          ],
+          "correct_index": 0,
+          "explanation": "Ancient Olympia is associated with the Games."
+        },
+        {
+          "id": "el_q10",
+          "question": "What is Santorini fava?",
+          "options": [
+            "Yellow split-pea purée",
+            "Fish soup",
+            "Cheese pastry",
+            "Olive bread"
+          ],
+          "correct_index": 0,
+          "explanation": "It is a legume purée associated with Santorini."
+        },
+        {
+          "id": "el_q11",
+          "question": "What should visitors do at archaeological sites?",
+          "options": [
+            "Follow site rules and protect remains",
+            "Touch and remove stones",
+            "Climb barriers",
+            "Ignore closures"
+          ],
+          "correct_index": 0,
+          "explanation": "Archaeological sites are protected."
+        },
+        {
+          "id": "el_q12",
+          "question": "What does “Παρακαλώ” often mean?",
+          "options": [
+            "Please / you’re welcome",
+            "Good morning",
+            "Station",
+            "I am lost"
+          ],
+          "correct_index": 0,
+          "explanation": "Meaning depends on context."
+        }
+      ]
+    }
+  ]
+}
