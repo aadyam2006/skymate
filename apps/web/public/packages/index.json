@@ -1,5 +1,6 @@
 {
   "files": [
+    "./packages/andhra_pradesh_in_v1.json",
     "./packages/bali_id_v1.json",
     "./packages/canada_ca_v1.json",
     "./packages/dubai_ae_v1.json",
@@ -80,6 +81,20 @@
     "./guide-images/tsukiji-market.jpg"
   ],
   "packages": [
+    {
+      "destination_id": "andhra_pradesh",
+      "package_id": "andhra_pradesh_in_v1",
+      "name": "Andhra Pradesh",
+      "country": "India",
+      "region": "Andhra Pradesh",
+      "version": 1,
+      "folder": "andhra_pradesh",
+      "manifest_file": "andhra_pradesh_in_v1.json",
+      "database_file": "andhra_pradesh_in_v1.sqlite",
+      "checksum_sha256": "9376237a0053418071b0254aef370ee8ba1b1f2d2c9656d22b80fae8117c2c4b",
+      "size_bytes": 143360,
+      "image_assets": []
+    },
     {
       "destination_id": "bali",
       "package_id": "bali_id_v1",
