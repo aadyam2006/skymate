@@ -14,6 +14,7 @@
     "./packages/nyc_us_v1.json",
     "./packages/paris_fr_v1.json",
     "./packages/rome_it_v1.json",
+    "./packages/spain_es_v1.json",
     "./packages/tokyo_jp_v1.json"
   ],
   "assets": [
@@ -635,6 +636,20 @@
           "checksum_sha256": "7a4088fed221890d0dfea30da4e977b0dd181b694cbebccee451c0e3767e4bed"
         }
       ]
+    },
+    {
+      "destination_id": "spain",
+      "package_id": "spain_es_v1",
+      "name": "Spain",
+      "country": "Spain",
+      "region": null,
+      "version": 1,
+      "folder": "spain",
+      "manifest_file": "spain_es_v1.json",
+      "database_file": "spain_es_v1.sqlite",
+      "checksum_sha256": "23fa4596613914818e8a70258c276fff85e2ba59a869f3c9581b26ec57bf4b0f",
+      "size_bytes": 131072,
+      "image_assets": []
     },
     {
       "destination_id": "tokyo",
