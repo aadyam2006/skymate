@@ -15,6 +15,15 @@ for (const file of files) {
   }
 }
 
+// Keep the searchable country and Indian-region directory in sync across web
+// and mobile builds. The catalog is an index; it does not imply guide coverage.
+const destinationCatalog = path.resolve(appRoot, "../../shared/destination-catalog.json");
+if (fs.existsSync(destinationCatalog)) {
+  fs.copyFileSync(destinationCatalog, path.join(publicRoot, "destination-catalog.json"));
+  const mobileCatalog = path.resolve(appRoot, "../mobile/assets/destination_catalog.json");
+  fs.copyFileSync(destinationCatalog, mobileCatalog);
+}
+
 for (const directory of directories) {
   const source = path.join(appRoot, directory);
   if (fs.existsSync(source)) {

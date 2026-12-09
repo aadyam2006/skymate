@@ -324,8 +324,19 @@ class _ExploreScreenState extends State<ExploreScreen> {
     'london': 'london_uk_v1.json',
   };
 
+  static const _countryGuideIds = <String, String>{
+    'Japan': 'tokyo',
+    'France': 'paris',
+    'United States': 'nyc',
+    'Indonesia': 'bali',
+    'Italy': 'rome',
+    'United Arab Emirates': 'dubai',
+    'United Kingdom': 'london',
+  };
+
   late String _destinationId;
   late Future<Map<String, dynamic>> _guide;
+  late final Future<List<Map<String, dynamic>>> _catalog = _loadCatalog();
 
   @override
   void initState() {
@@ -348,6 +359,159 @@ class _ExploreScreenState extends State<ExploreScreen> {
     final source = await rootBundle.loadString('assets/packages/$file');
     return jsonDecode(source) as Map<String, dynamic>;
   }
+
+  Future<List<Map<String, dynamic>>> _loadCatalog() async {
+    final source =
+        await rootBundle.loadString('assets/destination_catalog.json');
+    final catalog = jsonDecode(source) as Map<String, dynamic>;
+    final countryAliases =
+        (catalog['country_aliases'] as Map<String, dynamic>? ?? {});
+    final regionAliases =
+        (catalog['india_region_aliases'] as Map<String, dynamic>? ?? {});
+    final entries = <Map<String, dynamic>>[];
+    for (final name in (catalog['countries'] as List<dynamic>).cast<String>()) {
+      entries.add({
+        'name': name,
+        'kind': 'Country',
+        'country': name,
+        'aliases': countryAliases[name] ?? const <String>[],
+        'guide_id': _countryGuideIds[name],
+      });
+    }
+    for (final region in (catalog['india_regions'] as List<dynamic>)
+        .cast<Map<String, dynamic>>()) {
+      entries.add({
+        'name': region['name'],
+        'kind': region['type'] == 'state'
+            ? 'Indian state'
+            : 'Indian union territory',
+        'country': 'India',
+        'aliases': regionAliases[region['name']] ?? const <String>[],
+        'guide_id': region['guide_id'],
+      });
+    }
+    for (final city
+        in (catalog['cities'] as List<dynamic>).cast<Map<String, dynamic>>()) {
+      entries.add({
+        'name': city['name'],
+        'kind': 'City guide',
+        'country': city['country'],
+        'guide_id': city['guide_id'],
+      });
+    }
+    return entries;
+  }
+
+  Future<void> _openDestinationSearch() async {
+    final entries = await _catalog;
+    if (!mounted) return;
+    final controller = TextEditingController();
+    await showDialog<void>(
+      context: context,
+      builder: (dialogContext) => StatefulBuilder(
+        builder: (context, setDialogState) {
+          final query = controller.text.trim().toLowerCase();
+          final results = entries
+              .where((entry) =>
+                  query.isEmpty ||
+                  '${entry['name']} ${entry['aliases']} ${entry['country']} ${entry['kind']}'
+                      .toLowerCase()
+                      .contains(query))
+              .take(40)
+              .toList();
+          return AlertDialog(
+            backgroundColor: const Color(0xFF13231A),
+            title: const Text('Find a country or place'),
+            content: SizedBox(
+              width: double.maxFinite,
+              height: 460,
+              child: Column(
+                children: [
+                  TextField(
+                    controller: controller,
+                    autofocus: true,
+                    onChanged: (_) => setDialogState(() {}),
+                    decoration: const InputDecoration(
+                      prefixIcon: Icon(Icons.search),
+                      hintText: 'Search countries, Indian states, cities',
+                      border: OutlineInputBorder(),
+                    ),
+                  ),
+                  const SizedBox(height: 8),
+                  Expanded(
+                    child: ListView.builder(
+                      itemCount: results.length,
+                      itemBuilder: (context, index) {
+                        final entry = results[index];
+                        final guideId = entry['guide_id'] as String?;
+                        final isAvailable = guideId != null &&
+                            _destinations.containsKey(guideId);
+                        final subtitle = isAvailable
+                            ? entry['kind'] == 'Country'
+                                ? 'Offline city guide: ${_guideDisplayName(guideId!)} · ${entry['country']}'
+                                : entry['kind'] == 'Indian state' ||
+                                        entry['kind'] ==
+                                            'Indian union territory'
+                                    ? 'Offline regional guide: ${entry['name']}, India'
+                                    : 'Offline city guide · ${entry['country']}'
+                            : '${entry['kind']} · Guide not available offline yet';
+                        return ListTile(
+                          leading: Icon(
+                            isAvailable ? Icons.offline_pin : Icons.public,
+                            color: isAvailable
+                                ? const Color(0xFF83D7A2)
+                                : Colors.white54,
+                          ),
+                          title: Text('${entry['name']}'),
+                          subtitle: Text(subtitle),
+                          onTap: () {
+                            if (isAvailable) {
+                              _selectDestination(guideId);
+                              Navigator.of(dialogContext).pop();
+                            } else {
+                              ScaffoldMessenger.of(context).showSnackBar(
+                                SnackBar(
+                                  content: Text(
+                                      'The ${entry['name']} guide is not included yet. This catalog entry does not contain a full guide.'),
+                                ),
+                              );
+                            }
+                          },
+                        );
+                      },
+                    ),
+                  ),
+                  const Text(
+                    'The catalog is searchable, but only destinations labeled with an offline guide include full guide content.',
+                    style: TextStyle(fontSize: 11, color: Colors.white60),
+                  ),
+                ],
+              ),
+            ),
+            actions: [
+              TextButton(
+                onPressed: () => Navigator.of(dialogContext).pop(),
+                child: const Text('Close'),
+              ),
+            ],
+          );
+        },
+      ),
+    );
+    controller.dispose();
+  }
+
+  String _guideDisplayName(String id) => switch (id) {
+        'nyc' => 'New York City',
+        'tokyo' => 'Tokyo',
+        'paris' => 'Paris',
+        'bali' => 'Bali',
+        'rome' => 'Rome',
+        'dubai' => 'Dubai',
+        'goa' => 'Goa',
+        'london' => 'London',
+        _ => id,
+      };
 
   void _selectDestination(String? id) {
     if (id == null || id == _destinationId) return;
@@ -418,6 +582,12 @@ class _ExploreScreenState extends State<ExploreScreen> {
                       return DropdownMenuItem(value: id, child: Text(title));
                     }).toList(),
                     onChanged: _selectDestination,
+                  ),
+                  const SizedBox(height: 8),
+                  OutlinedButton.icon(
+                    onPressed: _openDestinationSearch,
+                    icon: const Icon(Icons.search),
+                    label: const Text('Search all countries and Indian states'),
                   ),
                   const SizedBox(height: 6),
                   Text(overview['tagline'] as String? ?? '',

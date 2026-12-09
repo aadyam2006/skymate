@@ -7,6 +7,7 @@ let tokyoData = null;
 let parisData = null;
 let currentDestination = "tokyo";
 let destinations = {};
+let destinationCatalog = null;
 
 function readStoredJSON(key, fallback) {
   try {
@@ -1412,6 +1413,13 @@ async function loadSharedDestinationPackages() {
     } catch (error) {
       // Keep the embedded fallback guide when the shared package is unavailable.
     }
+  }
+
+  try {
+    const response = await fetch("./destination-catalog.json");
+    if (response.ok) destinationCatalog = await response.json();
+  } catch (error) {
+    destinationCatalog = null;
   }
 }
 
@@ -3020,7 +3028,91 @@ function appendBotMessage(html) {
   history.scrollTop = history.scrollHeight;
 }
 
-// Search the visible destination guide across attractions and food.
+const catalogCountryGuideIds = {
+  Japan: "tokyo",
+  France: "paris",
+  "United States": "nyc",
+  Indonesia: "bali",
+  Italy: "rome",
+  "United Arab Emirates": "dubai",
+  "United Kingdom": "london"
+};
+
+function renderDestinationSearchResults(query) {
+  const panel = document.getElementById("destinationSearchResults");
+  if (!panel) return;
+  panel.replaceChildren();
+  if (!query || !destinationCatalog) {
+    panel.classList.add("hidden");
+    return;
+  }
+
+  const normalized = query.toLocaleLowerCase();
+  const entries = [
+    ...(destinationCatalog.countries || []).map(name => ({
+      name,
+      type: "Country",
+      country: name,
+      aliases: destinationCatalog.country_aliases?.[name] || [],
+      guideId: catalogCountryGuideIds[name] || null
+    })),
+    ...(destinationCatalog.india_regions || []).map(region => ({
+      name: region.name,
+      type: region.type === "state" ? "Indian state" : "Indian union territory",
+      country: "India",
+      aliases: destinationCatalog.india_region_aliases?.[region.name] || [],
+      guideId: region.guide_id || null
+    })),
+    ...(destinationCatalog.cities || []).map(city => ({
+      name: city.name,
+      type: "City guide",
+      country: city.country,
+      aliases: [],
+      guideId: city.guide_id || null
+    }))
+  ].filter(item => `${item.name} ${item.aliases.join(" ")} ${item.country} ${item.type}`.toLocaleLowerCase().includes(normalized)).slice(0, 40);
+
+  if (!entries.length) {
+    panel.classList.add("hidden");
+    return;
+  }
+
+  for (const item of entries) {
+    const button = document.createElement("button");
+    button.type = "button";
+    button.className = "flex w-full items-start justify-between gap-3 rounded-xl px-3 py-2 text-left hover:bg-white/10";
+    const label = document.createElement("span");
+    label.className = "text-sm font-semibold text-white";
+    label.textContent = `${item.name}${item.country !== item.name ? `, ${item.country}` : ""}`;
+    const status = document.createElement("span");
+    status.className = "shrink-0 text-right text-[10px] text-slate-400";
+    status.textContent = item.guideId && destinations[item.guideId]
+      ? item.type === "Country"
+        ? `Offline city guide: ${destinations[item.guideId].destination}`
+        : item.type === "Indian state" || item.type === "Indian union territory"
+          ? `Offline regional guide: ${destinations[item.guideId].destination}`
+          : `Offline city guide: ${destinations[item.guideId].destination}`
+      : `${item.type} · guide not included`;
+    button.append(label, status);
+    button.addEventListener("click", () => {
+      if (item.guideId && destinations[item.guideId]) {
+        changeActiveDestination(item.guideId);
+        document.getElementById("quickSearchInput").value = "";
+        handleQuickFilter("");
+      } else {
+        window.alert(`SkyMate lists ${item.name}, but its full offline guide is not included yet.`);
+      }
+    });
+    panel.appendChild(button);
+  }
+  const note = document.createElement("p");
+  note.className = "px-3 py-2 text-[10px] text-slate-500";
+  note.textContent = "Catalog matches are not full guides unless marked with an offline guide.";
+  panel.appendChild(note);
+  panel.classList.remove("hidden");
+}
+
+// Search the visible guide cards and suggest matching country/state entries.
 function handleQuickFilter(val) {
   const query = val.toLocaleLowerCase().trim();
   const selectors = ["#landmarksCardsGrid > div", "#foodCardsGrid > div"];
@@ -3030,6 +3122,7 @@ function handleQuickFilter(val) {
       card.hidden = !matches;
     });
   });
+  renderDestinationSearchResults(query);
 }
 
 // Queue & Sync

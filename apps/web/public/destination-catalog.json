@@ -1,0 +1,71 @@
+{
+  "schema_version": "1.0.0",
+  "country_count_basis": "193 UN member states plus the Holy See and the State of Palestine",
+  "sources": [
+    {"label": "United Nations current member states", "url": "https://research.un.org/en/unmembers/currentmembers"},
+    {"label": "United Nations non-member observer states", "url": "https://www.un.org/en/about-us/non-member-states"},
+    {"label": "Government of India State and UT directory", "url": "https://www.india.gov.in/directory/contact-directory/state-uts"}
+  ],
+  "country_aliases": {
+    "United States": ["USA", "US", "United States of America", "America"],
+    "United Kingdom": ["UK", "Britain", "Great Britain", "England"],
+    "United Arab Emirates": ["UAE", "Emirates"],
+    "Türkiye": ["Turkey", "Turkiye"],
+    "Côte d’Ivoire": ["Ivory Coast", "Cote d'Ivoire"],
+    "Czechia": ["Czech Republic"],
+    "Democratic Republic of the Congo": ["DR Congo", "DRC", "Congo-Kinshasa"],
+    "Congo": ["Republic of the Congo", "Congo-Brazzaville"],
+    "North Korea": ["Democratic People's Republic of Korea", "DPRK"],
+    "South Korea": ["Republic of Korea", "ROK"],
+    "Laos": ["Lao PDR", "Lao People's Democratic Republic"],
+    "Brunei": ["Brunei Darussalam"],
+    "Vietnam": ["Viet Nam"],
+    "Tanzania": ["United Republic of Tanzania"],
+    "Vatican City (Holy See)": ["Holy See", "Vatican"]
+  },
+  "india_region_aliases": {
+    "Puducherry": ["Pondicherry"],
+    "Odisha": ["Orissa"],
+    "Dadra and Nagar Haveli and Daman and Diu": ["Daman and Diu", "Dadra and Nagar Haveli"]
+  },
+  "countries": [
+    "Afghanistan", "Albania", "Algeria", "Andorra", "Angola", "Antigua and Barbuda", "Argentina", "Armenia", "Australia", "Austria", "Azerbaijan",
+    "Bahamas", "Bahrain", "Bangladesh", "Barbados", "Belarus", "Belgium", "Belize", "Benin", "Bhutan", "Bolivia", "Bosnia and Herzegovina", "Botswana", "Brazil", "Brunei", "Bulgaria", "Burkina Faso", "Burundi",
+    "Cabo Verde", "Cambodia", "Cameroon", "Canada", "Central African Republic", "Chad", "Chile", "China", "Colombia", "Comoros", "Congo", "Costa Rica", "Côte d’Ivoire", "Croatia", "Cuba", "Cyprus", "Czechia",
+    "Democratic Republic of the Congo", "Denmark", "Djibouti", "Dominica", "Dominican Republic",
+    "Ecuador", "Egypt", "El Salvador", "Equatorial Guinea", "Eritrea", "Estonia", "Eswatini", "Ethiopia",
+    "Fiji", "Finland", "France",
+    "Gabon", "Gambia", "Georgia", "Germany", "Ghana", "Greece", "Grenada", "Guatemala", "Guinea", "Guinea-Bissau", "Guyana",
+    "Haiti", "Honduras", "Hungary",
+    "Iceland", "India", "Indonesia", "Iran", "Iraq", "Ireland", "Israel", "Italy",
+    "Jamaica", "Japan", "Jordan",
+    "Kazakhstan", "Kenya", "Kiribati", "Kuwait", "Kyrgyzstan",
+    "Laos", "Latvia", "Lebanon", "Lesotho", "Liberia", "Libya", "Liechtenstein", "Lithuania", "Luxembourg",
+    "Madagascar", "Malawi", "Malaysia", "Maldives", "Mali", "Malta", "Marshall Islands", "Mauritania", "Mauritius", "Mexico", "Micronesia", "Moldova", "Monaco", "Mongolia", "Montenegro", "Morocco", "Mozambique", "Myanmar",
+    "Namibia", "Nauru", "Nepal", "Netherlands", "New Zealand", "Nicaragua", "Niger", "Nigeria", "North Korea", "North Macedonia", "Norway",
+    "Oman",
+    "Pakistan", "Palau", "Palestine", "Panama", "Papua New Guinea", "Paraguay", "Peru", "Philippines", "Poland", "Portugal",
+    "Qatar",
+    "Romania", "Russia", "Rwanda",
+    "Saint Kitts and Nevis", "Saint Lucia", "Saint Vincent and the Grenadines", "Samoa", "San Marino", "Sao Tome and Principe", "Saudi Arabia", "Senegal", "Serbia", "Seychelles", "Sierra Leone", "Singapore", "Slovakia", "Slovenia", "Solomon Islands", "Somalia", "South Africa", "South Korea", "South Sudan", "Spain", "Sri Lanka", "Sudan", "Suriname", "Sweden", "Switzerland", "Syria",
+    "Tajikistan", "Tanzania", "Thailand", "Timor-Leste", "Togo", "Tonga", "Trinidad and Tobago", "Tunisia", "Türkiye", "Turkmenistan", "Tuvalu",
+    "Uganda", "Ukraine", "United Arab Emirates", "United Kingdom", "United States", "Uruguay", "Uzbekistan",
+    "Vanuatu", "Vatican City (Holy See)", "Venezuela", "Vietnam",
+    "Yemen",
+    "Zambia", "Zimbabwe"
+  ],
+  "india_regions": [
+    {"name": "Andhra Pradesh", "type": "state"}, {"name": "Arunachal Pradesh", "type": "state"}, {"name": "Assam", "type": "state"}, {"name": "Bihar", "type": "state"}, {"name": "Chhattisgarh", "type": "state"}, {"name": "Goa", "type": "state", "guide_id": "goa"}, {"name": "Gujarat", "type": "state"}, {"name": "Haryana", "type": "state"}, {"name": "Himachal Pradesh", "type": "state"}, {"name": "Jharkhand", "type": "state"}, {"name": "Karnataka", "type": "state"}, {"name": "Kerala", "type": "state"}, {"name": "Madhya Pradesh", "type": "state"}, {"name": "Maharashtra", "type": "state"}, {"name": "Manipur", "type": "state"}, {"name": "Meghalaya", "type": "state"}, {"name": "Mizoram", "type": "state"}, {"name": "Nagaland", "type": "state"}, {"name": "Odisha", "type": "state"}, {"name": "Punjab", "type": "state"}, {"name": "Rajasthan", "type": "state"}, {"name": "Sikkim", "type": "state"}, {"name": "Tamil Nadu", "type": "state"}, {"name": "Telangana", "type": "state"}, {"name": "Tripura", "type": "state"}, {"name": "Uttar Pradesh", "type": "state"}, {"name": "Uttarakhand", "type": "state"}, {"name": "West Bengal", "type": "state"},
+    {"name": "Andaman and Nicobar Islands", "type": "union_territory"}, {"name": "Chandigarh", "type": "union_territory"}, {"name": "Dadra and Nagar Haveli and Daman and Diu", "type": "union_territory"}, {"name": "Delhi", "type": "union_territory"}, {"name": "Jammu and Kashmir", "type": "union_territory"}, {"name": "Ladakh", "type": "union_territory"}, {"name": "Lakshadweep", "type": "union_territory"}, {"name": "Puducherry", "type": "union_territory"}
+  ],
+  "cities": [
+    {"name": "Tokyo", "country": "Japan", "guide_id": "tokyo"},
+    {"name": "Paris", "country": "France", "guide_id": "paris"},
+    {"name": "New York City", "country": "United States", "guide_id": "nyc"},
+    {"name": "Bali", "country": "Indonesia", "guide_id": "bali"},
+    {"name": "Rome", "country": "Italy", "guide_id": "rome"},
+    {"name": "Dubai", "country": "United Arab Emirates", "guide_id": "dubai"},
+    {"name": "Goa", "country": "India", "guide_id": "goa"},
+    {"name": "London", "country": "United Kingdom", "guide_id": "london"}
+  ]
+}
