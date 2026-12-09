@@ -25,6 +25,7 @@
     "./packages/rome_it_v1.json",
     "./packages/south_africa_en_v1.json",
     "./packages/spain_es_v1.json",
+    "./packages/sweden_sv_v1.json",
     "./packages/thailand_th_v1.json",
     "./packages/tokyo_jp_v1.json"
   ],
@@ -825,6 +826,21 @@
       "database_file": "spain_es_v1.sqlite",
       "checksum_sha256": "21786fe6d7e5ee9c18b9e0c2b0a02f50df175fe86dc8c5f68349d85c866d0b22",
       "size_bytes": 131072,
+      "image_assets": []
+    },
+    {
+      "destination_id": "sweden",
+      "package_id": "sweden_sv_v1",
+      "name": "Sweden",
+      "country": "Sweden",
+      "region": null,
+      "coverage_scope": "country",
+      "version": 1,
+      "folder": "sweden",
+      "manifest_file": "sweden_sv_v1.json",
+      "database_file": "sweden_sv_v1.sqlite",
+      "checksum_sha256": "a71adaac1d454fb6e713377ffb00f0602303a51e713985d55513bfd1e37a529a",
+      "size_bytes": 139264,
       "image_assets": []
     },
     {
