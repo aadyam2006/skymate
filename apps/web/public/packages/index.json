@@ -7,6 +7,7 @@
     "./packages/dubai_ae_v1.json",
     "./packages/germany_de_v1.json",
     "./packages/goa_in_v1.json",
+    "./packages/india_in_v1.json",
     "./packages/london_uk_v1.json",
     "./packages/nyc_us_v1.json",
     "./packages/paris_fr_v1.json",
@@ -332,6 +333,20 @@
           "checksum_sha256": "a900e4e2f6c450990eea89715801ad69ac4315735cbb2848d1a9d38df510ffea"
         }
       ]
+    },
+    {
+      "destination_id": "india",
+      "package_id": "india_in_v1",
+      "name": "India",
+      "country": "India",
+      "region": null,
+      "version": 1,
+      "folder": "india",
+      "manifest_file": "india_in_v1.json",
+      "database_file": "india_in_v1.sqlite",
+      "checksum_sha256": "76331922b029423f6d8dcb87f31cb31df7effbba596bf128006e50b3dbc03737",
+      "size_bytes": 131072,
+      "image_assets": []
     },
     {
       "destination_id": "london",

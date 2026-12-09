@@ -1,0 +1,771 @@
+{
+  "manifest": {
+    "package_id": "india_in_v1",
+    "destination_id": "india",
+    "name": "India",
+    "country": "India",
+    "version": 1,
+    "schema_version": "1.0.0",
+    "created_at": "2026-12-09T00:00:00Z",
+    "size_bytes": 131072,
+    "checksum_sha256": "76331922b029423f6d8dcb87f31cb31df7effbba596bf128006e50b3dbc03737",
+    "checksum_file": "india_in_v1.sqlite",
+    "capabilities": {
+      "offline_fts": true,
+      "offline_maps": true,
+      "audio_phrases": false
+    }
+  },
+  "overview": {
+    "tagline": "A vast, multilingual country of living traditions, historic cities, mountain landscapes, coastlines and regional cuisines.",
+    "summary": "This country-level starter guide introduces places and food traditions across several regions of India. It cannot represent every state, community or language; use state and city guides for local detail. Check official sources for permits, opening days, park seasons, transport routes, prices and entry rules before travel.",
+    "currency": {
+      "name": "Indian rupee",
+      "code": "INR",
+      "symbol": "₹",
+      "tipping_culture": "Practices vary by venue and service; check the bill and local context. There is no single required percentage for every situation."
+    },
+    "language": "India is highly multilingual. Hindi is spoken by many people and is more common in some regions; English is used in some travel settings. Neither is universal. Check local-language guidance for each destination.",
+    "timezone": "India Standard Time (IST, UTC+5:30)",
+    "emergency_numbers": {
+      "national_emergency": "112",
+      "tourist_helpline": "1363 or 1800-11-1363; verify current availability and supported languages with the Ministry of Tourism"
+    },
+    "getting_around": "India has extensive air, rail, bus, metro and local transport networks, with coverage varying by destination. Use official operator apps or counters for current schedules, fares, station changes and ticket rules; allow buffers for long-distance trips.",
+    "travel_permits": "Entry rules depend on nationality and itinerary. Some border, tribal, protected or otherwise restricted areas require permits. Check current Government of India and relevant state authority requirements before booking. Visa rules also depend on nationality and should be checked on official Indian visa channels.",
+    "cultural_dos_and_donts": {
+      "dos": [
+        "Check local customs and dress expectations before visiting a religious site.",
+        "Ask before photographing people, rituals, private homes or restricted places.",
+        "Use official ticket channels and licensed transport providers where available.",
+        "Confirm ingredients and cross-contact if you have allergies or dietary restrictions.",
+        "Carry a backup payment method; payment acceptance varies."
+      ],
+      "donts": [
+        "Do not assume one language, cuisine or custom represents all of India.",
+        "Do not enter restricted areas without the required permit.",
+        "Do not feed, approach or photograph wildlife in ways prohibited by park rules.",
+        "Do not rely on old fare, opening-hour or permit information.",
+        "Do not drink untreated water when local guidance advises against it."
+      ]
+    }
+  },
+  "landmarks": [
+    {
+      "id": "taj_mahal",
+      "name": "Taj Mahal",
+      "category": "Mughal mausoleum",
+      "description": "A white-marble mausoleum commissioned by Mughal emperor Shah Jahan in memory of Mumtaz Mahal; a UNESCO World Heritage Site.",
+      "neighborhood": "Agra, Uttar Pradesh",
+      "coordinates": {
+        "lat": 27.1751,
+        "lng": 78.0421
+      },
+      "estimated_duration_hours": 2,
+      "tips": [
+        "Check current entry rules and ticketing through the Archaeological Survey of India.",
+        "The complex closes on Fridays; verify current visitor information before travel."
+      ],
+      "tags": [
+        "Agra",
+        "mughal mausoleum",
+        "India"
+      ]
+    },
+    {
+      "id": "agra_fort",
+      "name": "Agra Fort",
+      "category": "Historic fort",
+      "description": "A major Mughal-era fort complex in Agra, part of the city’s UNESCO-listed heritage landscape.",
+      "neighborhood": "Agra, Uttar Pradesh",
+      "coordinates": {
+        "lat": 27.1795,
+        "lng": 78.0211
+      },
+      "estimated_duration_hours": 2,
+      "tips": [
+        "Allow time for security checks and walking across the large complex.",
+        "Pair with the Taj Mahal only after checking current hours and transport."
+      ],
+      "tags": [
+        "Agra",
+        "historic fort",
+        "India"
+      ]
+    },
+    {
+      "id": "hampi",
+      "name": "Hampi",
+      "category": "Archaeological landscape",
+      "description": "The former Vijayanagara capital is a UNESCO World Heritage Site, known for temple complexes, stone architecture and a boulder-strewn landscape.",
+      "neighborhood": "Vijayanagara district, Karnataka",
+      "coordinates": {
+        "lat": 15.335,
+        "lng": 76.46
+      },
+      "estimated_duration_hours": 2,
+      "tips": [
+        "Use authorized routes and respect active worship spaces.",
+        "Heat can be intense; carry water and check local conditions."
+      ],
+      "tags": [
+        "Vijayanagara district",
+        "archaeological landscape",
+        "India"
+      ]
+    },
+    {
+      "id": "ajanta_caves",
+      "name": "Ajanta Caves",
+      "category": "Buddhist rock-cut caves",
+      "description": "A group of Buddhist rock-cut caves with paintings and sculpture, designated a UNESCO World Heritage Site.",
+      "neighborhood": "Maharashtra",
+      "coordinates": {
+        "lat": 20.5519,
+        "lng": 75.7033
+      },
+      "estimated_duration_hours": 2,
+      "tips": [
+        "The caves are closed on Mondays according to Incredible India; recheck current hours.",
+        "Protect fragile artwork by following site rules and avoiding flash where prohibited."
+      ],
+      "tags": [
+        "Maharashtra",
+        "buddhist rock-cut caves",
+        "India"
+      ]
+    },
+    {
+      "id": "varanasi_ghats",
+      "name": "Varanasi ghats",
+      "category": "Riverfront and cultural landscape",
+      "description": "A historic riverfront along the Ganges with many ghats used for daily life and religious observances.",
+      "neighborhood": "Varanasi, Uttar Pradesh",
+      "coordinates": {
+        "lat": 25.307,
+        "lng": 83.01
+      },
+      "estimated_duration_hours": 2,
+      "tips": [
+        "Ask before photographing people or ceremonies.",
+        "Use official boat operators and agree on price and route before departure."
+      ],
+      "tags": [
+        "Varanasi",
+        "riverfront and cultural landscape",
+        "India"
+      ]
+    },
+    {
+      "id": "kaziranga",
+      "name": "Kaziranga National Park",
+      "category": "Protected area",
+      "description": "A protected landscape in Assam recognized for its biodiversity and populations of the greater one-horned rhinoceros.",
+      "neighborhood": "Assam",
+      "coordinates": {
+        "lat": 26.5775,
+        "lng": 93.1711
+      },
+      "estimated_duration_hours": 2,
+      "tips": [
+        "Safari access is seasonal and regulated; check the park authority for current dates and zones.",
+        "Keep distance from wildlife and follow the naturalist’s safety directions."
+      ],
+      "tags": [
+        "Assam",
+        "protected area",
+        "India"
+      ]
+    },
+    {
+      "id": "konark_sun_temple",
+      "name": "Konark Sun Temple",
+      "category": "Temple and UNESCO site",
+      "description": "A 13th-century temple complex designed as a monumental stone chariot dedicated to Surya, the Sun God.",
+      "neighborhood": "Konark, Odisha",
+      "coordinates": {
+        "lat": 19.8876,
+        "lng": 86.0945
+      },
+      "estimated_duration_hours": 2,
+      "tips": [
+        "Check current visitor access and conservation notices.",
+        "Dress respectfully and follow site photography rules."
+      ],
+      "tags": [
+        "Konark",
+        "temple and unesco site",
+        "India"
+      ]
+    },
+    {
+      "id": "sanchi_stupa",
+      "name": "Sanchi Stupa",
+      "category": "Buddhist monument",
+      "description": "A major Buddhist site with stupas, gateways and monasteries; the Great Stupa is a UNESCO World Heritage Site.",
+      "neighborhood": "Sanchi, Madhya Pradesh",
+      "coordinates": {
+        "lat": 23.4793,
+        "lng": 77.7397
+      },
+      "estimated_duration_hours": 2,
+      "tips": [
+        "Allow time for the hilltop site and museum; check current opening hours.",
+        "Do not climb or touch protected monuments."
+      ],
+      "tags": [
+        "Sanchi",
+        "buddhist monument",
+        "India"
+      ]
+    },
+    {
+      "id": "kerala_backwaters",
+      "name": "Kerala backwaters",
+      "category": "Waterways and cultural landscape",
+      "description": "A network of lagoons and waterways where village life, canals and coastal landscapes meet.",
+      "neighborhood": "Alappuzha, Kerala",
+      "coordinates": {
+        "lat": 9.4981,
+        "lng": 76.3388
+      },
+      "estimated_duration_hours": 2,
+      "tips": [
+        "Compare licensed boat operators and confirm the full price before boarding.",
+        "Choose responsible operators that follow local waste and wildlife guidance."
+      ],
+      "tags": [
+        "Alappuzha",
+        "waterways and cultural landscape",
+        "India"
+      ]
+    },
+    {
+      "id": "red_fort_delhi",
+      "name": "Red Fort",
+      "category": "Historic fort",
+      "description": "A Mughal-era fort complex in Delhi and part of the city’s major historic heritage sites.",
+      "neighborhood": "Old Delhi, Delhi",
+      "coordinates": {
+        "lat": 28.6562,
+        "lng": 77.241
+      },
+      "estimated_duration_hours": 2,
+      "tips": [
+        "Check weekly closure day and ticket details with the Archaeological Survey of India.",
+        "Expect security screening and avoid bringing restricted items."
+      ],
+      "tags": [
+        "Old Delhi",
+        "historic fort",
+        "India"
+      ]
+    }
+  ],
+  "foods": [
+    {
+      "id": "masala_dosa",
+      "name": "Masala dosa",
+      "category": "South Indian breakfast",
+      "description": "A crisp fermented rice-and-lentil crepe commonly filled with spiced potato; served with chutneys and sambar.",
+      "where_to_try": "South India; ask local restaurants for regional varieties.",
+      "dietary_notes": "Usually vegetarian; batter and fillings vary, and shared griddles may cause cross-contact."
+    },
+    {
+      "id": "litti_chokha",
+      "name": "Litti chokha",
+      "category": "Bihari regional dish",
+      "description": "Roasted wheat dough balls filled with seasoned sattu, served with mashed vegetables called chokha.",
+      "where_to_try": "Bihar, especially Patna and regional eateries.",
+      "dietary_notes": "Often vegetarian; ingredients and ghee use vary."
+    },
+    {
+      "id": "hyderabadi_biryani",
+      "name": "Hyderabadi biryani",
+      "category": "Rice dish",
+      "description": "A layered, spiced rice dish associated with Hyderabad, made in meat and vegetarian versions.",
+      "where_to_try": "Hyderabad; ask whether the preparation is meat, egg or vegetarian.",
+      "dietary_notes": "May contain meat, dairy, nuts or other allergens; confirm ingredients."
+    },
+    {
+      "id": "dhokla",
+      "name": "Dhokla",
+      "category": "Gujarati snack",
+      "description": "A soft steamed savory cake commonly made from fermented gram-flour batter.",
+      "where_to_try": "Gujarat and Gujarati snack shops in many cities.",
+      "dietary_notes": "Often vegetarian; ingredients vary by recipe."
+    },
+    {
+      "id": "pakhala",
+      "name": "Pakhala bhata",
+      "category": "Odia rice dish",
+      "description": "A traditional Odisha dish of cooked rice served with water or fermented rice water and accompaniments.",
+      "where_to_try": "Odisha, especially local Odia restaurants.",
+      "dietary_notes": "Usually vegetarian but sides can include fish; ask about the full plate."
+    },
+    {
+      "id": "momos",
+      "name": "Momos",
+      "category": "Himalayan dumplings",
+      "description": "Steamed or fried filled dumplings popular in Himalayan regions and many Indian cities.",
+      "where_to_try": "Northeast India, Sikkim, and Himalayan communities; styles differ.",
+      "dietary_notes": "Fillings may contain meat; vegetarian options and sauces vary."
+    },
+    {
+      "id": "sarson_saag_makki_roti",
+      "name": "Sarson da saag and makki di roti",
+      "category": "Punjabi seasonal meal",
+      "description": "Mustard greens served with maize flatbread, associated with Punjabi winter food traditions.",
+      "where_to_try": "Punjab and Punjabi restaurants; seasonal availability varies.",
+      "dietary_notes": "May contain dairy or ghee; confirm preparation."
+    },
+    {
+      "id": "appam_stew",
+      "name": "Appam with stew",
+      "category": "Kerala meal",
+      "description": "A soft-centered, lacy rice pancake served with a vegetable, egg or meat stew.",
+      "where_to_try": "Kerala; ask which stew is offered.",
+      "dietary_notes": "Coconut milk and other ingredients vary; confirm dietary needs."
+    },
+    {
+      "id": "misal_pav",
+      "name": "Misal pav",
+      "category": "Maharashtrian street food",
+      "description": "A spicy sprouted-lentil curry served with bread and toppings; local heat levels vary.",
+      "where_to_try": "Maharashtra, especially Pune and Nashik snack shops.",
+      "dietary_notes": "Often vegetarian; may contain dairy, peanuts or other allergens."
+    }
+  ],
+  "phrases": [
+    {
+      "id": "namaste",
+      "category": "Greeting",
+      "english": "Hello / greetings",
+      "translated": "नमस्ते",
+      "phonetic": "nuh-muh-stay",
+      "context_tip": "A polite greeting; Hindi is useful in some regions, but India is multilingual."
+    },
+    {
+      "id": "shukriya",
+      "category": "Courtesy",
+      "english": "Thank you",
+      "translated": "शुक्रिया",
+      "phonetic": "shuk-ree-yaa",
+      "context_tip": "Common Hindi/Urdu expression; regional equivalents vary."
+    },
+    {
+      "id": "kripaya",
+      "category": "Courtesy",
+      "english": "Please",
+      "translated": "कृपया",
+      "phonetic": "kri-puh-yaa",
+      "context_tip": "Polite request in Hindi; use local language phrases when appropriate."
+    },
+    {
+      "id": "maaf_kijiye",
+      "category": "Courtesy",
+      "english": "Excuse me / sorry",
+      "translated": "माफ़ कीजिए",
+      "phonetic": "maaf kee-jee-yay",
+      "context_tip": "Use to get attention politely or apologize."
+    },
+    {
+      "id": "angrezi_bolte",
+      "category": "Communication",
+      "english": "Do you speak English?",
+      "translated": "क्या आप अंग्रेज़ी बोलते हैं?",
+      "phonetic": "kyaa aap ang-ray-zee bol-tay hain",
+      "context_tip": "Hindi phrasing; not everyone speaks Hindi or English."
+    },
+    {
+      "id": "madad_chahiye",
+      "category": "Emergency",
+      "english": "I need help",
+      "translated": "मुझे मदद चाहिए",
+      "phonetic": "mujhay mudad chaahi-yay",
+      "context_tip": "Ask nearby staff or a trusted local person; use 112 for emergencies."
+    },
+    {
+      "id": "samajh_nahi",
+      "category": "Communication",
+      "english": "I do not understand",
+      "translated": "मुझे समझ नहीं आया",
+      "phonetic": "mujhay samajh na-heen aa-yaa",
+      "context_tip": "Hindi phrasing; translation apps or written addresses may help."
+    },
+    {
+      "id": "dheere_boliye",
+      "category": "Communication",
+      "english": "Please speak slowly",
+      "translated": "धीरे बोलिए",
+      "phonetic": "dhee-ray bo-lee-yay",
+      "context_tip": "Polite Hindi request."
+    },
+    {
+      "id": "shauchalay_kahan",
+      "category": "Directions",
+      "english": "Where is the washroom?",
+      "translated": "शौचालय कहाँ है?",
+      "phonetic": "shauch-aalay kuh-haan hai",
+      "context_tip": "Formal Hindi; local words differ."
+    },
+    {
+      "id": "kitne_ka",
+      "category": "Shopping",
+      "english": "How much does this cost?",
+      "translated": "यह कितने का है?",
+      "phonetic": "yay kit-nay kaa hai",
+      "context_tip": "Agree on the price before a service if no fixed price is displayed."
+    },
+    {
+      "id": "pani_kahan",
+      "category": "Essentials",
+      "english": "Where can I get drinking water?",
+      "translated": "पीने का पानी कहाँ मिलेगा?",
+      "phonetic": "pee-nay kaa paa-nee kuh-haan mi-lay-gaa",
+      "context_tip": "Use sealed or reliably treated drinking water where needed."
+    },
+    {
+      "id": "station_kahan",
+      "category": "Transport",
+      "english": "Where is the railway station?",
+      "translated": "रेलवे स्टेशन कहाँ है?",
+      "phonetic": "rail-way station kuh-haan hai",
+      "context_tip": "Show the station name on your phone to avoid ambiguity."
+    },
+    {
+      "id": "phir_se_kahiye",
+      "category": "Communication",
+      "english": "Please say that again",
+      "translated": "कृपया फिर से कहिए",
+      "phonetic": "kri-puh-yaa phir say kuh-hee-yay",
+      "context_tip": "A polite Hindi request; Hindi is not universal across India."
+    }
+  ],
+  "quizzes": [
+    {
+      "id": "india_travel_quiz_v1",
+      "title": "India Travel Basics",
+      "difficulty": "easy",
+      "questions": [
+        {
+          "id": "in_q01",
+          "question": "Which city is home to the Taj Mahal?",
+          "options": [
+            "Agra",
+            "Jaipur",
+            "Kochi",
+            "Bhopal"
+          ],
+          "correct_index": 0,
+          "explanation": "The Taj Mahal is in Agra, Uttar Pradesh."
+        },
+        {
+          "id": "in_q02",
+          "question": "Which UNESCO site was the capital of the Vijayanagara Empire?",
+          "options": [
+            "Hampi",
+            "Sanchi",
+            "Konark",
+            "Ajanta"
+          ],
+          "correct_index": 0,
+          "explanation": "Hampi was the former capital of the Vijayanagara Empire."
+        },
+        {
+          "id": "in_q03",
+          "question": "Which caves are known for Buddhist paintings and rock-cut architecture?",
+          "options": [
+            "Ajanta",
+            "Elephanta only",
+            "Udayagiri in Odisha only",
+            "Badami only"
+          ],
+          "correct_index": 0,
+          "explanation": "Ajanta is a UNESCO-listed group of Buddhist rock-cut caves."
+        },
+        {
+          "id": "in_q04",
+          "question": "Which national park is in Assam?",
+          "options": [
+            "Kaziranga",
+            "Gir",
+            "Ranthambore",
+            "Periyar"
+          ],
+          "correct_index": 0,
+          "explanation": "Kaziranga National Park is in Assam."
+        },
+        {
+          "id": "in_q05",
+          "question": "Which language is spoken by every person in India?",
+          "options": [
+            "No single language is spoken by everyone",
+            "Hindi",
+            "English",
+            "Tamil"
+          ],
+          "correct_index": 0,
+          "explanation": "India is multilingual; no one language is spoken by everyone."
+        },
+        {
+          "id": "in_q06",
+          "question": "What is India’s national emergency number?",
+          "options": [
+            "112",
+            "911",
+            "999",
+            "110"
+          ],
+          "correct_index": 0,
+          "explanation": "112 is India’s national emergency response number."
+        },
+        {
+          "id": "in_q07",
+          "question": "Which dish is associated with Odisha?",
+          "options": [
+            "Pakhala bhata",
+            "Dhokla",
+            "Litti chokha",
+            "Appam"
+          ],
+          "correct_index": 0,
+          "explanation": "Pakhala bhata is a traditional Odisha rice dish."
+        },
+        {
+          "id": "in_q08",
+          "question": "What should visitors do before photographing a ceremony or person?",
+          "options": [
+            "Ask permission and follow local guidance",
+            "Assume it is allowed",
+            "Use flash from close range",
+            "Ignore posted rules"
+          ],
+          "correct_index": 0,
+          "explanation": "Ask first and follow any posted or community rules."
+        },
+        {
+          "id": "in_q09",
+          "question": "What is a useful approach to buying an unmetered local service?",
+          "options": [
+            "Agree on the price and route beforehand",
+            "Assume every fare is fixed",
+            "Pay whatever is demanded after the trip",
+            "Use an old online fare screenshot"
+          ],
+          "correct_index": 0,
+          "explanation": "Prices and practices vary; clarify the terms before starting."
+        },
+        {
+          "id": "in_q10",
+          "question": "What does “paani” mean in the Hindi phrase list?",
+          "options": [
+            "Water",
+            "Station",
+            "Help",
+            "Thank you"
+          ],
+          "correct_index": 0,
+          "explanation": "Paani means water in Hindi."
+        },
+        {
+          "id": "in_q11",
+          "question": "When is it safest to rely on current park safari dates?",
+          "options": [
+            "After checking the park authority’s latest information",
+            "Based on a year-old blog",
+            "Assume every zone is open daily",
+            "Ask an unlicensed reseller only"
+          ],
+          "correct_index": 0,
+          "explanation": "Protected-area access and seasons can change; check the official authority."
+        },
+        {
+          "id": "in_q12",
+          "question": "What time zone is used across India for official standard time?",
+          "options": [
+            "India Standard Time (IST)",
+            "CET",
+            "PST",
+            "JST"
+          ],
+          "correct_index": 0,
+          "explanation": "India uses India Standard Time as its standard time zone."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "id": "india_fact_01",
+      "topic": "Geography",
+      "fact": "India has Himalayan regions, plains, deserts, plateaus, forests and long coastlines."
+    },
+    {
+      "id": "india_fact_02",
+      "topic": "Languages",
+      "fact": "India’s Constitution recognizes 22 scheduled languages; many additional languages are used across the country."
+    },
+    {
+      "id": "india_fact_03",
+      "topic": "Cuisine",
+      "fact": "Incredible India groups food traditions broadly across north, east, south, northeast and west, while noting strong local variation."
+    },
+    {
+      "id": "india_fact_04",
+      "topic": "Heritage",
+      "fact": "India’s UNESCO-listed heritage includes cultural and natural sites spread across multiple states."
+    },
+    {
+      "id": "india_fact_05",
+      "topic": "Time",
+      "fact": "India uses India Standard Time (UTC+5:30) as its national standard time."
+    },
+    {
+      "id": "india_fact_06",
+      "topic": "Emergency",
+      "fact": "112 is India’s national emergency response number."
+    },
+    {
+      "id": "india_fact_07",
+      "topic": "Wildlife",
+      "fact": "Protected areas have site-specific access seasons and rules; visitors should check the park authority before travel."
+    },
+    {
+      "id": "india_fact_08",
+      "topic": "Travel",
+      "fact": "Visa and restricted-area permit requirements depend on a visitor’s nationality and planned route."
+    }
+  ],
+  "hotels": [
+    {
+      "id": "india_stay_1",
+      "name": "Central Delhi",
+      "neighborhood": "New Delhi",
+      "tier": "Area guide",
+      "price_night": "Compare current rates with providers",
+      "airport_distance": "Varies by city; verify current route",
+      "nearest_transit": "Check current official transport and local connections",
+      "description": "Useful for central government, museum and historic districts.",
+      "tips": "Compare metro access and current hotel location before booking."
+    },
+    {
+      "id": "india_stay_2",
+      "name": "Agra city",
+      "neighborhood": "Agra, Uttar Pradesh",
+      "tier": "Area guide",
+      "price_night": "Compare current rates with providers",
+      "airport_distance": "Varies by city; verify current route",
+      "nearest_transit": "Check current official transport and local connections",
+      "description": "A base for the Taj Mahal, Agra Fort and other Mughal-era sites.",
+      "tips": "Choose lodging with clear transport access and verify current entry schedules."
+    },
+    {
+      "id": "india_stay_3",
+      "name": "Kochi",
+      "neighborhood": "Ernakulam district, Kerala",
+      "tier": "Area guide",
+      "price_night": "Compare current rates with providers",
+      "airport_distance": "Varies by city; verify current route",
+      "nearest_transit": "Check current official transport and local connections",
+      "description": "A gateway for Kerala’s coast, heritage neighborhoods and backwater routes.",
+      "tips": "Check ferry, road and monsoon conditions for your planned excursions."
+    },
+    {
+      "id": "india_stay_4",
+      "name": "Jaipur",
+      "neighborhood": "Rajasthan",
+      "tier": "Area guide",
+      "price_night": "Compare current rates with providers",
+      "airport_distance": "Varies by city; verify current route",
+      "nearest_transit": "Check current official transport and local connections",
+      "description": "A base for Rajasthan’s historic city attractions and regional food.",
+      "tips": "Check current access, traffic and heat conditions; choose accommodation near your itinerary."
+    }
+  ],
+  "airports": [
+    {
+      "id": "del_indira_gandhi",
+      "name": "Indira Gandhi International Airport",
+      "code": "DEL",
+      "distance_to_center": "Distance and journey time depend on destination within Delhi NCR.",
+      "express_train": "Airport Express and other metro/road connections; check current operator routes and fares.",
+      "taxi_estimate": "Use official taxi ranks or app-based licensed providers and verify the fare before departure.",
+      "arrival_tips": "Confirm terminal and pickup details with your airline; allow time for city traffic."
+    },
+    {
+      "id": "bom_chhatrapati_shivaji",
+      "name": "Chhatrapati Shivaji Maharaj International Airport",
+      "code": "BOM",
+      "distance_to_center": "Journey time varies widely across Mumbai.",
+      "express_train": "Use current official metro, suburban rail and road information for your final destination.",
+      "taxi_estimate": "Use official airport taxi stands or licensed app providers.",
+      "arrival_tips": "Confirm terminal, pickup and road route; Mumbai traffic can affect journey time."
+    },
+    {
+      "id": "blr_kempegowda",
+      "name": "Kempegowda International Airport",
+      "code": "BLR",
+      "distance_to_center": "Long road transfer to Bengaluru; travel time varies with traffic.",
+      "express_train": "Check current airport bus and road connections; rail or metro connections may change as projects open.",
+      "taxi_estimate": "Use official airport taxi or app pickup points and confirm the destination.",
+      "arrival_tips": "Plan extra time for the long airport-city transfer."
+    }
+  ],
+  "content_sources": [
+    {
+      "id": "incredible_india",
+      "title": "Incredible India: official Government of India tourism portal",
+      "url": "https://www.incredibleindia.gov.in/en/faqs",
+      "checked_on": "2026-12-09"
+    },
+    {
+      "id": "incredible_culture",
+      "title": "Incredible India: People and Culture",
+      "url": "https://www.incredibleindia.gov.in/en/people-and-culture",
+      "checked_on": "2026-12-09"
+    },
+    {
+      "id": "incredible_food",
+      "title": "Incredible India: Food and Cuisine",
+      "url": "https://www.incredibleindia.gov.in/en/experiences/food-and-cuisine",
+      "checked_on": "2026-12-09"
+    },
+    {
+      "id": "taj",
+      "title": "Incredible India: Taj Mahal",
+      "url": "https://www.incredibleindia.gov.in/en/uttar-pradesh/agra/taj-mahal",
+      "checked_on": "2026-12-09"
+    },
+    {
+      "id": "hampi",
+      "title": "Incredible India: Hampi",
+      "url": "https://www.incredibleindia.gov.in/en/karnataka/hampi",
+      "checked_on": "2026-12-09"
+    },
+    {
+      "id": "ajanta",
+      "title": "Incredible India: Ajanta Caves",
+      "url": "https://www.incredibleindia.gov.in/en/maharashtra/chhatrapati-sambhaji-nagar/ajanta-caves",
+      "checked_on": "2026-12-09"
+    },
+    {
+      "id": "agra",
+      "title": "Incredible India: Uttar Pradesh and Agra heritage",
+      "url": "https://www.incredibleindia.gov.in/en/uttar-pradesh",
+      "checked_on": "2026-12-09"
+    },
+    {
+      "id": "tourist_helpline",
+      "title": "Ministry of Tourism: multilingual tourist helpline",
+      "url": "https://tourism.gov.in/sites/default/files/2025-03/USQ.2664%20for%2017.03.2025.pdf",
+      "checked_on": "2026-12-09"
+    },
+    {
+      "id": "national_emergency",
+      "title": "Emergency Response Support System 112 India",
+      "url": "https://112.gov.in/",
+      "checked_on": "2026-12-09"
+    }
+  ]
+}
