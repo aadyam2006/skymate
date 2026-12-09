@@ -1,0 +1,163 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "SkyMateDestinationPackage",
+  "type": "object",
+  "required": ["manifest", "overview", "landmarks", "foods", "phrases", "quizzes", "facts"],
+  "properties": {
+    "manifest": {
+      "type": "object",
+      "required": ["package_id", "destination_id", "name", "country", "version", "schema_version", "created_at", "checksum_sha256"],
+      "properties": {
+        "package_id": { "type": "string" },
+        "destination_id": { "type": "string" },
+        "name": { "type": "string" },
+        "country": { "type": "string" },
+        "version": { "type": "integer" },
+        "schema_version": { "type": "string" },
+        "created_at": { "type": "string" },
+        "size_bytes": { "type": "integer" },
+        "checksum_sha256": { "type": "string" },
+        "capabilities": {
+          "type": "object",
+          "properties": {
+            "offline_fts": { "type": "boolean" },
+            "offline_slm_rag": { "type": "boolean" },
+            "offline_maps": { "type": "boolean" },
+            "audio_phrases": { "type": "boolean" }
+          }
+        }
+      }
+    },
+    "overview": {
+      "type": "object",
+      "required": ["tagline", "summary", "currency", "language", "timezone", "emergency_numbers", "cultural_dos_and_donts"],
+      "properties": {
+        "tagline": { "type": "string" },
+        "summary": { "type": "string" },
+        "currency": {
+          "type": "object",
+          "properties": {
+            "name": { "type": "string" },
+            "code": { "type": "string" },
+            "symbol": { "type": "string" },
+            "tipping_culture": { "type": "string" }
+          }
+        },
+        "language": { "type": "string" },
+        "timezone": { "type": "string" },
+        "climate_by_season": { "type": "object" },
+        "emergency_numbers": {
+          "type": "object",
+          "properties": {
+            "police": { "type": "string" },
+            "ambulance": { "type": "string" },
+            "tourist_helpline": { "type": "string" }
+          }
+        },
+        "cultural_dos_and_donts": {
+          "type": "object",
+          "properties": {
+            "dos": { "type": "array", "items": { "type": "string" } },
+            "donts": { "type": "array", "items": { "type": "string" } }
+          }
+        }
+      }
+    },
+    "landmarks": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["id", "name", "category", "description", "neighborhood", "coordinates", "tips"],
+        "properties": {
+          "id": { "type": "string" },
+          "name": { "type": "string" },
+          "local_name": { "type": "string" },
+          "category": { "type": "string" },
+          "description": { "type": "string" },
+          "neighborhood": { "type": "string" },
+          "coordinates": {
+            "type": "object",
+            "properties": {
+              "lat": { "type": "number" },
+              "lng": { "type": "number" }
+            }
+          },
+          "estimated_duration_hours": { "type": "number" },
+          "tips": { "type": "array", "items": { "type": "string" } },
+          "tags": { "type": "array", "items": { "type": "string" } }
+        }
+      }
+    },
+    "foods": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["id", "name", "description", "category"],
+        "properties": {
+          "id": { "type": "string" },
+          "name": { "type": "string" },
+          "local_name": { "type": "string" },
+          "category": { "type": "string" },
+          "description": { "type": "string" },
+          "where_to_try": { "type": "string" },
+          "dietary_notes": { "type": "string" },
+          "price_range": { "type": "string" }
+        }
+      }
+    },
+    "phrases": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["id", "category", "english", "translated", "phonetic"],
+        "properties": {
+          "id": { "type": "string" },
+          "category": { "type": "string" },
+          "english": { "type": "string" },
+          "translated": { "type": "string" },
+          "phonetic": { "type": "string" },
+          "audio_file": { "type": "string" },
+          "context_tip": { "type": "string" }
+        }
+      }
+    },
+    "quizzes": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["id", "title", "difficulty", "questions"],
+        "properties": {
+          "id": { "type": "string" },
+          "title": { "type": "string" },
+          "difficulty": { "type": "string", "enum": ["easy", "medium", "hard"] },
+          "questions": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "required": ["id", "question", "options", "correct_index", "explanation"],
+              "properties": {
+                "id": { "type": "string" },
+                "question": { "type": "string" },
+                "options": { "type": "array", "items": { "type": "string" } },
+                "correct_index": { "type": "integer" },
+                "explanation": { "type": "string" }
+              }
+            }
+          }
+        }
+      }
+    },
+    "facts": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["id", "topic", "fact"],
+        "properties": {
+          "id": { "type": "string" },
+          "topic": { "type": "string" },
+          "fact": { "type": "string" }
+        }
+      }
+    }
+  }
+}

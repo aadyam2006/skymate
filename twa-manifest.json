@@ -1,0 +1,56 @@
+{
+  "packageId": "app.skymate.travel",
+  "host": "skymate.app",
+  "name": "SkyMate — Offline AI Travel Companion",
+  "launcherName": "SkyMate",
+  "display": "standalone",
+  "themeColor": "#060911",
+  "navigationColor": "#060911",
+  "backgroundColor": "#060911",
+  "enableNotifications": true,
+  "startUrl": "/",
+  "iconUrl": "https://skymate.app/icons/icon-512.png",
+  "maskableIconUrl": "https://skymate.app/icons/icon-512.png",
+  "monochromeIconUrl": "https://skymate.app/icons/icon-512.png",
+  "splashScreenFadeOutDuration": 300,
+  "signingKey": {
+    "path": "./android.keystore",
+    "alias": "skymate"
+  },
+  "appVersionName": "1.0.0",
+  "appVersionCode": 1,
+  "shortcuts": [
+    {
+      "name": "In-Flight AI",
+      "shortName": "AI Chat",
+      "url": "/#ai",
+      "icon": "icons/icon-192.png"
+    },
+    {
+      "name": "Airport Transit",
+      "shortName": "Hotels & Airport",
+      "url": "/#hotels",
+      "icon": "icons/icon-192.png"
+    },
+    {
+      "name": "Currency Converter",
+      "shortName": "Currency",
+      "url": "/#currency",
+      "icon": "icons/icon-192.png"
+    }
+  ],
+  "generatorApp": "bubblewrap-cli",
+  "webManifestUrl": "https://skymate.app/manifest.json",
+  "fallbackType": "customtabs",
+  "features": {
+    "locationDelegation": {
+      "enabled": true
+    },
+    "playBilling": {
+      "enabled": false
+    }
+  },
+  "alphaDependencies": {
+    "enabled": false
+  }
+}

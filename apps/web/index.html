@@ -1,0 +1,1375 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SkyMate — Offline AI Travel Companion</title>
+  
+  <!-- PWA & Mobile Web App Meta Tags -->
+  <meta name="theme-color" content="#060911">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="apple-mobile-web-app-title" content="SkyMate">
+  <meta name="description" content="Offline-ready travel guide with bundled destination notes, local guide search, transit sketches, reference currency conversion, and device speech.">
+  <link rel="manifest" href="manifest.json">
+  <link rel="icon" type="image/png" href="favicon.png">
+  <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="vendor/css/all.min.css">
+  <style>
+    body {
+      font-family: ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      background-color: #060911;
+      color: #F1F5F9;
+      background-image: 
+        radial-gradient(at 0% 0%, rgba(14, 165, 233, 0.12) 0px, transparent 50%),
+        radial-gradient(at 100% 100%, rgba(99, 102, 241, 0.10) 0px, transparent 50%),
+        radial-gradient(at 50% 50%, rgba(15, 23, 42, 0.5) 0px, transparent 100%);
+      background-attachment: fixed;
+    }
+    .glass-card {
+      background: rgba(17, 24, 39, 0.7);
+      backdrop-filter: blur(20px);
+      -webkit-backdrop-filter: blur(20px);
+      border: 1px solid rgba(255, 255, 255, 0.08);
+    }
+    .glass-pill {
+      background: rgba(30, 41, 59, 0.75);
+      backdrop-filter: blur(16px);
+      border: 1px solid rgba(255, 255, 255, 0.1);
+    }
+    .custom-scroll::-webkit-scrollbar {
+      width: 6px;
+    }
+    .custom-scroll::-webkit-scrollbar-track {
+      background: transparent;
+    }
+    .custom-scroll::-webkit-scrollbar-thumb {
+      background: rgba(255, 255, 255, 0.15);
+      border-radius: 9999px;
+    }
+    .text-slate-500 { color: #9aabc2 !important; }
+    .text-slate-400 { color: #a9b8cc !important; }
+    :focus-visible { outline: 3px solid #38bdf8; outline-offset: 3px; }
+    .tab-btn { min-height: 44px; white-space: nowrap; }
+    .header-tools summary::-webkit-details-marker { display: none; }
+    .header-tools-menu { background: #111827; }
+    @media (min-width: 1024px) { .planner-tools-grid > :last-child { grid-column: 1 / -1; } }
+    @media (max-width: 767px) {
+      header .max-w-7xl {
+        display: grid;
+        grid-template-columns: minmax(0, 1fr) auto;
+        gap: .5rem;
+        align-items: center;
+      }
+      header .max-w-7xl > div:first-child { grid-column: 1; grid-row: 1; min-width: 0; }
+      header .max-w-7xl > div:first-child > div > div:first-child { flex-wrap: nowrap; }
+      header .max-w-7xl > div:first-child > div > div:first-child > span:last-child { white-space: nowrap; }
+      header .max-w-7xl > div:nth-child(2) {
+        grid-column: 1 / -1;
+        grid-row: 2;
+        width: 100%;
+        min-width: 0;
+        margin: 0;
+      }
+      header .max-w-7xl > div:nth-child(2) > div:first-child { width: 100%; min-width: 0; }
+      #destinationSelect { flex: 1; min-width: 0; }
+      #packageSizeBadge, #syncBadge { display: none !important; }
+      header .max-w-7xl > div:last-child { grid-column: 2; grid-row: 1; margin: 0; gap: .35rem; }
+      #airplaneToggle { width: 2.5rem; height: 2.5rem; padding: 0; justify-content: center; }
+      #airplaneLabel { display: none; }
+    }
+  </style>
+</head>
+<body class="min-h-screen flex flex-col pb-24 md:pb-10 antialiased selection:bg-sky-500 selection:text-white">
+
+  <!-- Top Glass Bar -->
+  <header class="sticky top-0 z-50 glass-card border-b border-white/5 py-2 px-3 md:px-6">
+    <div class="max-w-7xl mx-auto flex items-center justify-between">
+      
+      <!-- Brand -->
+      <div class="flex items-center space-x-3">
+        <img src="icons/icon-192.png" alt="SkyMate Logo" class="w-10 h-10 rounded-2xl shadow-lg border border-pink-300/30 object-cover shadow-pink-500/20">
+        <div>
+          <div class="flex items-center space-x-2">
+            <span class="font-extrabold text-xl tracking-tight text-white">SkyMate</span>
+            <span class="text-[10px] px-2 py-0.5 rounded-full bg-emerald-500/15 text-emerald-400 font-semibold border border-emerald-500/30">
+              OFFLINE GUIDE
+            </span>
+          </div>
+          <p id="flightSubtitle" class="text-[11px] text-slate-400">Offline travel guide • Tokyo, Japan</p>
+        </div>
+      </div>
+
+      <!-- Center Status: Package & Destination Info (Visible on Mobile & Desktop) -->
+      <div class="flex items-center space-x-3 text-xs text-slate-300">
+        <div class="flex items-center space-x-1.5 glass-pill px-3 py-1.5 rounded-full border border-sky-500/30 shadow-md">
+          <span class="w-2 h-2 rounded-full bg-emerald-400 animate-pulse"></span>
+          <select id="destinationSelect" onchange="changeActiveDestination(this.value)" class="bg-slate-900 border-none rounded-full px-2 py-0.5 text-xs font-bold text-sky-300 focus:outline-none cursor-pointer">
+            <option value="tokyo">🇯🇵 Tokyo, Japan</option>
+            <option value="paris">🇫🇷 Paris, France</option>
+            <option value="nyc">🇺🇸 New York City, USA</option>
+            <option value="bali">🇮🇩 Bali, Indonesia</option>
+            <option value="rome">🇮🇹 Rome, Italy</option>
+            <option value="dubai">🇦🇪 Dubai, UAE</option>
+            <option value="goa">🇮🇳 Goa, India</option>
+            <option value="london">🇬🇧 London, UK</option>
+          </select>
+          <span id="packageSizeBadge" class="hidden sm:inline text-slate-400 text-[11px]">Guide data</span>
+        </div>
+        <div class="hidden 2xl:flex items-center space-x-4 text-slate-400">
+          <span>Tipping: <b id="tippingBadge" class="text-slate-200">Zero Tipping</b></span>
+          <span>Time: <b id="timeBadge" class="text-slate-200">JST (UTC+9)</b></span>
+          <span>Emergency: <b id="emergencyBadge" class="text-slate-200">110 / 119</b></span>
+        </div>
+      </div>
+
+      <!-- Right Controls: Phone Link, Sync, Currency, Install & Airplane Mode Toggle -->
+      <div class="flex items-center space-x-2">
+        <details class="header-tools relative">
+          <summary class="list-none cursor-pointer flex items-center gap-2 text-xs px-3 py-2 rounded-full glass-pill text-slate-200 border border-white/15" aria-label="Open tools menu"><span aria-hidden="true">⋯</span><span>Tools</span></summary>
+          <div class="header-tools-menu absolute right-0 top-full mt-2 p-2 rounded-2xl glass-card border border-white/15 shadow-2xl min-w-48 z-50 space-y-1">
+            <button onclick="openMobileQRModal(); this.closest('details').open=false" class="w-full text-left px-3 py-2.5 rounded-xl hover:bg-white/10 text-sm text-slate-100">📱 Open on phone</button>
+            <button onclick="switchTab('currency'); this.closest('details').open=false" class="w-full text-left px-3 py-2.5 rounded-xl hover:bg-white/10 text-sm text-slate-100">🪙 Currency calculator</button>
+            <button id="pwaInstallHeaderBtn" onclick="triggerPWAInstall(); this.closest('details').open=false" class="w-full text-left px-3 py-2.5 rounded-xl hover:bg-white/10 text-sm text-slate-100">⬇ Install app</button>
+          </div>
+        </details>
+
+        <!-- Sync Indicator -->
+        <div id="syncBadge" class="hidden sm:flex items-center text-xs px-3 py-1.5 rounded-full glass-pill text-slate-300">
+          <i class="fa-solid fa-arrows-rotate text-sky-400 mr-2 text-xs"></i>
+          <span id="syncText">Synced</span>
+        </div>
+
+        <!-- App sync mode toggle; it does not change device network settings. -->
+        <button id="airplaneToggle" title="Pause or resume syncing saved changes. This does not change your device internet connection or offline cache." aria-label="Pause or resume syncing saved changes. This does not change your device internet connection or offline cache." class="px-3.5 py-1.5 rounded-full glass-pill border border-sky-400/40 text-xs font-semibold text-sky-300 hover:bg-sky-500/15 transition flex items-center space-x-2 shadow-lg shadow-sky-500/10">
+          <i class="fa-solid fa-cloud-arrow-up text-sky-400"></i>
+          <span id="airplaneLabel">Sync paused</span>
+        </button>
+      </div>
+
+    </div>
+  </header>
+
+  <!-- Main Container -->
+  <main class="max-w-7xl mx-auto px-4 md:px-8 pt-4 md:pt-6 flex-1 w-full">
+
+    <!-- Global Destination Switcher Bar (Ultra-prominent on Mobile & Desktop) -->
+    <div class="mb-5 p-3 rounded-2xl glass-card border border-white/10 shadow-lg bg-gradient-to-r from-slate-900/90 via-slate-900/60 to-slate-950">
+      <div class="flex items-center justify-between px-1 mb-2">
+        <span class="text-[11px] font-bold text-sky-400 uppercase tracking-wider flex items-center">
+          <i class="fa-solid fa-earth-americas mr-1.5 text-xs"></i> Select Destination Country / City:
+        </span>
+        <span class="text-[10px] text-emerald-400 font-semibold flex items-center">
+          <span class="w-1.5 h-1.5 rounded-full bg-emerald-400 mr-1 animate-pulse"></span>
+          <span>8 guides included offline • photos cache as you view them</span>
+        </span>
+      </div>
+      <div class="flex items-center space-x-2 overflow-x-auto pb-1 custom-scroll">
+        <button onclick="changeActiveDestination('tokyo')" id="destChip-tokyo" class="dest-chip px-3.5 py-2 rounded-xl text-xs font-bold transition shrink-0 bg-sky-500 text-white shadow-md shadow-sky-500/25">🇯🇵 Tokyo, Japan</button>
+        <button onclick="changeActiveDestination('paris')" id="destChip-paris" class="dest-chip px-3.5 py-2 rounded-xl text-xs font-bold transition shrink-0 glass-pill text-slate-300 hover:text-white hover:bg-white/10">🇫🇷 Paris, France</button>
+        <button onclick="changeActiveDestination('nyc')" id="destChip-nyc" class="dest-chip px-3.5 py-2 rounded-xl text-xs font-bold transition shrink-0 glass-pill text-slate-300 hover:text-white hover:bg-white/10">🇺🇸 New York, USA</button>
+        <button onclick="changeActiveDestination('bali')" id="destChip-bali" class="dest-chip px-3.5 py-2 rounded-xl text-xs font-bold transition shrink-0 glass-pill text-slate-300 hover:text-white hover:bg-white/10">🇮🇩 Bali, Indonesia</button>
+        <button onclick="changeActiveDestination('rome')" id="destChip-rome" class="dest-chip px-3.5 py-2 rounded-xl text-xs font-bold transition shrink-0 glass-pill text-slate-300 hover:text-white hover:bg-white/10">🇮🇹 Rome, Italy</button>
+        <button onclick="changeActiveDestination('dubai')" id="destChip-dubai" class="dest-chip px-3.5 py-2 rounded-xl text-xs font-bold transition shrink-0 glass-pill text-slate-300 hover:text-white hover:bg-white/10">🇦🇪 Dubai, UAE</button>
+        <button onclick="changeActiveDestination('goa')" id="destChip-goa" class="dest-chip px-3.5 py-2 rounded-xl text-xs font-bold transition shrink-0 glass-pill text-slate-300 hover:text-white hover:bg-white/10">🇮🇳 Goa, India</button>
+        <button onclick="changeActiveDestination('london')" id="destChip-london" class="dest-chip px-3.5 py-2 rounded-xl text-xs font-bold transition shrink-0 glass-pill text-slate-300 hover:text-white hover:bg-white/10">🇬🇧 London, UK</button>
+      </div>
+    </div>
+
+    <!-- Category Pill Navigation (Inspired by Travely & Dribbble designs) -->
+    <div class="flex items-center justify-between pb-6 flex-wrap gap-4">
+      <div class="flex items-center space-x-2 overflow-x-auto py-1 custom-scroll max-w-full">
+        <button onclick="switchTab('explore')" id="tab-explore" class="tab-btn active-pill px-5 py-2.5 rounded-full text-xs font-semibold transition flex items-center space-x-2 bg-sky-500 text-white shadow-lg shadow-sky-500/25">
+          <i class="fa-solid fa-compass"></i>
+          <span id="tabExploreText">Discover Tokyo</span>
+        </button>
+        <button onclick="switchTab('planner')" id="tab-planner" class="tab-btn px-5 py-2.5 rounded-full text-xs font-semibold text-slate-400 hover:text-white glass-pill transition flex items-center space-x-2">
+          <i class="fa-solid fa-calendar-days text-sky-400"></i>
+          <span>Trip Planner</span>
+        </button>
+        <button onclick="switchTab('hotels')" id="tab-hotels" class="tab-btn px-5 py-2.5 rounded-full text-xs font-semibold text-slate-400 hover:text-white glass-pill transition flex items-center space-x-2">
+          <i class="fa-solid fa-hotel text-pink-400"></i>
+          <span>Hotels & Airport</span>
+        </button>
+        <button onclick="switchTab('ai')" id="tab-ai" class="tab-btn px-5 py-2.5 rounded-full text-xs font-semibold text-slate-400 hover:text-white glass-pill transition flex items-center space-x-2">
+          <i class="fa-solid fa-sparkles text-amber-400"></i>
+          <span>AI Assistant</span>
+        </button>
+        <button onclick="switchTab('quiz')" id="tab-quiz" class="tab-btn px-5 py-2.5 rounded-full text-xs font-semibold text-slate-400 hover:text-white glass-pill transition flex items-center space-x-2">
+          <i class="fa-solid fa-trophy text-emerald-400"></i>
+          <span>In-Flight Quiz</span>
+        </button>
+        <button onclick="switchTab('phrases')" id="tab-phrases" class="tab-btn px-5 py-2.5 rounded-full text-xs font-semibold text-slate-400 hover:text-white glass-pill transition flex items-center space-x-2">
+          <i class="fa-solid fa-language text-purple-400"></i>
+          <span>Language Companion</span>
+        </button>
+        <button onclick="switchTab('currency')" id="tab-currency" class="tab-btn px-5 py-2.5 rounded-full text-xs font-semibold text-slate-400 hover:text-white glass-pill transition flex items-center space-x-2">
+          <i class="fa-solid fa-coins text-amber-400"></i>
+          <span>Currency & Budget</span>
+        </button>
+        <button onclick="switchTab('downloads')" id="tab-downloads" class="tab-btn px-5 py-2.5 rounded-full text-xs font-semibold text-slate-400 hover:text-white glass-pill transition flex items-center space-x-2">
+          <i class="fa-solid fa-cloud-arrow-down text-sky-400"></i>
+          <span>Offline Packs</span>
+        </button>
+      </div>
+
+      <!-- Quick Search Bar -->
+      <div class="relative w-full md:w-72">
+        <i class="fa-solid fa-magnifying-glass absolute left-3.5 top-1/2 -translate-y-1/2 text-slate-400 text-xs"></i>
+        <input id="quickSearchInput" type="text" placeholder="Search landmarks, ramen, tips..." oninput="handleQuickFilter(this.value)" class="w-full glass-card pl-9 pr-4 py-2 rounded-full text-xs text-white placeholder-slate-400 focus:outline-none focus:border-sky-500/60 transition">
+      </div>
+    </div>
+
+    <!-- ==================== TAB 1: EXPLORE TOKYO ==================== -->
+    <div id="content-explore" class="space-y-8 animate-fadeIn">
+
+      <!-- Hero Banner (Inspired by Travely: "Travel. Smarter. Anywhere. Everywhere.") -->
+      <div class="relative rounded-3xl overflow-hidden glass-card border border-white/10 p-6 md:p-10 shadow-2xl">
+        <div id="heroBg" class="absolute inset-0 bg-cover bg-center opacity-30 scale-105 transition duration-1000" style="background-image: url('https://images.unsplash.com/photo-1503899036084-c55cdd92da26?w=1600&q=80');"></div>
+        <div class="absolute inset-0 bg-gradient-to-r from-slate-950 via-slate-950/80 to-transparent"></div>
+        
+        <div class="relative z-10 max-w-2xl space-y-4">
+          <span class="inline-flex items-center space-x-2 text-[11px] font-bold uppercase tracking-wider text-sky-400 bg-sky-500/10 px-3 py-1 rounded-full border border-sky-500/20">
+            <i class="fa-solid fa-location-dot"></i>
+            <span>Destination Spotlight • 35,000 FT</span>
+          </span>
+          <h1 id="heroTitle" class="text-3xl md:text-5xl font-extrabold text-white tracking-tight leading-tight">
+            Tokyo, Japan
+          </h1>
+          <p id="heroTagline" class="text-sm md:text-base text-slate-300 leading-relaxed">
+            The neon-lit metropolis where ancient tradition embraces the futuristic horizon. Preloaded and ready for zero-internet exploration during your flight.
+          </p>
+
+          <div class="pt-2 flex flex-wrap gap-3">
+            <button onclick="switchTab('ai')" class="px-6 py-3 rounded-full bg-gradient-to-r from-sky-500 to-indigo-600 hover:from-sky-400 hover:to-indigo-500 text-white font-semibold text-xs tracking-wide shadow-xl shadow-sky-500/25 transition flex items-center space-x-2">
+              <i class="fa-solid fa-sparkles"></i>
+              <span>Ask In-Flight Copilot</span>
+            </button>
+            <button onclick="switchTab('quiz')" class="px-6 py-3 rounded-full glass-pill hover:bg-white/10 text-white font-semibold text-xs transition flex items-center space-x-2">
+              <i class="fa-solid fa-brain text-amber-400"></i>
+              <span id="heroQuizBtnText">Take In-Flight Quiz</span>
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Landmark & Attraction Cards Grid -->
+      <div>
+        <div class="flex items-center justify-between mb-5">
+          <div>
+            <h2 class="text-xl font-bold text-white tracking-tight">Iconic Landmarks</h2>
+            <p class="text-xs text-slate-400">Curated offline destinations with history & cultural tips</p>
+          </div>
+          <span id="landmarkCountBadge" class="text-xs text-sky-400 font-semibold">Curated offline guide</span>
+        </div>
+
+        <div id="landmarksCardsGrid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+          <!-- Rendered dynamically -->
+        </div>
+      </div>
+
+      <!-- Food & Gastronomy Highlights Grid -->
+      <div class="pt-4">
+        <div class="flex items-center justify-between mb-5">
+          <div>
+            <h2 class="text-xl font-bold text-white tracking-tight">Must-Try Food & Izakayas</h2>
+            <p class="text-xs text-slate-300">Local specialties and where to look. Prices vary by venue and date; check menus before ordering.</p>
+          </div>
+        </div>
+
+        <div id="foodCardsGrid" class="grid grid-cols-1 md:grid-cols-2 gap-6">
+          <!-- Rendered dynamically -->
+        </div>
+      </div>
+
+      <!-- Cultural Etiquette Banner (Do's and Don'ts) -->
+      <div class="glass-card rounded-3xl p-6 md:p-8 border border-white/10">
+        <div class="flex items-center space-x-3 mb-4">
+          <div class="w-8 h-8 rounded-xl bg-amber-500/20 text-amber-400 flex items-center justify-center">
+            <i class="fa-solid fa-hands-praying text-sm"></i>
+          </div>
+          <div>
+            <h3 id="etiquetteTitle" class="text-base font-bold text-white">Essential Japanese Etiquette</h3>
+            <p class="text-xs text-slate-400">Key customs to keep in mind once you touch down</p>
+          </div>
+        </div>
+
+        <div id="etiquetteGrid" class="grid grid-cols-1 md:grid-cols-2 gap-4 text-xs">
+          <!-- Rendered dynamically -->
+        </div>
+      </div>
+
+    </div>
+
+    <!-- ==================== TAB: TRIP PLANNER & ITINERARY (Module 5) ==================== -->
+    <div id="content-planner" class="hidden animate-fadeIn space-y-8">
+      
+      <!-- Planner Header Banner -->
+      <div class="glass-card rounded-3xl p-6 md:p-8 border border-white/10 flex flex-col md:flex-row items-start md:items-center justify-between gap-4">
+        <div>
+          <div class="flex items-center space-x-2">
+            <span class="text-[10px] px-2.5 py-0.5 rounded-full bg-sky-500/20 text-sky-400 font-bold border border-sky-500/30">MODULE 5</span>
+            <span class="text-xs text-slate-400">• In-Flight Itinerary & Organizer</span>
+          </div>
+          <h2 id="plannerHeaderTitle" class="text-2xl md:text-3xl font-extrabold text-white mt-1">Tokyo Journey Planner</h2>
+          <p class="text-xs text-slate-300 mt-1">Customize daily stops, track transit essentials, and plot offline landmarks.</p>
+        </div>
+        <div class="flex items-center space-x-3 text-xs">
+          <span class="px-3.5 py-1.5 rounded-full glass-pill text-emerald-400 border border-emerald-500/30 flex items-center space-x-1.5 font-semibold">
+            <i class="fa-solid fa-cloud-arrow-down"></i>
+            <span>Saved on this device</span>
+          </span>
+        </div>
+      </div>
+
+      <!-- Main Planner Grid -->
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
+        
+        <!-- Left Column: Daily Timeline (7 cols) -->
+        <div class="lg:col-span-12 space-y-6">
+          
+          <!-- Day Tabs Selector -->
+          <div class="flex items-center space-x-2 overflow-x-auto pb-1 custom-scroll">
+            <button onclick="selectPlannerDay(1)" id="dayTab-1" class="planner-day-btn active-day-tab px-4 py-2 rounded-2xl text-xs font-bold bg-sky-500 text-white shadow-lg shadow-sky-500/20 transition">
+              Day 1: Asakusa & Heritage
+            </button>
+            <button onclick="selectPlannerDay(2)" id="dayTab-2" class="planner-day-btn px-4 py-2 rounded-2xl text-xs font-bold glass-pill text-slate-400 hover:text-white transition">
+              Day 2: Shibuya & Pop Culture
+            </button>
+            <button onclick="selectPlannerDay(3)" id="dayTab-3" class="planner-day-btn px-4 py-2 rounded-2xl text-xs font-bold glass-pill text-slate-400 hover:text-white transition">
+              Day 3: Food & Tech
+            </button>
+          </div>
+
+          <!-- Day Title & Stats -->
+          <div class="glass-card rounded-3xl p-6 border border-white/10 space-y-4">
+            <div class="flex items-center justify-between">
+              <div>
+                <span id="plannerDaySub" class="text-[11px] text-sky-400 font-bold uppercase tracking-wider">Day 1 Timeline</span>
+                <h3 id="plannerDayTitle" class="text-xl font-bold text-white">Traditional Tokyo & Asakusa</h3>
+              </div>
+              <button onclick="toggleAddStopModal()" class="px-3.5 py-1.5 rounded-full bg-sky-500/20 hover:bg-sky-500 text-sky-300 hover:text-white border border-sky-400/30 text-xs font-semibold transition flex items-center space-x-1.5">
+                <i class="fa-solid fa-plus text-xs"></i>
+                <span>Add Stop</span>
+              </button>
+            </div>
+
+            <!-- Inline Add Stop Drawer Form -->
+            <div id="addStopForm" class="hidden p-4 rounded-2xl bg-slate-900/90 border border-sky-500/30 space-y-3">
+              <h4 class="text-xs font-bold text-white uppercase tracking-wider">Add New Itinerary Stop</h4>
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-2">
+                <input id="newStopTitle" type="text" placeholder="Activity / Place Name..." class="bg-slate-950 border border-white/10 rounded-xl px-3 py-2 text-xs text-white focus:outline-none focus:border-sky-500">
+                <input id="newStopTime" type="text" placeholder="Time (e.g. 02:30 PM)" class="bg-slate-950 border border-white/10 rounded-xl px-3 py-2 text-xs text-white focus:outline-none focus:border-sky-500">
+              </div>
+              <input id="newStopNotes" type="text" placeholder="Notes / Tips / Metro station..." class="w-full bg-slate-950 border border-white/10 rounded-xl px-3 py-2 text-xs text-white focus:outline-none focus:border-sky-500">
+              <div class="flex justify-end space-x-2 pt-1">
+                <button onclick="toggleAddStopModal()" class="px-3 py-1.5 text-xs text-slate-400 hover:text-white">Cancel</button>
+                <button onclick="saveNewStop()" class="px-4 py-1.5 rounded-xl bg-sky-500 hover:bg-sky-400 text-white font-semibold text-xs transition">Save to Itinerary</button>
+              </div>
+            </div>
+
+            <!-- Timeline Stops Container -->
+            <div id="timelineContainer" class="space-y-4 pt-2">
+              <!-- Rendered dynamically -->
+            </div>
+          </div>
+
+        </div>
+
+        <!-- Right Column: Packing Checklist & Offline Map & Quick Notes (5 cols) -->
+        <div class="planner-tools-grid lg:col-span-12 grid grid-cols-1 lg:grid-cols-2 gap-6 items-start">
+          
+          <!-- Interactive Travel Checklist -->
+          <div class="glass-card rounded-3xl p-6 border border-white/10 space-y-4">
+            <div class="flex items-center justify-between">
+              <div class="flex items-center space-x-2">
+                <i class="fa-solid fa-clipboard-check text-emerald-400 text-base"></i>
+                <h3 class="font-bold text-white text-base">In-Flight Checklist</h3>
+              </div>
+              <span id="checklistProgressBadge" class="text-xs px-2.5 py-0.5 rounded-full bg-emerald-500/20 text-emerald-300 font-bold">
+                0 / 6 Done
+              </span>
+            </div>
+
+            <!-- Progress Bar -->
+            <div class="w-full bg-slate-800 h-2 rounded-full overflow-hidden">
+              <div id="checklistProgressBar" class="bg-gradient-to-r from-sky-400 to-emerald-400 h-full transition-all duration-300 w-0"></div>
+            </div>
+
+            <div id="checklistContainer" class="space-y-2.5 pt-1">
+              <!-- Rendered dynamically -->
+            </div>
+          </div>
+
+          <!-- Offline Interactive Landmark Map (schematic vector guide) -->
+          <div class="glass-card rounded-3xl p-6 border border-white/10 space-y-3">
+            <div class="flex items-center justify-between">
+              <div class="flex items-center space-x-2">
+                <i class="fa-solid fa-map-location-dot text-sky-400 text-base"></i>
+                <h3 id="mapHeaderTitle" class="font-bold text-white text-base">Tokyo District & Landmark Map</h3>
+              </div>
+              <span class="text-[10px] px-2 py-0.5 rounded-full bg-emerald-500/15 text-emerald-400 font-bold border border-emerald-500/30">
+                Offline vector sketch
+              </span>
+            </div>
+
+            <!-- In-Flight Vector Transit Map (No API Key Required, Zero Watermark) -->
+            <div id="tokyoMapWrapper" class="w-full rounded-2xl overflow-hidden border border-white/10 relative bg-slate-950 p-3 select-none">
+              <div class="flex items-center justify-between text-xs text-slate-500 font-mono mb-2 px-1">
+                <span>RADAR: 35.6762° N, 139.6503° E</span>
+                <span class="text-emerald-400 flex items-center"><span class="w-1.5 h-1.5 rounded-full bg-emerald-400 mr-1 animate-pulse"></span>SCHEMATIC GUIDE</span>
+              </div>
+
+              <!-- Interactive Tokyo Blueprint SVG -->
+              <svg viewBox="0 0 500 320" class="w-full h-56 rounded-xl bg-slate-900/90 shadow-inner">
+                <!-- Background Grid -->
+                <defs>
+                  <pattern id="grid" width="25" height="25" patternUnits="userSpaceOnUse">
+                    <path d="M 25 0 L 0 0 0 25" fill="none" stroke="rgba(255,255,255,0.03)" stroke-width="1"/>
+                  </pattern>
+                  <filter id="glow" x="-20%" y="-20%" width="140%" height="140%">
+                    <feGaussianBlur stdDeviation="3" result="blur" />
+                    <feComposite in="SourceGraphic" in2="blur" operator="over" />
+                  </filter>
+                </defs>
+                <rect width="500" height="320" fill="url(#grid)" />
+
+                <!-- Tokyo Bay Contour -->
+                <path d="M 250 320 Q 320 280 370 290 T 500 240 L 500 320 Z" fill="rgba(14, 165, 233, 0.08)" stroke="rgba(14, 165, 233, 0.25)" stroke-width="1.5" stroke-dasharray="3 3"/>
+                <text x="420" y="285" fill="rgba(14, 165, 233, 0.4)" font-size="9" font-family="monospace">TOKYO BAY</text>
+
+                <!-- Sumida River Flow -->
+                <path d="M 400 0 Q 370 70 360 110 T 345 190 T 360 300" fill="none" stroke="rgba(56, 189, 248, 0.3)" stroke-width="4" stroke-linecap="round"/>
+                <text x="375" y="45" fill="rgba(56, 189, 248, 0.4)" font-size="8" font-family="monospace">SUMIDA RIVER</text>
+
+                <!-- JR Yamanote Line Loop (Iconic Green Circle Route) -->
+                <path d="M 140 210 Q 120 160 135 110 T 200 45 T 310 55 T 325 120 T 310 180 T 215 275 Z" fill="none" stroke="#22C55E" stroke-width="2.5" stroke-dasharray="6 4" opacity="0.6"/>
+                <text x="180" y="160" fill="rgba(34, 197, 94, 0.35)" font-size="9" font-weight="bold" font-family="sans-serif">JR YAMANOTE LOOP</text>
+
+                <!-- 1. Sensō-ji Temple Node (Asakusa) -->
+                <g class="cursor-pointer group" onclick="highlightMapPin('sensoji')">
+                  <circle cx="390" cy="75" r="14" fill="rgba(244, 63, 94, 0.15)" filter="url(#glow)"/>
+                  <circle cx="390" cy="75" r="7" fill="#F43F5E" stroke="#FFFFFF" stroke-width="2"/>
+                  <text x="390" y="60" text-anchor="middle" fill="#FFFFFF" font-size="10" font-weight="bold">Sensō-ji</text>
+                  <text x="390" y="96" text-anchor="middle" fill="#94A3B8" font-size="8">Asakusa</text>
+                </g>
+
+                <!-- 2. Akihabara Node -->
+                <g class="cursor-pointer group" onclick="highlightMapPin('akihabara')">
+                  <circle cx="320" cy="115" r="14" fill="rgba(168, 85, 247, 0.15)" filter="url(#glow)"/>
+                  <circle cx="320" cy="115" r="7" fill="#A855F7" stroke="#FFFFFF" stroke-width="2"/>
+                  <text x="320" y="103" text-anchor="middle" fill="#FFFFFF" font-size="10" font-weight="bold">Akihabara</text>
+                  <text x="320" y="133" text-anchor="middle" fill="#94A3B8" font-size="8">Electric Town</text>
+                </g>
+
+                <!-- 3. Tsukiji Market Node -->
+                <g class="cursor-pointer group" onclick="highlightMapPin('tsukiji')">
+                  <circle cx="340" cy="210" r="14" fill="rgba(245, 158, 11, 0.15)" filter="url(#glow)"/>
+                  <circle cx="340" cy="210" r="7" fill="#F59E0B" stroke="#FFFFFF" stroke-width="2"/>
+                  <text x="340" y="198" text-anchor="middle" fill="#FFFFFF" font-size="10" font-weight="bold">Tsukiji Market</text>
+                  <text x="340" y="228" text-anchor="middle" fill="#94A3B8" font-size="8">Outer Seafood</text>
+                </g>
+
+                <!-- 4. Meiji Jingu Node (Harajuku) -->
+                <g class="cursor-pointer group" onclick="highlightMapPin('meiji')">
+                  <circle cx="130" cy="140" r="14" fill="rgba(34, 197, 94, 0.15)" filter="url(#glow)"/>
+                  <circle cx="130" cy="140" r="7" fill="#22C55E" stroke="#FFFFFF" stroke-width="2"/>
+                  <text x="130" y="128" text-anchor="middle" fill="#FFFFFF" font-size="10" font-weight="bold">Meiji Shrine</text>
+                  <text x="130" y="158" text-anchor="middle" fill="#94A3B8" font-size="8">Harajuku</text>
+                </g>
+
+                <!-- 5. Shibuya Scramble Node -->
+                <g class="cursor-pointer group" onclick="highlightMapPin('shibuya')">
+                  <circle cx="135" cy="210" r="14" fill="rgba(14, 165, 233, 0.15)" filter="url(#glow)"/>
+                  <circle cx="135" cy="210" r="7" fill="#0EA5E9" stroke="#FFFFFF" stroke-width="2"/>
+                  <text x="135" y="198" text-anchor="middle" fill="#FFFFFF" font-size="10" font-weight="bold">Shibuya</text>
+                  <text x="135" y="228" text-anchor="middle" fill="#94A3B8" font-size="8">Scramble Crossing</text>
+                </g>
+              </svg>
+
+              <!-- Selected Landmark Drawer Card (Updates when clicking pins) -->
+              <div id="selectedMapCard" class="mt-3 p-3 rounded-xl bg-slate-900 border border-white/10 flex items-center justify-between">
+                <div class="flex items-center space-x-3">
+                  <div id="mapPinIcon" class="w-8 h-8 rounded-lg bg-sky-500/20 text-sky-400 flex items-center justify-center font-bold text-sm">
+                    ⛩️
+                  </div>
+                  <div>
+                    <h5 id="mapPinTitle" class="font-bold text-xs text-white">Sensō-ji Temple (浅草寺)</h5>
+                    <p id="mapPinDesc" class="text-[11px] text-slate-400">Founded in 645 AD • 1.5 hrs recommended</p>
+                  </div>
+                </div>
+                <button id="mapPinActionBtn" onclick="askPrompt('Tips for Sensō-ji Temple')" class="px-3 py-1 rounded-full bg-sky-500/20 hover:bg-sky-500 text-sky-300 hover:text-white text-[10px] font-semibold transition">
+                  Ask AI
+                </button>
+              </div>
+            </div>
+            <p class="text-[11px] text-slate-400 leading-normal">
+              Click any colored landmark pin on the radar to inspect transit details and ask AI for tips.
+            </p>
+          </div>
+
+          <!-- Offline Hotel & Flight Notes Scratchpad -->
+          <div class="glass-card rounded-3xl p-6 border border-white/10 space-y-3">
+            <div class="flex items-center justify-between">
+              <div class="flex items-center space-x-2">
+                <i class="fa-solid fa-note-sticky text-amber-400 text-base"></i>
+                <h3 class="font-bold text-white text-base">Trip Notes</h3>
+              </div>
+              <span id="noteAutoSaveStatus" class="text-[10px] text-slate-400">Auto-saved</span>
+            </div>
+            <textarea 
+              id="plannerNotesInput"
+              rows="3"
+              oninput="handleNotesAutoSave(this.value)"
+              placeholder="Jot down hotel address, pocket Wi-Fi pickup code, or landing instructions..."
+              class="w-full bg-slate-950/80 border border-white/10 rounded-2xl p-3.5 text-xs text-white placeholder-slate-500 focus:outline-none focus:border-sky-500/80 custom-scroll leading-relaxed"
+            ></textarea>
+          </div>
+
+        </div>
+
+      </div>
+
+    </div>
+
+    <!-- ==================== TAB: HOTELS & AIRPORT TRANSIT ==================== -->
+    <div id="content-hotels" class="hidden animate-fadeIn space-y-8">
+      
+      <!-- Hotels & Airport Header Banner -->
+      <div class="glass-card rounded-3xl p-6 md:p-8 border border-white/10 flex flex-col md:flex-row items-start md:items-center justify-between gap-4">
+        <div>
+          <div class="flex items-center space-x-2">
+            <span class="text-[10px] px-2.5 py-0.5 rounded-full bg-pink-500/20 text-pink-400 font-bold border border-pink-500/30">TOUCHDOWN LOGISTICS</span>
+            <span class="text-xs text-slate-400">• Airport and stay reference notes</span>
+          </div>
+          <h2 id="hotelsHeaderTitle" class="text-2xl md:text-3xl font-extrabold text-white mt-1">Tokyo Airport Transit & Hotels</h2>
+          <p id="hotelsHeaderSub" class="text-xs text-slate-300 mt-1">Offline airport, transit, and hotel reference notes. Verify current routes, fares, and availability with official providers.</p>
+        </div>
+        <div class="flex items-center space-x-3 text-xs">
+          <span class="px-3.5 py-1.5 rounded-full glass-pill text-emerald-400 border border-emerald-500/30 flex items-center space-x-1.5 font-semibold">
+            <i class="fa-solid fa-plane-arrival"></i>
+            <span>Reference estimates</span>
+          </span>
+        </div>
+      </div>
+
+      <!-- Interactive Airport-to-Hotel Transit Estimator -->
+      <div class="glass-card rounded-3xl p-6 md:p-8 border border-white/10 space-y-4 bg-gradient-to-br from-slate-900/90 via-slate-900/60 to-slate-950">
+        <div class="flex items-center justify-between">
+          <div class="flex items-center space-x-2.5">
+            <div class="w-8 h-8 rounded-xl bg-sky-500/20 text-sky-400 flex items-center justify-center">
+              <i class="fa-solid fa-calculator text-sm"></i>
+            </div>
+            <div>
+              <h3 class="font-bold text-white text-base">Airport-to-Hotel Route & Fare Estimator</h3>
+              <p class="text-xs text-slate-400">Calculate distance, travel time, and transit costs before touchdown</p>
+            </div>
+          </div>
+          <span class="text-[11px] text-sky-400 font-semibold glass-pill px-3 py-1 rounded-full">Local estimate from included reference data</span>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-4 pt-2">
+          <div>
+            <label class="block text-[11px] font-semibold text-slate-400 mb-1">Arrival Terminal / Airport</label>
+            <select id="estimatorAirportSelect" onchange="updateTransitEstimate()" class="w-full glass-card px-4 py-2.5 rounded-2xl text-xs text-white bg-slate-900 border border-white/10 focus:outline-none focus:border-sky-400">
+              <!-- Dynamically populated -->
+            </select>
+          </div>
+          <div>
+            <label class="block text-[11px] font-semibold text-slate-400 mb-1">Hotel / Neighborhood</label>
+            <select id="estimatorHotelSelect" onchange="updateTransitEstimate()" class="w-full glass-card px-4 py-2.5 rounded-2xl text-xs text-white bg-slate-900 border border-white/10 focus:outline-none focus:border-sky-400">
+              <!-- Dynamically populated -->
+            </select>
+          </div>
+        </div>
+
+        <!-- Calculated Transit Estimate Box -->
+        <div id="transitEstimateOutput" class="mt-4 p-4 rounded-2xl glass-pill border border-sky-500/30 grid grid-cols-1 sm:grid-cols-3 gap-4 text-xs">
+          <div>
+            <span class="text-slate-400 text-[11px]">Distance from Terminal</span>
+            <div id="estDistance" class="font-bold text-white text-base mt-0.5">18 km</div>
+            <span id="estSub" class="text-[10px] text-slate-400">Direct Route</span>
+          </div>
+          <div>
+            <span class="text-slate-400 text-[11px]">Fastest Transit (Train / Bus)</span>
+            <div id="estTrain" class="font-bold text-emerald-400 text-base mt-0.5">25 - 35 mins</div>
+            <span id="estTrainFare" class="text-[10px] text-slate-300">¥700 (~$4.50) via Monorail</span>
+          </div>
+          <div>
+            <span class="text-slate-400 text-[11px]">Official Taxi / Rideshare</span>
+            <div id="estTaxi" class="font-bold text-amber-400 text-base mt-0.5">¥6,500 - ¥8,500</div>
+            <span id="estTaxiNote" class="text-[10px] text-slate-300">25m via Expressway</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Section: Airport Terminal Logistics (The Touchdown Brief) -->
+      <div>
+        <div class="flex items-center justify-between mb-4">
+          <div>
+            <h3 class="text-xl font-bold text-white tracking-tight">International Airport Terminals</h3>
+            <p class="text-xs text-slate-400">Arrival gates, express train links, baggage forwarding, and official flat-rate taxis</p>
+          </div>
+        </div>
+        <div id="airportsGrid" class="grid grid-cols-1 md:grid-cols-2 gap-6">
+          <!-- Dynamically populated -->
+        </div>
+      </div>
+
+      <!-- Section: Curated Hotels & Stays -->
+      <div>
+        <div class="flex items-center justify-between mb-4">
+          <div>
+            <h3 class="text-xl font-bold text-white tracking-tight">Curated Hotels & Stays</h3>
+            <p class="text-xs text-slate-400">Suggested stays with reference notes. Confirm prices, routes, and availability with providers.</p>
+          </div>
+        </div>
+        <div id="hotelsGrid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+          <!-- Dynamically populated -->
+        </div>
+      </div>
+
+      <!-- Section: Scam Warnings & Arrival Survival Tips -->
+      <div class="glass-card rounded-3xl p-6 md:p-8 border border-white/10 space-y-4">
+        <div class="flex items-center space-x-3 mb-2">
+          <div class="w-8 h-8 rounded-xl bg-rose-500/20 text-rose-400 flex items-center justify-center">
+            <i class="fa-solid fa-triangle-exclamation text-sm"></i>
+          </div>
+          <div>
+            <h4 class="font-bold text-white text-base">Airport Arrival Survival & Scam Warnings</h4>
+            <p class="text-xs text-slate-400">Crucial arrival knowledge to protect yourself from predatory airport touts</p>
+          </div>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-4 text-xs">
+          <div class="p-4 rounded-2xl bg-rose-500/10 border border-rose-500/20 text-slate-200 space-y-1.5">
+            <div class="flex items-center space-x-2 text-rose-400 font-bold">
+              <i class="fa-solid fa-ban"></i>
+              <span>Unlicensed Airport Taxis</span>
+            </div>
+            <p class="text-[11px] text-slate-300 leading-relaxed">
+              Never follow drivers soliciting inside the terminal hallways. Official taxis always have a designated queue with marshals and flat legal rates.
+            </p>
+          </div>
+
+          <div class="p-4 rounded-2xl bg-amber-500/10 border border-amber-500/20 text-slate-200 space-y-1.5">
+            <div class="flex items-center space-x-2 text-amber-400 font-bold">
+              <i class="fa-solid fa-money-bill-transfer"></i>
+              <span>Airport Currency Exchange</span>
+            </div>
+            <p class="text-[11px] text-slate-300 leading-relaxed">
+              Costs vary by provider and location. Compare the final amount you will receive, including fees, before exchanging money.
+            </p>
+          </div>
+
+          <div class="p-4 rounded-2xl bg-emerald-500/10 border border-emerald-500/20 text-slate-200 space-y-1.5">
+            <div class="flex items-center space-x-2 text-emerald-400 font-bold">
+              <i class="fa-solid fa-suitcase-rolling"></i>
+              <span>Hands-Free Luggage Forwarding</span>
+            </div>
+            <p class="text-[11px] text-slate-300 leading-relaxed">
+              Many major airports (like Haneda and Narita) have same-day baggage forwarding services right after customs that send bags to your hotel for ~$15.
+            </p>
+          </div>
+        </div>
+      </div>
+
+    </div>
+
+    <!-- ==================== TAB 2: AI ASSISTANT (Inspired by AI Chatbot UI) ==================== -->
+    <div id="content-ai" class="hidden animate-fadeIn">
+      <div class="max-w-4xl mx-auto glass-card rounded-3xl border border-white/10 flex flex-col h-[650px] shadow-2xl overflow-hidden">
+        
+        <!-- Chat Header with 3D Mascot Avatar -->
+        <div class="p-5 border-b border-white/10 flex items-center justify-between bg-slate-900/60">
+          <div class="flex items-center space-x-3.5">
+            <!-- 3D Mascot Avatar -->
+            <div class="relative">
+              <div class="w-12 h-12 rounded-2xl bg-gradient-to-tr from-sky-400 via-indigo-500 to-purple-600 flex items-center justify-center shadow-lg shadow-sky-500/25">
+                <i class="fa-solid fa-robot text-white text-xl"></i>
+              </div>
+              <span class="absolute -bottom-1 -right-1 w-3.5 h-3.5 rounded-full bg-emerald-400 border-2 border-slate-900"></span>
+            </div>
+            <div>
+              <div class="flex items-center space-x-2">
+                <h3 class="font-bold text-white text-base">SkyMate Copilot</h3>
+                <span class="text-[10px] px-2 py-0.5 rounded-full bg-sky-500/20 text-sky-300 font-semibold border border-sky-500/30">
+                  Offline guide search
+                </span>
+              </div>
+              <p class="text-xs text-slate-400">Offline guide search • Tokyo</p>
+            </div>
+          </div>
+
+          <div class="flex items-center space-x-2">
+            <span class="text-[11px] text-emerald-400 bg-emerald-500/10 px-3 py-1 rounded-full border border-emerald-500/20 font-medium hidden sm:inline-flex items-center">
+              <i class="fa-solid fa-bolt mr-1.5 text-xs"></i> Guide search works offline
+            </span>
+          </div>
+        </div>
+
+        <!-- Chat Conversation Area -->
+        <div id="chatHistory" class="flex-1 p-6 overflow-y-auto space-y-4 custom-scroll">
+          
+          <!-- Bot Welcome Message -->
+          <div class="flex items-start space-x-3 max-w-xl">
+            <div class="w-8 h-8 rounded-xl bg-indigo-600 flex items-center justify-center shrink-0 mt-1 shadow-md">
+              <i class="fa-solid fa-robot text-xs text-white"></i>
+            </div>
+            <div class="glass-card p-4 rounded-3xl rounded-tl-sm border border-white/10 text-slate-200 text-sm space-y-3 leading-relaxed">
+              <p>Konnichiwa! I’m SkyMate’s offline guide search for Tokyo. Without internet, I search the destination notes bundled in this app and show matching places, food, phrases, and etiquette. Offline mode is guide search, not open-ended AI chat.</p>
+              
+              <div class="pt-1">
+                <p class="text-xs text-slate-400 mb-2 font-medium">Quick suggestions to ask:</p>
+                <div class="flex flex-wrap gap-2">
+                  <button onclick="askPrompt('Where can I eat ramen in Tokyo?')" class="text-xs px-3 py-1.5 rounded-full glass-pill hover:bg-sky-500/20 hover:text-sky-300 text-slate-300 transition">
+                    🍜 Where to eat ramen?
+                  </button>
+                  <button onclick="askPrompt('What are the rules for tipping and chopsticks?')" class="text-xs px-3 py-1.5 rounded-full glass-pill hover:bg-sky-500/20 hover:text-sky-300 text-slate-300 transition">
+                    🥢 Chopstick etiquette?
+                  </button>
+                  <button onclick="askPrompt('How do I say thank you or excuse me?')" class="text-xs px-3 py-1.5 rounded-full glass-pill hover:bg-sky-500/20 hover:text-sky-300 text-slate-300 transition">
+                    🗣️ Essential phrases?
+                  </button>
+                  <button onclick="askPrompt('Tell me about Sensoji temple')" class="text-xs px-3 py-1.5 rounded-full glass-pill hover:bg-sky-500/20 hover:text-sky-300 text-slate-300 transition">
+                    ⛩️ Sensō-ji temple tips?
+                  </button>
+                </div>
+              </div>
+            </div>
+          </div>
+
+        </div>
+
+        <!-- Chat Input Bar -->
+        <div class="p-4 border-t border-white/10 bg-slate-900/70">
+          <form id="chatForm" onsubmit="handleChatSubmit(event)" class="flex items-center space-x-2">
+            <input 
+              id="chatInput" 
+              type="text" 
+              placeholder="Ask about this destination's offline guide..." 
+              class="flex-1 bg-slate-950/80 border border-white/10 rounded-full px-5 py-3.5 text-sm text-white placeholder-slate-500 focus:outline-none focus:border-sky-500/80 transition"
+            >
+            <button type="submit" class="w-12 h-12 rounded-full bg-gradient-to-r from-sky-500 to-indigo-600 hover:from-sky-400 hover:to-indigo-500 text-white flex items-center justify-center shadow-lg shadow-sky-500/25 transition shrink-0">
+              <i class="fa-solid fa-paper-plane text-sm"></i>
+            </button>
+          </form>
+        </div>
+
+      </div>
+    </div>
+
+    <!-- ==================== TAB 3: QUIZ (Inspired by Dribbble Screen 5) ==================== -->
+    <div id="content-quiz" class="hidden animate-fadeIn">
+      <div class="max-w-2xl mx-auto space-y-6">
+        
+        <div class="glass-card rounded-3xl p-6 border border-white/10 flex items-center justify-between">
+          <div>
+            <span class="text-[11px] font-bold text-sky-400 uppercase tracking-wider">In-Flight Entertainment</span>
+            <h2 id="quizHeaderTitle" class="text-2xl font-extrabold text-white">Tokyo Trivia Challenge</h2>
+            <p class="text-xs text-slate-400">Earn points and test your destination knowledge</p>
+          </div>
+          <div class="text-right">
+            <span class="text-xs text-slate-400">Total Score</span>
+            <div class="text-3xl font-extrabold text-amber-400"><span id="quizScore">0</span> <span class="text-sm font-normal text-slate-500">/ 3</span></div>
+          </div>
+        </div>
+
+        <!-- Gamified Quiz Cards Container (Styled like the big rounded cards in image 4) -->
+        <div id="quizContainer" class="space-y-6">
+          <!-- Rendered dynamically -->
+        </div>
+
+      </div>
+    </div>
+
+    <!-- ==================== TAB 4: PHRASE COMPANION (With Native Offline TTS) ==================== -->
+    <div id="content-phrases" class="hidden animate-fadeIn">
+      <div class="max-w-5xl mx-auto space-y-6">
+        
+        <!-- Language Companion Header with Audio Controls -->
+        <div class="glass-card rounded-3xl p-6 md:p-8 border border-white/10 flex flex-col md:flex-row items-start md:items-center justify-between gap-4">
+          <div>
+            <div class="flex items-center space-x-2">
+              <span class="text-[10px] px-2.5 py-0.5 rounded-full bg-purple-500/20 text-purple-300 font-bold border border-purple-500/30">
+                Device speech synthesis • voice availability varies
+              </span>
+              <span id="ttsLangIndicator" class="text-xs text-sky-400 font-mono font-semibold">ja-JP • Japanese Voice</span>
+            </div>
+            <h2 id="phrasesHeaderTitle" class="text-2xl md:text-3xl font-extrabold text-white mt-1">Language Companion</h2>
+            <p id="phrasesHeaderSub" class="text-xs text-slate-300 mt-1">Speech uses voices installed on your device; some voices may need a download first.</p>
+          </div>
+          
+          <!-- Speech Settings Controls -->
+          <div class="flex items-center space-x-3 text-xs bg-slate-900/80 px-4 py-2 rounded-2xl border border-white/10">
+            <span class="text-slate-400">Speed:</span>
+            <button id="speedBtnNormal" onclick="setSpeechSpeed(1.0)" class="px-2.5 py-1 rounded-lg bg-sky-500 text-white font-bold text-xs transition">1.0x Normal</button>
+            <button id="speedBtnSlow" onclick="setSpeechSpeed(0.8)" class="px-2.5 py-1 rounded-lg bg-white/5 hover:bg-white/10 text-slate-300 font-medium text-xs transition">0.8x Slow</button>
+          </div>
+        </div>
+
+        <!-- Phrases Grid -->
+        <div id="phrasesList" class="grid grid-cols-1 md:grid-cols-2 gap-4">
+          <!-- Rendered dynamically -->
+        </div>
+
+        <!-- Audio Tip -->
+        <div class="p-4 rounded-2xl glass-card border border-white/5 flex items-center space-x-3 text-xs text-slate-400">
+          <i class="fa-solid fa-volume-high text-sky-400 text-sm"></i>
+          <span>Click the speaker button on any card to hear authentic pronunciation synthesized directly on your device without downloading audio files.</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- ==================== TAB 5: OFFLINE CURRENCY & BUDGET HUB ==================== -->
+    <div id="content-currency" class="hidden animate-fadeIn">
+      <div class="max-w-5xl mx-auto space-y-8">
+
+        <!-- Currency Header Banner -->
+        <div class="glass-card rounded-3xl p-6 md:p-8 border border-white/10 flex flex-col md:flex-row items-start md:items-center justify-between gap-4">
+          <div>
+            <div class="flex items-center space-x-2">
+              <span class="text-[10px] px-2.5 py-0.5 rounded-full bg-amber-500/20 text-amber-300 font-bold border border-amber-500/30">
+                Offline calculations • fixed reference rates
+              </span>
+              <span class="text-xs text-slate-400">• In-Flight Wallet</span>
+            </div>
+            <h2 id="currencyHeaderTitle" class="text-2xl md:text-3xl font-extrabold text-white mt-1">Currency & In-Flight Budget</h2>
+            <p id="currencyHeaderSub" class="text-xs text-slate-300 mt-1">Rates are a dated reference snapshot for planning. Your bank or card provider may use different rates and fees.</p>
+          </div>
+
+          <div class="flex items-center space-x-2 text-xs">
+            <span class="px-3.5 py-1.5 rounded-full glass-pill text-amber-400 border border-amber-500/30 flex items-center space-x-1.5 font-bold">
+              <i class="fa-solid fa-calculator"></i>
+              <span id="activeCurrencyCodeBadge">Target: JPY (¥)</span>
+            </span>
+          </div>
+        </div>
+
+        <!-- Main Interactive Currency Converter Grid -->
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-6">
+
+          <!-- Left: Converter Card (7 cols) -->
+          <div class="lg:col-span-7 glass-card rounded-3xl p-6 md:p-8 border border-white/10 space-y-6">
+            <div class="flex items-center justify-between">
+              <h3 class="font-bold text-white text-base flex items-center space-x-2">
+                <i class="fa-solid fa-arrow-right-arrow-left text-sky-400"></i>
+                <span>Instant Offline Converter</span>
+              </h3>
+              <span class="text-[11px] text-emerald-400 font-semibold flex items-center space-x-1">
+                <span class="w-1.5 h-1.5 rounded-full bg-emerald-400 animate-pulse"></span>
+                <span>Offline Estimate</span>
+              </span>
+            </div>
+
+            <!-- Conversion Row -->
+            <div class="space-y-4">
+              <!-- Source Currency (You Pay) -->
+              <div class="p-4 rounded-2xl bg-slate-900/80 border border-white/10 space-y-2">
+                <div class="flex items-center justify-between text-xs text-slate-400 font-medium">
+                  <span>You Have / Budget (Home Currency)</span>
+                  <select id="currencyFromSelect" onchange="recalculateCurrency()" class="bg-slate-950 border border-white/20 rounded-lg px-2.5 py-1 text-xs text-white font-bold focus:outline-none focus:border-sky-400">
+                    <option value="USD">🇺🇸 USD ($)</option>
+                    <option value="EUR">🇪🇺 EUR (€)</option>
+                    <option value="GBP">🇬🇧 GBP (£)</option>
+                    <option value="INR">🇮🇳 INR (₹)</option>
+                    <option value="AUD">🇦🇺 AUD (A$)</option>
+                    <option value="CAD">🇨🇦 CAD (C$)</option>
+                    <option value="SGD">🇸🇬 SGD (S$)</option>
+                    <option value="AED">🇦🇪 AED (د.إ)</option>
+                    <option value="JPY">🇯🇵 JPY (¥)</option>
+                  </select>
+                </div>
+                <div class="flex items-center space-x-3">
+                  <span id="currencyFromSymbol" class="text-2xl font-bold text-slate-400">$</span>
+                  <input id="currencyFromInput" type="number" value="100" min="1" step="any" oninput="recalculateCurrency()" class="w-full bg-transparent text-3xl font-extrabold text-white focus:outline-none placeholder-slate-600">
+                </div>
+              </div>
+
+              <!-- Swap Button -->
+              <div class="flex justify-center -my-2 relative z-10">
+                <button onclick="swapCurrencies()" class="w-10 h-10 rounded-full glass-card border border-white/20 flex items-center justify-center text-sky-400 hover:text-white hover:bg-sky-500/20 transition shadow-lg" title="Swap Currencies">
+                  <i class="fa-solid fa-arrows-up-down text-sm"></i>
+                </button>
+              </div>
+
+              <!-- Target Currency (Destination Local) -->
+              <div class="p-4 rounded-2xl bg-slate-900/80 border border-sky-500/30 space-y-2">
+                <div class="flex items-center justify-between text-xs text-slate-400 font-medium">
+                  <span id="currencyTargetLabel">Destination Local Currency</span>
+                  <select id="currencyToSelect" onchange="recalculateCurrency()" class="bg-slate-950 border border-white/20 rounded-lg px-2.5 py-1 text-xs text-sky-300 font-bold focus:outline-none focus:border-sky-400">
+                    <option value="JPY">🇯🇵 JPY (¥)</option>
+                    <option value="EUR">🇪🇺 EUR (€)</option>
+                    <option value="USD">🇺🇸 USD ($)</option>
+                    <option value="IDR">🇮🇩 IDR (Rp)</option>
+                    <option value="AED">🇦🇪 AED (د.إ)</option>
+                    <option value="INR">🇮🇳 INR (₹)</option>
+                    <option value="GBP">🇬🇧 GBP (£)</option>
+                  </select>
+                </div>
+                <div class="flex items-center space-x-3">
+                  <span id="currencyToSymbol" class="text-2xl font-bold text-sky-400">¥</span>
+                  <div id="currencyToResult" class="w-full text-3xl font-extrabold text-sky-300 truncate">—</div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Quick Tap Amount Chips -->
+            <div>
+              <div class="text-[11px] font-semibold text-slate-400 mb-2">Quick Presets:</div>
+              <div class="flex flex-wrap gap-2">
+                <button onclick="setCurrencyInput(10)" class="px-3 py-1.5 rounded-xl glass-pill text-xs font-semibold hover:bg-sky-500/20 text-slate-300 hover:text-white transition">10</button>
+                <button onclick="setCurrencyInput(25)" class="px-3 py-1.5 rounded-xl glass-pill text-xs font-semibold hover:bg-sky-500/20 text-slate-300 hover:text-white transition">25</button>
+                <button onclick="setCurrencyInput(50)" class="px-3 py-1.5 rounded-xl glass-pill text-xs font-semibold hover:bg-sky-500/20 text-slate-300 hover:text-white transition">50</button>
+                <button onclick="setCurrencyInput(100)" class="px-3 py-1.5 rounded-xl glass-pill text-xs font-semibold bg-sky-500/20 text-sky-300 border border-sky-500/40 font-bold transition">100</button>
+                <button onclick="setCurrencyInput(250)" class="px-3 py-1.5 rounded-xl glass-pill text-xs font-semibold hover:bg-sky-500/20 text-slate-300 hover:text-white transition">250</button>
+                <button onclick="setCurrencyInput(500)" class="px-3 py-1.5 rounded-xl glass-pill text-xs font-semibold hover:bg-sky-500/20 text-slate-300 hover:text-white transition">500</button>
+                <button onclick="setCurrencyInput(1000)" class="px-3 py-1.5 rounded-xl glass-pill text-xs font-semibold hover:bg-sky-500/20 text-slate-300 hover:text-white transition">1,000</button>
+              </div>
+            </div>
+
+            <!-- Rate Formula Badge -->
+            <div id="currencyFormulaText" class="p-3 rounded-xl bg-slate-950/60 border border-white/5 text-xs text-slate-400 flex items-center justify-between">
+              <span>Reference rate will appear here after the converter loads</span>
+              <span class="text-amber-300 font-mono text-xs">Snapshot date shown below</span>
+            </div>
+
+          </div>
+
+          <!-- Right: Tipping & Card vs Cash Rules (5 cols) -->
+          <div class="lg:col-span-5 space-y-4 flex flex-col justify-between">
+            
+            <!-- Tipping & Customs Card -->
+            <div class="glass-card rounded-3xl p-6 border border-white/10 space-y-3">
+              <div class="flex items-center space-x-2">
+                <i class="fa-solid fa-hand-holding-dollar text-amber-400 text-lg"></i>
+                <h3 class="font-bold text-white text-base">Tipping & Payment Rules</h3>
+              </div>
+              <div id="tippingDetailedCard" class="text-xs text-slate-300 leading-relaxed space-y-2">
+                <!-- Dynamically populated -->
+              </div>
+            </div>
+
+            <!-- Airport Currency Booth Warning -->
+            <div class="glass-card rounded-3xl p-6 border border-amber-500/30 bg-amber-500/5 space-y-2">
+              <div class="flex items-center space-x-2 text-amber-400 font-bold text-sm">
+                <i class="fa-solid fa-triangle-exclamation"></i>
+                <span>Before Exchanging Money</span>
+              </div>
+              <p class="text-xs text-slate-300 leading-relaxed">
+                Exchange rates and fees vary by provider. Compare the final amount you will receive before confirming a transaction.
+              </p>
+              <div class="pt-2 text-xs text-emerald-400 font-medium">
+                💡 <b>Tip:</b> Check your card’s foreign transaction fees. If an ATM or card terminal offers to convert the charge to your home currency, compare the displayed rate and consider paying in the local currency.
+              </div>
+            </div>
+
+          </div>
+
+        </div>
+
+        <!-- Real-World Cost Benchmarks (What Money Buys Here) -->
+        <div class="space-y-4">
+          <div class="flex items-center justify-between">
+            <div>
+              <h3 class="font-bold text-white text-lg">Local Cost Benchmarks</h3>
+              <p class="text-xs text-slate-300">Indicative examples only; prices vary by venue and date. Confirm with providers.</p>
+            </div>
+            <span class="text-xs text-slate-400">Reference data • verify current rates and prices</span>
+          </div>
+
+          <!-- Benchmark Cards Grid -->
+          <div id="costBenchmarksGrid" class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-6 gap-3">
+            <!-- Dynamically populated -->
+          </div>
+        </div>
+
+      </div>
+    </div>
+
+    <!-- ==================== TAB 6: OFFLINE PACKAGES (Global Modular Packages & Dynamic Generator) ==================== -->
+    <div id="content-downloads" class="hidden animate-fadeIn">
+      <div class="max-w-5xl mx-auto space-y-8">
+        
+        <!-- Header -->
+        <div class="flex items-center justify-between flex-wrap gap-4">
+          <div>
+            <h2 class="text-2xl font-extrabold text-white">Global Offline Destination Manager</h2>
+            <p class="text-xs text-slate-300">Curated guide data works offline after caching. Remote photos cache as they load and may need internet the first time.</p>
+            <p id="offlineCacheStatus" role="status" aria-live="polite" class="mt-3 text-xs text-amber-200">Checking whether this device has cached the app files…</p>
+          </div>
+          <span class="text-xs text-emerald-400 bg-emerald-500/10 px-3.5 py-1.5 rounded-full border border-emerald-500/20 font-semibold flex items-center space-x-2">
+            <span class="w-2 h-2 rounded-full bg-emerald-400 animate-pulse"></span>
+            <span>8 Curated Guides Available</span>
+          </span>
+        </div>
+
+        <!-- Personal trip draft workspace; unverified places must not look like curated guides. -->
+        <div class="glass-card rounded-3xl p-6 md:p-8 border border-sky-500/30 shadow-2xl relative overflow-hidden bg-gradient-to-br from-slate-900/90 via-sky-950/20 to-slate-900/90">
+          <div class="flex items-center space-x-3 mb-3">
+            <div class="w-10 h-10 rounded-2xl bg-gradient-to-tr from-sky-500 to-indigo-600 flex items-center justify-center text-white shadow-lg shadow-sky-500/25">
+              <i class="fa-solid fa-earth-americas text-base"></i>
+            </div>
+            <div>
+              <h3 class="text-lg font-bold text-white">Create a Personal Trip Draft</h3>
+              <p class="text-xs text-slate-400">Create a personal trip draft for any city or region. Drafts start blank; only curated destinations include local offline facts.</p>
+            </div>
+          </div>
+
+          <!-- Quick One-Click Country / State Chips -->
+          <div class="pt-2 pb-4">
+            <p class="text-[11px] text-slate-400 font-semibold mb-2">Start a personal trip draft (no verified local facts included):</p>
+            <div class="flex flex-wrap gap-2">
+              <button onclick="generateCustomDestination('Switzerland', 'Europe')" class="text-xs px-3 py-1.5 rounded-full glass-pill hover:bg-sky-500/20 hover:text-sky-300 text-slate-300 transition">🇨🇭 Switzerland</button>
+              <button onclick="generateCustomDestination('California', 'USA')" class="text-xs px-3 py-1.5 rounded-full glass-pill hover:bg-sky-500/20 hover:text-sky-300 text-slate-300 transition">🇺🇸 California</button>
+              <button onclick="generateCustomDestination('Barcelona', 'Spain')" class="text-xs px-3 py-1.5 rounded-full glass-pill hover:bg-sky-500/20 hover:text-sky-300 text-slate-300 transition">🇪🇸 Barcelona</button>
+              <button onclick="generateCustomDestination('Bangkok', 'Thailand')" class="text-xs px-3 py-1.5 rounded-full glass-pill hover:bg-sky-500/20 hover:text-sky-300 text-slate-300 transition">🇹🇭 Bangkok</button>
+              <button onclick="generateCustomDestination('Sydney', 'Australia')" class="text-xs px-3 py-1.5 rounded-full glass-pill hover:bg-sky-500/20 hover:text-sky-300 text-slate-300 transition">🇦🇺 Sydney</button>
+              <button onclick="generateCustomDestination('Rio de Janeiro', 'Brazil')" class="text-xs px-3 py-1.5 rounded-full glass-pill hover:bg-sky-500/20 hover:text-sky-300 text-slate-300 transition">🇧🇷 Rio de Janeiro</button>
+              <button onclick="generateCustomDestination('Berlin', 'Germany')" class="text-xs px-3 py-1.5 rounded-full glass-pill hover:bg-sky-500/20 hover:text-sky-300 text-slate-300 transition">🇩🇪 Berlin</button>
+              <button onclick="generateCustomDestination('Cairo', 'Egypt')" class="text-xs px-3 py-1.5 rounded-full glass-pill hover:bg-sky-500/20 hover:text-sky-300 text-slate-300 transition">🇪🇬 Cairo</button>
+              <button onclick="generateCustomDestination('Iceland', 'Nordic')" class="text-xs px-3 py-1.5 rounded-full glass-pill hover:bg-sky-500/20 hover:text-sky-300 text-slate-300 transition">🇮🇸 Iceland</button>
+              <button onclick="generateCustomDestination('Cape Town', 'South Africa')" class="text-xs px-3 py-1.5 rounded-full glass-pill hover:bg-sky-500/20 hover:text-sky-300 text-slate-300 transition">🇿🇦 Cape Town</button>
+            </div>
+          </div>
+
+          <!-- Custom Generator Input Form -->
+          <form onsubmit="event.preventDefault(); const d = document.getElementById('customDestInput').value; const c = document.getElementById('customCountryInput').value; generateCustomDestination(d, c);" class="grid grid-cols-1 sm:grid-cols-12 gap-3 pt-2">
+            <div class="sm:col-span-5">
+              <label class="block text-[11px] font-semibold text-slate-400 mb-1">Destination Name (City or State)</label>
+              <input id="customDestInput" type="text" placeholder="e.g. Zurich, Hawaii, Munich, Seoul..." required class="w-full glass-card px-4 py-2.5 rounded-2xl text-xs text-white placeholder-slate-500 focus:outline-none focus:border-sky-400 border border-white/10">
+            </div>
+            <div class="sm:col-span-4">
+              <label class="block text-[11px] font-semibold text-slate-400 mb-1">Country / Region</label>
+              <input id="customCountryInput" type="text" placeholder="e.g. Switzerland, USA, Germany..." class="w-full glass-card px-4 py-2.5 rounded-2xl text-xs text-white placeholder-slate-500 focus:outline-none focus:border-sky-400 border border-white/10">
+            </div>
+            <div class="sm:col-span-3 flex items-end">
+              <button type="submit" class="w-full py-2.5 px-4 rounded-2xl bg-gradient-to-r from-sky-500 to-indigo-600 hover:from-sky-400 hover:to-indigo-500 text-white font-bold text-xs shadow-lg shadow-sky-500/25 transition flex items-center justify-center space-x-1.5">
+                <i class="fa-solid fa-plus-circle"></i>
+                <span>Create Trip Draft</span>
+              </button>
+            </div>
+          </form>
+        </div>
+
+        <!-- Package List: 8 Pre-Compiled World Destinations -->
+        <div class="space-y-4">
+          <h3 class="text-sm font-extrabold uppercase tracking-wider text-slate-400 flex items-center">
+            <i class="fa-solid fa-layer-group text-sky-400 mr-2"></i> Installed & Pre-Compiled Global Packages (.skypack)
+          </h3>
+
+          <!-- Grid of Destination Cards -->
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+            
+            <!-- 1. Tokyo -->
+            <div class="glass-card rounded-2xl p-4 border border-emerald-500/30 flex items-center justify-between hover:border-emerald-500/50 transition">
+              <div class="flex items-center space-x-3.5">
+                <img src="https://images.unsplash.com/photo-1545569341-9eb8b30979d9?w=200&q=80" class="w-14 h-14 rounded-2xl object-cover border border-white/10" alt="Tokyo">
+                <div>
+                  <div class="flex items-center space-x-2">
+                    <h4 class="font-bold text-white text-sm">🇯🇵 Tokyo, Japan</h4>
+                    <span class="text-[9px] px-2 py-0.5 rounded-full bg-emerald-500/20 text-emerald-400 font-bold">READY</span>
+                  </div>
+                  <p class="text-[11px] text-slate-400 mt-0.5">Package: <span class="font-mono text-slate-300">tokyo_jp_v1</span> • Guide data</p>
+                  <div class="text-[10px] text-sky-400 mt-1 flex space-x-2">
+                    <span><i class="fa-solid fa-check text-emerald-400 mr-0.5"></i>Offline guide search</span>
+                    <span><i class="fa-solid fa-check text-emerald-400 mr-0.5"></i>Quiz</span>
+                    <span><i class="fa-solid fa-check text-emerald-400 mr-0.5"></i>Phrases</span>
+                  </div>
+                </div>
+              </div>
+              <button onclick="changeActiveDestination('tokyo'); switchTab('explore');" class="px-3.5 py-2 rounded-full glass-pill hover:bg-sky-500/20 text-sky-300 text-xs font-bold transition flex items-center space-x-1">
+                <i class="fa-solid fa-plane-departure text-[11px]"></i>
+                <span>Activate</span>
+              </button>
+            </div>
+
+            <!-- 2. Paris -->
+            <div class="glass-card rounded-2xl p-4 border border-white/10 flex items-center justify-between hover:border-white/20 transition">
+              <div class="flex items-center space-x-3.5">
+                <img src="https://images.unsplash.com/photo-1502602898657-3e91760cbb34?w=200&q=80" class="w-14 h-14 rounded-2xl object-cover border border-white/10" alt="Paris">
+                <div>
+                  <div class="flex items-center space-x-2">
+                    <h4 class="font-bold text-white text-sm">🇫🇷 Paris, France</h4>
+                    <span class="text-[9px] px-2 py-0.5 rounded-full bg-sky-500/20 text-sky-300 font-bold">READY</span>
+                  </div>
+                  <p class="text-[11px] text-slate-400 mt-0.5">Package: <span class="font-mono text-slate-300">paris_fr_v1</span> • Guide data</p>
+                  <div class="text-[10px] text-sky-400 mt-1 flex space-x-2">
+                    <span><i class="fa-solid fa-check text-emerald-400 mr-0.5"></i>Offline guide search</span>
+                    <span><i class="fa-solid fa-check text-emerald-400 mr-0.5"></i>Louvre</span>
+                    <span><i class="fa-solid fa-check text-emerald-400 mr-0.5"></i>French</span>
+                  </div>
+                </div>
+              </div>
+              <button onclick="changeActiveDestination('paris'); switchTab('explore');" class="px-3.5 py-2 rounded-full bg-gradient-to-r from-sky-500 to-indigo-600 hover:from-sky-400 hover:to-indigo-500 text-white text-xs font-bold shadow-md shadow-sky-500/25 transition flex items-center space-x-1">
+                <i class="fa-solid fa-plane-departure text-[11px]"></i>
+                <span>Activate</span>
+              </button>
+            </div>
+
+            <!-- 3. New York City -->
+            <div class="glass-card rounded-2xl p-4 border border-white/10 flex items-center justify-between hover:border-white/20 transition">
+              <div class="flex items-center space-x-3.5">
+                <img src="https://images.unsplash.com/photo-1496442226666-8d4d0e62e6e9?w=200&q=80" class="w-14 h-14 rounded-2xl object-cover border border-white/10" alt="New York">
+                <div>
+                  <div class="flex items-center space-x-2">
+                    <h4 class="font-bold text-white text-sm">🇺🇸 New York City, USA</h4>
+                    <span class="text-[9px] px-2 py-0.5 rounded-full bg-sky-500/20 text-sky-300 font-bold">READY</span>
+                  </div>
+                  <p class="text-[11px] text-slate-400 mt-0.5">Package: <span class="font-mono text-slate-300">nyc_us_v1</span> • Guide data</p>
+                  <div class="text-[10px] text-sky-400 mt-1 flex space-x-2">
+                    <span><i class="fa-solid fa-check text-emerald-400 mr-0.5"></i>Subway</span>
+                    <span><i class="fa-solid fa-check text-emerald-400 mr-0.5"></i>NY Pizza</span>
+                    <span><i class="fa-solid fa-check text-emerald-400 mr-0.5"></i>Tipping</span>
+                  </div>
+                </div>
+              </div>
+              <button onclick="changeActiveDestination('nyc'); switchTab('explore');" class="px-3.5 py-2 rounded-full glass-pill hover:bg-sky-500/20 text-sky-300 text-xs font-bold transition flex items-center space-x-1">
+                <i class="fa-solid fa-plane-departure text-[11px]"></i>
+                <span>Activate</span>
+              </button>
+            </div>
+
+            <!-- 4. Bali -->
+            <div class="glass-card rounded-2xl p-4 border border-white/10 flex items-center justify-between hover:border-white/20 transition">
+              <div class="flex items-center space-x-3.5">
+                <img src="https://images.unsplash.com/photo-1537996194471-e657df975ab4?w=200&q=80" class="w-14 h-14 rounded-2xl object-cover border border-white/10" alt="Bali">
+                <div>
+                  <div class="flex items-center space-x-2">
+                    <h4 class="font-bold text-white text-sm">🇮🇩 Bali, Indonesia</h4>
+                    <span class="text-[9px] px-2 py-0.5 rounded-full bg-sky-500/20 text-sky-300 font-bold">READY</span>
+                  </div>
+                  <p class="text-[11px] text-slate-400 mt-0.5">Package: <span class="font-mono text-slate-300">bali_id_v1</span> • Guide data</p>
+                  <div class="text-[10px] text-sky-400 mt-1 flex space-x-2">
+                    <span><i class="fa-solid fa-check text-emerald-400 mr-0.5"></i>Temples</span>
+                    <span><i class="fa-solid fa-check text-emerald-400 mr-0.5"></i>Uluwatu</span>
+                    <span><i class="fa-solid fa-check text-emerald-400 mr-0.5"></i>Nasi Goreng</span>
+                  </div>
+                </div>
+              </div>
+              <button onclick="changeActiveDestination('bali'); switchTab('explore');" class="px-3.5 py-2 rounded-full glass-pill hover:bg-sky-500/20 text-sky-300 text-xs font-bold transition flex items-center space-x-1">
+                <i class="fa-solid fa-plane-departure text-[11px]"></i>
+                <span>Activate</span>
+              </button>
+            </div>
+
+            <!-- 5. Rome -->
+            <div class="glass-card rounded-2xl p-4 border border-white/10 flex items-center justify-between hover:border-white/20 transition">
+              <div class="flex items-center space-x-3.5">
+                <img src="https://images.unsplash.com/photo-1552832230-c0197dd311b5?w=200&q=80" class="w-14 h-14 rounded-2xl object-cover border border-white/10" alt="Rome">
+                <div>
+                  <div class="flex items-center space-x-2">
+                    <h4 class="font-bold text-white text-sm">🇮🇹 Rome, Italy</h4>
+                    <span class="text-[9px] px-2 py-0.5 rounded-full bg-sky-500/20 text-sky-300 font-bold">READY</span>
+                  </div>
+                  <p class="text-[11px] text-slate-400 mt-0.5">Package: <span class="font-mono text-slate-300">rome_it_v1</span> • Guide data</p>
+                  <div class="text-[10px] text-sky-400 mt-1 flex space-x-2">
+                    <span><i class="fa-solid fa-check text-emerald-400 mr-0.5"></i>Colosseum</span>
+                    <span><i class="fa-solid fa-check text-emerald-400 mr-0.5"></i>Carbonara</span>
+                    <span><i class="fa-solid fa-check text-emerald-400 mr-0.5"></i>Italian</span>
+                  </div>
+                </div>
+              </div>
+              <button onclick="changeActiveDestination('rome'); switchTab('explore');" class="px-3.5 py-2 rounded-full glass-pill hover:bg-sky-500/20 text-sky-300 text-xs font-bold transition flex items-center space-x-1">
+                <i class="fa-solid fa-plane-departure text-[11px]"></i>
+                <span>Activate</span>
+              </button>
+            </div>
+
+            <!-- 6. Dubai -->
+            <div class="glass-card rounded-2xl p-4 border border-white/10 flex items-center justify-between hover:border-white/20 transition">
+              <div class="flex items-center space-x-3.5">
+                <img src="https://images.unsplash.com/photo-1512453979798-5ea266f8880c?w=200&q=80" class="w-14 h-14 rounded-2xl object-cover border border-white/10" alt="Dubai">
+                <div>
+                  <div class="flex items-center space-x-2">
+                    <h4 class="font-bold text-white text-sm">🇦🇪 Dubai, UAE</h4>
+                    <span class="text-[9px] px-2 py-0.5 rounded-full bg-sky-500/20 text-sky-300 font-bold">READY</span>
+                  </div>
+                  <p class="text-[11px] text-slate-400 mt-0.5">Package: <span class="font-mono text-slate-300">dubai_ae_v1</span> • Guide data</p>
+                  <div class="text-[10px] text-sky-400 mt-1 flex space-x-2">
+                    <span><i class="fa-solid fa-check text-emerald-400 mr-0.5"></i>Burj Khalifa</span>
+                    <span><i class="fa-solid fa-check text-emerald-400 mr-0.5"></i>Shawarma</span>
+                    <span><i class="fa-solid fa-check text-emerald-400 mr-0.5"></i>Arabic</span>
+                  </div>
+                </div>
+              </div>
+              <button onclick="changeActiveDestination('dubai'); switchTab('explore');" class="px-3.5 py-2 rounded-full glass-pill hover:bg-sky-500/20 text-sky-300 text-xs font-bold transition flex items-center space-x-1">
+                <i class="fa-solid fa-plane-departure text-[11px]"></i>
+                <span>Activate</span>
+              </button>
+            </div>
+
+            <!-- 7. Goa -->
+            <div class="glass-card rounded-2xl p-4 border border-white/10 flex items-center justify-between hover:border-white/20 transition">
+              <div class="flex items-center space-x-3.5">
+                <img src="https://images.unsplash.com/photo-1512343879784-a960bf40e7f2?w=200&q=80" class="w-14 h-14 rounded-2xl object-cover border border-white/10" alt="Goa">
+                <div>
+                  <div class="flex items-center space-x-2">
+                    <h4 class="font-bold text-white text-sm">🇮🇳 Goa, India</h4>
+                    <span class="text-[9px] px-2 py-0.5 rounded-full bg-sky-500/20 text-sky-300 font-bold">READY</span>
+                  </div>
+                  <p class="text-[11px] text-slate-400 mt-0.5">Package: <span class="font-mono text-slate-300">goa_in_v1</span> • Guide data</p>
+                  <div class="text-[10px] text-sky-400 mt-1 flex space-x-2">
+                    <span><i class="fa-solid fa-check text-emerald-400 mr-0.5"></i>Old Goa</span>
+                    <span><i class="fa-solid fa-check text-emerald-400 mr-0.5"></i>Fish Curry</span>
+                    <span><i class="fa-solid fa-check text-emerald-400 mr-0.5"></i>Susegad</span>
+                  </div>
+                </div>
+              </div>
+              <button onclick="changeActiveDestination('goa'); switchTab('explore');" class="px-3.5 py-2 rounded-full glass-pill hover:bg-sky-500/20 text-sky-300 text-xs font-bold transition flex items-center space-x-1">
+                <i class="fa-solid fa-plane-departure text-[11px]"></i>
+                <span>Activate</span>
+              </button>
+            </div>
+
+            <!-- 8. London -->
+            <div class="glass-card rounded-2xl p-4 border border-white/10 flex items-center justify-between hover:border-white/20 transition">
+              <div class="flex items-center space-x-3.5">
+                <img src="https://images.unsplash.com/photo-1513635269975-59663e0ac1ad?w=200&q=80" class="w-14 h-14 rounded-2xl object-cover border border-white/10" alt="London">
+                <div>
+                  <div class="flex items-center space-x-2">
+                    <h4 class="font-bold text-white text-sm">🇬🇧 London, UK</h4>
+                    <span class="text-[9px] px-2 py-0.5 rounded-full bg-sky-500/20 text-sky-300 font-bold">READY</span>
+                  </div>
+                  <p class="text-[11px] text-slate-400 mt-0.5">Package: <span class="font-mono text-slate-300">london_uk_v1</span> • Guide data</p>
+                  <div class="text-[10px] text-sky-400 mt-1 flex space-x-2">
+                    <span><i class="fa-solid fa-check text-emerald-400 mr-0.5"></i>Big Ben</span>
+                    <span><i class="fa-solid fa-check text-emerald-400 mr-0.5"></i>Fish & Chips</span>
+                    <span><i class="fa-solid fa-check text-emerald-400 mr-0.5"></i>The Tube</span>
+                  </div>
+                </div>
+              </div>
+              <button onclick="changeActiveDestination('london'); switchTab('explore');" class="px-3.5 py-2 rounded-full glass-pill hover:bg-sky-500/20 text-sky-300 text-xs font-bold transition flex items-center space-x-1">
+                <i class="fa-solid fa-plane-departure text-[11px]"></i>
+                <span>Activate</span>
+              </button>
+            </div>
+
+          </div>
+        </div>
+
+      </div>
+    </div>
+
+  </main>
+
+  <!-- Dedicated Mobile QR Code Modal -->
+  <div id="mobileQRModal" class="fixed inset-0 z-50 bg-slate-950/85 backdrop-blur-md hidden items-center justify-center p-4">
+    <div class="glass-card max-w-sm w-full rounded-3xl p-6 border border-white/20 shadow-2xl space-y-4 text-center">
+      <div class="flex items-center justify-between">
+        <div class="flex items-center space-x-2 text-emerald-400 font-bold text-sm">
+          <i class="fa-solid fa-mobile-screen text-base"></i>
+          <span>Open on Mobile Phone</span>
+        </div>
+        <button onclick="closeMobileQRModal()" class="w-8 h-8 rounded-full glass-pill flex items-center justify-center text-slate-400 hover:text-white transition">
+          <i class="fa-solid fa-xmark"></i>
+        </button>
+      </div>
+
+      <div class="p-8 bg-white rounded-2xl mx-auto inline-flex flex-col items-center justify-center shadow-xl text-slate-700 space-y-3">
+        <i class="fa-solid fa-link text-3xl text-emerald-600"></i>
+        <span class="text-xs font-semibold">Copy the current app link to your phone</span>
+      </div>
+      <div class="space-y-2">
+        <p class="text-xs text-slate-300">Open this link on your phone. A local preview must be reachable from the same network.</p>
+        <div class="p-2.5 rounded-xl bg-slate-900 border border-emerald-500/30 flex items-center justify-between">
+          <span id="mobileUrlDisplay" class="font-mono text-emerald-300 text-xs font-bold select-all">Current app link</span>
+          <button onclick="copyMobileUrl()" class="px-2.5 py-1 rounded-lg bg-emerald-500/20 hover:bg-emerald-500 text-emerald-300 hover:text-white text-[11px] font-bold transition">
+            Copy
+          </button>
+        </div>
+      </div>
+
+      <div class="p-3 rounded-xl bg-slate-900/60 border border-white/5 text-[11px] text-slate-400 text-left space-y-1">
+        <div class="text-white font-semibold flex items-center space-x-1.5">
+          <i class="fa-solid fa-wifi text-sky-400"></i>
+          <span>Wi-Fi Requirement:</span>
+        </div>
+        <p>If using a local preview, connect your phone and computer to the same Wi-Fi network.</p>
+      </div>
+
+      <button onclick="closeMobileQRModal()" class="w-full py-2.5 rounded-xl glass-pill text-slate-300 hover:text-white font-semibold text-xs transition">
+        Close
+      </button>
+    </div>
+  </div>
+
+  <!-- iOS / Desktop PWA Install Help Modal -->
+  <div id="installModal" class="fixed inset-0 z-50 bg-slate-950/80 backdrop-blur-md hidden items-center justify-center p-4">
+    <div class="glass-card max-w-md w-full rounded-3xl p-6 border border-white/20 shadow-2xl space-y-4">
+      <div class="flex items-center justify-between">
+        <div class="flex items-center space-x-3">
+          <img src="icons/icon-192.png" alt="SkyMate Logo" class="w-12 h-12 rounded-2xl shadow-lg border border-white/10">
+          <div>
+            <h3 class="font-extrabold text-white text-lg">Install SkyMate</h3>
+            <p class="text-xs text-slate-400">Web install • Mobile builds in progress</p>
+          </div>
+        </div>
+        <button onclick="closeInstallModal()" class="w-8 h-8 rounded-full glass-pill flex items-center justify-center text-slate-400 hover:text-white transition">
+          <i class="fa-solid fa-xmark"></i>
+        </button>
+      </div>
+
+      <div class="space-y-3 pt-2 text-xs text-slate-300">
+        <!-- Android / Chrome / Desktop -->
+        <div id="installAndroidBox" class="p-3.5 rounded-2xl bg-slate-900/90 border border-sky-500/30 space-y-2">
+          <div class="font-bold text-sky-400 flex items-center space-x-2">
+            <i class="fa-brands fa-android text-base"></i>
+            <i class="fa-brands fa-chrome text-base"></i>
+            <span>Android / Chrome / Desktop Install:</span>
+          </div>
+          <p class="leading-relaxed">Install the web app from a supported browser. Guide data and bundled photos work after the app shell is cached. Remote reference photos cache after they load online and need internet until then.</p>
+          <button id="pwaModalInstallBtn" onclick="executeNativeInstall()" class="w-full py-2.5 rounded-xl bg-gradient-to-r from-sky-500 to-indigo-600 text-white font-bold text-xs shadow-lg hover:brightness-110 transition flex items-center justify-center space-x-2">
+            <i class="fa-solid fa-download"></i>
+            <span>Add SkyMate to Home Screen</span>
+          </button>
+        </div>
+
+        <!-- iOS Safari Instructions -->
+        <div class="p-3.5 rounded-2xl bg-slate-900/90 border border-white/10 space-y-2">
+          <div class="font-bold text-purple-400 flex items-center space-x-2">
+            <i class="fa-brands fa-apple text-base"></i>
+            <span>Apple iOS (iPhone / iPad) Install:</span>
+          </div>
+          <ol class="list-decimal list-inside space-y-1.5 leading-relaxed text-slate-300">
+            <li>Open this URL in <b>Apple Safari</b></li>
+            <li>Tap the <b>Share</b> button <i class="fa-solid fa-arrow-up-from-bracket text-sky-400 mx-1"></i> in the bottom menu</li>
+            <li>Scroll down and tap <b>"Add to Home Screen"</b> <i class="fa-solid fa-square-plus text-sky-400 mx-1"></i></li>
+            <li>SkyMate will appear on your Home Screen. Guide data is available offline after the app shell is cached; remote reference photos need internet until loaded once.</li>
+          </ol>
+        </div>
+
+        <!-- Google Play & App Store Links -->
+        <div class="p-3.5 rounded-2xl bg-slate-900/90 border border-white/10 space-y-2">
+          <div class="font-bold text-emerald-400 flex items-center space-x-2">
+            <i class="fa-brands fa-google-play text-sm"></i>
+            <i class="fa-brands fa-app-store-ios text-sm"></i>
+            <span>Store Packages (AAB / IPA):</span>
+          </div>
+          <p class="text-[11px] leading-relaxed text-slate-400">
+            Store builds are not configured yet. The current mobile folder contains Flutter source; Android and iOS platform setup, signing, and device checks are still needed.
+          </p>
+        </div>
+      </div>
+
+      <button onclick="closeInstallModal()" class="w-full py-2 rounded-xl glass-pill text-slate-400 hover:text-white font-semibold text-xs transition">
+        Done
+      </button>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+  <script>
+    // Register Offline Service Worker
+    if ('serviceWorker' in navigator) {
+      window.addEventListener('load', () => {
+        navigator.serviceWorker.register('./sw.js')
+          .then((reg) => console.log('[SkyMate] Service Worker registered, scope:', reg.scope))
+          .catch((err) => console.warn('[SkyMate] SW registration failed:', err));
+      });
+    }
+  </script>
+</body>
+</html>

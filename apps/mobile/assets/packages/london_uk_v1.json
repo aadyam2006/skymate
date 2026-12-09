@@ -1,0 +1,553 @@
+{
+  "manifest": {
+    "package_id": "london_uk_v1",
+    "destination_id": "london",
+    "name": "London",
+    "country": "United Kingdom",
+    "version": 4,
+    "schema_version": "1.0.0",
+    "created_at": "2026-11-19T12:00:00Z",
+    "size_bytes": 175000,
+    "checksum_sha256": "london_sha256_verified",
+    "capabilities": {
+      "offline_fts": true,
+      "offline_slm_rag": true,
+      "offline_maps": true,
+      "audio_phrases": false
+    }
+  },
+  "overview": {
+    "tagline": "A historic global crossroads of royal heritage, West End theater, and iconic red double-decker buses.",
+    "summary": "London, the capital of England and the UK, is a 21st-century city with history stretching back to Roman times. At its centre stand the Houses of Parliament, 'Big Ben' clock tower and Westminster Abbey.",
+    "currency": {
+      "name": "British Pound",
+      "code": "GBP",
+      "symbol": "£",
+      "tipping_culture": "A 12.5% discretionary service charge is often added to restaurant bills. If not included, 10% to 12% is standard. Tipping at pub counters is uncommon."
+    },
+    "language": "English",
+    "timezone": "GMT (UTC+0)",
+    "emergency_numbers": {
+      "police": "999 (Emergency) / 101",
+      "ambulance": "999",
+      "tourist_helpline": "+44-20-7332-1456"
+    },
+    "cultural_dos_and_donts": {
+      "dos": [
+        "Always stand on the RIGHT on London Underground (Tube) escalators—the left is strictly for walking.",
+        "Queue politely in single file at bus stops, ticket counters, and cafes.",
+        "Mind the Gap between the train and the platform when boarding the Tube."
+      ],
+      "donts": [
+        "Never try to engage in loud conversation in the quiet carriages on commuter trains.",
+        "Do not stand on the left of Tube escalators unless you want commuters calling out 'excuse me!'",
+        "Do not call Big Ben a clock tower; Big Ben is technically the 13.7-ton bell inside the Elizabeth Tower."
+      ]
+    },
+    "best_time_to_visit": "Spring and early autumn are often comfortable for walking; weather changes quickly.",
+    "getting_around": "Use the Tube, buses, rail, walking, and river services; check live service notices.",
+    "local_payment_tip": "Transit payment options vary by journey; check current TfL guidance.",
+    "climate_by_season": {
+      "spring": "Milder days are common; pack a light layer and check the forecast.",
+      "summer": "Plan for warmer weather; take water and check local heat or rain advisories.",
+      "autumn": "Often comfortable for walking; bring a light layer.",
+      "winter": "Expect cooler conditions; check the forecast before outdoor plans."
+    }
+  },
+  "airports": [
+    {
+      "id": "lhr_heathrow",
+      "name": "London Heathrow Airport",
+      "code": "LHR",
+      "distance_to_center": "24 km west of Central London",
+      "express_train": "Elizabeth Line direct to Paddington, Tottenham Court Rd, & Liverpool St (35-40 mins, £13.30). Heathrow Express non-stop to Paddington (15 mins, £25.00). Piccadilly Line tube (55 mins, £5.60 off-peak).",
+      "taxi_estimate": "Official Black Cab to Central London: £60 - £95 (metered, 45-75 mins depending on traffic).",
+      "arrival_tips": "The Elizabeth Line offers the best mix of speed, low cost, and direct central London stops without needing to change trains."
+    },
+    {
+      "id": "lgw_gatwick",
+      "name": "London Gatwick Airport",
+      "code": "LGW",
+      "distance_to_center": "45 km south of Central London",
+      "express_train": "Gatwick Express direct to London Victoria (30 mins, £21.80) or Thameslink train to London Bridge, Blackfriars, & St Pancras (35-45 mins, £13.70).",
+      "taxi_estimate": "Pre-booked minicab: £70 - £90. Taxis from rank are expensive (£110+).",
+      "arrival_tips": "Simply tap your contactless credit card or Apple/Google Pay at the ticket gates for lowest automatic fare."
+    }
+  ],
+  "hotels": [
+    {
+      "id": "the_hoxton_holborn",
+      "name": "The Hoxton, Holborn",
+      "neighborhood": "Holborn / Covent Garden",
+      "tier": "British Boutique Chic • 4-Star",
+      "price_night": "£210 - £360",
+      "rating": 4.8,
+      "airport_distance": "26 km from LHR (40m via Elizabeth Line to Tottenham Court Rd, then 6m walk)",
+      "nearest_transit": "Holborn Tube Station (Central & Piccadilly lines, 2m walk)",
+      "description": "Buzzy boutique hotel with vintage leather sofas, Brooklyn-inspired rooms, and walking distance to British Museum, Soho, and Covent Garden.",
+      "tips": "Piccadilly Line runs directly from Heathrow terminals to Holborn station with zero train changes."
+    },
+    {
+      "id": "citizenm_tower_london",
+      "name": "citizenM Tower of London",
+      "neighborhood": "Tower Hill / City of London",
+      "tier": "Design Tech Luxury • 4-Star",
+      "price_night": "£160 - £260",
+      "rating": 4.8,
+      "airport_distance": "30 km from LHR (45m via Elizabeth Line to Liverpool St, then Circle Line)",
+      "nearest_transit": "Tower Hill Tube Station (Directly underneath the hotel entrance)",
+      "description": "Perched right above Tower Hill tube station with front-row panoramic views of the Tower of London and Tower Bridge from the CloudM rooftop bar.",
+      "tips": "Step outside the lobby directly into the Roman London wall ruins and Tower of London gates."
+    },
+    {
+      "id": "point_a_paddington",
+      "name": "Point A Hotel London Paddington",
+      "neighborhood": "Paddington",
+      "tier": "Smart Transit Budget • $",
+      "price_night": "£85 - £150",
+      "rating": 4.6,
+      "airport_distance": "24 km from LHR (15m non-stop on Heathrow Express into Paddington)",
+      "nearest_transit": "Paddington Station (Bakerloo, Circle, District, Elizabeth lines, 4m walk)",
+      "description": "Clean, soundproofed compact micro-rooms with mood lighting and comfortable Hypnos beds in a superb airport transit location.",
+      "tips": "Best budget base if flying in and out of Heathrow Airport."
+    },
+    {
+      "id": "sofitel_heathrow_t5",
+      "name": "Sofitel London Heathrow",
+      "neighborhood": "Heathrow Terminal 5",
+      "tier": "Airport Luxury Terminal Hotel • 5-Star",
+      "price_night": "£190 - £310",
+      "rating": 4.8,
+      "airport_distance": "0 km (Direct covered walkway to Heathrow Terminal 5 departures)",
+      "nearest_transit": "Heathrow Terminal 5 station (Elizabeth Line & Heathrow Express)",
+      "description": "Directly connected to Terminal 5. Award-winning French luxury spa, soundproof rooms with thick blackout curtains, and upscale dining.",
+      "tips": "Step off a transatlantic flight and be in a hot hydrotherapy pool in 15 minutes."
+    }
+  ],
+  "landmarks": [
+    {
+      "id": "big_ben",
+      "name": "Big Ben & Palace of Westminster",
+      "local_name": "Elizabeth Tower",
+      "category": "Historic Parliamentary Landmark",
+      "neighborhood": "Westminster",
+      "description": "The Elizabeth Tower houses the famous Great Clock and Big Ben bell, overlooking the River Thames alongside the UK Houses of Parliament.",
+      "coordinates": {
+        "lat": 51.5007,
+        "lng": -0.1246
+      },
+      "tips": [
+        "Best photography angle is from across Westminster Bridge or the South Bank path."
+      ],
+      "tags": [
+        "parliament",
+        "iconic",
+        "clock",
+        "thames"
+      ],
+      "image_asset": "assets/images/london_big_ben.jpg",
+      "visitor_attributes": {
+        "best_time_to_visit": "Daylight for detail; evening for lights",
+        "time_needed": "About 1.5 hours; allow extra time for queues and walking.",
+        "planning_note": "Check the official venue’s latest opening, access, and ticket information.",
+        "photography_tip": "Best photography angle is from across Westminster Bridge or the South Bank path."
+      }
+    },
+    {
+      "id": "tower_of_london",
+      "name": "Tower of London",
+      "local_name": "His Majesty’s Royal Palace and Fortress",
+      "category": "Historic Fortress",
+      "neighborhood": "Tower Hill",
+      "description": "A historic castle complex on the north bank of the Thames, known for the Crown Jewels and its long role in English history.",
+      "coordinates": {
+        "lat": 51.5081,
+        "lng": -0.0759
+      },
+      "tips": [
+        "Timed admission and Crown Jewels queues can take time; check current opening hours before travel."
+      ],
+      "tags": [
+        "history",
+        "castle",
+        "thames"
+      ],
+      "image_asset": "assets/images/london_tower_of_london.jpg",
+      "visitor_attributes": {
+        "best_time_to_visit": "Early in the day",
+        "time_needed": "About 1.5 hours; allow extra time for queues and walking.",
+        "planning_note": "Check the official venue’s latest opening, access, and ticket information.",
+        "photography_tip": "Timed admission and Crown Jewels queues can take time; check current opening hours before travel."
+      }
+    },
+    {
+      "id": "british_museum",
+      "name": "The British Museum",
+      "local_name": "British Museum",
+      "category": "Museum",
+      "neighborhood": "Bloomsbury",
+      "description": "A major museum with collections spanning world history and culture; general admission is free, while some exhibitions require tickets.",
+      "coordinates": {
+        "lat": 51.5194,
+        "lng": -0.127
+      },
+      "tips": [
+        "Check the museum’s official site for current entry arrangements and exhibition tickets."
+      ],
+      "tags": [
+        "museum",
+        "history",
+        "culture"
+      ],
+      "image_asset": "assets/images/london_british_museum.jpg",
+      "visitor_attributes": {
+        "best_time_to_visit": "At opening time",
+        "time_needed": "About 1.5 hours; allow extra time for queues and walking.",
+        "planning_note": "Check the official venue’s latest opening, access, and ticket information.",
+        "photography_tip": "Check the museum’s official site for current entry arrangements and exhibition tickets."
+      }
+    },
+    {
+      "id": "st_pauls_cathedral",
+      "name": "St Paul’s Cathedral",
+      "local_name": "St Paul’s",
+      "category": "Cathedral",
+      "neighborhood": "City of London",
+      "description": "Christopher Wren’s cathedral, recognizable by its large dome and prominent position in the City of London.",
+      "coordinates": {
+        "lat": 51.5138,
+        "lng": -0.0984
+      },
+      "tips": [
+        "Visitor access and services can affect opening times; check before you go."
+      ],
+      "tags": [
+        "architecture",
+        "church",
+        "history"
+      ],
+      "visitor_attributes": {
+        "best_time_to_visit": "Morning",
+        "time_needed": "About 1.5 hours; allow extra time for queues and walking.",
+        "planning_note": "Check the official venue’s latest opening, access, and ticket information.",
+        "photography_tip": "Visitor access and services can affect opening times; check before you go."
+      },
+      "image_asset": "assets/images/guide_st_pauls_cathedral.jpg",
+      "image_credit": "Diliff · CC BY 3.0 · Wikimedia Commons",
+      "image_source": "https://commons.wikimedia.org/wiki/File:London_360_from_St_Paul%27s_Cathedral_-_Sept_2007.jpg",
+      "image_license": "CC BY 3.0"
+    }
+  ],
+  "foods": [
+    {
+      "id": "fish_and_chips",
+      "name": "Traditional Fish and Chips",
+      "local_name": "Chippy Fish & Chips",
+      "category": "British Classic",
+      "price_estimate": "£9 - £16",
+      "description": "Crisp beer-battered cod or haddock served with thick-cut chips, tartar sauce, mushy peas, and malt vinegar.",
+      "recommended_spots": [
+        "Poppies Fish & Chips (Spitalfields)",
+        "The Golden Hind (Marylebone)"
+      ],
+      "dietary": [
+        "Pescatarian"
+      ],
+      "image_asset": "assets/images/london_fish_and_chips.jpg",
+      "food_attributes": {
+        "key_ingredients": "Battered fish and fried potatoes",
+        "flavor_profile": "Crisp and savory",
+        "dietary_note": "Contains fish and often gluten; ask about fryer sharing."
+      }
+    },
+    {
+      "id": "sunday_roast",
+      "name": "Sunday Roast",
+      "local_name": "Roast dinner",
+      "category": "British Pub Classic",
+      "price_estimate": "Varies by pub",
+      "price_range": "Varies by pub",
+      "description": "A roast meal typically served with potatoes, vegetables, gravy, and often Yorkshire pudding.",
+      "where_to_try": "Many pubs serve it on Sundays; menus and reservation needs vary.",
+      "recommended_spots": [
+        "Traditional pubs across London"
+      ],
+      "dietary_notes": "Vegetarian and vegan roasts are widely offered; check menus.",
+      "food_attributes": {
+        "key_ingredients": "Roasted meat or vegetarian centre, potatoes, vegetables, and gravy",
+        "flavor_profile": "Comforting and savory",
+        "dietary_note": "Ask whether gravy contains meat and if Yorkshire pudding is included."
+      },
+      "image_asset": "assets/images/guide_sunday_roast.jpg",
+      "image_credit": "Acabashi · CC BY-SA 4.0 · Wikimedia Commons",
+      "image_source": "https://commons.wikimedia.org/wiki/File:A_roast_lamb_Sunday_dinner_at_The_Black_Bull,_Fyfield,_Essex,_England.jpg",
+      "image_license": "CC BY-SA 4.0"
+    },
+    {
+      "id": "pie_mash",
+      "name": "Pie and Mash",
+      "local_name": "Pie and mash",
+      "category": "London Comfort Food",
+      "price_estimate": "Varies by shop",
+      "price_range": "Varies by shop",
+      "description": "A traditional London meal of savory pie and mashed potato, often served with parsley liquor.",
+      "where_to_try": "Pie-and-mash shops and traditional cafes.",
+      "recommended_spots": [
+        "Traditional pie-and-mash shops in East London"
+      ],
+      "dietary_notes": "Ask about meat, dairy, and gravy ingredients.",
+      "food_attributes": {
+        "key_ingredients": "Savory pie, mashed potato, and parsley liquor",
+        "flavor_profile": "Mild, hearty, savory",
+        "dietary_note": "Ask about meat, gluten, and dairy."
+      },
+      "image_asset": "assets/images/guide_pie_mash.jpg",
+      "image_credit": "Goddards Pies Limited · CC BY-SA 4.0 · Wikimedia Commons",
+      "image_source": "https://commons.wikimedia.org/wiki/File:Goddards_pie_mash_and_liquor.jpg",
+      "image_license": "CC BY-SA 4.0"
+    },
+    {
+      "id": "afternoon_tea",
+      "name": "Afternoon Tea",
+      "local_name": "Cream tea service",
+      "category": "Tea and Sweets",
+      "price_estimate": "Varies by venue",
+      "price_range": "Varies by venue",
+      "description": "A tea service commonly featuring tea, finger sandwiches, scones, and small cakes.",
+      "where_to_try": "Hotel lounges, tea rooms, and cafes; bookings are often useful.",
+      "recommended_spots": [
+        "Tea rooms and hotel lounges"
+      ],
+      "dietary_notes": "Ask about dietary substitutions when booking.",
+      "food_attributes": {
+        "key_ingredients": "Tea, small sandwiches, scones, and pastries",
+        "flavor_profile": "A mix of savory and sweet",
+        "dietary_note": "Check dietary options and whether booking is needed."
+      },
+      "image_asset": "assets/images/guide_afternoon_tea.jpg",
+      "image_credit": "Funknendai · CC0 · Wikimedia Commons",
+      "image_source": "https://commons.wikimedia.org/wiki/File:A_3-tiered_afternoon_tea_tray_in_Minneapolis,_MN,_USA.jpg",
+      "image_license": "CC0"
+    }
+  ],
+  "phrases": [
+    {
+      "english": "Thank you / goodbye",
+      "phrase": "Cheers",
+      "pronunciation": "Used casually for thanks, parting, or toast",
+      "category": "British Slang"
+    },
+    {
+      "id": "phrase_london_02",
+      "category": "Polite basics",
+      "english": "Excuse me, please",
+      "translated": "Excuse me, please",
+      "phonetic": "ik-SKYOOZ mee pleez",
+      "context_tip": "Polite way to get attention or pass in a queue."
+    },
+    {
+      "id": "phrase_london_03",
+      "category": "Dining",
+      "english": "Could I have the bill, please?",
+      "translated": "Could I have the bill, please?",
+      "phonetic": "kud eye hav thuh bil pleez",
+      "context_tip": "You usually need to ask for the bill in a restaurant."
+    },
+    {
+      "id": "phrase_london_04",
+      "category": "Getting around",
+      "english": "Where is the nearest Tube station?",
+      "translated": "Where is the nearest Tube station?",
+      "phonetic": "wair iz thuh NEER-ist t(y)oo-b stAY-shun",
+      "context_tip": "Tube means the London Underground."
+    },
+    {
+      "id": "phrase_london_05",
+      "category": "Dining",
+      "english": "Is service included?",
+      "translated": "Is service included?",
+      "phonetic": "iz SUR-vis in-KLOO-did",
+      "context_tip": "Check your bill before adding a tip."
+    },
+    {
+      "id": "phrase_london_06",
+      "category": "Getting around",
+      "english": "Could you help me find this address?",
+      "translated": "Could you help me find this address?",
+      "phonetic": "kud yoo help mee fynd this uh-DRESS",
+      "context_tip": "Show the written address or map."
+    },
+    {
+      "id": "phrase_london_07",
+      "category": "Transit",
+      "english": "Does this train stop at…?",
+      "translated": "Does this train stop at…?",
+      "phonetic": "duz this trayn stop at",
+      "context_tip": "Name your station; services use different routes."
+    },
+    {
+      "id": "phrase_london_08",
+      "category": "Transit",
+      "english": "Tap in, tap out",
+      "translated": "Tap in, tap out",
+      "phonetic": "tap in tap out",
+      "context_tip": "Check whether your journey requires both taps."
+    },
+    {
+      "id": "phrase_london_09",
+      "category": "Transit",
+      "english": "Mind the gap",
+      "translated": "Mind the gap",
+      "phonetic": "mynd thuh gap",
+      "context_tip": "Tube announcement about the space by the platform."
+    },
+    {
+      "id": "phrase_london_10",
+      "category": "Everyday English",
+      "english": "Cheers",
+      "translated": "Cheers",
+      "phonetic": "cheerz",
+      "context_tip": "Informal thanks or a casual toast."
+    },
+    {
+      "id": "phrase_london_11",
+      "category": "Dining",
+      "english": "Could I get this to take away?",
+      "translated": "Could I get this to take away?",
+      "phonetic": "kud eye get this tuh tayk uh-WAY",
+      "context_tip": "Common wording when ordering food to go."
+    }
+  ],
+  "quizzes": [
+    {
+      "id": "quiz_london_guide",
+      "title": "London Travel & Culture Quiz",
+      "difficulty": "mixed",
+      "questions": [
+        {
+          "id": "q_london_1",
+          "question": "What is the cardinal rule when riding escalators on the London Underground (The Tube)?",
+          "options": [
+            "Stand on the left",
+            "Stand on the right, walk on the left",
+            "Sit down on steps",
+            "Keep walking at all times"
+          ],
+          "correct_index": 1,
+          "explanation": "On the Tube, everyone must stand on the RIGHT so rushing commuters can pass on the left."
+        },
+        {
+          "id": "q_london_02",
+          "question": "‘Big Ben’ technically refers to what?",
+          "options": [
+            "The Great Bell",
+            "The whole clock tower",
+            "Westminster Bridge",
+            "The Palace"
+          ],
+          "correct_index": 0,
+          "explanation": "Big Ben is the bell inside the Elizabeth Tower."
+        },
+        {
+          "id": "q_london_03",
+          "question": "Which side do people stand on Tube escalators?",
+          "options": [
+            "Right; walk on the left",
+            "Left; walk on the right",
+            "Either side",
+            "In the centre"
+          ],
+          "correct_index": 0,
+          "explanation": "The familiar rule is stand right and keep the left clear for walkers."
+        },
+        {
+          "id": "q_london_04",
+          "question": "What is London’s currency?",
+          "options": [
+            "Pound sterling",
+            "Euro",
+            "US dollar",
+            "Swiss franc"
+          ],
+          "correct_index": 0,
+          "explanation": "The UK uses pound sterling (GBP)."
+        },
+        {
+          "id": "q_london_05",
+          "question": "What does ‘the Tube’ refer to?",
+          "options": [
+            "London Underground",
+            "A taxi",
+            "A river boat",
+            "A sightseeing bus"
+          ],
+          "correct_index": 0,
+          "explanation": "The Tube is London’s Underground rail network."
+        },
+        {
+          "id": "q_london_06",
+          "question": "Which number reaches UK emergency services?",
+          "options": [
+            "999",
+            "311",
+            "911",
+            "101"
+          ],
+          "correct_index": 0,
+          "explanation": "999 is the UK emergency number; 112 also works."
+        },
+        {
+          "id": "q_london_07",
+          "question": "What is afternoon tea traditionally served with?",
+          "options": [
+            "Tea, small sandwiches, and cakes",
+            "A late-night meal",
+            "A takeaway curry",
+            "A roast only"
+          ],
+          "correct_index": 0,
+          "explanation": "Afternoon tea is a light meal with tea and small savory and sweet bites."
+        },
+        {
+          "id": "q_london_08",
+          "question": "Which neighborhood is home to the British Museum?",
+          "options": [
+            "Bloomsbury",
+            "Greenwich",
+            "Wimbledon",
+            "Heathrow"
+          ],
+          "correct_index": 0,
+          "explanation": "The British Museum is in Bloomsbury, central London."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "id": "fact_london_1",
+      "topic": "Big Ben",
+      "fact": "Big Ben is the Great Bell inside the Elizabeth Tower."
+    },
+    {
+      "id": "fact_london_2",
+      "topic": "Tube",
+      "fact": "The London Underground is commonly called the Tube."
+    },
+    {
+      "id": "fact_london_3",
+      "topic": "Tower of London",
+      "fact": "The Tower of London has served as a fortress, palace, and prison."
+    },
+    {
+      "id": "fact_london_4",
+      "topic": "Currency",
+      "fact": "London uses pound sterling (GBP)."
+    },
+    {
+      "id": "fact_london_5",
+      "topic": "Emergency",
+      "fact": "999 is the UK emergency number; 112 also works."
+    }
+  ]
+}

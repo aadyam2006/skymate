@@ -1,0 +1,20 @@
+{
+  "version": 2,
+  "name": "skymate-travel",
+  "routes": [
+    {
+      "src": "^/sw.js$",
+      "headers": { "cache-control": "no-cache" },
+      "dest": "/sw.js"
+    },
+    {
+      "src": "^/manifest.json$",
+      "headers": { "cache-control": "no-cache" },
+      "dest": "/manifest.json"
+    },
+    {
+      "src": "/(.*)",
+      "dest": "/$1"
+    }
+  ]
+}

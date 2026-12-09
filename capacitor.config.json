@@ -1,0 +1,19 @@
+{
+  "appId": "app.skymate.travel",
+  "appName": "SkyMate",
+  "webDir": "apps/web",
+  "bundledWebRuntime": false,
+  "backgroundColor": "#060911",
+  "ios": {
+    "contentInset": "always",
+    "allowsLinkPreview": false,
+    "scheme": "SkyMate"
+  },
+  "plugins": {
+    "SplashScreen": {
+      "launchShowDuration": 1500,
+      "backgroundColor": "#060911",
+      "showSpinner": false
+    }
+  }
+}

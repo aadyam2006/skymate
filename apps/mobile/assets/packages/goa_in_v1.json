@@ -1,0 +1,543 @@
+{
+  "manifest": {
+    "package_id": "goa_in_v1",
+    "destination_id": "goa",
+    "name": "Goa",
+    "country": "India",
+    "version": 4,
+    "schema_version": "1.0.0",
+    "created_at": "2026-11-19T12:00:00Z",
+    "size_bytes": 160000,
+    "checksum_sha256": "goa_sha256_verified",
+    "capabilities": {
+      "offline_fts": true,
+      "offline_slm_rag": true,
+      "offline_maps": true,
+      "audio_phrases": false
+    }
+  },
+  "overview": {
+    "tagline": "Golden palm-fringed coastlines, Portuguese colonial architecture, and aromatic seafood curries.",
+    "summary": "Goa is a state in western India with coastlines stretching along the Arabian Sea. Evident in its preserved 17th-century churches and tropical spice plantations.",
+    "currency": {
+      "name": "Indian Rupee",
+      "code": "INR",
+      "symbol": "₹",
+      "tipping_culture": "10% is customary in restaurants and beach shacks. Rounding up taxi fares is appreciated."
+    },
+    "language": "Konkani / English / Hindi",
+    "timezone": "IST (UTC+5:30)",
+    "emergency_numbers": {
+      "police": "112 / 100",
+      "ambulance": "108",
+      "tourist_helpline": "+91-832-2438750"
+    },
+    "cultural_dos_and_donts": {
+      "dos": [
+        "Embrace 'Susegad'—the relaxed, contented, laid-back Goan way of living.",
+        "Always wear a helmet and carry an active driving license when renting scooters.",
+        "Remove shoes when entering Hindu temples and dress respectfully in churches."
+      ],
+      "donts": [
+        "Never swim in the sea where red hazard flags are posted by lifeguards.",
+        "Do not drink alcohol on public beaches outside licensed beach shacks (punishable by fines).",
+        "Do not litter on pristine beach shores or marine sanctuaries."
+      ]
+    },
+    "best_time_to_visit": "The cooler dry season is generally November–February; monsoon rains affect summer travel.",
+    "getting_around": "Use licensed taxis, buses, or ferries where available; allow extra time between towns.",
+    "local_payment_tip": "Carry some rupees for small vendors and confirm transport cost before departure.",
+    "climate_by_season": {
+      "spring": "Milder days are common; pack a light layer and check the forecast.",
+      "summer": "Plan for warmer weather; take water and check local heat or rain advisories.",
+      "autumn": "Often comfortable for walking; bring a light layer.",
+      "winter": "Expect cooler conditions; check the forecast before outdoor plans."
+    }
+  },
+  "airports": [
+    {
+      "id": "goi_dabolim",
+      "name": "Dabolim Airport (South/Central Goa)",
+      "code": "GOI",
+      "distance_to_center": "28 km from Panaji, 40 km from Calangute, 25 km from South Goa beaches",
+      "express_train": "Prepaid Taxi Counter inside arrival hall or book via GoaMiles official app.",
+      "taxi_estimate": "Prepaid taxi to North Goa (Baga/Calangute): ₹1,400 - ₹1,800; South Goa (Benaulim/Colva): ₹900 - ₹1,300.",
+      "arrival_tips": "Book from the government pre-paid taxi counter inside the terminal to avoid negotiating with independent drivers outside."
+    },
+    {
+      "id": "gox_mopa",
+      "name": "Manohar International Airport (Mopa / North Goa)",
+      "code": "GOX",
+      "distance_to_center": "35 km from North Goa beaches (Vagator/Anjuna), 35 km from Panaji",
+      "express_train": "Kadamba Transport AC electric luxury express buses to Calangute/Panaji (₹150 - ₹200).",
+      "taxi_estimate": "Taxi to North Goa beaches: ₹1,100 - ₹1,500 via GoaMiles.",
+      "arrival_tips": "If your hotel is in North Goa (Assagao, Siolim, Anjuna), flying into GOX saves over 1 hour of transit time compared to GOI."
+    }
+  ],
+  "hotels": [
+    {
+      "id": "taj_fort_aguada",
+      "name": "Taj Fort Aguada Resort & Spa",
+      "neighborhood": "Sinquerim / Candolim",
+      "tier": "Colonial Heritage Luxury • 5-Star",
+      "price_night": "₹18,000 - ₹35,000 ($220 - $420)",
+      "rating": 4.9,
+      "airport_distance": "38 km from Dabolim GOI (55m taxi) | 42 km from Mopa GOX",
+      "nearest_transit": "Candolim Beach Road",
+      "description": "Goa's first luxury hotel built into the ramparts of a 16th-century Portuguese fortress, with sea-facing cliff villas and lush coconut groves.",
+      "tips": "Enjoy sunset high tea on the cliff ramparts with views of the Arabian sea."
+    },
+    {
+      "id": "ahilya_by_the_sea",
+      "name": "Ahilya by the Sea",
+      "neighborhood": "Nerul / Dolphin Bay",
+      "tier": "Secluded Coastal Sanctuary • Boutique",
+      "price_night": "₹14,000 - ₹26,000 ($170 - $310)",
+      "rating": 4.8,
+      "airport_distance": "32 km from GOI (50m taxi) | 38 km from GOX",
+      "nearest_transit": "Coco Beach road",
+      "description": "Tucked away in quiet Dolphin Bay, with Balinese-style villas surrounded by exotic gardens and two ocean-facing infinity plunge pools.",
+      "tips": "Watch fishermen cast their nets and wild dolphins surface directly from the breakfast terrace."
+    },
+    {
+      "id": "botanique_goa",
+      "name": "Botanique Goa",
+      "neighborhood": "Assagao",
+      "tier": "Trendy Heritage Artist Villa • $",
+      "price_night": "₹4,500 - ₹8,500 ($55 - $100)",
+      "rating": 4.8,
+      "airport_distance": "40 km from GOI | 28 km from Mopa GOX (35m taxi)",
+      "nearest_transit": "Badem road, Assagao",
+      "description": "A stylishly restored Portuguese mansion with an art gallery, pool, and French bistro in Assagao—Goa's hippest village.",
+      "tips": "Rent an electric bicycle to explore Assagao's designer cafes, bakeries, and heritage homes."
+    }
+  ],
+  "landmarks": [
+    {
+      "id": "basilica_bom_jesus",
+      "name": "Basilica of Bom Jesus",
+      "local_name": "Old Goa Church",
+      "category": "UNESCO World Heritage",
+      "neighborhood": "Old Goa",
+      "description": "16th-century Baroque church holding the mortal remains of St. Francis Xavier, a masterpiece of Jesuit architecture.",
+      "coordinates": {
+        "lat": 15.5009,
+        "lng": 73.9116
+      },
+      "tips": [
+        "Visit early morning to avoid the tropical heat; visit Se Cathedral right across the lawn."
+      ],
+      "tags": [
+        "unesco",
+        "heritage",
+        "church",
+        "history"
+      ],
+      "image_asset": "assets/images/goa_basilica_bom_jesus.jpg",
+      "visitor_attributes": {
+        "best_time_to_visit": "Morning",
+        "time_needed": "About 1.5 hours; allow extra time for queues and walking.",
+        "planning_note": "Check the official venue’s latest opening, access, and ticket information.",
+        "photography_tip": "Visit early morning to avoid the tropical heat; visit Se Cathedral right across the lawn."
+      }
+    },
+    {
+      "id": "fort_aguada",
+      "name": "Fort Aguada",
+      "local_name": "Fort Aguada",
+      "category": "Portuguese-era Fort",
+      "neighborhood": "Sinquerim, North Goa",
+      "description": "A 17th-century Portuguese fort overlooking the Arabian Sea, with ramparts and a historic lighthouse area.",
+      "coordinates": {
+        "lat": 15.4923,
+        "lng": 73.7737
+      },
+      "tips": [
+        "Go earlier in the day for cooler weather and bring water."
+      ],
+      "tags": [
+        "history",
+        "fort",
+        "coast"
+      ],
+      "image_asset": "assets/images/goa_fort_aguada.jpg",
+      "visitor_attributes": {
+        "best_time_to_visit": "Late afternoon",
+        "time_needed": "About 1.5 hours; allow extra time for queues and walking.",
+        "planning_note": "Check the official venue’s latest opening, access, and ticket information.",
+        "photography_tip": "Go earlier in the day for cooler weather and bring water."
+      }
+    },
+    {
+      "id": "chapora_fort",
+      "name": "Chapora Fort",
+      "local_name": "Dil Chahta Hai Fort",
+      "category": "Hilltop Fort",
+      "neighborhood": "Chapora, North Goa",
+      "description": "Laterite fort ruins on a hill above the Chapora River mouth, with broad views toward Vagator Beach.",
+      "coordinates": {
+        "lat": 15.6041,
+        "lng": 73.735
+      },
+      "tips": [
+        "The path is uneven and steep in places; wear shoes with grip."
+      ],
+      "tags": [
+        "fort",
+        "viewpoint",
+        "history"
+      ],
+      "visitor_attributes": {
+        "best_time_to_visit": "Late afternoon",
+        "time_needed": "About 1.5 hours; allow extra time for queues and walking.",
+        "planning_note": "Check the official venue’s latest opening, access, and ticket information.",
+        "photography_tip": "The path is uneven and steep in places; wear shoes with grip."
+      },
+      "image_asset": "assets/images/guide_chapora_fort.jpg",
+      "image_credit": "Vishal js · CC BY-SA 4.0 · Wikimedia Commons",
+      "image_source": "https://commons.wikimedia.org/wiki/File:Backside_Beach_-Chapora_Fort_Bardez_-GOA_-DSC_0002.jpg",
+      "image_license": "CC BY-SA 4.0"
+    },
+    {
+      "id": "fontainhas",
+      "name": "Fontainhas Latin Quarter",
+      "local_name": "Fontainhas",
+      "category": "Heritage Neighbourhood",
+      "neighborhood": "Panjim",
+      "description": "A historic Panjim quarter known for narrow streets and Portuguese-influenced houses in vivid colors.",
+      "coordinates": {
+        "lat": 15.4989,
+        "lng": 73.8294
+      },
+      "tips": [
+        "Explore on foot and be mindful that people live in the heritage homes."
+      ],
+      "tags": [
+        "heritage",
+        "architecture",
+        "walk"
+      ],
+      "visitor_attributes": {
+        "best_time_to_visit": "Morning",
+        "time_needed": "About 1.5 hours; allow extra time for queues and walking.",
+        "planning_note": "Check the official venue’s latest opening, access, and ticket information.",
+        "photography_tip": "Explore on foot and be mindful that people live in the heritage homes."
+      },
+      "image_asset": "assets/images/guide_fontainhas.jpg",
+      "image_credit": "iMahesh · CC BY-SA 4.0 · Wikimedia Commons",
+      "image_source": "https://commons.wikimedia.org/wiki/File:Pedestrian_paths_in_between_houses_in_Fontainhas,_Panaji_(04).jpg",
+      "image_license": "CC BY-SA 4.0"
+    }
+  ],
+  "foods": [
+    {
+      "id": "fish_curry_rice",
+      "name": "Goan Fish Curry Thali",
+      "local_name": "Xitt Kodi",
+      "category": "Coastal Delicacy",
+      "price_estimate": "₹180 - ₹350 ($2 - $4)",
+      "description": "Fresh catch of Kingfish or Pomfret simmered in coconut milk, dried Kashmiri chilies, coriander, and tangy kokum.",
+      "recommended_spots": [
+        "Vinayak Family Restaurant (Assagao)",
+        "Ritz Classic (Panaji)"
+      ],
+      "dietary": [
+        "Seafood",
+        "Gluten-Free"
+      ],
+      "image_asset": "assets/images/goa_fish_curry_rice.jpg",
+      "food_attributes": {
+        "key_ingredients": "Fish, coconut, spices, and often kokum",
+        "flavor_profile": "Tangy, rich, and spicy",
+        "dietary_note": "Contains fish; ask about chili and shellfish cross-contact."
+      }
+    },
+    {
+      "id": "bebinca",
+      "name": "Bebinca",
+      "local_name": "Goan layered dessert",
+      "category": "Dessert",
+      "price_estimate": "Varies by bakery",
+      "price_range": "Varies by bakery",
+      "description": "A rich, layered Goan pudding traditionally made with coconut milk, egg yolks, sugar, and ghee.",
+      "where_to_try": "Goan bakeries and restaurants serving traditional sweets.",
+      "recommended_spots": [
+        "Traditional bakeries in Panjim and Margao"
+      ],
+      "dietary_notes": "Contains egg and dairy; recipes vary.",
+      "food_attributes": {
+        "key_ingredients": "Layered baked dessert with coconut milk, egg, and sugar",
+        "flavor_profile": "Rich, sweet, and buttery",
+        "dietary_note": "Usually contains egg, dairy, and gluten."
+      },
+      "image_asset": "assets/images/guide_bebinca.jpg",
+      "image_credit": "Elingunnur · CC BY-SA 4.0 · Wikimedia Commons",
+      "image_source": "https://commons.wikimedia.org/wiki/File:Bebinca_com_9_folhas.JPG",
+      "image_license": "CC BY-SA 4.0"
+    },
+    {
+      "id": "pork_vindaloo",
+      "name": "Goan Vindaloo",
+      "local_name": "Vindalho",
+      "category": "Goan Curry",
+      "price_estimate": "Varies by venue",
+      "price_range": "Varies by venue",
+      "description": "A tangy, spiced curry shaped by Goan and Portuguese culinary history; versions use pork or other proteins.",
+      "where_to_try": "Goan restaurants and family-run eateries.",
+      "recommended_spots": [
+        "Local Goan restaurants"
+      ],
+      "dietary_notes": "Ask about meat, heat level, and allergens.",
+      "food_attributes": {
+        "key_ingredients": "Pork with vinegar, garlic, and spice paste",
+        "flavor_profile": "Tangy, hot, and aromatic",
+        "dietary_note": "Contains pork; chili heat varies by kitchen."
+      },
+      "image_asset": "assets/images/guide_pork_vindaloo.jpg",
+      "image_credit": "The original uploader was Elitre at Italian Wikipedia. · CC BY 2.0 · Wikimedia Commons",
+      "image_source": "https://commons.wikimedia.org/wiki/File:Vindaloo_goa.jpg",
+      "image_license": "CC BY 2.0"
+    },
+    {
+      "id": "xacuti",
+      "name": "Chicken Xacuti",
+      "local_name": "Xacuti",
+      "category": "Goan Curry",
+      "price_estimate": "Varies by venue",
+      "price_range": "Varies by venue",
+      "description": "A fragrant Goan curry made with a toasted spice and coconut-based masala.",
+      "where_to_try": "Goan restaurants, often served with rice or bread.",
+      "recommended_spots": [
+        "Local Goan restaurants"
+      ],
+      "dietary_notes": "Ask whether the masala contains nuts or shellfish.",
+      "food_attributes": {
+        "key_ingredients": "Chicken with toasted spices, coconut, and poppy seed",
+        "flavor_profile": "Deeply spiced and savory",
+        "dietary_note": "Ask about seeds/nuts and chili level."
+      },
+      "image_asset": "assets/images/guide_xacuti.jpg",
+      "image_credit": "Ramakrishna Reddy Yekulla · CC BY-SA 2.0 · Wikimedia Commons",
+      "image_source": "https://commons.wikimedia.org/wiki/File:Chicken_Xacuti.jpg",
+      "image_license": "CC BY-SA 2.0"
+    }
+  ],
+  "phrases": [
+    {
+      "english": "Hello / How are you?",
+      "phrase": "Koshi asa? (Konkani)",
+      "pronunciation": "Koh-shee ah-sah?",
+      "category": "Greetings"
+    },
+    {
+      "english": "Thank you",
+      "phrase": "Dev borem korum",
+      "pronunciation": "Dev boh-rem koh-room",
+      "category": "Gratitude"
+    },
+    {
+      "id": "phrase_goa_03",
+      "category": "Greetings",
+      "english": "Hello",
+      "translated": "Namaskar",
+      "phonetic": "nah-mah-SKAAR",
+      "context_tip": "Respectful greeting used in Konkani and other Indian languages."
+    },
+    {
+      "id": "phrase_goa_04",
+      "category": "Polite basics",
+      "english": "Please",
+      "translated": "Upkar korun",
+      "phonetic": "oop-KAAR koh-ROON",
+      "context_tip": "Polite request; English is also widely used in Goa."
+    },
+    {
+      "id": "phrase_goa_05",
+      "category": "Polite basics",
+      "english": "Excuse me",
+      "translated": "Maaf kor",
+      "phonetic": "maaf KOH-r",
+      "context_tip": "Short apology or way to get attention."
+    },
+    {
+      "id": "phrase_goa_06",
+      "category": "Shopping",
+      "english": "How much is this?",
+      "translated": "Kitlem?",
+      "phonetic": "KEET-lem",
+      "context_tip": "Ask a vendor to confirm the price in rupees."
+    },
+    {
+      "id": "phrase_goa_07",
+      "category": "Getting around",
+      "english": "Where is the beach?",
+      "translated": "Darya kade kitem?",
+      "phonetic": "dar-YAA KAA-day KEE-tem",
+      "context_tip": "Point to a map if you need to clarify."
+    },
+    {
+      "id": "phrase_goa_08",
+      "category": "Polite basics",
+      "english": "No, thank you",
+      "translated": "Naka, dev borem korum",
+      "phonetic": "NAA-kah dayv BOH-rem KOH-room",
+      "context_tip": "Gentle way to decline."
+    },
+    {
+      "id": "phrase_goa_09",
+      "category": "Dining",
+      "english": "The food is delicious",
+      "translated": "Jevo khub borem asa",
+      "phonetic": "JEH-vo khoob BOH-rem AH-sah",
+      "context_tip": "Friendly compliment to your host or cook."
+    },
+    {
+      "id": "phrase_goa_10",
+      "category": "Safety",
+      "english": "I need help",
+      "translated": "Mhaka modot zai",
+      "phonetic": "MHAA-kah MOH-dot ZAA-ee",
+      "context_tip": "Use with a clear gesture if you need assistance."
+    },
+    {
+      "id": "phrase_goa_11",
+      "category": "Getting around",
+      "english": "Do you speak English?",
+      "translated": "Tum English uloitai?",
+      "phonetic": "toom ING-lish oo-loh-TAA-ee",
+      "context_tip": "English is common in visitor areas; Konkani is the state language."
+    }
+  ],
+  "quizzes": [
+    {
+      "id": "quiz_goa_guide",
+      "title": "Goa Travel & Culture Quiz",
+      "difficulty": "mixed",
+      "questions": [
+        {
+          "id": "q_goa_1",
+          "question": "Which unique crimson souring agent gives authentic Goan fish curry its signature tart flavor?",
+          "options": [
+            "Lemon juice",
+            "Kokum (dried fruit rind)",
+            "Balsamic vinegar",
+            "Yogurt"
+          ],
+          "correct_index": 1,
+          "explanation": "Kokum (the dried rind of Garcinia indica) gives Goan fish curry its distinct deep red hue and sharp tart flavor."
+        },
+        {
+          "id": "q_goa_02",
+          "question": "Which fort overlooks Vagator and the Chapora River?",
+          "options": [
+            "Chapora Fort",
+            "Fort Aguada",
+            "Aguada Jail",
+            "Reis Magos Fort"
+          ],
+          "correct_index": 0,
+          "explanation": "Chapora Fort sits on a hill above Vagator and the river mouth."
+        },
+        {
+          "id": "q_goa_03",
+          "question": "Which ingredient adds a tangy note to many Goan curries?",
+          "options": [
+            "Kokum",
+            "Maple syrup",
+            "Saffron milk",
+            "Yogurt only"
+          ],
+          "correct_index": 0,
+          "explanation": "Kokum is a souring ingredient used in coastal Goan cooking."
+        },
+        {
+          "id": "q_goa_04",
+          "question": "What is Goa’s state capital?",
+          "options": [
+            "Panaji",
+            "Margao",
+            "Vasco da Gama",
+            "Ponda"
+          ],
+          "correct_index": 0,
+          "explanation": "Panaji (Panjim) is the state capital."
+        },
+        {
+          "id": "q_goa_05",
+          "question": "Which language is native to Goa?",
+          "options": [
+            "Konkani",
+            "Tamil",
+            "Gujarati",
+            "Bengali"
+          ],
+          "correct_index": 0,
+          "explanation": "Konkani is Goa’s official language; English and other languages are also used."
+        },
+        {
+          "id": "q_goa_06",
+          "question": "What is Bebinca?",
+          "options": [
+            "A layered Goan dessert",
+            "A fort",
+            "A beach boat",
+            "Spice tea"
+          ],
+          "correct_index": 0,
+          "explanation": "Bebinca is a traditional layered dessert associated with Goa."
+        },
+        {
+          "id": "q_goa_07",
+          "question": "What is respectful at a place of worship?",
+          "options": [
+            "Follow dress and photography rules",
+            "Use flash during services",
+            "Ignore signs",
+            "Enter restricted areas"
+          ],
+          "correct_index": 0,
+          "explanation": "Places of worship may have dress and photography rules; follow local signs."
+        },
+        {
+          "id": "q_goa_08",
+          "question": "What does ‘susegad’ broadly evoke?",
+          "options": [
+            "A relaxed, contented outlook",
+            "A monsoon storm",
+            "A ferry ticket",
+            "A temple ritual"
+          ],
+          "correct_index": 0,
+          "explanation": "Susegad is often used to describe a relaxed Goan outlook."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "id": "fact_goa_1",
+      "topic": "Chapora Fort",
+      "fact": "Chapora Fort overlooks Vagator and the Chapora River."
+    },
+    {
+      "id": "fact_goa_2",
+      "topic": "Konkani",
+      "fact": "Konkani is Goa’s official language."
+    },
+    {
+      "id": "fact_goa_3",
+      "topic": "Bebinca",
+      "fact": "Bebinca is a layered dessert associated with Goan cuisine."
+    },
+    {
+      "id": "fact_goa_4",
+      "topic": "Old Goa",
+      "fact": "Old Goa is known for historic churches and convents."
+    },
+    {
+      "id": "fact_goa_5",
+      "topic": "Kokum",
+      "fact": "Kokum is a souring ingredient used in coastal dishes."
+    }
+  ]
+}

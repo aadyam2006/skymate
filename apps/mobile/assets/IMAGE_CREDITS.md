@@ -1,0 +1,35 @@
+SkyMate guide photo references bundled for offline use.
+
+bali_nasi_goreng.jpg: https://images.unsplash.com/photo-1603133872878-684f208fb84b?w=600&q=80
+bali_tanah_lot.jpg: https://images.unsplash.com/photo-1734546862643-4a9c4c32d42c?auto=format&fit=crop&w=900&q=80
+bali_tegallalang_rice.jpg: https://images.unsplash.com/photo-1518548419970-58e3b4079ab2?w=600&q=80
+bali_uluwatu_temple.jpg: https://images.unsplash.com/photo-1555400038-63f5ba517a47?w=600&q=80
+dubai_burj_khalifa.jpg: https://images.unsplash.com/photo-1512453979798-5ea266f8880c?w=600&q=80
+dubai_shawarma.jpg: https://images.unsplash.com/photo-1529006557810-274b9b2fc783?w=600&q=80
+goa_basilica_bom_jesus.jpg: https://images.unsplash.com/photo-1702799464761-29b1200c9549?auto=format&fit=crop&w=900&q=80
+goa_fish_curry_rice.jpg: https://images.unsplash.com/photo-1589302168068-964664d93dc0?w=600&q=80
+goa_fort_aguada.jpg: https://images.unsplash.com/photo-1643648057645-9974be381c38?auto=format&fit=crop&w=900&q=80
+london_big_ben.jpg: https://images.unsplash.com/photo-1529655683826-aba9b3e77383?w=600&q=80
+london_british_museum.jpg: https://images.unsplash.com/photo-1697976985774-bf65c90a97a5?auto=format&fit=crop&w=900&q=80
+london_fish_and_chips.jpg: https://images.unsplash.com/photo-1579208575657-c595a05383b7?w=600&q=80
+london_tower_of_london.jpg: https://images.unsplash.com/photo-1513635269975-59663e0ac1ad?w=600&q=80
+nyc_brooklyn_bridge.jpg: https://images.unsplash.com/photo-1518391846015-55a9cc003b25?w=600&q=80
+nyc_central_park.jpg: https://images.unsplash.com/photo-1663838015110-1bfe6021d778?auto=format&fit=crop&w=900&q=80
+nyc_ny_bagel.jpg: https://images.unsplash.com/photo-1588137378633-dea1336ce1e2?w=600&q=80
+nyc_ny_pizza.jpg: https://images.unsplash.com/photo-1513104890138-7c749659a591?w=600&q=80
+nyc_statue_of_liberty.jpg: https://images.unsplash.com/photo-1575574657922-6de2aa2e6937?auto=format&fit=crop&w=900&q=80
+paris_arc_de_triomphe.jpg: https://images.unsplash.com/photo-1509356843151-3e7d96241e11?w=600&q=80
+paris_eiffel_tower.jpg: https://images.unsplash.com/photo-1511739001486-6bfe10ce785f?w=600&q=80
+paris_food_boeuf_bourguignon.jpg: https://images.unsplash.com/photo-1534939561126-855b8675edd7?w=600&q=80
+paris_food_croissant.jpg: https://images.unsplash.com/photo-1555507036-ab1f4038808a?w=600&q=80
+paris_food_macarons.jpg: https://images.unsplash.com/photo-1569864358642-9d1684040f43?w=600&q=80
+paris_louvre_museum.jpg: https://images.unsplash.com/photo-1499856871958-5b9627545d1a?w=600&q=80
+paris_montmartre_sacre_coeur.jpg: https://images.unsplash.com/photo-1549144511-f099e773c147?w=600&q=80
+paris_notre_dame_cathedral.jpg: https://images.unsplash.com/photo-1478358161113-b0e11994a36b?w=600&q=80
+rome_cacio_e_pepe.jpg: https://images.unsplash.com/photo-1693342754896-0520a7f2bc59?auto=format&fit=crop&w=900&q=80
+rome_colosseum.jpg: https://images.unsplash.com/photo-1552832230-c0197dd311b5?w=600&q=80
+rome_pantheon_rome.jpg: https://images.unsplash.com/photo-1614354961148-007d060d710e?auto=format&fit=crop&w=900&q=80
+rome_trevi_fountain.jpg: https://images.unsplash.com/photo-1525874684015-58379d421a52?w=600&q=80
+tokyo_food_edomae_sushi.jpg: https://images.unsplash.com/photo-1579871494447-9811cf80d66c?w=600&q=80
+tokyo_food_tonkotsu_ramen.jpg: https://images.unsplash.com/photo-1569718212165-3a8278d5f624?w=600&q=80
+tokyo_food_yakitori.jpg: https://images.unsplash.com/photo-1532550907401-a500c9a57435?w=600&q=80

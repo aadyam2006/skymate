@@ -1,0 +1,40 @@
+# Credentials and local configuration
+.env
+.env.*
+!.env.example
+**/key.properties
+**/local.properties
+*.jks
+*.keystore
+*.p12
+*.pem
+
+# Android and Flutter build output
+**/.dart_tool/
+**/.flutter-plugins
+**/.flutter-plugins-dependencies
+**/build/
+**/android/.gradle/
+**/android/.kotlin/
+*.apk
+*.aab
+*.sha1
+
+# JavaScript build output and dependencies
+**/node_modules/
+**/.next/
+**/out/
+**/dist/
+
+# Python cache and environments
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Local editor and operating system files
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.log

@@ -1,0 +1,48 @@
+{
+  "name": "SkyMate — Offline AI Travel Companion",
+  "short_name": "SkyMate",
+  "description": "Zero-connectivity in-flight travel companion with modular SQLite packages, local AI retrieval, offline airport transit maps, currency converter, and speech pronunciation.",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#060911",
+  "theme_color": "#060911",
+  "orientation": "any",
+  "categories": ["travel", "utilities", "navigation"],
+  "icons": [
+    {
+      "src": "icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icons/apple-touch-icon.png",
+      "sizes": "180x180",
+      "type": "image/png"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "In-Flight AI",
+      "url": "./index.html#ai",
+      "description": "Query your downloaded offline destination package"
+    },
+    {
+      "name": "Airport & Hotels",
+      "url": "./index.html#hotels",
+      "description": "Airport terminals, hotel distances, and express trains"
+    },
+    {
+      "name": "Currency Converter",
+      "url": "./index.html#currency",
+      "description": "Calculate exchange rates and benchmark costs offline"
+    }
+  ]
+}
