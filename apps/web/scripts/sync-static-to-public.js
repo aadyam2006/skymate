@@ -91,6 +91,7 @@ if (fs.existsSync(sharedPackagesRoot)) {
         name: manifest.name,
         country: manifest.country,
         region: manifest.region || manifest.administrative_area || null,
+        coverage_scope: manifest.coverage_scope || null,
         version: manifest.version,
         folder: city.name,
         manifest_file: file,

@@ -3054,16 +3054,6 @@ function appendBotMessage(html) {
   history.scrollTop = history.scrollHeight;
 }
 
-const catalogCountryGuideIds = {
-  Japan: "tokyo",
-  France: "paris",
-  "United States": "nyc",
-  Indonesia: "bali",
-  Italy: "rome",
-  "United Arab Emirates": "dubai",
-  "United Kingdom": "london"
-};
-
 function renderDestinationSearchResults(query) {
   const panel = document.getElementById("destinationSearchResults");
   if (!panel) return;
@@ -3080,8 +3070,9 @@ function renderDestinationSearchResults(query) {
       type: "Country",
       country: name,
       aliases: destinationCatalog.country_aliases?.[name] || [],
-      guideId: catalogCountryGuideIds[name] || publishedGuidePackages.find(packageEntry =>
-        String(packageEntry.country || "").toLocaleLowerCase() === name.toLocaleLowerCase() && !packageEntry.region)?.destination_id || null
+      guideId: publishedGuidePackages.find(packageEntry =>
+        packageEntry.coverage_scope === "country" &&
+        String(packageEntry.country || "").toLocaleLowerCase() === name.toLocaleLowerCase())?.destination_id || null
     })),
     ...(destinationCatalog.india_regions || []).map(region => ({
       name: region.name,

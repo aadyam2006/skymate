@@ -329,16 +329,6 @@ class _ExploreScreenState extends State<ExploreScreen> {
     'london': 'london_uk_v1.json',
   };
 
-  static const _countryGuideIds = <String, String>{
-    'Japan': 'tokyo',
-    'France': 'paris',
-    'United States': 'nyc',
-    'Indonesia': 'bali',
-    'Italy': 'rome',
-    'United Arab Emirates': 'dubai',
-    'United Kingdom': 'london',
-  };
-
   late String _destinationId;
   late Future<Map<String, dynamic>> _guide;
   late Future<List<Map<String, dynamic>>> _catalog;
@@ -405,12 +395,9 @@ class _ExploreScreenState extends State<ExploreScreen> {
     }
 
     Map<String, dynamic>? packageForCountry(String name) {
-      final mapped = packageForId(_countryGuideIds[name]);
-      if (mapped != null) return mapped;
-      if (name == 'India') return null;
       for (final package in publishedPackages) {
-        if ('${package['country']}'.toLowerCase() == name.toLowerCase() &&
-            package['region'] == null) {
+        if (package['coverage_scope'] == 'country' &&
+            '${package['country']}'.toLowerCase() == name.toLowerCase()) {
           return package;
         }
       }
