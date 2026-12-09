@@ -15,6 +15,7 @@
     "./packages/france_fr_v1.json",
     "./packages/germany_de_v1.json",
     "./packages/goa_in_v1.json",
+    "./packages/iceland_is_v1.json",
     "./packages/india_in_v1.json",
     "./packages/ireland_en_v1.json",
     "./packages/italy_it_v1.json",
@@ -481,6 +482,21 @@
           "checksum_sha256": "a900e4e2f6c450990eea89715801ad69ac4315735cbb2848d1a9d38df510ffea"
         }
       ]
+    },
+    {
+      "destination_id": "iceland",
+      "package_id": "iceland_is_v1",
+      "name": "Iceland",
+      "country": "Iceland",
+      "region": null,
+      "coverage_scope": "country",
+      "version": 1,
+      "folder": "iceland",
+      "manifest_file": "iceland_is_v1.json",
+      "database_file": "iceland_is_v1.sqlite",
+      "checksum_sha256": "27d1613894f02af346959f4c0e3baa4d847452a2fc4ad05c685f7649b52ed933",
+      "size_bytes": 122880,
+      "image_assets": []
     },
     {
       "destination_id": "india",

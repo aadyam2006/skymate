@@ -1,0 +1,815 @@
+{
+  "manifest": {
+    "package_id": "iceland_is_v1",
+    "destination_id": "iceland",
+    "name": "Iceland",
+    "country": "Iceland",
+    "version": 1,
+    "schema_version": "1.0.0",
+    "created_at": "2026-12-10T00:00:00Z",
+    "size_bytes": 122880,
+    "checksum_sha256": "27d1613894f02af346959f4c0e3baa4d847452a2fc4ad05c685f7649b52ed933",
+    "checksum_file": "iceland_is_v1.sqlite",
+    "coverage_scope": "country",
+    "capabilities": {
+      "offline_fts": true,
+      "offline_maps": true,
+      "audio_phrases": false
+    }
+  },
+  "overview": {
+    "tagline": "Volcanic coastlines, geothermal landscapes and small-town culture.",
+    "summary": "Country-level starter guide to Iceland, from Reykjavík and the Golden Circle to the south coast, north and western regions. Weather and road conditions change quickly; distances are large and winter daylight is short. Check official road, weather and SafeTravel notices before driving or outdoor activities. Volcanic activity can affect access; follow local authorities.",
+    "currency": {
+      "name": "Icelandic króna",
+      "code": "ISK",
+      "symbol": "kr",
+      "tipping_culture": "Tipping is not expected; service is generally included. A small discretionary tip is acceptable."
+    },
+    "language": "Icelandic is the national language. English is widely used in visitor settings but availability varies. Phrases use standard Icelandic.",
+    "timezone": "Iceland uses Greenwich Mean Time year-round without daylight saving.",
+    "emergency_numbers": {
+      "national_emergency": "112 (Police, fire and ambulance)",
+      "note": "Use for emergencies requiring immediate help."
+    },
+    "getting_around": "Domestic flights and buses connect some regions; many travellers use guided tours or rental cars. Roads, highland routes and ferries are weather- and season-dependent. Check road.is and safetravel.is before departure.",
+    "travel_permits": "Entry rules depend on nationality; check current Icelandic and Schengen guidance. Follow current volcanic, road, weather and protected-area access notices.",
+    "cultural_dos_and_donts": {
+      "dos": [
+        "Check road.is and SafeTravel before driving or hiking.",
+        "Stay on marked paths and use designated parking.",
+        "Keep well back from waves and unstable cliffs.",
+        "Respect private land, wildlife and bathing rules.",
+        "Follow authorities’ volcanic eruption and gas advisories."
+      ],
+      "donts": [
+        "Do not drive off-road; it damages fragile landscapes and is illegal.",
+        "Do not walk on glaciers or into caves without qualified guides.",
+        "Do not turn your back on the ocean at black-sand beaches.",
+        "Do not rely on old road or weather information."
+      ]
+    }
+  },
+  "landmarks": [
+    {
+      "id": "is_reykjavik",
+      "name": "Reykjavík",
+      "category": "Capital city",
+      "description": "Harbour capital with museums, public pools, restaurants and access to nearby coastal nature.",
+      "neighborhood": "Capital Region",
+      "coordinates": {
+        "lat": 64.147,
+        "lng": -21.94
+      },
+      "estimated_duration_hours": 4,
+      "tips": [
+        "Check official access, weather and transport notices before travel.",
+        "Use marked paths and follow local safety barriers."
+      ],
+      "tags": [
+        "Capital Region",
+        "Capital city"
+      ],
+      "source_id": "tourism"
+    },
+    {
+      "id": "is_thingvellir",
+      "name": "Þingvellir National Park",
+      "category": "UNESCO national park",
+      "description": "Historic parliament site and geological landscape within the Golden Circle.",
+      "neighborhood": "Southwest Iceland",
+      "coordinates": {
+        "lat": 64.255,
+        "lng": -21.13
+      },
+      "estimated_duration_hours": 4,
+      "tips": [
+        "Check official access, weather and transport notices before travel.",
+        "Use marked paths and follow local safety barriers."
+      ],
+      "tags": [
+        "Southwest Iceland",
+        "UNESCO national park"
+      ],
+      "source_id": "unesco"
+    },
+    {
+      "id": "is_geysir",
+      "name": "Geysir geothermal area",
+      "category": "Geothermal landscape",
+      "description": "Geothermal field where Strokkur erupts regularly; remain behind safety barriers.",
+      "neighborhood": "South Iceland",
+      "coordinates": {
+        "lat": 64.31,
+        "lng": -20.302
+      },
+      "estimated_duration_hours": 4,
+      "tips": [
+        "Check official access, weather and transport notices before travel.",
+        "Use marked paths and follow local safety barriers."
+      ],
+      "tags": [
+        "South Iceland",
+        "Geothermal landscape"
+      ],
+      "source_id": "tourism"
+    },
+    {
+      "id": "is_gullfoss",
+      "name": "Gullfoss waterfall",
+      "category": "Waterfall",
+      "description": "Two-stage waterfall on the Hvítá river and a key Golden Circle stop.",
+      "neighborhood": "South Iceland",
+      "coordinates": {
+        "lat": 64.327,
+        "lng": -20.12
+      },
+      "estimated_duration_hours": 4,
+      "tips": [
+        "Check official access, weather and transport notices before travel.",
+        "Use marked paths and follow local safety barriers."
+      ],
+      "tags": [
+        "South Iceland",
+        "Waterfall"
+      ],
+      "source_id": "tourism"
+    },
+    {
+      "id": "is_skogafoss",
+      "name": "Skógafoss",
+      "category": "Waterfall",
+      "description": "Large south-coast waterfall with a stairway viewpoint and nearby trail access.",
+      "neighborhood": "South Iceland",
+      "coordinates": {
+        "lat": 63.532,
+        "lng": -19.512
+      },
+      "estimated_duration_hours": 4,
+      "tips": [
+        "Check official access, weather and transport notices before travel.",
+        "Use marked paths and follow local safety barriers."
+      ],
+      "tags": [
+        "South Iceland",
+        "Waterfall"
+      ],
+      "source_id": "south"
+    },
+    {
+      "id": "is_reynisfjara",
+      "name": "Reynisfjara black-sand beach",
+      "category": "Coastal landscape",
+      "description": "Black-sand beach with basalt columns and powerful waves near Vík.",
+      "neighborhood": "South Iceland",
+      "coordinates": {
+        "lat": 63.404,
+        "lng": -19.045
+      },
+      "estimated_duration_hours": 4,
+      "tips": [
+        "Check official access, weather and transport notices before travel.",
+        "Use marked paths and follow local safety barriers."
+      ],
+      "tags": [
+        "South Iceland",
+        "Coastal landscape"
+      ],
+      "source_id": "south"
+    },
+    {
+      "id": "is_jokulsarlon",
+      "name": "Jökulsárlón glacier lagoon",
+      "category": "Glacial lagoon",
+      "description": "Glacial lagoon near Vatnajökull with changing ice conditions and boat tours in season.",
+      "neighborhood": "Southeast Iceland",
+      "coordinates": {
+        "lat": 64.048,
+        "lng": -16.179
+      },
+      "estimated_duration_hours": 4,
+      "tips": [
+        "Check official access, weather and transport notices before travel.",
+        "Use marked paths and follow local safety barriers."
+      ],
+      "tags": [
+        "Southeast Iceland",
+        "Glacial lagoon"
+      ],
+      "source_id": "south"
+    },
+    {
+      "id": "is_snaefellsnes",
+      "name": "Snæfellsnes Peninsula",
+      "category": "Coastal region",
+      "description": "Peninsula with volcanic landscapes, fishing towns and Snæfellsjökull National Park.",
+      "neighborhood": "West Iceland",
+      "coordinates": {
+        "lat": 64.85,
+        "lng": -23.3
+      },
+      "estimated_duration_hours": 4,
+      "tips": [
+        "Check official access, weather and transport notices before travel.",
+        "Use marked paths and follow local safety barriers."
+      ],
+      "tags": [
+        "West Iceland",
+        "Coastal region"
+      ],
+      "source_id": "tourism"
+    },
+    {
+      "id": "is_akureyri",
+      "name": "Akureyri",
+      "category": "Northern city",
+      "description": "Northern Iceland city and base for nearby fjords, gardens and seasonal activities.",
+      "neighborhood": "North Iceland",
+      "coordinates": {
+        "lat": 65.683,
+        "lng": -18.11
+      },
+      "estimated_duration_hours": 4,
+      "tips": [
+        "Check official access, weather and transport notices before travel.",
+        "Use marked paths and follow local safety barriers."
+      ],
+      "tags": [
+        "North Iceland",
+        "Northern city"
+      ],
+      "source_id": "tourism"
+    },
+    {
+      "id": "is_westfjords",
+      "name": "Westfjords",
+      "category": "Remote coastal region",
+      "description": "Remote fjords, small communities and coastal nature in northwest Iceland.",
+      "neighborhood": "Westfjords",
+      "coordinates": {
+        "lat": 65.9,
+        "lng": -22.0
+      },
+      "estimated_duration_hours": 4,
+      "tips": [
+        "Check official access, weather and transport notices before travel.",
+        "Use marked paths and follow local safety barriers."
+      ],
+      "tags": [
+        "Westfjords",
+        "Remote coastal region"
+      ],
+      "source_id": "tourism"
+    },
+    {
+      "id": "is_westman",
+      "name": "Vestmannaeyjar",
+      "category": "Island community",
+      "description": "South-coast archipelago with volcanic history and ferry access to Heimaey.",
+      "neighborhood": "South Iceland",
+      "coordinates": {
+        "lat": 63.437,
+        "lng": -20.267
+      },
+      "estimated_duration_hours": 4,
+      "tips": [
+        "Check official access, weather and transport notices before travel.",
+        "Use marked paths and follow local safety barriers."
+      ],
+      "tags": [
+        "South Iceland",
+        "Island community"
+      ],
+      "source_id": "south"
+    },
+    {
+      "id": "is_reykjanes",
+      "name": "Reykjanes Peninsula",
+      "category": "Volcanic peninsula",
+      "description": "Geothermal and volcanic landscapes between the airport region and Reykjavík; access can change with activity.",
+      "neighborhood": "Southwest Iceland",
+      "coordinates": {
+        "lat": 63.9,
+        "lng": -22.4
+      },
+      "estimated_duration_hours": 4,
+      "tips": [
+        "Check official access, weather and transport notices before travel.",
+        "Use marked paths and follow local safety barriers."
+      ],
+      "tags": [
+        "Southwest Iceland",
+        "Volcanic peninsula"
+      ],
+      "source_id": "tourism"
+    }
+  ],
+  "foods": [
+    {
+      "id": "is_skyr",
+      "name": "Skyr",
+      "category": "Dairy",
+      "description": "Thick cultured dairy product served plain or with berries.",
+      "where_to_try": "Grocery stores and cafés",
+      "dietary_notes": "Contains dairy; toppings vary.",
+      "source_id": "food"
+    },
+    {
+      "id": "is_kjotsupa",
+      "name": "Kjötsúpa",
+      "category": "Lamb soup",
+      "description": "Hearty lamb soup with root vegetables and herbs.",
+      "where_to_try": "Home-style cafés and restaurants",
+      "dietary_notes": "Contains lamb; broth and recipe vary.",
+      "source_id": "food"
+    },
+    {
+      "id": "is_harðfiskur",
+      "name": "Harðfiskur",
+      "category": "Dried fish",
+      "description": "Traditional dried fish snack, often eaten with butter.",
+      "where_to_try": "Markets and grocery stores",
+      "dietary_notes": "Contains fish; often served with dairy.",
+      "source_id": "food"
+    },
+    {
+      "id": "is_rugbraud",
+      "name": "Rúgbrauð",
+      "category": "Rye bread",
+      "description": "Dense, slightly sweet rye bread, sometimes baked using geothermal heat.",
+      "where_to_try": "Bakeries and restaurants",
+      "dietary_notes": "Contains rye and gluten.",
+      "source_id": "food"
+    },
+    {
+      "id": "is_plokkfiskur",
+      "name": "Plokkfiskur",
+      "category": "Fish stew",
+      "description": "Mashed fish and potatoes in a creamy sauce, often served with rye bread.",
+      "where_to_try": "Traditional restaurants",
+      "dietary_notes": "Contains fish, dairy and often wheat.",
+      "source_id": "food"
+    },
+    {
+      "id": "is_pylsa",
+      "name": "Icelandic hot dog (pylsa)",
+      "category": "Street food",
+      "description": "Hot dog often served with crispy onions, raw onions, sauces and remoulade.",
+      "where_to_try": "Hot-dog stands",
+      "dietary_notes": "Contains meat and wheat; sauces may contain egg or mustard.",
+      "source_id": "food"
+    },
+    {
+      "id": "is_arctic_char",
+      "name": "Arctic char",
+      "category": "Fish",
+      "description": "Cold-water fish served grilled, cured or smoked.",
+      "where_to_try": "Restaurants nationwide",
+      "dietary_notes": "Contains fish; preparation varies.",
+      "source_id": "food"
+    },
+    {
+      "id": "is_flatkaka",
+      "name": "Flatkökur",
+      "category": "Flatbread",
+      "description": "Thin rye flatbread often topped with butter or smoked lamb.",
+      "where_to_try": "Bakeries and cafés",
+      "dietary_notes": "Contains rye/gluten; toppings vary.",
+      "source_id": "food"
+    },
+    {
+      "id": "is_kleinur",
+      "name": "Kleinur",
+      "category": "Pastry",
+      "description": "Twisted fried dough pastry found in bakeries and cafés.",
+      "where_to_try": "Bakeries",
+      "dietary_notes": "Usually contains wheat, dairy and egg.",
+      "source_id": "food"
+    },
+    {
+      "id": "is_hjónabandssæla",
+      "name": "Hjónabandssæla",
+      "category": "Cake",
+      "description": "Oat crumble cake filled with rhubarb jam.",
+      "where_to_try": "Cafés and bakeries",
+      "dietary_notes": "May contain wheat, oats and dairy.",
+      "source_id": "food"
+    }
+  ],
+  "phrases": [
+    {
+      "id": "is_phrase_01",
+      "category": "Icelandic",
+      "english": "Hello",
+      "translated": "Halló",
+      "phonetic": "",
+      "context_tip": "Common greeting."
+    },
+    {
+      "id": "is_phrase_02",
+      "category": "Icelandic",
+      "english": "Good morning",
+      "translated": "Góðan daginn",
+      "phonetic": "",
+      "context_tip": "Polite daytime greeting."
+    },
+    {
+      "id": "is_phrase_03",
+      "category": "Icelandic",
+      "english": "Goodbye",
+      "translated": "Bless",
+      "phonetic": "",
+      "context_tip": "Common farewell."
+    },
+    {
+      "id": "is_phrase_04",
+      "category": "Icelandic",
+      "english": "Thank you",
+      "translated": "Takk fyrir",
+      "phonetic": "",
+      "context_tip": "Thank you."
+    },
+    {
+      "id": "is_phrase_05",
+      "category": "Icelandic",
+      "english": "Please / you’re welcome",
+      "translated": "Vinsamlegast / ekkert að þakka",
+      "phonetic": "",
+      "context_tip": "Phrasing depends on context."
+    },
+    {
+      "id": "is_phrase_06",
+      "category": "Icelandic",
+      "english": "Excuse me",
+      "translated": "Afsakið",
+      "phonetic": "",
+      "context_tip": "Polite way to get attention."
+    },
+    {
+      "id": "is_phrase_07",
+      "category": "Icelandic",
+      "english": "Do you speak English?",
+      "translated": "Talarðu ensku?",
+      "phonetic": "",
+      "context_tip": "Availability varies."
+    },
+    {
+      "id": "is_phrase_08",
+      "category": "Icelandic",
+      "english": "Where is the bus station?",
+      "translated": "Hvar er rútustöðin?",
+      "phonetic": "",
+      "context_tip": "Useful for intercity travel."
+    },
+    {
+      "id": "is_phrase_09",
+      "category": "Icelandic",
+      "english": "Where is the toilet?",
+      "translated": "Hvar er salernið?",
+      "phonetic": "",
+      "context_tip": "Useful at a venue."
+    },
+    {
+      "id": "is_phrase_10",
+      "category": "Icelandic",
+      "english": "Could I have the menu?",
+      "translated": "Má ég fá matseðilinn?",
+      "phonetic": "",
+      "context_tip": "Polite restaurant request."
+    },
+    {
+      "id": "is_phrase_11",
+      "category": "Icelandic",
+      "english": "Does this contain nuts?",
+      "translated": "Inniheldur þetta hnetur?",
+      "phonetic": "",
+      "context_tip": "Name allergy and ask about cross-contact."
+    },
+    {
+      "id": "is_phrase_12",
+      "category": "Icelandic",
+      "english": "I need help",
+      "translated": "Ég þarf hjálp",
+      "phonetic": "",
+      "context_tip": "Call 112 for emergencies."
+    }
+  ],
+  "facts": [
+    {
+      "id": "is_fact_01",
+      "topic": "Geography",
+      "fact": "Iceland is a volcanic North Atlantic island with remote regions and long driving distances."
+    },
+    {
+      "id": "is_fact_02",
+      "topic": "Currency",
+      "fact": "Iceland uses the Icelandic króna."
+    },
+    {
+      "id": "is_fact_03",
+      "topic": "Emergency",
+      "fact": "112 is the emergency number."
+    },
+    {
+      "id": "is_fact_04",
+      "topic": "Road safety",
+      "fact": "Road and weather conditions can change quickly; check official live notices."
+    },
+    {
+      "id": "is_fact_05",
+      "topic": "Volcanic activity",
+      "fact": "Authorities may close areas during volcanic activity; follow their directions."
+    },
+    {
+      "id": "is_fact_06",
+      "topic": "Food",
+      "fact": "Lamb, seafood, skyr and rye bread are familiar Icelandic foods."
+    },
+    {
+      "id": "is_fact_07",
+      "topic": "Daylight",
+      "fact": "Winter daylight is short and summer nights are bright."
+    },
+    {
+      "id": "is_fact_08",
+      "topic": "Nature",
+      "fact": "Fragile moss and geothermal areas should not be walked on outside marked paths."
+    }
+  ],
+  "hotels": [
+    {
+      "id": "is_area_1",
+      "name": "Reykjavík and Capital Region",
+      "neighborhood": "Reykjavík and Capital Region",
+      "tier": "Area guide",
+      "price_night": "Compare current rates with providers",
+      "rating": null,
+      "airport_distance": "Confirm route and journey time for the exact address",
+      "nearest_transit": "Check current local operator information",
+      "description": "City base with museums, pools and day tours.",
+      "tips": "Check tour pickup and current weather."
+    },
+    {
+      "id": "is_area_2",
+      "name": "Golden Circle and South",
+      "neighborhood": "Golden Circle and South",
+      "tier": "Area guide",
+      "price_night": "Compare current rates with providers",
+      "rating": null,
+      "airport_distance": "Confirm route and journey time for the exact address",
+      "nearest_transit": "Check current local operator information",
+      "description": "Geothermal sites, waterfalls and south-coast routes.",
+      "tips": "Check road and weather updates daily."
+    },
+    {
+      "id": "is_area_3",
+      "name": "North Iceland",
+      "neighborhood": "North Iceland",
+      "tier": "Area guide",
+      "price_night": "Compare current rates with providers",
+      "rating": null,
+      "airport_distance": "Confirm route and journey time for the exact address",
+      "nearest_transit": "Check current local operator information",
+      "description": "Akureyri and northern fjords with seasonal outdoor activities.",
+      "tips": "Plan long-distance transport."
+    },
+    {
+      "id": "is_area_4",
+      "name": "West Iceland and Westfjords",
+      "neighborhood": "West Iceland and Westfjords",
+      "tier": "Area guide",
+      "price_night": "Compare current rates with providers",
+      "rating": null,
+      "airport_distance": "Confirm route and journey time for the exact address",
+      "nearest_transit": "Check current local operator information",
+      "description": "Peninsulas, remote fjords and small communities.",
+      "tips": "Check seasonal roads and ferry schedules."
+    }
+  ],
+  "airports": [
+    {
+      "id": "is_air_kef",
+      "name": "Keflavík International Airport",
+      "code": "KEF",
+      "distance_to_center": "About 50 km from Reykjavík; confirm route and journey time.",
+      "express_train": "Check current Flybus and airport coach schedules.",
+      "taxi_estimate": "Use licensed providers; confirm fare and destination.",
+      "arrival_tips": "This is the main international gateway; reserve onward transport."
+    },
+    {
+      "id": "is_air_rkv",
+      "name": "Reykjavík Airport",
+      "code": "RKV",
+      "distance_to_center": "Domestic airport near the city centre.",
+      "express_train": "Check domestic flight and local bus information.",
+      "taxi_estimate": "Use licensed providers; confirm fare and destination.",
+      "arrival_tips": "Confirm which airport serves your regional flight."
+    },
+    {
+      "id": "is_air_aey",
+      "name": "Akureyri Airport",
+      "code": "AEY",
+      "distance_to_center": "Near Akureyri; onward travel depends on season.",
+      "express_train": "Check current local bus and transfer details.",
+      "taxi_estimate": "Use licensed providers; confirm fare and destination.",
+      "arrival_tips": "Verify regional flight service and weather."
+    }
+  ],
+  "content_sources": [
+    {
+      "id": "tourism",
+      "title": "Visit Iceland: The Golden Circle",
+      "url": "https://www.visiticeland.com/article/the-golden-circle/",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "south",
+      "title": "Visit Iceland: South Coast",
+      "url": "https://www.visiticeland.com/article/the-south-coast/",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "food",
+      "title": "Visit Iceland: Icelandic food culture",
+      "url": "https://www.visiticeland.com/article/enjoy-icelandic-food/",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "unesco",
+      "title": "UNESCO: Iceland",
+      "url": "https://whc.unesco.org/en/statesparties/is/",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "emergency",
+      "title": "Iceland emergency number 112",
+      "url": "https://www.112.is/en",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "roads",
+      "title": "Icelandic Road and Coastal Administration",
+      "url": "https://umferdin.is/en",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "safety",
+      "title": "SafeTravel Iceland",
+      "url": "https://safetravel.is/",
+      "checked_on": "2026-12-10"
+    }
+  ],
+  "quizzes": [
+    {
+      "id": "iceland_travel_quiz_v1",
+      "title": "Iceland Places, Food & Safety Basics",
+      "difficulty": "medium",
+      "questions": [
+        {
+          "id": "is_q01",
+          "question": "What is Iceland’s emergency number?",
+          "options": [
+            "112",
+            "911",
+            "999",
+            "110"
+          ],
+          "correct_index": 0,
+          "explanation": "112 is the emergency number."
+        },
+        {
+          "id": "is_q02",
+          "question": "Which three sights are the Golden Circle’s core stops?",
+          "options": [
+            "Þingvellir, Geysir and Gullfoss",
+            "Akureyri, Ísafjörður and Vík",
+            "Reykjavík, Keflavík and Húsavík",
+            "Skaftafell, Egilsstaðir and Borgarnes"
+          ],
+          "correct_index": 0,
+          "explanation": "These are the classic Golden Circle stops."
+        },
+        {
+          "id": "is_q03",
+          "question": "What is skyr?",
+          "options": [
+            "A cultured dairy food",
+            "Dried fish",
+            "Rye bread",
+            "Lamb soup"
+          ],
+          "correct_index": 0,
+          "explanation": "Skyr is a thick cultured dairy product."
+        },
+        {
+          "id": "is_q04",
+          "question": "What should you check before driving?",
+          "options": [
+            "Current weather and road conditions",
+            "Only fuel prices",
+            "Nothing",
+            "An old map"
+          ],
+          "correct_index": 0,
+          "explanation": "Weather and roads can change quickly."
+        },
+        {
+          "id": "is_q05",
+          "question": "What is harðfiskur?",
+          "options": [
+            "Dried fish",
+            "Hot dog",
+            "Cake",
+            "Soup"
+          ],
+          "correct_index": 0,
+          "explanation": "It is a traditional dried fish snack."
+        },
+        {
+          "id": "is_q06",
+          "question": "What is the capital of Iceland?",
+          "options": [
+            "Reykjavík",
+            "Akureyri",
+            "Vík",
+            "Höfn"
+          ],
+          "correct_index": 0,
+          "explanation": "Reykjavík is the capital."
+        },
+        {
+          "id": "is_q07",
+          "question": "What is a key safety rule at Reynisfjara?",
+          "options": [
+            "Keep well back from waves",
+            "Turn your back to the sea",
+            "Swim out to stacks",
+            "Ignore warnings"
+          ],
+          "correct_index": 0,
+          "explanation": "Sneaker waves are dangerous."
+        },
+        {
+          "id": "is_q08",
+          "question": "What does “Takk fyrir” mean?",
+          "options": [
+            "Thank you",
+            "Goodbye",
+            "Station",
+            "Help"
+          ],
+          "correct_index": 0,
+          "explanation": "It means thank you."
+        },
+        {
+          "id": "is_q09",
+          "question": "Can northern lights be guaranteed?",
+          "options": [
+            "No, they are a natural phenomenon",
+            "Yes, every night",
+            "Only in summer",
+            "Only in Reykjavík"
+          ],
+          "correct_index": 0,
+          "explanation": "Aurora sightings depend on conditions."
+        },
+        {
+          "id": "is_q10",
+          "question": "What is plokkfiskur?",
+          "options": [
+            "Fish and potato stew",
+            "Sweet bun",
+            "Cheese",
+            "Berry drink"
+          ],
+          "correct_index": 0,
+          "explanation": "It is a traditional fish dish."
+        },
+        {
+          "id": "is_q11",
+          "question": "Why check volcanic activity notices?",
+          "options": [
+            "Access and safety can change",
+            "Volcanoes never affect travel",
+            "Only for winter",
+            "It is unnecessary"
+          ],
+          "correct_index": 0,
+          "explanation": "Authorities may change access during activity."
+        },
+        {
+          "id": "is_q12",
+          "question": "What should drivers never do?",
+          "options": [
+            "Drive off-road",
+            "Use paved roads",
+            "Check road status",
+            "Follow closures"
+          ],
+          "correct_index": 0,
+          "explanation": "Off-road driving damages fragile terrain and is illegal."
+        }
+      ]
+    }
+  ]
+}
