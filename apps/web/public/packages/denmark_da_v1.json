@@ -1,0 +1,741 @@
+{
+  "manifest": {
+    "package_id": "denmark_da_v1",
+    "destination_id": "denmark",
+    "name": "Denmark",
+    "country": "Denmark",
+    "version": 1,
+    "schema_version": "1.0.0",
+    "created_at": "2026-12-10T00:00:00Z",
+    "size_bytes": 122880,
+    "checksum_sha256": "cdf7de8d01b49b5106d70cf4d03393d1a50268ce411e3ae25bace28e71908b52",
+    "checksum_file": "denmark_da_v1.sqlite",
+    "coverage_scope": "country",
+    "capabilities": {
+      "offline_fts": true,
+      "offline_maps": true,
+      "audio_phrases": false
+    }
+  },
+  "overview": {
+    "tagline": "Design cities, island coastlines and a strong everyday food culture.",
+    "summary": "Country-level starter guide to Denmark proper in Europe. Greenland and the Faroe Islands are self-governing parts of the Kingdom with distinct geography and travel needs; they are not covered here. Denmark is compact but bridge, rail and ferry schedules change. Check current operator, weather and seasonal access information.",
+    "currency": {
+      "name": "Danish krone",
+      "code": "DKK",
+      "symbol": "kr",
+      "tipping_culture": "Tipping is optional; service is generally included."
+    },
+    "language": "Danish is the principal language in Denmark proper. English is common in visitor settings, but availability varies. This phrase guide uses standard Danish.",
+    "timezone": "Central European Time with seasonal daylight saving.",
+    "emergency_numbers": {
+      "national_emergency": "112 (Police, fire and ambulance)",
+      "note": "Use for emergencies requiring immediate help."
+    },
+    "getting_around": "Trains link major cities; bridges and ferries connect islands. Check current rail, bridge and ferry information.",
+    "travel_permits": "Entry rules depend on nationality; check current Danish and Schengen requirements. Confirm attraction hours and reservations.",
+    "cultural_dos_and_donts": {
+      "dos": [
+        "Watch for bicycles before crossing cycle lanes.",
+        "Check ferry and bridge conditions for island trips.",
+        "Ask about allergens in open sandwiches and bakery foods.",
+        "Respect residents and protected coastal habitats."
+      ],
+      "donts": [
+        "Do not walk or stop in cycle lanes.",
+        "Do not assume Greenland and the Faroe Islands share Denmark-proper travel conditions.",
+        "Do not rely on old transport schedules."
+      ]
+    }
+  },
+  "landmarks": [
+    {
+      "id": "dk_nyhavn",
+      "name": "Nyhavn",
+      "category": "Harbour district",
+      "description": "Historic Copenhagen harbour with colourful waterfront houses and canal tours.",
+      "neighborhood": "Copenhagen",
+      "coordinates": {
+        "lat": 55.679,
+        "lng": 12.591
+      },
+      "estimated_duration_hours": 3,
+      "tips": [
+        "Check current opening, transport and weather information.",
+        "Respect marked paths, residents and protected areas."
+      ],
+      "tags": [
+        "Copenhagen",
+        "Harbour district"
+      ],
+      "source_id": "tourism"
+    },
+    {
+      "id": "dk_tivoli",
+      "name": "Tivoli Gardens",
+      "category": "Historic amusement garden",
+      "description": "Central garden and amusement park with seasonal events.",
+      "neighborhood": "Copenhagen",
+      "coordinates": {
+        "lat": 55.673,
+        "lng": 12.568
+      },
+      "estimated_duration_hours": 3,
+      "tips": [
+        "Check current opening, transport and weather information.",
+        "Respect marked paths, residents and protected areas."
+      ],
+      "tags": [
+        "Copenhagen",
+        "Historic amusement garden"
+      ],
+      "source_id": "tourism"
+    },
+    {
+      "id": "dk_kronborg",
+      "name": "Kronborg Castle",
+      "category": "UNESCO castle",
+      "description": "Renaissance castle at Helsingør, recognized on the UNESCO World Heritage List.",
+      "neighborhood": "North Zealand",
+      "coordinates": {
+        "lat": 56.039,
+        "lng": 12.621
+      },
+      "estimated_duration_hours": 3,
+      "tips": [
+        "Check current opening, transport and weather information.",
+        "Respect marked paths, residents and protected areas."
+      ],
+      "tags": [
+        "North Zealand",
+        "UNESCO castle"
+      ],
+      "source_id": "unesco"
+    },
+    {
+      "id": "dk_aarhus",
+      "name": "Aarhus",
+      "category": "City and arts",
+      "description": "Denmark’s second city, known for ARoS, Den Gamle By and its waterfront.",
+      "neighborhood": "Jutland",
+      "coordinates": {
+        "lat": 56.153,
+        "lng": 10.204
+      },
+      "estimated_duration_hours": 3,
+      "tips": [
+        "Check current opening, transport and weather information.",
+        "Respect marked paths, residents and protected areas."
+      ],
+      "tags": [
+        "Jutland",
+        "City and arts"
+      ],
+      "source_id": "tourism"
+    },
+    {
+      "id": "dk_odense",
+      "name": "Odense",
+      "category": "Historic city",
+      "description": "Funen city associated with Hans Christian Andersen and historic gardens.",
+      "neighborhood": "Funen",
+      "coordinates": {
+        "lat": 55.403,
+        "lng": 10.402
+      },
+      "estimated_duration_hours": 3,
+      "tips": [
+        "Check current opening, transport and weather information.",
+        "Respect marked paths, residents and protected areas."
+      ],
+      "tags": [
+        "Funen",
+        "Historic city"
+      ],
+      "source_id": "tourism"
+    },
+    {
+      "id": "dk_bornholm",
+      "name": "Bornholm",
+      "category": "Island landscape",
+      "description": "Baltic island with coastal scenery, round churches and smoked-food traditions.",
+      "neighborhood": "Bornholm",
+      "coordinates": {
+        "lat": 55.12,
+        "lng": 14.92
+      },
+      "estimated_duration_hours": 3,
+      "tips": [
+        "Check current opening, transport and weather information.",
+        "Respect marked paths, residents and protected areas."
+      ],
+      "tags": [
+        "Bornholm",
+        "Island landscape"
+      ],
+      "source_id": "tourism"
+    },
+    {
+      "id": "dk_roskilde",
+      "name": "Roskilde Cathedral",
+      "category": "UNESCO cathedral",
+      "description": "Gothic cathedral and royal burial site on UNESCO’s World Heritage List.",
+      "neighborhood": "Zealand",
+      "coordinates": {
+        "lat": 55.642,
+        "lng": 12.08
+      },
+      "estimated_duration_hours": 3,
+      "tips": [
+        "Check current opening, transport and weather information.",
+        "Respect marked paths, residents and protected areas."
+      ],
+      "tags": [
+        "Zealand",
+        "UNESCO cathedral"
+      ],
+      "source_id": "unesco"
+    },
+    {
+      "id": "dk_moens_klint",
+      "name": "Møns Klint",
+      "category": "Chalk cliffs",
+      "description": "White chalk cliffs and coastal trails on Møn.",
+      "neighborhood": "Møn",
+      "coordinates": {
+        "lat": 54.985,
+        "lng": 12.545
+      },
+      "estimated_duration_hours": 3,
+      "tips": [
+        "Check current opening, transport and weather information.",
+        "Respect marked paths, residents and protected areas."
+      ],
+      "tags": [
+        "Møn",
+        "Chalk cliffs"
+      ],
+      "source_id": "tourism"
+    },
+    {
+      "id": "dk_wadden",
+      "name": "Wadden Sea",
+      "category": "Tidal wetland",
+      "description": "Protected tidal landscape on Denmark’s southwest coast, part of a transnational UNESCO property.",
+      "neighborhood": "Southwest Jutland",
+      "coordinates": {
+        "lat": 55.27,
+        "lng": 8.55
+      },
+      "estimated_duration_hours": 3,
+      "tips": [
+        "Check current opening, transport and weather information.",
+        "Respect marked paths, residents and protected areas."
+      ],
+      "tags": [
+        "Southwest Jutland",
+        "Tidal wetland"
+      ],
+      "source_id": "unesco"
+    },
+    {
+      "id": "dk_skagen",
+      "name": "Skagen and Grenen",
+      "category": "Coastal headland",
+      "description": "Northern town and headland near the meeting of the Skagerrak and Kattegat.",
+      "neighborhood": "North Jutland",
+      "coordinates": {
+        "lat": 57.725,
+        "lng": 10.583
+      },
+      "estimated_duration_hours": 3,
+      "tips": [
+        "Check current opening, transport and weather information.",
+        "Respect marked paths, residents and protected areas."
+      ],
+      "tags": [
+        "North Jutland",
+        "Coastal headland"
+      ],
+      "source_id": "tourism"
+    }
+  ],
+  "foods": [
+    {
+      "id": "dk_smorrebrod",
+      "name": "Smørrebrød",
+      "category": "Open-faced sandwich",
+      "description": "Rye bread topped with fish, egg, meat or vegetables.",
+      "where_to_try": "Lunch cafés",
+      "dietary_notes": "Usually contains rye/gluten; toppings may contain fish, shellfish, egg or dairy.",
+      "source_id": "food"
+    },
+    {
+      "id": "dk_stegt_flaesk",
+      "name": "Stegt flæsk",
+      "category": "Pork dish",
+      "description": "Crisp pork served with potatoes and parsley sauce.",
+      "where_to_try": "Traditional restaurants",
+      "dietary_notes": "Contains pork; sauce may contain dairy or wheat.",
+      "source_id": "food"
+    },
+    {
+      "id": "dk_frikadeller",
+      "name": "Frikadeller",
+      "category": "Meat dish",
+      "description": "Pan-fried Danish meatballs, commonly made with pork or pork and veal.",
+      "where_to_try": "Home-style cafés",
+      "dietary_notes": "Usually contains meat, egg, dairy or wheat.",
+      "source_id": "food"
+    },
+    {
+      "id": "dk_danish_pastry",
+      "name": "Wienerbrød",
+      "category": "Pastry",
+      "description": "Layered pastry with fillings that vary by bakery.",
+      "where_to_try": "Bakeries",
+      "dietary_notes": "Usually contains wheat, dairy and sometimes egg or nuts.",
+      "source_id": "food"
+    },
+    {
+      "id": "dk_hotdog",
+      "name": "Danish hot dog",
+      "category": "Street food",
+      "description": "Sausage in a bun with toppings such as mustard, remoulade and onions.",
+      "where_to_try": "Street stands",
+      "dietary_notes": "Contains meat and wheat; toppings vary.",
+      "source_id": "food"
+    },
+    {
+      "id": "dk_aebleskiver",
+      "name": "Æbleskiver",
+      "category": "Seasonal pastry",
+      "description": "Small round pancake-like pastries, especially associated with Christmas.",
+      "where_to_try": "Seasonal markets",
+      "dietary_notes": "Usually contains wheat, dairy and egg.",
+      "source_id": "food"
+    },
+    {
+      "id": "dk_bornholm_herring",
+      "name": "Bornholm smoked herring",
+      "category": "Smoked fish",
+      "description": "Smoked herring is a well-known Bornholm island specialty.",
+      "where_to_try": "Bornholm smokehouses",
+      "dietary_notes": "Contains fish; ask about preparation.",
+      "source_id": "food"
+    },
+    {
+      "id": "dk_rodgrod",
+      "name": "Rødgrød med fløde",
+      "category": "Berry dessert",
+      "description": "Red-berry pudding traditionally served with cream.",
+      "where_to_try": "Cafés",
+      "dietary_notes": "May contain dairy; recipes vary.",
+      "source_id": "food"
+    }
+  ],
+  "phrases": [
+    {
+      "id": "da_phrase_01",
+      "category": "Danish",
+      "english": "Hello",
+      "translated": "Hej",
+      "phonetic": "",
+      "context_tip": "Everyday greeting."
+    },
+    {
+      "id": "da_phrase_02",
+      "category": "Danish",
+      "english": "Good morning",
+      "translated": "Godmorgen",
+      "phonetic": "",
+      "context_tip": "Morning greeting."
+    },
+    {
+      "id": "da_phrase_03",
+      "category": "Danish",
+      "english": "Goodbye",
+      "translated": "Farvel",
+      "phonetic": "",
+      "context_tip": "Polite farewell."
+    },
+    {
+      "id": "da_phrase_04",
+      "category": "Danish",
+      "english": "Thank you",
+      "translated": "Tak",
+      "phonetic": "",
+      "context_tip": "Common thanks."
+    },
+    {
+      "id": "da_phrase_05",
+      "category": "Danish",
+      "english": "Please / you’re welcome",
+      "translated": "Vær så venlig / selv tak",
+      "phonetic": "",
+      "context_tip": "Wording depends on context."
+    },
+    {
+      "id": "da_phrase_06",
+      "category": "Danish",
+      "english": "Excuse me",
+      "translated": "Undskyld",
+      "phonetic": "",
+      "context_tip": "Get attention or apologize."
+    },
+    {
+      "id": "da_phrase_07",
+      "category": "Danish",
+      "english": "Do you speak English?",
+      "translated": "Taler du engelsk?",
+      "phonetic": "",
+      "context_tip": "Availability varies."
+    },
+    {
+      "id": "da_phrase_08",
+      "category": "Danish",
+      "english": "Where is the station?",
+      "translated": "Hvor ligger stationen?",
+      "phonetic": "",
+      "context_tip": "Ask for directions."
+    },
+    {
+      "id": "da_phrase_09",
+      "category": "Danish",
+      "english": "Where is the toilet?",
+      "translated": "Hvor er toilettet?",
+      "phonetic": "",
+      "context_tip": "Useful at a venue."
+    },
+    {
+      "id": "da_phrase_10",
+      "category": "Danish",
+      "english": "May I have the menu?",
+      "translated": "Må jeg bede om menukortet?",
+      "phonetic": "",
+      "context_tip": "Polite restaurant request."
+    },
+    {
+      "id": "da_phrase_11",
+      "category": "Danish",
+      "english": "Does this contain nuts?",
+      "translated": "Indeholder det nødder?",
+      "phonetic": "",
+      "context_tip": "Name allergy and ask about cross-contact."
+    },
+    {
+      "id": "da_phrase_12",
+      "category": "Danish",
+      "english": "I need help",
+      "translated": "Jeg har brug for hjælp",
+      "phonetic": "",
+      "context_tip": "For emergencies call 112."
+    }
+  ],
+  "facts": [
+    {
+      "id": "da_fact_01",
+      "topic": "Geography",
+      "fact": "Denmark proper includes Jutland and many islands linked by bridges and ferries."
+    },
+    {
+      "id": "da_fact_02",
+      "topic": "Kingdom",
+      "fact": "Greenland and Faroe Islands have distinct local travel contexts."
+    },
+    {
+      "id": "da_fact_03",
+      "topic": "Language",
+      "fact": "Danish is the principal language in Denmark proper."
+    },
+    {
+      "id": "da_fact_04",
+      "topic": "Currency",
+      "fact": "Denmark uses DKK, not the euro."
+    },
+    {
+      "id": "da_fact_05",
+      "topic": "Cycling",
+      "fact": "Bicycle traffic is common; keep cycle lanes clear."
+    },
+    {
+      "id": "da_fact_06",
+      "topic": "Food",
+      "fact": "Smørrebrød means an open-faced sandwich; toppings vary."
+    },
+    {
+      "id": "da_fact_07",
+      "topic": "Coasts",
+      "fact": "Follow local weather and safety notices at cliffs and beaches."
+    },
+    {
+      "id": "da_fact_08",
+      "topic": "Emergency",
+      "fact": "112 is the emergency number."
+    }
+  ],
+  "hotels": [
+    {
+      "id": "dk_area_1",
+      "name": "Copenhagen and Zealand",
+      "neighborhood": "Copenhagen and Zealand",
+      "tier": "Area guide",
+      "price_night": "Compare current rates with providers",
+      "rating": null,
+      "airport_distance": "Confirm route and journey time for the exact address",
+      "nearest_transit": "Check current local operator information",
+      "description": "City museums, harbour districts and rail-linked day trips.",
+      "tips": "Check museum bookings, cycle rules and rail notices."
+    },
+    {
+      "id": "dk_area_2",
+      "name": "Aarhus and Jutland",
+      "neighborhood": "Aarhus and Jutland",
+      "tier": "Area guide",
+      "price_night": "Compare current rates with providers",
+      "rating": null,
+      "airport_distance": "Confirm route and journey time for the exact address",
+      "nearest_transit": "Check current local operator information",
+      "description": "Arts, historic streets and west-coast travel connections.",
+      "tips": "Compare rail and ferry services."
+    },
+    {
+      "id": "dk_area_3",
+      "name": "Funen and Odense",
+      "neighborhood": "Funen and Odense",
+      "tier": "Area guide",
+      "price_night": "Compare current rates with providers",
+      "rating": null,
+      "airport_distance": "Confirm route and journey time for the exact address",
+      "nearest_transit": "Check current local operator information",
+      "description": "Historic towns and cultural sites.",
+      "tips": "Check train schedules and venue hours."
+    },
+    {
+      "id": "dk_area_4",
+      "name": "Bornholm",
+      "neighborhood": "Bornholm",
+      "tier": "Area guide",
+      "price_night": "Compare current rates with providers",
+      "rating": null,
+      "airport_distance": "Confirm route and journey time for the exact address",
+      "nearest_transit": "Check current local operator information",
+      "description": "Baltic island landscapes and local food.",
+      "tips": "Book ferry or air travel in peak periods."
+    }
+  ],
+  "airports": [
+    {
+      "id": "dk_air_cph",
+      "name": "Copenhagen Airport",
+      "code": "CPH",
+      "distance_to_center": "Connected to Copenhagen by rail and metro; check current route.",
+      "express_train": "Check current metro and rail schedules.",
+      "taxi_estimate": "Use official ranks or licensed providers; confirm fare and destination.",
+      "arrival_tips": "Confirm terminal and city-bound platform."
+    },
+    {
+      "id": "dk_air_bll",
+      "name": "Billund Airport",
+      "code": "BLL",
+      "distance_to_center": "Journey varies by destination in central Jutland.",
+      "express_train": "Check airport bus and rail connections.",
+      "taxi_estimate": "Use official ranks or licensed providers; confirm fare and destination.",
+      "arrival_tips": "Confirm coach stop and schedule."
+    },
+    {
+      "id": "dk_air_aar",
+      "name": "Aarhus Airport",
+      "code": "AAR",
+      "distance_to_center": "Outside Aarhus; confirm route and journey time.",
+      "express_train": "Check current airport bus connections.",
+      "taxi_estimate": "Use official ranks or licensed providers; confirm fare and destination.",
+      "arrival_tips": "Confirm timetable before travel."
+    }
+  ],
+  "content_sources": [
+    {
+      "id": "tourism",
+      "title": "VisitDenmark: Destinations",
+      "url": "https://www.visitdenmark.com/denmark/destinations",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "food",
+      "title": "VisitDenmark: Traditional Danish foods",
+      "url": "https://www.visitdenmark.com/denmark/things-to-do/eat-drink/traditional-danish-food",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "unesco",
+      "title": "UNESCO: Denmark",
+      "url": "https://whc.unesco.org/en/statesparties/DK/",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "transport",
+      "title": "VisitDenmark: Getting to Denmark",
+      "url": "https://www.visitdenmark.com/denmark/plan-your-trip/how-get-denmark",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "emergency",
+      "title": "Danish Police: Emergency number 112",
+      "url": "https://politi.dk/en/contact-the-police/emergency-112",
+      "checked_on": "2026-12-10"
+    }
+  ],
+  "quizzes": [
+    {
+      "id": "denmark_travel_quiz_v1",
+      "title": "Denmark Places, Food & Travel Basics",
+      "difficulty": "medium",
+      "questions": [
+        {
+          "id": "da_q01",
+          "question": "What is Denmark’s emergency number?",
+          "options": [
+            "112",
+            "911",
+            "999",
+            "110"
+          ],
+          "correct_index": 0,
+          "explanation": "112 is the emergency number."
+        },
+        {
+          "id": "da_q02",
+          "question": "What is smørrebrød?",
+          "options": [
+            "Open-faced sandwich",
+            "Soup",
+            "Pastry",
+            "Fish stew"
+          ],
+          "correct_index": 0,
+          "explanation": "It is an open-faced sandwich, often on rye."
+        },
+        {
+          "id": "da_q03",
+          "question": "Which city is Denmark’s capital?",
+          "options": [
+            "Copenhagen",
+            "Aarhus",
+            "Odense",
+            "Aalborg"
+          ],
+          "correct_index": 0,
+          "explanation": "Copenhagen is the capital."
+        },
+        {
+          "id": "da_q04",
+          "question": "Which UNESCO castle is in Helsingør?",
+          "options": [
+            "Kronborg",
+            "Rosenborg",
+            "Amalienborg",
+            "Egeskov"
+          ],
+          "correct_index": 0,
+          "explanation": "Kronborg is a World Heritage property."
+        },
+        {
+          "id": "da_q05",
+          "question": "What does “Tak” mean?",
+          "options": [
+            "Thank you",
+            "Goodbye",
+            "Station",
+            "Please"
+          ],
+          "correct_index": 0,
+          "explanation": "Tak means thank you."
+        },
+        {
+          "id": "da_q06",
+          "question": "What should pedestrians watch for?",
+          "options": [
+            "Bicycles and cycle lanes",
+            "Only boats",
+            "Reindeer",
+            "Nothing"
+          ],
+          "correct_index": 0,
+          "explanation": "Cycling is common in Danish cities."
+        },
+        {
+          "id": "da_q07",
+          "question": "What should you do before a tidal-flat walk?",
+          "options": [
+            "Use authorized guidance and check tides",
+            "Walk at any time",
+            "Ignore weather",
+            "Leave marked routes"
+          ],
+          "correct_index": 0,
+          "explanation": "Tides can make the Wadden Sea hazardous."
+        },
+        {
+          "id": "da_q08",
+          "question": "Which town is associated with Hans Christian Andersen?",
+          "options": [
+            "Odense",
+            "Aarhus",
+            "Aalborg",
+            "Esbjerg"
+          ],
+          "correct_index": 0,
+          "explanation": "Odense is on Funen."
+        },
+        {
+          "id": "da_q09",
+          "question": "What currency is used in Denmark?",
+          "options": [
+            "Danish krone",
+            "Euro",
+            "Swedish krona",
+            "Norwegian krone"
+          ],
+          "correct_index": 0,
+          "explanation": "Denmark uses DKK."
+        },
+        {
+          "id": "da_q10",
+          "question": "What is an æbleskive?",
+          "options": [
+            "Round pancake-like pastry",
+            "Fish",
+            "Cheese",
+            "Rye loaf"
+          ],
+          "correct_index": 0,
+          "explanation": "It is a seasonal sweet."
+        },
+        {
+          "id": "da_q11",
+          "question": "What should you check for Bornholm?",
+          "options": [
+            "Ferry or flight schedules",
+            "Metro schedules",
+            "Mountain passes",
+            "No travel details"
+          ],
+          "correct_index": 0,
+          "explanation": "Island transport needs advance planning."
+        },
+        {
+          "id": "da_q12",
+          "question": "What is beyond this guide’s scope?",
+          "options": [
+            "Greenland and Faroe Islands detail",
+            "Copenhagen",
+            "Odense",
+            "Bornholm"
+          ],
+          "correct_index": 0,
+          "explanation": "This guide focuses on Denmark proper."
+        }
+      ]
+    }
+  ]
+}
