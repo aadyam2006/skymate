@@ -4,6 +4,20 @@
   "type": "object",
   "required": ["manifest", "overview", "landmarks", "foods", "phrases", "quizzes", "facts"],
   "properties": {
+    "content_sources": {
+      "type": "array",
+      "description": "Sources checked for the guide content; store stable titles, URLs, and review dates.",
+      "items": {
+        "type": "object",
+        "required": ["id", "title", "url", "checked_on"],
+        "properties": {
+          "id": { "type": "string" },
+          "title": { "type": "string" },
+          "url": { "type": "string", "format": "uri" },
+          "checked_on": { "type": "string", "format": "date" }
+        }
+      }
+    },
     "manifest": {
       "type": "object",
       "required": ["package_id", "destination_id", "name", "country", "version", "schema_version", "created_at", "checksum_sha256", "checksum_file", "size_bytes"],
