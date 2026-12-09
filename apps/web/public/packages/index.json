@@ -13,6 +13,7 @@
     "./packages/germany_de_v1.json",
     "./packages/goa_in_v1.json",
     "./packages/india_in_v1.json",
+    "./packages/italy_it_v1.json",
     "./packages/london_uk_v1.json",
     "./packages/mexico_es_v1.json",
     "./packages/new_zealand_en_v1.json",
@@ -440,6 +441,21 @@
       "database_file": "india_in_v1.sqlite",
       "checksum_sha256": "ad171a9bf137816d6e98dee55142daa3e00548a643dcc0ef5afdb8112c6e2d25",
       "size_bytes": 131072,
+      "image_assets": []
+    },
+    {
+      "destination_id": "italy",
+      "package_id": "italy_it_v1",
+      "name": "Italy",
+      "country": "Italy",
+      "region": null,
+      "coverage_scope": "country",
+      "version": 1,
+      "folder": "italy",
+      "manifest_file": "italy_it_v1.json",
+      "database_file": "italy_it_v1.sqlite",
+      "checksum_sha256": "760841824a4ac982ca5fff9c1de225dcff27554829c9f46150a62e3dce458348",
+      "size_bytes": 139264,
       "image_assets": []
     },
     {

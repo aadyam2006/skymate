@@ -1,0 +1,829 @@
+{
+  "manifest": {
+    "package_id": "italy_it_v1",
+    "destination_id": "italy",
+    "name": "Italy",
+    "country": "Italy",
+    "version": 1,
+    "schema_version": "1.0.0",
+    "created_at": "2026-12-10T00:00:00Z",
+    "size_bytes": 139264,
+    "checksum_sha256": "760841824a4ac982ca5fff9c1de225dcff27554829c9f46150a62e3dce458348",
+    "checksum_file": "italy_it_v1.sqlite",
+    "coverage_scope": "country",
+    "capabilities": {
+      "offline_fts": true,
+      "offline_maps": true,
+      "audio_phrases": false
+    }
+  },
+  "overview": {
+    "tagline": "Ancient cities, regional traditions, island landscapes and extraordinary food diversity.",
+    "summary": "A country-level starter guide across mainland Italy, Sicily and Sardinia. Regions are not interchangeable: local food, transport and customs vary widely, and distances between destinations are large. Check current official transport, site, weather and access information. Italian is the main language; this pack uses practical standard Italian.",
+    "currency": {
+      "name": "Euro",
+      "code": "EUR",
+      "symbol": "€",
+      "tipping_culture": "Service charges and tipping practices vary by restaurant and region. Check the bill; a tip is optional and this guide does not assume a universal percentage."
+    },
+    "language": "Italian is the national language, with regional languages and varieties also used. This pack provides basic standard Italian phrases; pronunciation and vocabulary can vary locally.",
+    "timezone": "Italy uses Central European Time and observes daylight saving seasonally. Confirm local time for your itinerary.",
+    "emergency_numbers": {
+      "national_emergency": "112 (European emergency number)",
+      "note": "112 reaches emergency services in Italy; use it for urgent situations."
+    },
+    "getting_around": "High-speed and regional rail, buses, ferries, urban transit and domestic flights connect destinations. Island and rural routes may require advance planning. Confirm operator schedules, strike notices, accessibility and local service changes.",
+    "travel_permits": "Entry requirements depend on nationality and trip details; check current Italian and Schengen guidance. Museums, churches, archaeological areas, coastal paths and protected landscapes may require timed tickets, reservations or have seasonal restrictions.",
+    "cultural_dos_and_donts": {
+      "dos": [
+        "Greet politely with “Buongiorno” or “Buonasera” in shops and formal settings.",
+        "Dress respectfully when entering churches and follow posted rules.",
+        "Book timed-entry attractions through official channels where required.",
+        "Ask restaurant staff about ingredients, allergens and cross-contact.",
+        "Use official trail, weather, transport and coastal safety notices."
+      ],
+      "donts": [
+        "Do not assume dishes or customs are identical across regions.",
+        "Do not sit, eat or climb on protected monuments or fountains where prohibited.",
+        "Do not enter churches during services as a tourist or photograph where forbidden.",
+        "Do not rely on old screenshots for train schedules, strikes, closures or ticket rules.",
+        "Do not assume a dish is allergy-safe based on its name alone."
+      ]
+    }
+  },
+  "landmarks": [
+    {
+      "id": "colosseum",
+      "name": "Colosseum and Roman Forum",
+      "category": "Archaeological area",
+      "description": "A major archaeological landscape in central Rome and part of the Historic Centre of Rome UNESCO property.",
+      "neighborhood": "Rome, Lazio",
+      "coordinates": {
+        "lat": 41.8902,
+        "lng": 12.4922
+      },
+      "estimated_duration_hours": 3,
+      "tips": [
+        "Use official timed tickets and follow conservation barriers.",
+        "Check current official access, transport and opening information before visiting."
+      ],
+      "tags": [
+        "Rome",
+        "Archaeological area"
+      ],
+      "source_id": "unesco_italy"
+    },
+    {
+      "id": "venice",
+      "name": "Venice and its Lagoon",
+      "category": "Historic city and lagoon",
+      "description": "A historic city built across lagoon islands, recognized with its lagoon as a UNESCO World Heritage property.",
+      "neighborhood": "Veneto",
+      "coordinates": {
+        "lat": 45.4408,
+        "lng": 12.3155
+      },
+      "estimated_duration_hours": 3,
+      "tips": [
+        "Check official city access measures and vaporetto schedules; keep clear of canals.",
+        "Check current official access, transport and opening information before visiting."
+      ],
+      "tags": [
+        "Veneto",
+        "Historic city and lagoon"
+      ],
+      "source_id": "unesco_italy"
+    },
+    {
+      "id": "florence",
+      "name": "Florence historic centre",
+      "category": "Historic city centre",
+      "description": "A Renaissance city centre listed by UNESCO, with museums and monuments that often use timed entry.",
+      "neighborhood": "Tuscany",
+      "coordinates": {
+        "lat": 43.7696,
+        "lng": 11.2558
+      },
+      "estimated_duration_hours": 3,
+      "tips": [
+        "Reserve major museums through official providers and expect busy pedestrian streets.",
+        "Check current official access, transport and opening information before visiting."
+      ],
+      "tags": [
+        "Tuscany",
+        "Historic city centre"
+      ],
+      "source_id": "unesco_italy"
+    },
+    {
+      "id": "pisa",
+      "name": "Piazza del Duomo, Pisa",
+      "category": "Historic religious complex",
+      "description": "A UNESCO-listed complex including the cathedral, baptistery, cemetery and leaning tower.",
+      "neighborhood": "Tuscany",
+      "coordinates": {
+        "lat": 43.723,
+        "lng": 10.3966
+      },
+      "estimated_duration_hours": 3,
+      "tips": [
+        "Check tower entry rules and timed tickets before visiting.",
+        "Check current official access, transport and opening information before visiting."
+      ],
+      "tags": [
+        "Tuscany",
+        "Historic religious complex"
+      ],
+      "source_id": "unesco_italy"
+    },
+    {
+      "id": "cinque_terre",
+      "name": "Cinque Terre",
+      "category": "Coastal villages and protected landscape",
+      "description": "Five coastal villages connected by rail, sea and hiking routes; path access can change.",
+      "neighborhood": "Liguria",
+      "coordinates": {
+        "lat": 44.1461,
+        "lng": 9.6439
+      },
+      "estimated_duration_hours": 3,
+      "tips": [
+        "Check park trail status, train timetables and seasonal visitor guidance.",
+        "Check current official access, transport and opening information before visiting."
+      ],
+      "tags": [
+        "Liguria",
+        "Coastal villages and protected landscape"
+      ],
+      "source_id": "unesco_italy"
+    },
+    {
+      "id": "dolomites",
+      "name": "Dolomites",
+      "category": "Mountain landscape",
+      "description": "A UNESCO-listed mountain landscape with routes and conditions that vary by season and elevation.",
+      "neighborhood": "Trentino-Alto Adige and Veneto",
+      "coordinates": {
+        "lat": 46.4102,
+        "lng": 11.844
+      },
+      "estimated_duration_hours": 3,
+      "tips": [
+        "Use current mountain weather and trail notices; choose routes within your ability.",
+        "Check current official access, transport and opening information before visiting."
+      ],
+      "tags": [
+        "Trentino-Alto Adige and Veneto",
+        "Mountain landscape"
+      ],
+      "source_id": "unesco_italy"
+    },
+    {
+      "id": "pompeii",
+      "name": "Pompeii Archaeological Park",
+      "category": "Archaeological site",
+      "description": "A major Roman archaeological site preserved by the eruption of Vesuvius.",
+      "neighborhood": "Campania",
+      "coordinates": {
+        "lat": 40.75,
+        "lng": 14.49
+      },
+      "estimated_duration_hours": 3,
+      "tips": [
+        "Check official entry information, heat conditions and site maps.",
+        "Check current official access, transport and opening information before visiting."
+      ],
+      "tags": [
+        "Campania",
+        "Archaeological site"
+      ],
+      "source_id": "unesco_italy"
+    },
+    {
+      "id": "amalfi",
+      "name": "Amalfi Coast",
+      "category": "Coastal cultural landscape",
+      "description": "A steep coastal landscape with historic towns, narrow roads and seasonal transport pressures.",
+      "neighborhood": "Campania",
+      "coordinates": {
+        "lat": 40.6333,
+        "lng": 14.6029
+      },
+      "estimated_duration_hours": 3,
+      "tips": [
+        "Plan bus or ferry connections ahead and follow local road and sea advisories.",
+        "Check current official access, transport and opening information before visiting."
+      ],
+      "tags": [
+        "Campania",
+        "Coastal cultural landscape"
+      ],
+      "source_id": "unesco_italy"
+    },
+    {
+      "id": "matera",
+      "name": "Sassi di Matera",
+      "category": "Historic cave settlement",
+      "description": "A historic settlement of cave dwellings and rupestrian churches recognized by UNESCO.",
+      "neighborhood": "Basilicata",
+      "coordinates": {
+        "lat": 40.6664,
+        "lng": 16.6043
+      },
+      "estimated_duration_hours": 3,
+      "tips": [
+        "Wear shoes suitable for uneven stone paths and respect residential areas.",
+        "Check current official access, transport and opening information before visiting."
+      ],
+      "tags": [
+        "Basilicata",
+        "Historic cave settlement"
+      ],
+      "source_id": "unesco_italy"
+    },
+    {
+      "id": "bologna",
+      "name": "Porticoes of Bologna",
+      "category": "Historic urban architecture",
+      "description": "Bologna’s porticoes form a UNESCO-listed urban heritage property and connect much of the city on foot.",
+      "neighborhood": "Emilia-Romagna",
+      "coordinates": {
+        "lat": 44.4949,
+        "lng": 11.3426
+      },
+      "estimated_duration_hours": 3,
+      "tips": [
+        "Follow local pedestrian and cycling signs beneath the porticoes.",
+        "Check current official access, transport and opening information before visiting."
+      ],
+      "tags": [
+        "Emilia-Romagna",
+        "Historic urban architecture"
+      ],
+      "source_id": "unesco_italy"
+    },
+    {
+      "id": "palermo",
+      "name": "Arab-Norman Palermo",
+      "category": "Historic architectural ensemble",
+      "description": "A UNESCO-listed group of Arab-Norman monuments in Palermo and nearby towns.",
+      "neighborhood": "Sicily",
+      "coordinates": {
+        "lat": 38.1157,
+        "lng": 13.3615
+      },
+      "estimated_duration_hours": 3,
+      "tips": [
+        "Check individual church and monument hours; dress respectfully.",
+        "Check current official access, transport and opening information before visiting."
+      ],
+      "tags": [
+        "Sicily",
+        "Historic architectural ensemble"
+      ],
+      "source_id": "unesco_italy"
+    },
+    {
+      "id": "ravenna",
+      "name": "Early Christian Monuments of Ravenna",
+      "category": "Mosaic and religious heritage",
+      "description": "A UNESCO-listed group of early Christian buildings known for their mosaics.",
+      "neighborhood": "Emilia-Romagna",
+      "coordinates": {
+        "lat": 44.4184,
+        "lng": 12.2035
+      },
+      "estimated_duration_hours": 3,
+      "tips": [
+        "Check combined ticket rules and opening times for each monument.",
+        "Check current official access, transport and opening information before visiting."
+      ],
+      "tags": [
+        "Emilia-Romagna",
+        "Mosaic and religious heritage"
+      ],
+      "source_id": "unesco_italy"
+    }
+  ],
+  "foods": [
+    {
+      "id": "pizza_napoletana",
+      "name": "Neapolitan pizza",
+      "category": "Pizza",
+      "description": "A soft-centered pizza baked at high heat; toppings and dough styles vary by pizzeria.",
+      "where_to_try": "Pizzerias in Naples and across Italy.",
+      "dietary_notes": "Often contains gluten and dairy; ask about toppings and cross-contact.",
+      "source_id": "italia_food"
+    },
+    {
+      "id": "carbonara",
+      "name": "Pasta alla carbonara",
+      "category": "Pasta dish",
+      "description": "A Roman pasta dish commonly made with egg, pecorino, cured pork and black pepper; recipes vary.",
+      "where_to_try": "Restaurants in Rome and Lazio.",
+      "dietary_notes": "Contains egg and dairy and commonly pork; ask about ingredients.",
+      "source_id": "italia_food"
+    },
+    {
+      "id": "risotto_milanese",
+      "name": "Risotto alla Milanese",
+      "category": "Rice dish",
+      "description": "Creamy rice associated with Milan, commonly flavored with saffron.",
+      "where_to_try": "Restaurants in Milan and Lombardy.",
+      "dietary_notes": "May contain dairy, stock, wine and animal products; confirm ingredients.",
+      "source_id": "italia_food"
+    },
+    {
+      "id": "pesto",
+      "name": "Pesto alla Genovese",
+      "category": "Sauce and pasta",
+      "description": "A Ligurian basil sauce traditionally made with basil, olive oil, cheese, pine nuts and garlic.",
+      "where_to_try": "Restaurants and shops in Liguria.",
+      "dietary_notes": "Contains pine nuts and dairy; ask about substitutions and cross-contact.",
+      "source_id": "italia_food"
+    },
+    {
+      "id": "arancini",
+      "name": "Arancini",
+      "category": "Sicilian rice snack",
+      "description": "Filled rice balls, commonly coated and fried; shapes and fillings differ across Sicily.",
+      "where_to_try": "Bakeries and bars in Sicily.",
+      "dietary_notes": "Fillings vary and may contain gluten, dairy or meat; ask before ordering.",
+      "source_id": "italia_food"
+    },
+    {
+      "id": "gelato",
+      "name": "Gelato",
+      "category": "Frozen dessert",
+      "description": "Italian-style frozen dessert served in many flavors; ingredients differ by flavor and shop.",
+      "where_to_try": "Gelaterie nationwide.",
+      "dietary_notes": "Milk, egg, nuts and other allergens vary; ask about cross-contact.",
+      "source_id": "italia_food"
+    },
+    {
+      "id": "bistecca",
+      "name": "Bistecca alla Fiorentina",
+      "category": "Tuscan grilled steak",
+      "description": "A large grilled beef steak associated with Florence and Tuscany, usually served simply.",
+      "where_to_try": "Restaurants in Florence and Tuscany.",
+      "dietary_notes": "Contains beef; ask about doneness and cooking surfaces.",
+      "source_id": "italia_food"
+    },
+    {
+      "id": "lasagna",
+      "name": "Lasagne al forno",
+      "category": "Pasta bake",
+      "description": "Layered pasta baked with sauce and other fillings; regional recipes vary widely.",
+      "where_to_try": "Restaurants and bakeries nationwide.",
+      "dietary_notes": "Often contains gluten and dairy; meat and egg vary by recipe.",
+      "source_id": "italia_food"
+    },
+    {
+      "id": "cannoli",
+      "name": "Cannoli siciliani",
+      "category": "Sicilian pastry",
+      "description": "Crisp pastry tubes filled with sweet ricotta cream, with regional variations.",
+      "where_to_try": "Pasticcerie in Sicily and beyond.",
+      "dietary_notes": "Usually contains gluten and dairy; may contain nuts.",
+      "source_id": "italia_food"
+    },
+    {
+      "id": "espresso",
+      "name": "Espresso",
+      "category": "Coffee",
+      "description": "A small concentrated coffee served at bars and cafes; local ordering customs vary.",
+      "where_to_try": "Coffee bars nationwide.",
+      "dietary_notes": "Ask about milk additions and cross-contact if needed.",
+      "source_id": "italia_food"
+    }
+  ],
+  "phrases": [
+    {
+      "id": "it_phrase_01",
+      "category": "Italian",
+      "english": "Hello (daytime)",
+      "translated": "Buongiorno",
+      "phonetic": "",
+      "context_tip": "Polite greeting used during the day."
+    },
+    {
+      "id": "it_phrase_02",
+      "category": "Italian",
+      "english": "Good evening",
+      "translated": "Buonasera",
+      "phonetic": "",
+      "context_tip": "Common evening greeting."
+    },
+    {
+      "id": "it_phrase_03",
+      "category": "Italian",
+      "english": "Goodbye",
+      "translated": "Arrivederci",
+      "phonetic": "",
+      "context_tip": "Polite farewell."
+    },
+    {
+      "id": "it_phrase_04",
+      "category": "Italian",
+      "english": "Please",
+      "translated": "Per favore",
+      "phonetic": "",
+      "context_tip": "Polite request."
+    },
+    {
+      "id": "it_phrase_05",
+      "category": "Italian",
+      "english": "Thank you",
+      "translated": "Grazie",
+      "phonetic": "",
+      "context_tip": "Everyday thank you."
+    },
+    {
+      "id": "it_phrase_06",
+      "category": "Italian",
+      "english": "Excuse me",
+      "translated": "Mi scusi",
+      "phonetic": "",
+      "context_tip": "Formal/polite way to get attention or apologize."
+    },
+    {
+      "id": "it_phrase_07",
+      "category": "Italian",
+      "english": "Do you speak English?",
+      "translated": "Parla inglese?",
+      "phonetic": "",
+      "context_tip": "Polite singular form; English availability varies."
+    },
+    {
+      "id": "it_phrase_08",
+      "category": "Italian",
+      "english": "Where is the train station?",
+      "translated": "Dov’è la stazione?",
+      "phonetic": "",
+      "context_tip": "Useful for finding a station."
+    },
+    {
+      "id": "it_phrase_09",
+      "category": "Italian",
+      "english": "The bill, please",
+      "translated": "Il conto, per favore",
+      "phonetic": "",
+      "context_tip": "Ask for the bill in a restaurant."
+    },
+    {
+      "id": "it_phrase_10",
+      "category": "Italian",
+      "english": "Does this contain nuts?",
+      "translated": "Contiene frutta a guscio?",
+      "phonetic": "",
+      "context_tip": "Explain the allergy and ask about cross-contact."
+    },
+    {
+      "id": "it_phrase_11",
+      "category": "Italian",
+      "english": "I am allergic to…",
+      "translated": "Sono allergico/a a…",
+      "phonetic": "",
+      "context_tip": "Use allergico if masculine and allergica if feminine; name the allergen clearly."
+    },
+    {
+      "id": "it_phrase_12",
+      "category": "Italian",
+      "english": "A table for two, please",
+      "translated": "Un tavolo per due, per favore",
+      "phonetic": "",
+      "context_tip": "Useful when asking for a table."
+    },
+    {
+      "id": "it_phrase_13",
+      "category": "Italian",
+      "english": "Where is the bathroom?",
+      "translated": "Dov’è il bagno?",
+      "phonetic": "",
+      "context_tip": "Common way to ask for the restroom."
+    },
+    {
+      "id": "it_phrase_14",
+      "category": "Italian",
+      "english": "I need help",
+      "translated": "Ho bisogno di aiuto",
+      "phonetic": "",
+      "context_tip": "For an emergency, call 112."
+    }
+  ],
+  "quizzes": [
+    {
+      "id": "italy_travel_quiz_v1",
+      "title": "Italy Regions, Food & Travel Basics",
+      "difficulty": "medium",
+      "questions": [
+        {
+          "id": "it_q01",
+          "question": "Which number is the European emergency number used in Italy?",
+          "options": [
+            "112",
+            "911",
+            "999",
+            "111"
+          ],
+          "correct_index": 0,
+          "explanation": "112 is the EU-wide emergency number and is used in Italy."
+        },
+        {
+          "id": "it_q02",
+          "question": "Which city is associated with “pasta alla carbonara”?",
+          "options": [
+            "Rome",
+            "Venice",
+            "Turin",
+            "Palermo"
+          ],
+          "correct_index": 0,
+          "explanation": "Carbonara is strongly associated with Roman cuisine, though recipes vary."
+        },
+        {
+          "id": "it_q03",
+          "question": "Where is the Colosseum?",
+          "options": [
+            "Rome",
+            "Florence",
+            "Pisa",
+            "Bologna"
+          ],
+          "correct_index": 0,
+          "explanation": "The Colosseum is in Rome."
+        },
+        {
+          "id": "it_q04",
+          "question": "What does “Dov’è la stazione?” mean?",
+          "options": [
+            "Where is the train station?",
+            "Where is the hotel?",
+            "How much is it?",
+            "Good evening"
+          ],
+          "correct_index": 0,
+          "explanation": "Stazione means station."
+        },
+        {
+          "id": "it_q05",
+          "question": "Which food may contain pine nuts and cheese?",
+          "options": [
+            "Pesto alla Genovese",
+            "Gelato always",
+            "Espresso",
+            "Arancini always"
+          ],
+          "correct_index": 0,
+          "explanation": "Traditional Genovese pesto includes pine nuts and cheese; check each recipe."
+        },
+        {
+          "id": "it_q06",
+          "question": "Which site is known for its leaning tower?",
+          "options": [
+            "Piazza del Duomo, Pisa",
+            "Sassi di Matera",
+            "Pompeii",
+            "Ravenna"
+          ],
+          "correct_index": 0,
+          "explanation": "Pisa’s Piazza del Duomo includes the leaning tower."
+        },
+        {
+          "id": "it_q07",
+          "question": "What should you check before hiking in Cinque Terre?",
+          "options": [
+            "Official trail status",
+            "Only restaurant menus",
+            "Nothing",
+            "Old social posts"
+          ],
+          "correct_index": 0,
+          "explanation": "Trail sections can close or change; check official park notices."
+        },
+        {
+          "id": "it_q08",
+          "question": "What is a cannolo commonly filled with?",
+          "options": [
+            "Sweet ricotta cream",
+            "Seafood",
+            "Pesto",
+            "Coffee beans"
+          ],
+          "correct_index": 0,
+          "explanation": "Cannoli are crisp pastry shells commonly filled with sweet ricotta."
+        },
+        {
+          "id": "it_q09",
+          "question": "What should visitors wear in religious sites?",
+          "options": [
+            "Follow posted dress guidance",
+            "Ignore signs",
+            "Swimwear",
+            "Nothing special anywhere"
+          ],
+          "correct_index": 0,
+          "explanation": "Dress respectfully and follow each site’s visitor rules."
+        },
+        {
+          "id": "it_q10",
+          "question": "Which region is associated with Neapolitan pizza?",
+          "options": [
+            "Campania",
+            "Liguria",
+            "Lombardy",
+            "Umbria"
+          ],
+          "correct_index": 0,
+          "explanation": "Neapolitan pizza is associated with Naples in Campania."
+        },
+        {
+          "id": "it_q11",
+          "question": "Where are the Sassi di Matera?",
+          "options": [
+            "Basilicata",
+            "Sicily",
+            "Veneto",
+            "Piedmont"
+          ],
+          "correct_index": 0,
+          "explanation": "Matera is in Basilicata."
+        },
+        {
+          "id": "it_q12",
+          "question": "What is a good approach to food allergies?",
+          "options": [
+            "Ask about ingredients and cross-contact",
+            "Rely only on dish names",
+            "Assume shared fryers are safe",
+            "Ask after eating"
+          ],
+          "correct_index": 0,
+          "explanation": "Recipes and preparation differ; ask restaurant staff before ordering."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "id": "it_fact_01",
+      "topic": "Emergency",
+      "fact": "112 is Italy’s European emergency number."
+    },
+    {
+      "id": "it_fact_02",
+      "topic": "Geography",
+      "fact": "Italy includes mainland regions, Sicily and Sardinia; travel between them may require ferries or flights."
+    },
+    {
+      "id": "it_fact_03",
+      "topic": "Food",
+      "fact": "Italian food culture is highly regional; a dish can have many local and family variations."
+    },
+    {
+      "id": "it_fact_04",
+      "topic": "Language",
+      "fact": "Italian is the national language, alongside regional languages and varieties."
+    },
+    {
+      "id": "it_fact_05",
+      "topic": "Heritage",
+      "fact": "UNESCO lists heritage properties across Italy’s regions."
+    },
+    {
+      "id": "it_fact_06",
+      "topic": "Transport",
+      "fact": "Rail services differ by route and operator; check schedules and disruption notices."
+    },
+    {
+      "id": "it_fact_07",
+      "topic": "Coast",
+      "fact": "Coastal paths, ferries and swimming conditions vary by season and weather."
+    },
+    {
+      "id": "it_fact_08",
+      "topic": "Mountains",
+      "fact": "Alpine conditions can change quickly; check local mountain forecasts and trail status."
+    }
+  ],
+  "hotels": [
+    {
+      "id": "it_area_rome",
+      "name": "Rome and Lazio",
+      "neighborhood": "Rome and Lazio",
+      "tier": "Area guide",
+      "price_night": "Compare current rates with providers",
+      "rating": null,
+      "airport_distance": "Confirm route and journey time for the exact address",
+      "nearest_transit": "Check current local operator information",
+      "description": "Historic-city base for archaeological sites, churches and regional rail connections.",
+      "tips": "Check timed tickets, walking distances and transport notices."
+    },
+    {
+      "id": "it_area_tuscany",
+      "name": "Florence and Tuscany",
+      "neighborhood": "Florence and Tuscany",
+      "tier": "Area guide",
+      "price_night": "Compare current rates with providers",
+      "rating": null,
+      "airport_distance": "Confirm route and journey time for the exact address",
+      "nearest_transit": "Check current local operator information",
+      "description": "Base for Florence, historic towns and regional journeys.",
+      "tips": "Plan trains or road transport between towns; book major museums."
+    },
+    {
+      "id": "it_area_north_italy",
+      "name": "Venice and northern Italy",
+      "neighborhood": "Venice and northern Italy",
+      "tier": "Area guide",
+      "price_night": "Compare current rates with providers",
+      "rating": null,
+      "airport_distance": "Confirm route and journey time for the exact address",
+      "nearest_transit": "Check current local operator information",
+      "description": "A broad area with lagoon, mountain and urban destinations.",
+      "tips": "Check local access rules, seasonal conditions and transit."
+    },
+    {
+      "id": "it_area_sicily_sardinia",
+      "name": "Sicily and Sardinia",
+      "neighborhood": "Sicily and Sardinia",
+      "tier": "Area guide",
+      "price_night": "Compare current rates with providers",
+      "rating": null,
+      "airport_distance": "Confirm route and journey time for the exact address",
+      "nearest_transit": "Check current local operator information",
+      "description": "Island regions with distinct towns, landscapes and connections.",
+      "tips": "Arrange flights or ferries separately and verify seasonal schedules."
+    }
+  ],
+  "airports": [
+    {
+      "id": "it_airport_fco",
+      "name": "Rome Fiumicino Airport",
+      "code": "FCO",
+      "distance_to_center": "Route and journey time vary by traffic and exact destination.",
+      "express_train": "Check current airport rail, bus and shuttle services, terminal details and operating hours.",
+      "taxi_estimate": "Use official airport taxi ranks or licensed providers; confirm destination and fare.",
+      "arrival_tips": "Confirm terminal and onward transport for Rome before arrival."
+    },
+    {
+      "id": "it_airport_mxp",
+      "name": "Milan Malpensa Airport",
+      "code": "MXP",
+      "distance_to_center": "Route and journey time vary by traffic and exact destination.",
+      "express_train": "Check current airport rail, bus and shuttle services, terminal details and operating hours.",
+      "taxi_estimate": "Use official airport taxi ranks or licensed providers; confirm destination and fare.",
+      "arrival_tips": "Confirm terminal and onward transport for Milan before arrival."
+    },
+    {
+      "id": "it_airport_vce",
+      "name": "Venice Marco Polo Airport",
+      "code": "VCE",
+      "distance_to_center": "Route and journey time vary by traffic and exact destination.",
+      "express_train": "Check current airport rail, bus and shuttle services, terminal details and operating hours.",
+      "taxi_estimate": "Use official airport taxi ranks or licensed providers; confirm destination and fare.",
+      "arrival_tips": "Confirm terminal and onward transport for Venice before arrival."
+    },
+    {
+      "id": "it_airport_nap",
+      "name": "Naples International Airport",
+      "code": "NAP",
+      "distance_to_center": "Route and journey time vary by traffic and exact destination.",
+      "express_train": "Check current airport rail, bus and shuttle services, terminal details and operating hours.",
+      "taxi_estimate": "Use official airport taxi ranks or licensed providers; confirm destination and fare.",
+      "arrival_tips": "Confirm terminal and onward transport for Naples before arrival."
+    }
+  ],
+  "content_sources": [
+    {
+      "id": "italia_tourism",
+      "title": "Italia.it: Travel to Italy and regional destinations",
+      "url": "https://www.italia.it/en/italy",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "italia_food",
+      "title": "Italia.it: Food and wine in Italy",
+      "url": "https://www.italia.it/en/italy/things-to-do/food-and-wine",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "italia_cuisine",
+      "title": "Italia.it: Italian cuisine and regional traditions",
+      "url": "https://www.italia.it/en/italy/things-to-do/italian-cuisine-unesco-heritage",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "unesco_italy",
+      "title": "UNESCO World Heritage Convention: Italy",
+      "url": "https://whc.unesco.org/en/statesparties/it",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "italy_emergency",
+      "title": "European Commission: Italy emergency management and 112",
+      "url": "https://civil-protection-humanitarian-aid.ec.europa.eu/what/civil-protection/national-disaster-management-system/italy_en",
+      "checked_on": "2026-12-10"
+    }
+  ]
+}
