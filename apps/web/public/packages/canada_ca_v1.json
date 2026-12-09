@@ -1,0 +1,827 @@
+{
+  "manifest": {
+    "package_id": "canada_ca_v1",
+    "destination_id": "canada",
+    "name": "Canada",
+    "country": "Canada",
+    "version": 1,
+    "schema_version": "1.0.0",
+    "created_at": "2026-12-09T00:00:00Z",
+    "size_bytes": 143360,
+    "checksum_sha256": "096fc2674c9831908c0f85ea883f6ec421564ea963a15dd74d343a7dd6e63e10",
+    "checksum_file": "canada_ca_v1.sqlite",
+    "capabilities": {
+      "offline_fts": true,
+      "offline_maps": true,
+      "audio_phrases": false
+    }
+  },
+  "overview": {
+    "tagline": "A vast country of lively cities, Indigenous cultures, historic districts, lakes, coastlines, and mountain parks.",
+    "summary": "This starter guide spans several provinces and regions. Distances can be very large, weather and access vary by season, and park conditions can change quickly. Check current official park, transit, and venue information before travelling.",
+    "currency": {
+      "name": "Canadian dollar",
+      "code": "CAD",
+      "symbol": "$",
+      "tipping_culture": "Tipping is common in many sit-down restaurants and service settings, but customs and service charges vary. Review the bill and choose based on the service and local context."
+    },
+    "language": "English and French are Canada's official languages; French is especially useful in Québec and some other communities. Language availability varies by region and service.",
+    "timezone": "Canada spans multiple time zones; confirm the local time zone for each stop and connection.",
+    "emergency_numbers": {
+      "police": "911 in most communities; confirm local numbers in remote areas",
+      "ambulance": "911 in most communities; confirm local numbers in remote areas",
+      "fire": "911 in most communities; confirm local numbers in remote areas"
+    },
+    "getting_around": "Canada's long distances often require domestic flights or carefully planned rail and road trips. Urban transit, intercity transport, and park access are regional; verify routes, seasonal service, and fares with the operator.",
+    "cultural_dos_and_donts": {
+      "dos": [
+        "Respect Indigenous lands, communities, and cultural sites; follow local guidance and visitor protocols.",
+        "Check weather, road, trail, wildfire, and wildlife notices before outdoor trips.",
+        "Plan long intercity distances and winter conditions realistically.",
+        "In Québec, opening with Bonjour and using a few polite French phrases is appreciated.",
+        "Check local rules before photographing people, private property, or culturally sensitive places."
+      ],
+      "donts": [
+        "Do not approach, feed, or photograph wildlife at close range; follow park safety guidance.",
+        "Do not assume mobile coverage is available in remote parks or backcountry areas.",
+        "Do not drive onto closed roads or ignore seasonal park restrictions.",
+        "Do not assume all Canadian food is the same across provinces or communities.",
+        "Do not treat Indigenous cultural practices as tourist performances; attend only experiences offered with community consent and context."
+      ]
+    }
+  },
+  "landmarks": [
+    {
+      "id": "banff_national_park",
+      "name": "Banff National Park",
+      "category": "Mountain national park",
+      "description": "Canada's first national park, established in 1885, with mountain landscapes, lakes, wildlife, and communities in the Canadian Rockies.",
+      "neighborhood": "Banff and Lake Louise, Alberta",
+      "coordinates": {
+        "lat": 51.178,
+        "lng": -115.5704
+      },
+      "estimated_duration_hours": 6,
+      "tips": [
+        "Check Parks Canada's trail, weather, wildlife, road, and closure notices on the day of travel.",
+        "Use designated routes and keep a safe distance from wildlife; conditions and access vary by season."
+      ],
+      "tags": [
+        "Alberta",
+        "Rockies",
+        "national park",
+        "outdoors"
+      ]
+    },
+    {
+      "id": "lake_louise",
+      "name": "Lake Louise",
+      "category": "Mountain lake",
+      "description": "A glacial lake in Banff National Park and one of the best-known stops in the Canadian Rockies.",
+      "neighborhood": "Lake Louise, Alberta",
+      "coordinates": {
+        "lat": 51.4254,
+        "lng": -116.1773
+      },
+      "estimated_duration_hours": 3,
+      "tips": [
+        "Parking and access are busy in peak seasons; check Parks Canada transport and parking guidance before leaving.",
+        "Mountain weather can change quickly. Check current trail and safety conditions before hiking."
+      ],
+      "tags": [
+        "Alberta",
+        "Banff",
+        "lake",
+        "mountains"
+      ]
+    },
+    {
+      "id": "niagara_falls",
+      "name": "Niagara Falls",
+      "category": "Waterfall and natural attraction",
+      "description": "A group of major waterfalls on the Canada–United States border, with viewing areas and visitor attractions on the Ontario side.",
+      "neighborhood": "Niagara Falls, Ontario",
+      "coordinates": {
+        "lat": 43.0799,
+        "lng": -79.0747
+      },
+      "estimated_duration_hours": 3,
+      "tips": [
+        "The mist can soak visitors near the water; bring a weatherproof layer for boat or close-up experiences.",
+        "Check current operating dates and tickets with Niagara Parks and the attraction operator."
+      ],
+      "tags": [
+        "Ontario",
+        "waterfall",
+        "nature"
+      ]
+    },
+    {
+      "id": "old_quebec",
+      "name": "Historic District of Old Québec",
+      "local_name": "Vieux-Québec",
+      "category": "UNESCO historic district",
+      "description": "A fortified historic district with Upper Town above the cliff and Lower Town near the harbour; UNESCO describes it as an exceptional example of a fortified colonial town.",
+      "neighborhood": "Québec City, Québec",
+      "coordinates": {
+        "lat": 46.8139,
+        "lng": -71.208
+      },
+      "estimated_duration_hours": 4,
+      "tips": [
+        "Wear comfortable shoes for steep streets and stairs between Upper and Lower Town.",
+        "Start conversations with Bonjour in French; ask before photographing residents or private spaces."
+      ],
+      "tags": [
+        "Québec",
+        "UNESCO",
+        "history",
+        "architecture"
+      ]
+    },
+    {
+      "id": "cn_tower",
+      "name": "CN Tower",
+      "category": "Observation tower",
+      "description": "A landmark observation tower in downtown Toronto with city and Lake Ontario views. Check the official operator for current hours, admission, and weather-related access.",
+      "neighborhood": "Downtown Toronto, Ontario",
+      "coordinates": {
+        "lat": 43.6426,
+        "lng": -79.3871
+      },
+      "estimated_duration_hours": 2,
+      "tips": [
+        "Reserve or check timed-entry rules directly with the operator.",
+        "Visibility depends on weather; check conditions if the view is your main reason to visit."
+      ],
+      "tags": [
+        "Ontario",
+        "Toronto",
+        "architecture",
+        "viewpoint"
+      ]
+    },
+    {
+      "id": "parliament_hill",
+      "name": "Parliament Hill",
+      "category": "Government and heritage",
+      "description": "A historic federal precinct in Canada's capital, overlooking the Ottawa River. Public access and tours are subject to current parliamentary visitor arrangements.",
+      "neighborhood": "Centretown, Ottawa, Ontario",
+      "coordinates": {
+        "lat": 45.4236,
+        "lng": -75.7009
+      },
+      "estimated_duration_hours": 2,
+      "tips": [
+        "Consult the Parliament of Canada visitor site for current access, tours, and security requirements.",
+        "Allow extra time for screening and public events."
+      ],
+      "tags": [
+        "Ontario",
+        "Ottawa",
+        "government",
+        "history"
+      ]
+    },
+    {
+      "id": "stanley_park",
+      "name": "Stanley Park",
+      "category": "Urban park",
+      "description": "A large waterfront park beside central Vancouver, with forest paths, shoreline views, beaches, and the Seawall route.",
+      "neighborhood": "Vancouver, British Columbia",
+      "coordinates": {
+        "lat": 49.3043,
+        "lng": -123.1443
+      },
+      "estimated_duration_hours": 3,
+      "tips": [
+        "Choose a route and distance that suit your group; the park is larger than a quick stroll suggests.",
+        "Follow local signs for cycling, walking, and wildlife areas."
+      ],
+      "tags": [
+        "British Columbia",
+        "Vancouver",
+        "park",
+        "coast"
+      ]
+    },
+    {
+      "id": "gros_morne",
+      "name": "Gros Morne National Park",
+      "category": "UNESCO national park",
+      "description": "A Newfoundland and Labrador park recognized for its dramatic coastal scenery and geological features; it is part of Canada's UNESCO World Heritage properties.",
+      "neighborhood": "Western Newfoundland",
+      "coordinates": {
+        "lat": 49.6894,
+        "lng": -57.7381
+      },
+      "estimated_duration_hours": 6,
+      "tips": [
+        "Plan transport and lodging ahead; services are spread across a large rural area.",
+        "Check Parks Canada trail, weather, and seasonal service notices before setting out."
+      ],
+      "tags": [
+        "Newfoundland and Labrador",
+        "UNESCO",
+        "coast",
+        "hiking"
+      ]
+    },
+    {
+      "id": "hopewell_rocks",
+      "name": "Hopewell Rocks",
+      "category": "Coastal geology",
+      "description": "A Bay of Fundy shoreline site known for sculpted rock formations and large tidal changes. Access to the shore depends on the tide and local conditions.",
+      "neighborhood": "Hopewell Cape, New Brunswick",
+      "coordinates": {
+        "lat": 45.8233,
+        "lng": -64.565
+      },
+      "estimated_duration_hours": 2,
+      "tips": [
+        "Check the official tide schedule and park access guidance before walking on the ocean floor.",
+        "Return to upper viewpoints well before the tide rises; never rely on an old tide chart."
+      ],
+      "tags": [
+        "New Brunswick",
+        "Bay of Fundy",
+        "coast",
+        "tides"
+      ]
+    },
+    {
+      "id": "lunenburg_old_town",
+      "name": "Old Town Lunenburg",
+      "category": "UNESCO historic town",
+      "description": "A historic Nova Scotia port town with a distinctive planned street layout and maritime heritage, recognized on UNESCO's World Heritage List.",
+      "neighborhood": "Lunenburg, Nova Scotia",
+      "coordinates": {
+        "lat": 44.3776,
+        "lng": -64.318
+      },
+      "estimated_duration_hours": 3,
+      "tips": [
+        "The old town is hilly; wear suitable shoes and allow time to explore on foot.",
+        "Check seasonal opening times for museums, boat trips, and local businesses."
+      ],
+      "tags": [
+        "Nova Scotia",
+        "UNESCO",
+        "maritime",
+        "heritage"
+      ]
+    },
+    {
+      "id": "montreal_old_port",
+      "name": "Old Port of Montréal",
+      "category": "Waterfront and historic district",
+      "description": "A waterfront visitor area beside Old Montréal with museums, public spaces, and river views. Activities and seasonal attractions vary throughout the year.",
+      "neighborhood": "Ville-Marie, Montréal, Québec",
+      "coordinates": {
+        "lat": 45.5075,
+        "lng": -73.5538
+      },
+      "estimated_duration_hours": 3,
+      "tips": [
+        "Use the official Old Port site to check which seasonal activities are operating.",
+        "A friendly Bonjour is a useful way to begin in Québec; follow the other person's language preference."
+      ],
+      "tags": [
+        "Québec",
+        "Montréal",
+        "waterfront",
+        "culture"
+      ]
+    }
+  ],
+  "foods": [
+    {
+      "id": "poutine",
+      "name": "Poutine",
+      "category": "Québec comfort food",
+      "description": "Fries topped with cheese curds and gravy; versions vary by restaurant and region.",
+      "where_to_try": "Québec diners, casse-croûtes, and restaurants; ask locals for a nearby version.",
+      "dietary_notes": "Usually contains dairy and meat-based gravy; vegetarian and vegan options vary. Ask about ingredients and cross-contact."
+    },
+    {
+      "id": "montreal_bagel",
+      "name": "Montréal-style bagel",
+      "category": "Bakery",
+      "description": "A small, dense, wood-fired bagel often finished with sesame or poppy seeds; recipes and toppings vary by bakery.",
+      "where_to_try": "Bagel bakeries and markets in Montréal.",
+      "dietary_notes": "Contains wheat and may contain sesame. Check for other allergens and shared equipment."
+    },
+    {
+      "id": "montreal_smoked_meat",
+      "name": "Montréal smoked meat sandwich",
+      "category": "Deli classic",
+      "description": "Seasoned, smoked beef served sliced in a sandwich, often with mustard and a pickle.",
+      "where_to_try": "Delis in Montréal; check current menus and wait times.",
+      "dietary_notes": "Contains meat and commonly includes wheat in the bread; ask about mustard, pickles, and other allergens."
+    },
+    {
+      "id": "butter_tart",
+      "name": "Butter tart",
+      "category": "Ontario baking",
+      "description": "A small pastry tart with a buttery, sweet filling; some versions include raisins or nuts.",
+      "where_to_try": "Bakeries, farm shops, and cafés in Ontario and elsewhere.",
+      "dietary_notes": "Typically contains wheat, dairy, and egg; fillings may include nuts or raisins. Ask the bakery."
+    },
+    {
+      "id": "nanaimo_bar",
+      "name": "Nanaimo bar",
+      "category": "British Columbia dessert",
+      "description": "A no-bake layered bar associated with Nanaimo, British Columbia, commonly made with a crumb base, custard-style centre, and chocolate top.",
+      "where_to_try": "Bakeries and cafés across British Columbia and beyond.",
+      "dietary_notes": "Often contains wheat, dairy, egg, and coconut; recipes vary and may contain nuts."
+    },
+    {
+      "id": "maple_taffy",
+      "name": "Tire d'érable (maple taffy)",
+      "category": "Québec seasonal treat",
+      "description": "Maple syrup cooled on snow or another chilled surface and rolled onto a stick; served at seasonal sugar-shack events.",
+      "where_to_try": "Québec cabanes à sucre during their operating season; check dates and reservations.",
+      "dietary_notes": "Usually maple syrup, but toppings and preparation vary. Check venue ingredients and allergen notices."
+    },
+    {
+      "id": "tourtiere",
+      "name": "Tourtière",
+      "category": "Québec regional pie",
+      "description": "A savory baked pie with a spiced filling; recipes differ across Québec and family traditions.",
+      "where_to_try": "Québec bakeries and restaurants, especially around winter holidays.",
+      "dietary_notes": "Often contains meat and wheat; ask about the filling and pastry ingredients."
+    },
+    {
+      "id": "bannock",
+      "name": "Bannock",
+      "category": "Indigenous and regional bread",
+      "description": "A bread with many forms and histories across communities. Learn about its context from Indigenous-led or community-led sources and food experiences; recipes are not uniform.",
+      "where_to_try": "Look for community-led cultural experiences, Indigenous-owned businesses, and regional menus that explain their own approach.",
+      "dietary_notes": "Ingredients vary; wheat and other allergens may be present. Ask the cook or vendor."
+    },
+    {
+      "id": "west_coast_salmon",
+      "name": "Pacific salmon",
+      "category": "West Coast seafood",
+      "description": "Salmon appears in many culinary traditions on Canada's Pacific coast; preparation and species vary by season, community, and restaurant.",
+      "where_to_try": "Seafood restaurants and community markets in coastal British Columbia; ask about species and sourcing.",
+      "dietary_notes": "Fish allergen. Check for bones, sauces, and cross-contact; respect local fishing rules and Indigenous food sovereignty."
+    }
+  ],
+  "phrases": [
+    {
+      "id": "bonjour",
+      "category": "Québec French",
+      "english": "Hello / Good day",
+      "translated": "Bonjour",
+      "phonetic": "bohn-zhoor",
+      "context_tip": "A polite greeting and useful opening in French-speaking settings, especially Québec."
+    },
+    {
+      "id": "bonsoir",
+      "category": "Québec French",
+      "english": "Good evening",
+      "translated": "Bonsoir",
+      "phonetic": "bohn-swahr",
+      "context_tip": "Use as an evening greeting in French-speaking settings."
+    },
+    {
+      "id": "svp",
+      "category": "Courtesy",
+      "english": "Please",
+      "translated": "S'il vous plaît",
+      "phonetic": "seel voo pleh",
+      "context_tip": "Polite form; often abbreviated in writing as s.v.p."
+    },
+    {
+      "id": "merci",
+      "category": "Courtesy",
+      "english": "Thank you",
+      "translated": "Merci",
+      "phonetic": "mehr-see",
+      "context_tip": "A widely understood expression of thanks."
+    },
+    {
+      "id": "merci_beaucoup",
+      "category": "Courtesy",
+      "english": "Thank you very much",
+      "translated": "Merci beaucoup",
+      "phonetic": "mehr-see boh-koo",
+      "context_tip": "A warmer or more emphatic thank-you."
+    },
+    {
+      "id": "excusez_moi",
+      "category": "Courtesy",
+      "english": "Excuse me",
+      "translated": "Excusez-moi",
+      "phonetic": "ex-kew-zay mwah",
+      "context_tip": "Polite way to get someone's attention or apologize in French."
+    },
+    {
+      "id": "parlez_vous_anglais",
+      "category": "Communication",
+      "english": "Do you speak English?",
+      "translated": "Parlez-vous anglais?",
+      "phonetic": "par-lay voo ahn-glay",
+      "context_tip": "Use politely; language availability varies by region and person."
+    },
+    {
+      "id": "je_ne_comprends_pas",
+      "category": "Communication",
+      "english": "I don't understand",
+      "translated": "Je ne comprends pas",
+      "phonetic": "zhuh nuh kohm-prahn pah",
+      "context_tip": "You can follow with 'plus lentement, s'il vous plaît' to ask for slower speech."
+    },
+    {
+      "id": "ou_sont_toilettes",
+      "category": "Getting around",
+      "english": "Where are the washrooms?",
+      "translated": "Où sont les toilettes?",
+      "phonetic": "oo sohn lay twah-let",
+      "context_tip": "Toilettes is understood; washroom is also common in English-speaking Canada."
+    },
+    {
+      "id": "combien_coute",
+      "category": "Shopping",
+      "english": "How much does it cost?",
+      "translated": "Combien ça coûte?",
+      "phonetic": "kohm-byen sah koot",
+      "context_tip": "Useful in shops and markets; ask whether tax is included in a displayed price."
+    },
+    {
+      "id": "voudrais",
+      "category": "Dining",
+      "english": "I would like...",
+      "translated": "Je voudrais...",
+      "phonetic": "zhuh voo-dreh",
+      "context_tip": "Add the item you are ordering; use s'il vous plaît to make it more polite."
+    },
+    {
+      "id": "addition",
+      "category": "Dining",
+      "english": "The bill, please",
+      "translated": "L'addition, s'il vous plaît",
+      "phonetic": "lah-dee-syohn seel voo pleh",
+      "context_tip": "Use when asking for the bill in a French-speaking restaurant."
+    },
+    {
+      "id": "appelez_911",
+      "category": "Emergency",
+      "english": "Call 911",
+      "translated": "Appelez le 911",
+      "phonetic": "ah-play luh neuf-sahnt-douz",
+      "context_tip": "Call 911 where available. Remote and backcountry areas may have limited cell service; check local emergency guidance."
+    }
+  ],
+  "quizzes": [
+    {
+      "id": "canada_travel_quiz_v1",
+      "title": "Canada Travel Basics",
+      "difficulty": "easy",
+      "questions": [
+        {
+          "id": "ca_q01",
+          "question": "What is the capital of Canada?",
+          "options": [
+            "Ottawa",
+            "Toronto",
+            "Montréal",
+            "Vancouver"
+          ],
+          "correct_index": 0,
+          "explanation": "Ottawa is Canada's capital."
+        },
+        {
+          "id": "ca_q02",
+          "question": "Which two languages are Canada's official languages?",
+          "options": [
+            "English and French",
+            "English and Spanish",
+            "French and Inuktitut",
+            "English and Cree"
+          ],
+          "correct_index": 0,
+          "explanation": "English and French are Canada's official languages; language use varies by region."
+        },
+        {
+          "id": "ca_q03",
+          "question": "What is Canada's currency?",
+          "options": [
+            "Canadian dollar",
+            "US dollar",
+            "Euro",
+            "Pound"
+          ],
+          "correct_index": 0,
+          "explanation": "Canada uses the Canadian dollar (CAD)."
+        },
+        {
+          "id": "ca_q04",
+          "question": "What is the emergency number in many Canadian communities?",
+          "options": [
+            "911",
+            "112 everywhere, including remote areas",
+            "999",
+            "110"
+          ],
+          "correct_index": 0,
+          "explanation": "911 is used in most communities, but remote coverage and local services can vary. Check local guidance."
+        },
+        {
+          "id": "ca_q05",
+          "question": "Which province is home to Banff National Park?",
+          "options": [
+            "Alberta",
+            "Ontario",
+            "Québec",
+            "Nova Scotia"
+          ],
+          "correct_index": 0,
+          "explanation": "Banff National Park is in Alberta, in the Canadian Rockies."
+        },
+        {
+          "id": "ca_q06",
+          "question": "What important planning detail applies to Moraine Lake Road?",
+          "options": [
+            "Personal vehicles are not allowed year-round",
+            "It is an urban toll road",
+            "It is open only to buses from Toronto",
+            "There are no seasonal conditions"
+          ],
+          "correct_index": 0,
+          "explanation": "Parks Canada says Moraine Lake Road is closed to personal vehicles year-round; check current shuttle and access guidance."
+        },
+        {
+          "id": "ca_q07",
+          "question": "Which city contains the Historic District of Old Québec?",
+          "options": [
+            "Québec City",
+            "Ottawa",
+            "Toronto",
+            "Halifax"
+          ],
+          "correct_index": 0,
+          "explanation": "The UNESCO-listed historic district is in Québec City."
+        },
+        {
+          "id": "ca_q08",
+          "question": "What is poutine commonly made with?",
+          "options": [
+            "Fries, cheese curds, and gravy",
+            "Bagel, salmon, and cream cheese",
+            "Bread, syrup, and berries",
+            "Potatoes, curry sauce, and sausage"
+          ],
+          "correct_index": 0,
+          "explanation": "Poutine is commonly served with fries, cheese curds, and gravy; recipes vary."
+        },
+        {
+          "id": "ca_q09",
+          "question": "What does 'Bonjour' mean?",
+          "options": [
+            "Hello / good day",
+            "Thank you",
+            "Excuse me",
+            "How much?"
+          ],
+          "correct_index": 0,
+          "explanation": "Bonjour is a French greeting meaning hello or good day."
+        },
+        {
+          "id": "ca_q10",
+          "question": "Where is Gros Morne National Park?",
+          "options": [
+            "Newfoundland and Labrador",
+            "Alberta",
+            "British Columbia",
+            "Ontario"
+          ],
+          "correct_index": 0,
+          "explanation": "Gros Morne National Park is in western Newfoundland and Labrador."
+        },
+        {
+          "id": "ca_q11",
+          "question": "What should you check before walking the shore at Hopewell Rocks?",
+          "options": [
+            "The current tide and site access guidance",
+            "The ski lift schedule",
+            "The Toronto subway map",
+            "The airport baggage rules"
+          ],
+          "correct_index": 0,
+          "explanation": "Shore access depends on tides; use current official tide and visitor information."
+        },
+        {
+          "id": "ca_q12",
+          "question": "Which is a useful safety check before hiking in a Canadian national park?",
+          "options": [
+            "Check current trail, weather, wildlife, and closure notices",
+            "Assume mobile service will work everywhere",
+            "Follow any unmarked shortcut",
+            "Use last year's closure notice"
+          ],
+          "correct_index": 0,
+          "explanation": "Park conditions change; Parks Canada advises visitors to check current conditions and safety notices."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "id": "ca_fact_capital",
+      "topic": "Capital",
+      "fact": "Ottawa is Canada's capital."
+    },
+    {
+      "id": "ca_fact_languages",
+      "topic": "Languages",
+      "fact": "English and French are Canada's official languages; day-to-day language availability differs by region."
+    },
+    {
+      "id": "ca_fact_banff",
+      "topic": "National parks",
+      "fact": "Banff National Park was established in 1885 and is Canada's first national park."
+    },
+    {
+      "id": "ca_fact_old_quebec",
+      "topic": "World Heritage",
+      "fact": "The Historic District of Old Québec was inscribed on UNESCO's World Heritage List in 1985."
+    },
+    {
+      "id": "ca_fact_gros_morne",
+      "topic": "World Heritage",
+      "fact": "Gros Morne National Park in Newfoundland and Labrador is a UNESCO World Heritage property."
+    },
+    {
+      "id": "ca_fact_bannock",
+      "topic": "Food and culture",
+      "fact": "Bannock has varied histories and forms; Parks Canada describes bannock as a staple among Indigenous peoples, while individual recipes and traditions differ."
+    },
+    {
+      "id": "ca_fact_tides",
+      "topic": "Nature and safety",
+      "fact": "The Bay of Fundy's large tidal changes affect shore access at sites such as Hopewell Rocks; check current tide information before descending."
+    },
+    {
+      "id": "ca_fact_distance",
+      "topic": "Travel planning",
+      "fact": "Canada spans multiple time zones and very long intercity distances, so travelers should check local time and connection plans for each region."
+    }
+  ],
+  "hotels": [
+    {
+      "id": "stay_old_quebec",
+      "name": "Stay near Old Québec",
+      "neighborhood": "Old Québec, Québec City",
+      "tier": "Area guide",
+      "price_night": "Compare current rates with providers",
+      "airport_distance": "Route and time vary by property and service",
+      "nearest_transit": "Check local bus and walking routes for the exact address",
+      "description": "Useful for exploring the fortified Upper Town, Lower Town, and historic district on foot.",
+      "tips": "The area is hilly; check accessibility and luggage routes before booking."
+    },
+    {
+      "id": "stay_downtown_toronto",
+      "name": "Stay in downtown Toronto",
+      "neighborhood": "Downtown, Toronto",
+      "tier": "Area guide",
+      "price_night": "Compare current rates with providers",
+      "airport_distance": "Route and time vary by property and service",
+      "nearest_transit": "Check TTC and regional rail access for the exact address",
+      "description": "A central base for museums, transit, and the waterfront; the city is large, so choose by itinerary.",
+      "tips": "Compare airport routes, neighborhood noise, and event dates before booking."
+    },
+    {
+      "id": "stay_banff",
+      "name": "Stay in Banff or Lake Louise",
+      "neighborhood": "Banff / Lake Louise, Alberta",
+      "tier": "Area guide",
+      "price_night": "Compare current rates with providers",
+      "airport_distance": "Long transfer from Calgary area; verify current transport options",
+      "nearest_transit": "Check current regional shuttles and local transport",
+      "description": "A practical base for the Canadian Rockies, subject to high seasonal demand and park access rules.",
+      "tips": "Reserve ahead in busy seasons and verify park shuttle, trail, and road notices."
+    },
+    {
+      "id": "stay_vancouver",
+      "name": "Stay near central Vancouver",
+      "neighborhood": "Downtown / West End, Vancouver",
+      "tier": "Area guide",
+      "price_night": "Compare current rates with providers",
+      "airport_distance": "Route and time vary by property and service",
+      "nearest_transit": "Check TransLink routes and the closest station for the exact address",
+      "description": "Central neighborhoods can simplify access to the waterfront, downtown, and Stanley Park.",
+      "tips": "Compare transit access and walking routes; Vancouver's neighborhoods have different character and costs."
+    }
+  ],
+  "airports": [
+    {
+      "id": "yyz_toronto",
+      "name": "Toronto Pearson International Airport",
+      "code": "YYZ",
+      "distance_to_center": "Greater Toronto area; route and time depend on destination and traffic",
+      "express_train": "UP Express and other transit options serve the airport; check current fares, stops, and schedules with the operator.",
+      "taxi_estimate": "Use licensed airport taxi or limo services and check current fare details at the official airport information desk.",
+      "arrival_tips": "Toronto is spread out; confirm whether your accommodation is served by rail or requires a transfer."
+    },
+    {
+      "id": "yvr_vancouver",
+      "name": "Vancouver International Airport",
+      "code": "YVR",
+      "distance_to_center": "Metro Vancouver; route and time depend on destination",
+      "express_train": "The Canada Line links the airport to parts of Metro Vancouver; verify current fares and service with TransLink.",
+      "taxi_estimate": "Use marked licensed taxi ranks and confirm current fare rules for your destination zone.",
+      "arrival_tips": "Check the transit zone and fare before boarding; services and late-night connections vary."
+    },
+    {
+      "id": "yul_montreal",
+      "name": "Montréal–Trudeau International Airport",
+      "code": "YUL",
+      "distance_to_center": "Greater Montréal; route and time depend on destination and traffic",
+      "express_train": "Check current STM and airport bus connections and fares with the operator.",
+      "taxi_estimate": "Use the airport's official taxi information and licensed ranks; confirm current fare conditions.",
+      "arrival_tips": "French is widely used in Québec. Bonjour is a polite greeting when asking for help."
+    }
+  ],
+  "content_sources": [
+    {
+      "id": "parks_canada_banff",
+      "title": "Parks Canada: Banff National Park and visitor guidance",
+      "url": "https://parks.canada.ca/pn-np/ab/banff",
+      "checked_on": "2026-12-09"
+    },
+    {
+      "id": "parks_canada_lake_louise",
+      "title": "Parks Canada: Lake Louise and Moraine Lake access",
+      "url": "https://parks.canada.ca/pn-np/ab/banff/visit/les10-top10/louise",
+      "checked_on": "2026-12-09"
+    },
+    {
+      "id": "parks_canada_trails",
+      "title": "Parks Canada: Banff hiking safety",
+      "url": "https://parks.canada.ca/pn-np/ab/banff/activ/randonnee-hiking",
+      "checked_on": "2026-12-09"
+    },
+    {
+      "id": "parks_canada_emergency",
+      "title": "Parks Canada: Emergency contacts",
+      "url": "https://parks.canada.ca/voyage-travel/securite-safety/urgence-emergency",
+      "checked_on": "2026-12-09"
+    },
+    {
+      "id": "unesco_old_quebec",
+      "title": "UNESCO: Historic District of Old Québec",
+      "url": "https://whc.unesco.org/en/list/300",
+      "checked_on": "2026-12-09"
+    },
+    {
+      "id": "unesco_canada",
+      "title": "UNESCO: World Heritage properties in Canada",
+      "url": "https://whc.unesco.org/en/statesparties/CA/",
+      "checked_on": "2026-12-09"
+    },
+    {
+      "id": "parks_canada_national_parks",
+      "title": "Parks Canada: National parks",
+      "url": "https://parks.canada.ca/pn-np",
+      "checked_on": "2026-12-09"
+    },
+    {
+      "id": "destination_canada_niagara",
+      "title": "Destination Canada: Niagara region",
+      "url": "https://travel.destinationcanada.com/en-ca/things-to-do/niagara-wonders-wineries",
+      "checked_on": "2026-12-09"
+    },
+    {
+      "id": "destination_canada_quebec_food",
+      "title": "Destination Canada: Québec food guide",
+      "url": "https://travel.destinationcanada.com/en-ca/things-to-do/authentic-quebec-foods-you-need-to-try",
+      "checked_on": "2026-12-09"
+    },
+    {
+      "id": "parks_canada_bannock",
+      "title": "Parks Canada: Heritage gourmet and bannock context",
+      "url": "https://parks.canada.ca/culture/~/link.aspx?_id=79F1240D92C4454DB04408100786ADF0&_z=z",
+      "checked_on": "2026-12-09"
+    },
+    {
+      "id": "destination_canada_food_trails",
+      "title": "Destination Canada: Culinary trails",
+      "url": "https://travel.destinationcanada.com/en-us/things-to-do/canada-culinary-trails",
+      "checked_on": "2026-12-09"
+    },
+    {
+      "id": "bonjour_quebec_language",
+      "title": "Bonjour Québec: Languages and customs",
+      "url": "https://www.bonjourquebec.com/en-ca/plan-your-trip/useful-information/languages-and-customs",
+      "checked_on": "2026-12-09"
+    },
+    {
+      "id": "canada_911",
+      "title": "Government of Canada: Emergency preparedness",
+      "url": "https://www.canada.ca/en/services/policing/emergencies/preparedness/get-prepared/emergency-preparedness-week/toolkit/sample-articles.html",
+      "checked_on": "2026-12-09"
+    }
+  ]
+}

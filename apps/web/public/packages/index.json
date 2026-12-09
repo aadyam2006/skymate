@@ -1,6 +1,7 @@
 {
   "files": [
     "./packages/bali_id_v1.json",
+    "./packages/canada_ca_v1.json",
     "./packages/dubai_ae_v1.json",
     "./packages/germany_de_v1.json",
     "./packages/goa_in_v1.json",
@@ -147,6 +148,20 @@
           "checksum_sha256": "1abcccd5c3c2477689f18cce06ffd54d41b807cdcdc44857bedc57a0d4457ee2"
         }
       ]
+    },
+    {
+      "destination_id": "canada",
+      "package_id": "canada_ca_v1",
+      "name": "Canada",
+      "country": "Canada",
+      "region": null,
+      "version": 1,
+      "folder": "canada",
+      "manifest_file": "canada_ca_v1.json",
+      "database_file": "canada_ca_v1.sqlite",
+      "checksum_sha256": "096fc2674c9831908c0f85ea883f6ec421564ea963a15dd74d343a7dd6e63e10",
+      "size_bytes": 143360,
+      "image_assets": []
     },
     {
       "destination_id": "dubai",
