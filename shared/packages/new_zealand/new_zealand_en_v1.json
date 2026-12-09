@@ -1,0 +1,813 @@
+{
+  "manifest": {
+    "package_id": "new_zealand_en_v1",
+    "destination_id": "new_zealand",
+    "name": "New Zealand",
+    "country": "New Zealand",
+    "version": 1,
+    "schema_version": "1.0.0",
+    "created_at": "2026-12-09T00:00:00Z",
+    "size_bytes": 139264,
+    "checksum_sha256": "25ef3f996066fdaa1c8d832a2680cbaa507bd926ca7df5d91ea97a473aa1ec53",
+    "checksum_file": "new_zealand_en_v1.sqlite",
+    "capabilities": {
+      "offline_fts": true,
+      "offline_maps": true,
+      "audio_phrases": false
+    }
+  },
+  "overview": {
+    "tagline": "Māori culture, volcanic landscapes, fjords, coastlines, and fresh regional kai.",
+    "summary": "A country-level starter guide covering both main islands. Distances, weather and access conditions can change quickly, especially in alpine, coastal and remote areas. Aotearoa New Zealand has living Māori culture and te reo Māori is a taonga. This pack includes a small set of basic greetings with context; use them respectfully and follow local guidance.",
+    "currency": {
+      "name": "New Zealand dollar",
+      "code": "NZD",
+      "symbol": "NZ$",
+      "tipping_culture": "Tipping is not generally expected in every setting; customs vary by service and venue. Check the bill and decide based on the situation rather than assuming a fixed percentage."
+    },
+    "language": "English, te reo Māori and New Zealand Sign Language are official languages. This guide includes practical English and a few basic te reo Māori greetings with context; it is not a substitute for learning from Māori speakers or local communities.",
+    "timezone": "New Zealand uses New Zealand Standard Time and observes daylight saving seasonally; the Chatham Islands use a separate offset. Check local time for your itinerary.",
+    "emergency_numbers": {
+      "national_emergency": "111 (Police, Fire or Ambulance)",
+      "police_non_emergency": "105 (non-emergency Police matters)"
+    },
+    "getting_around": "Domestic flights, intercity coaches, rail on selected routes, ferries, local transit and driving connect destinations. Check current schedules, road conditions, weather and conservation alerts. In New Zealand, drive on the left and allow time for winding roads.",
+    "travel_permits": "Entry and biosecurity requirements depend on nationality and circumstances. Protected areas, cultural sites, tracks and marine activities can have access rules or closures. Check current New Zealand government, DOC and local iwi guidance.",
+    "cultural_dos_and_donts": {
+      "dos": [
+        "Use place names respectfully, including macrons when available.",
+        "Follow hosts’ guidance at marae and cultural experiences; ask before photographing people or ceremonies.",
+        "Check Department of Conservation track, weather, road and hazard alerts before outdoor trips.",
+        "Ask restaurants about ingredients and allergen cross-contact.",
+        "For an emergency call 111 and explain whether you need Police, Fire or Ambulance."
+      ],
+      "donts": [
+        "Do not treat Māori culture as a tourist prop or assume one experience represents all iwi.",
+        "Do not enter marae or restricted cultural areas without invitation or clear permission.",
+        "Do not leave tracks or ignore signs, biosecurity rules, or wildlife guidance.",
+        "Do not rely on outdated screenshots for road, ferry, trail or weather conditions.",
+        "Do not assume a dish or product is allergy-safe based only on its name."
+      ]
+    }
+  },
+  "landmarks": [
+    {
+      "id": "auckland",
+      "name": "Auckland and Tāmaki Makaurau",
+      "category": "City and harbour",
+      "description": "A major harbour city with museums, island connections, volcanic cones and varied neighbourhoods.",
+      "neighborhood": "Auckland, North Island",
+      "coordinates": {
+        "lat": -36.8485,
+        "lng": 174.7633
+      },
+      "estimated_duration_hours": 4,
+      "tips": [
+        "Confirm ferry routes and island access; check walking routes and local cultural notices.",
+        "Check current official access, operating and safety information before setting out."
+      ],
+      "tags": [
+        "Auckland",
+        "City and harbour"
+      ],
+      "source_id": "nz_tourism_places"
+    },
+    {
+      "id": "waitangi",
+      "name": "Waitangi Treaty Grounds",
+      "category": "Historic and cultural site",
+      "description": "A significant place for understanding Te Tiriti o Waitangi and New Zealand history. Visit through the official grounds and interpretation.",
+      "neighborhood": "Bay of Islands, Northland",
+      "coordinates": {
+        "lat": -35.2667,
+        "lng": 174.0833
+      },
+      "estimated_duration_hours": 4,
+      "tips": [
+        "Check opening and admission details with the official site; approach the history with care.",
+        "Check current official access, operating and safety information before setting out."
+      ],
+      "tags": [
+        "Bay of Islands",
+        "Historic and cultural site"
+      ],
+      "source_id": "nz_tourism_places"
+    },
+    {
+      "id": "rotorua",
+      "name": "Rotorua geothermal and cultural experiences",
+      "category": "Geothermal and cultural destination",
+      "description": "A geothermal region with Māori cultural experiences and hot springs. Experiences are hosted by different iwi and operators.",
+      "neighborhood": "Rotorua, Bay of Plenty",
+      "coordinates": {
+        "lat": -38.1368,
+        "lng": 176.2497
+      },
+      "estimated_duration_hours": 4,
+      "tips": [
+        "Book through the relevant host and follow site-specific cultural and geothermal safety guidance.",
+        "Check current official access, operating and safety information before setting out."
+      ],
+      "tags": [
+        "Rotorua",
+        "Geothermal and cultural destination"
+      ],
+      "source_id": "nz_tourism_places"
+    },
+    {
+      "id": "waitomo",
+      "name": "Waitomo Caves",
+      "category": "Cave system",
+      "description": "A limestone cave area known for guided cave experiences. Access and activity rules depend on the operator.",
+      "neighborhood": "Waitomo, Waikato",
+      "coordinates": {
+        "lat": -38.2617,
+        "lng": 175.105
+      },
+      "estimated_duration_hours": 4,
+      "tips": [
+        "Check tour availability and accessibility directly with the operator; follow cave safety instructions.",
+        "Check current official access, operating and safety information before setting out."
+      ],
+      "tags": [
+        "Waitomo",
+        "Cave system"
+      ],
+      "source_id": "nz_tourism_places"
+    },
+    {
+      "id": "tongariro",
+      "name": "Tongariro National Park",
+      "category": "Volcanic national park",
+      "description": "A volcanic landscape and UNESCO-listed mixed cultural and natural property with tracks that range in length and difficulty.",
+      "neighborhood": "Central North Island",
+      "coordinates": {
+        "lat": -39.2,
+        "lng": 175.5833
+      },
+      "estimated_duration_hours": 4,
+      "tips": [
+        "Check DOC alerts, weather, volcanic notices and transport before attempting a track.",
+        "Check current official access, operating and safety information before setting out."
+      ],
+      "tags": [
+        "Central North Island",
+        "Volcanic national park"
+      ],
+      "source_id": "nz_unesco"
+    },
+    {
+      "id": "wellington",
+      "name": "Wellington waterfront and Te Papa",
+      "category": "Capital city and museum",
+      "description": "A compact capital city with waterfront walks and Te Papa Tongarewa, the national museum.",
+      "neighborhood": "Wellington, North Island",
+      "coordinates": {
+        "lat": -41.2865,
+        "lng": 174.7762
+      },
+      "estimated_duration_hours": 4,
+      "tips": [
+        "Check museum hours and exhibits; use current local transport information.",
+        "Check current official access, operating and safety information before setting out."
+      ],
+      "tags": [
+        "Wellington",
+        "Capital city and museum"
+      ],
+      "source_id": "nz_tourism_places"
+    },
+    {
+      "id": "abel_tasman",
+      "name": "Abel Tasman National Park",
+      "category": "Coastal national park",
+      "description": "A coastal park with walking tracks, beaches and water-based access. Conditions and transport vary by season.",
+      "neighborhood": "Tasman, South Island",
+      "coordinates": {
+        "lat": -40.9,
+        "lng": 172.9667
+      },
+      "estimated_duration_hours": 4,
+      "tips": [
+        "Check DOC track alerts, tides, marine conditions and water taxi schedules.",
+        "Check current official access, operating and safety information before setting out."
+      ],
+      "tags": [
+        "Tasman",
+        "Coastal national park"
+      ],
+      "source_id": "nz_tourism_places"
+    },
+    {
+      "id": "aoraki",
+      "name": "Aoraki / Mount Cook National Park",
+      "category": "Alpine national park",
+      "description": "An alpine area beneath Aoraki / Mount Cook with short walks and demanding mountain routes. Weather can shift rapidly.",
+      "neighborhood": "Canterbury, South Island",
+      "coordinates": {
+        "lat": -43.595,
+        "lng": 170.1417
+      },
+      "estimated_duration_hours": 4,
+      "tips": [
+        "Check DOC weather and track notices; choose a route suited to your experience.",
+        "Check current official access, operating and safety information before setting out."
+      ],
+      "tags": [
+        "Canterbury",
+        "Alpine national park"
+      ],
+      "source_id": "nz_tourism_places"
+    },
+    {
+      "id": "milford",
+      "name": "Milford Sound / Piopiotahi",
+      "category": "Fjord and protected landscape",
+      "description": "A fjord in Fiordland known for steep mountain scenery and boat trips. The access road is long and weather-sensitive.",
+      "neighborhood": "Fiordland, South Island",
+      "coordinates": {
+        "lat": -44.671,
+        "lng": 167.925
+      },
+      "estimated_duration_hours": 4,
+      "tips": [
+        "Check Milford Road and weather updates before travelling; book transport with enough time.",
+        "Check current official access, operating and safety information before setting out."
+      ],
+      "tags": [
+        "Fiordland",
+        "Fjord and protected landscape"
+      ],
+      "source_id": "nz_unesco"
+    },
+    {
+      "id": "queenstown",
+      "name": "Queenstown and Whakatipu Basin",
+      "category": "Lake and mountain town",
+      "description": "A lakeside base for mountain activities and regional journeys. Outdoor activities are weather- and operator-dependent.",
+      "neighborhood": "Otago, South Island",
+      "coordinates": {
+        "lat": -45.0312,
+        "lng": 168.6626
+      },
+      "estimated_duration_hours": 4,
+      "tips": [
+        "Use licensed operators and check current activity safety advice and transport options.",
+        "Check current official access, operating and safety information before setting out."
+      ],
+      "tags": [
+        "Otago",
+        "Lake and mountain town"
+      ],
+      "source_id": "nz_tourism_places"
+    },
+    {
+      "id": "wanaka",
+      "name": "Wānaka and Lake Wānaka",
+      "category": "Lake and alpine town",
+      "description": "A lakeside town and base for walks, cycling and alpine trips. Access varies with season and conditions.",
+      "neighborhood": "Otago, South Island",
+      "coordinates": {
+        "lat": -44.7,
+        "lng": 169.15
+      },
+      "estimated_duration_hours": 4,
+      "tips": [
+        "Check local trail and road notices; respect private land and conservation rules.",
+        "Check current official access, operating and safety information before setting out."
+      ],
+      "tags": [
+        "Otago",
+        "Lake and alpine town"
+      ],
+      "source_id": "nz_tourism_places"
+    }
+  ],
+  "foods": [
+    {
+      "id": "hangi",
+      "name": "Hāngī",
+      "category": "Māori food tradition",
+      "description": "Food cooked using heated stones in an earth oven; ingredients and hosting practices vary by iwi and event.",
+      "where_to_try": "Book a hosted experience with local Māori providers.",
+      "dietary_notes": "Ingredients vary; ask the host about allergens and dietary needs.",
+      "source_id": "nz_tourism_food"
+    },
+    {
+      "id": "mussels",
+      "name": "Green-lipped mussels",
+      "category": "Seafood",
+      "description": "New Zealand green-lipped mussels served in varied regional styles.",
+      "where_to_try": "Seafood venues and coastal regions; check season and sourcing.",
+      "dietary_notes": "Contains shellfish; ask about sauces and cross-contact.",
+      "source_id": "nz_tourism_food"
+    },
+    {
+      "id": "lamb",
+      "name": "New Zealand lamb",
+      "category": "Meat dish",
+      "description": "Lamb prepared in many styles, from casual meals to restaurant dishes.",
+      "where_to_try": "Restaurants and pubs nationwide; menus vary.",
+      "dietary_notes": "Contains meat; ask about preparation and sauces.",
+      "source_id": "nz_tourism_food"
+    },
+    {
+      "id": "meat_pie",
+      "name": "Mince and cheese pie",
+      "category": "Savoury pastry",
+      "description": "A common bakery pie style with mince and cheese; fillings differ by bakery.",
+      "where_to_try": "Bakeries and takeaway counters.",
+      "dietary_notes": "Often contains gluten and dairy; check filling ingredients.",
+      "source_id": "nz_tourism_food"
+    },
+    {
+      "id": "fish_chips",
+      "name": "Fish and chips",
+      "category": "Takeaway meal",
+      "description": "Battered or grilled fish with chips; species and preparation vary by region.",
+      "where_to_try": "Fish shops and coastal towns.",
+      "dietary_notes": "Contains fish and often gluten; ask about fryer cross-contact.",
+      "source_id": "nz_tourism_food"
+    },
+    {
+      "id": "hokey_pokey",
+      "name": "Hokey pokey ice cream",
+      "category": "Dessert",
+      "description": "Vanilla ice cream with crunchy honeycomb toffee pieces.",
+      "where_to_try": "Ice cream shops and supermarkets.",
+      "dietary_notes": "Usually contains dairy; honeycomb may contain other allergens.",
+      "source_id": "nz_tourism_food"
+    },
+    {
+      "id": "pavlova",
+      "name": "Pavlova",
+      "category": "Meringue dessert",
+      "description": "A meringue-based dessert commonly served with cream and fruit; recipes vary.",
+      "where_to_try": "Bakeries, restaurants and celebrations.",
+      "dietary_notes": "Usually contains egg and dairy; ask about toppings.",
+      "source_id": "nz_tourism_food"
+    },
+    {
+      "id": "manuka_honey",
+      "name": "Mānuka honey",
+      "category": "Honey and regional product",
+      "description": "A honey produced from nectar of the mānuka plant; labels and claims vary by product.",
+      "where_to_try": "Specialty food shops and producers.",
+      "dietary_notes": "Not suitable for infants under 12 months; check product labeling.",
+      "source_id": "nz_tourism_food"
+    },
+    {
+      "id": "feijoa",
+      "name": "Feijoa",
+      "category": "Fruit",
+      "description": "An aromatic green fruit, often eaten fresh or used in seasonal baking and drinks.",
+      "where_to_try": "Markets and supermarkets when in season.",
+      "dietary_notes": "Ask about ingredients in processed products.",
+      "source_id": "nz_tourism_food"
+    },
+    {
+      "id": "flat_white",
+      "name": "Flat white",
+      "category": "Coffee",
+      "description": "Espresso with steamed milk and a thin layer of microfoam; cafe styles vary.",
+      "where_to_try": "Cafes nationwide.",
+      "dietary_notes": "Usually contains dairy; ask about alternatives and cross-contact.",
+      "source_id": "nz_tourism_food"
+    }
+  ],
+  "phrases": [
+    {
+      "id": "nz_phrase_01",
+      "category": "Te Reo Māori",
+      "english": "Hello",
+      "translated": "Kia ora",
+      "phonetic": "",
+      "context_tip": "Informal te reo Māori greeting. It can also express thanks; use respectfully."
+    },
+    {
+      "id": "nz_phrase_02",
+      "category": "Te Reo Māori",
+      "english": "Good morning",
+      "translated": "Mōrena",
+      "phonetic": "",
+      "context_tip": "A te reo Māori greeting; pronunciation matters, and macrons mark long vowels."
+    },
+    {
+      "id": "nz_phrase_03",
+      "category": "Te Reo Māori",
+      "english": "Formal hello to one person",
+      "translated": "Tēnā koe",
+      "phonetic": "",
+      "context_tip": "Formal te reo Māori greeting to one person."
+    },
+    {
+      "id": "nz_phrase_04",
+      "category": "Te Reo Māori",
+      "english": "Formal hello to two people",
+      "translated": "Tēnā kōrua",
+      "phonetic": "",
+      "context_tip": "Formal te reo Māori greeting to two people."
+    },
+    {
+      "id": "nz_phrase_05",
+      "category": "Te Reo Māori",
+      "english": "Formal hello to a group",
+      "translated": "Tēnā koutou",
+      "phonetic": "",
+      "context_tip": "Formal te reo Māori greeting to three or more people."
+    },
+    {
+      "id": "nz_phrase_06",
+      "category": "Te Reo Māori",
+      "english": "See you later",
+      "translated": "Ka kite anō",
+      "phonetic": "",
+      "context_tip": "Te reo Māori farewell."
+    },
+    {
+      "id": "nz_phrase_07",
+      "category": "Te Reo Māori",
+      "english": "See you next time",
+      "translated": "Mā te wā",
+      "phonetic": "",
+      "context_tip": "Te reo Māori farewell meaning see you next time."
+    },
+    {
+      "id": "nz_phrase_08",
+      "category": "Te Reo Māori",
+      "english": "Thank you",
+      "translated": "Kia ora",
+      "phonetic": "",
+      "context_tip": "Kia ora can also be used to express thanks in everyday use."
+    },
+    {
+      "id": "nz_phrase_09",
+      "category": "Travel English",
+      "english": "Could I see the menu, please?",
+      "translated": "Could I see the menu, please?",
+      "phonetic": "",
+      "context_tip": "Useful at a cafe or restaurant."
+    },
+    {
+      "id": "nz_phrase_10",
+      "category": "Travel English",
+      "english": "Does this contain nuts?",
+      "translated": "Does this contain nuts?",
+      "phonetic": "",
+      "context_tip": "Explain allergy severity and ask about cross-contact."
+    },
+    {
+      "id": "nz_phrase_11",
+      "category": "Travel English",
+      "english": "Where is the bus stop?",
+      "translated": "Where is the bus stop?",
+      "phonetic": "",
+      "context_tip": "Check the specific local route and stop."
+    },
+    {
+      "id": "nz_phrase_12",
+      "category": "Travel English",
+      "english": "Could you help me, please?",
+      "translated": "Could you help me, please?",
+      "phonetic": "",
+      "context_tip": "A polite request for assistance."
+    },
+    {
+      "id": "nz_phrase_13",
+      "category": "Travel English",
+      "english": "I need emergency help",
+      "translated": "I need emergency help",
+      "phonetic": "",
+      "context_tip": "Call 111 for Police, Fire or Ambulance in an emergency."
+    },
+    {
+      "id": "nz_phrase_14",
+      "category": "Travel English",
+      "english": "How much does this cost?",
+      "translated": "How much does this cost?",
+      "phonetic": "",
+      "context_tip": "Ask before purchasing or booking."
+    }
+  ],
+  "quizzes": [
+    {
+      "id": "new_zealand_travel_quiz_v1",
+      "title": "Aotearoa New Zealand Places, Kai & Travel Basics",
+      "difficulty": "medium",
+      "questions": [
+        {
+          "id": "nz_q01",
+          "question": "What is New Zealand’s emergency number for Police, Fire or Ambulance?",
+          "options": [
+            "111",
+            "911",
+            "999",
+            "000"
+          ],
+          "correct_index": 0,
+          "explanation": "New Zealand Police says to call 111 for an emergency response."
+        },
+        {
+          "id": "nz_q02",
+          "question": "Which greeting is an informal te reo Māori phrase?",
+          "options": [
+            "Kia ora",
+            "Bonjour",
+            "G’day mate only",
+            "Hola"
+          ],
+          "correct_index": 0,
+          "explanation": "Tourism New Zealand describes kia ora as an informal greeting."
+        },
+        {
+          "id": "nz_q03",
+          "question": "Where is Waitangi Treaty Grounds?",
+          "options": [
+            "Bay of Islands",
+            "Fiordland",
+            "Otago",
+            "Canterbury"
+          ],
+          "correct_index": 0,
+          "explanation": "Waitangi Treaty Grounds are in the Bay of Islands in Northland."
+        },
+        {
+          "id": "nz_q04",
+          "question": "Which park is a UNESCO-listed mixed cultural and natural property?",
+          "options": [
+            "Tongariro National Park",
+            "Abel Tasman National Park",
+            "Auckland Domain",
+            "Lake Wānaka"
+          ],
+          "correct_index": 0,
+          "explanation": "UNESCO lists Tongariro National Park as a mixed property."
+        },
+        {
+          "id": "nz_q05",
+          "question": "What is hāngī?",
+          "options": [
+            "A Māori earth-oven cooking tradition",
+            "A coffee drink",
+            "A mountain track",
+            "A ferry"
+          ],
+          "correct_index": 0,
+          "explanation": "Tourism New Zealand describes hāngī as food cooked with heated stones in an earth oven."
+        },
+        {
+          "id": "nz_q06",
+          "question": "Where is Milford Sound / Piopiotahi?",
+          "options": [
+            "Fiordland, South Island",
+            "Northland",
+            "Auckland",
+            "Bay of Plenty"
+          ],
+          "correct_index": 0,
+          "explanation": "Milford Sound / Piopiotahi is in Fiordland on the South Island."
+        },
+        {
+          "id": "nz_q07",
+          "question": "What should you check before driving to Milford Sound?",
+          "options": [
+            "Road and weather notices",
+            "Only cafe menus",
+            "Nothing; roads never close",
+            "Auckland ferry times"
+          ],
+          "correct_index": 0,
+          "explanation": "The Milford Road is long and conditions can be weather-sensitive."
+        },
+        {
+          "id": "nz_q08",
+          "question": "Which phrase is used for a formal greeting to one person?",
+          "options": [
+            "Tēnā koe",
+            "Tēnā koutou",
+            "Mā te wā",
+            "Mōrena only"
+          ],
+          "correct_index": 0,
+          "explanation": "Tēnā koe is a formal greeting to one person."
+        },
+        {
+          "id": "nz_q09",
+          "question": "Which island is Abel Tasman National Park on?",
+          "options": [
+            "South Island",
+            "North Island",
+            "Stewart Island only",
+            "Chatham Islands"
+          ],
+          "correct_index": 0,
+          "explanation": "Abel Tasman National Park is at the top of the South Island."
+        },
+        {
+          "id": "nz_q10",
+          "question": "Which food can contain shellfish?",
+          "options": [
+            "Green-lipped mussels",
+            "Hokey pokey ice cream",
+            "Feijoa",
+            "Flat white"
+          ],
+          "correct_index": 0,
+          "explanation": "Mussels are shellfish; ask about sauces and cross-contact."
+        },
+        {
+          "id": "nz_q11",
+          "question": "What does “Mōrena” mean?",
+          "options": [
+            "Good morning",
+            "Thank you only",
+            "Goodbye",
+            "Where is the bus?"
+          ],
+          "correct_index": 0,
+          "explanation": "Tourism New Zealand lists mōrena as “Good morning”."
+        },
+        {
+          "id": "nz_q12",
+          "question": "What is a sensible plan for a mountain walk?",
+          "options": [
+            "Check DOC alerts and weather",
+            "Ignore closures",
+            "Assume phone coverage everywhere",
+            "Leave the marked track"
+          ],
+          "correct_index": 0,
+          "explanation": "Weather and access can change; use official Department of Conservation notices."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "id": "nz_fact_01",
+      "topic": "Emergency",
+      "fact": "Call 111 for Police, Fire or Ambulance emergencies."
+    },
+    {
+      "id": "nz_fact_02",
+      "topic": "Languages",
+      "fact": "English, te reo Māori and New Zealand Sign Language are official languages."
+    },
+    {
+      "id": "nz_fact_03",
+      "topic": "Culture",
+      "fact": "Te reo Māori is a living taonga; use greetings respectfully and learn pronunciation."
+    },
+    {
+      "id": "nz_fact_04",
+      "topic": "Geography",
+      "fact": "The guide spans both main islands; travel distances and conditions vary widely."
+    },
+    {
+      "id": "nz_fact_05",
+      "topic": "Conservation",
+      "fact": "Department of Conservation notices can affect track access and safety."
+    },
+    {
+      "id": "nz_fact_06",
+      "topic": "Time",
+      "fact": "New Zealand observes daylight saving seasonally; the Chatham Islands have a different local offset."
+    },
+    {
+      "id": "nz_fact_07",
+      "topic": "Food",
+      "fact": "Regional menus include seafood, seasonal produce and Māori kai; availability varies."
+    },
+    {
+      "id": "nz_fact_08",
+      "topic": "Road safety",
+      "fact": "Rural and alpine routes may be narrow, winding or weather-sensitive; check current notices."
+    }
+  ],
+  "hotels": [
+    {
+      "id": "nz_area_auckland",
+      "name": "Auckland / Tāmaki Makaurau",
+      "neighborhood": "Auckland / Tāmaki Makaurau",
+      "tier": "Area guide",
+      "price_night": "Compare current rates with providers",
+      "rating": null,
+      "airport_distance": "Confirm route and journey time for the exact address",
+      "nearest_transit": "Check current local operator information",
+      "description": "Urban base for harbour trips, museums and island day visits.",
+      "tips": "Check ferry and transit schedules for each planned trip."
+    },
+    {
+      "id": "nz_area_rotorua",
+      "name": "Rotorua and Bay of Plenty",
+      "neighborhood": "Rotorua and Bay of Plenty",
+      "tier": "Area guide",
+      "price_night": "Compare current rates with providers",
+      "rating": null,
+      "airport_distance": "Confirm route and journey time for the exact address",
+      "nearest_transit": "Check current local operator information",
+      "description": "Base for geothermal sites and Māori-hosted cultural experiences.",
+      "tips": "Book with the relevant host and follow site safety guidance."
+    },
+    {
+      "id": "nz_area_wellington",
+      "name": "Wellington / Te Whanganui-a-Tara",
+      "neighborhood": "Wellington / Te Whanganui-a-Tara",
+      "tier": "Area guide",
+      "price_night": "Compare current rates with providers",
+      "rating": null,
+      "airport_distance": "Confirm route and journey time for the exact address",
+      "nearest_transit": "Check current local operator information",
+      "description": "Capital-city base for museums, waterfront and regional connections.",
+      "tips": "Check current ferry and rail information before onward travel."
+    },
+    {
+      "id": "nz_area_queenstown",
+      "name": "Queenstown and Otago",
+      "neighborhood": "Queenstown and Otago",
+      "tier": "Area guide",
+      "price_night": "Compare current rates with providers",
+      "rating": null,
+      "airport_distance": "Confirm route and journey time for the exact address",
+      "nearest_transit": "Check current local operator information",
+      "description": "South Island base for lake and mountain activities.",
+      "tips": "Verify road, weather and activity operator conditions."
+    }
+  ],
+  "airports": [
+    {
+      "id": "nz_airport_akl",
+      "name": "Auckland Airport",
+      "code": "AKL",
+      "distance_to_center": "Route and journey time vary by traffic and exact destination.",
+      "express_train": "Check current airport bus, shuttle and public transport services for schedules and operating hours.",
+      "taxi_estimate": "Use authorized airport transport or licensed providers and confirm the fare and destination.",
+      "arrival_tips": "Confirm terminal and onward transport for Auckland before arrival."
+    },
+    {
+      "id": "nz_airport_wlg",
+      "name": "Wellington Airport",
+      "code": "WLG",
+      "distance_to_center": "Route and journey time vary by traffic and exact destination.",
+      "express_train": "Check current airport bus, shuttle and public transport services for schedules and operating hours.",
+      "taxi_estimate": "Use authorized airport transport or licensed providers and confirm the fare and destination.",
+      "arrival_tips": "Confirm terminal and onward transport for Wellington before arrival."
+    },
+    {
+      "id": "nz_airport_chc",
+      "name": "Christchurch Airport",
+      "code": "CHC",
+      "distance_to_center": "Route and journey time vary by traffic and exact destination.",
+      "express_train": "Check current airport bus, shuttle and public transport services for schedules and operating hours.",
+      "taxi_estimate": "Use authorized airport transport or licensed providers and confirm the fare and destination.",
+      "arrival_tips": "Confirm terminal and onward transport for Christchurch before arrival."
+    },
+    {
+      "id": "nz_airport_zqn",
+      "name": "Queenstown Airport",
+      "code": "ZQN",
+      "distance_to_center": "Route and journey time vary by traffic and exact destination.",
+      "express_train": "Check current airport bus, shuttle and public transport services for schedules and operating hours.",
+      "taxi_estimate": "Use authorized airport transport or licensed providers and confirm the fare and destination.",
+      "arrival_tips": "Confirm terminal and onward transport for Queenstown before arrival."
+    }
+  ],
+  "content_sources": [
+    {
+      "id": "nz_tourism_places",
+      "title": "Tourism New Zealand: Popular places",
+      "url": "https://www.newzealand.com/int/popular-places/",
+      "checked_on": "2026-12-09"
+    },
+    {
+      "id": "nz_tourism_food",
+      "title": "Tourism New Zealand: Food and drink",
+      "url": "https://www.newzealand.com/int/food-and-wine/",
+      "checked_on": "2026-12-09"
+    },
+    {
+      "id": "nz_maori_language",
+      "title": "Tourism New Zealand: Te Reo Māori language",
+      "url": "https://www.newzealand.com/au/feature/maori-language/",
+      "checked_on": "2026-12-09"
+    },
+    {
+      "id": "nz_unesco",
+      "title": "UNESCO World Heritage Convention: New Zealand",
+      "url": "https://whc.unesco.org/en/statesparties/nz",
+      "checked_on": "2026-12-09"
+    },
+    {
+      "id": "nz_police_111",
+      "title": "New Zealand Police: 111 emergency services",
+      "url": "https://www.police.govt.nz/call-111",
+      "checked_on": "2026-12-09"
+    },
+    {
+      "id": "nz_govt_105",
+      "title": "New Zealand Police: Non-emergency reporting (105)",
+      "url": "https://www.police.govt.nz/advice-services/how-report-crime-or-incident",
+      "checked_on": "2026-12-09"
+    }
+  ]
+}
