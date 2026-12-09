@@ -17,6 +17,7 @@
     "./packages/new_zealand_en_v1.json",
     "./packages/nyc_us_v1.json",
     "./packages/paris_fr_v1.json",
+    "./packages/portugal_pt_v1.json",
     "./packages/rome_it_v1.json",
     "./packages/south_africa_en_v1.json",
     "./packages/spain_es_v1.json",
@@ -635,6 +636,20 @@
           "checksum_sha256": "177f448fcd04948dfbe33f0834f6fb71232d8482801b35eca43e8fe96f2f9586"
         }
       ]
+    },
+    {
+      "destination_id": "portugal",
+      "package_id": "portugal_pt_v1",
+      "name": "Portugal",
+      "country": "Portugal",
+      "region": null,
+      "version": 1,
+      "folder": "portugal",
+      "manifest_file": "portugal_pt_v1.json",
+      "database_file": "portugal_pt_v1.sqlite",
+      "checksum_sha256": "605705c4a865aebb850cce67c3da12c0c97c8d68ba30ff95bf00abfaca59b87f",
+      "size_bytes": 139264,
+      "image_assets": []
     },
     {
       "destination_id": "rome",
