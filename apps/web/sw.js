@@ -2,7 +2,7 @@
  * SkyMate Service Worker — offline app shell and viewed-asset cache.
  * The shell and local images are pre-cached; remote photos cache when first viewed online.
  */
-const CACHE_NAME = "skymate-offline-v13";
+const CACHE_NAME = "skymate-offline-v14";
 const APP_SHELL = [
   "./",
   "./index.html",

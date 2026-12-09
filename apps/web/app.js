@@ -8,6 +8,7 @@ let parisData = null;
 let currentDestination = "tokyo";
 let destinations = {};
 let destinationCatalog = null;
+let publishedGuidePackages = [];
 
 function readStoredJSON(key, fallback) {
   try {
@@ -1335,18 +1336,28 @@ async function loadPackageData() {
 }
 
 async function loadSharedDestinationPackages() {
-  const packageFiles = {
-    tokyo: "tokyo_jp_v1.json",
-    paris: "paris_fr_v1.json",
-    nyc: "nyc_us_v1.json",
-    bali: "bali_id_v1.json",
-    rome: "rome_it_v1.json",
-    dubai: "dubai_ae_v1.json",
-    goa: "goa_in_v1.json",
-    london: "london_uk_v1.json"
-  };
+  const fallbackPackages = [
+    ["tokyo", "tokyo_jp_v1.json"], ["paris", "paris_fr_v1.json"],
+    ["nyc", "nyc_us_v1.json"], ["bali", "bali_id_v1.json"],
+    ["rome", "rome_it_v1.json"], ["dubai", "dubai_ae_v1.json"],
+    ["goa", "goa_in_v1.json"], ["london", "london_uk_v1.json"]
+  ].map(([destination_id, manifest_file]) => ({ destination_id, manifest_file }));
+  try {
+    const indexResponse = await fetch("./packages/index.json");
+    if (indexResponse.ok) {
+      const index = await indexResponse.json();
+      publishedGuidePackages = Array.isArray(index.packages) ? index.packages : [];
+    }
+  } catch (error) {
+    publishedGuidePackages = [];
+  }
+  const packageRecords = publishedGuidePackages.length
+    ? publishedGuidePackages
+    : fallbackPackages;
 
-  for (const [id, filename] of Object.entries(packageFiles)) {
+  for (const record of packageRecords) {
+    const id = record.destination_id;
+    const filename = record.manifest_file;
     try {
       const response = await fetch(`./packages/${filename}`);
       if (!response.ok) continue;
@@ -1360,7 +1371,9 @@ async function loadSharedDestinationPackages() {
       const localImage = (asset, fallback = "") => {
         if (!asset) return fallback;
         const filenameOnly = String(asset).split(/[\\/]/).pop();
-        return `./guide-images/${encodeURIComponent(filenameOnly)}`;
+        const legacyBundledImage = String(asset).replaceAll("\\", "/").startsWith("assets/images/");
+        const scopedFilename = legacyBundledImage ? filenameOnly : `${id}_${filenameOnly}`;
+        return `./guide-images/${encodeURIComponent(scopedFilename)}`;
       };
       const adapted = {
         ...source,
@@ -1404,7 +1417,8 @@ async function loadSharedDestinationPackages() {
           exp: question.explanation,
         }))),
         hotels: pack.hotels || [],
-        airports: pack.airports || []
+        airports: pack.airports || [],
+        facts: pack.facts || []
       };
 
       destinations[id] = adapted;
@@ -1412,6 +1426,18 @@ async function loadSharedDestinationPackages() {
       if (id === "paris") parisData = adapted;
     } catch (error) {
       // Keep the embedded fallback guide when the shared package is unavailable.
+    }
+  }
+
+  const destinationSelect = document.getElementById("destinationSelect");
+  if (destinationSelect) {
+    for (const record of packageRecords) {
+      const id = record.destination_id;
+      if (!id || !destinations[id] || [...destinationSelect.options].some(option => option.value === id)) continue;
+      const option = document.createElement("option");
+      option.value = id;
+      option.textContent = `${destinations[id].destination}, ${destinations[id].country}`;
+      destinationSelect.appendChild(option);
     }
   }
 
@@ -3054,14 +3080,16 @@ function renderDestinationSearchResults(query) {
       type: "Country",
       country: name,
       aliases: destinationCatalog.country_aliases?.[name] || [],
-      guideId: catalogCountryGuideIds[name] || null
+      guideId: catalogCountryGuideIds[name] || publishedGuidePackages.find(packageEntry =>
+        String(packageEntry.country || "").toLocaleLowerCase() === name.toLocaleLowerCase() && !packageEntry.region)?.destination_id || null
     })),
     ...(destinationCatalog.india_regions || []).map(region => ({
       name: region.name,
       type: region.type === "state" ? "Indian state" : "Indian union territory",
       country: "India",
       aliases: destinationCatalog.india_region_aliases?.[region.name] || [],
-      guideId: region.guide_id || null
+      guideId: region.guide_id || publishedGuidePackages.find(packageEntry =>
+        String(packageEntry.region || "").toLocaleLowerCase() === String(region.name).toLocaleLowerCase())?.destination_id || null
     })),
     ...(destinationCatalog.cities || []).map(city => ({
       name: city.name,
@@ -3069,15 +3097,68 @@ function renderDestinationSearchResults(query) {
       country: city.country,
       aliases: [],
       guideId: city.guide_id || null
-    }))
-  ].filter(item => `${item.name} ${item.aliases.join(" ")} ${item.country} ${item.type}`.toLocaleLowerCase().includes(normalized)).slice(0, 40);
+    })),
+    ...publishedGuidePackages
+      .filter(packageEntry => !(destinationCatalog.cities || []).some(city => city.guide_id === packageEntry.destination_id))
+      .map(packageEntry => ({
+        name: packageEntry.name,
+        type: "City guide",
+        country: packageEntry.country,
+        aliases: [],
+        guideId: packageEntry.destination_id
+      }))
+  ];
 
-  if (!entries.length) {
+  const textOf = value => {
+    if (Array.isArray(value)) return value.map(textOf).join(" ");
+    if (value && typeof value === "object") return Object.values(value).map(textOf).join(" ");
+    return typeof value === "string" || typeof value === "number" ? String(value) : "";
+  };
+  const addContentEntries = (guideId, guide, section, type, nameFor, viewTab) => {
+    for (const content of guide[section] || []) {
+      const contentText = type === "Place"
+        ? [content.description, content.tips].filter(Boolean).join("\n\n")
+        : type === "Food"
+          ? [content.description, content.dietary_notes, content.where].filter(Boolean).join("\n\n")
+          : type === "Phrase"
+            ? [content.en || content.english, content.jp || content.translated, content.romaji || content.phonetic, content.tip || content.context_tip].filter(Boolean).join("\n")
+            : type === "Quiz"
+              ? [content.question, ...(content.options || []), content.exp || content.explanation].filter(Boolean).join("\n")
+              : type === "Fact"
+                ? [content.topic, content.fact].filter(Boolean).join("\n\n")
+                : [content.description, content.where, content.tips, content.arrival_tips].filter(Boolean).join("\n\n");
+      entries.push({
+        name: nameFor(content),
+        type,
+        country: `${guide.destination}, ${guide.country}`,
+        aliases: [],
+        searchText: textOf(content),
+        contentText,
+        guideId,
+        viewTab,
+        contentSection: section
+      });
+    }
+  };
+  for (const [guideId, guide] of Object.entries(destinations)) {
+    addContentEntries(guideId, guide, "landmarks", "Place", item => item.name || "Place", "explore");
+    addContentEntries(guideId, guide, "foods", "Food", item => item.name || item.local_name || "Food", "explore");
+    addContentEntries(guideId, guide, "phrases", "Phrase", item => item.en || item.english || item.name || "Phrase", "phrases");
+    addContentEntries(guideId, guide, "quizzes", "Quiz", item => item.question || item.title || "Quiz", "quiz");
+    addContentEntries(guideId, guide, "facts", "Fact", item => item.topic || item.title || "Fact", "ai");
+    addContentEntries(guideId, guide, "hotels", "Stay", item => item.name || "Stay", "hotels");
+    addContentEntries(guideId, guide, "airports", "Airport", item => item.name || "Airport", "hotels");
+  }
+  const filteredEntries = entries.filter(item =>
+    `${item.name} ${item.aliases.join(" ")} ${item.country} ${item.type} ${item.searchText || ""}`
+      .toLocaleLowerCase().includes(normalized)).slice(0, 40);
+
+  if (!filteredEntries.length) {
     panel.classList.add("hidden");
     return;
   }
 
-  for (const item of entries) {
+  for (const item of filteredEntries) {
     const button = document.createElement("button");
     button.type = "button";
     button.className = "flex w-full items-start justify-between gap-3 rounded-xl px-3 py-2 text-left hover:bg-white/10";
@@ -3091,7 +3172,9 @@ function renderDestinationSearchResults(query) {
         ? `Offline city guide: ${destinations[item.guideId].destination}`
         : item.type === "Indian state" || item.type === "Indian union territory"
           ? `Offline regional guide: ${destinations[item.guideId].destination}`
-          : `Offline city guide: ${destinations[item.guideId].destination}`
+          : ["Place", "Food", "Phrase", "Quiz", "Fact", "Stay", "Airport"].includes(item.type)
+            ? `${item.type} · ${destinations[item.guideId].destination} guide`
+            : `Offline city guide: ${destinations[item.guideId].destination}`
       : `${item.type} · guide not included`;
     button.append(label, status);
     button.addEventListener("click", () => {
@@ -3099,6 +3182,17 @@ function renderDestinationSearchResults(query) {
         changeActiveDestination(item.guideId);
         document.getElementById("quickSearchInput").value = "";
         handleQuickFilter("");
+        if (item.viewTab) switchTab(item.viewTab);
+        if (item.contentSection === "landmarks" || item.contentSection === "foods") {
+          window.setTimeout(() => {
+            const container = document.getElementById(item.contentSection === "landmarks" ? "landmarksCardsGrid" : "foodCardsGrid");
+            const target = [...(container?.children || [])].find(card => card.textContent.toLocaleLowerCase().includes(String(item.name).toLocaleLowerCase()));
+            target?.scrollIntoView({ behavior: "smooth", block: "center" });
+          }, 80);
+        } else if (item.type === "Phrase" || item.type === "Quiz" || item.type === "Fact") {
+          const details = item.contentText || item.searchText || item.name;
+          window.alert(details);
+        }
       } else {
         window.alert(`SkyMate lists ${item.name}, but its full offline guide is not included yet.`);
       }
@@ -3107,7 +3201,7 @@ function renderDestinationSearchResults(query) {
   }
   const note = document.createElement("p");
   note.className = "px-3 py-2 text-[10px] text-slate-500";
-  note.textContent = "Catalog matches are not full guides unless marked with an offline guide.";
+  note.textContent = "Searches places, food, phrases, quizzes and facts in available guides. Country listings without guide labels are directory entries only.";
   panel.appendChild(note);
   panel.classList.remove("hidden");
 }

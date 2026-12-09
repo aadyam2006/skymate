@@ -1,5 +1,6 @@
 const fs = require("fs");
 const path = require("path");
+const crypto = require("crypto");
 
 const appRoot = path.resolve(__dirname, "..");
 const publicRoot = path.join(appRoot, "public");
@@ -36,6 +37,7 @@ const sharedPackagesRoot = path.resolve(appRoot, "../../shared/packages");
 const publicPackagesRoot = path.join(publicRoot, "packages");
 const packageFiles = [];
 const guideImageFiles = new Set();
+const packageRecords = [];
 if (fs.existsSync(sharedPackagesRoot)) {
   fs.mkdirSync(publicPackagesRoot, { recursive: true });
   for (const city of fs.readdirSync(sharedPackagesRoot, { withFileTypes: true })) {
@@ -48,20 +50,65 @@ if (fs.existsSync(sharedPackagesRoot)) {
       fs.copyFileSync(source, target);
       packageFiles.push(`./packages/${file}`);
       const pack = JSON.parse(fs.readFileSync(source, "utf8"));
+      const manifest = pack.manifest || {};
+      const sqliteName = manifest.checksum_file;
+      const sqliteSource = sqliteName ? path.join(cityRoot, sqliteName) : "";
+      const sqliteTarget = sqliteName ? path.join(publicPackagesRoot, "databases", sqliteName) : "";
+      if (sqliteName && fs.existsSync(sqliteSource)) {
+        fs.mkdirSync(path.dirname(sqliteTarget), { recursive: true });
+        fs.copyFileSync(sqliteSource, sqliteTarget);
+      }
+      const imageAssets = [];
       for (const section of ["landmarks", "foods"]) {
         for (const item of pack[section] || []) {
           const imageAsset = item.image_asset;
           if (imageAsset) {
             const imageName = path.basename(imageAsset.replaceAll("\\", "/"));
-            guideImageFiles.add(`./guide-images/${imageName}`);
+            const isLegacyBundledImage = String(imageAsset).replaceAll("\\", "/").startsWith("assets/images/");
+            const publicImageName = isLegacyBundledImage ? imageName : `${manifest.destination_id}_${imageName}`;
+            guideImageFiles.add(`./guide-images/${publicImageName}`);
+            let sourcePath = path.join(cityRoot, imageAsset);
+            let repositoryPath = path.posix.join("shared/packages", city.name, imageAsset.replaceAll("\\", "/"));
+            if (!fs.existsSync(sourcePath)) {
+              sourcePath = path.join(path.resolve(appRoot, "../mobile"), imageAsset);
+              repositoryPath = path.posix.join("apps/mobile", imageAsset.replaceAll("\\", "/"));
+            }
+            if (fs.existsSync(sourcePath)) {
+              const imageBytes = fs.readFileSync(sourcePath);
+              imageAssets.push({
+                asset_path: imageAsset,
+                repository_path: repositoryPath,
+                size_bytes: imageBytes.length,
+                checksum_sha256: crypto.createHash("sha256").update(imageBytes).digest("hex")
+              });
+            }
           }
         }
       }
+      packageRecords.push({
+        destination_id: manifest.destination_id,
+        package_id: manifest.package_id,
+        name: manifest.name,
+        country: manifest.country,
+        region: manifest.region || manifest.administrative_area || null,
+        version: manifest.version,
+        folder: city.name,
+        manifest_file: file,
+        database_file: sqliteName || null,
+        checksum_sha256: manifest.checksum_sha256,
+        size_bytes: manifest.size_bytes,
+        image_assets: [...new Map(imageAssets.map(asset => [asset.asset_path, asset])).values()]
+      });
     }
   }
   fs.writeFileSync(
+    path.join(sharedPackagesRoot, "index.json"),
+    JSON.stringify({ schema_version: "1.0.0", packages: packageRecords.sort((a, b) => a.destination_id.localeCompare(b.destination_id)) }, null, 2) + "\n",
+  );
+  fs.copyFileSync(path.join(sharedPackagesRoot, "index.json"), path.join(appRoot, "../mobile/assets/packages/index.json"));
+  fs.writeFileSync(
     path.join(publicPackagesRoot, "index.json"),
-    JSON.stringify({ files: packageFiles.sort(), assets: [...guideImageFiles].sort() }, null, 2) + "\n",
+    JSON.stringify({ files: packageFiles.sort(), assets: [...guideImageFiles].sort(), packages: packageRecords }, null, 2) + "\n",
   );
 }
 
@@ -70,4 +117,13 @@ const mobileGuideImages = path.resolve(appRoot, "../mobile/assets/images");
 const publicGuideImages = path.join(publicRoot, "guide-images");
 if (fs.existsSync(mobileGuideImages)) {
   fs.cpSync(mobileGuideImages, publicGuideImages, { recursive: true, force: true });
+}
+for (const record of packageRecords) {
+  for (const asset of record.image_assets || []) {
+    if (!asset.repository_path.startsWith("shared/packages/")) continue;
+    const source = path.resolve(appRoot, "../..", asset.repository_path);
+    if (!fs.existsSync(source)) continue;
+    fs.mkdirSync(publicGuideImages, { recursive: true });
+    fs.copyFileSync(source, path.join(publicGuideImages, `${record.destination_id}_${path.basename(source)}`));
+  }
 }

@@ -12,6 +12,7 @@
         "destination_id": { "type": "string" },
         "name": { "type": "string" },
         "country": { "type": "string" },
+        "region": { "type": "string", "description": "Optional state, province, or other administrative area covered by this guide." },
         "version": { "type": "integer" },
         "schema_version": { "type": "string" },
         "created_at": { "type": "string" },
@@ -85,7 +86,9 @@
           },
           "estimated_duration_hours": { "type": "number" },
           "tips": { "type": "array", "items": { "type": "string" } },
-          "tags": { "type": "array", "items": { "type": "string" } }
+          "tags": { "type": "array", "items": { "type": "string" } },
+          "image_asset": { "type": "string", "description": "Relative photo path; new downloadable packs should keep photos under their own shared/packages/<pack>/images directory." },
+          "image_credit": { "type": "string" }
         }
       }
     },
@@ -102,7 +105,9 @@
           "description": { "type": "string" },
           "where_to_try": { "type": "string" },
           "dietary_notes": { "type": "string" },
-          "price_range": { "type": "string" }
+          "price_range": { "type": "string" },
+          "image_asset": { "type": "string", "description": "Relative photo path; new downloadable packs should keep photos under their own shared/packages/<pack>/images directory." },
+          "image_credit": { "type": "string" }
         }
       }
     },

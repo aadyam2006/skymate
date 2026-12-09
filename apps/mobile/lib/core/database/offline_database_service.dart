@@ -1,5 +1,6 @@
 import 'dart:convert';
 import 'dart:io';
+import 'package:crypto/crypto.dart';
 import 'package:flutter/services.dart';
 import 'package:path/path.dart';
 import 'package:sqflite/sqflite.dart';
@@ -18,15 +19,97 @@ class OfflineDatabaseService {
     'london': 'london_uk_v1.sqlite',
   };
   final Map<String, Database> _databases = {};
+  final Map<String, _InstalledPackageFiles> _downloadedPackages = {};
   String _destinationId = 'tokyo';
 
   OfflineDatabaseService._init();
 
-  void setDestination(String destinationId) {
-    if (_packages.containsKey(destinationId)) _destinationId = destinationId;
+  Future<void> initialize() async {
+    final appDirectory = await getApplicationDocumentsDirectory();
+    final packagesDirectory = Directory(join(appDirectory.path, 'guide-packs'));
+    if (!await packagesDirectory.exists()) return;
+    await for (final destinationDirectory
+        in packagesDirectory.list(followLinks: false)) {
+      if (destinationDirectory is! Directory) continue;
+      await for (final versionDirectory
+          in destinationDirectory.list(followLinks: false)) {
+        if (versionDirectory is! Directory ||
+            versionDirectory.path.endsWith('.download')) continue;
+        await for (final file in versionDirectory.list(followLinks: false)) {
+          if (file is! File || !file.path.endsWith('.json')) continue;
+          try {
+            final guide =
+                jsonDecode(await file.readAsString()) as Map<String, dynamic>;
+            final manifest = guide['manifest'] as Map<String, dynamic>;
+            final id = '${manifest['destination_id']}';
+            final databasePath =
+                join(versionDirectory.path, '${manifest['checksum_file']}');
+            final databaseFile = File(databasePath);
+            if (!await databaseFile.exists()) continue;
+            final bytes = await databaseFile.readAsBytes();
+            if (bytes.length != manifest['size_bytes'] ||
+                sha256.convert(bytes).toString() != manifest['checksum_sha256'])
+              continue;
+            await registerDownloadedPackage(
+              destinationId: id,
+              name: '${manifest['name']}',
+              version: (manifest['version'] as num).toInt(),
+              manifestPath: file.path,
+              databasePath: databasePath,
+            );
+          } catch (_) {
+            // Ignore incomplete downloads and retain other installed packs.
+          }
+        }
+      }
+    }
   }
 
-  String get destinationName => switch (_destinationId) {
+  Future<void> registerDownloadedPackage({
+    required String destinationId,
+    required String name,
+    required int version,
+    required String manifestPath,
+    required String databasePath,
+  }) async {
+    final installed = _downloadedPackages[destinationId];
+    if (installed != null && installed.version >= version) return;
+    final previous = _databases.remove(destinationId);
+    if (previous != null) await previous.close();
+    _downloadedPackages[destinationId] = _InstalledPackageFiles(
+      name: name,
+      version: version,
+      manifestPath: manifestPath,
+      databasePath: databasePath,
+    );
+  }
+
+  bool hasDownloadedPackage(String destinationId) =>
+      _downloadedPackages.containsKey(destinationId);
+
+  List<String> get downloadedDestinationIds =>
+      List.unmodifiable(_downloadedPackages.keys);
+
+  String? downloadedDestinationName(String destinationId) =>
+      _downloadedPackages[destinationId]?.name;
+
+  Future<Map<String, dynamic>?> downloadedManifest(String destinationId) async {
+    final installed = _downloadedPackages[destinationId];
+    if (installed == null) return null;
+    return jsonDecode(await File(installed.manifestPath).readAsString())
+        as Map<String, dynamic>;
+  }
+
+  void setDestination(String destinationId) {
+    if (_packages.containsKey(destinationId) ||
+        _downloadedPackages.containsKey(destinationId)) {
+      _destinationId = destinationId;
+    }
+  }
+
+  String get destinationName =>
+      _downloadedPackages[_destinationId]?.name ??
+      switch (_destinationId) {
         'nyc' => 'New York City',
         'tokyo' => 'Tokyo',
         'paris' => 'Paris',
@@ -42,7 +125,10 @@ class OfflineDatabaseService {
     final destinationId = _destinationId;
     final existing = _databases[destinationId];
     if (existing != null) return existing;
-    final database = await _initDB(_packages[destinationId]!);
+    final downloaded = _downloadedPackages[destinationId];
+    final database = downloaded == null
+        ? await _initDB(_packages[destinationId]!)
+        : await openDatabase(downloaded.databasePath, readOnly: true);
     _databases[destinationId] = database;
     return database;
   }
@@ -200,7 +286,9 @@ class OfflineDatabaseService {
                     phrase['translated'],
                     phrase['phonetic'],
                     phrase['context_tip'],
-                  ].where((value) => value != null && '$value'.isNotEmpty).join(' — '),
+                  ]
+                      .where((value) => value != null && '$value'.isNotEmpty)
+                      .join(' — '),
                   'tags': phrase['category'] ?? 'phrase language',
                 })
             .toList();
@@ -319,13 +407,13 @@ class OfflineDatabaseService {
     ])) {
       final overview = await db.query('overview', limit: 1);
       if (overview.isNotEmpty) {
-        final rules = jsonDecode(
-                overview.first['cultural_rules_json'] as String? ?? '{}')
-            as Map<String, dynamic>;
-        final dos = (rules['dos'] as List? ?? const [])
-            .map((rule) => 'Do: $rule');
-        final donts = (rules['donts'] as List? ?? const [])
-            .map((rule) => 'Avoid: $rule');
+        final rules =
+            jsonDecode(overview.first['cultural_rules_json'] as String? ?? '{}')
+                as Map<String, dynamic>;
+        final dos =
+            (rules['dos'] as List? ?? const []).map((rule) => 'Do: $rule');
+        final donts =
+            (rules['donts'] as List? ?? const []).map((rule) => 'Avoid: $rule');
         final customs = [...dos, ...donts].toList();
         if (customs.isNotEmpty) {
           return [
@@ -457,4 +545,18 @@ class OfflineDatabaseService {
     final db = await database;
     return await db.query('quizzes');
   }
+}
+
+class _InstalledPackageFiles {
+  const _InstalledPackageFiles({
+    required this.name,
+    required this.version,
+    required this.manifestPath,
+    required this.databasePath,
+  });
+
+  final String name;
+  final int version;
+  final String manifestPath;
+  final String databasePath;
 }

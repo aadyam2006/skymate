@@ -1,8 +1,11 @@
+import 'dart:async';
 import 'dart:convert';
+import 'dart:io';
 import 'dart:ui';
 import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
 import 'core/database/offline_database_service.dart';
+import 'core/packages/guide_package_service.dart';
 import 'core/sync/sync_queue_manager.dart';
 
 class LiquidGlassSurface extends StatelessWidget {
@@ -136,6 +139,8 @@ class _SkyMateCompassPainter extends CustomPainter {
 Future<void> main() async {
   WidgetsFlutterBinding.ensureInitialized();
   await SyncQueueManager.instance.initialize();
+  await OfflineDatabaseService.instance.initialize();
+  unawaited(GuidePackageService.instance.publishedPackages(refresh: true));
   runApp(const SkyMateApp());
 }
 
@@ -336,13 +341,14 @@ class _ExploreScreenState extends State<ExploreScreen> {
 
   late String _destinationId;
   late Future<Map<String, dynamic>> _guide;
-  late final Future<List<Map<String, dynamic>>> _catalog = _loadCatalog();
+  late Future<List<Map<String, dynamic>>> _catalog;
 
   @override
   void initState() {
     super.initState();
     _destinationId = widget.destinationId;
     _guide = _loadGuide(_destinationId);
+    _catalog = _loadCatalog();
   }
 
   @override
@@ -355,7 +361,11 @@ class _ExploreScreenState extends State<ExploreScreen> {
   }
 
   Future<Map<String, dynamic>> _loadGuide(String id) async {
-    final file = _destinations[id]!;
+    final downloaded =
+        await OfflineDatabaseService.instance.downloadedManifest(id);
+    if (downloaded != null) return downloaded;
+    final file = _destinations[id];
+    if (file == null) throw StateError('This guide is not installed.');
     final source = await rootBundle.loadString('assets/packages/$file');
     return jsonDecode(source) as Map<String, dynamic>;
   }
@@ -368,18 +378,79 @@ class _ExploreScreenState extends State<ExploreScreen> {
         (catalog['country_aliases'] as Map<String, dynamic>? ?? {});
     final regionAliases =
         (catalog['india_region_aliases'] as Map<String, dynamic>? ?? {});
+    final publishedPackages = [
+      ...await GuidePackageService.instance.publishedPackages(),
+    ];
+    for (final id in OfflineDatabaseService.instance.downloadedDestinationIds) {
+      final guide =
+          await OfflineDatabaseService.instance.downloadedManifest(id);
+      final manifest = guide?['manifest'];
+      if (manifest is Map<String, dynamic> &&
+          !publishedPackages
+              .any((package) => package['destination_id'] == id)) {
+        publishedPackages.add({
+          'destination_id': id,
+          'name': manifest['name'],
+          'country': manifest['country'],
+          'installed': true,
+        });
+      }
+    }
+    Map<String, dynamic>? packageForId(String? id) {
+      if (id == null) return null;
+      for (final package in publishedPackages) {
+        if (package['destination_id'] == id) return package;
+      }
+      return null;
+    }
+
+    Map<String, dynamic>? packageForCountry(String name) {
+      final mapped = packageForId(_countryGuideIds[name]);
+      if (mapped != null) return mapped;
+      if (name == 'India') return null;
+      for (final package in publishedPackages) {
+        if ('${package['country']}'.toLowerCase() == name.toLowerCase() &&
+            package['region'] == null) {
+          return package;
+        }
+      }
+      return null;
+    }
+
     final entries = <Map<String, dynamic>>[];
     for (final name in (catalog['countries'] as List<dynamic>).cast<String>()) {
+      final package = packageForCountry(name);
       entries.add({
         'name': name,
         'kind': 'Country',
         'country': name,
         'aliases': countryAliases[name] ?? const <String>[],
-        'guide_id': _countryGuideIds[name],
+        'guide_id': package?['destination_id'],
+        'package': package,
       });
     }
     for (final region in (catalog['india_regions'] as List<dynamic>)
         .cast<Map<String, dynamic>>()) {
+      final mappedId = region['guide_id'] as String?;
+      Map<String, dynamic>? package = packageForId(mappedId);
+      String? guideId = mappedId;
+      if (package == null) {
+        for (final candidate in publishedPackages) {
+          final sameCountry =
+              '${candidate['country']}'.toLowerCase() == 'india';
+          final sameRegion = '${candidate['name']}'.toLowerCase() ==
+                  '${region['name']}'.toLowerCase() ||
+              '${candidate['region']}'.toLowerCase() ==
+                  '${region['name']}'.toLowerCase() ||
+              '${candidate['destination_id']}'.toLowerCase() ==
+                  '${region['name']}'.toLowerCase().replaceAll(' ', '_');
+          if (sameCountry && sameRegion) {
+            package = candidate;
+            guideId = '${candidate['destination_id']}';
+            break;
+          }
+        }
+      }
       entries.add({
         'name': region['name'],
         'kind': region['type'] == 'state'
@@ -387,22 +458,138 @@ class _ExploreScreenState extends State<ExploreScreen> {
             : 'Indian union territory',
         'country': 'India',
         'aliases': regionAliases[region['name']] ?? const <String>[],
-        'guide_id': region['guide_id'],
+        'guide_id': guideId,
+        'package': package,
       });
     }
+    final catalogCityIds = <String>{};
     for (final city
         in (catalog['cities'] as List<dynamic>).cast<Map<String, dynamic>>()) {
+      final cityId = city['guide_id'] as String?;
+      final package = packageForId(cityId);
+      if (cityId != null) catalogCityIds.add(cityId);
       entries.add({
         'name': city['name'],
         'kind': 'City guide',
         'country': city['country'],
-        'guide_id': city['guide_id'],
+        'guide_id': package?['destination_id'] ?? cityId,
+        'package': package,
       });
+    }
+    for (final package in publishedPackages) {
+      final id = '${package['destination_id']}';
+      if (catalogCityIds.contains(id)) continue;
+      entries.add({
+        'name': package['name'],
+        'kind': 'City guide',
+        'country': package['country'],
+        'aliases': const <String>[],
+        'guide_id': id,
+        'package': package,
+      });
+    }
+
+    final localGuideIds = <String>{
+      ..._destinations.keys,
+      ...OfflineDatabaseService.instance.downloadedDestinationIds,
+    };
+    for (final guideId in localGuideIds) {
+      Map<String, dynamic>? guide =
+          await OfflineDatabaseService.instance.downloadedManifest(guideId);
+      if (guide == null) {
+        final file = _destinations[guideId];
+        if (file == null) continue;
+        try {
+          guide =
+              jsonDecode(await rootBundle.loadString('assets/packages/$file'));
+        } catch (_) {
+          continue;
+        }
+      }
+      final loadedGuide = guide;
+      if (loadedGuide == null) continue;
+      final manifest = loadedGuide['manifest'] as Map<String, dynamic>? ?? {};
+      final place = '${manifest['name'] ?? guideId}';
+      final country = '${manifest['country'] ?? ''}';
+      final package = packageForId(guideId);
+      final contentSections = <(String, String, String)>[
+        ('landmarks', 'Place', 'explore'),
+        ('foods', 'Food', 'explore'),
+        ('phrases', 'Phrase', 'phrases'),
+        ('facts', 'Fact', 'ai'),
+        ('hotels', 'Stay', 'explore'),
+        ('airports', 'Airport', 'explore'),
+      ];
+      for (final (section, kind, _) in contentSections) {
+        for (final item
+            in (loadedGuide[section] as List<dynamic>? ?? const [])) {
+          if (item is! Map) continue;
+          final values = item.values.whereType<String>().join(' ');
+          final tips = item['tips'] is List
+              ? (item['tips'] as List).join(' ')
+              : '${item['tips'] ?? ''}';
+          final answer = kind == 'Place'
+              ? [item['description'], tips].whereType<String>().join('\n\n')
+              : kind == 'Food'
+                  ? [
+                      item['description'],
+                      item['dietary_notes'],
+                      item['where_to_try']
+                    ].whereType<String>().join('\n\n')
+                  : kind == 'Phrase'
+                      ? [
+                          item['english'],
+                          item['translated'],
+                          item['phonetic'],
+                          item['context_tip']
+                        ].whereType<String>().join('\n')
+                      : values;
+          entries.add({
+            'name': '${item['name'] ?? item['english'] ?? kind}',
+            'kind': kind,
+            'country': '$place, $country',
+            'aliases': [item['local_name'], item['translated']]
+                .whereType<String>()
+                .join(' '),
+            'search_text': values,
+            'content_text': answer,
+            'guide_id': guideId,
+            'package': package,
+          });
+        }
+      }
+      for (final quiz
+          in (loadedGuide['quizzes'] as List<dynamic>? ?? const [])) {
+        if (quiz is! Map) continue;
+        final questions = quiz['questions'] as List<dynamic>? ?? const [];
+        for (final question in questions) {
+          if (question is! Map) continue;
+          entries.add({
+            'name': question['question'] ?? 'Quiz question',
+            'kind': 'Quiz',
+            'country': '$place, $country',
+            'aliases': '',
+            'search_text': [
+              question['question'],
+              question['explanation'],
+              ...(question['options'] as List<dynamic>? ?? const []),
+            ].whereType<String>().join(' '),
+            'content_text': [
+              question['question'],
+              (question['options'] as List<dynamic>? ?? const []).join(' · '),
+              question['explanation'],
+            ].whereType<String>().join('\n\n'),
+            'guide_id': guideId,
+            'package': package,
+          });
+        }
+      }
     }
     return entries;
   }
 
   Future<void> _openDestinationSearch() async {
+    _catalog = _loadCatalog();
     final entries = await _catalog;
     if (!mounted) return;
     final controller = TextEditingController();
@@ -414,7 +601,7 @@ class _ExploreScreenState extends State<ExploreScreen> {
           final results = entries
               .where((entry) =>
                   query.isEmpty ||
-                  '${entry['name']} ${entry['aliases']} ${entry['country']} ${entry['kind']}'
+                  '${entry['name']} ${entry['aliases']} ${entry['search_text'] ?? ''} ${entry['country']} ${entry['kind']}'
                       .toLowerCase()
                       .contains(query))
               .take(40)
@@ -445,22 +632,37 @@ class _ExploreScreenState extends State<ExploreScreen> {
                         final entry = results[index];
                         final guideId = entry['guide_id'] as String?;
                         final isAvailable = guideId != null &&
-                            _destinations.containsKey(guideId);
+                            (_destinations.containsKey(guideId) ||
+                                OfflineDatabaseService.instance
+                                    .hasDownloadedPackage(guideId));
+                        final package =
+                            entry['package'] as Map<String, dynamic>?;
+                        final isDownloadable = !isAvailable && package != null;
                         final subtitle = isAvailable
                             ? entry['kind'] == 'Country'
-                                ? 'Offline city guide: ${_guideDisplayName(guideId!)} · ${entry['country']}'
+                                ? 'Offline city guide: ${_guideDisplayName(guideId)} · ${entry['country']}'
                                 : entry['kind'] == 'Indian state' ||
                                         entry['kind'] ==
                                             'Indian union territory'
                                     ? 'Offline regional guide: ${entry['name']}, India'
-                                    : 'Offline city guide · ${entry['country']}'
-                            : '${entry['kind']} · Guide not available offline yet';
+                                    : entry['kind'] == 'City guide'
+                                        ? 'Offline city guide · ${entry['country']}'
+                                        : 'Offline ${entry['kind']?.toString().toLowerCase()} · ${entry['country']}'
+                            : isDownloadable
+                                ? '${entry['kind']} · Download for offline use · about ${_packageSizeLabel(package)}'
+                                : '${entry['kind']} · Guide not published yet';
                         return ListTile(
                           leading: Icon(
-                            isAvailable ? Icons.offline_pin : Icons.public,
+                            isAvailable
+                                ? Icons.offline_pin
+                                : isDownloadable
+                                    ? Icons.download
+                                    : Icons.public,
                             color: isAvailable
                                 ? const Color(0xFF83D7A2)
-                                : Colors.white54,
+                                : isDownloadable
+                                    ? const Color(0xFFB6E8C8)
+                                    : Colors.white54,
                           ),
                           title: Text('${entry['name']}'),
                           subtitle: Text(subtitle),
@@ -468,11 +670,22 @@ class _ExploreScreenState extends State<ExploreScreen> {
                             if (isAvailable) {
                               _selectDestination(guideId);
                               Navigator.of(dialogContext).pop();
+                              final contentText =
+                                  '${entry['content_text'] ?? ''}'.trim();
+                              if (contentText.isNotEmpty) {
+                                Future<void>.delayed(Duration.zero, () {
+                                  if (mounted)
+                                    _showCatalogResult(entry, contentText);
+                                });
+                              }
+                            } else if (isDownloadable) {
+                              Navigator.of(dialogContext).pop();
+                              _downloadGuide(package);
                             } else {
                               ScaffoldMessenger.of(context).showSnackBar(
                                 SnackBar(
                                   content: Text(
-                                      'The ${entry['name']} guide is not included yet. This catalog entry does not contain a full guide.'),
+                                      'The ${entry['name']} guide has not been published yet. This catalog entry does not contain guide content.'),
                                 ),
                               );
                             }
@@ -482,7 +695,7 @@ class _ExploreScreenState extends State<ExploreScreen> {
                     ),
                   ),
                   const Text(
-                    'The catalog is searchable, but only destinations labeled with an offline guide include full guide content.',
+                    'Download a published pack to save its guide and photos for offline use.',
                     style: TextStyle(fontSize: 11, color: Colors.white60),
                   ),
                 ],
@@ -510,8 +723,78 @@ class _ExploreScreenState extends State<ExploreScreen> {
         'dubai' => 'Dubai',
         'goa' => 'Goa',
         'london' => 'London',
-        _ => id,
+        _ => OfflineDatabaseService.instance.downloadedDestinationName(id) ??
+            id.replaceAll('_', ' '),
       };
+
+  void _showCatalogResult(Map<String, dynamic> entry, String content) {
+    showDialog<void>(
+      context: context,
+      builder: (context) => AlertDialog(
+        backgroundColor: const Color(0xFF13231A),
+        title: Text('${entry['name']}'),
+        content: SingleChildScrollView(child: Text(content)),
+        actions: [
+          TextButton(
+            onPressed: () => Navigator.of(context).pop(),
+            child: const Text('Close'),
+          ),
+        ],
+      ),
+    );
+  }
+
+  String _packageSizeLabel(Map<String, dynamic> package) {
+    var bytes = (package['size_bytes'] as num?)?.toInt() ?? 0;
+    for (final asset
+        in (package['image_assets'] as List<dynamic>? ?? const [])) {
+      if (asset is Map) bytes += (asset['size_bytes'] as num?)?.toInt() ?? 0;
+    }
+    if (bytes >= 1024 * 1024) {
+      return '${(bytes / (1024 * 1024)).toStringAsFixed(1)} MB';
+    }
+    return '${(bytes / 1024).ceil()} KB';
+  }
+
+  Future<void> _downloadGuide(Map<String, dynamic> package) async {
+    final packageName = '${package['name'] ?? 'guide'}';
+    showDialog<void>(
+      context: context,
+      barrierDismissible: false,
+      builder: (context) => AlertDialog(
+        backgroundColor: const Color(0xFF13231A),
+        content: Row(
+          children: [
+            const CircularProgressIndicator(),
+            const SizedBox(width: 18),
+            Expanded(child: Text('Downloading $packageName guide and photos…')),
+          ],
+        ),
+      ),
+    );
+    try {
+      final installed = await GuidePackageService.instance.download(package);
+      await OfflineDatabaseService.instance.registerDownloadedPackage(
+        destinationId: installed.destinationId,
+        name: '${installed.manifest['manifest']?['name'] ?? packageName}',
+        version: (installed.manifest['manifest']?['version'] as num).toInt(),
+        manifestPath: installed.manifestPath,
+        databasePath: installed.databasePath,
+      );
+      if (!mounted) return;
+      Navigator.of(context, rootNavigator: true).pop();
+      _selectDestination(installed.destinationId);
+      ScaffoldMessenger.of(context).showSnackBar(
+        SnackBar(content: Text('$packageName is saved for offline use.')),
+      );
+    } catch (error) {
+      if (!mounted) return;
+      Navigator.of(context, rootNavigator: true).pop();
+      ScaffoldMessenger.of(context).showSnackBar(
+        SnackBar(content: Text('Download failed: $error')),
+      );
+    }
+  }
 
   void _selectDestination(String? id) {
     if (id == null || id == _destinationId) return;
@@ -575,7 +858,11 @@ class _ExploreScreenState extends State<ExploreScreen> {
                       border: OutlineInputBorder(),
                       isDense: true,
                     ),
-                    items: _destinations.keys.map((id) {
+                    items: {
+                      ..._destinations.keys,
+                      ...OfflineDatabaseService
+                          .instance.downloadedDestinationIds,
+                    }.map((id) {
                       final title = id == 'nyc'
                           ? 'New York City'
                           : '${id[0].toUpperCase()}${id.substring(1)}';
@@ -797,11 +1084,17 @@ class _ExploreScreenState extends State<ExploreScreen> {
       width: double.infinity,
       child: imageAsset == null
           ? fallback()
-          : Image.asset(
-              imageAsset,
-              fit: BoxFit.cover,
-              errorBuilder: (_, __, ___) => fallback(),
-            ),
+          : imageAsset.startsWith('/')
+              ? Image.file(
+                  File(imageAsset),
+                  fit: BoxFit.cover,
+                  errorBuilder: (_, __, ___) => fallback(),
+                )
+              : Image.asset(
+                  imageAsset,
+                  fit: BoxFit.cover,
+                  errorBuilder: (_, __, ___) => fallback(),
+                ),
     );
   }
 

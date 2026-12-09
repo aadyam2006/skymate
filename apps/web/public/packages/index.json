@@ -76,5 +76,523 @@
     "./guide-images/tokyo_food_tonkotsu_ramen.jpg",
     "./guide-images/tokyo_food_yakitori.jpg",
     "./guide-images/tsukiji-market.jpg"
+  ],
+  "packages": [
+    {
+      "destination_id": "bali",
+      "package_id": "bali_id_v1",
+      "name": "Bali",
+      "country": "Indonesia",
+      "region": null,
+      "version": 6,
+      "folder": "bali",
+      "manifest_file": "bali_id_v1.json",
+      "database_file": "bali_id_v1.sqlite",
+      "checksum_sha256": "aa1f7c4eaed1625f9c661af1aa7f0a654e958a716b69e885b7d8e301dd7f3429",
+      "size_bytes": 122880,
+      "image_assets": [
+        {
+          "asset_path": "assets/images/bali_uluwatu_temple.jpg",
+          "repository_path": "apps/mobile/assets/images/bali_uluwatu_temple.jpg",
+          "size_bytes": 86365,
+          "checksum_sha256": "55cea89bb44d2e8f7e4ab3ad04157285cd65c5dedf6a8b0df5037d77cf2e5e59"
+        },
+        {
+          "asset_path": "assets/images/bali_tegallalang_rice.jpg",
+          "repository_path": "apps/mobile/assets/images/bali_tegallalang_rice.jpg",
+          "size_bytes": 48299,
+          "checksum_sha256": "321e62055b241df851a005e0cdc36c3e58c9b589f8649f3d791f2841eeaf864b"
+        },
+        {
+          "asset_path": "assets/images/bali_tanah_lot.jpg",
+          "repository_path": "apps/mobile/assets/images/bali_tanah_lot.jpg",
+          "size_bytes": 275716,
+          "checksum_sha256": "5d72a2a74fb6a27c7d9d1d81f82e9b70466035df3fbee1733980d33b6073d5d8"
+        },
+        {
+          "asset_path": "assets/images/guide_ubud_monkey_forest.jpg",
+          "repository_path": "apps/mobile/assets/images/guide_ubud_monkey_forest.jpg",
+          "size_bytes": 189023,
+          "checksum_sha256": "1528c09d95d983460d26747978e0db640b9554dacedcd389bf3f540666d2bf48"
+        },
+        {
+          "asset_path": "assets/images/guide_ulun_danu_beratan.jpg",
+          "repository_path": "apps/mobile/assets/images/guide_ulun_danu_beratan.jpg",
+          "size_bytes": 214206,
+          "checksum_sha256": "e35d82dd97d5d78f24c39f5de9a7fd49dc2318f8ffee14b1b7dcbf3bcdbcc59a"
+        },
+        {
+          "asset_path": "assets/images/bali_nasi_goreng.jpg",
+          "repository_path": "apps/mobile/assets/images/bali_nasi_goreng.jpg",
+          "size_bytes": 69881,
+          "checksum_sha256": "3e288a2037245667668c706181e781bcd52886615fcde79d1d7bfca806c9b27c"
+        },
+        {
+          "asset_path": "assets/images/guide_sate_lilit.jpg",
+          "repository_path": "apps/mobile/assets/images/guide_sate_lilit.jpg",
+          "size_bytes": 117934,
+          "checksum_sha256": "80510b63dc3d47a478be6960379a75a7f859660fdf76c50d1389021fa7a8cc9b"
+        },
+        {
+          "asset_path": "assets/images/guide_babi_guling.jpg",
+          "repository_path": "apps/mobile/assets/images/guide_babi_guling.jpg",
+          "size_bytes": 133818,
+          "checksum_sha256": "432909369d9b419a6befbd0a72c548752a22bb7245d59865fc0b4f4cabe3b03e"
+        },
+        {
+          "asset_path": "assets/images/guide_lawar.jpg",
+          "repository_path": "apps/mobile/assets/images/guide_lawar.jpg",
+          "size_bytes": 345873,
+          "checksum_sha256": "1abcccd5c3c2477689f18cce06ffd54d41b807cdcdc44857bedc57a0d4457ee2"
+        }
+      ]
+    },
+    {
+      "destination_id": "dubai",
+      "package_id": "dubai_ae_v1",
+      "name": "Dubai",
+      "country": "UAE",
+      "region": null,
+      "version": 6,
+      "folder": "dubai",
+      "manifest_file": "dubai_ae_v1.json",
+      "database_file": "dubai_ae_v1.sqlite",
+      "checksum_sha256": "74e4525dfd478c6d2923ea913ade278e9425fc0823aecfdd35f7c9a4a9523a14",
+      "size_bytes": 122880,
+      "image_assets": [
+        {
+          "asset_path": "assets/images/dubai_burj_khalifa.jpg",
+          "repository_path": "apps/mobile/assets/images/dubai_burj_khalifa.jpg",
+          "size_bytes": 56966,
+          "checksum_sha256": "7a987508d1cc4257fb0069bb7a1ad068506bb1a3cd78ccb1c1efb21f7d03cc12"
+        },
+        {
+          "asset_path": "assets/images/guide_dubai_museum_al_fahidi.jpg",
+          "repository_path": "apps/mobile/assets/images/guide_dubai_museum_al_fahidi.jpg",
+          "size_bytes": 84308,
+          "checksum_sha256": "9a3b0612b81a07558c420f755551f89f8fd4a344fc2fdb6f481f1fd17544dc42"
+        },
+        {
+          "asset_path": "assets/images/guide_dubai_fountain.jpg",
+          "repository_path": "apps/mobile/assets/images/guide_dubai_fountain.jpg",
+          "size_bytes": 289977,
+          "checksum_sha256": "2812fd267eb2b06c764495c7e057a577485955cb8dff18470c06ff2f71eb8ab8"
+        },
+        {
+          "asset_path": "assets/images/guide_jumeirah_mosque.jpg",
+          "repository_path": "apps/mobile/assets/images/guide_jumeirah_mosque.jpg",
+          "size_bytes": 261827,
+          "checksum_sha256": "f2c9f3a2d1d32ef898512f8dbc073c91c2d770a5942afdcc8efe925d2e7023e2"
+        },
+        {
+          "asset_path": "assets/images/dubai_shawarma.jpg",
+          "repository_path": "apps/mobile/assets/images/dubai_shawarma.jpg",
+          "size_bytes": 54514,
+          "checksum_sha256": "d35b0f5cf5c7b2b6ea77ec91f8b7dd1fe11d1847d8cd4fd0ca0122463d31e264"
+        },
+        {
+          "asset_path": "assets/images/guide_machboos.jpg",
+          "repository_path": "apps/mobile/assets/images/guide_machboos.jpg",
+          "size_bytes": 168011,
+          "checksum_sha256": "3250851e6df119f15d15667dcf3972e119ab075f5e4755e2635f92e920291236"
+        },
+        {
+          "asset_path": "assets/images/guide_luqaimat.jpg",
+          "repository_path": "apps/mobile/assets/images/guide_luqaimat.jpg",
+          "size_bytes": 268205,
+          "checksum_sha256": "1d40bf238db8472f265d25271341b11756a8826c4f60a8ffca37ab42da62fb49"
+        },
+        {
+          "asset_path": "assets/images/guide_karak_chai.jpg",
+          "repository_path": "apps/mobile/assets/images/guide_karak_chai.jpg",
+          "size_bytes": 256466,
+          "checksum_sha256": "ef3beb4dec77af97931e4659ae84d530dec4ed5c1727875a8b19cd467ae93d23"
+        }
+      ]
+    },
+    {
+      "destination_id": "goa",
+      "package_id": "goa_in_v1",
+      "name": "Goa",
+      "country": "India",
+      "region": "Goa",
+      "version": 6,
+      "folder": "goa",
+      "manifest_file": "goa_in_v1.json",
+      "database_file": "goa_in_v1.sqlite",
+      "checksum_sha256": "233a0b40b8e55277fb44cb9f7702781f6ce24cf6369fcf8643d775a5b628a868",
+      "size_bytes": 122880,
+      "image_assets": [
+        {
+          "asset_path": "assets/images/goa_basilica_bom_jesus.jpg",
+          "repository_path": "apps/mobile/assets/images/goa_basilica_bom_jesus.jpg",
+          "size_bytes": 139560,
+          "checksum_sha256": "274514ba2c2f9520b7fc1c0092fb08bfae863d895283a03e3503df91bb90fcc8"
+        },
+        {
+          "asset_path": "assets/images/goa_fort_aguada.jpg",
+          "repository_path": "apps/mobile/assets/images/goa_fort_aguada.jpg",
+          "size_bytes": 91153,
+          "checksum_sha256": "aec569d51772bf60b13eb778c4e592250530f15d83f7902ee754212f77536a90"
+        },
+        {
+          "asset_path": "assets/images/guide_chapora_fort.jpg",
+          "repository_path": "apps/mobile/assets/images/guide_chapora_fort.jpg",
+          "size_bytes": 345617,
+          "checksum_sha256": "d5c7710534c91891aeeb6d74ee4c61e74e437d6ef35057f526bbfa1e81112036"
+        },
+        {
+          "asset_path": "assets/images/guide_fontainhas.jpg",
+          "repository_path": "apps/mobile/assets/images/guide_fontainhas.jpg",
+          "size_bytes": 426256,
+          "checksum_sha256": "57f2bc1741b67db606a493c43da482cc3a376d18385c7bb1d3e824c361f6347b"
+        },
+        {
+          "asset_path": "assets/images/goa_fish_curry_rice.jpg",
+          "repository_path": "apps/mobile/assets/images/goa_fish_curry_rice.jpg",
+          "size_bytes": 109083,
+          "checksum_sha256": "f861a972293342dcf12ca0b768550b36d8359553a3f70d202aebe829cd403675"
+        },
+        {
+          "asset_path": "assets/images/guide_bebinca.jpg",
+          "repository_path": "apps/mobile/assets/images/guide_bebinca.jpg",
+          "size_bytes": 104200,
+          "checksum_sha256": "c95ef76acc66f2868f25f1f81766affa6353de1a94847417bcaf4aeb5989e351"
+        },
+        {
+          "asset_path": "assets/images/guide_pork_vindaloo.jpg",
+          "repository_path": "apps/mobile/assets/images/guide_pork_vindaloo.jpg",
+          "size_bytes": 146521,
+          "checksum_sha256": "192e1c83235d280c7e41ce986d5613ac4d310381cdbf1c7b8acdc2801b03c13c"
+        },
+        {
+          "asset_path": "assets/images/guide_xacuti.jpg",
+          "repository_path": "apps/mobile/assets/images/guide_xacuti.jpg",
+          "size_bytes": 100097,
+          "checksum_sha256": "a900e4e2f6c450990eea89715801ad69ac4315735cbb2848d1a9d38df510ffea"
+        }
+      ]
+    },
+    {
+      "destination_id": "london",
+      "package_id": "london_uk_v1",
+      "name": "London",
+      "country": "United Kingdom",
+      "region": null,
+      "version": 6,
+      "folder": "london",
+      "manifest_file": "london_uk_v1.json",
+      "database_file": "london_uk_v1.sqlite",
+      "checksum_sha256": "145f38c9ca89577a2acf2e3b7432c6f7db49d4c6e83eeab15e50619803da418a",
+      "size_bytes": 126976,
+      "image_assets": [
+        {
+          "asset_path": "assets/images/london_big_ben.jpg",
+          "repository_path": "apps/mobile/assets/images/london_big_ben.jpg",
+          "size_bytes": 76238,
+          "checksum_sha256": "215b18445020306bdc7cd05b3142d87525806096903461e3a9c33de82212ee13"
+        },
+        {
+          "asset_path": "assets/images/london_tower_of_london.jpg",
+          "repository_path": "apps/mobile/assets/images/london_tower_of_london.jpg",
+          "size_bytes": 71303,
+          "checksum_sha256": "eef635ff6c9febf3a64ad6ef424e555c77228649a2f4494f8be463c9035612c6"
+        },
+        {
+          "asset_path": "assets/images/london_british_museum.jpg",
+          "repository_path": "apps/mobile/assets/images/london_british_museum.jpg",
+          "size_bytes": 90047,
+          "checksum_sha256": "740562439b2fc4d4d89a3dfe263dc5b96d216c600ef08625b57ceb52434b7e8f"
+        },
+        {
+          "asset_path": "assets/images/guide_st_pauls_cathedral.jpg",
+          "repository_path": "apps/mobile/assets/images/guide_st_pauls_cathedral.jpg",
+          "size_bytes": 80611,
+          "checksum_sha256": "cee3628179a63c9f9b9b4212aea2e11533359fc0a51e3a74e1383a8c53670065"
+        },
+        {
+          "asset_path": "assets/images/london_fish_and_chips.jpg",
+          "repository_path": "apps/mobile/assets/images/london_fish_and_chips.jpg",
+          "size_bytes": 24124,
+          "checksum_sha256": "13085f65cc95b633fcc41d6b62be451f066620a90cf6b75d9905885e06787f06"
+        },
+        {
+          "asset_path": "assets/images/guide_sunday_roast.jpg",
+          "repository_path": "apps/mobile/assets/images/guide_sunday_roast.jpg",
+          "size_bytes": 284178,
+          "checksum_sha256": "b38b3b2dff90d61d0be685111b1339c6419c90bc3e165b642dbcc0543615c6cb"
+        },
+        {
+          "asset_path": "assets/images/guide_pie_mash.jpg",
+          "repository_path": "apps/mobile/assets/images/guide_pie_mash.jpg",
+          "size_bytes": 147057,
+          "checksum_sha256": "57bb6b609bbcb4d6e0e972d5999366a82efd93e7d9d99d2260f2cb7f1d3225ff"
+        },
+        {
+          "asset_path": "assets/images/guide_afternoon_tea.jpg",
+          "repository_path": "apps/mobile/assets/images/guide_afternoon_tea.jpg",
+          "size_bytes": 346275,
+          "checksum_sha256": "9b98c47be81e7692d7b6252250384e7a5b0427c97d606e9896c79b686105bc61"
+        }
+      ]
+    },
+    {
+      "destination_id": "nyc",
+      "package_id": "nyc_us_v1",
+      "name": "New York City",
+      "country": "USA",
+      "region": null,
+      "version": 6,
+      "folder": "nyc",
+      "manifest_file": "nyc_us_v1.json",
+      "database_file": "nyc_us_v1.sqlite",
+      "checksum_sha256": "ad0e02e3177cde4ea5adb4f977ddcc09b062b354010eb0fab31ff17178a83055",
+      "size_bytes": 131072,
+      "image_assets": [
+        {
+          "asset_path": "assets/images/nyc_statue_of_liberty.jpg",
+          "repository_path": "apps/mobile/assets/images/nyc_statue_of_liberty.jpg",
+          "size_bytes": 118774,
+          "checksum_sha256": "02e12fb498616388496574b3d9eb744ade7cbd5db56cfcbe99c073f34a1dfd64"
+        },
+        {
+          "asset_path": "assets/images/nyc_central_park.jpg",
+          "repository_path": "apps/mobile/assets/images/nyc_central_park.jpg",
+          "size_bytes": 191352,
+          "checksum_sha256": "28bca9c6a72b19c3a3af6a572dc6c29958622542dcfa9ad9cf60fc321398957e"
+        },
+        {
+          "asset_path": "assets/images/nyc_brooklyn_bridge.jpg",
+          "repository_path": "apps/mobile/assets/images/nyc_brooklyn_bridge.jpg",
+          "size_bytes": 60472,
+          "checksum_sha256": "7f0875f2b0e3c87882cef3d60e984206fdbe706dc042be650acc54ba802b1047"
+        },
+        {
+          "asset_path": "assets/images/guide_empire_state_building.jpg",
+          "repository_path": "apps/mobile/assets/images/guide_empire_state_building.jpg",
+          "size_bytes": 259014,
+          "checksum_sha256": "2c58c4c68bd1754daacfda99bb9cea821b32557be2f5638751195425990c4f86"
+        },
+        {
+          "asset_path": "assets/images/guide_9_11_memorial.jpg",
+          "repository_path": "apps/mobile/assets/images/guide_9_11_memorial.jpg",
+          "size_bytes": 111254,
+          "checksum_sha256": "4093b57064002100b36d284efda4a2851addaedde1898a5225ec0cca2cfa5893"
+        },
+        {
+          "asset_path": "assets/images/nyc_ny_pizza.jpg",
+          "repository_path": "apps/mobile/assets/images/nyc_ny_pizza.jpg",
+          "size_bytes": 78599,
+          "checksum_sha256": "38b0ae4beebea763d437a3c2c7321d04f259247886596d1f255ad38e81e9dc41"
+        },
+        {
+          "asset_path": "assets/images/nyc_ny_bagel.jpg",
+          "repository_path": "apps/mobile/assets/images/nyc_ny_bagel.jpg",
+          "size_bytes": 32858,
+          "checksum_sha256": "1c4431636b304180f532021e4442795a5c72c502bbf8cb60a5fbaacd6bf1199b"
+        },
+        {
+          "asset_path": "assets/images/guide_ny_hot_dog.jpg",
+          "repository_path": "apps/mobile/assets/images/guide_ny_hot_dog.jpg",
+          "size_bytes": 159148,
+          "checksum_sha256": "328fd7a5e8f5a9992c4d826747f7628fbf0c446bc29c60cc459667e7a4f1a855"
+        },
+        {
+          "asset_path": "assets/images/guide_ny_cheesecake.jpg",
+          "repository_path": "apps/mobile/assets/images/guide_ny_cheesecake.jpg",
+          "size_bytes": 260443,
+          "checksum_sha256": "c016f926ad659c7b3cd4facf00dbe70664cbc21c1ce3f0933e08ad650fb9ef6a"
+        }
+      ]
+    },
+    {
+      "destination_id": "paris",
+      "package_id": "paris_fr_v1",
+      "name": "Paris",
+      "country": "France",
+      "region": null,
+      "version": 6,
+      "folder": "paris",
+      "manifest_file": "paris_fr_v1.json",
+      "database_file": "paris_fr_v1.sqlite",
+      "checksum_sha256": "28487bbaf9a4f2f3e86eab3a761c0726f79c7201e1be359114a10c3cda9204dd",
+      "size_bytes": 131072,
+      "image_assets": [
+        {
+          "asset_path": "assets/images/paris_eiffel_tower.jpg",
+          "repository_path": "apps/mobile/assets/images/paris_eiffel_tower.jpg",
+          "size_bytes": 90730,
+          "checksum_sha256": "d2d7cbabcb67bdb395c3019853e32417d28d886fba42293af10df9928f60eedf"
+        },
+        {
+          "asset_path": "assets/images/paris_louvre_museum.jpg",
+          "repository_path": "apps/mobile/assets/images/paris_louvre_museum.jpg",
+          "size_bytes": 67351,
+          "checksum_sha256": "d33ecebcd6b38e21b184938b5b1f76b2f2c3562ceded307a5a5bb2ff4e6455ca"
+        },
+        {
+          "asset_path": "assets/images/paris_montmartre_sacre_coeur.jpg",
+          "repository_path": "apps/mobile/assets/images/paris_montmartre_sacre_coeur.jpg",
+          "size_bytes": 160202,
+          "checksum_sha256": "a47161aaf68350ed21a9beda7a154d8cabfdea9df366507ae37153ebcd7414ac"
+        },
+        {
+          "asset_path": "assets/images/paris_notre_dame_cathedral.jpg",
+          "repository_path": "apps/mobile/assets/images/paris_notre_dame_cathedral.jpg",
+          "size_bytes": 65749,
+          "checksum_sha256": "19d2369084bad07b6d74505310ee43183a805824dd0769bc2a15ed0a175feec8"
+        },
+        {
+          "asset_path": "assets/images/paris_arc_de_triomphe.jpg",
+          "repository_path": "apps/mobile/assets/images/paris_arc_de_triomphe.jpg",
+          "size_bytes": 40852,
+          "checksum_sha256": "3fe369632f881739dc6134ab66fd7e9a07a61e07ff6764f2b7bf156a175bc3d2"
+        },
+        {
+          "asset_path": "assets/images/paris_food_croissant.jpg",
+          "repository_path": "apps/mobile/assets/images/paris_food_croissant.jpg",
+          "size_bytes": 65830,
+          "checksum_sha256": "08e3b7c5d2b5075b0dfe47fb3cf25b7e2d365a8a50923f255cc52d7f7f862313"
+        },
+        {
+          "asset_path": "assets/images/paris_food_boeuf_bourguignon.jpg",
+          "repository_path": "apps/mobile/assets/images/paris_food_boeuf_bourguignon.jpg",
+          "size_bytes": 202239,
+          "checksum_sha256": "fd37946fa32d436401eb70fa0608ba1e3c177b6e0c20871fae9dd0dd8f1ca2ac"
+        },
+        {
+          "asset_path": "assets/images/paris_food_macarons.jpg",
+          "repository_path": "apps/mobile/assets/images/paris_food_macarons.jpg",
+          "size_bytes": 62856,
+          "checksum_sha256": "177f448fcd04948dfbe33f0834f6fb71232d8482801b35eca43e8fe96f2f9586"
+        }
+      ]
+    },
+    {
+      "destination_id": "rome",
+      "package_id": "rome_it_v1",
+      "name": "Rome",
+      "country": "Italy",
+      "region": null,
+      "version": 6,
+      "folder": "rome",
+      "manifest_file": "rome_it_v1.json",
+      "database_file": "rome_it_v1.sqlite",
+      "checksum_sha256": "c7c27e8ef72937b568c20402cddae059ac4d606f9d86215fc358c9a62d0956c8",
+      "size_bytes": 122880,
+      "image_assets": [
+        {
+          "asset_path": "assets/images/rome_colosseum.jpg",
+          "repository_path": "apps/mobile/assets/images/rome_colosseum.jpg",
+          "size_bytes": 50765,
+          "checksum_sha256": "6afed06e139932c441ff336166c8aa1fd2dce27a5178207290c02079a2eb9706"
+        },
+        {
+          "asset_path": "assets/images/rome_trevi_fountain.jpg",
+          "repository_path": "apps/mobile/assets/images/rome_trevi_fountain.jpg",
+          "size_bytes": 72824,
+          "checksum_sha256": "daa31e5696b2b6173c059dd67eedaadf20b98e4514ccb0c30320b04c9d13d87d"
+        },
+        {
+          "asset_path": "assets/images/rome_pantheon_rome.jpg",
+          "repository_path": "apps/mobile/assets/images/rome_pantheon_rome.jpg",
+          "size_bytes": 377654,
+          "checksum_sha256": "e68cc20378aba89d413f2750899f4b7a8fa4549c76c8dd3def0b1917ad1626fe"
+        },
+        {
+          "asset_path": "assets/images/guide_roman_forum.jpg",
+          "repository_path": "apps/mobile/assets/images/guide_roman_forum.jpg",
+          "size_bytes": 191051,
+          "checksum_sha256": "397d390d9502e01c31235837ae0fbd6eb0e462aaa725967d1494de501ef38258"
+        },
+        {
+          "asset_path": "assets/images/rome_cacio_e_pepe.jpg",
+          "repository_path": "apps/mobile/assets/images/rome_cacio_e_pepe.jpg",
+          "size_bytes": 143777,
+          "checksum_sha256": "f30a8972e5f4b7d0264ab458a63fa18b641913e6c8d656c89e9c09d072e50917"
+        },
+        {
+          "asset_path": "assets/images/guide_suppli.jpg",
+          "repository_path": "apps/mobile/assets/images/guide_suppli.jpg",
+          "size_bytes": 194618,
+          "checksum_sha256": "ca5b54b1acf1872d4346c72baac34227b461c43645d1568fbc8c4bea755135fb"
+        },
+        {
+          "asset_path": "assets/images/guide_maritozzo.jpg",
+          "repository_path": "apps/mobile/assets/images/guide_maritozzo.jpg",
+          "size_bytes": 104341,
+          "checksum_sha256": "93cc84309b447f05e14d07c2c7a98e69d368659f2537b24a229ac26ec7aef114"
+        },
+        {
+          "asset_path": "assets/images/guide_pizza_tonda_roma.jpg",
+          "repository_path": "apps/mobile/assets/images/guide_pizza_tonda_roma.jpg",
+          "size_bytes": 227049,
+          "checksum_sha256": "7a4088fed221890d0dfea30da4e977b0dd181b694cbebccee451c0e3767e4bed"
+        }
+      ]
+    },
+    {
+      "destination_id": "tokyo",
+      "package_id": "tokyo_jp_v1",
+      "name": "Tokyo",
+      "country": "Japan",
+      "region": null,
+      "version": 6,
+      "folder": "tokyo",
+      "manifest_file": "tokyo_jp_v1.json",
+      "database_file": "tokyo_jp_v1.sqlite",
+      "checksum_sha256": "aec2ff7e62d7ae729ae821a927faa10746508f1c40956d23606b0460d27c26a5",
+      "size_bytes": 131072,
+      "image_assets": [
+        {
+          "asset_path": "assets/images/sensoji-pagoda.jpg",
+          "repository_path": "apps/mobile/assets/images/sensoji-pagoda.jpg",
+          "size_bytes": 289483,
+          "checksum_sha256": "e4792618fb1ce93d0913ad1a1dac9e1e101b805f2b7a668f61644d33f0de5bb7"
+        },
+        {
+          "asset_path": "assets/images/guide_shibuya_crossing.jpg",
+          "repository_path": "apps/mobile/assets/images/guide_shibuya_crossing.jpg",
+          "size_bytes": 266921,
+          "checksum_sha256": "00433794fa69856e3861944e79ca9d4583ef73835863bfc65abb080d8cec1f72"
+        },
+        {
+          "asset_path": "assets/images/guide_meiji_shrine.jpg",
+          "repository_path": "apps/mobile/assets/images/guide_meiji_shrine.jpg",
+          "size_bytes": 239313,
+          "checksum_sha256": "904ebfc2be04e1317fdda60de61b49a1ce68ec7a4670d626da3f8ff3bce5c6f7"
+        },
+        {
+          "asset_path": "assets/images/akihabara-night.jpg",
+          "repository_path": "apps/mobile/assets/images/akihabara-night.jpg",
+          "size_bytes": 345211,
+          "checksum_sha256": "efb36f09e8291abf80678a1ea700c18c2d44a681e17c84ef5cc77893e7dffb05"
+        },
+        {
+          "asset_path": "assets/images/tsukiji-market.jpg",
+          "repository_path": "apps/mobile/assets/images/tsukiji-market.jpg",
+          "size_bytes": 413590,
+          "checksum_sha256": "71f2281054951e000eede861536e5c64b90135e3f439a82036f8dc24c11c476a"
+        },
+        {
+          "asset_path": "assets/images/tokyo_food_tonkotsu_ramen.jpg",
+          "repository_path": "apps/mobile/assets/images/tokyo_food_tonkotsu_ramen.jpg",
+          "size_bytes": 96726,
+          "checksum_sha256": "bc6f8fe28a8c1b4239c23fe1a68ce6555537dad2c1db5c8c7aaea15a6d667037"
+        },
+        {
+          "asset_path": "assets/images/tokyo_food_edomae_sushi.jpg",
+          "repository_path": "apps/mobile/assets/images/tokyo_food_edomae_sushi.jpg",
+          "size_bytes": 63087,
+          "checksum_sha256": "f13ee6ad3e9f7e7f853fb9a277d976bf0527044662a1d1b2bc1fc785df9f9372"
+        },
+        {
+          "asset_path": "assets/images/tokyo_food_yakitori.jpg",
+          "repository_path": "apps/mobile/assets/images/tokyo_food_yakitori.jpg",
+          "size_bytes": 65001,
+          "checksum_sha256": "c1be86a46b6c1997bd11c0aa615ba0dad5e3e321fce192fa75db39010d8c7f73"
+        }
+      ]
+    }
   ]
 }
