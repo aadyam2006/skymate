@@ -16,6 +16,7 @@
     "./packages/nyc_us_v1.json",
     "./packages/paris_fr_v1.json",
     "./packages/rome_it_v1.json",
+    "./packages/south_africa_en_v1.json",
     "./packages/spain_es_v1.json",
     "./packages/thailand_th_v1.json",
     "./packages/tokyo_jp_v1.json"
@@ -667,6 +668,20 @@
           "checksum_sha256": "7a4088fed221890d0dfea30da4e977b0dd181b694cbebccee451c0e3767e4bed"
         }
       ]
+    },
+    {
+      "destination_id": "south_africa",
+      "package_id": "south_africa_en_v1",
+      "name": "South Africa",
+      "country": "South Africa",
+      "region": null,
+      "version": 1,
+      "folder": "south_africa",
+      "manifest_file": "south_africa_en_v1.json",
+      "database_file": "south_africa_en_v1.sqlite",
+      "checksum_sha256": "18731a0b40ad1b60a58a2efa9ccb4ce4d85b44968aafee9750d9e697c6c3814b",
+      "size_bytes": 143360,
+      "image_assets": []
     },
     {
       "destination_id": "spain",
