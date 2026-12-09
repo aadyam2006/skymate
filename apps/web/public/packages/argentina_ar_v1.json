@@ -1,0 +1,838 @@
+{
+  "manifest": {
+    "package_id": "argentina_ar_v1",
+    "destination_id": "argentina",
+    "name": "Argentina",
+    "country": "Argentina",
+    "version": 1,
+    "schema_version": "1.0.0",
+    "created_at": "2026-12-10T00:00:00Z",
+    "size_bytes": 126976,
+    "checksum_sha256": "ece64b2e836e66e62a179237bd712b5b0d62a0a1829b8657e4d462b612dc807c",
+    "checksum_file": "argentina_ar_v1.sqlite",
+    "capabilities": {
+      "offline_fts": true,
+      "offline_maps": true,
+      "audio_phrases": false
+    }
+  },
+  "overview": {
+    "tagline": "From northern Andean valleys to Patagonian ice, Argentina brings together expansive landscapes and strong regional food traditions.",
+    "summary": "This country-level starter guide samples destinations in Argentina’s north, center, coast and Patagonia. The country is large, and routes can take many hours; weather and seasonal access matter. Confirm current entry requirements, park access, transport, health advice and local emergency arrangements before travel.",
+    "currency": {
+      "name": "Argentine peso",
+      "code": "ARS",
+      "symbol": "$",
+      "tipping_culture": "Customs vary by venue and service. Check whether a service charge is included and ask locally if unsure; prices and exchange conditions change."
+    },
+    "language": "Spanish is the main language. Argentine Spanish often uses voseo (vos forms), especially in casual speech, while formal usted forms remain useful. Indigenous and immigrant languages are also spoken; do not assume everyone uses the same dialect.",
+    "timezone": "Argentina Time (ART, UTC−3); confirm the local time for remote territories and current transport schedules.",
+    "emergency_numbers": {
+      "national_emergency": "911",
+      "medical": "107 in many localities; availability and routing vary by province. Confirm the local service before travel.",
+      "fire": "100 (fire service); 911 may also route emergencies depending on locality."
+    },
+    "getting_around": "Long distances are commonly covered by domestic flights and intercity buses, with local trains, buses and taxis in cities. Patagonia, parks and rural routes need advance planning; confirm schedules, road conditions and licensed providers.",
+    "travel_permits": "Visa requirements depend on nationality, purpose and duration; check the current Argentine consular portal before booking. Some parks and protected areas charge fees, limit entry or require authorized operators. Verify current access and health guidance for your itinerary.",
+    "cultural_dos_and_donts": {
+      "dos": [
+        "Use a greeting before asking for help; basic Spanish is appreciated.",
+        "Ask before photographing people, ceremonies or private property.",
+        "Check whether a restaurant bill includes a service charge.",
+        "Plan for long intercity distances and seasonal weather, especially in Patagonia.",
+        "Use park-authorized guides and follow wildlife-distance rules."
+      ],
+      "donts": [
+        "Do not assume the same emergency number or service coverage works identically in every province.",
+        "Do not approach, feed or touch wildlife.",
+        "Do not enter closed trails or protected areas without authorization.",
+        "Do not rely on old fare, exchange-rate, entry or opening-hour information.",
+        "Do not treat casual vos phrasing as appropriate in every formal interaction."
+      ]
+    }
+  },
+  "landmarks": [
+    {
+      "id": "buenos_aires",
+      "name": "Buenos Aires",
+      "category": "Capital city and cultural center",
+      "description": "A port city with distinct neighborhoods, historic avenues, cafés, museums and an active cultural scene.",
+      "neighborhood": "Buenos Aires",
+      "coordinates": {
+        "lat": -34.6037,
+        "lng": -58.3816
+      },
+      "estimated_duration_hours": 3,
+      "tips": [
+        "Plan between neighborhoods; distances and traffic can make cross-city trips slow.",
+        "Check current transit routes and local advice for late-night travel."
+      ],
+      "tags": [
+        "Buenos Aires",
+        "capital city and cultural center",
+        "Argentina"
+      ],
+      "source_id": "visit_buenos_aires"
+    },
+    {
+      "id": "iguazu_falls",
+      "name": "Iguazú Falls",
+      "category": "Waterfalls and national park",
+      "description": "A waterfall system inside Iguazú National Park, with marked walkways and several viewing circuits.",
+      "neighborhood": "Misiones",
+      "coordinates": {
+        "lat": -25.6953,
+        "lng": -54.4367
+      },
+      "estimated_duration_hours": 3,
+      "tips": [
+        "The national park is in Misiones, about 17 km from Puerto Iguazú.",
+        "Use marked paths; do not feed coatis or monkeys."
+      ],
+      "tags": [
+        "Misiones",
+        "waterfalls and national park",
+        "Argentina"
+      ],
+      "source_id": "visit_iguazu"
+    },
+    {
+      "id": "perito_moreno",
+      "name": "Perito Moreno Glacier",
+      "category": "Glacier and protected landscape",
+      "description": "A large glacier viewed from walkways and authorized tours in Los Glaciares National Park.",
+      "neighborhood": "Los Glaciares National Park, Santa Cruz",
+      "coordinates": {
+        "lat": -50.495,
+        "lng": -73.137
+      },
+      "estimated_duration_hours": 3,
+      "tips": [
+        "The glacier is about 80 km from El Calafate; confirm transfer availability.",
+        "Bring windproof layers and follow park and operator safety rules."
+      ],
+      "tags": [
+        "Los Glaciares National Park",
+        "glacier and protected landscape",
+        "Argentina"
+      ],
+      "source_id": "visit_glacier"
+    },
+    {
+      "id": "peninsula_valdes",
+      "name": "Península Valdés",
+      "category": "Coastal wildlife reserve",
+      "description": "A coastal wildlife area with designated viewpoints and seasonal opportunities to observe marine animals.",
+      "neighborhood": "Chubut, Patagonia",
+      "coordinates": {
+        "lat": -42.5,
+        "lng": -63.9
+      },
+      "estimated_duration_hours": 3,
+      "tips": [
+        "Wildlife seasons differ by species; check current local guidance.",
+        "Keep distance from wildlife and follow protected-area rules."
+      ],
+      "tags": [
+        "Chubut",
+        "coastal wildlife reserve",
+        "Argentina"
+      ],
+      "source_id": "visit_valdes"
+    },
+    {
+      "id": "mendoza",
+      "name": "Mendoza and the Uco Valley",
+      "category": "Wine and mountain region",
+      "description": "A wine-producing region between vineyards and the Andes, with outdoor activities and rural routes.",
+      "neighborhood": "Mendoza",
+      "coordinates": {
+        "lat": -32.8895,
+        "lng": -68.8458
+      },
+      "estimated_duration_hours": 3,
+      "tips": [
+        "Reserve winery visits ahead and arrange a sober driver or licensed tour.",
+        "Mountain weather and road conditions can change quickly."
+      ],
+      "tags": [
+        "Mendoza",
+        "wine and mountain region",
+        "Argentina"
+      ],
+      "source_id": "visit_mendoza"
+    },
+    {
+      "id": "bariloche",
+      "name": "Bariloche",
+      "category": "Andean lakes and mountain town",
+      "description": "A lakeside town in the Nahuel Huapi region with hiking, water activities, winter sports and local chocolate.",
+      "neighborhood": "Río Negro, Patagonia",
+      "coordinates": {
+        "lat": -41.1335,
+        "lng": -71.3103
+      },
+      "estimated_duration_hours": 3,
+      "tips": [
+        "Pack layers even in warmer months; mountain weather can shift.",
+        "Check trail and lake conditions before setting out."
+      ],
+      "tags": [
+        "Río Negro",
+        "andean lakes and mountain town",
+        "Argentina"
+      ],
+      "source_id": "visit_bariloche"
+    },
+    {
+      "id": "ushuaia",
+      "name": "Ushuaia and Tierra del Fuego",
+      "category": "Southern city and national park",
+      "description": "A southern Patagonian base for mountain, channel and national-park excursions.",
+      "neighborhood": "Tierra del Fuego",
+      "coordinates": {
+        "lat": -54.8019,
+        "lng": -68.303
+      },
+      "estimated_duration_hours": 3,
+      "tips": [
+        "Book authorized boat and park services; weather can disrupt departures.",
+        "Carry warm, windproof clothing year-round."
+      ],
+      "tags": [
+        "Tierra del Fuego",
+        "southern city and national park",
+        "Argentina"
+      ],
+      "source_id": "visit_destinations"
+    },
+    {
+      "id": "quebrada_humahuaca",
+      "name": "Quebrada de Humahuaca",
+      "category": "Andean cultural landscape",
+      "description": "A long Andean valley with historic settlements and a layered cultural landscape.",
+      "neighborhood": "Jujuy",
+      "coordinates": {
+        "lat": -23.2,
+        "lng": -65.35
+      },
+      "estimated_duration_hours": 3,
+      "tips": [
+        "Expect altitude and sun exposure; pace activity and carry water.",
+        "Respect community customs and ask before photographing residents."
+      ],
+      "tags": [
+        "Jujuy",
+        "andean cultural landscape",
+        "Argentina"
+      ],
+      "source_id": "visit_destinations"
+    },
+    {
+      "id": "cordoba_jesuit_block",
+      "name": "Jesuit Block and Estancias of Córdoba",
+      "category": "Historic and religious heritage",
+      "description": "A UNESCO-listed ensemble that reflects the Jesuit presence and educational history in Córdoba.",
+      "neighborhood": "Córdoba",
+      "coordinates": {
+        "lat": -31.4167,
+        "lng": -64.1833
+      },
+      "estimated_duration_hours": 3,
+      "tips": [
+        "Check site-by-site opening schedules; the locations are spread across the province.",
+        "Follow visitor rules in active religious spaces."
+      ],
+      "tags": [
+        "Córdoba",
+        "historic and religious heritage",
+        "Argentina"
+      ],
+      "source_id": "unesco_argentina"
+    },
+    {
+      "id": "salta_city",
+      "name": "Salta city",
+      "category": "Historic city",
+      "description": "A northwestern city used as a base for regional food, architecture and Andean routes.",
+      "neighborhood": "Salta",
+      "coordinates": {
+        "lat": -24.7821,
+        "lng": -65.4232
+      },
+      "estimated_duration_hours": 3,
+      "tips": [
+        "For high-altitude excursions, verify road access and acclimatize as appropriate.",
+        "Confirm tours, route, meals and return time before departure."
+      ],
+      "tags": [
+        "Salta",
+        "historic city",
+        "Argentina"
+      ],
+      "source_id": "visit_destinations"
+    }
+  ],
+  "foods": [
+    {
+      "id": "asado",
+      "name": "Asado",
+      "category": "Barbecue",
+      "description": "A social barbecue tradition centered on slowly grilled meats; cuts, timing and accompaniments vary by region.",
+      "where_to_try": "Parrillas and family-run restaurants across Argentina; ask what is included.",
+      "dietary_notes": "Usually meat-based; ask about separate preparation and cross-contact.",
+      "source_id": "visit_foods"
+    },
+    {
+      "id": "empanadas_salenas",
+      "name": "Empanadas salteñas",
+      "category": "Northern pastry",
+      "description": "Baked or fried filled pastries with regional fillings and styles; Salta is especially known for its version.",
+      "where_to_try": "Salta and northern Argentina; recipes differ by town.",
+      "dietary_notes": "Fillings vary and may contain meat, dairy or egg.",
+      "source_id": "visit_food_north"
+    },
+    {
+      "id": "locro",
+      "name": "Locro",
+      "category": "Andean stew",
+      "description": "A hearty regional stew associated with national holidays and northwestern food traditions.",
+      "where_to_try": "Northwest Argentina, especially around public holidays.",
+      "dietary_notes": "Often contains meat; ask about ingredients and preparation.",
+      "source_id": "visit_food_north"
+    },
+    {
+      "id": "humita",
+      "name": "Humita",
+      "category": "Corn dish",
+      "description": "A corn-based dish, sometimes cooked in a corn husk, with local versions across the Andean northwest.",
+      "where_to_try": "Jujuy, Salta and nearby provinces.",
+      "dietary_notes": "May contain cheese or other dairy; confirm.",
+      "source_id": "visit_food_north"
+    },
+    {
+      "id": "mate",
+      "name": "Mate",
+      "category": "Yerba mate infusion",
+      "description": "A shared infusion of yerba mate served through a bombilla; social customs vary by group.",
+      "where_to_try": "Across the country; also sold in cafés and shops.",
+      "dietary_notes": "Contains caffeine; communal sharing is customary in some settings, so ask first.",
+      "source_id": "visit_foods"
+    },
+    {
+      "id": "alfajores",
+      "name": "Alfajores",
+      "category": "Sweet biscuit",
+      "description": "Sandwich biscuits often filled with dulce de leche and coated or dusted in different styles.",
+      "where_to_try": "Bakeries and confectionery shops nationwide.",
+      "dietary_notes": "Commonly contain wheat and dairy; check allergens.",
+      "source_id": "visit_foods"
+    },
+    {
+      "id": "cordero_patagonico",
+      "name": "Cordero patagónico",
+      "category": "Patagonian lamb",
+      "description": "Slow-roasted lamb associated with Patagonia’s pastoral food traditions.",
+      "where_to_try": "Patagonian towns and regional parrillas.",
+      "dietary_notes": "Contains meat; confirm serving size and cooking method.",
+      "source_id": "visit_foods"
+    },
+    {
+      "id": "pastelitos",
+      "name": "Pastelitos",
+      "category": "Pastry",
+      "description": "Small pastries filled with quince or sweet-potato jam, mentioned among traditional gaucho foods.",
+      "where_to_try": "Bakeries and local fairs; availability and recipe vary.",
+      "dietary_notes": "Usually contains wheat and may be fried in shared oil; check allergens.",
+      "source_id": "visit_gaucho"
+    },
+    {
+      "id": "dulce_de_leche",
+      "name": "Dulce de leche",
+      "category": "Milk caramel",
+      "description": "A milk-based caramel spread used in desserts, pastries and alfajores.",
+      "where_to_try": "Bakeries, cafés and shops across Argentina.",
+      "dietary_notes": "Contains dairy; check for cross-contact.",
+      "source_id": "visit_foods"
+    },
+    {
+      "id": "trucha_patagonia",
+      "name": "Patagonian trout",
+      "category": "Freshwater fish",
+      "description": "Trout and other regional fish appear on menus around Andean lakes and Patagonia.",
+      "where_to_try": "Bariloche and lake districts; availability is seasonal.",
+      "dietary_notes": "Contains fish; ask whether it is locally sourced and check allergens.",
+      "source_id": "visit_foods"
+    }
+  ],
+  "phrases": [
+    {
+      "id": "hola",
+      "category": "Greeting",
+      "english": "Hello",
+      "translated": "Hola",
+      "phonetic": "OH-lah",
+      "context_tip": "A friendly greeting."
+    },
+    {
+      "id": "buen_dia",
+      "category": "Greeting",
+      "english": "Good morning / good day",
+      "translated": "Buen día",
+      "phonetic": "bwen DEE-ah",
+      "context_tip": "A common daytime greeting."
+    },
+    {
+      "id": "buenas_tardes",
+      "category": "Greeting",
+      "english": "Good afternoon",
+      "translated": "Buenas tardes",
+      "phonetic": "BWEH-nas TAR-des",
+      "context_tip": "Polite daytime greeting."
+    },
+    {
+      "id": "buenas_noches",
+      "category": "Greeting",
+      "english": "Good evening / good night",
+      "translated": "Buenas noches",
+      "phonetic": "BWEH-nas NO-ches",
+      "context_tip": "Used in the evening and at night."
+    },
+    {
+      "id": "por_favor",
+      "category": "Courtesy",
+      "english": "Please",
+      "translated": "Por favor",
+      "phonetic": "por fah-VOR",
+      "context_tip": "Add to polite requests."
+    },
+    {
+      "id": "gracias",
+      "category": "Courtesy",
+      "english": "Thank you",
+      "translated": "Gracias",
+      "phonetic": "GRAH-see-as",
+      "context_tip": "A useful everyday expression."
+    },
+    {
+      "id": "disculpe",
+      "category": "Courtesy",
+      "english": "Excuse me / sorry",
+      "translated": "Disculpe",
+      "phonetic": "dees-KOOL-peh",
+      "context_tip": "A polite form to get attention or apologize."
+    },
+    {
+      "id": "ingles",
+      "category": "Communication",
+      "english": "Do you speak English?",
+      "translated": "¿Habla inglés?",
+      "phonetic": "AH-blah een-GLES",
+      "context_tip": "English ability varies; ask politely and allow time."
+    },
+    {
+      "id": "ayuda",
+      "category": "Emergency",
+      "english": "I need help",
+      "translated": "Necesito ayuda",
+      "phonetic": "neh-seh-SEE-toh ah-YOO-dah",
+      "context_tip": "For an emergency call 911; local service coverage can vary."
+    },
+    {
+      "id": "no_entiendo",
+      "category": "Communication",
+      "english": "I do not understand",
+      "translated": "No entiendo",
+      "phonetic": "noh en-tee-EN-doh",
+      "context_tip": "Use a translation app or show written details if needed."
+    },
+    {
+      "id": "bano",
+      "category": "Directions",
+      "english": "Where is the bathroom?",
+      "translated": "¿Dónde está el baño?",
+      "phonetic": "DON-deh es-TAH el BAH-nyoh",
+      "context_tip": "A useful question in restaurants and public venues."
+    },
+    {
+      "id": "cuanto_cuesta",
+      "category": "Shopping",
+      "english": "How much does it cost?",
+      "translated": "¿Cuánto cuesta?",
+      "phonetic": "KWAN-toh KWES-tah",
+      "context_tip": "Ask the total before agreeing to a service."
+    },
+    {
+      "id": "agua",
+      "category": "Essentials",
+      "english": "Could I have water, please?",
+      "translated": "¿Me da agua, por favor?",
+      "phonetic": "meh dah AH-gwah por fah-VOR",
+      "context_tip": "Ask whether bottled or treated water is available."
+    },
+    {
+      "id": "estacion",
+      "category": "Transport",
+      "english": "Where is the station?",
+      "translated": "¿Dónde está la estación?",
+      "phonetic": "DON-deh es-TAH lah es-tah-see-ON",
+      "context_tip": "Specify bus or train station if there could be confusion."
+    }
+  ],
+  "quizzes": [
+    {
+      "id": "argentina_travel_quiz_v1",
+      "title": "Argentina Travel Basics",
+      "difficulty": "easy",
+      "questions": [
+        {
+          "id": "ar_q01",
+          "question": "Which province is home to Iguazú National Park?",
+          "options": [
+            "Jujuy",
+            "Mendoza",
+            "Misiones",
+            "Chubut"
+          ],
+          "correct_index": 2,
+          "explanation": "Iguazú National Park is in Misiones, near Puerto Iguazú."
+        },
+        {
+          "id": "ar_q02",
+          "question": "What town is the usual road gateway to Perito Moreno Glacier?",
+          "options": [
+            "Salta",
+            "El Calafate",
+            "Bariloche",
+            "Ushuaia"
+          ],
+          "correct_index": 1,
+          "explanation": "The glacier is about 80 km from El Calafate."
+        },
+        {
+          "id": "ar_q03",
+          "question": "Which region is known for Malbec wine routes and Andes scenery?",
+          "options": [
+            "Chaco",
+            "Entre Ríos",
+            "Tierra del Fuego",
+            "Mendoza"
+          ],
+          "correct_index": 3,
+          "explanation": "Mendoza is a major wine region at the Andes foothills."
+        },
+        {
+          "id": "ar_q04",
+          "question": "What is Argentina’s official language?",
+          "options": [
+            "Spanish",
+            "Portuguese",
+            "French",
+            "Italian"
+          ],
+          "correct_index": 0,
+          "explanation": "Spanish is the official and widely used language; local speech varies."
+        },
+        {
+          "id": "ar_q05",
+          "question": "Which number is Argentina’s national emergency line?",
+          "options": [
+            "999",
+            "112",
+            "911",
+            "110"
+          ],
+          "correct_index": 2,
+          "explanation": "Argentina.gob.ar lists 911 as its national emergency center."
+        },
+        {
+          "id": "ar_q06",
+          "question": "Which wildlife area is located in Chubut?",
+          "options": [
+            "Iguazú Falls",
+            "Península Valdés",
+            "Quebrada de Humahuaca",
+            "Uco Valley"
+          ],
+          "correct_index": 1,
+          "explanation": "Península Valdés is on the Patagonian coast in Chubut."
+        },
+        {
+          "id": "ar_q07",
+          "question": "What is mate?",
+          "options": [
+            "A pastry",
+            "A glacier",
+            "A bus pass",
+            "A yerba mate infusion"
+          ],
+          "correct_index": 3,
+          "explanation": "Mate is an infusion of yerba mate, commonly shared socially."
+        },
+        {
+          "id": "ar_q08",
+          "question": "What should you do before a Patagonia boat or park excursion?",
+          "options": [
+            "Check weather, operator and access conditions",
+            "Assume it runs in every weather",
+            "Walk into closed areas",
+            "Feed wildlife"
+          ],
+          "correct_index": 0,
+          "explanation": "Weather can affect departures and protected-area access."
+        },
+        {
+          "id": "ar_q09",
+          "question": "Which dessert filling is common in alfajores?",
+          "options": [
+            "Wasabi",
+            "Pesto",
+            "Dulce de leche",
+            "Mustard"
+          ],
+          "correct_index": 2,
+          "explanation": "Many alfajores are filled with dulce de leche, though recipes vary."
+        },
+        {
+          "id": "ar_q10",
+          "question": "Which is a respectful wildlife-viewing practice?",
+          "options": [
+            "Call animals closer",
+            "Keep distance and follow guide instructions",
+            "Feed wildlife for photos",
+            "Leave marked paths"
+          ],
+          "correct_index": 1,
+          "explanation": "Follow park rules and do not feed or approach wildlife."
+        },
+        {
+          "id": "ar_q11",
+          "question": "Which phrase means “thank you”?",
+          "options": [
+            "Gracias",
+            "Hola",
+            "Baño",
+            "Agua"
+          ],
+          "correct_index": 0,
+          "explanation": "Gracias means thank you."
+        },
+        {
+          "id": "ar_q12",
+          "question": "Why clarify the fare before a service?",
+          "options": [
+            "All prices are government-set",
+            "Payment is never required",
+            "The fare is always in dollars",
+            "Prices and terms vary by provider"
+          ],
+          "correct_index": 3,
+          "explanation": "Confirm price and destination before starting a service."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "id": "ar_fact_01",
+      "topic": "Language",
+      "fact": "Spanish is widely used in Argentina; voseo is common in everyday conversation."
+    },
+    {
+      "id": "ar_fact_02",
+      "topic": "Geography",
+      "fact": "Argentina spans northern subtropical regions, central plains, the Andes and Patagonia."
+    },
+    {
+      "id": "ar_fact_03",
+      "topic": "Heritage",
+      "fact": "UNESCO lists Iguazú National Park and other cultural and natural properties in Argentina."
+    },
+    {
+      "id": "ar_fact_04",
+      "topic": "Food",
+      "fact": "Regional dishes vary substantially; northern empanadas, Patagonian lamb and mate are examples."
+    },
+    {
+      "id": "ar_fact_05",
+      "topic": "Wildlife",
+      "fact": "Península Valdés is a coastal wildlife area in Chubut with seasonal viewing opportunities."
+    },
+    {
+      "id": "ar_fact_06",
+      "topic": "Wine",
+      "fact": "Mendoza is a major wine region and is associated with Malbec."
+    },
+    {
+      "id": "ar_fact_07",
+      "topic": "Glacier",
+      "fact": "Perito Moreno Glacier is in Los Glaciares National Park in Santa Cruz province."
+    },
+    {
+      "id": "ar_fact_08",
+      "topic": "Emergency",
+      "fact": "Argentina.gob.ar lists 911 as its national emergency center; other numbers and coverage can vary locally."
+    }
+  ],
+  "hotels": [
+    {
+      "id": "ar_stay_1",
+      "name": "Microcentro / Recoleta",
+      "neighborhood": "Buenos Aires",
+      "tier": "Area guide",
+      "price_night": "Compare current rates with providers",
+      "airport_distance": "Varies by city; confirm current route and journey time",
+      "nearest_transit": "Check current local transit and licensed transfer options",
+      "description": "Central options for museums, cafés, historic avenues and transit.",
+      "tips": "Compare neighborhood and late-night transport options with your itinerary."
+    },
+    {
+      "id": "ar_stay_2",
+      "name": "Puerto Iguazú town",
+      "neighborhood": "Misiones",
+      "tier": "Area guide",
+      "price_night": "Compare current rates with providers",
+      "airport_distance": "Varies by city; confirm current route and journey time",
+      "nearest_transit": "Check current local transit and licensed transfer options",
+      "description": "A base for the Argentine side of Iguazú National Park.",
+      "tips": "Confirm park transfers, border requirements for cross-border trips and current opening times."
+    },
+    {
+      "id": "ar_stay_3",
+      "name": "El Calafate town",
+      "neighborhood": "Santa Cruz, Patagonia",
+      "tier": "Area guide",
+      "price_night": "Compare current rates with providers",
+      "airport_distance": "Varies by city; confirm current route and journey time",
+      "nearest_transit": "Check current local transit and licensed transfer options",
+      "description": "A base for Los Glaciares National Park and glacier excursions.",
+      "tips": "Book park transport in advance and prepare for wind and cold."
+    },
+    {
+      "id": "ar_stay_4",
+      "name": "Mendoza city",
+      "neighborhood": "Mendoza",
+      "tier": "Area guide",
+      "price_night": "Compare current rates with providers",
+      "airport_distance": "Varies by city; confirm current route and journey time",
+      "nearest_transit": "Check current local transit and licensed transfer options",
+      "description": "A city base for wineries, regional dining and Andean day trips.",
+      "tips": "Arrange a driver or licensed tour for winery visits; do not drive after drinking."
+    }
+  ],
+  "airports": [
+    {
+      "id": "eze_buenos_aires",
+      "name": "Ministro Pistarini International Airport (Ezeiza)",
+      "code": "EZE",
+      "distance_to_center": "Outside central Buenos Aires; travel time depends on traffic.",
+      "express_train": "Check current airport coach, bus and road options; there is no direct rail at the terminal.",
+      "taxi_estimate": "Use official airport taxis or licensed app pickups and confirm the fare before departure.",
+      "arrival_tips": "Confirm your pickup point and terminal; allow time for the road journey into the city."
+    },
+    {
+      "id": "aep_aeroparque",
+      "name": "Aeroparque Jorge Newbery",
+      "code": "AEP",
+      "distance_to_center": "Near central Buenos Aires; route time depends on traffic.",
+      "express_train": "Use current city bus, taxi and app information.",
+      "taxi_estimate": "Use official ranks or licensed app providers.",
+      "arrival_tips": "Confirm whether your flight uses AEP or EZE; they are different airports."
+    },
+    {
+      "id": "igr_iguazu",
+      "name": "Cataratas del Iguazú International Airport",
+      "code": "IGR",
+      "distance_to_center": "Near Puerto Iguazú; confirm current transfer options.",
+      "express_train": "Check airport bus and road connections to town and the national park.",
+      "taxi_estimate": "Use official airport transport or a confirmed licensed transfer.",
+      "arrival_tips": "Check whether your itinerary needs Argentine park access, a Brazil crossing, or both."
+    }
+  ],
+  "content_sources": [
+    {
+      "id": "visit_iguazu",
+      "title": "Visit Argentina: Iguazú Falls",
+      "url": "https://www.argentina.travel/en/activities/iguazu-falls",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "visit_glacier",
+      "title": "Visit Argentina: Perito Moreno Glacier",
+      "url": "https://www.argentina.travel/en/activities/perito-moreno-glacier",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "visit_valdes",
+      "title": "Visit Argentina: Península Valdés",
+      "url": "https://www.argentina.travel/en/activities/peninsula-valdes",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "visit_mendoza",
+      "title": "Visit Argentina: Mendoza",
+      "url": "https://www.argentina.travel/en/destinos/mendoza",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "visit_bariloche",
+      "title": "Visit Argentina: Bariloche",
+      "url": "https://www.argentina.travel/actividades/bariloche",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "visit_buenos_aires",
+      "title": "Visit Argentina: Buenos Aires tango and culture",
+      "url": "https://www.argentina.travel/en/activities/tango-in-buenos-aires",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "visit_destinations",
+      "title": "Visit Argentina: leading destinations",
+      "url": "https://www.argentina.travel/en/news/what-to-do-in-argentinas-most-sought-after-tourist-destinations",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "unesco_argentina",
+      "title": "UNESCO World Heritage: Argentina",
+      "url": "https://whc.unesco.org/en/statesparties/ar/",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "visit_food_north",
+      "title": "Visit Argentina: Northern regional foods",
+      "url": "https://www.argentina.travel/en/news/sabores-del-norte-una-guia-gastronomica-para-recorrer-el-norte-argentino",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "visit_foods",
+      "title": "Visit Argentina: typical dishes",
+      "url": "https://www.argentina.travel/en/news/typical-argentinian-dishes-ideal-for-sharing",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "emergencies",
+      "title": "Argentina.gob.ar: emergency numbers",
+      "url": "https://www.argentina.gob.ar/node/9642",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "health_emergency",
+      "title": "Argentina Ministry of Health: local medical emergency numbers",
+      "url": "https://www.argentina.gob.ar/salud/dinesa/recomendaciones/emergencias-via-publica",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "visa_faq",
+      "title": "Visit Argentina: Frequently Asked Questions",
+      "url": "https://www.argentina.travel/en/faqs",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "visit_gaucho",
+      "title": "Visit Argentina: Gaucho traditions and foods",
+      "url": "https://www.argentina.travel/en/activities/tradiciones-gauchas",
+      "checked_on": "2026-12-10"
+    }
+  ]
+}
