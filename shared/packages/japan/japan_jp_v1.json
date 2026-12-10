@@ -1,0 +1,655 @@
+{
+  "manifest": {
+    "package_id": "japan_jp_v1",
+    "destination_id": "japan",
+    "name": "Japan",
+    "country": "Japan",
+    "region": null,
+    "coverage_scope": "country",
+    "version": 2,
+    "schema_version": "1.0.0",
+    "created_at": "2026-12-10T00:00:00Z",
+    "size_bytes": 126976,
+    "checksum_sha256": "576a03b4097aa3c325cdfb828f3fbfa12d4d9a3aca473d694d581e697c8034c8",
+    "checksum_file": "japan_jp_v1.sqlite",
+    "capabilities": {
+      "offline_fts": true,
+      "offline_maps": true,
+      "audio_phrases": false
+    }
+  },
+  "overview": {
+    "tagline": "Explore Japan beyond one city, with a country-wide offline guide.",
+    "summary": "A practical country guide to major places, regional food, useful language and cultural context across Japan.",
+    "currency": {
+      "name": "Japanese yen",
+      "code": "JPY",
+      "symbol": "¥",
+      "tipping_culture": "Practices vary by service and region; check the bill and ask locally rather than assume a fixed percentage."
+    },
+    "language": "Japanese",
+    "timezone": "Japan Standard Time (UTC+9).",
+    "emergency_numbers": {
+      "police": "110",
+      "ambulance/fire": "119"
+    },
+    "cultural_dos_and_donts": {
+      "dos": [
+        "Keep voices low on public transport and take phone calls off the train.",
+        "Queue where marked and let passengers leave before boarding.",
+        "Carry trash until you find a bin; public bins can be limited."
+      ],
+      "donts": [
+        "Do not assume one city represents the whole country.",
+        "Do not enter sacred or private areas without permission.",
+        "Do not rely on old opening or transport schedules; confirm locally."
+      ]
+    }
+  },
+  "landmarks": [
+    {
+      "id": "fuji",
+      "name": "Mount Fuji",
+      "category": "Cultural and natural destination",
+      "neighborhood": "Yamanashi and Shizuoka",
+      "description": "Japan’s iconic stratovolcano is revered in art and religion and surrounded by the Fuji Five Lakes.",
+      "tips": [
+        "Climbing seasons and trail access are seasonal; check official notices.",
+        "Opening times, permits and access can change; verify with the official local operator."
+      ],
+      "tags": [
+        "Japan",
+        "Yamanashi and Shizuoka",
+        "travel"
+      ],
+      "source_id": "unesco",
+      "image_asset": "images/fuji.webp",
+      "image_author": "Ozawajun",
+      "image_license": "CC BY-SA 4.0",
+      "image_license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "image_source_url": "https://commons.wikimedia.org/wiki/File:%E6%9C%AC%E6%A0%96%E6%B9%96%EF%BC%88%E3%82%82%E3%81%A8%E3%81%99%E3%81%93%EF%BC%89_Lake_Motosu_11.JPG",
+      "image_credit": "Ozawajun, CC BY-SA 4.0; “本栖湖（もとすこ） Lake Motosu 11.JPG” — https://commons.wikimedia.org/wiki/File:%E6%9C%AC%E6%A0%96%E6%B9%96%EF%BC%88%E3%82%82%E3%81%A8%E3%81%99%E3%81%93%EF%BC%89_Lake_Motosu_11.JPG; license: https://creativecommons.org/licenses/by-sa/4.0"
+    },
+    {
+      "id": "kyoto",
+      "name": "Historic Monuments of Ancient Kyoto",
+      "category": "Cultural and natural destination",
+      "neighborhood": "Kyoto",
+      "description": "Temples, shrines and gardens spanning centuries of Japanese architecture and landscape design.",
+      "tips": [
+        "Plan by neighborhood and observe quiet rules at active temples.",
+        "Opening times, permits and access can change; verify with the official local operator."
+      ],
+      "tags": [
+        "Japan",
+        "Kyoto",
+        "travel"
+      ],
+      "source_id": "unesco"
+    },
+    {
+      "id": "hiroshima",
+      "name": "Hiroshima Peace Memorial Park",
+      "category": "Cultural and natural destination",
+      "neighborhood": "Hiroshima",
+      "description": "A memorial landscape and museum documenting the atomic bombing and its human consequences.",
+      "tips": [
+        "Set aside time for the museum and approach the memorial respectfully.",
+        "Opening times, permits and access can change; verify with the official local operator."
+      ],
+      "tags": [
+        "Japan",
+        "Hiroshima",
+        "travel"
+      ],
+      "source_id": "unesco"
+    },
+    {
+      "id": "nara",
+      "name": "Historic Monuments of Ancient Nara",
+      "category": "Cultural and natural destination",
+      "neighborhood": "Nara",
+      "description": "A former capital with major Buddhist temples, shrine precincts and cultural collections.",
+      "tips": [
+        "Wild deer roam freely; do not feed them anything other than approved crackers.",
+        "Opening times, permits and access can change; verify with the official local operator."
+      ],
+      "tags": [
+        "Japan",
+        "Nara",
+        "travel"
+      ],
+      "source_id": "unesco"
+    },
+    {
+      "id": "himeji",
+      "name": "Himeji Castle",
+      "category": "Cultural and natural destination",
+      "neighborhood": "Hyogo",
+      "description": "A remarkably preserved hilltop castle with white-plastered defenses and layered gates.",
+      "tips": [
+        "Wear socks for interior routes and check entry arrangements.",
+        "Opening times, permits and access can change; verify with the official local operator."
+      ],
+      "tags": [
+        "Japan",
+        "Hyogo",
+        "travel"
+      ],
+      "source_id": "unesco"
+    },
+    {
+      "id": "miyajima",
+      "name": "Itsukushima Shrine",
+      "category": "Cultural and natural destination",
+      "neighborhood": "Hiroshima Prefecture",
+      "description": "A Shinto shrine on Miyajima with a celebrated offshore torii gate and tidal setting.",
+      "tips": [
+        "Check tide times and ferry schedules before planning photographs.",
+        "Opening times, permits and access can change; verify with the official local operator."
+      ],
+      "tags": [
+        "Japan",
+        "Hiroshima Prefecture",
+        "travel"
+      ],
+      "source_id": "unesco"
+    },
+    {
+      "id": "kanazawa",
+      "name": "Kenrokuen Garden",
+      "category": "Cultural and natural destination",
+      "neighborhood": "Ishikawa",
+      "description": "A historic garden designed around water, bridges, seasonal plantings and teahouses.",
+      "tips": [
+        "Seasonal scenery changes; use marked paths and respect quiet areas.",
+        "Opening times, permits and access can change; verify with the official local operator."
+      ],
+      "tags": [
+        "Japan",
+        "Ishikawa",
+        "travel"
+      ],
+      "source_id": "unesco"
+    },
+    {
+      "id": "shirakawago",
+      "name": "Shirakawa-go and Gokayama",
+      "category": "Cultural and natural destination",
+      "neighborhood": "Gifu and Toyama",
+      "description": "Mountain villages known for steep thatched gassho-style houses and winter scenery.",
+      "tips": [
+        "Many houses are privately owned; ask before photographing residents.",
+        "Opening times, permits and access can change; verify with the official local operator."
+      ],
+      "tags": [
+        "Japan",
+        "Gifu and Toyama",
+        "travel"
+      ],
+      "source_id": "tourism"
+    },
+    {
+      "id": "shurijo",
+      "name": "Shurijo Castle",
+      "category": "Cultural and natural destination",
+      "neighborhood": "Okinawa",
+      "description": "A reconstructed royal castle associated with the former Ryukyu Kingdom and Okinawan history.",
+      "tips": [
+        "Check restoration-area access and current opening information.",
+        "Opening times, permits and access can change; verify with the official local operator."
+      ],
+      "tags": [
+        "Japan",
+        "Okinawa",
+        "travel"
+      ],
+      "source_id": "unesco"
+    },
+    {
+      "id": "tokyo_museum",
+      "name": "Tokyo National Museum",
+      "category": "Cultural and natural destination",
+      "neighborhood": "Tokyo",
+      "description": "A major museum with Japanese and Asian art and archaeological collections.",
+      "tips": [
+        "Check exhibition schedules; popular displays may use timed entry.",
+        "Opening times, permits and access can change; verify with the official local operator."
+      ],
+      "tags": [
+        "Japan",
+        "Tokyo",
+        "travel"
+      ],
+      "source_id": "unesco"
+    }
+  ],
+  "foods": [
+    {
+      "id": "sushi",
+      "name": "Sushi",
+      "category": "Local food",
+      "description": "Seasoned rice paired with seafood, vegetables or egg; regional styles differ.",
+      "where_to_try": "Sushi counters, markets and restaurants.",
+      "dietary_notes": "May contain raw fish, shellfish, soy and sesame; ask about allergens.",
+      "source_id": "tourism",
+      "image_asset": "images/sushi.webp",
+      "image_author": "Tiia Monto",
+      "image_license": "CC BY-SA 3.0",
+      "image_license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "image_source_url": "https://commons.wikimedia.org/wiki/File:Sushi_in_Itsu.png",
+      "image_credit": "Tiia Monto, CC BY-SA 3.0; “Sushi in Itsu.png” — https://commons.wikimedia.org/wiki/File:Sushi_in_Itsu.png; license: https://creativecommons.org/licenses/by-sa/3.0"
+    },
+    {
+      "id": "ramen",
+      "name": "Ramen",
+      "category": "Local food",
+      "description": "Wheat noodles in broths ranging from shoyu and miso to tonkotsu.",
+      "where_to_try": "Ramen shops nationwide.",
+      "dietary_notes": "Broth may contain pork, fish, egg or soy; ask about ingredients.",
+      "source_id": "tourism"
+    },
+    {
+      "id": "tempura",
+      "name": "Tempura",
+      "category": "Local food",
+      "description": "Seafood or vegetables in a light batter, usually served with dipping sauce.",
+      "where_to_try": "Tempura shops and set-meal restaurants.",
+      "dietary_notes": "Often contains wheat and may use shared frying oil.",
+      "source_id": "tourism"
+    },
+    {
+      "id": "okonomiyaki",
+      "name": "Okonomiyaki",
+      "category": "Local food",
+      "description": "A griddled savory pancake with regional Osaka and Hiroshima styles.",
+      "where_to_try": "Okonomiyaki restaurants.",
+      "dietary_notes": "Often contains wheat, egg, seafood and sauces.",
+      "source_id": "tourism"
+    },
+    {
+      "id": "soba",
+      "name": "Soba",
+      "category": "Local food",
+      "description": "Buckwheat noodles served chilled with dip or in hot broth.",
+      "where_to_try": "Soba shops.",
+      "dietary_notes": "May include wheat and shared cooking water; confirm ingredients.",
+      "source_id": "tourism"
+    },
+    {
+      "id": "yakitori",
+      "name": "Yakitori",
+      "category": "Local food",
+      "description": "Chicken pieces grilled over charcoal and seasoned with tare or salt.",
+      "where_to_try": "Yakitori counters and izakaya.",
+      "dietary_notes": "Usually meat-based; sauces may contain soy and wheat.",
+      "source_id": "tourism"
+    },
+    {
+      "id": "onigiri",
+      "name": "Onigiri",
+      "category": "Local food",
+      "description": "Hand-shaped rice parcels with varied fillings and a nori wrapper.",
+      "where_to_try": "Convenience stores and specialty shops.",
+      "dietary_notes": "Fillings vary and can include fish, egg or allergens.",
+      "source_id": "tourism"
+    },
+    {
+      "id": "wagashi",
+      "name": "Wagashi",
+      "category": "Local food",
+      "description": "Seasonal Japanese confections often served with tea.",
+      "where_to_try": "Tea houses and confectionery shops.",
+      "dietary_notes": "Ingredients vary; bean paste, rice, nuts or dairy may be present.",
+      "source_id": "tourism"
+    }
+  ],
+  "phrases": [
+    {
+      "id": "phrase_01",
+      "category": "Travel basics",
+      "english": "Hello",
+      "translated": "こんにちは",
+      "phonetic": "kon-nee-chee-wah",
+      "context_tip": "Use a polite tone; point to the text if pronunciation is difficult."
+    },
+    {
+      "id": "phrase_02",
+      "category": "Travel basics",
+      "english": "Good morning",
+      "translated": "おはようございます",
+      "phonetic": "oh-hah-yoh goh-zah-ee-mahs",
+      "context_tip": "Use a polite tone; point to the text if pronunciation is difficult."
+    },
+    {
+      "id": "phrase_03",
+      "category": "Travel basics",
+      "english": "Thank you",
+      "translated": "ありがとうございます",
+      "phonetic": "ah-ree-gah-toh goh-zah-ee-mahs",
+      "context_tip": "Use a polite tone; point to the text if pronunciation is difficult."
+    },
+    {
+      "id": "phrase_04",
+      "category": "Travel basics",
+      "english": "Excuse me / sorry",
+      "translated": "すみません",
+      "phonetic": "soo-mee-mah-sen",
+      "context_tip": "Use a polite tone; point to the text if pronunciation is difficult."
+    },
+    {
+      "id": "phrase_05",
+      "category": "Travel basics",
+      "english": "Please",
+      "translated": "お願いします",
+      "phonetic": "oh-neh-guy-shee-mahs",
+      "context_tip": "Use a polite tone; point to the text if pronunciation is difficult."
+    },
+    {
+      "id": "phrase_06",
+      "category": "Travel basics",
+      "english": "Where is the station?",
+      "translated": "駅はどこですか？",
+      "phonetic": "eh-kee wah doh-koh dess kah",
+      "context_tip": "Use a polite tone; point to the text if pronunciation is difficult."
+    },
+    {
+      "id": "phrase_07",
+      "category": "Travel basics",
+      "english": "How much is this?",
+      "translated": "これはいくらですか？",
+      "phonetic": "koh-reh wah ee-koo-rah dess kah",
+      "context_tip": "Use a polite tone; point to the text if pronunciation is difficult."
+    },
+    {
+      "id": "phrase_08",
+      "category": "Travel basics",
+      "english": "This one, please",
+      "translated": "これをください",
+      "phonetic": "koh-reh oh koo-dah-sigh",
+      "context_tip": "Use a polite tone; point to the text if pronunciation is difficult."
+    },
+    {
+      "id": "phrase_09",
+      "category": "Travel basics",
+      "english": "Water, please",
+      "translated": "水をお願いします",
+      "phonetic": "mee-zoo oh oh-neh-guy-shee-mahs",
+      "context_tip": "Use a polite tone; point to the text if pronunciation is difficult."
+    },
+    {
+      "id": "phrase_10",
+      "category": "Travel basics",
+      "english": "Where is the restroom?",
+      "translated": "トイレはどこですか？",
+      "phonetic": "toy-reh wah doh-koh dess kah",
+      "context_tip": "Use a polite tone; point to the text if pronunciation is difficult."
+    },
+    {
+      "id": "phrase_11",
+      "category": "Travel basics",
+      "english": "I have a food allergy",
+      "translated": "食物アレルギーがあります",
+      "phonetic": "shoh-koo-moot-soo ah-reh-roo-gee gah ah-ree-mahs",
+      "context_tip": "Use a polite tone; point to the text if pronunciation is difficult."
+    },
+    {
+      "id": "phrase_12",
+      "category": "Travel basics",
+      "english": "Please help me",
+      "translated": "助けてください",
+      "phonetic": "tah-soo-keh-teh koo-dah-sigh",
+      "context_tip": "Use a polite tone; point to the text if pronunciation is difficult."
+    }
+  ],
+  "quizzes": [
+    {
+      "id": "japan_country_quiz_v1",
+      "title": "Japan Travel and Culture Quiz",
+      "difficulty": "easy",
+      "questions": [
+        {
+          "id": "jp_q01",
+          "question": "Which destination matches this guide note: Japan’s iconic stratovolcano is revered in art and religion and surrounded by the Fuji Five Lakes.",
+          "options": [
+            "Mount Fuji",
+            "Hiroshima Peace Memorial Park",
+            "Historic Monuments of Ancient Nara",
+            "Himeji Castle"
+          ],
+          "correct_index": 0,
+          "explanation": "Mount Fuji: Japan’s iconic stratovolcano is revered in art and religion and surrounded by the Fuji Five Lakes."
+        },
+        {
+          "id": "jp_q02",
+          "question": "Which destination matches this guide note: Temples, shrines and gardens spanning centuries of Japanese architecture and landscape design.",
+          "options": [
+            "Historic Monuments of Ancient Nara",
+            "Historic Monuments of Ancient Kyoto",
+            "Himeji Castle",
+            "Itsukushima Shrine"
+          ],
+          "correct_index": 1,
+          "explanation": "Historic Monuments of Ancient Kyoto: Temples, shrines and gardens spanning centuries of Japanese architecture and landscape design."
+        },
+        {
+          "id": "jp_q03",
+          "question": "Which destination matches this guide note: A memorial landscape and museum documenting the atomic bombing and its human consequences.",
+          "options": [
+            "Himeji Castle",
+            "Itsukushima Shrine",
+            "Hiroshima Peace Memorial Park",
+            "Kenrokuen Garden"
+          ],
+          "correct_index": 2,
+          "explanation": "Hiroshima Peace Memorial Park: A memorial landscape and museum documenting the atomic bombing and its human consequences."
+        },
+        {
+          "id": "jp_q04",
+          "question": "Which destination matches this guide note: A former capital with major Buddhist temples, shrine precincts and cultural collections.",
+          "options": [
+            "Itsukushima Shrine",
+            "Kenrokuen Garden",
+            "Shirakawa-go and Gokayama",
+            "Historic Monuments of Ancient Nara"
+          ],
+          "correct_index": 3,
+          "explanation": "Historic Monuments of Ancient Nara: A former capital with major Buddhist temples, shrine precincts and cultural collections."
+        },
+        {
+          "id": "jp_q05",
+          "question": "Which destination matches this guide note: A remarkably preserved hilltop castle with white-plastered defenses and layered gates.",
+          "options": [
+            "Himeji Castle",
+            "Kenrokuen Garden",
+            "Shirakawa-go and Gokayama",
+            "Shurijo Castle"
+          ],
+          "correct_index": 0,
+          "explanation": "Himeji Castle: A remarkably preserved hilltop castle with white-plastered defenses and layered gates."
+        },
+        {
+          "id": "jp_q06",
+          "question": "Which destination matches this guide note: A Shinto shrine on Miyajima with a celebrated offshore torii gate and tidal setting.",
+          "options": [
+            "Shirakawa-go and Gokayama",
+            "Itsukushima Shrine",
+            "Shurijo Castle",
+            "Tokyo National Museum"
+          ],
+          "correct_index": 1,
+          "explanation": "Itsukushima Shrine: A Shinto shrine on Miyajima with a celebrated offshore torii gate and tidal setting."
+        },
+        {
+          "id": "jp_q07",
+          "question": "Which destination matches this guide note: A historic garden designed around water, bridges, seasonal plantings and teahouses.",
+          "options": [
+            "Shurijo Castle",
+            "Tokyo National Museum",
+            "Kenrokuen Garden",
+            "Mount Fuji"
+          ],
+          "correct_index": 2,
+          "explanation": "Kenrokuen Garden: A historic garden designed around water, bridges, seasonal plantings and teahouses."
+        },
+        {
+          "id": "jp_q08",
+          "question": "Which destination matches this guide note: Mountain villages known for steep thatched gassho-style houses and winter scenery.",
+          "options": [
+            "Tokyo National Museum",
+            "Mount Fuji",
+            "Historic Monuments of Ancient Kyoto",
+            "Shirakawa-go and Gokayama"
+          ],
+          "correct_index": 3,
+          "explanation": "Shirakawa-go and Gokayama: Mountain villages known for steep thatched gassho-style houses and winter scenery."
+        },
+        {
+          "id": "jp_q09",
+          "question": "Which destination matches this guide note: A reconstructed royal castle associated with the former Ryukyu Kingdom and Okinawan history.",
+          "options": [
+            "Shurijo Castle",
+            "Mount Fuji",
+            "Historic Monuments of Ancient Kyoto",
+            "Hiroshima Peace Memorial Park"
+          ],
+          "correct_index": 0,
+          "explanation": "Shurijo Castle: A reconstructed royal castle associated with the former Ryukyu Kingdom and Okinawan history."
+        },
+        {
+          "id": "jp_q10",
+          "question": "Which destination matches this guide note: A major museum with Japanese and Asian art and archaeological collections.",
+          "options": [
+            "Historic Monuments of Ancient Kyoto",
+            "Tokyo National Museum",
+            "Hiroshima Peace Memorial Park",
+            "Historic Monuments of Ancient Nara"
+          ],
+          "correct_index": 1,
+          "explanation": "Tokyo National Museum: A major museum with Japanese and Asian art and archaeological collections."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "id": "fact_01",
+      "topic": "Places",
+      "fact": "Mount Fuji is in Yamanashi and Shizuoka: Japan’s iconic stratovolcano is revered in art and religion and surrounded by the Fuji Five Lakes."
+    },
+    {
+      "id": "fact_02",
+      "topic": "Places",
+      "fact": "Historic Monuments of Ancient Kyoto is in Kyoto: Temples, shrines and gardens spanning centuries of Japanese architecture and landscape design."
+    },
+    {
+      "id": "fact_03",
+      "topic": "Places",
+      "fact": "Hiroshima Peace Memorial Park is in Hiroshima: A memorial landscape and museum documenting the atomic bombing and its human consequences."
+    },
+    {
+      "id": "fact_04",
+      "topic": "Places",
+      "fact": "Historic Monuments of Ancient Nara is in Nara: A former capital with major Buddhist temples, shrine precincts and cultural collections."
+    },
+    {
+      "id": "fact_05",
+      "topic": "Places",
+      "fact": "Himeji Castle is in Hyogo: A remarkably preserved hilltop castle with white-plastered defenses and layered gates."
+    },
+    {
+      "id": "fact_06",
+      "topic": "Places",
+      "fact": "Itsukushima Shrine is in Hiroshima Prefecture: A Shinto shrine on Miyajima with a celebrated offshore torii gate and tidal setting."
+    },
+    {
+      "id": "fact_07",
+      "topic": "Places",
+      "fact": "Kenrokuen Garden is in Ishikawa: A historic garden designed around water, bridges, seasonal plantings and teahouses."
+    },
+    {
+      "id": "fact_08",
+      "topic": "Places",
+      "fact": "Shirakawa-go and Gokayama is in Gifu and Toyama: Mountain villages known for steep thatched gassho-style houses and winter scenery."
+    }
+  ],
+  "hotels": [
+    {
+      "id": "stay_tokyo",
+      "name": "Suggested base area: Tokyo",
+      "neighborhood": "Tokyo",
+      "tier": "Stay-area suggestion, not a hotel listing",
+      "price_night": "Rates and availability vary by property; check providers directly.",
+      "description": "Use Tokyo as one possible base for exploring this region; compare location, transport and current reviews.",
+      "tips": "Confirm accessibility, cancellation terms and the exact location before booking."
+    },
+    {
+      "id": "stay_kyoto",
+      "name": "Suggested base area: Kyoto",
+      "neighborhood": "Kyoto",
+      "tier": "Stay-area suggestion, not a hotel listing",
+      "price_night": "Rates and availability vary by property; check providers directly.",
+      "description": "Use Kyoto as one possible base for exploring this region; compare location, transport and current reviews.",
+      "tips": "Confirm accessibility, cancellation terms and the exact location before booking."
+    },
+    {
+      "id": "stay_osaka",
+      "name": "Suggested base area: Osaka",
+      "neighborhood": "Osaka",
+      "tier": "Stay-area suggestion, not a hotel listing",
+      "price_night": "Rates and availability vary by property; check providers directly.",
+      "description": "Use Osaka as one possible base for exploring this region; compare location, transport and current reviews.",
+      "tips": "Confirm accessibility, cancellation terms and the exact location before booking."
+    }
+  ],
+  "airports": [
+    {
+      "id": "airport_jp1",
+      "name": "Tokyo Haneda Airport",
+      "code": "HND",
+      "distance_to_center": "Journey time and distance depend on the destination city and route.",
+      "express_train": "Check current official airport and transit information for available connections.",
+      "taxi_estimate": "Use official airport taxi or licensed ride-hailing information; fares change.",
+      "arrival_tips": "Confirm the correct terminal and current transport options using the airport’s official site."
+    },
+    {
+      "id": "airport_jp2",
+      "name": "Narita International Airport",
+      "code": "NRT",
+      "distance_to_center": "Journey time and distance depend on the destination city and route.",
+      "express_train": "Check current official airport and transit information for available connections.",
+      "taxi_estimate": "Use official airport taxi or licensed ride-hailing information; fares change.",
+      "arrival_tips": "Confirm the correct terminal and current transport options using the airport’s official site."
+    }
+  ],
+  "content_sources": [
+    {
+      "id": "tourism",
+      "title": "Japan official tourism guide",
+      "publisher": "National or official tourism authority",
+      "url": "https://www.japan.travel/en/",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "unesco",
+      "title": "Japan World Heritage sites",
+      "publisher": "UNESCO World Heritage Centre",
+      "url": "https://whc.unesco.org/en/statesparties/jp",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "image_sushi",
+      "title": "Wikimedia Commons image: Sushi in Itsu.png",
+      "publisher": "Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:Sushi_in_Itsu.png",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "image_fuji",
+      "title": "Wikimedia Commons image: 本栖湖（もとすこ） Lake Motosu 11.JPG",
+      "publisher": "Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:%E6%9C%AC%E6%A0%96%E6%B9%96%EF%BC%88%E3%82%82%E3%81%A8%E3%81%99%E3%81%93%EF%BC%89_Lake_Motosu_11.JPG",
+      "checked_on": "2026-12-10"
+    }
+  ]
+}

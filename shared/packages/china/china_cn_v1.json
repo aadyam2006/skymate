@@ -1,0 +1,656 @@
+{
+  "manifest": {
+    "package_id": "china_cn_v1",
+    "destination_id": "china",
+    "name": "China",
+    "country": "China",
+    "region": null,
+    "coverage_scope": "country",
+    "version": 2,
+    "schema_version": "1.0.0",
+    "created_at": "2026-12-10T00:00:00Z",
+    "size_bytes": 131072,
+    "checksum_sha256": "d1988ab7b6805245e7f4472f4d99c9a6bc82352e8242363d1a37aced14fa96d5",
+    "checksum_file": "china_cn_v1.sqlite",
+    "capabilities": {
+      "offline_fts": true,
+      "offline_maps": true,
+      "audio_phrases": false
+    }
+  },
+  "overview": {
+    "tagline": "Explore China beyond one city, with a country-wide offline guide.",
+    "summary": "A practical country guide to major places, regional food, useful language and cultural context across China.",
+    "currency": {
+      "name": "Renminbi (yuan)",
+      "code": "CNY",
+      "symbol": "¥",
+      "tipping_culture": "Practices vary by service and region; check the bill and ask locally rather than assume a fixed percentage."
+    },
+    "language": "Mandarin Chinese",
+    "timezone": "China Standard Time (UTC+8).",
+    "emergency_numbers": {
+      "police": "110",
+      "ambulance": "120",
+      "fire": "119"
+    },
+    "cultural_dos_and_donts": {
+      "dos": [
+        "Use both hands when offering or receiving a business card or gift.",
+        "Queue patiently and follow instructions at busy stations and attractions.",
+        "Ask before photographing people, ceremonies or private property."
+      ],
+      "donts": [
+        "Do not assume one city represents the whole country.",
+        "Do not enter sacred or private areas without permission.",
+        "Do not rely on old opening or transport schedules; confirm locally."
+      ]
+    }
+  },
+  "landmarks": [
+    {
+      "id": "great_wall",
+      "name": "The Great Wall",
+      "category": "Cultural and natural destination",
+      "neighborhood": "Northern China",
+      "description": "A vast system of defensive walls built and rebuilt across different dynasties and landscapes.",
+      "tips": [
+        "Choose a managed section, stay on marked routes, and check access before traveling.",
+        "Opening times, permits and access can change; verify with the official local operator."
+      ],
+      "tags": [
+        "China",
+        "Northern China",
+        "travel"
+      ],
+      "source_id": "unesco",
+      "image_asset": "images/great_wall.webp",
+      "image_author": "Hao Wei from China",
+      "image_license": "CC BY 2.0",
+      "image_license_url": "https://creativecommons.org/licenses/by/2.0",
+      "image_source_url": "https://commons.wikimedia.org/wiki/File:The_Great_wall_-_by_Hao_Wei.jpg",
+      "image_credit": "Hao Wei from China, CC BY 2.0; “The Great wall - by Hao Wei.jpg” — https://commons.wikimedia.org/wiki/File:The_Great_wall_-_by_Hao_Wei.jpg; license: https://creativecommons.org/licenses/by/2.0"
+    },
+    {
+      "id": "forbidden_city",
+      "name": "The Forbidden City",
+      "category": "Cultural and natural destination",
+      "neighborhood": "Beijing",
+      "description": "The former imperial palace at the center of Beijing, now home to the Palace Museum.",
+      "tips": [
+        "Reserve admission in advance and allow several hours for the extensive grounds.",
+        "Opening times, permits and access can change; verify with the official local operator."
+      ],
+      "tags": [
+        "China",
+        "Beijing",
+        "travel"
+      ],
+      "source_id": "unesco"
+    },
+    {
+      "id": "terracotta_army",
+      "name": "Mausoleum of the First Qin Emperor",
+      "category": "Cultural and natural destination",
+      "neighborhood": "Xi’an, Shaanxi",
+      "description": "The mausoleum landscape includes the life-size terracotta army discovered in burial pits.",
+      "tips": [
+        "The museum halls are busy; follow barriers and do not touch artifacts.",
+        "Opening times, permits and access can change; verify with the official local operator."
+      ],
+      "tags": [
+        "China",
+        "Xi’an, Shaanxi",
+        "travel"
+      ],
+      "source_id": "unesco"
+    },
+    {
+      "id": "summer_palace",
+      "name": "The Summer Palace",
+      "category": "Cultural and natural destination",
+      "neighborhood": "Beijing",
+      "description": "A large lakeside imperial garden with pavilions, bridges and a long covered corridor.",
+      "tips": [
+        "The grounds are extensive; check which gates and boat services are open.",
+        "Opening times, permits and access can change; verify with the official local operator."
+      ],
+      "tags": [
+        "China",
+        "Beijing",
+        "travel"
+      ],
+      "source_id": "unesco"
+    },
+    {
+      "id": "temple_heaven",
+      "name": "Temple of Heaven",
+      "category": "Cultural and natural destination",
+      "neighborhood": "Beijing",
+      "description": "A ceremonial complex where Ming and Qing emperors performed rites for good harvests.",
+      "tips": [
+        "Visit early to see local park life while keeping paths clear.",
+        "Opening times, permits and access can change; verify with the official local operator."
+      ],
+      "tags": [
+        "China",
+        "Beijing",
+        "travel"
+      ],
+      "source_id": "unesco"
+    },
+    {
+      "id": "west_lake",
+      "name": "West Lake Cultural Landscape",
+      "category": "Cultural and natural destination",
+      "neighborhood": "Hangzhou, Zhejiang",
+      "description": "A lakeside landscape celebrated in Chinese painting, poetry, temples and gardens.",
+      "tips": [
+        "Allow time for walking or boat routes; services vary by season.",
+        "Opening times, permits and access can change; verify with the official local operator."
+      ],
+      "tags": [
+        "China",
+        "Hangzhou, Zhejiang",
+        "travel"
+      ],
+      "source_id": "unesco"
+    },
+    {
+      "id": "wulingyuan",
+      "name": "Wulingyuan Scenic Area",
+      "category": "Cultural and natural destination",
+      "neighborhood": "Hunan",
+      "description": "A protected landscape of sandstone pillars, ravines and forested trails.",
+      "tips": [
+        "Use official park entrances and check weather, queues and trail conditions.",
+        "Opening times, permits and access can change; verify with the official local operator."
+      ],
+      "tags": [
+        "China",
+        "Hunan",
+        "travel"
+      ],
+      "source_id": "unesco"
+    },
+    {
+      "id": "chengdu_panda",
+      "name": "Chengdu Panda Base",
+      "category": "Cultural and natural destination",
+      "neighborhood": "Chengdu, Sichuan",
+      "description": "A conservation and research center focused on giant pandas and other native wildlife.",
+      "tips": [
+        "Visit in cooler morning hours and follow animal-welfare rules.",
+        "Opening times, permits and access can change; verify with the official local operator."
+      ],
+      "tags": [
+        "China",
+        "Chengdu, Sichuan",
+        "travel"
+      ],
+      "source_id": "tourism"
+    },
+    {
+      "id": "mogao_caves",
+      "name": "Mogao Caves",
+      "category": "Cultural and natural destination",
+      "neighborhood": "Dunhuang, Gansu",
+      "description": "Buddhist cave temples with murals and sculpture along the historic Silk Road.",
+      "tips": [
+        "Access is managed to protect fragile art; book through official channels.",
+        "Opening times, permits and access can change; verify with the official local operator."
+      ],
+      "tags": [
+        "China",
+        "Dunhuang, Gansu",
+        "travel"
+      ],
+      "source_id": "unesco"
+    },
+    {
+      "id": "potala_palace",
+      "name": "Potala Palace",
+      "category": "Cultural and natural destination",
+      "neighborhood": "Lhasa, Tibet",
+      "description": "A landmark palace complex associated with Tibetan history and religious life.",
+      "tips": [
+        "Permits and access rules may apply; check local guidance before traveling.",
+        "Opening times, permits and access can change; verify with the official local operator."
+      ],
+      "tags": [
+        "China",
+        "Lhasa, Tibet",
+        "travel"
+      ],
+      "source_id": "unesco"
+    }
+  ],
+  "foods": [
+    {
+      "id": "peking_duck",
+      "name": "Peking duck",
+      "category": "Local food",
+      "description": "Roast duck traditionally served with thin pancakes, scallions and sauce.",
+      "where_to_try": "Beijing restaurants; reserve at busy times.",
+      "dietary_notes": "Contains poultry and wheat; sauces may contain soy.",
+      "source_id": "tourism",
+      "image_asset": "images/peking_duck.webp",
+      "image_author": "joyosity",
+      "image_license": "CC BY 2.0",
+      "image_license_url": "https://creativecommons.org/licenses/by/2.0",
+      "image_source_url": "https://commons.wikimedia.org/wiki/File:Peking_duck_wrap_1.jpg",
+      "image_credit": "joyosity, CC BY 2.0; “Peking duck wrap 1.jpg” — https://commons.wikimedia.org/wiki/File:Peking_duck_wrap_1.jpg; license: https://creativecommons.org/licenses/by/2.0"
+    },
+    {
+      "id": "jiaozi",
+      "name": "Jiaozi dumplings",
+      "category": "Local food",
+      "description": "Dumplings with varied meat or vegetable fillings, boiled, steamed or pan-fried.",
+      "where_to_try": "Regional dumpling shops and local restaurants.",
+      "dietary_notes": "Wheat dough is common; fillings vary.",
+      "source_id": "tourism"
+    },
+    {
+      "id": "hot_pot",
+      "name": "Hot pot",
+      "category": "Local food",
+      "description": "Ingredients are cooked at the table in broth; styles vary widely by region.",
+      "where_to_try": "Hot-pot restaurants nationwide.",
+      "dietary_notes": "Broths may contain meat, seafood, soy and chili; ask about shared pots.",
+      "source_id": "tourism"
+    },
+    {
+      "id": "mapo_tofu",
+      "name": "Mapo tofu",
+      "category": "Local food",
+      "description": "Tofu in a savory, often numbing-spicy sauce associated with Sichuan cuisine.",
+      "where_to_try": "Sichuan restaurants.",
+      "dietary_notes": "Often spicy; may contain meat, soy and broad-bean paste.",
+      "source_id": "tourism"
+    },
+    {
+      "id": "xiaolongbao",
+      "name": "Xiaolongbao",
+      "category": "Local food",
+      "description": "Delicate steamed dumplings filled with meat and hot broth.",
+      "where_to_try": "Shanghai-style dumpling restaurants.",
+      "dietary_notes": "Contains wheat and commonly pork; broth is hot inside.",
+      "source_id": "tourism"
+    },
+    {
+      "id": "congee",
+      "name": "Congee",
+      "category": "Local food",
+      "description": "Soft rice porridge served plain or with varied savory toppings.",
+      "where_to_try": "Breakfast shops and local restaurants.",
+      "dietary_notes": "Toppings vary; ask about broth and allergens.",
+      "source_id": "tourism"
+    },
+    {
+      "id": "jianbing",
+      "name": "Jianbing",
+      "category": "Local food",
+      "description": "A griddled savory crepe folded around egg, sauces and crunchy fillings.",
+      "where_to_try": "Breakfast street stalls.",
+      "dietary_notes": "May contain wheat, egg, soy and chili.",
+      "source_id": "tourism"
+    },
+    {
+      "id": "moon_cake",
+      "name": "Mooncake",
+      "category": "Local food",
+      "description": "A rich pastry with regional fillings, traditionally shared at Mid-Autumn Festival.",
+      "where_to_try": "Bakeries, especially around the festival season.",
+      "dietary_notes": "Fillings may include nuts, egg yolk or seeds.",
+      "source_id": "tourism"
+    }
+  ],
+  "phrases": [
+    {
+      "id": "phrase_01",
+      "category": "Travel basics",
+      "english": "Hello",
+      "translated": "你好",
+      "phonetic": "nǐ hǎo",
+      "context_tip": "Use a polite tone; point to the text if pronunciation is difficult."
+    },
+    {
+      "id": "phrase_02",
+      "category": "Travel basics",
+      "english": "Good morning",
+      "translated": "早上好",
+      "phonetic": "zǎo shang hǎo",
+      "context_tip": "Use a polite tone; point to the text if pronunciation is difficult."
+    },
+    {
+      "id": "phrase_03",
+      "category": "Travel basics",
+      "english": "Thank you",
+      "translated": "谢谢",
+      "phonetic": "xiè xie",
+      "context_tip": "Use a polite tone; point to the text if pronunciation is difficult."
+    },
+    {
+      "id": "phrase_04",
+      "category": "Travel basics",
+      "english": "Please",
+      "translated": "请",
+      "phonetic": "qǐng",
+      "context_tip": "Use a polite tone; point to the text if pronunciation is difficult."
+    },
+    {
+      "id": "phrase_05",
+      "category": "Travel basics",
+      "english": "Excuse me / sorry",
+      "translated": "不好意思",
+      "phonetic": "bù hǎo yì si",
+      "context_tip": "Use a polite tone; point to the text if pronunciation is difficult."
+    },
+    {
+      "id": "phrase_06",
+      "category": "Travel basics",
+      "english": "How much is this?",
+      "translated": "这个多少钱？",
+      "phonetic": "zhè ge duō shǎo qián",
+      "context_tip": "Use a polite tone; point to the text if pronunciation is difficult."
+    },
+    {
+      "id": "phrase_07",
+      "category": "Travel basics",
+      "english": "Where is the restroom?",
+      "translated": "洗手间在哪里？",
+      "phonetic": "xǐ shǒu jiān zài nǎ lǐ",
+      "context_tip": "Use a polite tone; point to the text if pronunciation is difficult."
+    },
+    {
+      "id": "phrase_08",
+      "category": "Travel basics",
+      "english": "Water, please",
+      "translated": "请给我水",
+      "phonetic": "qǐng gěi wǒ shuǐ",
+      "context_tip": "Use a polite tone; point to the text if pronunciation is difficult."
+    },
+    {
+      "id": "phrase_09",
+      "category": "Travel basics",
+      "english": "Not spicy, please",
+      "translated": "请不要辣",
+      "phonetic": "qǐng bú yào là",
+      "context_tip": "Use a polite tone; point to the text if pronunciation is difficult."
+    },
+    {
+      "id": "phrase_10",
+      "category": "Travel basics",
+      "english": "I have a food allergy",
+      "translated": "我对这种食物过敏",
+      "phonetic": "wǒ duì zhè zhǒng shí wù guò mǐn",
+      "context_tip": "Use a polite tone; point to the text if pronunciation is difficult."
+    },
+    {
+      "id": "phrase_11",
+      "category": "Travel basics",
+      "english": "Can you help me?",
+      "translated": "可以帮我吗？",
+      "phonetic": "kě yǐ bāng wǒ ma",
+      "context_tip": "Use a polite tone; point to the text if pronunciation is difficult."
+    },
+    {
+      "id": "phrase_12",
+      "category": "Travel basics",
+      "english": "Please give me this",
+      "translated": "请给我这个",
+      "phonetic": "qǐng gěi wǒ zhè ge",
+      "context_tip": "Use a polite tone; point to the text if pronunciation is difficult."
+    }
+  ],
+  "quizzes": [
+    {
+      "id": "china_country_quiz_v1",
+      "title": "China Travel and Culture Quiz",
+      "difficulty": "easy",
+      "questions": [
+        {
+          "id": "cn_q01",
+          "question": "Which destination matches this guide note: A vast system of defensive walls built and rebuilt across different dynasties and landscapes.",
+          "options": [
+            "The Great Wall",
+            "Mausoleum of the First Qin Emperor",
+            "The Summer Palace",
+            "Temple of Heaven"
+          ],
+          "correct_index": 0,
+          "explanation": "The Great Wall: A vast system of defensive walls built and rebuilt across different dynasties and landscapes."
+        },
+        {
+          "id": "cn_q02",
+          "question": "Which destination matches this guide note: The former imperial palace at the center of Beijing, now home to the Palace Museum.",
+          "options": [
+            "The Summer Palace",
+            "The Forbidden City",
+            "Temple of Heaven",
+            "West Lake Cultural Landscape"
+          ],
+          "correct_index": 1,
+          "explanation": "The Forbidden City: The former imperial palace at the center of Beijing, now home to the Palace Museum."
+        },
+        {
+          "id": "cn_q03",
+          "question": "Which destination matches this guide note: The mausoleum landscape includes the life-size terracotta army discovered in burial pits.",
+          "options": [
+            "Temple of Heaven",
+            "West Lake Cultural Landscape",
+            "Mausoleum of the First Qin Emperor",
+            "Wulingyuan Scenic Area"
+          ],
+          "correct_index": 2,
+          "explanation": "Mausoleum of the First Qin Emperor: The mausoleum landscape includes the life-size terracotta army discovered in burial pits."
+        },
+        {
+          "id": "cn_q04",
+          "question": "Which destination matches this guide note: A large lakeside imperial garden with pavilions, bridges and a long covered corridor.",
+          "options": [
+            "West Lake Cultural Landscape",
+            "Wulingyuan Scenic Area",
+            "Chengdu Panda Base",
+            "The Summer Palace"
+          ],
+          "correct_index": 3,
+          "explanation": "The Summer Palace: A large lakeside imperial garden with pavilions, bridges and a long covered corridor."
+        },
+        {
+          "id": "cn_q05",
+          "question": "Which destination matches this guide note: A ceremonial complex where Ming and Qing emperors performed rites for good harvests.",
+          "options": [
+            "Temple of Heaven",
+            "Wulingyuan Scenic Area",
+            "Chengdu Panda Base",
+            "Mogao Caves"
+          ],
+          "correct_index": 0,
+          "explanation": "Temple of Heaven: A ceremonial complex where Ming and Qing emperors performed rites for good harvests."
+        },
+        {
+          "id": "cn_q06",
+          "question": "Which destination matches this guide note: A lakeside landscape celebrated in Chinese painting, poetry, temples and gardens.",
+          "options": [
+            "Chengdu Panda Base",
+            "West Lake Cultural Landscape",
+            "Mogao Caves",
+            "Potala Palace"
+          ],
+          "correct_index": 1,
+          "explanation": "West Lake Cultural Landscape: A lakeside landscape celebrated in Chinese painting, poetry, temples and gardens."
+        },
+        {
+          "id": "cn_q07",
+          "question": "Which destination matches this guide note: A protected landscape of sandstone pillars, ravines and forested trails.",
+          "options": [
+            "Mogao Caves",
+            "Potala Palace",
+            "Wulingyuan Scenic Area",
+            "The Great Wall"
+          ],
+          "correct_index": 2,
+          "explanation": "Wulingyuan Scenic Area: A protected landscape of sandstone pillars, ravines and forested trails."
+        },
+        {
+          "id": "cn_q08",
+          "question": "Which destination matches this guide note: A conservation and research center focused on giant pandas and other native wildlife.",
+          "options": [
+            "Potala Palace",
+            "The Great Wall",
+            "The Forbidden City",
+            "Chengdu Panda Base"
+          ],
+          "correct_index": 3,
+          "explanation": "Chengdu Panda Base: A conservation and research center focused on giant pandas and other native wildlife."
+        },
+        {
+          "id": "cn_q09",
+          "question": "Which destination matches this guide note: Buddhist cave temples with murals and sculpture along the historic Silk Road.",
+          "options": [
+            "Mogao Caves",
+            "The Great Wall",
+            "The Forbidden City",
+            "Mausoleum of the First Qin Emperor"
+          ],
+          "correct_index": 0,
+          "explanation": "Mogao Caves: Buddhist cave temples with murals and sculpture along the historic Silk Road."
+        },
+        {
+          "id": "cn_q10",
+          "question": "Which destination matches this guide note: A landmark palace complex associated with Tibetan history and religious life.",
+          "options": [
+            "The Forbidden City",
+            "Potala Palace",
+            "Mausoleum of the First Qin Emperor",
+            "The Summer Palace"
+          ],
+          "correct_index": 1,
+          "explanation": "Potala Palace: A landmark palace complex associated with Tibetan history and religious life."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "id": "fact_01",
+      "topic": "Places",
+      "fact": "The Great Wall is in Northern China: A vast system of defensive walls built and rebuilt across different dynasties and landscapes."
+    },
+    {
+      "id": "fact_02",
+      "topic": "Places",
+      "fact": "The Forbidden City is in Beijing: The former imperial palace at the center of Beijing, now home to the Palace Museum."
+    },
+    {
+      "id": "fact_03",
+      "topic": "Places",
+      "fact": "Mausoleum of the First Qin Emperor is in Xi’an, Shaanxi: The mausoleum landscape includes the life-size terracotta army discovered in burial pits."
+    },
+    {
+      "id": "fact_04",
+      "topic": "Places",
+      "fact": "The Summer Palace is in Beijing: A large lakeside imperial garden with pavilions, bridges and a long covered corridor."
+    },
+    {
+      "id": "fact_05",
+      "topic": "Places",
+      "fact": "Temple of Heaven is in Beijing: A ceremonial complex where Ming and Qing emperors performed rites for good harvests."
+    },
+    {
+      "id": "fact_06",
+      "topic": "Places",
+      "fact": "West Lake Cultural Landscape is in Hangzhou, Zhejiang: A lakeside landscape celebrated in Chinese painting, poetry, temples and gardens."
+    },
+    {
+      "id": "fact_07",
+      "topic": "Places",
+      "fact": "Wulingyuan Scenic Area is in Hunan: A protected landscape of sandstone pillars, ravines and forested trails."
+    },
+    {
+      "id": "fact_08",
+      "topic": "Places",
+      "fact": "Chengdu Panda Base is in Chengdu, Sichuan: A conservation and research center focused on giant pandas and other native wildlife."
+    }
+  ],
+  "hotels": [
+    {
+      "id": "stay_beijing",
+      "name": "Suggested base area: Beijing",
+      "neighborhood": "Beijing",
+      "tier": "Stay-area suggestion, not a hotel listing",
+      "price_night": "Rates and availability vary by property; check providers directly.",
+      "description": "Use Beijing as one possible base for exploring this region; compare location, transport and current reviews.",
+      "tips": "Confirm accessibility, cancellation terms and the exact location before booking."
+    },
+    {
+      "id": "stay_shanghai",
+      "name": "Suggested base area: Shanghai",
+      "neighborhood": "Shanghai",
+      "tier": "Stay-area suggestion, not a hotel listing",
+      "price_night": "Rates and availability vary by property; check providers directly.",
+      "description": "Use Shanghai as one possible base for exploring this region; compare location, transport and current reviews.",
+      "tips": "Confirm accessibility, cancellation terms and the exact location before booking."
+    },
+    {
+      "id": "stay_chengdu",
+      "name": "Suggested base area: Chengdu",
+      "neighborhood": "Chengdu",
+      "tier": "Stay-area suggestion, not a hotel listing",
+      "price_night": "Rates and availability vary by property; check providers directly.",
+      "description": "Use Chengdu as one possible base for exploring this region; compare location, transport and current reviews.",
+      "tips": "Confirm accessibility, cancellation terms and the exact location before booking."
+    }
+  ],
+  "airports": [
+    {
+      "id": "airport_cn1",
+      "name": "Beijing Capital International Airport",
+      "code": "PEK",
+      "distance_to_center": "Journey time and distance depend on the destination city and route.",
+      "express_train": "Check current official airport and transit information for available connections.",
+      "taxi_estimate": "Use official airport taxi or licensed ride-hailing information; fares change.",
+      "arrival_tips": "Confirm the correct terminal and current transport options using the airport’s official site."
+    },
+    {
+      "id": "airport_cn2",
+      "name": "Shanghai Pudong International Airport",
+      "code": "PVG",
+      "distance_to_center": "Journey time and distance depend on the destination city and route.",
+      "express_train": "Check current official airport and transit information for available connections.",
+      "taxi_estimate": "Use official airport taxi or licensed ride-hailing information; fares change.",
+      "arrival_tips": "Confirm the correct terminal and current transport options using the airport’s official site."
+    }
+  ],
+  "content_sources": [
+    {
+      "id": "tourism",
+      "title": "China official tourism guide",
+      "publisher": "National or official tourism authority",
+      "url": "https://www.travelchina.org.cn/en",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "unesco",
+      "title": "China World Heritage sites",
+      "publisher": "UNESCO World Heritage Centre",
+      "url": "https://whc.unesco.org/en/statesparties/cn",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "image_great_wall",
+      "title": "Wikimedia Commons image: The Great wall - by Hao Wei.jpg",
+      "publisher": "Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:The_Great_wall_-_by_Hao_Wei.jpg",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "image_peking_duck",
+      "title": "Wikimedia Commons image: Peking duck wrap 1.jpg",
+      "publisher": "Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:Peking_duck_wrap_1.jpg",
+      "checked_on": "2026-12-10"
+    }
+  ]
+}

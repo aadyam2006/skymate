@@ -1,0 +1,656 @@
+{
+  "manifest": {
+    "package_id": "chile_cl_v1",
+    "destination_id": "chile",
+    "name": "Chile",
+    "country": "Chile",
+    "region": null,
+    "coverage_scope": "country",
+    "version": 2,
+    "schema_version": "1.0.0",
+    "created_at": "2026-12-10T00:00:00Z",
+    "size_bytes": 122880,
+    "checksum_sha256": "f00b8d7e379fc7479e7f918e2f0d466dc68f7394d7d4c5bbffc63a548bf3a664",
+    "checksum_file": "chile_cl_v1.sqlite",
+    "capabilities": {
+      "offline_fts": true,
+      "offline_maps": true,
+      "audio_phrases": false
+    }
+  },
+  "overview": {
+    "tagline": "A country-wide offline guide to Chile.",
+    "summary": "Explore major places, regional foods, useful language and cultural context across Chile; check current local details before setting out.",
+    "currency": {
+      "name": "Chilean peso",
+      "code": "CLP",
+      "symbol": "$",
+      "tipping_culture": "Practices vary by place and service; check the bill and ask locally rather than assume a fixed percentage."
+    },
+    "language": "Spanish",
+    "timezone": "Mainland time changes seasonally; Easter Island differs. Verify local time.",
+    "emergency_numbers": {
+      "police": "133",
+      "ambulance": "131",
+      "fire": "132"
+    },
+    "cultural_dos_and_donts": {
+      "dos": [
+        "Respect quiet hours and trail closures in protected parks.",
+        "Pack out litter, especially on remote trails and beaches.",
+        "Ask before photographing ceremonies or private property."
+      ],
+      "donts": [
+        "Do not assume one city represents the whole country.",
+        "Do not enter sacred, protected or private areas without permission.",
+        "Verify current opening and transport information locally."
+      ]
+    }
+  },
+  "landmarks": [
+    {
+      "id": "torres_paine",
+      "name": "Torres del Paine National Park",
+      "neighborhood": "Magallanes",
+      "category": "Patagonian park",
+      "description": "A Patagonian landscape of granite towers, lakes, glaciers and steppe.",
+      "tips": [
+        "Reserve camps and check trail and weather notices.",
+        "Access, hours and permits can change; verify with the official local operator."
+      ],
+      "tags": [
+        "Chile",
+        "Magallanes",
+        "travel"
+      ],
+      "source_id": "official_tourism",
+      "image_asset": "images/torres_paine.webp",
+      "image_author": "Pedro Szekely from Los Angeles, USA",
+      "image_license": "CC BY-SA 2.0",
+      "image_license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+      "image_source_url": "https://commons.wikimedia.org/wiki/File:Cuernos_del_Paine_in_Torres_del_Paine_National_Park.jpg",
+      "image_credit": "Pedro Szekely from Los Angeles, USA, CC BY-SA 2.0; “Cuernos del Paine in Torres del Paine National Park.jpg” — https://commons.wikimedia.org/wiki/File:Cuernos_del_Paine_in_Torres_del_Paine_National_Park.jpg; license: https://creativecommons.org/licenses/by-sa/2.0"
+    },
+    {
+      "id": "atacama",
+      "name": "Atacama Desert",
+      "neighborhood": "Antofagasta",
+      "category": "Desert landscape",
+      "description": "High desert with salt flats, volcanoes, geysers and dark night skies.",
+      "tips": [
+        "Altitude and cold can be significant; use permitted routes.",
+        "Access, hours and permits can change; verify with the official local operator."
+      ],
+      "tags": [
+        "Chile",
+        "Antofagasta",
+        "travel"
+      ],
+      "source_id": "official_tourism"
+    },
+    {
+      "id": "valparaiso",
+      "name": "Historic Quarter of Valparaíso",
+      "neighborhood": "Valparaíso",
+      "category": "Port heritage",
+      "description": "A hillside port with historic funiculars, colorful streets and maritime architecture.",
+      "tips": [
+        "Check current local safety advice and use well-trafficked routes.",
+        "Access, hours and permits can change; verify with the official local operator."
+      ],
+      "tags": [
+        "Chile",
+        "Valparaíso",
+        "travel"
+      ],
+      "source_id": "official_tourism"
+    },
+    {
+      "id": "rapa_nui",
+      "name": "Rapa Nui National Park",
+      "neighborhood": "Easter Island",
+      "category": "Polynesian heritage",
+      "description": "A remote island landscape with ahu ceremonial platforms and moai statues.",
+      "tips": [
+        "Follow park rules; do not touch or climb archaeological structures.",
+        "Access, hours and permits can change; verify with the official local operator."
+      ],
+      "tags": [
+        "Chile",
+        "Easter Island",
+        "travel"
+      ],
+      "source_id": "official_tourism"
+    },
+    {
+      "id": "santiago",
+      "name": "Santiago",
+      "neighborhood": "Santiago Metropolitan Region",
+      "category": "Capital city",
+      "description": "Chile’s capital sits beneath the Andes and has museums, parks and historic districts.",
+      "tips": [
+        "Use current transit information and check air-quality notices.",
+        "Access, hours and permits can change; verify with the official local operator."
+      ],
+      "tags": [
+        "Chile",
+        "Santiago Metropolitan Region",
+        "travel"
+      ],
+      "source_id": "official_tourism"
+    },
+    {
+      "id": "chiloe",
+      "name": "Churches of Chiloé",
+      "neighborhood": "Los Lagos",
+      "category": "Wooden church heritage",
+      "description": "Distinctive wooden churches reflect local island building traditions.",
+      "tips": [
+        "Some churches serve active communities; check access respectfully.",
+        "Access, hours and permits can change; verify with the official local operator."
+      ],
+      "tags": [
+        "Chile",
+        "Los Lagos",
+        "travel"
+      ],
+      "source_id": "official_tourism"
+    },
+    {
+      "id": "tatio",
+      "name": "El Tatio Geysers",
+      "neighborhood": "Antofagasta",
+      "category": "Geothermal landscape",
+      "description": "A high-altitude geothermal field with geysers and thermal features.",
+      "tips": [
+        "Stay behind barriers; prepare for cold and altitude.",
+        "Access, hours and permits can change; verify with the official local operator."
+      ],
+      "tags": [
+        "Chile",
+        "Antofagasta",
+        "travel"
+      ],
+      "source_id": "official_tourism"
+    },
+    {
+      "id": "lauca",
+      "name": "Lauca National Park",
+      "neighborhood": "Arica y Parinacota",
+      "category": "High Andes park",
+      "description": "A high-altitude park with volcanoes, lagoons and Andean wildlife.",
+      "tips": [
+        "Plan for altitude and sparse services.",
+        "Access, hours and permits can change; verify with the official local operator."
+      ],
+      "tags": [
+        "Chile",
+        "Arica y Parinacota",
+        "travel"
+      ],
+      "source_id": "official_tourism"
+    },
+    {
+      "id": "marble_caves",
+      "name": "Marble Caves",
+      "neighborhood": "Aysén",
+      "category": "Geological formation",
+      "description": "Sculpted marble formations on General Carrera Lake reached by boat.",
+      "tips": [
+        "Boat access depends on weather; use local operators.",
+        "Access, hours and permits can change; verify with the official local operator."
+      ],
+      "tags": [
+        "Chile",
+        "Aysén",
+        "travel"
+      ],
+      "source_id": "official_tourism"
+    },
+    {
+      "id": "villarrica",
+      "name": "Villarrica National Park",
+      "neighborhood": "Araucanía",
+      "category": "Volcanic park",
+      "description": "A forest and volcano landscape with lakes, trails and viewpoints.",
+      "tips": [
+        "Volcanic activity can close areas; obey park notices.",
+        "Access, hours and permits can change; verify with the official local operator."
+      ],
+      "tags": [
+        "Chile",
+        "Araucanía",
+        "travel"
+      ],
+      "source_id": "official_tourism"
+    }
+  ],
+  "foods": [
+    {
+      "id": "pastel_choclo",
+      "name": "Pastel de choclo",
+      "category": "Regional food",
+      "description": "A baked dish layered with corn and a savory filling.",
+      "where_to_try": "Traditional Chilean restaurants.",
+      "dietary_notes": "Often includes meat, egg and dairy.",
+      "source_id": "official_tourism",
+      "image_asset": "images/pastel_choclo.webp",
+      "image_author": "Jcruesta",
+      "image_license": "CC BY-SA 4.0",
+      "image_license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "image_source_url": "https://commons.wikimedia.org/wiki/File:Pastel_choclo.jpg",
+      "image_credit": "Jcruesta, CC BY-SA 4.0; “Pastel choclo.jpg” — https://commons.wikimedia.org/wiki/File:Pastel_choclo.jpg; license: https://creativecommons.org/licenses/by-sa/4.0"
+    },
+    {
+      "id": "empanada",
+      "name": "Empanada de pino",
+      "category": "Regional food",
+      "description": "Baked pastry commonly filled with beef, onion, egg and olives.",
+      "where_to_try": "Bakeries and restaurants.",
+      "dietary_notes": "Contains wheat and often meat and egg.",
+      "source_id": "official_tourism"
+    },
+    {
+      "id": "completo",
+      "name": "Completo",
+      "category": "Regional food",
+      "description": "Chilean hot dog with toppings such as avocado, tomato and mayonnaise.",
+      "where_to_try": "Sandwich shops and casual eateries.",
+      "dietary_notes": "May contain gluten, egg and dairy.",
+      "source_id": "official_tourism"
+    },
+    {
+      "id": "curanto",
+      "name": "Curanto",
+      "category": "Regional food",
+      "description": "A Chiloé meal of seafood, meats and potatoes cooked together.",
+      "where_to_try": "Chiloé community and restaurant settings.",
+      "dietary_notes": "Often contains shellfish and several meats.",
+      "source_id": "official_tourism"
+    },
+    {
+      "id": "ceviche",
+      "name": "Ceviche",
+      "category": "Regional food",
+      "description": "Seafood marinated with citrus, onion and herbs; recipes vary.",
+      "where_to_try": "Coastal restaurants; ask about the day’s catch.",
+      "dietary_notes": "Contains raw or lightly cured seafood.",
+      "source_id": "official_tourism"
+    },
+    {
+      "id": "mote_huesillo",
+      "name": "Mote con huesillo",
+      "category": "Regional food",
+      "description": "A chilled drink-dessert with cooked wheat, dried peaches and syrup.",
+      "where_to_try": "Street carts and summer markets.",
+      "dietary_notes": "Contains wheat.",
+      "source_id": "official_tourism"
+    },
+    {
+      "id": "pastel_jaiba",
+      "name": "Pastel de jaiba",
+      "category": "Regional food",
+      "description": "A baked crab dish prepared with bread, dairy and seasoning.",
+      "where_to_try": "Coastal restaurants.",
+      "dietary_notes": "Contains shellfish and often gluten and dairy.",
+      "source_id": "official_tourism"
+    },
+    {
+      "id": "sopaipilla",
+      "name": "Sopaipilla",
+      "category": "Regional food",
+      "description": "A fried pumpkin or squash dough snack, served plain or with sauces.",
+      "where_to_try": "Street stalls and cafés.",
+      "dietary_notes": "Contains wheat and shared frying oil.",
+      "source_id": "official_tourism"
+    }
+  ],
+  "phrases": [
+    {
+      "id": "phrase_01",
+      "category": "Travel basics",
+      "english": "Hello",
+      "translated": "Hola",
+      "phonetic": "OH-lah",
+      "context_tip": "Use a polite tone; point to the written phrase if pronunciation is difficult."
+    },
+    {
+      "id": "phrase_02",
+      "category": "Travel basics",
+      "english": "Good morning",
+      "translated": "Buenos días",
+      "phonetic": "BWEH-nos DEE-as",
+      "context_tip": "Use a polite tone; point to the written phrase if pronunciation is difficult."
+    },
+    {
+      "id": "phrase_03",
+      "category": "Travel basics",
+      "english": "Thank you",
+      "translated": "Gracias",
+      "phonetic": "GRAH-see-as",
+      "context_tip": "Use a polite tone; point to the written phrase if pronunciation is difficult."
+    },
+    {
+      "id": "phrase_04",
+      "category": "Travel basics",
+      "english": "Please",
+      "translated": "Por favor",
+      "phonetic": "por fah-VOR",
+      "context_tip": "Use a polite tone; point to the written phrase if pronunciation is difficult."
+    },
+    {
+      "id": "phrase_05",
+      "category": "Travel basics",
+      "english": "Excuse me",
+      "translated": "Disculpe",
+      "phonetic": "dees-KOOL-peh",
+      "context_tip": "Use a polite tone; point to the written phrase if pronunciation is difficult."
+    },
+    {
+      "id": "phrase_06",
+      "category": "Travel basics",
+      "english": "How much is this?",
+      "translated": "¿Cuánto cuesta?",
+      "phonetic": "KWAN-toh KWEHS-tah",
+      "context_tip": "Use a polite tone; point to the written phrase if pronunciation is difficult."
+    },
+    {
+      "id": "phrase_07",
+      "category": "Travel basics",
+      "english": "Where is the restroom?",
+      "translated": "¿Dónde está el baño?",
+      "phonetic": "DON-deh ehs-TAH el BAH-nyoh",
+      "context_tip": "Use a polite tone; point to the written phrase if pronunciation is difficult."
+    },
+    {
+      "id": "phrase_08",
+      "category": "Travel basics",
+      "english": "Water, please",
+      "translated": "Agua, por favor",
+      "phonetic": "AH-gwah por fah-VOR",
+      "context_tip": "Use a polite tone; point to the written phrase if pronunciation is difficult."
+    },
+    {
+      "id": "phrase_09",
+      "category": "Travel basics",
+      "english": "Can you help me?",
+      "translated": "¿Me puede ayudar?",
+      "phonetic": "meh PWEH-deh ah-yoo-DAR",
+      "context_tip": "Use a polite tone; point to the written phrase if pronunciation is difficult."
+    },
+    {
+      "id": "phrase_10",
+      "category": "Travel basics",
+      "english": "Not spicy, please",
+      "translated": "Sin picante, por favor",
+      "phonetic": "seen pee-KAN-teh por fah-VOR",
+      "context_tip": "Use a polite tone; point to the written phrase if pronunciation is difficult."
+    },
+    {
+      "id": "phrase_11",
+      "category": "Travel basics",
+      "english": "I have a food allergy",
+      "translated": "Tengo una alergia alimentaria",
+      "phonetic": "TEN-goh OO-nah ah-LEHR-hee-ah",
+      "context_tip": "Use a polite tone; point to the written phrase if pronunciation is difficult."
+    },
+    {
+      "id": "phrase_12",
+      "category": "Travel basics",
+      "english": "The bill, please",
+      "translated": "La cuenta, por favor",
+      "phonetic": "lah KWEN-tah",
+      "context_tip": "Use a polite tone; point to the written phrase if pronunciation is difficult."
+    }
+  ],
+  "quizzes": [
+    {
+      "id": "chile_country_quiz_v1",
+      "title": "Chile Travel and Places Quiz",
+      "difficulty": "easy",
+      "questions": [
+        {
+          "id": "cl_q01",
+          "question": "Which place is described as: A Patagonian landscape of granite towers, lakes, glaciers and steppe.",
+          "options": [
+            "Torres del Paine National Park",
+            "Atacama Desert",
+            "Historic Quarter of Valparaíso",
+            "Rapa Nui National Park"
+          ],
+          "correct_index": 0,
+          "explanation": "Torres del Paine National Park: A Patagonian landscape of granite towers, lakes, glaciers and steppe."
+        },
+        {
+          "id": "cl_q02",
+          "question": "Which place is described as: High desert with salt flats, volcanoes, geysers and dark night skies.",
+          "options": [
+            "Rapa Nui National Park",
+            "Atacama Desert",
+            "Santiago",
+            "Churches of Chiloé"
+          ],
+          "correct_index": 1,
+          "explanation": "Atacama Desert: High desert with salt flats, volcanoes, geysers and dark night skies."
+        },
+        {
+          "id": "cl_q03",
+          "question": "Which place is described as: A hillside port with historic funiculars, colorful streets and maritime architecture.",
+          "options": [
+            "Rapa Nui National Park",
+            "Churches of Chiloé",
+            "Historic Quarter of Valparaíso",
+            "El Tatio Geysers"
+          ],
+          "correct_index": 2,
+          "explanation": "Historic Quarter of Valparaíso: A hillside port with historic funiculars, colorful streets and maritime architecture."
+        },
+        {
+          "id": "cl_q04",
+          "question": "Which place is described as: A remote island landscape with ahu ceremonial platforms and moai statues.",
+          "options": [
+            "Santiago",
+            "Churches of Chiloé",
+            "Lauca National Park",
+            "Rapa Nui National Park"
+          ],
+          "correct_index": 3,
+          "explanation": "Rapa Nui National Park: A remote island landscape with ahu ceremonial platforms and moai statues."
+        },
+        {
+          "id": "cl_q05",
+          "question": "Which place is described as: Chile’s capital sits beneath the Andes and has museums, parks and historic districts.",
+          "options": [
+            "Santiago",
+            "Churches of Chiloé",
+            "El Tatio Geysers",
+            "Lauca National Park"
+          ],
+          "correct_index": 0,
+          "explanation": "Santiago: Chile’s capital sits beneath the Andes and has museums, parks and historic districts."
+        },
+        {
+          "id": "cl_q06",
+          "question": "Which place is described as: Distinctive wooden churches reflect local island building traditions.",
+          "options": [
+            "Lauca National Park",
+            "Churches of Chiloé",
+            "Marble Caves",
+            "Villarrica National Park"
+          ],
+          "correct_index": 1,
+          "explanation": "Churches of Chiloé: Distinctive wooden churches reflect local island building traditions."
+        },
+        {
+          "id": "cl_q07",
+          "question": "Which place is described as: A high-altitude geothermal field with geysers and thermal features.",
+          "options": [
+            "Lauca National Park",
+            "Villarrica National Park",
+            "El Tatio Geysers",
+            "Torres del Paine National Park"
+          ],
+          "correct_index": 2,
+          "explanation": "El Tatio Geysers: A high-altitude geothermal field with geysers and thermal features."
+        },
+        {
+          "id": "cl_q08",
+          "question": "Which place is described as: A high-altitude park with volcanoes, lagoons and Andean wildlife.",
+          "options": [
+            "Marble Caves",
+            "Villarrica National Park",
+            "Atacama Desert",
+            "Lauca National Park"
+          ],
+          "correct_index": 3,
+          "explanation": "Lauca National Park: A high-altitude park with volcanoes, lagoons and Andean wildlife."
+        },
+        {
+          "id": "cl_q09",
+          "question": "Which place is described as: Sculpted marble formations on General Carrera Lake reached by boat.",
+          "options": [
+            "Marble Caves",
+            "Villarrica National Park",
+            "Torres del Paine National Park",
+            "Atacama Desert"
+          ],
+          "correct_index": 0,
+          "explanation": "Marble Caves: Sculpted marble formations on General Carrera Lake reached by boat."
+        },
+        {
+          "id": "cl_q10",
+          "question": "Which place is described as: A forest and volcano landscape with lakes, trails and viewpoints.",
+          "options": [
+            "Atacama Desert",
+            "Villarrica National Park",
+            "Historic Quarter of Valparaíso",
+            "Rapa Nui National Park"
+          ],
+          "correct_index": 1,
+          "explanation": "Villarrica National Park: A forest and volcano landscape with lakes, trails and viewpoints."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "id": "fact_01",
+      "topic": "Places",
+      "fact": "Torres del Paine National Park is in Magallanes: A Patagonian landscape of granite towers, lakes, glaciers and steppe."
+    },
+    {
+      "id": "fact_02",
+      "topic": "Places",
+      "fact": "Atacama Desert is in Antofagasta: High desert with salt flats, volcanoes, geysers and dark night skies."
+    },
+    {
+      "id": "fact_03",
+      "topic": "Places",
+      "fact": "Historic Quarter of Valparaíso is in Valparaíso: A hillside port with historic funiculars, colorful streets and maritime architecture."
+    },
+    {
+      "id": "fact_04",
+      "topic": "Places",
+      "fact": "Rapa Nui National Park is in Easter Island: A remote island landscape with ahu ceremonial platforms and moai statues."
+    },
+    {
+      "id": "fact_05",
+      "topic": "Places",
+      "fact": "Santiago is in Santiago Metropolitan Region: Chile’s capital sits beneath the Andes and has museums, parks and historic districts."
+    },
+    {
+      "id": "fact_06",
+      "topic": "Places",
+      "fact": "Churches of Chiloé is in Los Lagos: Distinctive wooden churches reflect local island building traditions."
+    },
+    {
+      "id": "fact_07",
+      "topic": "Places",
+      "fact": "El Tatio Geysers is in Antofagasta: A high-altitude geothermal field with geysers and thermal features."
+    },
+    {
+      "id": "fact_08",
+      "topic": "Places",
+      "fact": "Lauca National Park is in Arica y Parinacota: A high-altitude park with volcanoes, lagoons and Andean wildlife."
+    }
+  ],
+  "hotels": [
+    {
+      "id": "base_1",
+      "name": "Suggested base area: Santiago",
+      "neighborhood": "Santiago",
+      "tier": "Area suggestion, not a hotel listing",
+      "price_night": "Rates vary by property; check providers directly.",
+      "description": "Santiago can be a base for exploring this region; compare location, transit and recent reviews.",
+      "tips": "Confirm exact location, accessibility and cancellation terms before booking."
+    },
+    {
+      "id": "base_2",
+      "name": "Suggested base area: Puerto Natales",
+      "neighborhood": "Puerto Natales",
+      "tier": "Area suggestion, not a hotel listing",
+      "price_night": "Rates vary by property; check providers directly.",
+      "description": "Puerto Natales can be a base for exploring this region; compare location, transit and recent reviews.",
+      "tips": "Confirm exact location, accessibility and cancellation terms before booking."
+    },
+    {
+      "id": "base_3",
+      "name": "Suggested base area: San Pedro de Atacama",
+      "neighborhood": "San Pedro de Atacama",
+      "tier": "Area suggestion, not a hotel listing",
+      "price_night": "Rates vary by property; check providers directly.",
+      "description": "San Pedro de Atacama can be a base for exploring this region; compare location, transit and recent reviews.",
+      "tips": "Confirm exact location, accessibility and cancellation terms before booking."
+    }
+  ],
+  "airports": [
+    {
+      "id": "airport_1",
+      "name": "Arturo Merino Benítez International Airport",
+      "code": "SCL",
+      "distance_to_center": "Journey time depends on destination city and route.",
+      "express_train": "Check current official airport and transit information.",
+      "taxi_estimate": "Use official airport taxi information; fares change.",
+      "arrival_tips": "Confirm terminal and transport information on the airport’s official site."
+    },
+    {
+      "id": "airport_2",
+      "name": "Punta Arenas Airport",
+      "code": "PUQ",
+      "distance_to_center": "Journey time depends on destination city and route.",
+      "express_train": "Check current official airport and transit information.",
+      "taxi_estimate": "Use official airport taxi information; fares change.",
+      "arrival_tips": "Confirm terminal and transport information on the airport’s official site."
+    }
+  ],
+  "content_sources": [
+    {
+      "id": "official_tourism",
+      "title": "Chile Travel official guide",
+      "publisher": "Official tourism authority",
+      "url": "https://chile.travel/en/must-sees/",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "official_tourism",
+      "title": "Torres del Paine guide",
+      "publisher": "Official tourism authority",
+      "url": "https://chile.travel/en/destinations/torres-del-paine/",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "image_torres_paine",
+      "title": "Wikimedia Commons image: Cuernos del Paine in Torres del Paine National Park.jpg",
+      "publisher": "Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:Cuernos_del_Paine_in_Torres_del_Paine_National_Park.jpg",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "image_pastel_choclo",
+      "title": "Wikimedia Commons image: Pastel choclo.jpg",
+      "publisher": "Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:Pastel_choclo.jpg",
+      "checked_on": "2026-12-10"
+    }
+  ]
+}

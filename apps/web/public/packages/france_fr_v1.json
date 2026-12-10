@@ -4,11 +4,11 @@
     "destination_id": "france",
     "name": "France",
     "country": "France",
-    "version": 1,
+    "version": 2,
     "schema_version": "1.0.0",
     "created_at": "2026-12-10T00:00:00Z",
     "size_bytes": 139264,
-    "checksum_sha256": "87e88f5db8cec03affa3eeb6b0d014d11edb42177fa65f005bd5c2a4d00f5ccb",
+    "checksum_sha256": "b782355a49911fb8bb3aac1d06f567213843d358cd6dc33a4f90d23006ec40d3",
     "checksum_file": "france_fr_v1.sqlite",
     "coverage_scope": "country",
     "capabilities": {
@@ -73,7 +73,13 @@
         "Paris",
         "Iron landmark"
       ],
-      "source_id": "unesco_france"
+      "source_id": "unesco_france",
+      "image_asset": "images/eiffel_tower.webp",
+      "image_author": "Gabriel Loppé",
+      "image_license": "Public domain",
+      "image_license_url": "https://commons.wikimedia.org/wiki/File:Lightning_striking_the_Eiffel_Tower_-_NOAA.jpg",
+      "image_source_url": "https://commons.wikimedia.org/wiki/File:Lightning_striking_the_Eiffel_Tower_-_NOAA.jpg",
+      "image_credit": "Gabriel Loppé, Public domain; “Lightning striking the Eiffel Tower - NOAA.jpg” — https://commons.wikimedia.org/wiki/File:Lightning_striking_the_Eiffel_Tower_-_NOAA.jpg; license: https://commons.wikimedia.org/wiki/File:Lightning_striking_the_Eiffel_Tower_-_NOAA.jpg"
     },
     {
       "id": "mont_saint_michel",
@@ -294,7 +300,13 @@
       "description": "Flaky crescent-shaped pastry made with layered dough and butter; bakery recipes vary.",
       "where_to_try": "Bakeries across France.",
       "dietary_notes": "Contains gluten and dairy; may contain egg and cross-contact.",
-      "source_id": "france_food"
+      "source_id": "france_food",
+      "image_asset": "images/croissant.webp",
+      "image_author": "JidGom",
+      "image_license": "CC BY-SA 3.0",
+      "image_license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "image_source_url": "https://commons.wikimedia.org/wiki/File:Croissant.jpg",
+      "image_credit": "JidGom, CC BY-SA 3.0; “Croissant.jpg” — https://commons.wikimedia.org/wiki/File:Croissant.jpg; license: http://creativecommons.org/licenses/by-sa/3.0/"
     },
     {
       "id": "baguette",
@@ -514,36 +526,36 @@
           "id": "fr_q02",
           "question": "Which region is home to Mont-Saint-Michel?",
           "options": [
-            "Normandy",
             "Brittany",
+            "Normandy",
             "Alsace",
             "Provence"
           ],
-          "correct_index": 0,
+          "correct_index": 1,
           "explanation": "Mont-Saint-Michel is in Normandy."
         },
         {
           "id": "fr_q03",
           "question": "What is a “boulangerie”?",
           "options": [
-            "Bakery",
-            "Train station",
             "Museum",
+            "Train station",
+            "Bakery",
             "Pharmacy"
           ],
-          "correct_index": 0,
+          "correct_index": 2,
           "explanation": "A boulangerie is a bakery."
         },
         {
           "id": "fr_q04",
           "question": "Which dish is associated with Provence and vegetables?",
           "options": [
-            "Ratatouille",
+            "Bouillabaisse",
             "Cassoulet",
             "Quiche Lorraine",
-            "Bouillabaisse"
+            "Ratatouille"
           ],
-          "correct_index": 0,
+          "correct_index": 3,
           "explanation": "Ratatouille is a Provençal vegetable dish with many recipe variations."
         },
         {
@@ -562,36 +574,36 @@
           "id": "fr_q06",
           "question": "What is bouillabaisse?",
           "options": [
-            "Fish stew",
             "Apple tart",
+            "Fish stew",
             "Cheese",
             "Bread"
           ],
-          "correct_index": 0,
+          "correct_index": 1,
           "explanation": "Bouillabaisse is a fish-based stew associated with Marseille."
         },
         {
           "id": "fr_q07",
           "question": "Which phrase means “please”?",
           "options": [
-            "S’il vous plaît",
-            "Merci",
             "Au revoir",
+            "Merci",
+            "S’il vous plaît",
             "Bonjour"
           ],
-          "correct_index": 0,
+          "correct_index": 2,
           "explanation": "S’il vous plaît means please."
         },
         {
           "id": "fr_q08",
           "question": "What should you do when entering a small shop?",
           "options": [
-            "Offer a polite greeting",
+            "Ignore everyone",
             "Start shouting",
             "Photograph staff without asking",
-            "Ignore everyone"
+            "Offer a polite greeting"
           ],
-          "correct_index": 0,
+          "correct_index": 3,
           "explanation": "A polite Bonjour or Bonsoir is a good way to begin an interaction."
         },
         {
@@ -610,36 +622,36 @@
           "id": "fr_q10",
           "question": "What is the original Lascaux cave?",
           "options": [
-            "Protected prehistoric art site",
             "A public shopping arcade",
+            "Protected prehistoric art site",
             "A beach",
             "A railway station"
           ],
-          "correct_index": 0,
+          "correct_index": 1,
           "explanation": "The original cave is protected; visitors generally use the interpretation centre."
         },
         {
           "id": "fr_q11",
           "question": "What does “Où est la gare ?” mean?",
           "options": [
-            "Where is the train station?",
-            "Where is the bakery?",
             "How much does it cost?",
+            "Where is the bakery?",
+            "Where is the train station?",
             "Good evening"
           ],
-          "correct_index": 0,
+          "correct_index": 2,
           "explanation": "“Gare” means train station."
         },
         {
           "id": "fr_q12",
           "question": "How should allergy questions be handled?",
           "options": [
-            "Ask staff directly about ingredients and cross-contact",
+            "Only ask after eating",
             "Assume names reveal all ingredients",
             "Skip the question",
-            "Only ask after eating"
+            "Ask staff directly about ingredients and cross-contact"
           ],
-          "correct_index": 0,
+          "correct_index": 3,
           "explanation": "Recipes and cross-contact vary, so ask the venue before ordering."
         }
       ]
@@ -799,6 +811,20 @@
       "title": "French Government Service-Public: Emergency numbers",
       "url": "https://www.service-public.fr/particuliers/vosdroits/F33953",
       "checked_on": "2026-12-10"
+    },
+    {
+      "id": "image_eiffel_tower",
+      "title": "Wikimedia Commons image: Lightning striking the Eiffel Tower - NOAA.jpg",
+      "publisher": "Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:Lightning_striking_the_Eiffel_Tower_-_NOAA.jpg",
+      "checked_on": "2026-12-09"
+    },
+    {
+      "id": "image_croissant",
+      "title": "Wikimedia Commons image: Croissant.jpg",
+      "publisher": "Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:Croissant.jpg",
+      "checked_on": "2026-12-09"
     }
   ]
 }

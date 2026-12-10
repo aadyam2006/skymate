@@ -4,11 +4,11 @@
     "destination_id": "norway",
     "name": "Norway",
     "country": "Norway",
-    "version": 1,
+    "version": 2,
     "schema_version": "1.0.0",
     "created_at": "2026-12-10T00:00:00Z",
     "size_bytes": 122880,
-    "checksum_sha256": "7446ff5e9f64bdcbc94ff67740ae11807941a3487438bb7748de648bcb9a2ba8",
+    "checksum_sha256": "67ab6af52db7c2992db08a23aace1e02118a6ef09d68dd100531de128bc0a214",
     "checksum_file": "norway_no_v1.sqlite",
     "coverage_scope": "country",
     "capabilities": {
@@ -68,7 +68,13 @@
         "Oslo",
         "Capital city"
       ],
-      "source_id": "tourism"
+      "source_id": "tourism",
+      "image_asset": "images/no_oslo.webp",
+      "image_author": "Jørn Eriksson",
+      "image_license": "CC BY 2.0",
+      "image_license_url": "https://creativecommons.org/licenses/by/2.0",
+      "image_source_url": "https://commons.wikimedia.org/wiki/File:Oslo_at_night.jpg",
+      "image_credit": "Jørn Eriksson, CC BY 2.0; “Oslo at night.jpg” — https://commons.wikimedia.org/wiki/File:Oslo_at_night.jpg; license: https://creativecommons.org/licenses/by/2.0"
     },
     {
       "id": "no_bryggen",
@@ -310,7 +316,13 @@
       "description": "Sweet brown whey cheese, sliced onto bread or waffles.",
       "where_to_try": "Cafés and grocery stores",
       "dietary_notes": "Contains dairy; varieties may use cow or goat milk.",
-      "source_id": "food"
+      "source_id": "food",
+      "image_asset": "images/no_brunost.webp",
+      "image_author": "Wikimedia Commons contributor",
+      "image_license": "CC BY-SA 3.0",
+      "image_license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "image_source_url": "https://commons.wikimedia.org/wiki/File:Brunost.jpg",
+      "image_credit": "Wikimedia Commons contributor, CC BY-SA 3.0; “Brunost.jpg” — https://commons.wikimedia.org/wiki/File:Brunost.jpg; license: http://creativecommons.org/licenses/by-sa/3.0/"
     },
     {
       "id": "no_vafler",
@@ -652,6 +664,20 @@
       "title": "Norwegian Public Roads Administration",
       "url": "https://www.vegvesen.no/en/traffic-information/",
       "checked_on": "2026-12-10"
+    },
+    {
+      "id": "image_no_oslo",
+      "title": "Wikimedia Commons image: Oslo at night.jpg",
+      "publisher": "Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:Oslo_at_night.jpg",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "image_no_brunost",
+      "title": "Wikimedia Commons image: Brunost.jpg",
+      "publisher": "Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:Brunost.jpg",
+      "checked_on": "2026-12-10"
     }
   ],
   "quizzes": [
@@ -676,36 +702,36 @@
           "id": "no_q02",
           "question": "Which city is Norway’s capital?",
           "options": [
-            "Oslo",
             "Bergen",
+            "Oslo",
             "Tromsø",
             "Trondheim"
           ],
-          "correct_index": 0,
+          "correct_index": 1,
           "explanation": "Oslo is the capital."
         },
         {
           "id": "no_q03",
           "question": "What is brunost?",
           "options": [
-            "Sweet brown whey cheese",
-            "Fish soup",
             "Berry",
+            "Fish soup",
+            "Sweet brown whey cheese",
             "Dumpling"
           ],
-          "correct_index": 0,
+          "correct_index": 2,
           "explanation": "Brunost is a sweet brown cheese."
         },
         {
           "id": "no_q04",
           "question": "What should hikers check before a mountain trip?",
           "options": [
-            "Current weather and route conditions",
+            "Photos online",
             "Only an old forecast",
             "Nothing",
-            "Photos online"
+            "Current weather and route conditions"
           ],
-          "correct_index": 0,
+          "correct_index": 3,
           "explanation": "Mountain conditions can change quickly."
         },
         {
@@ -724,36 +750,36 @@
           "id": "no_q06",
           "question": "What does “Takk” mean?",
           "options": [
-            "Thank you",
             "Goodbye",
+            "Thank you",
             "Station",
             "Excuse me"
           ],
-          "correct_index": 0,
+          "correct_index": 1,
           "explanation": "Takk means thank you."
         },
         {
           "id": "no_q07",
           "question": "Are northern lights guaranteed?",
           "options": [
-            "No, they are a natural phenomenon",
-            "Yes, every night",
             "Only in summer",
+            "Yes, every night",
+            "No, they are a natural phenomenon",
             "They are city lights"
           ],
-          "correct_index": 0,
+          "correct_index": 2,
           "explanation": "Aurora sightings depend on conditions."
         },
         {
           "id": "no_q08",
           "question": "What is fårikål?",
           "options": [
-            "Lamb and cabbage stew",
+            "Cod",
             "Cheese",
             "Flatbread",
-            "Cod"
+            "Lamb and cabbage stew"
           ],
-          "correct_index": 0,
+          "correct_index": 3,
           "explanation": "Fårikål is a traditional stew."
         },
         {
@@ -772,36 +798,36 @@
           "id": "no_q10",
           "question": "What does “Ha det” mean?",
           "options": [
-            "Goodbye",
             "Please",
+            "Goodbye",
             "Station",
             "Thank you"
           ],
-          "correct_index": 0,
+          "correct_index": 1,
           "explanation": "Ha det is a common farewell."
         },
         {
           "id": "no_q11",
           "question": "Why plan fjord ferry connections?",
           "options": [
-            "Routes and schedules vary",
-            "Ferries run every minute",
             "No ferries operate",
+            "Ferries run every minute",
+            "Routes and schedules vary",
             "All fjords have roads"
           ],
-          "correct_index": 0,
+          "correct_index": 2,
           "explanation": "Ferries are part of many journeys."
         },
         {
           "id": "no_q12",
           "question": "What should you do at Alta rock art?",
           "options": [
-            "Stay on paths and do not touch carvings",
+            "Leave marked routes",
             "Climb the panels",
             "Make rubbings",
-            "Leave marked routes"
+            "Stay on paths and do not touch carvings"
           ],
-          "correct_index": 0,
+          "correct_index": 3,
           "explanation": "The protected carvings are fragile."
         }
       ]

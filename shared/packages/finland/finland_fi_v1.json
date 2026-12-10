@@ -4,11 +4,11 @@
     "destination_id": "finland",
     "name": "Finland",
     "country": "Finland",
-    "version": 1,
+    "version": 2,
     "schema_version": "1.0.0",
     "created_at": "2026-12-10T00:00:00Z",
     "size_bytes": 122880,
-    "checksum_sha256": "41c1a7702edeec0310709ab569a10fedd8e914d8f39b7c27baccc0a4b2b39067",
+    "checksum_sha256": "bce2047ea434abe730529e0ed629b0612692c8da6c6cd714ee84cbe7519a4c69",
     "checksum_file": "finland_fi_v1.sqlite",
     "coverage_scope": "country",
     "capabilities": {
@@ -68,7 +68,13 @@
         "Uusimaa",
         "Capital city"
       ],
-      "source_id": "tourism"
+      "source_id": "tourism",
+      "image_asset": "images/fi_helsinki.webp",
+      "image_author": "Alvesgaspar",
+      "image_license": "CC BY-SA 3.0",
+      "image_license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "image_source_url": "https://commons.wikimedia.org/wiki/File:Helsinki_July_2013-15.jpg",
+      "image_credit": "Alvesgaspar, CC BY-SA 3.0; “Helsinki July 2013-15.jpg” — https://commons.wikimedia.org/wiki/File:Helsinki_July_2013-15.jpg; license: https://creativecommons.org/licenses/by-sa/3.0"
     },
     {
       "id": "fi_suomenlinna",
@@ -310,7 +316,13 @@
       "description": "Dense, tangy rye bread served with meals or toppings.",
       "where_to_try": "Bakeries and market halls",
       "dietary_notes": "Contains rye and gluten; toppings may contain dairy or fish.",
-      "source_id": "food"
+      "source_id": "food",
+      "image_asset": "images/fi_rye.webp",
+      "image_author": "Capvideo",
+      "image_license": "CC BY 4.0",
+      "image_license_url": "https://creativecommons.org/licenses/by/4.0",
+      "image_source_url": "https://commons.wikimedia.org/wiki/File:Finnish_Cardamom_Bread.jpg",
+      "image_credit": "Capvideo, CC BY 4.0; “Finnish Cardamom Bread.jpg” — https://commons.wikimedia.org/wiki/File:Finnish_Cardamom_Bread.jpg; license: https://creativecommons.org/licenses/by/4.0"
     },
     {
       "id": "fi_karjalanpiirakka",
@@ -652,6 +664,20 @@
       "title": "112 Finland",
       "url": "https://112.fi/en/112",
       "checked_on": "2026-12-10"
+    },
+    {
+      "id": "image_fi_helsinki",
+      "title": "Wikimedia Commons image: Helsinki July 2013-15.jpg",
+      "publisher": "Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:Helsinki_July_2013-15.jpg",
+      "checked_on": "2026-12-09"
+    },
+    {
+      "id": "image_fi_rye",
+      "title": "Wikimedia Commons image: Finnish Cardamom Bread.jpg",
+      "publisher": "Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:Finnish_Cardamom_Bread.jpg",
+      "checked_on": "2026-12-10"
     }
   ],
   "quizzes": [
@@ -676,36 +702,36 @@
           "id": "fi_q02",
           "question": "What is lohikeitto?",
           "options": [
-            "Salmon soup",
             "Rye bread",
+            "Salmon soup",
             "Pastry",
             "Berry pie"
           ],
-          "correct_index": 0,
+          "correct_index": 1,
           "explanation": "It is Finnish salmon soup."
         },
         {
           "id": "fi_q03",
           "question": "What does “Kiitos” mean?",
           "options": [
-            "Thank you",
-            "Goodbye",
             "Station",
+            "Goodbye",
+            "Thank you",
             "Help"
           ],
-          "correct_index": 0,
+          "correct_index": 2,
           "explanation": "Kiitos means thank you."
         },
         {
           "id": "fi_q04",
           "question": "Where is Suomenlinna?",
           "options": [
-            "Islands off Helsinki",
+            "Lake Saimaa",
             "Lapland",
             "Tampere",
-            "Lake Saimaa"
+            "Islands off Helsinki"
           ],
-          "correct_index": 0,
+          "correct_index": 3,
           "explanation": "The fortress is reached by ferry from Helsinki."
         },
         {
@@ -724,36 +750,36 @@
           "id": "fi_q06",
           "question": "Which city is Finland’s capital?",
           "options": [
-            "Helsinki",
             "Turku",
+            "Helsinki",
             "Oulu",
             "Tampere"
           ],
-          "correct_index": 0,
+          "correct_index": 1,
           "explanation": "Helsinki is the capital."
         },
         {
           "id": "fi_q07",
           "question": "What should hikers check in Lapland?",
           "options": [
-            "Weather, daylight and trail conditions",
-            "Only restaurant menus",
             "Nothing",
+            "Only restaurant menus",
+            "Weather, daylight and trail conditions",
             "Last year’s forecast"
           ],
-          "correct_index": 0,
+          "correct_index": 2,
           "explanation": "Conditions vary with season."
         },
         {
           "id": "fi_q08",
           "question": "What is karjalanpiirakka?",
           "options": [
-            "Rye-crust pie",
+            "Cheese",
             "Smoked fish",
             "Sausage",
-            "Cheese"
+            "Rye-crust pie"
           ],
-          "correct_index": 0,
+          "correct_index": 3,
           "explanation": "It is a Karelian pie."
         },
         {
@@ -772,36 +798,36 @@
           "id": "fi_q10",
           "question": "Where is Old Rauma?",
           "options": [
-            "Rauma",
             "Helsinki",
+            "Rauma",
             "Rovaniemi",
             "Kuopio"
           ],
-          "correct_index": 0,
+          "correct_index": 1,
           "explanation": "Old Rauma is a UNESCO-listed wooden town."
         },
         {
           "id": "fi_q11",
           "question": "What should visitors do before winter activities?",
           "options": [
-            "Check operator safety guidance and dress for conditions",
-            "Ignore weather",
             "Assume every trail is open",
+            "Ignore weather",
+            "Check operator safety guidance and dress for conditions",
             "Wear indoor shoes"
           ],
-          "correct_index": 0,
+          "correct_index": 2,
           "explanation": "Prepare for current winter conditions."
         },
         {
           "id": "fi_q12",
           "question": "What does “Anteeksi” mean?",
           "options": [
-            "Excuse me / sorry",
+            "Station",
             "Good morning",
             "Thank you",
-            "Station"
+            "Excuse me / sorry"
           ],
-          "correct_index": 0,
+          "correct_index": 3,
           "explanation": "Anteeksi is used to apologize or get attention."
         }
       ]

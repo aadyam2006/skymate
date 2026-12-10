@@ -4,11 +4,11 @@
     "destination_id": "italy",
     "name": "Italy",
     "country": "Italy",
-    "version": 1,
+    "version": 2,
     "schema_version": "1.0.0",
     "created_at": "2026-12-10T00:00:00Z",
     "size_bytes": 139264,
-    "checksum_sha256": "760841824a4ac982ca5fff9c1de225dcff27554829c9f46150a62e3dce458348",
+    "checksum_sha256": "45486261dfa9df627f3d4bb1a49fae6489af2837df515eedd4078378c804664b",
     "checksum_file": "italy_it_v1.sqlite",
     "coverage_scope": "country",
     "capabilities": {
@@ -71,7 +71,13 @@
         "Rome",
         "Archaeological area"
       ],
-      "source_id": "unesco_italy"
+      "source_id": "unesco_italy",
+      "image_asset": "images/colosseum.webp",
+      "image_author": "Maarten van Heemskerck",
+      "image_license": "Public domain",
+      "image_license_url": "https://commons.wikimedia.org/wiki/File:Maarten_van_Heemskerck_-_Self-Portrait_in_Rome_with_the_Colosseum_-_WGA11322.jpg",
+      "image_source_url": "https://commons.wikimedia.org/wiki/File:Maarten_van_Heemskerck_-_Self-Portrait_in_Rome_with_the_Colosseum_-_WGA11322.jpg",
+      "image_credit": "Maarten van Heemskerck, Public domain; “Maarten van Heemskerck - Self-Portrait in Rome with the Colosseum - WGA11322.jpg” — https://commons.wikimedia.org/wiki/File:Maarten_van_Heemskerck_-_Self-Portrait_in_Rome_with_the_Colosseum_-_WGA11322.jpg; license: https://commons.wikimedia.org/wiki/File:Maarten_van_Heemskerck_-_Self-Portrait_in_Rome_with_the_Colosseum_-_WGA11322.jpg"
     },
     {
       "id": "venice",
@@ -313,7 +319,13 @@
       "description": "A soft-centered pizza baked at high heat; toppings and dough styles vary by pizzeria.",
       "where_to_try": "Pizzerias in Naples and across Italy.",
       "dietary_notes": "Often contains gluten and dairy; ask about toppings and cross-contact.",
-      "source_id": "italia_food"
+      "source_id": "italia_food",
+      "image_asset": "images/pizza_napoletana.webp",
+      "image_author": "Tony Webster from Portland, Oregon, United States",
+      "image_license": "CC BY 2.0",
+      "image_license_url": "https://creativecommons.org/licenses/by/2.0",
+      "image_source_url": "https://commons.wikimedia.org/wiki/File:Punch_Neapolitan_Pizza_(2257029118).jpg",
+      "image_credit": "Tony Webster from Portland, Oregon, United States, CC BY 2.0; “Punch Neapolitan Pizza (2257029118).jpg” — https://commons.wikimedia.org/wiki/File:Punch_Neapolitan_Pizza_(2257029118).jpg; license: https://creativecommons.org/licenses/by/2.0"
     },
     {
       "id": "carbonara",
@@ -533,36 +545,36 @@
           "id": "it_q02",
           "question": "Which city is associated with “pasta alla carbonara”?",
           "options": [
-            "Rome",
             "Venice",
+            "Rome",
             "Turin",
             "Palermo"
           ],
-          "correct_index": 0,
+          "correct_index": 1,
           "explanation": "Carbonara is strongly associated with Roman cuisine, though recipes vary."
         },
         {
           "id": "it_q03",
           "question": "Where is the Colosseum?",
           "options": [
-            "Rome",
-            "Florence",
             "Pisa",
+            "Florence",
+            "Rome",
             "Bologna"
           ],
-          "correct_index": 0,
+          "correct_index": 2,
           "explanation": "The Colosseum is in Rome."
         },
         {
           "id": "it_q04",
           "question": "What does “Dov’è la stazione?” mean?",
           "options": [
-            "Where is the train station?",
+            "Good evening",
             "Where is the hotel?",
             "How much is it?",
-            "Good evening"
+            "Where is the train station?"
           ],
-          "correct_index": 0,
+          "correct_index": 3,
           "explanation": "Stazione means station."
         },
         {
@@ -581,36 +593,36 @@
           "id": "it_q06",
           "question": "Which site is known for its leaning tower?",
           "options": [
-            "Piazza del Duomo, Pisa",
             "Sassi di Matera",
+            "Piazza del Duomo, Pisa",
             "Pompeii",
             "Ravenna"
           ],
-          "correct_index": 0,
+          "correct_index": 1,
           "explanation": "Pisa’s Piazza del Duomo includes the leaning tower."
         },
         {
           "id": "it_q07",
           "question": "What should you check before hiking in Cinque Terre?",
           "options": [
-            "Official trail status",
-            "Only restaurant menus",
             "Nothing",
+            "Only restaurant menus",
+            "Official trail status",
             "Old social posts"
           ],
-          "correct_index": 0,
+          "correct_index": 2,
           "explanation": "Trail sections can close or change; check official park notices."
         },
         {
           "id": "it_q08",
           "question": "What is a cannolo commonly filled with?",
           "options": [
-            "Sweet ricotta cream",
+            "Coffee beans",
             "Seafood",
             "Pesto",
-            "Coffee beans"
+            "Sweet ricotta cream"
           ],
-          "correct_index": 0,
+          "correct_index": 3,
           "explanation": "Cannoli are crisp pastry shells commonly filled with sweet ricotta."
         },
         {
@@ -629,36 +641,36 @@
           "id": "it_q10",
           "question": "Which region is associated with Neapolitan pizza?",
           "options": [
-            "Campania",
             "Liguria",
+            "Campania",
             "Lombardy",
             "Umbria"
           ],
-          "correct_index": 0,
+          "correct_index": 1,
           "explanation": "Neapolitan pizza is associated with Naples in Campania."
         },
         {
           "id": "it_q11",
           "question": "Where are the Sassi di Matera?",
           "options": [
-            "Basilicata",
-            "Sicily",
             "Veneto",
+            "Sicily",
+            "Basilicata",
             "Piedmont"
           ],
-          "correct_index": 0,
+          "correct_index": 2,
           "explanation": "Matera is in Basilicata."
         },
         {
           "id": "it_q12",
           "question": "What is a good approach to food allergies?",
           "options": [
-            "Ask about ingredients and cross-contact",
+            "Ask after eating",
             "Rely only on dish names",
             "Assume shared fryers are safe",
-            "Ask after eating"
+            "Ask about ingredients and cross-contact"
           ],
-          "correct_index": 0,
+          "correct_index": 3,
           "explanation": "Recipes and preparation differ; ask restaurant staff before ordering."
         }
       ]
@@ -823,6 +835,20 @@
       "id": "italy_emergency",
       "title": "European Commission: Italy emergency management and 112",
       "url": "https://civil-protection-humanitarian-aid.ec.europa.eu/what/civil-protection/national-disaster-management-system/italy_en",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "image_pizza_napoletana",
+      "title": "Wikimedia Commons image: Punch Neapolitan Pizza (2257029118).jpg",
+      "publisher": "Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:Punch_Neapolitan_Pizza_(2257029118).jpg",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "image_colosseum",
+      "title": "Wikimedia Commons image: Maarten van Heemskerck - Self-Portrait in Rome with the Colosseum - WGA11322.jpg",
+      "publisher": "Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:Maarten_van_Heemskerck_-_Self-Portrait_in_Rome_with_the_Colosseum_-_WGA11322.jpg",
       "checked_on": "2026-12-10"
     }
   ]

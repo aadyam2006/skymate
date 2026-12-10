@@ -4,11 +4,11 @@
     "destination_id": "canada",
     "name": "Canada",
     "country": "Canada",
-    "version": 1,
+    "version": 2,
     "schema_version": "1.0.0",
     "created_at": "2026-12-09T00:00:00Z",
     "size_bytes": 143360,
-    "checksum_sha256": "c9ca73f3b55345279e392492e1fc3f1576ff0b9bfac94d427f5df3d298a05f2e",
+    "checksum_sha256": "595a469c10a2960565fe21fe57fd411dc0ba37e27ac4d41f27d80096f8c167c9",
     "checksum_file": "canada_ca_v1.sqlite",
     "capabilities": {
       "offline_fts": true,
@@ -72,7 +72,13 @@
         "Rockies",
         "national park",
         "outdoors"
-      ]
+      ],
+      "image_asset": "images/banff_national_park.webp",
+      "image_author": "Tobias Alt, Tobi 87",
+      "image_license": "CC BY-SA 4.0",
+      "image_license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "image_source_url": "https://commons.wikimedia.org/wiki/File:Moraine_Lake-Banff_NP.JPG",
+      "image_credit": "Tobias Alt, Tobi 87, CC BY-SA 4.0; “Moraine Lake-Banff NP.JPG” — https://commons.wikimedia.org/wiki/File:Moraine_Lake-Banff_NP.JPG; license: https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "lake_louise",
@@ -302,7 +308,13 @@
       "category": "Québec comfort food",
       "description": "Fries topped with cheese curds and gravy; versions vary by restaurant and region.",
       "where_to_try": "Québec diners, casse-croûtes, and restaurants; ask locals for a nearby version.",
-      "dietary_notes": "Usually contains dairy and meat-based gravy; vegetarian and vegan options vary. Ask about ingredients and cross-contact."
+      "dietary_notes": "Usually contains dairy and meat-based gravy; vegetarian and vegan options vary. Ask about ingredients and cross-contact.",
+      "image_asset": "images/poutine.webp",
+      "image_author": "Jonathunder",
+      "image_license": "GFDL 1.2",
+      "image_license_url": "http://www.gnu.org/licenses/old-licenses/fdl-1.2.html",
+      "image_source_url": "https://commons.wikimedia.org/wiki/File:Poutine.JPG",
+      "image_credit": "Jonathunder, GFDL 1.2; “Poutine.JPG” — https://commons.wikimedia.org/wiki/File:Poutine.JPG; license: http://www.gnu.org/licenses/old-licenses/fdl-1.2.html"
     },
     {
       "id": "montreal_bagel",
@@ -497,36 +509,36 @@
           "id": "ca_q02",
           "question": "Which two languages are Canada's official languages?",
           "options": [
-            "English and French",
             "English and Spanish",
+            "English and French",
             "French and Inuktitut",
             "English and Cree"
           ],
-          "correct_index": 0,
+          "correct_index": 1,
           "explanation": "English and French are Canada's official languages; language use varies by region."
         },
         {
           "id": "ca_q03",
           "question": "What is Canada's currency?",
           "options": [
-            "Canadian dollar",
-            "US dollar",
             "Euro",
+            "US dollar",
+            "Canadian dollar",
             "Pound"
           ],
-          "correct_index": 0,
+          "correct_index": 2,
           "explanation": "Canada uses the Canadian dollar (CAD)."
         },
         {
           "id": "ca_q04",
           "question": "What is the emergency number in many Canadian communities?",
           "options": [
-            "911",
+            "110",
             "112 everywhere, including remote areas",
             "999",
-            "110"
+            "911"
           ],
-          "correct_index": 0,
+          "correct_index": 3,
           "explanation": "911 is used in most communities, but remote coverage and local services can vary. Check local guidance."
         },
         {
@@ -545,36 +557,36 @@
           "id": "ca_q06",
           "question": "What important planning detail applies to Moraine Lake Road?",
           "options": [
-            "Personal vehicles are not allowed year-round",
             "It is an urban toll road",
+            "Personal vehicles are not allowed year-round",
             "It is open only to buses from Toronto",
             "There are no seasonal conditions"
           ],
-          "correct_index": 0,
+          "correct_index": 1,
           "explanation": "Parks Canada says Moraine Lake Road is closed to personal vehicles year-round; check current shuttle and access guidance."
         },
         {
           "id": "ca_q07",
           "question": "Which city contains the Historic District of Old Québec?",
           "options": [
-            "Québec City",
-            "Ottawa",
             "Toronto",
+            "Ottawa",
+            "Québec City",
             "Halifax"
           ],
-          "correct_index": 0,
+          "correct_index": 2,
           "explanation": "The UNESCO-listed historic district is in Québec City."
         },
         {
           "id": "ca_q08",
           "question": "What is poutine commonly made with?",
           "options": [
-            "Fries, cheese curds, and gravy",
+            "Potatoes, curry sauce, and sausage",
             "Bagel, salmon, and cream cheese",
             "Bread, syrup, and berries",
-            "Potatoes, curry sauce, and sausage"
+            "Fries, cheese curds, and gravy"
           ],
-          "correct_index": 0,
+          "correct_index": 3,
           "explanation": "Poutine is commonly served with fries, cheese curds, and gravy; recipes vary."
         },
         {
@@ -593,36 +605,36 @@
           "id": "ca_q10",
           "question": "Where is Gros Morne National Park?",
           "options": [
-            "Newfoundland and Labrador",
             "Alberta",
+            "Newfoundland and Labrador",
             "British Columbia",
             "Ontario"
           ],
-          "correct_index": 0,
+          "correct_index": 1,
           "explanation": "Gros Morne National Park is in western Newfoundland and Labrador."
         },
         {
           "id": "ca_q11",
           "question": "What should you check before walking the shore at Hopewell Rocks?",
           "options": [
-            "The current tide and site access guidance",
-            "The ski lift schedule",
             "The Toronto subway map",
+            "The ski lift schedule",
+            "The current tide and site access guidance",
             "The airport baggage rules"
           ],
-          "correct_index": 0,
+          "correct_index": 2,
           "explanation": "Shore access depends on tides; use current official tide and visitor information."
         },
         {
           "id": "ca_q12",
           "question": "Which is a useful safety check before hiking in a Canadian national park?",
           "options": [
-            "Check current trail, weather, wildlife, and closure notices",
+            "Use last year's closure notice",
             "Assume mobile service will work everywhere",
             "Follow any unmarked shortcut",
-            "Use last year's closure notice"
+            "Check current trail, weather, wildlife, and closure notices"
           ],
-          "correct_index": 0,
+          "correct_index": 3,
           "explanation": "Park conditions change; Parks Canada advises visitors to check current conditions and safety notices."
         }
       ]
@@ -822,6 +834,20 @@
       "id": "canada_911",
       "title": "Government of Canada: Emergency preparedness",
       "url": "https://www.canada.ca/en/services/policing/emergencies/preparedness/get-prepared/emergency-preparedness-week/toolkit/sample-articles.html",
+      "checked_on": "2026-12-09"
+    },
+    {
+      "id": "image_banff_national_park",
+      "title": "Wikimedia Commons image: Moraine Lake-Banff NP.JPG",
+      "publisher": "Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:Moraine_Lake-Banff_NP.JPG",
+      "checked_on": "2026-12-09"
+    },
+    {
+      "id": "image_poutine",
+      "title": "Wikimedia Commons image: Poutine.JPG",
+      "publisher": "Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:Poutine.JPG",
       "checked_on": "2026-12-09"
     }
   ]

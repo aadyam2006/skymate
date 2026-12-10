@@ -4,11 +4,11 @@
     "destination_id": "ireland",
     "name": "Ireland",
     "country": "Ireland",
-    "version": 1,
+    "version": 2,
     "schema_version": "1.0.0",
     "created_at": "2026-12-10T00:00:00Z",
     "size_bytes": 139264,
-    "checksum_sha256": "4bb2644cdf4c360f45a788a9542a915ee02560e6d628b04c17f3b0544d5a8adc",
+    "checksum_sha256": "f7c6d59a4dc63549009589d14e7f6dad743fc3c5558fa509a3cf1de675849feb",
     "checksum_file": "ireland_en_v1.sqlite",
     "coverage_scope": "country",
     "capabilities": {
@@ -71,7 +71,13 @@
         "Dublin",
         "Capital city and cultural district"
       ],
-      "source_id": "ireland_tourism"
+      "source_id": "ireland_tourism",
+      "image_asset": "images/dublin.webp",
+      "image_author": "James Allan",
+      "image_license": "CC BY-SA 2.0",
+      "image_license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+      "image_source_url": "https://commons.wikimedia.org/wiki/File:City_centre_pond_-_geograph.org.uk_-_2644463.jpg",
+      "image_credit": "James Allan, CC BY-SA 2.0; “City centre pond - geograph.org.uk - 2644463.jpg” — https://commons.wikimedia.org/wiki/File:City_centre_pond_-_geograph.org.uk_-_2644463.jpg; license: https://creativecommons.org/licenses/by-sa/2.0"
     },
     {
       "id": "bru_na_boinne",
@@ -313,7 +319,13 @@
       "description": "A slow-cooked stew often made with lamb or mutton, potatoes and other vegetables; recipes vary.",
       "where_to_try": "Pubs and restaurants; regional recipes differ.",
       "dietary_notes": "Usually contains meat; ask about stock, gluten and preparation.",
-      "source_id": "visit_dublin_food"
+      "source_id": "visit_dublin_food",
+      "image_asset": "images/irish_stew.webp",
+      "image_author": "charles Haynes",
+      "image_license": "CC BY-SA 2.0",
+      "image_license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+      "image_source_url": "https://commons.wikimedia.org/wiki/File:Irish_stew.jpg",
+      "image_credit": "charles Haynes, CC BY-SA 2.0; “Irish stew.jpg” — https://commons.wikimedia.org/wiki/File:Irish_stew.jpg; license: https://creativecommons.org/licenses/by-sa/2.0"
     },
     {
       "id": "soda_bread",
@@ -533,36 +545,36 @@
           "id": "ie_q02",
           "question": "What language is Gaeilge?",
           "options": [
-            "Irish",
             "Welsh",
+            "Irish",
             "Scottish Gaelic",
             "English"
           ],
-          "correct_index": 0,
+          "correct_index": 1,
           "explanation": "Gaeilge is the Irish language; Irish and English are official languages in the Republic."
         },
         {
           "id": "ie_q03",
           "question": "Where is Brú na Bóinne?",
           "options": [
-            "County Meath",
-            "County Kerry",
             "County Cork",
+            "County Kerry",
+            "County Meath",
             "County Galway"
           ],
-          "correct_index": 0,
+          "correct_index": 2,
           "explanation": "Brú na Bóinne is in County Meath."
         },
         {
           "id": "ie_q04",
           "question": "What should you do at the Cliffs of Moher?",
           "options": [
-            "Stay behind safety barriers",
+            "Leave marked paths",
             "Approach cliff edges",
             "Ignore wind notices",
-            "Leave marked paths"
+            "Stay behind safety barriers"
           ],
-          "correct_index": 0,
+          "correct_index": 3,
           "explanation": "The cliffs are exposed; follow path and weather safety notices."
         },
         {
@@ -581,36 +593,36 @@
           "id": "ie_q06",
           "question": "What is boxty made primarily from?",
           "options": [
-            "Potato",
             "Seaweed",
+            "Potato",
             "Oats only",
             "Fish"
           ],
-          "correct_index": 0,
+          "correct_index": 1,
           "explanation": "Boxty is a traditional potato dish."
         },
         {
           "id": "ie_q07",
           "question": "What is a safe plan for Skellig Michael?",
           "options": [
-            "Use authorized operators and check sea conditions",
-            "Assume boats always land",
             "Ignore weather",
+            "Assume boats always land",
+            "Use authorized operators and check sea conditions",
             "Swim to the island"
           ],
-          "correct_index": 0,
+          "correct_index": 2,
           "explanation": "Landing is weather and sea dependent; licensed operators manage access."
         },
         {
           "id": "ie_q08",
           "question": "Which phrase means “thank you” in Irish?",
           "options": [
-            "Go raibh maith agat",
+            "Cá bhfuil an leithreas?",
             "Dia dhuit",
             "Slán",
-            "Cá bhfuil an leithreas?"
+            "Go raibh maith agat"
           ],
-          "correct_index": 0,
+          "correct_index": 3,
           "explanation": "Go raibh maith agat means thank you."
         },
         {
@@ -629,36 +641,36 @@
           "id": "ie_q10",
           "question": "What does “Slán” mean?",
           "options": [
-            "Goodbye",
             "Good morning",
+            "Goodbye",
             "Please",
             "Where is the bus?"
           ],
-          "correct_index": 0,
+          "correct_index": 1,
           "explanation": "Slán is a common Irish farewell."
         },
         {
           "id": "ie_q11",
           "question": "Why check rural transport schedules ahead?",
           "options": [
-            "Services can be limited",
-            "Buses run every minute everywhere",
             "Schedules never change",
+            "Buses run every minute everywhere",
+            "Services can be limited",
             "No transport exists"
           ],
-          "correct_index": 0,
+          "correct_index": 2,
           "explanation": "Rural and island connections can be infrequent or seasonal."
         },
         {
           "id": "ie_q12",
           "question": "What should you ask about if you have a food allergy?",
           "options": [
-            "Ingredients and cross-contact",
+            "The landmark ticket desk",
             "Only the dish name",
             "Nothing",
-            "The landmark ticket desk"
+            "Ingredients and cross-contact"
           ],
-          "correct_index": 0,
+          "correct_index": 3,
           "explanation": "Ask venue staff directly and describe the allergy clearly."
         }
       ]
@@ -835,6 +847,20 @@
       "id": "ireland_languages",
       "title": "Tourism Ireland: Languages of Ireland",
       "url": "https://www.ireland.com/en-dk/help-and-advice/practical-information/languages-of-ireland/",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "image_dublin",
+      "title": "Wikimedia Commons image: City centre pond - geograph.org.uk - 2644463.jpg",
+      "publisher": "Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:City_centre_pond_-_geograph.org.uk_-_2644463.jpg",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "image_irish_stew",
+      "title": "Wikimedia Commons image: Irish stew.jpg",
+      "publisher": "Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:Irish_stew.jpg",
       "checked_on": "2026-12-10"
     }
   ]

@@ -4,11 +4,11 @@
     "destination_id": "portugal",
     "name": "Portugal",
     "country": "Portugal",
-    "version": 1,
+    "version": 2,
     "schema_version": "1.0.0",
     "created_at": "2026-12-09T00:00:00Z",
     "size_bytes": 139264,
-    "checksum_sha256": "f72317550d318792357f95be8238d84b70bf35a5837e1eb089630f9bd010a3d6",
+    "checksum_sha256": "1ab99ca78e63e0d8527e80e5a1ef1507b81d85e21f155a5839776d1071095d08",
     "checksum_file": "portugal_pt_v1.sqlite",
     "capabilities": {
       "offline_fts": true,
@@ -71,7 +71,13 @@
         "Lisbon",
         "Historic monument"
       ],
-      "source_id": "unesco_portugal"
+      "source_id": "unesco_portugal",
+      "image_asset": "images/belem.webp",
+      "image_author": "Alvesgaspar",
+      "image_license": "CC BY-SA 3.0",
+      "image_license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "image_source_url": "https://commons.wikimedia.org/wiki/File:Torre_Bel%C3%A9m_April_2009-4a.jpg",
+      "image_credit": "Alvesgaspar, CC BY-SA 3.0; “Torre Belém April 2009-4a.jpg” — https://commons.wikimedia.org/wiki/File:Torre_Bel%C3%A9m_April_2009-4a.jpg; license: https://creativecommons.org/licenses/by-sa/3.0"
     },
     {
       "id": "jeronimos",
@@ -292,7 +298,13 @@
       "description": "A small flaky pastry filled with baked custard, often served warm.",
       "where_to_try": "Bakeries nationwide; regional recipes vary.",
       "dietary_notes": "Usually contains gluten, egg and dairy.",
-      "source_id": "visit_portugal_food"
+      "source_id": "visit_portugal_food",
+      "image_asset": "images/pastel_nata.webp",
+      "image_author": "Photo Claude TRUONG-NGOC",
+      "image_license": "CC BY-SA 3.0",
+      "image_license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "image_source_url": "https://commons.wikimedia.org/wiki/File:Pastel_de_nata_septembre_2015.jpg",
+      "image_credit": "Photo Claude TRUONG-NGOC, CC BY-SA 3.0; “Pastel de nata septembre 2015.jpg” — https://commons.wikimedia.org/wiki/File:Pastel_de_nata_septembre_2015.jpg; license: https://creativecommons.org/licenses/by-sa/3.0"
     },
     {
       "id": "bacalhau_bras",
@@ -512,36 +524,36 @@
           "id": "pt_q02",
           "question": "Which city is associated with the Francesinha?",
           "options": [
-            "Porto",
             "Faro",
+            "Porto",
             "Évora",
             "Funchal"
           ],
-          "correct_index": 0,
+          "correct_index": 1,
           "explanation": "Francesinha is a Porto-associated sandwich."
         },
         {
           "id": "pt_q03",
           "question": "Where is the Alto Douro Wine Region?",
           "options": [
-            "Along the Douro in northern Portugal",
-            "On Madeira",
             "In the Algarve",
+            "On Madeira",
+            "Along the Douro in northern Portugal",
             "On São Miguel"
           ],
-          "correct_index": 0,
+          "correct_index": 2,
           "explanation": "The Alto Douro is a cultural landscape in the north of Portugal."
         },
         {
           "id": "pt_q04",
           "question": "Which pastry is filled with baked custard?",
           "options": [
-            "Pastel de nata",
+            "Queijo da Serra",
             "Ovos moles",
             "Pastel de bacalhau",
-            "Queijo da Serra"
+            "Pastel de nata"
           ],
-          "correct_index": 0,
+          "correct_index": 3,
           "explanation": "Pastel de nata is a custard tart."
         },
         {
@@ -560,36 +572,36 @@
           "id": "pt_q06",
           "question": "Which island is home to Sete Cidades?",
           "options": [
-            "São Miguel in the Azores",
             "Madeira",
+            "São Miguel in the Azores",
             "Porto Santo",
             "Berlenga"
           ],
-          "correct_index": 0,
+          "correct_index": 1,
           "explanation": "Sete Cidades is on São Miguel in the Azores."
         },
         {
           "id": "pt_q07",
           "question": "Which phrase means “good morning”?",
           "options": [
-            "Bom dia",
-            "Boa noite",
             "Por favor",
+            "Boa noite",
+            "Bom dia",
             "Com licença"
           ],
-          "correct_index": 0,
+          "correct_index": 2,
           "explanation": "Bom dia is a common morning greeting."
         },
         {
           "id": "pt_q08",
           "question": "What does “comboio” mean in European Portuguese?",
           "options": [
-            "Train",
+            "Airport",
             "Bus",
             "Boat",
-            "Airport"
+            "Train"
           ],
-          "correct_index": 0,
+          "correct_index": 3,
           "explanation": "Comboio is the European Portuguese word for train."
         },
         {
@@ -608,36 +620,36 @@
           "id": "pt_q10",
           "question": "What is hābitual?",
           "options": [
-            "Check official access and schedules",
             "Trust old screenshots",
+            "Check official access and schedules",
             "Assume every island is nearby",
             "Skip safety notices"
           ],
-          "correct_index": 0,
+          "correct_index": 1,
           "explanation": "Current local information is important for transport and access."
         },
         {
           "id": "pt_q11",
           "question": "What is Ovos moles associated with?",
           "options": [
-            "Aveiro",
-            "Lisbon only",
             "Madeira",
+            "Lisbon only",
+            "Aveiro",
             "Alentejo"
           ],
-          "correct_index": 0,
+          "correct_index": 2,
           "explanation": "Ovos moles is a regional sweet from Aveiro."
         },
         {
           "id": "pt_q12",
           "question": "Who should you ask about allergy cross-contact?",
           "options": [
-            "Restaurant staff",
+            "No one",
             "A landmark guide",
             "A transit driver",
-            "No one"
+            "Restaurant staff"
           ],
-          "correct_index": 0,
+          "correct_index": 3,
           "explanation": "Ask the venue directly and explain your allergy clearly."
         }
       ]
@@ -803,6 +815,20 @@
       "title": "Portuguese Government: Useful contacts / emergency 112",
       "url": "https://www.gov.pt/linhas-uteis",
       "checked_on": "2026-12-09"
+    },
+    {
+      "id": "image_belem",
+      "title": "Wikimedia Commons image: Torre Belém April 2009-4a.jpg",
+      "publisher": "Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:Torre_Bel%C3%A9m_April_2009-4a.jpg",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "image_pastel_nata",
+      "title": "Wikimedia Commons image: Pastel de nata septembre 2015.jpg",
+      "publisher": "Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:Pastel_de_nata_septembre_2015.jpg",
+      "checked_on": "2026-12-10"
     }
   ]
 }

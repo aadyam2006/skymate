@@ -4,11 +4,11 @@
     "destination_id": "germany",
     "name": "Germany",
     "country": "Germany",
-    "version": 1,
+    "version": 2,
     "schema_version": "1.0.0",
     "created_at": "2026-12-09T00:00:00Z",
     "size_bytes": 139264,
-    "checksum_sha256": "c63c1f1ba9a2b8d4216acc7edf18d19c5ceba0a6eab063df38f6351fda404682",
+    "checksum_sha256": "01e8b09e3adedb1a7a39abfb87bf4af2134a5b83bfd89215bb0431b96936bf8c",
     "checksum_file": "germany_de_v1.sqlite",
     "capabilities": {
       "offline_fts": true,
@@ -72,7 +72,13 @@
         "Berlin",
         "history",
         "architecture"
-      ]
+      ],
+      "image_asset": "images/brandenburg_gate.webp",
+      "image_author": "Cezary p at Polish Wikipedia",
+      "image_license": "CC BY-SA 3.0",
+      "image_license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "image_source_url": "https://commons.wikimedia.org/wiki/File:Berlin-Brandenburg_Gate_overview.jpg",
+      "image_credit": "Cezary p at Polish Wikipedia, CC BY-SA 3.0; “Berlin-Brandenburg Gate overview.jpg” — https://commons.wikimedia.org/wiki/File:Berlin-Brandenburg_Gate_overview.jpg; license: http://creativecommons.org/licenses/by-sa/3.0/"
     },
     {
       "id": "reichstag_building",
@@ -283,7 +289,13 @@
       "category": "Street food",
       "description": "Sliced sausage served with a spiced tomato-curry sauce, often with fries or a bread roll. Berlin has many snack stands, including vegetarian or vegan versions at some venues.",
       "where_to_try": "Imbiss stands and casual restaurants in Berlin; ask about the sausage ingredients and sauce.",
-      "dietary_notes": "Usually contains meat and may contain allergens in the sauce. Vegetarian and vegan versions vary by vendor; confirm ingredients."
+      "dietary_notes": "Usually contains meat and may contain allergens in the sauce. Vegetarian and vegan versions vary by vendor; confirm ingredients.",
+      "image_asset": "images/currywurst.webp",
+      "image_author": "Rainer Z ...",
+      "image_license": "CC BY-SA 3.0",
+      "image_license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "image_source_url": "https://commons.wikimedia.org/wiki/File:Currywurst-1.jpg",
+      "image_credit": "Rainer Z ..., CC BY-SA 3.0; “Currywurst-1.jpg” — https://commons.wikimedia.org/wiki/File:Currywurst-1.jpg; license: https://creativecommons.org/licenses/by-sa/3.0"
     },
     {
       "id": "berliner_pfannkuchen",
@@ -471,36 +483,36 @@
           "id": "de_q02",
           "question": "Which currency is used in Germany?",
           "options": [
-            "Euro",
             "Swiss franc",
+            "Euro",
             "Pound sterling",
             "Krone"
           ],
-          "correct_index": 0,
+          "correct_index": 1,
           "explanation": "Germany uses the euro (EUR)."
         },
         {
           "id": "de_q03",
           "question": "Which number is used for police emergencies in Germany?",
           "options": [
-            "110",
-            "112",
             "911",
+            "112",
+            "110",
             "999"
           ],
-          "correct_index": 0,
+          "correct_index": 2,
           "explanation": "The police emergency number is 110. Fire and rescue services use 112."
         },
         {
           "id": "de_q04",
           "question": "Which emergency number reaches fire and rescue services in Germany?",
           "options": [
-            "112",
+            "115",
             "110",
             "101",
-            "115"
+            "112"
           ],
-          "correct_index": 0,
+          "correct_index": 3,
           "explanation": "112 is the emergency number for fire and rescue services."
         },
         {
@@ -519,36 +531,36 @@
           "id": "de_q06",
           "question": "Which phrase can mean 'please' or 'you're welcome'?",
           "options": [
-            "Bitte",
             "Danke",
+            "Bitte",
             "Hallo",
             "Hilfe"
           ],
-          "correct_index": 0,
+          "correct_index": 1,
           "explanation": "Bitte is used for 'please' and also as 'you're welcome' in response to thanks."
         },
         {
           "id": "de_q07",
           "question": "Where is Museum Island?",
           "options": [
-            "Berlin",
-            "Cologne",
             "Hamburg",
+            "Cologne",
+            "Berlin",
             "Munich"
           ],
-          "correct_index": 0,
+          "correct_index": 2,
           "explanation": "Museum Island is in central Berlin and is a UNESCO World Heritage site."
         },
         {
           "id": "de_q08",
           "question": "Which city is home to Cologne Cathedral?",
           "options": [
-            "Cologne",
+            "Bremen",
             "Potsdam",
             "Dresden",
-            "Bremen"
+            "Cologne"
           ],
-          "correct_index": 0,
+          "correct_index": 3,
           "explanation": "Cologne Cathedral stands in Cologne and is inscribed on UNESCO's World Heritage List."
         },
         {
@@ -567,36 +579,36 @@
           "id": "de_q10",
           "question": "Which food is a Berlin street-food classic of sausage with curry-spiced tomato sauce?",
           "options": [
-            "Currywurst",
             "Weißwurst",
+            "Currywurst",
             "Käsespätzle",
             "Rote Grütze"
           ],
-          "correct_index": 0,
+          "correct_index": 1,
           "explanation": "Currywurst is commonly served at Berlin Imbiss stands."
         },
         {
           "id": "de_q11",
           "question": "Which ticket area includes Berlin Brandenburg Airport (BER)?",
           "options": [
-            "ABC",
-            "AB only",
             "A only",
+            "AB only",
+            "ABC",
             "B only"
           ],
-          "correct_index": 0,
+          "correct_index": 2,
           "explanation": "Berlin's ABC area includes the surrounding area and BER Airport. Check the operator for current ticket rules."
         },
         {
           "id": "de_q12",
           "question": "Which palace is in Potsdam?",
           "options": [
-            "Sanssouci Palace",
+            "Reichstag Building",
             "Neuschwanstein Castle",
             "Cologne Cathedral",
-            "Reichstag Building"
+            "Sanssouci Palace"
           ],
-          "correct_index": 0,
+          "correct_index": 3,
           "explanation": "Sanssouci Palace is in Potsdam and forms part of the Potsdam-Berlin UNESCO property."
         }
       ]
@@ -779,6 +791,20 @@
       "id": "goethe_a1_phrases",
       "title": "Goethe-Institut German A1 phrase and vocabulary resources",
       "url": "https://lernen.goethe.de/deutschonline/A1/PDF/EN/A1_deutschonline_course_vocabulary_1-18_alphabetical.pdf",
+      "checked_on": "2026-12-09"
+    },
+    {
+      "id": "image_brandenburg_gate",
+      "title": "Wikimedia Commons image: Berlin-Brandenburg Gate overview.jpg",
+      "publisher": "Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:Berlin-Brandenburg_Gate_overview.jpg",
+      "checked_on": "2026-12-09"
+    },
+    {
+      "id": "image_currywurst",
+      "title": "Wikimedia Commons image: Currywurst-1.jpg",
+      "publisher": "Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:Currywurst-1.jpg",
       "checked_on": "2026-12-09"
     }
   ]

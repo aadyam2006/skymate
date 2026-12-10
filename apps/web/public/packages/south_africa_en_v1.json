@@ -4,11 +4,11 @@
     "destination_id": "south_africa",
     "name": "South Africa",
     "country": "South Africa",
-    "version": 1,
+    "version": 2,
     "schema_version": "1.0.0",
     "created_at": "2026-12-09T00:00:00Z",
     "size_bytes": 143360,
-    "checksum_sha256": "1b0675be37c6733fa71b1cdf29c49ae8727fa468c479e8387bc48f40bd7d3d29",
+    "checksum_sha256": "2c78333a4a9be210eaa46a563cea9cd30b6272eb4339943780dfda226a49c0f0",
     "checksum_file": "south_africa_en_v1.sqlite",
     "capabilities": {
       "offline_fts": true,
@@ -76,7 +76,13 @@
         "Cape Floral Region",
         "UNESCO"
       ],
-      "source_id": "sa_tourism"
+      "source_id": "sa_tourism",
+      "image_asset": "images/table_mountain.webp",
+      "image_author": "Hilton Teper",
+      "image_license": "CC BY-SA 3.0",
+      "image_license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "image_source_url": "https://commons.wikimedia.org/wiki/File:P1000280_Table_Mountain_from_slopes_of_Lion%27s_Head.jpg",
+      "image_credit": "Hilton Teper, CC BY-SA 3.0; “P1000280 Table Mountain from slopes of Lion's Head.jpg” — https://commons.wikimedia.org/wiki/File:P1000280_Table_Mountain_from_slopes_of_Lion%27s_Head.jpg; license: https://creativecommons.org/licenses/by-sa/3.0"
     },
     {
       "id": "robben_island",
@@ -294,7 +300,13 @@
       "description": "A Cape Malay dish of spiced minced meat with a baked egg topping; recipes and accompaniments vary.",
       "where_to_try": "Cape Malay restaurants and South African kitchens, particularly in the Western Cape.",
       "dietary_notes": "Usually contains meat, egg and may contain dairy, bread or nuts. Ask about ingredients and cross-contact.",
-      "source_id": "sa_food_embassy"
+      "source_id": "sa_food_embassy",
+      "image_asset": "images/bobotie.webp",
+      "image_author": "cherrylet",
+      "image_license": "CC BY 2.0",
+      "image_license_url": "https://creativecommons.org/licenses/by/2.0",
+      "image_source_url": "https://commons.wikimedia.org/wiki/File:Bobotie-01.jpg",
+      "image_credit": "cherrylet, CC BY 2.0; “Bobotie-01.jpg” — https://commons.wikimedia.org/wiki/File:Bobotie-01.jpg; license: https://creativecommons.org/licenses/by/2.0"
     },
     {
       "id": "bunny_chow",
@@ -502,48 +514,48 @@
           "id": "za_q01",
           "question": "How many official languages does South Africa have, including South African Sign Language?",
           "options": [
-            "4",
+            "12",
             "8",
             "11",
-            "12"
+            "4"
           ],
-          "correct_index": 3,
+          "correct_index": 0,
           "explanation": "South Africa's government lists 12 official languages, including South African Sign Language."
         },
         {
           "id": "za_q02",
           "question": "Which mobile number is listed for emergencies in South Africa?",
           "options": [
-            "112",
             "911",
+            "112",
             "999",
             "101"
           ],
-          "correct_index": 0,
+          "correct_index": 1,
           "explanation": "South African government and police sources list 112 for emergency calls from mobile phones."
         },
         {
           "id": "za_q03",
           "question": "Where is Robben Island located?",
           "options": [
-            "Off Cape Town",
-            "Near Kruger",
             "In the Drakensberg",
+            "Near Kruger",
+            "Off Cape Town",
             "Along the Garden Route"
           ],
-          "correct_index": 0,
+          "correct_index": 2,
           "explanation": "Robben Island is off Cape Town in Table Bay and is listed by UNESCO."
         },
         {
           "id": "za_q04",
           "question": "Which organization manages Kruger National Park?",
           "options": [
-            "SANParks",
+            "The City of Cape Town",
             "UNESCO directly",
             "South African Tourism only",
-            "The City of Cape Town"
+            "SANParks"
           ],
-          "correct_index": 0,
+          "correct_index": 3,
           "explanation": "Kruger National Park is managed by South African National Parks (SANParks)."
         },
         {
@@ -562,36 +574,36 @@
           "id": "za_q06",
           "question": "What is bobotie commonly topped with?",
           "options": [
-            "A baked egg layer",
             "Mango sticky rice",
+            "A baked egg layer",
             "A seaweed wrapper",
             "Only tomato sauce"
           ],
-          "correct_index": 0,
+          "correct_index": 1,
           "explanation": "A common Cape Malay bobotie style has a baked egg topping; recipes vary."
         },
         {
           "id": "za_q07",
           "question": "Which park is part of the Maloti-Drakensberg World Heritage landscape?",
           "options": [
-            "A mountain protected landscape",
-            "A city aquarium",
             "A desert oasis",
+            "A city aquarium",
+            "A mountain protected landscape",
             "A Cape Town market"
           ],
-          "correct_index": 0,
+          "correct_index": 2,
           "explanation": "Maloti-Drakensberg is a UNESCO-listed mountain landscape in the border region."
         },
         {
           "id": "za_q08",
           "question": "What should visitors do before hiking in a protected area?",
           "options": [
-            "Check current access, weather and trail guidance",
+            "Assume every route is open",
             "Ignore park notices",
             "Leave marked paths",
-            "Assume every route is open"
+            "Check current access, weather and trail guidance"
           ],
-          "correct_index": 0,
+          "correct_index": 3,
           "explanation": "Access and conditions can change; check current notices and follow marked routes."
         },
         {
@@ -610,36 +622,36 @@
           "id": "za_q10",
           "question": "Which number is listed for the South African Police Service emergency line?",
           "options": [
-            "10111",
             "10177",
+            "10111",
             "1122",
             "1672"
           ],
-          "correct_index": 0,
+          "correct_index": 1,
           "explanation": "SAPS lists 10111 for police emergencies; 112 is available from mobile phones."
         },
         {
           "id": "za_q11",
           "question": "What is a braai?",
           "options": [
-            "A South African-style barbecue gathering",
-            "A mountain pass",
             "A historic island",
+            "A mountain pass",
+            "A South African-style barbecue gathering",
             "A type of taxi"
           ],
-          "correct_index": 0,
+          "correct_index": 2,
           "explanation": "A braai is an outdoor barbecue tradition and shared meal event."
         },
         {
           "id": "za_q12",
           "question": "Why should a guide avoid describing one phrase list as covering all of South Africa?",
           "options": [
-            "The country has many official languages and local usage varies",
+            "No phrases are spoken",
             "English is not used anywhere",
             "All provinces use the same greeting",
-            "No phrases are spoken"
+            "The country has many official languages and local usage varies"
           ],
-          "correct_index": 0,
+          "correct_index": 3,
           "explanation": "South Africa has 12 official languages; this pack includes English and a small set of isiZulu phrases only."
         }
       ]
@@ -820,6 +832,20 @@
       "title": "South African Department of Basic Education: isiZulu curriculum examples",
       "url": "https://www.education.gov.za/Portals/0/CD/National%20Curriculum%20Statements%20and%20Vocational/CAPS%20SAL%20IsiZulu%20FP.pdf",
       "checked_on": "2026-12-09"
+    },
+    {
+      "id": "image_table_mountain",
+      "title": "Wikimedia Commons image: P1000280 Table Mountain from slopes of Lion's Head.jpg",
+      "publisher": "Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:P1000280_Table_Mountain_from_slopes_of_Lion%27s_Head.jpg",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "image_bobotie",
+      "title": "Wikimedia Commons image: Bobotie-01.jpg",
+      "publisher": "Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:Bobotie-01.jpg",
+      "checked_on": "2026-12-10"
     }
   ]
 }

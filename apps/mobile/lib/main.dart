@@ -572,6 +572,26 @@ class _ExploreScreenState extends State<ExploreScreen> {
         }
       }
     }
+    for (final entry in entries) {
+      final guideId = entry['guide_id'] as String?;
+      final package = entry['package'];
+      if (guideId == null ||
+          package is! Map ||
+          !OfflineDatabaseService.instance.hasDownloadedPackage(guideId)) {
+        continue;
+      }
+      final localGuide =
+          await OfflineDatabaseService.instance.downloadedManifest(guideId);
+      final localManifest = localGuide?['manifest'];
+      final availableVersion = package['version'];
+      final installedVersion =
+          localManifest is Map ? localManifest['version'] : null;
+      if (availableVersion is num && installedVersion is num) {
+        entry['needs_update'] = availableVersion > installedVersion;
+        entry['installed_version'] = installedVersion.toInt();
+        entry['available_version'] = availableVersion.toInt();
+      }
+    }
     return entries;
   }
 
@@ -625,19 +645,24 @@ class _ExploreScreenState extends State<ExploreScreen> {
                         final package =
                             entry['package'] as Map<String, dynamic>?;
                         final isDownloadable = !isAvailable && package != null;
-                        final subtitle = isAvailable
-                            ? entry['kind'] == 'Country'
-                                ? 'Offline city guide: ${_guideDisplayName(guideId)} · ${entry['country']}'
-                                : entry['kind'] == 'Indian state' ||
-                                        entry['kind'] ==
-                                            'Indian union territory'
-                                    ? 'Offline regional guide: ${entry['name']}, India'
-                                    : entry['kind'] == 'City guide'
-                                        ? 'Offline city guide · ${entry['country']}'
-                                        : 'Offline ${entry['kind']?.toString().toLowerCase()} · ${entry['country']}'
-                            : isDownloadable
-                                ? '${entry['kind']} · Download for offline use · about ${_packageSizeLabel(package)}'
-                                : '${entry['kind']} · Guide not published yet';
+                        final needsUpdate = isAvailable &&
+                            entry['needs_update'] == true &&
+                            package != null;
+                        final subtitle = needsUpdate
+                            ? 'Update available · guide and photos · about ${_packageSizeLabel(package)}'
+                            : isAvailable
+                                ? entry['kind'] == 'Country'
+                                    ? 'Offline city guide: ${_guideDisplayName(guideId)} · ${entry['country']}'
+                                    : entry['kind'] == 'Indian state' ||
+                                            entry['kind'] ==
+                                                'Indian union territory'
+                                        ? 'Offline regional guide: ${entry['name']}, India'
+                                        : entry['kind'] == 'City guide'
+                                            ? 'Offline city guide · ${entry['country']}'
+                                            : 'Offline ${entry['kind']?.toString().toLowerCase()} · ${entry['country']}'
+                                : isDownloadable
+                                    ? '${entry['kind']} · Download for offline use · about ${_packageSizeLabel(package)}'
+                                    : '${entry['kind']} · Guide not published yet';
                         return ListTile(
                           leading: Icon(
                             isAvailable
@@ -653,6 +678,17 @@ class _ExploreScreenState extends State<ExploreScreen> {
                           ),
                           title: Text('${entry['name']}'),
                           subtitle: Text(subtitle),
+                          trailing: needsUpdate
+                              ? IconButton(
+                                  tooltip: 'Update guide and photos',
+                                  icon: const Icon(Icons.system_update_alt,
+                                      color: Color(0xFF83D7A2)),
+                                  onPressed: () {
+                                    Navigator.of(dialogContext).pop();
+                                    _downloadGuide(package!);
+                                  },
+                                )
+                              : null,
                           onTap: () {
                             if (isAvailable) {
                               _selectDestination(guideId);

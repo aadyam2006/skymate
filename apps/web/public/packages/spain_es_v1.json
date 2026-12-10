@@ -4,11 +4,11 @@
     "destination_id": "spain",
     "name": "Spain",
     "country": "Spain",
-    "version": 1,
+    "version": 2,
     "schema_version": "1.0.0",
     "created_at": "2026-12-10T00:00:00Z",
     "size_bytes": 131072,
-    "checksum_sha256": "21786fe6d7e5ee9c18b9e0c2b0a02f50df175fe86dc8c5f68349d85c866d0b22",
+    "checksum_sha256": "71c0d4ea8f3889503b1b06eb23303f8b45a23643536972c69a7d3d0f613057e2",
     "checksum_file": "spain_es_v1.sqlite",
     "capabilities": {
       "offline_fts": true,
@@ -71,7 +71,13 @@
         "palace and historic complex",
         "Spain"
       ],
-      "source_id": "spain_top_sights"
+      "source_id": "spain_top_sights",
+      "image_asset": "images/alhambra.webp",
+      "image_author": "Jebulon",
+      "image_license": "CC0",
+      "image_license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "image_source_url": "https://commons.wikimedia.org/wiki/File:Alhambra_detail.jpg",
+      "image_credit": "Jebulon, CC0; “Alhambra detail.jpg” — https://commons.wikimedia.org/wiki/File:Alhambra_detail.jpg; license: http://creativecommons.org/publicdomain/zero/1.0/deed.en"
     },
     {
       "id": "sagrada_familia",
@@ -280,7 +286,13 @@
       "description": "A Valencian rice dish with a specific local tradition; recipes and restaurant versions vary.",
       "where_to_try": "Valencia and the surrounding region; ask whether it is made to a traditional recipe.",
       "dietary_notes": "May contain meat, beans or other ingredients; confirm allergens and cross-contact.",
-      "source_id": "spain_food"
+      "source_id": "spain_food",
+      "image_asset": "images/paella_valenciana.webp",
+      "image_author": "Juan Emilio Prades Bel",
+      "image_license": "CC BY-SA 4.0",
+      "image_license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "image_source_url": "https://commons.wikimedia.org/wiki/File:Arroz_de_paella.jpg",
+      "image_credit": "Juan Emilio Prades Bel, CC BY-SA 4.0; “Arroz de paella.jpg” — https://commons.wikimedia.org/wiki/File:Arroz_de_paella.jpg; license: https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "tortilla_patatas",
@@ -488,24 +500,24 @@
           "id": "es_q01",
           "question": "What is Spain’s general emergency number?",
           "options": [
-            "061",
-            "999",
             "112",
+            "999",
+            "061",
             "911"
           ],
-          "correct_index": 2,
+          "correct_index": 0,
           "explanation": "Spain uses the free 112 number nationwide for emergencies."
         },
         {
           "id": "es_q02",
           "question": "In which city is the Alhambra?",
           "options": [
-            "Granada",
             "Seville",
+            "Granada",
             "Toledo",
             "Madrid"
           ],
-          "correct_index": 0,
+          "correct_index": 1,
           "explanation": "The Alhambra is in Granada, Andalusia."
         },
         {
@@ -514,10 +526,10 @@
           "options": [
             "Galicia",
             "Catalonia",
-            "Asturias",
-            "Valencia"
+            "Valencia",
+            "Asturias"
           ],
-          "correct_index": 3,
+          "correct_index": 2,
           "explanation": "Paella valenciana is associated with Valencia."
         },
         {
@@ -525,11 +537,11 @@
           "question": "Where is Teide National Park?",
           "options": [
             "Mallorca",
-            "Tenerife",
+            "Bilbao",
             "Granada",
-            "Bilbao"
+            "Tenerife"
           ],
-          "correct_index": 1,
+          "correct_index": 3,
           "explanation": "Teide National Park is on Tenerife in the Canary Islands."
         },
         {
@@ -549,11 +561,11 @@
           "question": "Which dish is a Galician specialty?",
           "options": [
             "Fabada",
-            "Gazpacho",
             "Pulpo á feira",
+            "Gazpacho",
             "Paella valenciana"
           ],
-          "correct_index": 2,
+          "correct_index": 1,
           "explanation": "Pulpo á feira is associated with Galicia."
         },
         {
@@ -561,11 +573,11 @@
           "question": "What is a sensible step before visiting a popular monument?",
           "options": [
             "Assume walk-ins are guaranteed",
-            "Check official ticket and entry information",
             "Use a reseller only",
+            "Check official ticket and entry information",
             "Ignore opening hours"
           ],
-          "correct_index": 1,
+          "correct_index": 2,
           "explanation": "Entry rules and ticket availability can change; use the venue’s official information."
         },
         {
@@ -584,12 +596,12 @@
           "id": "es_q09",
           "question": "What should hikers do before a mountain trail?",
           "options": [
-            "Rely on an old screenshot",
-            "Leave marked paths",
             "Check weather, closures and route conditions",
+            "Leave marked paths",
+            "Rely on an old screenshot",
             "Ignore park signs"
           ],
-          "correct_index": 2,
+          "correct_index": 0,
           "explanation": "Conditions and access can change in mountain areas."
         },
         {
@@ -610,22 +622,22 @@
           "options": [
             "Please",
             "Bathroom",
-            "Station",
-            "Thank you"
+            "Thank you",
+            "Station"
           ],
-          "correct_index": 3,
+          "correct_index": 2,
           "explanation": "Gracias means thank you."
         },
         {
           "id": "es_q12",
           "question": "What is tortilla de patatas?",
           "options": [
-            "Potato omelette",
+            "Bean stew",
             "Fish stew",
             "Almond cake",
-            "Bean stew"
+            "Potato omelette"
           ],
-          "correct_index": 0,
+          "correct_index": 3,
           "explanation": "It is a potato-and-egg omelette; ingredients vary by recipe."
         }
       ]
@@ -855,6 +867,20 @@
       "id": "spain_asturias_food",
       "title": "Spain.info: Asturias regional cuisine",
       "url": "https://www.spain.info/en/gastronomy/asturias-cuisine/",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "image_alhambra",
+      "title": "Wikimedia Commons image: Alhambra detail.jpg",
+      "publisher": "Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:Alhambra_detail.jpg",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "image_paella_valenciana",
+      "title": "Wikimedia Commons image: Arroz de paella.jpg",
+      "publisher": "Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:Arroz_de_paella.jpg",
       "checked_on": "2026-12-10"
     }
   ]

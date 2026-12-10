@@ -4,11 +4,11 @@
     "destination_id": "sweden",
     "name": "Sweden",
     "country": "Sweden",
-    "version": 1,
+    "version": 2,
     "schema_version": "1.0.0",
     "created_at": "2026-12-10T00:00:00Z",
     "size_bytes": 139264,
-    "checksum_sha256": "a71adaac1d454fb6e713377ffb00f0602303a51e713985d55513bfd1e37a529a",
+    "checksum_sha256": "c7de35426c0d3278fd6ba2d340b3c1e170ec14eaf6a1fd0ad5eb9612f2479d71",
     "checksum_file": "sweden_sv_v1.sqlite",
     "coverage_scope": "country",
     "capabilities": {
@@ -71,7 +71,13 @@
         "Stockholm",
         "Historic old town"
       ],
-      "source_id": "visitsweden"
+      "source_id": "visitsweden",
+      "image_asset": "images/stockholm_gamla_stan.webp",
+      "image_author": "Csisc",
+      "image_license": "CC BY-SA 4.0",
+      "image_license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "image_source_url": "https://commons.wikimedia.org/wiki/File:Gamla_stan_2019_01.jpg",
+      "image_credit": "Csisc, CC BY-SA 4.0; “Gamla stan 2019 01.jpg” — https://commons.wikimedia.org/wiki/File:Gamla_stan_2019_01.jpg; license: https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "vasa_museum",
@@ -313,7 +319,13 @@
       "description": "Small seasoned meatballs often served with potatoes, cream sauce, lingonberries and sometimes pickled cucumber.",
       "where_to_try": "Restaurants and home-style menus nationwide",
       "dietary_notes": "Usually contains meat; sauces may contain dairy, wheat or other allergens. Recipes vary.",
-      "source_id": "swedish_food"
+      "source_id": "swedish_food",
+      "image_asset": "images/meatballs.webp",
+      "image_author": "روتانا",
+      "image_license": "CC BY 4.0",
+      "image_license_url": "https://creativecommons.org/licenses/by/4.0",
+      "image_source_url": "https://commons.wikimedia.org/wiki/File:Lamb_Meatballs_and_Rice.jpg",
+      "image_credit": "روتانا, CC BY 4.0; “Lamb Meatballs and Rice.jpg” — https://commons.wikimedia.org/wiki/File:Lamb_Meatballs_and_Rice.jpg; license: https://creativecommons.org/licenses/by/4.0"
     },
     {
       "id": "pickled_herring",
@@ -701,6 +713,20 @@
       "title": "Swedish Environmental Protection Agency: National parks",
       "url": "https://www.naturvardsverket.se/amnesomraden/skyddad-natur/olika-former-av-naturskydd/hitta-till-nationalparkerna/",
       "checked_on": "2026-12-10"
+    },
+    {
+      "id": "image_stockholm_gamla_stan",
+      "title": "Wikimedia Commons image: Gamla stan 2019 01.jpg",
+      "publisher": "Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:Gamla_stan_2019_01.jpg",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "image_meatballs",
+      "title": "Wikimedia Commons image: Lamb Meatballs and Rice.jpg",
+      "publisher": "Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:Lamb_Meatballs_and_Rice.jpg",
+      "checked_on": "2026-12-10"
     }
   ],
   "quizzes": [
@@ -725,36 +751,36 @@
           "id": "sv_q02",
           "question": "Which island is home to the UNESCO-listed town of Visby?",
           "options": [
-            "Gotland",
             "Öland",
+            "Gotland",
             "Vättern",
             "Hisingen"
           ],
-          "correct_index": 0,
+          "correct_index": 1,
           "explanation": "Visby is the Hanseatic town on Gotland."
         },
         {
           "id": "sv_q03",
           "question": "What is Sweden’s currency?",
           "options": [
-            "Swedish krona",
-            "Euro",
             "Danish krone",
+            "Euro",
+            "Swedish krona",
             "Norwegian krone"
           ],
-          "correct_index": 0,
+          "correct_index": 2,
           "explanation": "The currency is SEK, the Swedish krona."
         },
         {
           "id": "sv_q04",
           "question": "What should hikers do before a northern mountain trip?",
           "options": [
-            "Check current weather and trail notices",
+            "Feed wildlife",
             "Ignore daylight",
             "Leave marked trails",
-            "Feed wildlife"
+            "Check current weather and trail notices"
           ],
-          "correct_index": 0,
+          "correct_index": 3,
           "explanation": "Weather and daylight vary; check official conditions."
         },
         {
@@ -773,36 +799,36 @@
           "id": "sv_q06",
           "question": "Which treat is commonly associated with fika?",
           "options": [
-            "Cinnamon bun",
             "Sushi roll",
+            "Cinnamon bun",
             "Taco",
             "Croissant only"
           ],
-          "correct_index": 0,
+          "correct_index": 1,
           "explanation": "Cinnamon buns are a familiar fika accompaniment."
         },
         {
           "id": "sv_q07",
           "question": "What is a key responsibility under right of public access?",
           "options": [
-            "Respect people, land and wildlife",
-            "Enter homes",
             "Leave litter",
+            "Enter homes",
+            "Respect people, land and wildlife",
             "Ignore restrictions"
           ],
-          "correct_index": 0,
+          "correct_index": 2,
           "explanation": "Access comes with responsibilities and local rules."
         },
         {
           "id": "sv_q08",
           "question": "Which city is Sweden’s west-coast hub?",
           "options": [
-            "Gothenburg",
+            "Falun",
             "Uppsala",
             "Kiruna",
-            "Falun"
+            "Gothenburg"
           ],
-          "correct_index": 0,
+          "correct_index": 3,
           "explanation": "Gothenburg is a major west-coast city."
         },
         {
@@ -821,36 +847,36 @@
           "id": "sv_q10",
           "question": "What is gravlax?",
           "options": [
-            "Cured salmon",
             "Pea soup",
+            "Cured salmon",
             "Sweet bun",
             "Cheese pie"
           ],
-          "correct_index": 0,
+          "correct_index": 1,
           "explanation": "Gravlax is cured salmon, often served with dill sauce."
         },
         {
           "id": "sv_q11",
           "question": "Why plan ferry schedules for island visits?",
           "options": [
-            "Services and timetables vary by route and season",
-            "Ferries never run",
             "All islands have bridges",
+            "Ferries never run",
+            "Services and timetables vary by route and season",
             "Tickets are never needed"
           ],
-          "correct_index": 0,
+          "correct_index": 2,
           "explanation": "Island connections and schedules vary; check the operator."
         },
         {
           "id": "sv_q12",
           "question": "Which site is known for the Vasa ship?",
           "options": [
-            "Vasa Museum",
+            "Falun Mine",
             "Skansen",
             "Abisko",
-            "Falun Mine"
+            "Vasa Museum"
           ],
-          "correct_index": 0,
+          "correct_index": 3,
           "explanation": "The Vasa Museum displays the preserved 17th-century ship."
         }
       ]

@@ -4,11 +4,11 @@
     "destination_id": "estonia",
     "name": "Estonia",
     "country": "Estonia",
-    "version": 1,
+    "version": 2,
     "schema_version": "1.0.0",
     "created_at": "2026-12-10T00:00:00Z",
     "size_bytes": 122880,
-    "checksum_sha256": "def006e64619ef27599c1044928378e804e2b974198ee147cd47a777c925df04",
+    "checksum_sha256": "47e411338e77523007a25b376e7b6920a064c66aadee13c4e41d45f56c64ad3e",
     "checksum_file": "estonia_et_v1.sqlite",
     "coverage_scope": "country",
     "capabilities": {
@@ -68,7 +68,13 @@
         "Harju County",
         "UNESCO medieval centre"
       ],
-      "source_id": "unesco"
+      "source_id": "unesco",
+      "image_asset": "images/ee_tallinn.webp",
+      "image_author": "Ivar Leidus ( Iifar )",
+      "image_license": "CC BY-SA 3.0 ee",
+      "image_license_url": "https://creativecommons.org/licenses/by-sa/3.0/ee/deed.en",
+      "image_source_url": "https://commons.wikimedia.org/wiki/File:Old_town_of_Tallinn_06-03-2012.jpg",
+      "image_credit": "Ivar Leidus ( Iifar ), CC BY-SA 3.0 ee; “Old town of Tallinn 06-03-2012.jpg” — https://commons.wikimedia.org/wiki/File:Old_town_of_Tallinn_06-03-2012.jpg; license: https://creativecommons.org/licenses/by-sa/3.0/ee/deed.en"
     },
     {
       "id": "ee_tartu",
@@ -310,7 +316,13 @@
       "description": "Dense dark rye bread served with meals and toppings.",
       "where_to_try": "Bakeries and market halls",
       "dietary_notes": "Contains rye and gluten; toppings vary.",
-      "source_id": "food"
+      "source_id": "food",
+      "image_asset": "images/ee_black_bread.webp",
+      "image_author": "JIP",
+      "image_license": "CC BY-SA 4.0",
+      "image_license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "image_source_url": "https://commons.wikimedia.org/wiki/File:Estonian_rye_bread_sticks_at_restaurant_100_%C3%B5lle_koht.jpg",
+      "image_credit": "JIP, CC BY-SA 4.0; “Estonian rye bread sticks at restaurant 100 õlle koht.jpg” — https://commons.wikimedia.org/wiki/File:Estonian_rye_bread_sticks_at_restaurant_100_%C3%B5lle_koht.jpg; license: https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "ee_kiluvõileib",
@@ -643,6 +655,20 @@
       "title": "Estonian Rescue Board: Emergency number 112",
       "url": "https://www.112.ee/en",
       "checked_on": "2026-12-10"
+    },
+    {
+      "id": "image_ee_tallinn",
+      "title": "Wikimedia Commons image: Old town of Tallinn 06-03-2012.jpg",
+      "publisher": "Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:Old_town_of_Tallinn_06-03-2012.jpg",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "image_ee_black_bread",
+      "title": "Wikimedia Commons image: Estonian rye bread sticks at restaurant 100 õlle koht.jpg",
+      "publisher": "Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:Estonian_rye_bread_sticks_at_restaurant_100_%C3%B5lle_koht.jpg",
+      "checked_on": "2026-12-10"
     }
   ],
   "quizzes": [
@@ -667,36 +693,36 @@
           "id": "et_q02",
           "question": "Which city is Estonia’s capital?",
           "options": [
-            "Tallinn",
             "Tartu",
+            "Tallinn",
             "Pärnu",
             "Narva"
           ],
-          "correct_index": 0,
+          "correct_index": 1,
           "explanation": "Tallinn is the capital."
         },
         {
           "id": "et_q03",
           "question": "What does “Aitäh” mean?",
           "options": [
-            "Thank you",
-            "Goodbye",
             "Station",
+            "Goodbye",
+            "Thank you",
             "Help"
           ],
-          "correct_index": 0,
+          "correct_index": 2,
           "explanation": "Aitäh means thank you."
         },
         {
           "id": "et_q04",
           "question": "What is mulgi puder?",
           "options": [
-            "Potato and barley dish",
+            "Cheese",
             "Fish soup",
             "Sweet bun",
-            "Cheese"
+            "Potato and barley dish"
           ],
-          "correct_index": 0,
+          "correct_index": 3,
           "explanation": "It is a South Estonian potato and barley dish."
         },
         {
@@ -715,36 +741,36 @@
           "id": "et_q06",
           "question": "Which is Estonia’s largest island?",
           "options": [
-            "Saaremaa",
             "Hiiumaa",
+            "Saaremaa",
             "Muhu",
             "Ruhnu"
           ],
-          "correct_index": 0,
+          "correct_index": 1,
           "explanation": "Saaremaa is Estonia’s largest island."
         },
         {
           "id": "et_q07",
           "question": "What is kama?",
           "options": [
-            "Roasted grain mixture",
-            "Smoked fish",
             "Blood sausage",
+            "Smoked fish",
+            "Roasted grain mixture",
             "Berry pie"
           ],
-          "correct_index": 0,
+          "correct_index": 2,
           "explanation": "Kama is a traditional grain mixture."
         },
         {
           "id": "et_q08",
           "question": "What should visitors check before island travel?",
           "options": [
-            "Current ferry timetable",
+            "Nothing",
             "Mountain pass closure",
             "Metro schedule only",
-            "Nothing"
+            "Current ferry timetable"
           ],
-          "correct_index": 0,
+          "correct_index": 3,
           "explanation": "Ferry schedules vary."
         },
         {
@@ -763,36 +789,36 @@
           "id": "et_q10",
           "question": "What does “Palun” commonly mean?",
           "options": [
-            "Please / here you are",
             "Good morning",
+            "Please / here you are",
             "Station",
             "Excuse me"
           ],
-          "correct_index": 0,
+          "correct_index": 1,
           "explanation": "Meaning depends on context."
         },
         {
           "id": "et_q11",
           "question": "Where are onion-growing food traditions prominent?",
           "options": [
-            "Lake Peipsi region",
-            "Tallinn harbour only",
             "Saaremaa only",
+            "Tallinn harbour only",
+            "Lake Peipsi region",
             "Pärnu beach"
           ],
-          "correct_index": 0,
+          "correct_index": 2,
           "explanation": "Lake Peipsi communities are known for onions and fish traditions."
         },
         {
           "id": "et_q12",
           "question": "What should visitors do in Setomaa?",
           "options": [
-            "Respect local cultural traditions",
+            "Ignore local guidance",
             "Photograph without asking",
             "Assume customs are identical everywhere",
-            "Ignore local guidance"
+            "Respect local cultural traditions"
           ],
-          "correct_index": 0,
+          "correct_index": 3,
           "explanation": "Seto traditions are distinct; follow local guidance."
         }
       ]

@@ -4,11 +4,11 @@
     "destination_id": "thailand",
     "name": "Thailand",
     "country": "Thailand",
-    "version": 1,
+    "version": 2,
     "schema_version": "1.0.0",
     "created_at": "2026-12-09T00:00:00Z",
     "size_bytes": 143360,
-    "checksum_sha256": "c6fb35a112b7fb061ee7f8b2be80ab16977b8a747e7ce3fa579008181ecb50f3",
+    "checksum_sha256": "6740382ca1a0968649e780c803b9c2753fb7c7fbe49c67e584ed1a5fa1a19481",
     "checksum_file": "thailand_th_v1.sqlite",
     "capabilities": {
       "offline_fts": true,
@@ -78,7 +78,13 @@
         "temple",
         "heritage"
       ],
-      "source_id": "tat_grand_palace"
+      "source_id": "tat_grand_palace",
+      "image_asset": "images/grand_palace_bangkok.webp",
+      "image_author": "Gisling",
+      "image_license": "CC BY-SA 3.0",
+      "image_license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "image_source_url": "https://commons.wikimedia.org/wiki/File:Chief_Residence_of_the_Grand_Palace.jpg",
+      "image_credit": "Gisling, CC BY-SA 3.0; “Chief Residence of the Grand Palace.jpg” — https://commons.wikimedia.org/wiki/File:Chief_Residence_of_the_Grand_Palace.jpg; license: https://creativecommons.org/licenses/by-sa/3.0"
     },
     {
       "id": "wat_arun",
@@ -290,7 +296,13 @@
       "description": "Stir-fried rice noodles with a sweet-sour-savory sauce and a range of additions that vary by vendor.",
       "where_to_try": "Street-food stalls and restaurants; specify your preferred protein and ask about sauce ingredients.",
       "dietary_notes": "May include egg, fish sauce, dried shrimp, peanuts or other allergens; ask about shared woks and substitutions.",
-      "source_id": "tat_world_class_culinary"
+      "source_id": "tat_world_class_culinary",
+      "image_asset": "images/pad_thai.webp",
+      "image_author": "Stu Spivak",
+      "image_license": "CC BY-SA 2.0",
+      "image_license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+      "image_source_url": "https://commons.wikimedia.org/wiki/File:Pad_thai_mound.jpg",
+      "image_credit": "Stu Spivak, CC BY-SA 2.0; “Pad thai mound.jpg” — https://commons.wikimedia.org/wiki/File:Pad_thai_mound.jpg; license: https://creativecommons.org/licenses/by-sa/2.0"
     },
     {
       "id": "tom_yum_kung",
@@ -522,72 +534,72 @@
           "id": "th_q03",
           "question": "Which landmark is on a hill near Chiang Mai?",
           "options": [
-            "Wat Phra That Doi Suthep",
-            "The Grand Palace",
             "Wat Rong Khun",
+            "The Grand Palace",
+            "Wat Phra That Doi Suthep",
             "Ayutthaya Historical Park"
           ],
-          "correct_index": 0,
+          "correct_index": 2,
           "explanation": "Wat Phra That Doi Suthep is a Chiang Mai temple on Doi Suthep Hill."
         },
         {
           "id": "th_q04",
           "question": "What is a key ingredient in som tam?",
           "options": [
-            "Green papaya",
+            "Coconut custard",
             "Sticky rice only",
             "Wheat noodles",
-            "Coconut custard"
+            "Green papaya"
           ],
-          "correct_index": 0,
+          "correct_index": 3,
           "explanation": "Som tam is a green papaya salad; ingredients and heat vary by recipe."
         },
         {
           "id": "th_q05",
           "question": "Which dessert pairs mango with sticky rice and coconut milk?",
           "options": [
-            "Kalamae",
-            "Khao kriap pak mor",
             "Mango sticky rice",
+            "Khao kriap pak mor",
+            "Kalamae",
             "Sukhothai noodles"
           ],
-          "correct_index": 2,
+          "correct_index": 0,
           "explanation": "Mango sticky rice is served with sweet sticky rice and coconut milk."
         },
         {
           "id": "th_q06",
           "question": "Which Thai dish is a hot-and-sour prawn soup?",
           "options": [
-            "Tom Yum Kung",
             "Massaman curry",
+            "Tom Yum Kung",
             "Pad Thai",
             "Som Tam"
           ],
-          "correct_index": 0,
+          "correct_index": 1,
           "explanation": "Tom Yum Kung is a hot-and-sour soup commonly prepared with prawns."
         },
         {
           "id": "th_q07",
           "question": "What is a respectful action when entering a temple?",
           "options": [
-            "Follow posted dress and visitor rules",
-            "Climb on monuments for photos",
             "Touch religious objects",
+            "Climb on monuments for photos",
+            "Follow posted dress and visitor rules",
             "Ignore staff instructions"
           ],
-          "correct_index": 0,
+          "correct_index": 2,
           "explanation": "Temple visitors should dress respectfully and follow the site's specific rules."
         },
         {
           "id": "th_q08",
           "question": "Which UNESCO-listed property includes Sukhothai and associated historic towns?",
           "options": [
-            "Historic Town of Sukhothai and Associated Historic Towns",
+            "Ban Chiang Archaeological Site",
             "Dong Phayayen-Khao Yai Forest Complex",
             "Historic City of Ayutthaya",
-            "Ban Chiang Archaeological Site"
+            "Historic Town of Sukhothai and Associated Historic Towns"
           ],
-          "correct_index": 0,
+          "correct_index": 3,
           "explanation": "UNESCO lists Sukhothai and associated historic towns as a serial property."
         },
         {
@@ -606,36 +618,36 @@
           "id": "th_q10",
           "question": "Which dish is a Phuket Old Town noodle specialty noted by TAT?",
           "options": [
-            "Phuket Hokkien noodles",
             "Pad Thai",
+            "Phuket Hokkien noodles",
             "Koshari",
             "Khao soi"
           ],
-          "correct_index": 0,
+          "correct_index": 1,
           "explanation": "TAT's Phuket Old Town guide describes a local Hokkien noodle tradition."
         },
         {
           "id": "th_q11",
           "question": "Which number is listed for emergency medical service in Thailand?",
           "options": [
-            "1669",
-            "1672",
             "1155",
+            "1672",
+            "1669",
             "1111"
           ],
-          "correct_index": 0,
+          "correct_index": 2,
           "explanation": "TAT and Thailand government information list 1669 for emergency medical service."
         },
         {
           "id": "th_q12",
           "question": "What is a safe way to handle a food allergy while ordering?",
           "options": [
-            "Ask about ingredients and shared cooking surfaces",
+            "Trust a generic translation without confirming",
             "Assume a dish name is sufficient",
             "Only avoid visible ingredients",
-            "Trust a generic translation without confirming"
+            "Ask about ingredients and shared cooking surfaces"
           ],
-          "correct_index": 0,
+          "correct_index": 3,
           "explanation": "Recipes and preparation vary; explain the allergy and confirm ingredients and cross-contact directly."
         }
       ]
@@ -858,6 +870,20 @@
       "title": "Tourism Authority of Thailand: Useful calls and emergency numbers",
       "url": "https://www.tourismthailand.org/Plan-Your-Trip/Useful-Call",
       "checked_on": "2026-12-09"
+    },
+    {
+      "id": "image_pad_thai",
+      "title": "Wikimedia Commons image: Pad thai mound.jpg",
+      "publisher": "Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:Pad_thai_mound.jpg",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "image_grand_palace_bangkok",
+      "title": "Wikimedia Commons image: Chief Residence of the Grand Palace.jpg",
+      "publisher": "Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:Chief_Residence_of_the_Grand_Palace.jpg",
+      "checked_on": "2026-12-10"
     }
   ]
 }

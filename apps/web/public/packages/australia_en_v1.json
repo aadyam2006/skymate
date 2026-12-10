@@ -4,11 +4,11 @@
     "destination_id": "australia",
     "name": "Australia",
     "country": "Australia",
-    "version": 1,
+    "version": 2,
     "schema_version": "1.0.0",
     "created_at": "2026-12-09T00:00:00Z",
     "size_bytes": 139264,
-    "checksum_sha256": "31eec2831f6fc1a18e5be34f6d0dab69d0c5304535330cfb05e3ff18a8514542",
+    "checksum_sha256": "e4a43e36d367991038072d3d51e5801cb713d5d7c51f6efa1524d5782debd532",
     "checksum_file": "australia_en_v1.sqlite",
     "capabilities": {
       "offline_fts": true,
@@ -71,7 +71,13 @@
         "Sydney",
         "Performing arts and architectural landmark"
       ],
-      "source_id": "unesco_australia"
+      "source_id": "unesco_australia",
+      "image_asset": "images/sydney_opera_house.webp",
+      "image_author": "No machine-readable author provided. Roybb95~commonswiki assumed (based on copyright claims).",
+      "image_license": "CC BY-SA 3.0",
+      "image_license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "image_source_url": "https://commons.wikimedia.org/wiki/File:Sydney_Opera_House_Sails.jpg",
+      "image_credit": "No machine-readable author provided. Roybb95~commonswiki assumed (based on copyright claims)., CC BY-SA 3.0; “Sydney Opera House Sails.jpg” — https://commons.wikimedia.org/wiki/File:Sydney_Opera_House_Sails.jpg; license: http://creativecommons.org/licenses/by-sa/3.0/"
     },
     {
       "id": "great_barrier_reef",
@@ -292,7 +298,13 @@
       "description": "Avocado on toast with seasoning and often optional toppings; recipes vary by cafe.",
       "where_to_try": "Cafes across the country.",
       "dietary_notes": "Usually vegetarian; toppings may add dairy, egg, gluten or nuts.",
-      "source_id": "tourism_australia_food"
+      "source_id": "tourism_australia_food",
+      "image_asset": "images/avo_toast.webp",
+      "image_author": "Andy Li",
+      "image_license": "CC0",
+      "image_license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "image_source_url": "https://commons.wikimedia.org/wiki/File:Smashed_Avocado_On_Toast_(with_one_poached_egg)_-_Jonny%27s_2026-01-06.jpg",
+      "image_credit": "Andy Li, CC0; “Smashed Avocado On Toast (with one poached egg) - Jonny's 2026-01-06.jpg” — https://commons.wikimedia.org/wiki/File:Smashed_Avocado_On_Toast_(with_one_poached_egg)_-_Jonny%27s_2026-01-06.jpg; license: http://creativecommons.org/publicdomain/zero/1.0/deed.en"
     },
     {
       "id": "bacon_egg_roll",
@@ -512,36 +524,36 @@
           "id": "au_q02",
           "question": "Which city is home to the Sydney Opera House?",
           "options": [
-            "Sydney",
             "Perth",
+            "Sydney",
             "Hobart",
             "Darwin"
           ],
-          "correct_index": 0,
+          "correct_index": 1,
           "explanation": "The Opera House is on Sydney Harbour in New South Wales."
         },
         {
           "id": "au_q03",
           "question": "Which protected landscape is in the Northern Territory?",
           "options": [
-            "Uluru-Kata Tjuta National Park",
-            "Blue Mountains",
             "Cradle Mountain",
+            "Blue Mountains",
+            "Uluru-Kata Tjuta National Park",
             "K’gari"
           ],
-          "correct_index": 0,
+          "correct_index": 2,
           "explanation": "Uluru-Kata Tjuta National Park is in the Northern Territory."
         },
         {
           "id": "au_q04",
           "question": "What should visitors do at Uluru?",
           "options": [
-            "Follow Anangu and park guidance",
+            "Ignore signs",
             "Climb it",
             "Remove stones",
-            "Ignore signs"
+            "Follow Anangu and park guidance"
           ],
-          "correct_index": 0,
+          "correct_index": 3,
           "explanation": "Visitors should respect Anangu cultural guidance; climbing Uluru is not permitted."
         },
         {
@@ -560,36 +572,36 @@
           "id": "au_q06",
           "question": "Which island is in South Australia?",
           "options": [
-            "Kangaroo Island",
             "K’gari",
+            "Kangaroo Island",
             "Rottnest Island",
             "Lord Howe Island"
           ],
-          "correct_index": 0,
+          "correct_index": 1,
           "explanation": "Kangaroo Island is off the coast of South Australia."
         },
         {
           "id": "au_q07",
           "question": "What does “brekkie” mean in informal Australian English?",
           "options": [
-            "Breakfast",
-            "Train station",
             "A beach",
+            "Train station",
+            "Breakfast",
             "A receipt"
           ],
-          "correct_index": 0,
+          "correct_index": 2,
           "explanation": "“Brekkie” is informal Australian English for breakfast."
         },
         {
           "id": "au_q08",
           "question": "What is a lamington?",
           "options": [
-            "A chocolate-and-coconut coated sponge cake",
+            "A bread roll",
             "A seafood stew",
             "A coffee",
-            "A bread roll"
+            "A chocolate-and-coconut coated sponge cake"
           ],
-          "correct_index": 0,
+          "correct_index": 3,
           "explanation": "Lamingtons are sponge cakes coated in chocolate and coconut, with variations."
         },
         {
@@ -608,36 +620,36 @@
           "id": "au_q10",
           "question": "Why check local weather before a Cradle Mountain walk?",
           "options": [
-            "Conditions can change quickly",
             "The park has no weather",
+            "Conditions can change quickly",
             "It is always warm",
             "Trails never close"
           ],
-          "correct_index": 0,
+          "correct_index": 1,
           "explanation": "Alpine weather can change quickly and park alerts can affect access."
         },
         {
           "id": "au_q11",
           "question": "What should you do if you have a serious emergency?",
           "options": [
-            "Call 000 and give your location",
-            "Wait until the next day",
             "Call a hotel only",
+            "Wait until the next day",
+            "Call 000 and give your location",
             "Use an old guidebook"
           ],
-          "correct_index": 0,
+          "correct_index": 2,
           "explanation": "Call triple zero for serious emergencies and clearly explain your location."
         },
         {
           "id": "au_q12",
           "question": "Which phrase asks about an allergen?",
           "options": [
-            "Does this contain nuts?",
+            "G’day",
             "Where is the station?",
             "How much is this?",
-            "G’day"
+            "Does this contain nuts?"
           ],
-          "correct_index": 0,
+          "correct_index": 3,
           "explanation": "Tell staff about allergy severity and ask about ingredients and cross-contact."
         }
       ]
@@ -802,6 +814,20 @@
       "id": "tourism_australia_states",
       "title": "Tourism Australia: Cities, states and territories",
       "url": "https://www.australia.com/en/facts-and-planning/about-australia/cities-states-and-territories.html",
+      "checked_on": "2026-12-09"
+    },
+    {
+      "id": "image_sydney_opera_house",
+      "title": "Wikimedia Commons image: Sydney Opera House Sails.jpg",
+      "publisher": "Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:Sydney_Opera_House_Sails.jpg",
+      "checked_on": "2026-12-09"
+    },
+    {
+      "id": "image_avo_toast",
+      "title": "Wikimedia Commons image: Smashed Avocado On Toast (with one poached egg) - Jonny's 2026-01-06.jpg",
+      "publisher": "Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:Smashed_Avocado_On_Toast_(with_one_poached_egg)_-_Jonny%27s_2026-01-06.jpg",
       "checked_on": "2026-12-09"
     }
   ]

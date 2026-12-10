@@ -4,11 +4,11 @@
     "destination_id": "latvia",
     "name": "Latvia",
     "country": "Latvia",
-    "version": 1,
+    "version": 2,
     "schema_version": "1.0.0",
     "created_at": "2026-12-10T00:00:00Z",
     "size_bytes": 122880,
-    "checksum_sha256": "92d9f7e2ba0a62c15ba8d6ed009e14b868761e3c883ed1d7f2f8b842d2acd0d1",
+    "checksum_sha256": "0dab7aff2b1b1d59387625973c1e6a4acc95dfd383df201ac0e2cb67183aa1d0",
     "checksum_file": "latvia_lv_v1.sqlite",
     "coverage_scope": "country",
     "capabilities": {
@@ -68,7 +68,13 @@
         "Riga",
         "Historic centre"
       ],
-      "source_id": "tourism"
+      "source_id": "tourism",
+      "image_asset": "images/lv_riga_old_town.webp",
+      "image_author": "Ymblanter",
+      "image_license": "CC BY-SA 4.0",
+      "image_license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "image_source_url": "https://commons.wikimedia.org/wiki/File:Old_city_of_Riga_from_M%C5%ABkusalas_iela.jpg",
+      "image_credit": "Ymblanter, CC BY-SA 4.0; “Old city of Riga from Mūkusalas iela.jpg” — https://commons.wikimedia.org/wiki/File:Old_city_of_Riga_from_M%C5%ABkusalas_iela.jpg; license: https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "lv_riga_art_nouveau",
@@ -310,7 +316,13 @@
       "description": "Grey peas cooked until tender and served with bacon, smoked pork and onions.",
       "where_to_try": "Traditional restaurants and seasonal menus",
       "dietary_notes": "Usually contains pork; ask about stock and cross-contact.",
-      "source_id": "food"
+      "source_id": "food",
+      "image_asset": "images/lv_grey_peas.webp",
+      "image_author": "JIP",
+      "image_license": "CC BY-SA 4.0",
+      "image_license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "image_source_url": "https://commons.wikimedia.org/wiki/File:Grey_peas_at_restaurant_Milda_in_Riga.jpg",
+      "image_credit": "JIP, CC BY-SA 4.0; “Grey peas at restaurant Milda in Riga.jpg” — https://commons.wikimedia.org/wiki/File:Grey_peas_at_restaurant_Milda_in_Riga.jpg; license: https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "lv_sklandrausi",
@@ -643,6 +655,20 @@
       "title": "Latvia emergency number 112",
       "url": "https://www.vugd.gov.lv/en",
       "checked_on": "2026-12-10"
+    },
+    {
+      "id": "image_lv_riga_old_town",
+      "title": "Wikimedia Commons image: Old city of Riga from Mūkusalas iela.jpg",
+      "publisher": "Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:Old_city_of_Riga_from_M%C5%ABkusalas_iela.jpg",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "image_lv_grey_peas",
+      "title": "Wikimedia Commons image: Grey peas at restaurant Milda in Riga.jpg",
+      "publisher": "Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:Grey_peas_at_restaurant_Milda_in_Riga.jpg",
+      "checked_on": "2026-12-10"
     }
   ],
   "quizzes": [
@@ -667,36 +693,36 @@
           "id": "lv_q02",
           "question": "Which city is Latvia’s capital?",
           "options": [
-            "Riga",
             "Daugavpils",
+            "Riga",
             "Liepāja",
             "Cēsis"
           ],
-          "correct_index": 0,
+          "correct_index": 1,
           "explanation": "Riga is the capital."
         },
         {
           "id": "lv_q03",
           "question": "What are grey peas commonly served with?",
           "options": [
-            "Bacon and onions",
-            "Chocolate",
             "Salmon soup",
+            "Chocolate",
+            "Bacon and onions",
             "Cream buns"
           ],
-          "correct_index": 0,
+          "correct_index": 2,
           "explanation": "The dish is commonly served with bacon and onions."
         },
         {
           "id": "lv_q04",
           "question": "Where is sklandrausis associated with?",
           "options": [
-            "Kurzeme",
+            "Estonia",
             "Riga only",
             "Latgale only",
-            "Estonia"
+            "Kurzeme"
           ],
-          "correct_index": 0,
+          "correct_index": 3,
           "explanation": "It is a Kurzeme specialty."
         },
         {
@@ -715,36 +741,36 @@
           "id": "lv_q06",
           "question": "What should visitors protect on the coast?",
           "options": [
-            "Dunes and marked habitats",
             "Cycle lanes",
+            "Dunes and marked habitats",
             "Palace furniture",
             "Nothing"
           ],
-          "correct_index": 0,
+          "correct_index": 1,
           "explanation": "Coastal dunes are fragile."
         },
         {
           "id": "lv_q07",
           "question": "Which river valley is known for castles and trails?",
           "options": [
-            "Gauja",
-            "Daugava only",
             "Venta only",
+            "Daugava only",
+            "Gauja",
             "Lielupe only"
           ],
-          "correct_index": 0,
+          "correct_index": 2,
           "explanation": "Gauja valley has castles and nature routes."
         },
         {
           "id": "lv_q08",
           "question": "What is sklandrausis?",
           "options": [
-            "Rye pastry with carrot and potato",
+            "Sausage",
             "Smoked fish",
             "Cheese",
-            "Sausage"
+            "Rye pastry with carrot and potato"
           ],
-          "correct_index": 0,
+          "correct_index": 3,
           "explanation": "It is a regional rye pastry."
         },
         {
@@ -763,36 +789,36 @@
           "id": "lv_q10",
           "question": "What currency is used in Latvia?",
           "options": [
-            "Euro",
             "Lats",
+            "Euro",
             "Krona",
             "Zloty"
           ],
-          "correct_index": 0,
+          "correct_index": 1,
           "explanation": "Latvia uses the euro."
         },
         {
           "id": "lv_q11",
           "question": "What should you check for rural trips?",
           "options": [
-            "Current bus and seasonal schedules",
-            "Only old maps",
             "Nothing",
+            "Only old maps",
+            "Current bus and seasonal schedules",
             "Metro timetable"
           ],
-          "correct_index": 0,
+          "correct_index": 2,
           "explanation": "Regional transport frequency varies."
         },
         {
           "id": "lv_q12",
           "question": "What does “Lūdzu” commonly mean?",
           "options": [
-            "Please / here you are",
+            "Sorry",
             "Good morning",
             "Station",
-            "Sorry"
+            "Please / here you are"
           ],
-          "correct_index": 0,
+          "correct_index": 3,
           "explanation": "Meaning depends on context."
         }
       ]

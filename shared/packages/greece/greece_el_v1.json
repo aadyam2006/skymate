@@ -4,11 +4,11 @@
     "destination_id": "greece",
     "name": "Greece",
     "country": "Greece",
-    "version": 1,
+    "version": 2,
     "schema_version": "1.0.0",
     "created_at": "2026-12-10T00:00:00Z",
     "size_bytes": 126976,
-    "checksum_sha256": "1ebac3e967c7b14c9ef818c3cdcae339056bc70612b39327639690f35c995e87",
+    "checksum_sha256": "478ac1ec4c16b698ea4cd6160b84606054b06d3a5ee06b904b86f0464d974cf6",
     "checksum_file": "greece_el_v1.sqlite",
     "coverage_scope": "country",
     "capabilities": {
@@ -69,7 +69,13 @@
         "Attica",
         "UNESCO archaeological site"
       ],
-      "source_id": "unesco"
+      "source_id": "unesco",
+      "image_asset": "images/gr_acropolis.webp",
+      "image_author": "Peter van der Sluijs",
+      "image_license": "CC BY-SA 3.0",
+      "image_license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "image_source_url": "https://commons.wikimedia.org/wiki/File:Athens_and_the_Acropolis_at_night.jpg",
+      "image_credit": "Peter van der Sluijs, CC BY-SA 3.0; “Athens and the Acropolis at night.jpg” — https://commons.wikimedia.org/wiki/File:Athens_and_the_Acropolis_at_night.jpg; license: https://creativecommons.org/licenses/by-sa/3.0"
     },
     {
       "id": "gr_ancient_agora",
@@ -311,7 +317,13 @@
       "description": "Layered dish commonly made with eggplant, minced meat and béchamel.",
       "where_to_try": "Tavernas nationwide",
       "dietary_notes": "Usually contains meat, dairy and wheat; recipes vary.",
-      "source_id": "food"
+      "source_id": "food",
+      "image_asset": "images/gr_moussaka.webp",
+      "image_author": "Key West Wedding Photography",
+      "image_license": "CC BY 2.0",
+      "image_license_url": "https://creativecommons.org/licenses/by/2.0",
+      "image_source_url": "https://commons.wikimedia.org/wiki/File:Moussaka_8.jpg",
+      "image_credit": "Key West Wedding Photography, CC BY 2.0; “Moussaka 8.jpg” — https://commons.wikimedia.org/wiki/File:Moussaka_8.jpg; license: https://creativecommons.org/licenses/by/2.0"
     },
     {
       "id": "gr_souvlaki",
@@ -677,6 +689,20 @@
       "title": "European emergency number 112 Greece",
       "url": "https://civilprotection.gov.gr/en/112",
       "checked_on": "2026-12-10"
+    },
+    {
+      "id": "image_gr_acropolis",
+      "title": "Wikimedia Commons image: Athens and the Acropolis at night.jpg",
+      "publisher": "Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:Athens_and_the_Acropolis_at_night.jpg",
+      "checked_on": "2026-12-09"
+    },
+    {
+      "id": "image_gr_moussaka",
+      "title": "Wikimedia Commons image: Moussaka 8.jpg",
+      "publisher": "Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:Moussaka_8.jpg",
+      "checked_on": "2026-12-09"
     }
   ],
   "quizzes": [
@@ -701,36 +727,36 @@
           "id": "el_q02",
           "question": "Which city is Greece’s capital?",
           "options": [
-            "Athens",
             "Thessaloniki",
+            "Athens",
             "Heraklion",
             "Patras"
           ],
-          "correct_index": 0,
+          "correct_index": 1,
           "explanation": "Athens is the capital."
         },
         {
           "id": "el_q03",
           "question": "What is moussaka commonly made with?",
           "options": [
-            "Eggplant, meat and béchamel",
-            "Fish and rice",
             "Lentils and bread",
+            "Fish and rice",
+            "Eggplant, meat and béchamel",
             "Only cheese"
           ],
-          "correct_index": 0,
+          "correct_index": 2,
           "explanation": "Common versions layer eggplant, meat and béchamel."
         },
         {
           "id": "el_q04",
           "question": "What should visitors plan for on island trips?",
           "options": [
-            "Ferry schedules and port connections",
+            "Mountain rail",
             "Only city metro",
             "No transport",
-            "Mountain rail"
+            "Ferry schedules and port connections"
           ],
-          "correct_index": 0,
+          "correct_index": 3,
           "explanation": "Island routes and service frequency vary."
         },
         {
@@ -749,36 +775,36 @@
           "id": "el_q06",
           "question": "Where is Meteora?",
           "options": [
-            "Thessaly",
             "Crete",
+            "Thessaly",
             "Attica",
             "Rhodes"
           ],
-          "correct_index": 0,
+          "correct_index": 1,
           "explanation": "Meteora is a monastic landscape in Thessaly."
         },
         {
           "id": "el_q07",
           "question": "What is spanakopita?",
           "options": [
-            "Spinach phyllo pie",
-            "Bean soup",
             "Grilled fish",
+            "Bean soup",
+            "Spinach phyllo pie",
             "Sweet yogurt"
           ],
-          "correct_index": 0,
+          "correct_index": 2,
           "explanation": "It is a spinach-filled phyllo pastry."
         },
         {
           "id": "el_q08",
           "question": "What is important in summer heat?",
           "options": [
-            "Water, shade and checking heat advice",
+            "Ignore warnings",
             "Avoid drinking water",
             "Hike at midday",
-            "Ignore warnings"
+            "Water, shade and checking heat advice"
           ],
-          "correct_index": 0,
+          "correct_index": 3,
           "explanation": "Heat can be severe; plan hydration and shade."
         },
         {
@@ -797,36 +823,36 @@
           "id": "el_q10",
           "question": "What is Santorini fava?",
           "options": [
-            "Yellow split-pea purée",
             "Fish soup",
+            "Yellow split-pea purée",
             "Cheese pastry",
             "Olive bread"
           ],
-          "correct_index": 0,
+          "correct_index": 1,
           "explanation": "It is a legume purée associated with Santorini."
         },
         {
           "id": "el_q11",
           "question": "What should visitors do at archaeological sites?",
           "options": [
-            "Follow site rules and protect remains",
-            "Touch and remove stones",
             "Climb barriers",
+            "Touch and remove stones",
+            "Follow site rules and protect remains",
             "Ignore closures"
           ],
-          "correct_index": 0,
+          "correct_index": 2,
           "explanation": "Archaeological sites are protected."
         },
         {
           "id": "el_q12",
           "question": "What does “Παρακαλώ” often mean?",
           "options": [
-            "Please / you’re welcome",
+            "I am lost",
             "Good morning",
             "Station",
-            "I am lost"
+            "Please / you’re welcome"
           ],
-          "correct_index": 0,
+          "correct_index": 3,
           "explanation": "Meaning depends on context."
         }
       ]

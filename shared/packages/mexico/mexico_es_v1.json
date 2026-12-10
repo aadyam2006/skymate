@@ -4,11 +4,11 @@
     "destination_id": "mexico",
     "name": "Mexico",
     "country": "Mexico",
-    "version": 1,
+    "version": 2,
     "schema_version": "1.0.0",
     "created_at": "2026-12-09T00:00:00Z",
     "size_bytes": 143360,
-    "checksum_sha256": "7f3c8a06b017cff1572bcfea14a9a8e7893ad0b681d80780f35820705d9b7e72",
+    "checksum_sha256": "47684ade3e6160a861ec74811f9dcd619a325bfea9b8e7e1e0f6cf68baf2b0e8",
     "checksum_file": "mexico_es_v1.sqlite",
     "capabilities": {
       "offline_fts": true,
@@ -73,7 +73,13 @@
         "historic centre",
         "UNESCO"
       ],
-      "source_id": "unesco_mexico_city"
+      "source_id": "unesco_mexico_city",
+      "image_asset": "images/historic_centre_mexico_city.webp",
+      "image_author": "Ralf Roletschek",
+      "image_license": "GFDL 1.2",
+      "image_license_url": "http://www.gnu.org/licenses/old-licenses/fdl-1.2.html",
+      "image_source_url": "https://commons.wikimedia.org/wiki/File:15-07-12-Mexico-D-F-RalfR-N3S_9012.jpg",
+      "image_credit": "Ralf Roletschek, GFDL 1.2; “15-07-12-Mexico-D-F-RalfR-N3S 9012.jpg” — https://commons.wikimedia.org/wiki/File:15-07-12-Mexico-D-F-RalfR-N3S_9012.jpg; license: http://www.gnu.org/licenses/old-licenses/fdl-1.2.html"
     },
     {
       "id": "teotihuacan",
@@ -288,7 +294,13 @@
       "description": "A broad family of dishes built around tortillas, with fillings, toppings and styles that vary by region and vendor.",
       "where_to_try": "Look for busy, well-kept local taquerías; ask what the filling and salsa contain.",
       "dietary_notes": "Often contain meat and may include dairy, gluten or shared-surface cross-contact. Confirm ingredients and preparation with the vendor.",
-      "source_id": "mexico_cuisine"
+      "source_id": "mexico_cuisine",
+      "image_asset": "images/tacos.webp",
+      "image_author": "Popo le Chien",
+      "image_license": "CC BY-SA 3.0",
+      "image_license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "image_source_url": "https://commons.wikimedia.org/wiki/File:Tacos_2.jpg",
+      "image_credit": "Popo le Chien, CC BY-SA 3.0; “Tacos 2.jpg” — https://commons.wikimedia.org/wiki/File:Tacos_2.jpg; license: https://creativecommons.org/licenses/by-sa/3.0"
     },
     {
       "id": "tamales",
@@ -496,24 +508,24 @@
           "id": "mx_q01",
           "question": "What is Mexico's national emergency number?",
           "options": [
-            "112",
             "911",
+            "112",
             "999",
             "311"
           ],
-          "correct_index": 1,
+          "correct_index": 0,
           "explanation": "Mexico's government identifies 911 as the single national emergency number."
         },
         {
           "id": "mx_q02",
           "question": "Which site is paired with the Historic Centre of Oaxaca on UNESCO's list?",
           "options": [
-            "Monte Albán",
             "Teotihuacan",
+            "Monte Albán",
             "Palenque",
             "Chichén Itzá"
           ],
-          "correct_index": 0,
+          "correct_index": 1,
           "explanation": "The UNESCO property includes the historic centre of Oaxaca and archaeological site of Monte Albán."
         },
         {
@@ -521,11 +533,11 @@
           "question": "Which archaeological city is in the Valley of Mexico?",
           "options": [
             "Palenque",
-            "Teotihuacan",
             "Guanajuato",
+            "Teotihuacan",
             "Xochimilco"
           ],
-          "correct_index": 1,
+          "correct_index": 2,
           "explanation": "Teotihuacan is a pre-Hispanic city in the Valley of Mexico."
         },
         {
@@ -534,10 +546,10 @@
           "options": [
             "Aguachile",
             "Tlayuda",
-            "Chiles en nogada",
-            "Cochinita pibil"
+            "Cochinita pibil",
+            "Chiles en nogada"
           ],
-          "correct_index": 2,
+          "correct_index": 3,
           "explanation": "Chiles en nogada is a Puebla-associated dish; recipes can vary and commonly include walnut sauce."
         },
         {
@@ -556,12 +568,12 @@
           "id": "mx_q06",
           "question": "Which region is closely associated with cochinita pibil?",
           "options": [
-            "Yucatán",
             "Oaxaca",
+            "Yucatán",
             "Puebla",
             "Chiapas"
           ],
-          "correct_index": 0,
+          "correct_index": 1,
           "explanation": "Cochinita pibil is associated with Yucatán; preparation differs among cooks."
         },
         {
@@ -569,23 +581,23 @@
           "question": "Which statement about Mexico's travel phrases is most accurate?",
           "options": [
             "One local language is used by everyone",
-            "Spanish is widely used, and many Indigenous languages are also spoken",
             "English is the only official travel language",
+            "Spanish is widely used, and many Indigenous languages are also spoken",
             "Every region uses identical local expressions"
           ],
-          "correct_index": 1,
+          "correct_index": 2,
           "explanation": "Mexico is multilingual; this pack's phrases are general Mexican Spanish, not a guide to all local languages."
         },
         {
           "id": "mx_q08",
           "question": "Which place is a protected coastal reserve in Quintana Roo?",
           "options": [
-            "Sian Ka'an",
+            "Puebla",
             "Monte Albán",
             "Guanajuato",
-            "Puebla"
+            "Sian Ka'an"
           ],
-          "correct_index": 0,
+          "correct_index": 3,
           "explanation": "Sian Ka'an is a UNESCO-listed protected natural area in Quintana Roo."
         },
         {
@@ -616,24 +628,24 @@
           "id": "mx_q11",
           "question": "What is a tlayuda associated with?",
           "options": [
-            "Oaxaca",
-            "Yucatán",
             "Chiapas",
+            "Yucatán",
+            "Oaxaca",
             "Baja California"
           ],
-          "correct_index": 0,
+          "correct_index": 2,
           "explanation": "Tlayudas are associated with Oaxacan cuisine, with toppings varying by cook."
         },
         {
           "id": "mx_q12",
           "question": "Why should travelers ask about food ingredients?",
           "options": [
-            "Recipes and allergens can vary by vendor",
+            "A translation removes cross-contact risk",
             "All food has the same ingredients nationwide",
             "A dish name guarantees it is vegetarian",
-            "A translation removes cross-contact risk"
+            "Recipes and allergens can vary by vendor"
           ],
-          "correct_index": 0,
+          "correct_index": 3,
           "explanation": "Recipes and preparation vary; travelers with dietary needs should confirm ingredients and cross-contact directly."
         }
       ]
@@ -832,6 +844,20 @@
       "title": "Mexico Government: What is the 9-1-1 emergency number?",
       "url": "https://www.gob.mx/911/articulos/que-es-el-911emergencias?idiom=es",
       "checked_on": "2026-12-09"
+    },
+    {
+      "id": "image_historic_centre_mexico_city",
+      "title": "Wikimedia Commons image: 15-07-12-Mexico-D-F-RalfR-N3S 9012.jpg",
+      "publisher": "Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:15-07-12-Mexico-D-F-RalfR-N3S_9012.jpg",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "image_tacos",
+      "title": "Wikimedia Commons image: Tacos 2.jpg",
+      "publisher": "Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:Tacos_2.jpg",
+      "checked_on": "2026-12-10"
     }
   ]
 }

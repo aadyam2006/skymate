@@ -4,11 +4,11 @@
     "destination_id": "switzerland",
     "name": "Switzerland",
     "country": "Switzerland",
-    "version": 1,
+    "version": 2,
     "schema_version": "1.0.0",
     "created_at": "2026-12-10T00:00:00Z",
     "size_bytes": 126976,
-    "checksum_sha256": "1803d5d8fff69a29041722987258d08d8e5c27eba2d7ea99d4e128c78b29d75b",
+    "checksum_sha256": "10ef184be44b3d17bb194c31b4ece3171f7fab9ba40389ea803750d4e4fc2dda",
     "checksum_file": "switzerland_de_v1.sqlite",
     "coverage_scope": "country",
     "capabilities": {
@@ -68,7 +68,13 @@
         "Bern",
         "UNESCO historic city"
       ],
-      "source_id": "unesco"
+      "source_id": "unesco",
+      "image_asset": "images/ch_bern.webp",
+      "image_author": "Geri340",
+      "image_license": "CC BY-SA 3.0",
+      "image_license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "image_source_url": "https://commons.wikimedia.org/wiki/File:Bern_in_Winter_02.JPG",
+      "image_credit": "Geri340, CC BY-SA 3.0; “Bern in Winter 02.JPG” — https://commons.wikimedia.org/wiki/File:Bern_in_Winter_02.JPG; license: https://creativecommons.org/licenses/by-sa/3.0"
     },
     {
       "id": "ch_zurich",
@@ -310,7 +316,13 @@
       "description": "Melted cheese shared from a pot and eaten with bread.",
       "where_to_try": "Mountain restaurants and city eateries",
       "dietary_notes": "Contains dairy; often includes alcohol. Ask about ingredients.",
-      "source_id": "food"
+      "source_id": "food",
+      "image_asset": "images/ch_fondue.webp",
+      "image_author": "EquatorialSky at English Wikipedia",
+      "image_license": "Public domain",
+      "image_license_url": "https://commons.wikimedia.org/wiki/File:Full_cheese_fondue_set_-_in_Switzerland.JPG",
+      "image_source_url": "https://commons.wikimedia.org/wiki/File:Full_cheese_fondue_set_-_in_Switzerland.JPG",
+      "image_credit": "EquatorialSky at English Wikipedia, Public domain; “Full cheese fondue set - in Switzerland.JPG” — https://commons.wikimedia.org/wiki/File:Full_cheese_fondue_set_-_in_Switzerland.JPG; license: https://commons.wikimedia.org/wiki/File:Full_cheese_fondue_set_-_in_Switzerland.JPG"
     },
     {
       "id": "ch_raclette",
@@ -658,6 +670,20 @@
       "title": "Swiss emergency numbers",
       "url": "https://www.ch.ch/en/safety-and-justice/police/emergency-numbers/",
       "checked_on": "2026-12-10"
+    },
+    {
+      "id": "image_ch_bern",
+      "title": "Wikimedia Commons image: Bern in Winter 02.JPG",
+      "publisher": "Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:Bern_in_Winter_02.JPG",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "image_ch_fondue",
+      "title": "Wikimedia Commons image: Full cheese fondue set - in Switzerland.JPG",
+      "publisher": "Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:Full_cheese_fondue_set_-_in_Switzerland.JPG",
+      "checked_on": "2026-12-10"
     }
   ],
   "quizzes": [
@@ -682,36 +708,36 @@
           "id": "ch_q02",
           "question": "What currency does Switzerland use?",
           "options": [
-            "Swiss franc",
             "Euro",
+            "Swiss franc",
             "Austrian schilling",
             "Czech koruna"
           ],
-          "correct_index": 0,
+          "correct_index": 1,
           "explanation": "Switzerland uses CHF."
         },
         {
           "id": "ch_q03",
           "question": "Which languages are national languages?",
           "options": [
-            "German, French, Italian and Romansh",
-            "German only",
             "French and Italian only",
+            "German only",
+            "German, French, Italian and Romansh",
             "English and German"
           ],
-          "correct_index": 0,
+          "correct_index": 2,
           "explanation": "Switzerland has four national languages."
         },
         {
           "id": "ch_q04",
           "question": "What does “Danke” mean?",
           "options": [
-            "Thank you",
+            "Help",
             "Goodbye",
             "Station",
-            "Help"
+            "Thank you"
           ],
-          "correct_index": 0,
+          "correct_index": 3,
           "explanation": "Danke means thank you in German."
         },
         {
@@ -730,36 +756,36 @@
           "id": "ch_q06",
           "question": "What should hikers check before Alpine travel?",
           "options": [
-            "Current weather and route conditions",
             "Only hotel hours",
+            "Current weather and route conditions",
             "Nothing",
             "An old forecast"
           ],
-          "correct_index": 0,
+          "correct_index": 1,
           "explanation": "Mountain conditions change quickly."
         },
         {
           "id": "ch_q07",
           "question": "Where is the Old City of Bern?",
           "options": [
-            "In Switzerland",
-            "In Austria",
             "In Germany",
+            "In Austria",
+            "In Switzerland",
             "In France"
           ],
-          "correct_index": 0,
+          "correct_index": 2,
           "explanation": "Bern’s Old City is a Swiss UNESCO site."
         },
         {
           "id": "ch_q08",
           "question": "What is cheese fondue?",
           "options": [
-            "Melted cheese shared from a pot",
+            "Sweet tart",
             "Cold soup",
             "Potato cake",
-            "Sweet tart"
+            "Melted cheese shared from a pot"
           ],
-          "correct_index": 0,
+          "correct_index": 3,
           "explanation": "Fondue is melted cheese eaten with bread."
         },
         {
@@ -778,36 +804,36 @@
           "id": "ch_q10",
           "question": "What does “Bitte” often mean?",
           "options": [
-            "Please / here you are",
             "Good morning",
+            "Please / here you are",
             "Station",
             "Sorry"
           ],
-          "correct_index": 0,
+          "correct_index": 1,
           "explanation": "Meaning depends on context."
         },
         {
           "id": "ch_q11",
           "question": "Why check rail schedules before trips?",
           "options": [
-            "Connections and mountain services vary",
-            "All trains run every minute",
             "No reservations exist",
+            "All trains run every minute",
+            "Connections and mountain services vary",
             "Rail is unavailable"
           ],
-          "correct_index": 0,
+          "correct_index": 2,
           "explanation": "Use current operator information."
         },
         {
           "id": "ch_q12",
           "question": "What should visitors know about Swiss language regions?",
           "options": [
-            "Language changes by region",
+            "Languages do not affect travel",
             "Every region uses the same dialect",
             "Only English is spoken",
-            "Languages do not affect travel"
+            "Language changes by region"
           ],
-          "correct_index": 0,
+          "correct_index": 3,
           "explanation": "Use local information for the region you visit."
         }
       ]

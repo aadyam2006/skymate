@@ -4,11 +4,11 @@
     "destination_id": "india",
     "name": "India",
     "country": "India",
-    "version": 1,
+    "version": 2,
     "schema_version": "1.0.0",
     "created_at": "2026-12-09T00:00:00Z",
     "size_bytes": 131072,
-    "checksum_sha256": "ad171a9bf137816d6e98dee55142daa3e00548a643dcc0ef5afdb8112c6e2d25",
+    "checksum_sha256": "22d7ea4b25fa1bf27a31720f478fc5820ebaf08d910afe1a544a29b52c60053a",
     "checksum_file": "india_in_v1.sqlite",
     "capabilities": {
       "offline_fts": true,
@@ -71,7 +71,13 @@
         "Agra",
         "mughal mausoleum",
         "India"
-      ]
+      ],
+      "image_asset": "images/taj_mahal.webp",
+      "image_author": "Yann ; edited by Jim Carter",
+      "image_license": "CC BY-SA 4.0",
+      "image_license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "image_source_url": "https://commons.wikimedia.org/wiki/File:Taj_Mahal_(Edited).jpeg",
+      "image_credit": "Yann ; edited by Jim Carter, CC BY-SA 4.0; “Taj Mahal (Edited).jpeg” — https://commons.wikimedia.org/wiki/File:Taj_Mahal_(Edited).jpeg; license: https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "agra_fort",
@@ -270,7 +276,13 @@
       "category": "South Indian breakfast",
       "description": "A crisp fermented rice-and-lentil crepe commonly filled with spiced potato; served with chutneys and sambar.",
       "where_to_try": "South India; ask local restaurants for regional varieties.",
-      "dietary_notes": "Usually vegetarian; batter and fillings vary, and shared griddles may cause cross-contact."
+      "dietary_notes": "Usually vegetarian; batter and fillings vary, and shared griddles may cause cross-contact.",
+      "image_asset": "images/masala_dosa.webp",
+      "image_author": "Asif Saleh",
+      "image_license": "CC BY-SA 4.0",
+      "image_license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "image_source_url": "https://commons.wikimedia.org/wiki/File:Chicken_Masala_Dosa.jpg",
+      "image_credit": "Asif Saleh, CC BY-SA 4.0; “Chicken Masala Dosa.jpg” — https://commons.wikimedia.org/wiki/File:Chicken_Masala_Dosa.jpg; license: https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "litti_chokha",
@@ -465,36 +477,36 @@
           "id": "in_q02",
           "question": "Which UNESCO site was the capital of the Vijayanagara Empire?",
           "options": [
-            "Hampi",
             "Sanchi",
+            "Hampi",
             "Konark",
             "Ajanta"
           ],
-          "correct_index": 0,
+          "correct_index": 1,
           "explanation": "Hampi was the former capital of the Vijayanagara Empire."
         },
         {
           "id": "in_q03",
           "question": "Which caves are known for Buddhist paintings and rock-cut architecture?",
           "options": [
-            "Ajanta",
-            "Elephanta only",
             "Udayagiri in Odisha only",
+            "Elephanta only",
+            "Ajanta",
             "Badami only"
           ],
-          "correct_index": 0,
+          "correct_index": 2,
           "explanation": "Ajanta is a UNESCO-listed group of Buddhist rock-cut caves."
         },
         {
           "id": "in_q04",
           "question": "Which national park is in Assam?",
           "options": [
-            "Kaziranga",
+            "Periyar",
             "Gir",
             "Ranthambore",
-            "Periyar"
+            "Kaziranga"
           ],
-          "correct_index": 0,
+          "correct_index": 3,
           "explanation": "Kaziranga National Park is in Assam."
         },
         {
@@ -513,36 +525,36 @@
           "id": "in_q06",
           "question": "What is India’s national emergency number?",
           "options": [
-            "112",
             "911",
+            "112",
             "999",
             "110"
           ],
-          "correct_index": 0,
+          "correct_index": 1,
           "explanation": "112 is India’s national emergency response number."
         },
         {
           "id": "in_q07",
           "question": "Which dish is associated with Odisha?",
           "options": [
-            "Pakhala bhata",
-            "Dhokla",
             "Litti chokha",
+            "Dhokla",
+            "Pakhala bhata",
             "Appam"
           ],
-          "correct_index": 0,
+          "correct_index": 2,
           "explanation": "Pakhala bhata is a traditional Odisha rice dish."
         },
         {
           "id": "in_q08",
           "question": "What should visitors do before photographing a ceremony or person?",
           "options": [
-            "Ask permission and follow local guidance",
+            "Ignore posted rules",
             "Assume it is allowed",
             "Use flash from close range",
-            "Ignore posted rules"
+            "Ask permission and follow local guidance"
           ],
-          "correct_index": 0,
+          "correct_index": 3,
           "explanation": "Ask first and follow any posted or community rules."
         },
         {
@@ -561,36 +573,36 @@
           "id": "in_q10",
           "question": "What does “paani” mean in the Hindi phrase list?",
           "options": [
-            "Water",
             "Station",
+            "Water",
             "Help",
             "Thank you"
           ],
-          "correct_index": 0,
+          "correct_index": 1,
           "explanation": "Paani means water in Hindi."
         },
         {
           "id": "in_q11",
           "question": "When is it safest to rely on current park safari dates?",
           "options": [
-            "After checking the park authority’s latest information",
-            "Based on a year-old blog",
             "Assume every zone is open daily",
+            "Based on a year-old blog",
+            "After checking the park authority’s latest information",
             "Ask an unlicensed reseller only"
           ],
-          "correct_index": 0,
+          "correct_index": 2,
           "explanation": "Protected-area access and seasons can change; check the official authority."
         },
         {
           "id": "in_q12",
           "question": "What time zone is used across India for official standard time?",
           "options": [
-            "India Standard Time (IST)",
+            "JST",
             "CET",
             "PST",
-            "JST"
+            "India Standard Time (IST)"
           ],
-          "correct_index": 0,
+          "correct_index": 3,
           "explanation": "India uses India Standard Time as its standard time zone."
         }
       ]
@@ -767,6 +779,20 @@
       "title": "Emergency Response Support System 112 India",
       "url": "https://112.gov.in/",
       "checked_on": "2026-12-09"
+    },
+    {
+      "id": "image_taj_mahal",
+      "title": "Wikimedia Commons image: Taj Mahal (Edited).jpeg",
+      "publisher": "Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:Taj_Mahal_(Edited).jpeg",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "image_masala_dosa",
+      "title": "Wikimedia Commons image: Chicken Masala Dosa.jpg",
+      "publisher": "Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:Chicken_Masala_Dosa.jpg",
+      "checked_on": "2026-12-10"
     }
   ]
 }

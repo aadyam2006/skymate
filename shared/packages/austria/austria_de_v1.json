@@ -4,11 +4,11 @@
     "destination_id": "austria",
     "name": "Austria",
     "country": "Austria",
-    "version": 1,
+    "version": 2,
     "schema_version": "1.0.0",
     "created_at": "2026-12-10T00:00:00Z",
     "size_bytes": 122880,
-    "checksum_sha256": "f90c0ee8d57af24700ff1bf279f8464787045f4883964d9ca219f820ba0daa05",
+    "checksum_sha256": "646bbcb54cc73c1c0c3b817543cff1e2b08b2859af9a83a5cf07e2fa71173085",
     "checksum_file": "austria_de_v1.sqlite",
     "coverage_scope": "country",
     "capabilities": {
@@ -68,7 +68,13 @@
         "Vienna",
         "UNESCO historic centre"
       ],
-      "source_id": "unesco"
+      "source_id": "unesco",
+      "image_asset": "images/at_vienna.webp",
+      "image_author": "Aleksandra Stojićević",
+      "image_license": "CC BY-SA 4.0",
+      "image_license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "image_source_url": "https://commons.wikimedia.org/wiki/File:Innere_Stadt,_Vienna.jpg",
+      "image_credit": "Aleksandra Stojićević, CC BY-SA 4.0; “Innere Stadt, Vienna.jpg” — https://commons.wikimedia.org/wiki/File:Innere_Stadt,_Vienna.jpg; license: https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "at_schonbrunn",
@@ -310,7 +316,13 @@
       "description": "Breaded cutlet traditionally made from veal, often served with potato sides.",
       "where_to_try": "Viennese restaurants",
       "dietary_notes": "Traditional veal version; breading contains wheat and egg.",
-      "source_id": "food"
+      "source_id": "food",
+      "image_asset": "images/at_schnitzel.webp",
+      "image_author": "Silar",
+      "image_license": "CC BY-SA 4.0",
+      "image_license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "image_source_url": "https://commons.wikimedia.org/wiki/File:02023_1226_Wiener_Schnitzel.jpg",
+      "image_credit": "Silar, CC BY-SA 4.0; “02023 1226 Wiener Schnitzel.jpg” — https://commons.wikimedia.org/wiki/File:02023_1226_Wiener_Schnitzel.jpg; license: https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "at_tafelspitz",
@@ -652,6 +664,20 @@
       "title": "Austria by train",
       "url": "https://www.austria.info/en-us/planning/austria-by-train/",
       "checked_on": "2026-12-10"
+    },
+    {
+      "id": "image_at_vienna",
+      "title": "Wikimedia Commons image: Innere Stadt, Vienna.jpg",
+      "publisher": "Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:Innere_Stadt,_Vienna.jpg",
+      "checked_on": "2026-12-09"
+    },
+    {
+      "id": "image_at_schnitzel",
+      "title": "Wikimedia Commons image: 02023 1226 Wiener Schnitzel.jpg",
+      "publisher": "Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:02023_1226_Wiener_Schnitzel.jpg",
+      "checked_on": "2026-12-09"
     }
   ],
   "quizzes": [
@@ -676,36 +702,36 @@
           "id": "de_q02",
           "question": "Which city is Austria’s capital?",
           "options": [
-            "Vienna",
             "Salzburg",
+            "Vienna",
             "Graz",
             "Linz"
           ],
-          "correct_index": 0,
+          "correct_index": 1,
           "explanation": "Vienna is the capital."
         },
         {
           "id": "de_q03",
           "question": "What is Wiener Schnitzel?",
           "options": [
-            "Breaded cutlet",
-            "Cheese noodle",
             "Apple tart",
+            "Cheese noodle",
+            "Breaded cutlet",
             "Potato soup"
           ],
-          "correct_index": 0,
+          "correct_index": 2,
           "explanation": "It is a breaded cutlet, traditionally veal."
         },
         {
           "id": "de_q04",
           "question": "Which city has a UNESCO-listed historic centre?",
           "options": [
-            "Salzburg",
+            "Klagenfurt",
             "Bregenz",
             "Linz",
-            "Klagenfurt"
+            "Salzburg"
           ],
-          "correct_index": 0,
+          "correct_index": 3,
           "explanation": "Salzburg’s historic centre is listed by UNESCO."
         },
         {
@@ -724,36 +750,36 @@
           "id": "de_q06",
           "question": "What should hikers check before an Alpine trip?",
           "options": [
-            "Current weather and trail status",
             "Only restaurant hours",
+            "Current weather and trail status",
             "Nothing",
             "An old map"
           ],
-          "correct_index": 0,
+          "correct_index": 1,
           "explanation": "Mountain conditions and services change."
         },
         {
           "id": "de_q07",
           "question": "What is Kaiserschmarrn?",
           "options": [
-            "Shredded sweet pancake",
-            "Beef soup",
             "Cheese",
+            "Beef soup",
+            "Shredded sweet pancake",
             "Sausage"
           ],
-          "correct_index": 0,
+          "correct_index": 2,
           "explanation": "It is a sweet shredded pancake."
         },
         {
           "id": "de_q08",
           "question": "Which river valley is known for vineyards and villages?",
           "options": [
-            "Wachau",
+            "Inn Valley",
             "Tyrol",
             "Vorarlberg",
-            "Inn Valley"
+            "Wachau"
           ],
-          "correct_index": 0,
+          "correct_index": 3,
           "explanation": "Wachau is a Danube cultural landscape."
         },
         {
@@ -772,36 +798,36 @@
           "id": "de_q10",
           "question": "What does “Bitte” often mean?",
           "options": [
-            "Please / here you are",
             "Good morning",
+            "Please / here you are",
             "Station",
             "Sorry"
           ],
-          "correct_index": 0,
+          "correct_index": 1,
           "explanation": "Meaning depends on context."
         },
         {
           "id": "de_q11",
           "question": "Why check seasonal lift and hut schedules?",
           "options": [
-            "Services may not operate year-round",
-            "They never close",
             "They are all free",
+            "They never close",
+            "Services may not operate year-round",
             "They do not affect travel"
           ],
-          "correct_index": 0,
+          "correct_index": 2,
           "explanation": "Mountain services vary by season."
         },
         {
           "id": "de_q12",
           "question": "What is Käsespätzle?",
           "options": [
-            "Cheese noodles",
+            "Fish soup",
             "Apple pastry",
             "Beef dish",
-            "Fish soup"
+            "Cheese noodles"
           ],
-          "correct_index": 0,
+          "correct_index": 3,
           "explanation": "It is a cheese noodle dish."
         }
       ]

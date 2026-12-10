@@ -4,11 +4,11 @@
     "destination_id": "denmark",
     "name": "Denmark",
     "country": "Denmark",
-    "version": 1,
+    "version": 2,
     "schema_version": "1.0.0",
     "created_at": "2026-12-10T00:00:00Z",
     "size_bytes": 122880,
-    "checksum_sha256": "cdf7de8d01b49b5106d70cf4d03393d1a50268ce411e3ae25bace28e71908b52",
+    "checksum_sha256": "655a43f16947a5d69049ad2d4b093e9457bb3b2884057f03634a0987e81bf111",
     "checksum_file": "denmark_da_v1.sqlite",
     "coverage_scope": "country",
     "capabilities": {
@@ -68,7 +68,13 @@
         "Copenhagen",
         "Harbour district"
       ],
-      "source_id": "tourism"
+      "source_id": "tourism",
+      "image_asset": "images/dk_nyhavn.webp",
+      "image_author": "Moahim",
+      "image_license": "CC BY-SA 4.0",
+      "image_license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "image_source_url": "https://commons.wikimedia.org/wiki/File:2018_-_Nyhavn_on_sunset.jpg",
+      "image_credit": "Moahim, CC BY-SA 4.0; “2018 - Nyhavn on sunset.jpg” — https://commons.wikimedia.org/wiki/File:2018_-_Nyhavn_on_sunset.jpg; license: https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "dk_tivoli",
@@ -268,7 +274,13 @@
       "description": "Rye bread topped with fish, egg, meat or vegetables.",
       "where_to_try": "Lunch cafés",
       "dietary_notes": "Usually contains rye/gluten; toppings may contain fish, shellfish, egg or dairy.",
-      "source_id": "food"
+      "source_id": "food",
+      "image_asset": "images/dk_smorrebrod.webp",
+      "image_author": "Nillerdk",
+      "image_license": "CC BY 3.0",
+      "image_license_url": "https://creativecommons.org/licenses/by/3.0",
+      "image_source_url": "https://commons.wikimedia.org/wiki/File:Sm%C3%B8rrebr%C3%B8d_2.jpg",
+      "image_credit": "Nillerdk, CC BY 3.0; “Smørrebrød 2.jpg” — https://commons.wikimedia.org/wiki/File:Sm%C3%B8rrebr%C3%B8d_2.jpg; license: https://creativecommons.org/licenses/by/3.0"
     },
     {
       "id": "dk_stegt_flaesk",
@@ -583,6 +595,20 @@
       "title": "Danish Police: Emergency number 112",
       "url": "https://politi.dk/en/contact-the-police/emergency-112",
       "checked_on": "2026-12-10"
+    },
+    {
+      "id": "image_dk_nyhavn",
+      "title": "Wikimedia Commons image: 2018 - Nyhavn on sunset.jpg",
+      "publisher": "Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:2018_-_Nyhavn_on_sunset.jpg",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "image_dk_smorrebrod",
+      "title": "Wikimedia Commons image: Smørrebrød 2.jpg",
+      "publisher": "Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:Sm%C3%B8rrebr%C3%B8d_2.jpg",
+      "checked_on": "2026-12-10"
     }
   ],
   "quizzes": [
@@ -607,36 +633,36 @@
           "id": "da_q02",
           "question": "What is smørrebrød?",
           "options": [
-            "Open-faced sandwich",
             "Soup",
+            "Open-faced sandwich",
             "Pastry",
             "Fish stew"
           ],
-          "correct_index": 0,
+          "correct_index": 1,
           "explanation": "It is an open-faced sandwich, often on rye."
         },
         {
           "id": "da_q03",
           "question": "Which city is Denmark’s capital?",
           "options": [
-            "Copenhagen",
-            "Aarhus",
             "Odense",
+            "Aarhus",
+            "Copenhagen",
             "Aalborg"
           ],
-          "correct_index": 0,
+          "correct_index": 2,
           "explanation": "Copenhagen is the capital."
         },
         {
           "id": "da_q04",
           "question": "Which UNESCO castle is in Helsingør?",
           "options": [
-            "Kronborg",
+            "Egeskov",
             "Rosenborg",
             "Amalienborg",
-            "Egeskov"
+            "Kronborg"
           ],
-          "correct_index": 0,
+          "correct_index": 3,
           "explanation": "Kronborg is a World Heritage property."
         },
         {
@@ -655,36 +681,36 @@
           "id": "da_q06",
           "question": "What should pedestrians watch for?",
           "options": [
-            "Bicycles and cycle lanes",
             "Only boats",
+            "Bicycles and cycle lanes",
             "Reindeer",
             "Nothing"
           ],
-          "correct_index": 0,
+          "correct_index": 1,
           "explanation": "Cycling is common in Danish cities."
         },
         {
           "id": "da_q07",
           "question": "What should you do before a tidal-flat walk?",
           "options": [
-            "Use authorized guidance and check tides",
-            "Walk at any time",
             "Ignore weather",
+            "Walk at any time",
+            "Use authorized guidance and check tides",
             "Leave marked routes"
           ],
-          "correct_index": 0,
+          "correct_index": 2,
           "explanation": "Tides can make the Wadden Sea hazardous."
         },
         {
           "id": "da_q08",
           "question": "Which town is associated with Hans Christian Andersen?",
           "options": [
-            "Odense",
+            "Esbjerg",
             "Aarhus",
             "Aalborg",
-            "Esbjerg"
+            "Odense"
           ],
-          "correct_index": 0,
+          "correct_index": 3,
           "explanation": "Odense is on Funen."
         },
         {
@@ -703,36 +729,36 @@
           "id": "da_q10",
           "question": "What is an æbleskive?",
           "options": [
-            "Round pancake-like pastry",
             "Fish",
+            "Round pancake-like pastry",
             "Cheese",
             "Rye loaf"
           ],
-          "correct_index": 0,
+          "correct_index": 1,
           "explanation": "It is a seasonal sweet."
         },
         {
           "id": "da_q11",
           "question": "What should you check for Bornholm?",
           "options": [
-            "Ferry or flight schedules",
-            "Metro schedules",
             "Mountain passes",
+            "Metro schedules",
+            "Ferry or flight schedules",
             "No travel details"
           ],
-          "correct_index": 0,
+          "correct_index": 2,
           "explanation": "Island transport needs advance planning."
         },
         {
           "id": "da_q12",
           "question": "What is beyond this guide’s scope?",
           "options": [
-            "Greenland and Faroe Islands detail",
+            "Bornholm",
             "Copenhagen",
             "Odense",
-            "Bornholm"
+            "Greenland and Faroe Islands detail"
           ],
-          "correct_index": 0,
+          "correct_index": 3,
           "explanation": "This guide focuses on Denmark proper."
         }
       ]

@@ -4,11 +4,11 @@
     "destination_id": "brazil",
     "name": "Brazil",
     "country": "Brazil",
-    "version": 1,
+    "version": 2,
     "schema_version": "1.0.0",
     "created_at": "2026-12-09T00:00:00Z",
     "size_bytes": 139264,
-    "checksum_sha256": "fd8fc4af392ab06d6d159cbdc5d896ae890a6f15ece79bfdf5990b2dbcc7156b",
+    "checksum_sha256": "9d65e79b9f4e7a329a8608d5b9d14df7707448fa93d5d835f4cfcddf6d52b1e4",
     "checksum_file": "brazil_br_v1.sqlite",
     "capabilities": {
       "offline_fts": true,
@@ -73,7 +73,13 @@
         "urban cultural landscape",
         "Brazil"
       ],
-      "source_id": "visitbrasil_rio"
+      "source_id": "visitbrasil_rio",
+      "image_asset": "images/rio_de_janeiro.webp",
+      "image_author": "Dlaurini",
+      "image_license": "CC BY-SA 4.0",
+      "image_license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "image_source_url": "https://commons.wikimedia.org/wiki/File:Rio_de_Janeiro-Vista_do_Arpoador.jpg",
+      "image_credit": "Dlaurini, CC BY-SA 4.0; “Rio de Janeiro-Vista do Arpoador.jpg” — https://commons.wikimedia.org/wiki/File:Rio_de_Janeiro-Vista_do_Arpoador.jpg; license: https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "iguacu_falls",
@@ -282,7 +288,13 @@
       "description": "A regional soup commonly associated with the Amazon, made with tucupi, jambu and other locally varied ingredients.",
       "where_to_try": "Northern Brazil, especially Belém and Manaus markets.",
       "dietary_notes": "Often contains shrimp; ask about seafood and other ingredients.",
-      "source_id": "visitbrasil_foods"
+      "source_id": "visitbrasil_foods",
+      "image_asset": "images/tacaca.webp",
+      "image_author": "Ajmcbarreto",
+      "image_license": "CC BY-SA 4.0",
+      "image_license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "image_source_url": "https://commons.wikimedia.org/wiki/File:Tacac%C3%A1_03.jpg",
+      "image_credit": "Ajmcbarreto, CC BY-SA 4.0; “Tacacá 03.jpg” — https://commons.wikimedia.org/wiki/File:Tacac%C3%A1_03.jpg; license: https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "acai",
@@ -473,24 +485,24 @@
           "id": "br_q01",
           "question": "Where is Iguaçu National Park?",
           "options": [
-            "Bahia",
-            "Goiás",
             "Paraná",
+            "Goiás",
+            "Bahia",
             "Acre"
           ],
-          "correct_index": 2,
+          "correct_index": 0,
           "explanation": "Iguaçu National Park is in Paraná, near Foz do Iguaçu."
         },
         {
           "id": "br_q02",
           "question": "Which city is Brazil’s purpose-planned modernist capital?",
           "options": [
-            "Brasília",
             "Salvador",
+            "Brasília",
             "Manaus",
             "Recife"
           ],
-          "correct_index": 0,
+          "correct_index": 1,
           "explanation": "Brasília became Brazil’s capital in 1960 and is recognized by UNESCO for its urban planning."
         },
         {
@@ -499,10 +511,10 @@
           "options": [
             "Pão de queijo",
             "Chimarrão",
-            "Tacacá",
-            "Acarajé"
+            "Acarajé",
+            "Tacacá"
           ],
-          "correct_index": 3,
+          "correct_index": 2,
           "explanation": "Acarajé is an important Bahian food tradition with deep cultural and religious significance."
         },
         {
@@ -510,23 +522,23 @@
           "question": "What is the official language of Brazil?",
           "options": [
             "Spanish",
-            "Portuguese",
+            "French",
             "English",
-            "French"
+            "Portuguese"
           ],
-          "correct_index": 1,
+          "correct_index": 3,
           "explanation": "Portuguese is Brazil’s official language."
         },
         {
           "id": "br_q05",
           "question": "Which emergency number connects to SAMU ambulance service?",
           "options": [
-            "911",
             "192",
+            "911",
             "999",
             "110"
           ],
-          "correct_index": 1,
+          "correct_index": 0,
           "explanation": "SAMU is reached by dialing 192 in Brazil."
         },
         {
@@ -534,23 +546,23 @@
           "question": "Which region is known for pão de queijo?",
           "options": [
             "Amazonas",
-            "Roraima",
+            "Minas Gerais",
             "Amapá",
-            "Minas Gerais"
+            "Roraima"
           ],
-          "correct_index": 3,
+          "correct_index": 1,
           "explanation": "Pão de queijo is strongly associated with Minas Gerais."
         },
         {
           "id": "br_q07",
           "question": "What should you check before a Pantanal wildlife trip?",
           "options": [
-            "Season, access and operator guidance",
-            "Assume all roads are open",
             "Feed wildlife",
+            "Assume all roads are open",
+            "Season, access and operator guidance",
             "Travel without a guide in protected areas"
           ],
-          "correct_index": 0,
+          "correct_index": 2,
           "explanation": "Seasonal conditions affect access; use a responsible local operator."
         },
         {
@@ -559,22 +571,22 @@
           "options": [
             "Photograph everyone closely",
             "Touch ceremonial objects",
-            "Ask before photographing and follow local guidance",
-            "Ignore access limits"
+            "Ignore access limits",
+            "Ask before photographing and follow local guidance"
           ],
-          "correct_index": 2,
+          "correct_index": 3,
           "explanation": "Ask permission and respect event-specific rules."
         },
         {
           "id": "br_q09",
           "question": "How should a visitor handle an unlisted taxi fare?",
           "options": [
-            "Assume the price is fixed everywhere",
+            "Confirm fare and destination before the trip",
             "Wait until arrival to negotiate",
             "Rely on an old screenshot",
-            "Confirm fare and destination before the trip"
+            "Assume the price is fixed everywhere"
           ],
-          "correct_index": 3,
+          "correct_index": 0,
           "explanation": "Transport prices and systems vary by city; clarify the terms before travel."
         },
         {
@@ -605,12 +617,12 @@
           "id": "br_q12",
           "question": "Why do Lençóis Maranhenses lagoons change seasonally?",
           "options": [
-            "They depend on rainfall and local conditions",
+            "They are underground springs",
             "They are permanent swimming pools",
             "They are filled by a city water system",
-            "They are underground springs"
+            "They depend on rainfall and local conditions"
           ],
-          "correct_index": 0,
+          "correct_index": 3,
           "explanation": "The lagoon landscape is seasonal; check current conditions before planning."
         }
       ]
@@ -828,6 +840,20 @@
       "id": "health",
       "title": "Brazil Ministry of Health: Traveler health services",
       "url": "https://www.gov.br/saude/pt-br/assuntos/saude-de-a-a-z/s/saude-do-viajante/durante-sua-estadia",
+      "checked_on": "2026-12-09"
+    },
+    {
+      "id": "image_rio_de_janeiro",
+      "title": "Wikimedia Commons image: Rio de Janeiro-Vista do Arpoador.jpg",
+      "publisher": "Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:Rio_de_Janeiro-Vista_do_Arpoador.jpg",
+      "checked_on": "2026-12-09"
+    },
+    {
+      "id": "image_tacaca",
+      "title": "Wikimedia Commons image: Tacacá 03.jpg",
+      "publisher": "Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:Tacac%C3%A1_03.jpg",
       "checked_on": "2026-12-09"
     }
   ]

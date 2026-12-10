@@ -8,6 +8,8 @@
     "./packages/bali_id_v1.json",
     "./packages/brazil_br_v1.json",
     "./packages/canada_ca_v1.json",
+    "./packages/chile_cl_v1.json",
+    "./packages/china_cn_v1.json",
     "./packages/czechia_cs_v1.json",
     "./packages/denmark_da_v1.json",
     "./packages/dubai_ae_v1.json",
@@ -20,8 +22,10 @@
     "./packages/greece_el_v1.json",
     "./packages/iceland_is_v1.json",
     "./packages/india_in_v1.json",
+    "./packages/indonesia_id_v1.json",
     "./packages/ireland_en_v1.json",
     "./packages/italy_it_v1.json",
+    "./packages/japan_jp_v1.json",
     "./packages/latvia_lv_v1.json",
     "./packages/lithuania_lt_v1.json",
     "./packages/london_uk_v1.json",
@@ -34,24 +38,57 @@
     "./packages/poland_pl_v1.json",
     "./packages/portugal_pt_v1.json",
     "./packages/rome_it_v1.json",
+    "./packages/singapore_sg_v1.json",
     "./packages/south_africa_en_v1.json",
+    "./packages/south_korea_kr_v1.json",
     "./packages/spain_es_v1.json",
     "./packages/sweden_sv_v1.json",
     "./packages/switzerland_de_v1.json",
     "./packages/thailand_th_v1.json",
-    "./packages/tokyo_jp_v1.json"
+    "./packages/tokyo_jp_v1.json",
+    "./packages/vietnam_vn_v1.json"
   ],
   "assets": [
     "./guide-images/akihabara-night.jpg",
+    "./guide-images/argentina_asado.webp",
+    "./guide-images/argentina_buenos_aires.webp",
+    "./guide-images/australia_avo_toast.webp",
+    "./guide-images/australia_sydney_opera_house.webp",
+    "./guide-images/austria_at_schnitzel.webp",
+    "./guide-images/austria_at_vienna.webp",
     "./guide-images/bali_nasi_goreng.jpg",
     "./guide-images/bali_tanah_lot.jpg",
     "./guide-images/bali_tegallalang_rice.jpg",
     "./guide-images/bali_uluwatu_temple.jpg",
+    "./guide-images/brazil_rio_de_janeiro.webp",
+    "./guide-images/brazil_tacaca.webp",
+    "./guide-images/canada_banff_national_park.webp",
+    "./guide-images/canada_poutine.webp",
+    "./guide-images/chile_pastel_choclo.webp",
+    "./guide-images/chile_torres_paine.webp",
+    "./guide-images/china_great_wall.webp",
+    "./guide-images/china_peking_duck.webp",
+    "./guide-images/czechia_cz_prague.webp",
+    "./guide-images/czechia_cz_svickova.webp",
+    "./guide-images/denmark_dk_nyhavn.webp",
+    "./guide-images/denmark_dk_smorrebrod.webp",
     "./guide-images/dubai_burj_khalifa.jpg",
     "./guide-images/dubai_shawarma.jpg",
+    "./guide-images/egypt_giza_pyramid_fields.webp",
+    "./guide-images/egypt_koshari.webp",
+    "./guide-images/estonia_ee_black_bread.webp",
+    "./guide-images/estonia_ee_tallinn.webp",
+    "./guide-images/finland_fi_helsinki.webp",
+    "./guide-images/finland_fi_rye.webp",
+    "./guide-images/france_croissant.webp",
+    "./guide-images/france_eiffel_tower.webp",
+    "./guide-images/germany_brandenburg_gate.webp",
+    "./guide-images/germany_currywurst.webp",
     "./guide-images/goa_basilica_bom_jesus.jpg",
     "./guide-images/goa_fish_curry_rice.jpg",
     "./guide-images/goa_fort_aguada.jpg",
+    "./guide-images/greece_gr_acropolis.webp",
+    "./guide-images/greece_gr_moussaka.webp",
     "./guide-images/guide_9_11_memorial.jpg",
     "./guide-images/guide_afternoon_tea.jpg",
     "./guide-images/guide_babi_guling.jpg",
@@ -82,10 +119,34 @@
     "./guide-images/guide_ubud_monkey_forest.jpg",
     "./guide-images/guide_ulun_danu_beratan.jpg",
     "./guide-images/guide_xacuti.jpg",
+    "./guide-images/iceland_is_reykjavik.webp",
+    "./guide-images/iceland_is_skyr.webp",
+    "./guide-images/india_masala_dosa.webp",
+    "./guide-images/india_taj_mahal.webp",
+    "./guide-images/indonesia_borobudur.webp",
+    "./guide-images/indonesia_nasi_goreng.webp",
+    "./guide-images/ireland_dublin.webp",
+    "./guide-images/ireland_irish_stew.webp",
+    "./guide-images/italy_colosseum.webp",
+    "./guide-images/italy_pizza_napoletana.webp",
+    "./guide-images/japan_fuji.webp",
+    "./guide-images/japan_sushi.webp",
+    "./guide-images/latvia_lv_grey_peas.webp",
+    "./guide-images/latvia_lv_riga_old_town.webp",
+    "./guide-images/lithuania_lt_saltibarsciai.webp",
+    "./guide-images/lithuania_lt_vilnius_old_town.webp",
     "./guide-images/london_big_ben.jpg",
     "./guide-images/london_british_museum.jpg",
     "./guide-images/london_fish_and_chips.jpg",
     "./guide-images/london_tower_of_london.jpg",
+    "./guide-images/mexico_historic_centre_mexico_city.webp",
+    "./guide-images/mexico_tacos.webp",
+    "./guide-images/netherlands_amsterdam_canal_ring.webp",
+    "./guide-images/netherlands_stroopwafel.webp",
+    "./guide-images/new_zealand_auckland.webp",
+    "./guide-images/new_zealand_hangi.webp",
+    "./guide-images/norway_no_brunost.webp",
+    "./guide-images/norway_no_oslo.webp",
     "./guide-images/nyc_brooklyn_bridge.jpg",
     "./guide-images/nyc_central_park.jpg",
     "./guide-images/nyc_ny_bagel.jpg",
@@ -99,15 +160,35 @@
     "./guide-images/paris_louvre_museum.jpg",
     "./guide-images/paris_montmartre_sacre_coeur.jpg",
     "./guide-images/paris_notre_dame_cathedral.jpg",
+    "./guide-images/poland_pl_pierogi.webp",
+    "./guide-images/poland_pl_warsaw.webp",
+    "./guide-images/portugal_belem.webp",
+    "./guide-images/portugal_pastel_nata.webp",
     "./guide-images/rome_cacio_e_pepe.jpg",
     "./guide-images/rome_colosseum.jpg",
     "./guide-images/rome_pantheon_rome.jpg",
     "./guide-images/rome_trevi_fountain.jpg",
     "./guide-images/sensoji-pagoda.jpg",
+    "./guide-images/singapore_chicken_rice.webp",
+    "./guide-images/singapore_gardens_bay.webp",
+    "./guide-images/south_africa_bobotie.webp",
+    "./guide-images/south_africa_table_mountain.webp",
+    "./guide-images/south_korea_gyeongbokgung.webp",
+    "./guide-images/south_korea_kimchi.webp",
+    "./guide-images/spain_alhambra.webp",
+    "./guide-images/spain_paella_valenciana.webp",
+    "./guide-images/sweden_meatballs.webp",
+    "./guide-images/sweden_stockholm_gamla_stan.webp",
+    "./guide-images/switzerland_ch_bern.webp",
+    "./guide-images/switzerland_ch_fondue.webp",
+    "./guide-images/thailand_grand_palace_bangkok.webp",
+    "./guide-images/thailand_pad_thai.webp",
     "./guide-images/tokyo_food_edomae_sushi.jpg",
     "./guide-images/tokyo_food_tonkotsu_ramen.jpg",
     "./guide-images/tokyo_food_yakitori.jpg",
-    "./guide-images/tsukiji-market.jpg"
+    "./guide-images/tsukiji-market.jpg",
+    "./guide-images/vietnam_ha_long.webp",
+    "./guide-images/vietnam_pho.webp"
   ],
   "packages": [
     {
@@ -132,13 +213,26 @@
       "country": "Argentina",
       "region": null,
       "coverage_scope": "country",
-      "version": 1,
+      "version": 2,
       "folder": "argentina",
       "manifest_file": "argentina_ar_v1.json",
       "database_file": "argentina_ar_v1.sqlite",
-      "checksum_sha256": "c65bcbc2cbb478e0ec04297882610ada32efa8eb3549abc1a704095584990105",
+      "checksum_sha256": "71468d3dcf1845fac3c2fe83286f9631bd918a8e373c99be9819b6cf077f4042",
       "size_bytes": 126976,
-      "image_assets": []
+      "image_assets": [
+        {
+          "asset_path": "images/buenos_aires.webp",
+          "repository_path": "shared/packages/argentina/images/buenos_aires.webp",
+          "size_bytes": 26654,
+          "checksum_sha256": "da66a708ac92eaddb896e5598bfb0d134124193798670d4f5f039c7252e06d4f"
+        },
+        {
+          "asset_path": "images/asado.webp",
+          "repository_path": "shared/packages/argentina/images/asado.webp",
+          "size_bytes": 60570,
+          "checksum_sha256": "719d51ce5d0dc379ff1d693b3bfd0f647b14dfd89e46d2c6ed1786a7ff97f054"
+        }
+      ]
     },
     {
       "destination_id": "arunachal_pradesh",
@@ -162,13 +256,26 @@
       "country": "Australia",
       "region": null,
       "coverage_scope": "country",
-      "version": 1,
+      "version": 2,
       "folder": "australia",
       "manifest_file": "australia_en_v1.json",
       "database_file": "australia_en_v1.sqlite",
-      "checksum_sha256": "31eec2831f6fc1a18e5be34f6d0dab69d0c5304535330cfb05e3ff18a8514542",
+      "checksum_sha256": "e4a43e36d367991038072d3d51e5801cb713d5d7c51f6efa1524d5782debd532",
       "size_bytes": 139264,
-      "image_assets": []
+      "image_assets": [
+        {
+          "asset_path": "images/sydney_opera_house.webp",
+          "repository_path": "shared/packages/australia/images/sydney_opera_house.webp",
+          "size_bytes": 26454,
+          "checksum_sha256": "8d886db0df8705517d424a24ba0b14ad08ddf008670d5389fc38b77950b2b26f"
+        },
+        {
+          "asset_path": "images/avo_toast.webp",
+          "repository_path": "shared/packages/australia/images/avo_toast.webp",
+          "size_bytes": 46366,
+          "checksum_sha256": "1083c1029ef9869f56092ef8ead6de9f7e6c52442a56c4ee11ab792abb490def"
+        }
+      ]
     },
     {
       "destination_id": "austria",
@@ -177,13 +284,26 @@
       "country": "Austria",
       "region": null,
       "coverage_scope": "country",
-      "version": 1,
+      "version": 2,
       "folder": "austria",
       "manifest_file": "austria_de_v1.json",
       "database_file": "austria_de_v1.sqlite",
-      "checksum_sha256": "f90c0ee8d57af24700ff1bf279f8464787045f4883964d9ca219f820ba0daa05",
+      "checksum_sha256": "646bbcb54cc73c1c0c3b817543cff1e2b08b2859af9a83a5cf07e2fa71173085",
       "size_bytes": 122880,
-      "image_assets": []
+      "image_assets": [
+        {
+          "asset_path": "images/at_vienna.webp",
+          "repository_path": "shared/packages/austria/images/at_vienna.webp",
+          "size_bytes": 29778,
+          "checksum_sha256": "fdf30148eda924e745a4a051a5c8294f468933216effba9b0167a2f4b52d058b"
+        },
+        {
+          "asset_path": "images/at_schnitzel.webp",
+          "repository_path": "shared/packages/austria/images/at_schnitzel.webp",
+          "size_bytes": 50396,
+          "checksum_sha256": "0bd715b4509b18f92016a8eed244d2a4d8cab276511c17edf989e147e8067b05"
+        }
+      ]
     },
     {
       "destination_id": "bali",
@@ -262,13 +382,26 @@
       "country": "Brazil",
       "region": null,
       "coverage_scope": "country",
-      "version": 1,
+      "version": 2,
       "folder": "brazil",
       "manifest_file": "brazil_br_v1.json",
       "database_file": "brazil_br_v1.sqlite",
-      "checksum_sha256": "fd8fc4af392ab06d6d159cbdc5d896ae890a6f15ece79bfdf5990b2dbcc7156b",
+      "checksum_sha256": "9d65e79b9f4e7a329a8608d5b9d14df7707448fa93d5d835f4cfcddf6d52b1e4",
       "size_bytes": 139264,
-      "image_assets": []
+      "image_assets": [
+        {
+          "asset_path": "images/rio_de_janeiro.webp",
+          "repository_path": "shared/packages/brazil/images/rio_de_janeiro.webp",
+          "size_bytes": 19650,
+          "checksum_sha256": "cc6c2c53c817564ac48fe901343f6c15ed800439d62b8c860fe2471f44eeaed3"
+        },
+        {
+          "asset_path": "images/tacaca.webp",
+          "repository_path": "shared/packages/brazil/images/tacaca.webp",
+          "size_bytes": 15680,
+          "checksum_sha256": "1b65ea3c035aa218345d408ab0f183660b4cee198928cf43886e32b65350fb91"
+        }
+      ]
     },
     {
       "destination_id": "canada",
@@ -277,13 +410,82 @@
       "country": "Canada",
       "region": null,
       "coverage_scope": "country",
-      "version": 1,
+      "version": 2,
       "folder": "canada",
       "manifest_file": "canada_ca_v1.json",
       "database_file": "canada_ca_v1.sqlite",
-      "checksum_sha256": "c9ca73f3b55345279e392492e1fc3f1576ff0b9bfac94d427f5df3d298a05f2e",
+      "checksum_sha256": "595a469c10a2960565fe21fe57fd411dc0ba37e27ac4d41f27d80096f8c167c9",
       "size_bytes": 143360,
-      "image_assets": []
+      "image_assets": [
+        {
+          "asset_path": "images/banff_national_park.webp",
+          "repository_path": "shared/packages/canada/images/banff_national_park.webp",
+          "size_bytes": 50850,
+          "checksum_sha256": "e7ec68ffdd2649ef8d2d1442c87b0c2e3e3e3dec4be82f21d0d431066f746e55"
+        },
+        {
+          "asset_path": "images/poutine.webp",
+          "repository_path": "shared/packages/canada/images/poutine.webp",
+          "size_bytes": 38606,
+          "checksum_sha256": "35d622582c69c8d7e1a31708ac3718fb35eb1bbfe62864ba7cbb2170cebe8a70"
+        }
+      ]
+    },
+    {
+      "destination_id": "chile",
+      "package_id": "chile_cl_v1",
+      "name": "Chile",
+      "country": "Chile",
+      "region": null,
+      "coverage_scope": "country",
+      "version": 2,
+      "folder": "chile",
+      "manifest_file": "chile_cl_v1.json",
+      "database_file": "chile_cl_v1.sqlite",
+      "checksum_sha256": "f00b8d7e379fc7479e7f918e2f0d466dc68f7394d7d4c5bbffc63a548bf3a664",
+      "size_bytes": 122880,
+      "image_assets": [
+        {
+          "asset_path": "images/torres_paine.webp",
+          "repository_path": "shared/packages/chile/images/torres_paine.webp",
+          "size_bytes": 34702,
+          "checksum_sha256": "631051777064e0ea56bb20e427d42a3f485f675bb873b7bf75f5ef0800ad91ec"
+        },
+        {
+          "asset_path": "images/pastel_choclo.webp",
+          "repository_path": "shared/packages/chile/images/pastel_choclo.webp",
+          "size_bytes": 29744,
+          "checksum_sha256": "8889a5c0114253ca7e71d3f4be45fb5d216c1c8010da3d16bdec056fe3244f38"
+        }
+      ]
+    },
+    {
+      "destination_id": "china",
+      "package_id": "china_cn_v1",
+      "name": "China",
+      "country": "China",
+      "region": null,
+      "coverage_scope": "country",
+      "version": 2,
+      "folder": "china",
+      "manifest_file": "china_cn_v1.json",
+      "database_file": "china_cn_v1.sqlite",
+      "checksum_sha256": "d1988ab7b6805245e7f4472f4d99c9a6bc82352e8242363d1a37aced14fa96d5",
+      "size_bytes": 131072,
+      "image_assets": [
+        {
+          "asset_path": "images/great_wall.webp",
+          "repository_path": "shared/packages/china/images/great_wall.webp",
+          "size_bytes": 51266,
+          "checksum_sha256": "774b994cb8389c17b68748a40e0ae7ee4e83156b5570b2563066421ece780b24"
+        },
+        {
+          "asset_path": "images/peking_duck.webp",
+          "repository_path": "shared/packages/china/images/peking_duck.webp",
+          "size_bytes": 36054,
+          "checksum_sha256": "4b07f04569fde7d263d5fabbc0f73fa23ed590b8e91b4edd550f8fc738cc4bd5"
+        }
+      ]
     },
     {
       "destination_id": "czechia",
@@ -292,13 +494,26 @@
       "country": "Czechia",
       "region": null,
       "coverage_scope": "country",
-      "version": 1,
+      "version": 2,
       "folder": "czechia",
       "manifest_file": "czechia_cs_v1.json",
       "database_file": "czechia_cs_v1.sqlite",
-      "checksum_sha256": "bf78eec1b9738fdc91282d16d713ffd23a572ef0e4b2e5a8d4f56cc79537d3b7",
+      "checksum_sha256": "226f3ed6081cd6ea2e3b29bb0b2226d0d327b9a02b5e76d7d40a87b57f0d0495",
       "size_bytes": 122880,
-      "image_assets": []
+      "image_assets": [
+        {
+          "asset_path": "images/cz_prague.webp",
+          "repository_path": "shared/packages/czechia/images/cz_prague.webp",
+          "size_bytes": 73368,
+          "checksum_sha256": "77d96b23f9f647eff2f8e06610e2d5d0ef52c83e925936aa592f4ba24dadcc39"
+        },
+        {
+          "asset_path": "images/cz_svickova.webp",
+          "repository_path": "shared/packages/czechia/images/cz_svickova.webp",
+          "size_bytes": 23256,
+          "checksum_sha256": "30e3b0725b89a91c9e6d55ab1994f587db73c35e28c260f56baf6a8e7d9986d5"
+        }
+      ]
     },
     {
       "destination_id": "denmark",
@@ -307,13 +522,26 @@
       "country": "Denmark",
       "region": null,
       "coverage_scope": "country",
-      "version": 1,
+      "version": 2,
       "folder": "denmark",
       "manifest_file": "denmark_da_v1.json",
       "database_file": "denmark_da_v1.sqlite",
-      "checksum_sha256": "cdf7de8d01b49b5106d70cf4d03393d1a50268ce411e3ae25bace28e71908b52",
+      "checksum_sha256": "655a43f16947a5d69049ad2d4b093e9457bb3b2884057f03634a0987e81bf111",
       "size_bytes": 122880,
-      "image_assets": []
+      "image_assets": [
+        {
+          "asset_path": "images/dk_nyhavn.webp",
+          "repository_path": "shared/packages/denmark/images/dk_nyhavn.webp",
+          "size_bytes": 44070,
+          "checksum_sha256": "80e9a1832c5a9e76a3809ce7733ec9624fca8d99bb42a0baddf0c4a8d0ec6bc4"
+        },
+        {
+          "asset_path": "images/dk_smorrebrod.webp",
+          "repository_path": "shared/packages/denmark/images/dk_smorrebrod.webp",
+          "size_bytes": 35020,
+          "checksum_sha256": "742bf3457a55842035cb83e5a04573551e71b88c5ff74388fe809fef39f318e7"
+        }
+      ]
     },
     {
       "destination_id": "dubai",
@@ -386,13 +614,26 @@
       "country": "Egypt",
       "region": null,
       "coverage_scope": "country",
-      "version": 1,
+      "version": 2,
       "folder": "egypt",
       "manifest_file": "egypt_ar_v1.json",
       "database_file": "egypt_ar_v1.sqlite",
-      "checksum_sha256": "86e73aa4133a177b55b5b254d2ca8bf9621a4f0fda605edebc114434bae6543f",
+      "checksum_sha256": "15af72e6a00d137e3c78ba497ce6f0121f300737f60d130b054446bfc298f465",
       "size_bytes": 131072,
-      "image_assets": []
+      "image_assets": [
+        {
+          "asset_path": "images/giza_pyramid_fields.webp",
+          "repository_path": "shared/packages/egypt/images/giza_pyramid_fields.webp",
+          "size_bytes": 37916,
+          "checksum_sha256": "265e39d62bbb56aae2751b0c81f6b55b5c7af4dadf8f73099ba1d30124921a3b"
+        },
+        {
+          "asset_path": "images/koshari.webp",
+          "repository_path": "shared/packages/egypt/images/koshari.webp",
+          "size_bytes": 47796,
+          "checksum_sha256": "a15d9740b50973dfce6a8de4f721fcc6cde4adf1b9dad98cf9c3e6ff5c5eecc4"
+        }
+      ]
     },
     {
       "destination_id": "estonia",
@@ -401,13 +642,26 @@
       "country": "Estonia",
       "region": null,
       "coverage_scope": "country",
-      "version": 1,
+      "version": 2,
       "folder": "estonia",
       "manifest_file": "estonia_et_v1.json",
       "database_file": "estonia_et_v1.sqlite",
-      "checksum_sha256": "def006e64619ef27599c1044928378e804e2b974198ee147cd47a777c925df04",
+      "checksum_sha256": "47e411338e77523007a25b376e7b6920a064c66aadee13c4e41d45f56c64ad3e",
       "size_bytes": 122880,
-      "image_assets": []
+      "image_assets": [
+        {
+          "asset_path": "images/ee_tallinn.webp",
+          "repository_path": "shared/packages/estonia/images/ee_tallinn.webp",
+          "size_bytes": 30300,
+          "checksum_sha256": "d5c3f346caf0ddd05f60b1b3679327e7e1feeab3e56d582a05cbaf04ee6831e2"
+        },
+        {
+          "asset_path": "images/ee_black_bread.webp",
+          "repository_path": "shared/packages/estonia/images/ee_black_bread.webp",
+          "size_bytes": 21830,
+          "checksum_sha256": "262195a34ac61866433a1d6fb5acceed7d92163a37f559426fb73a23b423f499"
+        }
+      ]
     },
     {
       "destination_id": "finland",
@@ -416,13 +670,26 @@
       "country": "Finland",
       "region": null,
       "coverage_scope": "country",
-      "version": 1,
+      "version": 2,
       "folder": "finland",
       "manifest_file": "finland_fi_v1.json",
       "database_file": "finland_fi_v1.sqlite",
-      "checksum_sha256": "41c1a7702edeec0310709ab569a10fedd8e914d8f39b7c27baccc0a4b2b39067",
+      "checksum_sha256": "bce2047ea434abe730529e0ed629b0612692c8da6c6cd714ee84cbe7519a4c69",
       "size_bytes": 122880,
-      "image_assets": []
+      "image_assets": [
+        {
+          "asset_path": "images/fi_helsinki.webp",
+          "repository_path": "shared/packages/finland/images/fi_helsinki.webp",
+          "size_bytes": 34452,
+          "checksum_sha256": "6f670681badf77cb5afac91d6f4e84f6de9b649b501672b8e51109917c25aab4"
+        },
+        {
+          "asset_path": "images/fi_rye.webp",
+          "repository_path": "shared/packages/finland/images/fi_rye.webp",
+          "size_bytes": 48570,
+          "checksum_sha256": "e6550fda5d3b2a530a339bff0a31208d5ee09d2e9c33cadc69b15b41c5d896bf"
+        }
+      ]
     },
     {
       "destination_id": "france",
@@ -431,13 +698,26 @@
       "country": "France",
       "region": null,
       "coverage_scope": "country",
-      "version": 1,
+      "version": 2,
       "folder": "france",
       "manifest_file": "france_fr_v1.json",
       "database_file": "france_fr_v1.sqlite",
-      "checksum_sha256": "87e88f5db8cec03affa3eeb6b0d014d11edb42177fa65f005bd5c2a4d00f5ccb",
+      "checksum_sha256": "b782355a49911fb8bb3aac1d06f567213843d358cd6dc33a4f90d23006ec40d3",
       "size_bytes": 139264,
-      "image_assets": []
+      "image_assets": [
+        {
+          "asset_path": "images/eiffel_tower.webp",
+          "repository_path": "shared/packages/france/images/eiffel_tower.webp",
+          "size_bytes": 13708,
+          "checksum_sha256": "6b9b1a9ae2249935f21e573a627c8783bc057a999b32e521f3d4711ab6b401e6"
+        },
+        {
+          "asset_path": "images/croissant.webp",
+          "repository_path": "shared/packages/france/images/croissant.webp",
+          "size_bytes": 8842,
+          "checksum_sha256": "9506ee43046cd68a7b36cdbc06154614eb7273feed8f5781d0f791cf5633c118"
+        }
+      ]
     },
     {
       "destination_id": "germany",
@@ -446,13 +726,26 @@
       "country": "Germany",
       "region": null,
       "coverage_scope": "country",
-      "version": 1,
+      "version": 2,
       "folder": "germany",
       "manifest_file": "germany_de_v1.json",
       "database_file": "germany_de_v1.sqlite",
-      "checksum_sha256": "c63c1f1ba9a2b8d4216acc7edf18d19c5ceba0a6eab063df38f6351fda404682",
+      "checksum_sha256": "01e8b09e3adedb1a7a39abfb87bf4af2134a5b83bfd89215bb0431b96936bf8c",
       "size_bytes": 139264,
-      "image_assets": []
+      "image_assets": [
+        {
+          "asset_path": "images/brandenburg_gate.webp",
+          "repository_path": "shared/packages/germany/images/brandenburg_gate.webp",
+          "size_bytes": 26864,
+          "checksum_sha256": "9106ec0857989b990414c831d3fd4c2a1dcd541d1b7044a75ab4c0016edbc8d1"
+        },
+        {
+          "asset_path": "images/currywurst.webp",
+          "repository_path": "shared/packages/germany/images/currywurst.webp",
+          "size_bytes": 23750,
+          "checksum_sha256": "81a564a51c7115cb63f9ebcbe664124bc2342800eb34880ed4ad77f0de1506ac"
+        }
+      ]
     },
     {
       "destination_id": "goa",
@@ -525,13 +818,26 @@
       "country": "Greece",
       "region": null,
       "coverage_scope": "country",
-      "version": 1,
+      "version": 2,
       "folder": "greece",
       "manifest_file": "greece_el_v1.json",
       "database_file": "greece_el_v1.sqlite",
-      "checksum_sha256": "1ebac3e967c7b14c9ef818c3cdcae339056bc70612b39327639690f35c995e87",
+      "checksum_sha256": "478ac1ec4c16b698ea4cd6160b84606054b06d3a5ee06b904b86f0464d974cf6",
       "size_bytes": 126976,
-      "image_assets": []
+      "image_assets": [
+        {
+          "asset_path": "images/gr_acropolis.webp",
+          "repository_path": "shared/packages/greece/images/gr_acropolis.webp",
+          "size_bytes": 38092,
+          "checksum_sha256": "fa89220dfddd9ff95e3ed9e9a9d62f407e8e175dcfeddfd2e3d8f59d8393ea5f"
+        },
+        {
+          "asset_path": "images/gr_moussaka.webp",
+          "repository_path": "shared/packages/greece/images/gr_moussaka.webp",
+          "size_bytes": 48162,
+          "checksum_sha256": "911e5876c8c4ae38370b66d083bb251bc01a1393ddf5f074130d86d853344d98"
+        }
+      ]
     },
     {
       "destination_id": "iceland",
@@ -540,13 +846,26 @@
       "country": "Iceland",
       "region": null,
       "coverage_scope": "country",
-      "version": 1,
+      "version": 2,
       "folder": "iceland",
       "manifest_file": "iceland_is_v1.json",
       "database_file": "iceland_is_v1.sqlite",
-      "checksum_sha256": "27d1613894f02af346959f4c0e3baa4d847452a2fc4ad05c685f7649b52ed933",
+      "checksum_sha256": "a4eb6a220ebe55db6d77c48622888252a9ef4cdcc950a9b6a575339bff610975",
       "size_bytes": 122880,
-      "image_assets": []
+      "image_assets": [
+        {
+          "asset_path": "images/is_reykjavik.webp",
+          "repository_path": "shared/packages/iceland/images/is_reykjavik.webp",
+          "size_bytes": 56100,
+          "checksum_sha256": "af20313cbb07824faf4f6b518757264542192512d6aa4304f40f1c1718fd784b"
+        },
+        {
+          "asset_path": "images/is_skyr.webp",
+          "repository_path": "shared/packages/iceland/images/is_skyr.webp",
+          "size_bytes": 5146,
+          "checksum_sha256": "7a7fa721643637440159f179aa45975fcc4f94bcd2a98d22888ab68a5d6e1397"
+        }
+      ]
     },
     {
       "destination_id": "india",
@@ -555,13 +874,54 @@
       "country": "India",
       "region": null,
       "coverage_scope": "country",
-      "version": 1,
+      "version": 2,
       "folder": "india",
       "manifest_file": "india_in_v1.json",
       "database_file": "india_in_v1.sqlite",
-      "checksum_sha256": "ad171a9bf137816d6e98dee55142daa3e00548a643dcc0ef5afdb8112c6e2d25",
+      "checksum_sha256": "22d7ea4b25fa1bf27a31720f478fc5820ebaf08d910afe1a544a29b52c60053a",
       "size_bytes": 131072,
-      "image_assets": []
+      "image_assets": [
+        {
+          "asset_path": "images/taj_mahal.webp",
+          "repository_path": "shared/packages/india/images/taj_mahal.webp",
+          "size_bytes": 33926,
+          "checksum_sha256": "c94f9d91ae75e913551dd0d0fe88d49a3b134d4e119017afe5d2593938793e68"
+        },
+        {
+          "asset_path": "images/masala_dosa.webp",
+          "repository_path": "shared/packages/india/images/masala_dosa.webp",
+          "size_bytes": 27864,
+          "checksum_sha256": "02f64b90d00d3071859e8a6f40f5c145e38061006d98a2d71ab7a5f338b52d26"
+        }
+      ]
+    },
+    {
+      "destination_id": "indonesia",
+      "package_id": "indonesia_id_v1",
+      "name": "Indonesia",
+      "country": "Indonesia",
+      "region": null,
+      "coverage_scope": "country",
+      "version": 2,
+      "folder": "indonesia",
+      "manifest_file": "indonesia_id_v1.json",
+      "database_file": "indonesia_id_v1.sqlite",
+      "checksum_sha256": "a3a5de23493f0eba0a1b6809efcb78f43547f6a49c16afca1201d1441eecaa63",
+      "size_bytes": 122880,
+      "image_assets": [
+        {
+          "asset_path": "images/borobudur.webp",
+          "repository_path": "shared/packages/indonesia/images/borobudur.webp",
+          "size_bytes": 63766,
+          "checksum_sha256": "da051ce284383267efdd0993d02e531d54d8a07439153dc52fe3d624cc24ba37"
+        },
+        {
+          "asset_path": "images/nasi_goreng.webp",
+          "repository_path": "shared/packages/indonesia/images/nasi_goreng.webp",
+          "size_bytes": 21768,
+          "checksum_sha256": "b5cf91f4e574d2f349374e5b589b1eb6d211b49618954aa096ca91e785fad718"
+        }
+      ]
     },
     {
       "destination_id": "ireland",
@@ -570,13 +930,26 @@
       "country": "Ireland",
       "region": null,
       "coverage_scope": "country",
-      "version": 1,
+      "version": 2,
       "folder": "ireland",
       "manifest_file": "ireland_en_v1.json",
       "database_file": "ireland_en_v1.sqlite",
-      "checksum_sha256": "4bb2644cdf4c360f45a788a9542a915ee02560e6d628b04c17f3b0544d5a8adc",
+      "checksum_sha256": "f7c6d59a4dc63549009589d14e7f6dad743fc3c5558fa509a3cf1de675849feb",
       "size_bytes": 139264,
-      "image_assets": []
+      "image_assets": [
+        {
+          "asset_path": "images/dublin.webp",
+          "repository_path": "shared/packages/ireland/images/dublin.webp",
+          "size_bytes": 83272,
+          "checksum_sha256": "afdad22d68c52a13450a8f2c5c5b639ff0f298dbec27f075017c2c10fc95b247"
+        },
+        {
+          "asset_path": "images/irish_stew.webp",
+          "repository_path": "shared/packages/ireland/images/irish_stew.webp",
+          "size_bytes": 22082,
+          "checksum_sha256": "e056b8b7fae19c20470dab5143350f140ccacb121d324ca29b710945a5e75c58"
+        }
+      ]
     },
     {
       "destination_id": "italy",
@@ -585,13 +958,54 @@
       "country": "Italy",
       "region": null,
       "coverage_scope": "country",
-      "version": 1,
+      "version": 2,
       "folder": "italy",
       "manifest_file": "italy_it_v1.json",
       "database_file": "italy_it_v1.sqlite",
-      "checksum_sha256": "760841824a4ac982ca5fff9c1de225dcff27554829c9f46150a62e3dce458348",
+      "checksum_sha256": "45486261dfa9df627f3d4bb1a49fae6489af2837df515eedd4078378c804664b",
       "size_bytes": 139264,
-      "image_assets": []
+      "image_assets": [
+        {
+          "asset_path": "images/colosseum.webp",
+          "repository_path": "shared/packages/italy/images/colosseum.webp",
+          "size_bytes": 50292,
+          "checksum_sha256": "14cff87d8d7dff866e501a6bc75f55ab35133c91b6721b19227111939524a02a"
+        },
+        {
+          "asset_path": "images/pizza_napoletana.webp",
+          "repository_path": "shared/packages/italy/images/pizza_napoletana.webp",
+          "size_bytes": 19068,
+          "checksum_sha256": "876ce08fadd56442cc2d0acf80a876b1df9eca1f2562f8c70b0723faad40d9ad"
+        }
+      ]
+    },
+    {
+      "destination_id": "japan",
+      "package_id": "japan_jp_v1",
+      "name": "Japan",
+      "country": "Japan",
+      "region": null,
+      "coverage_scope": "country",
+      "version": 2,
+      "folder": "japan",
+      "manifest_file": "japan_jp_v1.json",
+      "database_file": "japan_jp_v1.sqlite",
+      "checksum_sha256": "576a03b4097aa3c325cdfb828f3fbfa12d4d9a3aca473d694d581e697c8034c8",
+      "size_bytes": 126976,
+      "image_assets": [
+        {
+          "asset_path": "images/fuji.webp",
+          "repository_path": "shared/packages/japan/images/fuji.webp",
+          "size_bytes": 31700,
+          "checksum_sha256": "6c4e2ed21431cdec99916bb6e814c7c792a8ab39ec0eeafa803dee78e0240266"
+        },
+        {
+          "asset_path": "images/sushi.webp",
+          "repository_path": "shared/packages/japan/images/sushi.webp",
+          "size_bytes": 30226,
+          "checksum_sha256": "4a6bda49a0a59b9d968f0a78caec6b84e286a4bc9804a4943fb4ebe8e378dfb5"
+        }
+      ]
     },
     {
       "destination_id": "latvia",
@@ -600,13 +1014,26 @@
       "country": "Latvia",
       "region": null,
       "coverage_scope": "country",
-      "version": 1,
+      "version": 2,
       "folder": "latvia",
       "manifest_file": "latvia_lv_v1.json",
       "database_file": "latvia_lv_v1.sqlite",
-      "checksum_sha256": "92d9f7e2ba0a62c15ba8d6ed009e14b868761e3c883ed1d7f2f8b842d2acd0d1",
+      "checksum_sha256": "0dab7aff2b1b1d59387625973c1e6a4acc95dfd383df201ac0e2cb67183aa1d0",
       "size_bytes": 122880,
-      "image_assets": []
+      "image_assets": [
+        {
+          "asset_path": "images/lv_riga_old_town.webp",
+          "repository_path": "shared/packages/latvia/images/lv_riga_old_town.webp",
+          "size_bytes": 19510,
+          "checksum_sha256": "81c7f4ba6df8bbc273926e1b3bbf4c00c1317e47020f256b429129923e2e52a2"
+        },
+        {
+          "asset_path": "images/lv_grey_peas.webp",
+          "repository_path": "shared/packages/latvia/images/lv_grey_peas.webp",
+          "size_bytes": 43542,
+          "checksum_sha256": "c5015791370cf6bb2c579bd595c750f0944b760ab2ac6f2f5b250e78bc76d175"
+        }
+      ]
     },
     {
       "destination_id": "lithuania",
@@ -615,13 +1042,26 @@
       "country": "Lithuania",
       "region": null,
       "coverage_scope": "country",
-      "version": 1,
+      "version": 2,
       "folder": "lithuania",
       "manifest_file": "lithuania_lt_v1.json",
       "database_file": "lithuania_lt_v1.sqlite",
-      "checksum_sha256": "b9af38d1ca5bc2ad4992181b3eb748e0745ebbbf3f18da92aca8df3d951b6dfa",
+      "checksum_sha256": "2c6fbed58fef26c7b944753662c780ae837aa6f068e4b6d9181616d593fcfba2",
       "size_bytes": 122880,
-      "image_assets": []
+      "image_assets": [
+        {
+          "asset_path": "images/lt_vilnius_old_town.webp",
+          "repository_path": "shared/packages/lithuania/images/lt_vilnius_old_town.webp",
+          "size_bytes": 80458,
+          "checksum_sha256": "2697e8ce4e5d60a2ad5bd8b666d86c026246365cc86e5369c0dc12269c9f259f"
+        },
+        {
+          "asset_path": "images/lt_saltibarsciai.webp",
+          "repository_path": "shared/packages/lithuania/images/lt_saltibarsciai.webp",
+          "size_bytes": 20992,
+          "checksum_sha256": "e860341840c8c2b902a03f0c28265d17db31720fd2aa671e0ea155b89605c3b7"
+        }
+      ]
     },
     {
       "destination_id": "london",
@@ -694,13 +1134,26 @@
       "country": "Mexico",
       "region": null,
       "coverage_scope": "country",
-      "version": 1,
+      "version": 2,
       "folder": "mexico",
       "manifest_file": "mexico_es_v1.json",
       "database_file": "mexico_es_v1.sqlite",
-      "checksum_sha256": "7f3c8a06b017cff1572bcfea14a9a8e7893ad0b681d80780f35820705d9b7e72",
+      "checksum_sha256": "47684ade3e6160a861ec74811f9dcd619a325bfea9b8e7e1e0f6cf68baf2b0e8",
       "size_bytes": 143360,
-      "image_assets": []
+      "image_assets": [
+        {
+          "asset_path": "images/historic_centre_mexico_city.webp",
+          "repository_path": "shared/packages/mexico/images/historic_centre_mexico_city.webp",
+          "size_bytes": 63952,
+          "checksum_sha256": "04376a521df43f5c2c95b7558988bf55533e7cfd1e83de3e0ee791f81377647b"
+        },
+        {
+          "asset_path": "images/tacos.webp",
+          "repository_path": "shared/packages/mexico/images/tacos.webp",
+          "size_bytes": 46818,
+          "checksum_sha256": "a072534652866fa62dabb0df39daeb62fa2d8a57cf18f2e1ed8d324bd733f207"
+        }
+      ]
     },
     {
       "destination_id": "netherlands",
@@ -709,13 +1162,26 @@
       "country": "Netherlands",
       "region": null,
       "coverage_scope": "country",
-      "version": 1,
+      "version": 2,
       "folder": "netherlands",
       "manifest_file": "netherlands_nl_v1.json",
       "database_file": "netherlands_nl_v1.sqlite",
-      "checksum_sha256": "eaf1933f7fa27f86197f160bf61c51f0ea1275d43d210db483435856f5e78670",
+      "checksum_sha256": "17ff725f3017aa62ab67493ab9dae1dbdedb58f0f09b0d116e14ceea132062e7",
       "size_bytes": 139264,
-      "image_assets": []
+      "image_assets": [
+        {
+          "asset_path": "images/amsterdam_canal_ring.webp",
+          "repository_path": "shared/packages/netherlands/images/amsterdam_canal_ring.webp",
+          "size_bytes": 55714,
+          "checksum_sha256": "d5a18313268695267a7749f8f07936f1599360b41f774eb62911b7c78a259603"
+        },
+        {
+          "asset_path": "images/stroopwafel.webp",
+          "repository_path": "shared/packages/netherlands/images/stroopwafel.webp",
+          "size_bytes": 30718,
+          "checksum_sha256": "dfef8f6fe3320172e697bb83ca5d387e159dbd0e084c0ed9ef5b8836414128fb"
+        }
+      ]
     },
     {
       "destination_id": "new_zealand",
@@ -724,13 +1190,26 @@
       "country": "New Zealand",
       "region": null,
       "coverage_scope": "country",
-      "version": 1,
+      "version": 2,
       "folder": "new_zealand",
       "manifest_file": "new_zealand_en_v1.json",
       "database_file": "new_zealand_en_v1.sqlite",
-      "checksum_sha256": "2901bfd7e0a82c4354809ce56da5729b118458c225022c0b5250849f8e58bb60",
+      "checksum_sha256": "a64bbcd7927c533695fd668e1c6dddd1d66d506280fca011819b0b6660427570",
       "size_bytes": 139264,
-      "image_assets": []
+      "image_assets": [
+        {
+          "asset_path": "images/auckland.webp",
+          "repository_path": "shared/packages/new_zealand/images/auckland.webp",
+          "size_bytes": 47632,
+          "checksum_sha256": "423e321886d7dc31e190c698e446975565b42abf253373fff62da02b85fc97e1"
+        },
+        {
+          "asset_path": "images/hangi.webp",
+          "repository_path": "shared/packages/new_zealand/images/hangi.webp",
+          "size_bytes": 41860,
+          "checksum_sha256": "925665ae5b0282370a2a1211362f921d9ef9b619f6421077063eda2392465dea"
+        }
+      ]
     },
     {
       "destination_id": "norway",
@@ -739,13 +1218,26 @@
       "country": "Norway",
       "region": null,
       "coverage_scope": "country",
-      "version": 1,
+      "version": 2,
       "folder": "norway",
       "manifest_file": "norway_no_v1.json",
       "database_file": "norway_no_v1.sqlite",
-      "checksum_sha256": "7446ff5e9f64bdcbc94ff67740ae11807941a3487438bb7748de648bcb9a2ba8",
+      "checksum_sha256": "67ab6af52db7c2992db08a23aace1e02118a6ef09d68dd100531de128bc0a214",
       "size_bytes": 122880,
-      "image_assets": []
+      "image_assets": [
+        {
+          "asset_path": "images/no_oslo.webp",
+          "repository_path": "shared/packages/norway/images/no_oslo.webp",
+          "size_bytes": 33898,
+          "checksum_sha256": "71e19f3b336fab14f916623f0287abdd133592255b8cea98d8b481f59bc766ca"
+        },
+        {
+          "asset_path": "images/no_brunost.webp",
+          "repository_path": "shared/packages/norway/images/no_brunost.webp",
+          "size_bytes": 20470,
+          "checksum_sha256": "7a14628264fe2b7070b17025141a70fc0aa373c0e84e09531dac32fe560f900c"
+        }
+      ]
     },
     {
       "destination_id": "nyc",
@@ -888,13 +1380,26 @@
       "country": "Poland",
       "region": null,
       "coverage_scope": "country",
-      "version": 1,
+      "version": 2,
       "folder": "poland",
       "manifest_file": "poland_pl_v1.json",
       "database_file": "poland_pl_v1.sqlite",
-      "checksum_sha256": "54a974213ca2a79e5833b8827b326a5e777789591ebf8291afdb8c7f9dc76e05",
+      "checksum_sha256": "410df189f4607daa4533f24fccff9d52d327fc7ee07279c16feb158cdcdbef3b",
       "size_bytes": 122880,
-      "image_assets": []
+      "image_assets": [
+        {
+          "asset_path": "images/pl_warsaw.webp",
+          "repository_path": "shared/packages/poland/images/pl_warsaw.webp",
+          "size_bytes": 26858,
+          "checksum_sha256": "853dc73bb5036cb712887a405b9f73571f04163a50919792c3538931f2282a85"
+        },
+        {
+          "asset_path": "images/pl_pierogi.webp",
+          "repository_path": "shared/packages/poland/images/pl_pierogi.webp",
+          "size_bytes": 28016,
+          "checksum_sha256": "d98820dcb9d516b97d59230182e1db46e8d7727ebda2baa0bfa0dcebf5675392"
+        }
+      ]
     },
     {
       "destination_id": "portugal",
@@ -903,13 +1408,26 @@
       "country": "Portugal",
       "region": null,
       "coverage_scope": "country",
-      "version": 1,
+      "version": 2,
       "folder": "portugal",
       "manifest_file": "portugal_pt_v1.json",
       "database_file": "portugal_pt_v1.sqlite",
-      "checksum_sha256": "f72317550d318792357f95be8238d84b70bf35a5837e1eb089630f9bd010a3d6",
+      "checksum_sha256": "1ab99ca78e63e0d8527e80e5a1ef1507b81d85e21f155a5839776d1071095d08",
       "size_bytes": 139264,
-      "image_assets": []
+      "image_assets": [
+        {
+          "asset_path": "images/belem.webp",
+          "repository_path": "shared/packages/portugal/images/belem.webp",
+          "size_bytes": 31330,
+          "checksum_sha256": "a2083d5ac6850a0910b6597768c4ae2d72266ad84d1dbc6fce11cd1de1676fef"
+        },
+        {
+          "asset_path": "images/pastel_nata.webp",
+          "repository_path": "shared/packages/portugal/images/pastel_nata.webp",
+          "size_bytes": 70390,
+          "checksum_sha256": "38b2afcc8b54fcf90510cdecca117107fa27023988f63b398d72c8b1eec51836"
+        }
+      ]
     },
     {
       "destination_id": "rome",
@@ -976,19 +1494,88 @@
       ]
     },
     {
+      "destination_id": "singapore",
+      "package_id": "singapore_sg_v1",
+      "name": "Singapore",
+      "country": "Singapore",
+      "region": null,
+      "coverage_scope": "country",
+      "version": 2,
+      "folder": "singapore",
+      "manifest_file": "singapore_sg_v1.json",
+      "database_file": "singapore_sg_v1.sqlite",
+      "checksum_sha256": "1e0c8d5972be4141f1ea220704c349556c7be1f27fab435263a40f6791aa4f9e",
+      "size_bytes": 122880,
+      "image_assets": [
+        {
+          "asset_path": "images/gardens_bay.webp",
+          "repository_path": "shared/packages/singapore/images/gardens_bay.webp",
+          "size_bytes": 39352,
+          "checksum_sha256": "b8fcc0801e5c71778dfcde123e6fc498a851c9da5960d21a4a79e1ff56b5ec9b"
+        },
+        {
+          "asset_path": "images/chicken_rice.webp",
+          "repository_path": "shared/packages/singapore/images/chicken_rice.webp",
+          "size_bytes": 22550,
+          "checksum_sha256": "4dcfed7d8fc3db9bf5fee3449f3d703f4b7ad614be0b7d8fa2d990b6fba3e3b1"
+        }
+      ]
+    },
+    {
       "destination_id": "south_africa",
       "package_id": "south_africa_en_v1",
       "name": "South Africa",
       "country": "South Africa",
       "region": null,
       "coverage_scope": "country",
-      "version": 1,
+      "version": 2,
       "folder": "south_africa",
       "manifest_file": "south_africa_en_v1.json",
       "database_file": "south_africa_en_v1.sqlite",
-      "checksum_sha256": "1b0675be37c6733fa71b1cdf29c49ae8727fa468c479e8387bc48f40bd7d3d29",
+      "checksum_sha256": "2c78333a4a9be210eaa46a563cea9cd30b6272eb4339943780dfda226a49c0f0",
       "size_bytes": 143360,
-      "image_assets": []
+      "image_assets": [
+        {
+          "asset_path": "images/table_mountain.webp",
+          "repository_path": "shared/packages/south_africa/images/table_mountain.webp",
+          "size_bytes": 49054,
+          "checksum_sha256": "f63f8e8db4cd5c7f03c6a1b439fa126a743c6a32ca9a395228e69b42b2a03c7a"
+        },
+        {
+          "asset_path": "images/bobotie.webp",
+          "repository_path": "shared/packages/south_africa/images/bobotie.webp",
+          "size_bytes": 20318,
+          "checksum_sha256": "f84815a63bd318a4ffda138055f034da045c178e7d1e406a4da17a73fdfde5f4"
+        }
+      ]
+    },
+    {
+      "destination_id": "south_korea",
+      "package_id": "south_korea_kr_v1",
+      "name": "South Korea",
+      "country": "South Korea",
+      "region": null,
+      "coverage_scope": "country",
+      "version": 2,
+      "folder": "south_korea",
+      "manifest_file": "south_korea_kr_v1.json",
+      "database_file": "south_korea_kr_v1.sqlite",
+      "checksum_sha256": "b86142412af20d1678df309cf9fa83a80e3866405d8f7b280b8598ff1ebfbbd3",
+      "size_bytes": 126976,
+      "image_assets": [
+        {
+          "asset_path": "images/gyeongbokgung.webp",
+          "repository_path": "shared/packages/south_korea/images/gyeongbokgung.webp",
+          "size_bytes": 37072,
+          "checksum_sha256": "9a614bf045c48275f92772f14ad21b05af5ab4c3e788df63b28fa182a3054277"
+        },
+        {
+          "asset_path": "images/kimchi.webp",
+          "repository_path": "shared/packages/south_korea/images/kimchi.webp",
+          "size_bytes": 28826,
+          "checksum_sha256": "cf97d3a3f6850dba3d81bb5acc25735d43822a8e98210d2a3529a54c1e2cd927"
+        }
+      ]
     },
     {
       "destination_id": "spain",
@@ -997,13 +1584,26 @@
       "country": "Spain",
       "region": null,
       "coverage_scope": "country",
-      "version": 1,
+      "version": 2,
       "folder": "spain",
       "manifest_file": "spain_es_v1.json",
       "database_file": "spain_es_v1.sqlite",
-      "checksum_sha256": "21786fe6d7e5ee9c18b9e0c2b0a02f50df175fe86dc8c5f68349d85c866d0b22",
+      "checksum_sha256": "71c0d4ea8f3889503b1b06eb23303f8b45a23643536972c69a7d3d0f613057e2",
       "size_bytes": 131072,
-      "image_assets": []
+      "image_assets": [
+        {
+          "asset_path": "images/alhambra.webp",
+          "repository_path": "shared/packages/spain/images/alhambra.webp",
+          "size_bytes": 55814,
+          "checksum_sha256": "3697b5fec28cb93e1210ed32b2d5cdc1e6b02e8fec895c0bfc89c5498cd14c38"
+        },
+        {
+          "asset_path": "images/paella_valenciana.webp",
+          "repository_path": "shared/packages/spain/images/paella_valenciana.webp",
+          "size_bytes": 44728,
+          "checksum_sha256": "9a1fce5001438a1e74329b1d3b8aa14bff2e9b69cca0591e15bdad853418d7e7"
+        }
+      ]
     },
     {
       "destination_id": "sweden",
@@ -1012,13 +1612,26 @@
       "country": "Sweden",
       "region": null,
       "coverage_scope": "country",
-      "version": 1,
+      "version": 2,
       "folder": "sweden",
       "manifest_file": "sweden_sv_v1.json",
       "database_file": "sweden_sv_v1.sqlite",
-      "checksum_sha256": "a71adaac1d454fb6e713377ffb00f0602303a51e713985d55513bfd1e37a529a",
+      "checksum_sha256": "c7de35426c0d3278fd6ba2d340b3c1e170ec14eaf6a1fd0ad5eb9612f2479d71",
       "size_bytes": 139264,
-      "image_assets": []
+      "image_assets": [
+        {
+          "asset_path": "images/stockholm_gamla_stan.webp",
+          "repository_path": "shared/packages/sweden/images/stockholm_gamla_stan.webp",
+          "size_bytes": 8650,
+          "checksum_sha256": "afb2de04447f58cfc00f11f96e0e4ebb4845c3b015a2e07323a921f298db7294"
+        },
+        {
+          "asset_path": "images/meatballs.webp",
+          "repository_path": "shared/packages/sweden/images/meatballs.webp",
+          "size_bytes": 23038,
+          "checksum_sha256": "e822187757b0a8d359e82f9296d31ad8e53b8a23591072232b6781c050241255"
+        }
+      ]
     },
     {
       "destination_id": "switzerland",
@@ -1027,13 +1640,26 @@
       "country": "Switzerland",
       "region": null,
       "coverage_scope": "country",
-      "version": 1,
+      "version": 2,
       "folder": "switzerland",
       "manifest_file": "switzerland_de_v1.json",
       "database_file": "switzerland_de_v1.sqlite",
-      "checksum_sha256": "1803d5d8fff69a29041722987258d08d8e5c27eba2d7ea99d4e128c78b29d75b",
+      "checksum_sha256": "10ef184be44b3d17bb194c31b4ece3171f7fab9ba40389ea803750d4e4fc2dda",
       "size_bytes": 126976,
-      "image_assets": []
+      "image_assets": [
+        {
+          "asset_path": "images/ch_bern.webp",
+          "repository_path": "shared/packages/switzerland/images/ch_bern.webp",
+          "size_bytes": 85208,
+          "checksum_sha256": "c75e5e91709ae850ad8fa3b9032885aa47251f3cae1cce3f0e056d3f047be165"
+        },
+        {
+          "asset_path": "images/ch_fondue.webp",
+          "repository_path": "shared/packages/switzerland/images/ch_fondue.webp",
+          "size_bytes": 34026,
+          "checksum_sha256": "da8ebf8b06de838bcd8064ae8853ca26db6576629a8c9f3fe2f09e310272d899"
+        }
+      ]
     },
     {
       "destination_id": "thailand",
@@ -1042,13 +1668,26 @@
       "country": "Thailand",
       "region": null,
       "coverage_scope": "country",
-      "version": 1,
+      "version": 2,
       "folder": "thailand",
       "manifest_file": "thailand_th_v1.json",
       "database_file": "thailand_th_v1.sqlite",
-      "checksum_sha256": "c6fb35a112b7fb061ee7f8b2be80ab16977b8a747e7ce3fa579008181ecb50f3",
+      "checksum_sha256": "6740382ca1a0968649e780c803b9c2753fb7c7fbe49c67e584ed1a5fa1a19481",
       "size_bytes": 143360,
-      "image_assets": []
+      "image_assets": [
+        {
+          "asset_path": "images/grand_palace_bangkok.webp",
+          "repository_path": "shared/packages/thailand/images/grand_palace_bangkok.webp",
+          "size_bytes": 47324,
+          "checksum_sha256": "400804cf433962201c9c28485c2ebe4a5c140f2f25ad0939fdd49dd2a8248c66"
+        },
+        {
+          "asset_path": "images/pad_thai.webp",
+          "repository_path": "shared/packages/thailand/images/pad_thai.webp",
+          "size_bytes": 23950,
+          "checksum_sha256": "dbfbc68061d434ee5110d9274f1e5241488a3d0fb5455959c00d6ab6bd2e8e30"
+        }
+      ]
     },
     {
       "destination_id": "tokyo",
@@ -1111,6 +1750,34 @@
           "repository_path": "apps/mobile/assets/images/tokyo_food_yakitori.jpg",
           "size_bytes": 65001,
           "checksum_sha256": "c1be86a46b6c1997bd11c0aa615ba0dad5e3e321fce192fa75db39010d8c7f73"
+        }
+      ]
+    },
+    {
+      "destination_id": "vietnam",
+      "package_id": "vietnam_vn_v1",
+      "name": "Vietnam",
+      "country": "Vietnam",
+      "region": null,
+      "coverage_scope": "country",
+      "version": 2,
+      "folder": "vietnam",
+      "manifest_file": "vietnam_vn_v1.json",
+      "database_file": "vietnam_vn_v1.sqlite",
+      "checksum_sha256": "7d23be55ce041208c93ed5f4cd287b9d7f4c95f24cbdf210051231d93e415b47",
+      "size_bytes": 126976,
+      "image_assets": [
+        {
+          "asset_path": "images/ha_long.webp",
+          "repository_path": "shared/packages/vietnam/images/ha_long.webp",
+          "size_bytes": 42130,
+          "checksum_sha256": "dd745ec1f4559925f54617bab1258f2b9517bea768086e66692d79361b7d52da"
+        },
+        {
+          "asset_path": "images/pho.webp",
+          "repository_path": "shared/packages/vietnam/images/pho.webp",
+          "size_bytes": 32090,
+          "checksum_sha256": "67ee90630cbe7a2d7a3ed4f4e57e8b4f39eb7a57901475590456bab88855ea7a"
         }
       ]
     }

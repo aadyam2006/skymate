@@ -4,11 +4,11 @@
     "destination_id": "argentina",
     "name": "Argentina",
     "country": "Argentina",
-    "version": 1,
+    "version": 2,
     "schema_version": "1.0.0",
     "created_at": "2026-12-10T00:00:00Z",
     "size_bytes": 126976,
-    "checksum_sha256": "c65bcbc2cbb478e0ec04297882610ada32efa8eb3549abc1a704095584990105",
+    "checksum_sha256": "71468d3dcf1845fac3c2fe83286f9631bd918a8e373c99be9819b6cf077f4042",
     "checksum_file": "argentina_ar_v1.sqlite",
     "capabilities": {
       "offline_fts": true,
@@ -73,7 +73,13 @@
         "capital city and cultural center",
         "Argentina"
       ],
-      "source_id": "visit_buenos_aires"
+      "source_id": "visit_buenos_aires",
+      "image_asset": "images/buenos_aires.webp",
+      "image_author": "Victor",
+      "image_license": "CC BY 2.0",
+      "image_license_url": "https://creativecommons.org/licenses/by/2.0",
+      "image_source_url": "https://commons.wikimedia.org/wiki/File:Buenos_Aires_-_Puerto_Madero.jpg",
+      "image_credit": "Victor, CC BY 2.0; “Buenos Aires - Puerto Madero.jpg” — https://commons.wikimedia.org/wiki/File:Buenos_Aires_-_Puerto_Madero.jpg; license: https://creativecommons.org/licenses/by/2.0"
     },
     {
       "id": "iguazu_falls",
@@ -282,7 +288,13 @@
       "description": "A social barbecue tradition centered on slowly grilled meats; cuts, timing and accompaniments vary by region.",
       "where_to_try": "Parrillas and family-run restaurants across Argentina; ask what is included.",
       "dietary_notes": "Usually meat-based; ask about separate preparation and cross-contact.",
-      "source_id": "visit_foods"
+      "source_id": "visit_foods",
+      "image_asset": "images/asado.webp",
+      "image_author": "Wikimedia Commons contributor",
+      "image_license": "Attribution",
+      "image_license_url": "https://commons.wikimedia.org/wiki/File:Asado_2005.jpg",
+      "image_source_url": "https://commons.wikimedia.org/wiki/File:Asado_2005.jpg",
+      "image_credit": "Wikimedia Commons contributor, Attribution; “Asado 2005.jpg” — https://commons.wikimedia.org/wiki/File:Asado_2005.jpg; license: https://commons.wikimedia.org/wiki/File:Asado_2005.jpg"
     },
     {
       "id": "empanadas_salenas",
@@ -490,12 +502,12 @@
           "id": "ar_q01",
           "question": "Which province is home to Iguazú National Park?",
           "options": [
-            "Jujuy",
-            "Mendoza",
             "Misiones",
+            "Mendoza",
+            "Jujuy",
             "Chubut"
           ],
-          "correct_index": 2,
+          "correct_index": 0,
           "explanation": "Iguazú National Park is in Misiones, near Puerto Iguazú."
         },
         {
@@ -516,34 +528,34 @@
           "options": [
             "Chaco",
             "Entre Ríos",
-            "Tierra del Fuego",
-            "Mendoza"
+            "Mendoza",
+            "Tierra del Fuego"
           ],
-          "correct_index": 3,
+          "correct_index": 2,
           "explanation": "Mendoza is a major wine region at the Andes foothills."
         },
         {
           "id": "ar_q04",
           "question": "What is Argentina’s official language?",
           "options": [
-            "Spanish",
+            "Italian",
             "Portuguese",
             "French",
-            "Italian"
+            "Spanish"
           ],
-          "correct_index": 0,
+          "correct_index": 3,
           "explanation": "Spanish is the official and widely used language; local speech varies."
         },
         {
           "id": "ar_q05",
           "question": "Which number is Argentina’s national emergency line?",
           "options": [
-            "999",
-            "112",
             "911",
+            "112",
+            "999",
             "110"
           ],
-          "correct_index": 2,
+          "correct_index": 0,
           "explanation": "Argentina.gob.ar lists 911 as its national emergency center."
         },
         {
@@ -564,34 +576,34 @@
           "options": [
             "A pastry",
             "A glacier",
-            "A bus pass",
-            "A yerba mate infusion"
+            "A yerba mate infusion",
+            "A bus pass"
           ],
-          "correct_index": 3,
+          "correct_index": 2,
           "explanation": "Mate is an infusion of yerba mate, commonly shared socially."
         },
         {
           "id": "ar_q08",
           "question": "What should you do before a Patagonia boat or park excursion?",
           "options": [
-            "Check weather, operator and access conditions",
+            "Feed wildlife",
             "Assume it runs in every weather",
             "Walk into closed areas",
-            "Feed wildlife"
+            "Check weather, operator and access conditions"
           ],
-          "correct_index": 0,
+          "correct_index": 3,
           "explanation": "Weather can affect departures and protected-area access."
         },
         {
           "id": "ar_q09",
           "question": "Which dessert filling is common in alfajores?",
           "options": [
-            "Wasabi",
-            "Pesto",
             "Dulce de leche",
+            "Pesto",
+            "Wasabi",
             "Mustard"
           ],
-          "correct_index": 2,
+          "correct_index": 0,
           "explanation": "Many alfajores are filled with dulce de leche, though recipes vary."
         },
         {
@@ -610,12 +622,12 @@
           "id": "ar_q11",
           "question": "Which phrase means “thank you”?",
           "options": [
-            "Gracias",
-            "Hola",
             "Baño",
+            "Hola",
+            "Gracias",
             "Agua"
           ],
-          "correct_index": 0,
+          "correct_index": 2,
           "explanation": "Gracias means thank you."
         },
         {
@@ -834,6 +846,20 @@
       "title": "Visit Argentina: Gaucho traditions and foods",
       "url": "https://www.argentina.travel/en/activities/tradiciones-gauchas",
       "checked_on": "2026-12-10"
+    },
+    {
+      "id": "image_buenos_aires",
+      "title": "Wikimedia Commons image: Buenos Aires - Puerto Madero.jpg",
+      "publisher": "Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:Buenos_Aires_-_Puerto_Madero.jpg",
+      "checked_on": "2026-12-09"
+    },
+    {
+      "id": "image_asado",
+      "title": "Wikimedia Commons image: Asado 2005.jpg",
+      "publisher": "Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:Asado_2005.jpg",
+      "checked_on": "2026-12-09"
     }
   ]
 }

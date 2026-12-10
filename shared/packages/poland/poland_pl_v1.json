@@ -4,11 +4,11 @@
     "destination_id": "poland",
     "name": "Poland",
     "country": "Poland",
-    "version": 1,
+    "version": 2,
     "schema_version": "1.0.0",
     "created_at": "2026-12-10T00:00:00Z",
     "size_bytes": 122880,
-    "checksum_sha256": "54a974213ca2a79e5833b8827b326a5e777789591ebf8291afdb8c7f9dc76e05",
+    "checksum_sha256": "410df189f4607daa4533f24fccff9d52d327fc7ee07279c16feb158cdcdbef3b",
     "checksum_file": "poland_pl_v1.sqlite",
     "coverage_scope": "country",
     "capabilities": {
@@ -68,7 +68,13 @@
         "Mazovia",
         "UNESCO historic centre"
       ],
-      "source_id": "unesco"
+      "source_id": "unesco",
+      "image_asset": "images/pl_warsaw.webp",
+      "image_author": "Ben Bender",
+      "image_license": "CC BY-SA 3.0",
+      "image_license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "image_source_url": "https://commons.wikimedia.org/wiki/File:Warsaw_Old_Town,_Warsaw,_Poland_-_panoramio_(52).jpg",
+      "image_credit": "Ben Bender, CC BY-SA 3.0; “Warsaw Old Town, Warsaw, Poland - panoramio (52).jpg” — https://commons.wikimedia.org/wiki/File:Warsaw_Old_Town,_Warsaw,_Poland_-_panoramio_(52).jpg; license: https://creativecommons.org/licenses/by-sa/3.0"
     },
     {
       "id": "pl_wawel",
@@ -310,7 +316,13 @@
       "description": "Dumplings filled with potato and cheese, cabbage, meat, vegetables or fruit.",
       "where_to_try": "Restaurants and milk bars",
       "dietary_notes": "Wheat dough; fillings may contain dairy, meat or other allergens.",
-      "source_id": "food"
+      "source_id": "food",
+      "image_asset": "images/pl_pierogi.webp",
+      "image_author": "File:Pierogi 07-01.JPG : Piotrus File:Pierogarnia Stary Młyn9.jpg : Kinga1989 derivative work (merge): SpiderMum",
+      "image_license": "CC BY 4.0",
+      "image_license_url": "https://creativecommons.org/licenses/by/4.0",
+      "image_source_url": "https://commons.wikimedia.org/wiki/File:Pierogi_01.jpg",
+      "image_credit": "File:Pierogi 07-01.JPG : Piotrus File:Pierogarnia Stary Młyn9.jpg : Kinga1989 derivative work (merge): SpiderMum, CC BY 4.0; “Pierogi 01.jpg” — https://commons.wikimedia.org/wiki/File:Pierogi_01.jpg; license: https://creativecommons.org/licenses/by/4.0"
     },
     {
       "id": "pl_zurek",
@@ -652,6 +664,20 @@
       "title": "Poland Travel: Travel tips",
       "url": "https://herway.poland.travel/travel-tips-for-poland/",
       "checked_on": "2026-12-10"
+    },
+    {
+      "id": "image_pl_warsaw",
+      "title": "Wikimedia Commons image: Warsaw Old Town, Warsaw, Poland - panoramio (52).jpg",
+      "publisher": "Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:Warsaw_Old_Town,_Warsaw,_Poland_-_panoramio_(52).jpg",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "image_pl_pierogi",
+      "title": "Wikimedia Commons image: Pierogi 01.jpg",
+      "publisher": "Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:Pierogi_01.jpg",
+      "checked_on": "2026-12-10"
     }
   ],
   "quizzes": [
@@ -676,36 +702,36 @@
           "id": "pl_q02",
           "question": "Which city is Poland’s capital?",
           "options": [
-            "Warsaw",
             "Kraków",
+            "Warsaw",
             "Gdańsk",
             "Wrocław"
           ],
-          "correct_index": 0,
+          "correct_index": 1,
           "explanation": "Warsaw is the capital."
         },
         {
           "id": "pl_q03",
           "question": "What are pierogi?",
           "options": [
-            "Filled dumplings",
-            "Soup",
             "Bread rings",
+            "Soup",
+            "Filled dumplings",
             "Cheese"
           ],
-          "correct_index": 0,
+          "correct_index": 2,
           "explanation": "Pierogi are dumplings with varied fillings."
         },
         {
           "id": "pl_q04",
           "question": "Where is Wawel Castle?",
           "options": [
-            "Kraków",
+            "Poznań",
             "Warsaw",
             "Gdańsk",
-            "Poznań"
+            "Kraków"
           ],
-          "correct_index": 0,
+          "correct_index": 3,
           "explanation": "Wawel is in Kraków."
         },
         {
@@ -724,36 +750,36 @@
           "id": "pl_q06",
           "question": "What is important at memorial sites?",
           "options": [
-            "Follow site rules and act respectfully",
             "Ignore signs",
+            "Follow site rules and act respectfully",
             "Touch artifacts",
             "Use flash everywhere"
           ],
-          "correct_index": 0,
+          "correct_index": 1,
           "explanation": "Memorials require respectful conduct."
         },
         {
           "id": "pl_q07",
           "question": "Which food is associated with Kraków street vendors?",
           "options": [
-            "Obwarzanek krakowski",
-            "Sklandrausis",
             "Smørrebrød",
+            "Sklandrausis",
+            "Obwarzanek krakowski",
             "Kanelbulle"
           ],
-          "correct_index": 0,
+          "correct_index": 2,
           "explanation": "Obwarzanek is a Kraków bread ring."
         },
         {
           "id": "pl_q08",
           "question": "Which region is associated with oscypek?",
           "options": [
-            "Podhale",
+            "Łódź",
             "Mazovia",
             "Pomerania",
-            "Łódź"
+            "Podhale"
           ],
-          "correct_index": 0,
+          "correct_index": 3,
           "explanation": "Oscypek is a smoked sheep cheese from the mountains."
         },
         {
@@ -772,36 +798,36 @@
           "id": "pl_q10",
           "question": "What should hikers check before a Tatra trip?",
           "options": [
-            "Weather and trail conditions",
             "Only city transit",
+            "Weather and trail conditions",
             "Nothing",
             "An old forecast"
           ],
-          "correct_index": 0,
+          "correct_index": 1,
           "explanation": "Mountain conditions vary quickly."
         },
         {
           "id": "pl_q11",
           "question": "What is bigos?",
           "options": [
-            "Cabbage and meat stew",
-            "Cheese pastry",
             "Cold beet soup",
+            "Cheese pastry",
+            "Cabbage and meat stew",
             "Dumpling"
           ],
-          "correct_index": 0,
+          "correct_index": 2,
           "explanation": "Bigos is a slow-cooked stew."
         },
         {
           "id": "pl_q12",
           "question": "What does “Proszę” often mean?",
           "options": [
-            "Please / here you are",
+            "I am lost",
             "Good morning",
             "Station",
-            "I am lost"
+            "Please / here you are"
           ],
-          "correct_index": 0,
+          "correct_index": 3,
           "explanation": "Meaning depends on context."
         }
       ]

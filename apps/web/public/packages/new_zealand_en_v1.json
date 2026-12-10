@@ -4,11 +4,11 @@
     "destination_id": "new_zealand",
     "name": "New Zealand",
     "country": "New Zealand",
-    "version": 1,
+    "version": 2,
     "schema_version": "1.0.0",
     "created_at": "2026-12-09T00:00:00Z",
     "size_bytes": 139264,
-    "checksum_sha256": "2901bfd7e0a82c4354809ce56da5729b118458c225022c0b5250849f8e58bb60",
+    "checksum_sha256": "a64bbcd7927c533695fd668e1c6dddd1d66d506280fca011819b0b6660427570",
     "checksum_file": "new_zealand_en_v1.sqlite",
     "capabilities": {
       "offline_fts": true,
@@ -71,7 +71,13 @@
         "Auckland",
         "City and harbour"
       ],
-      "source_id": "nz_tourism_places"
+      "source_id": "nz_tourism_places",
+      "image_asset": "images/auckland.webp",
+      "image_author": "ChewyPineapple",
+      "image_license": "CC BY-SA 3.0",
+      "image_license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "image_source_url": "https://commons.wikimedia.org/wiki/File:Auckland_CBD.jpg",
+      "image_credit": "ChewyPineapple, CC BY-SA 3.0; “Auckland CBD.jpg” — https://commons.wikimedia.org/wiki/File:Auckland_CBD.jpg; license: https://creativecommons.org/licenses/by-sa/3.0"
     },
     {
       "id": "waitangi",
@@ -292,7 +298,13 @@
       "description": "Food cooked using heated stones in an earth oven; ingredients and hosting practices vary by iwi and event.",
       "where_to_try": "Book a hosted experience with local Māori providers.",
       "dietary_notes": "Ingredients vary; ask the host about allergens and dietary needs.",
-      "source_id": "nz_tourism_food"
+      "source_id": "nz_tourism_food",
+      "image_asset": "images/hangi.webp",
+      "image_author": "Einalem",
+      "image_license": "CC BY-SA 2.0",
+      "image_license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+      "image_source_url": "https://commons.wikimedia.org/wiki/File:Hangi_prepare.jpg",
+      "image_credit": "Einalem, CC BY-SA 2.0; “Hangi prepare.jpg” — https://commons.wikimedia.org/wiki/File:Hangi_prepare.jpg; license: https://creativecommons.org/licenses/by-sa/2.0"
     },
     {
       "id": "mussels",
@@ -512,36 +524,36 @@
           "id": "nz_q02",
           "question": "Which greeting is an informal te reo Māori phrase?",
           "options": [
-            "Kia ora",
             "Bonjour",
+            "Kia ora",
             "G’day mate only",
             "Hola"
           ],
-          "correct_index": 0,
+          "correct_index": 1,
           "explanation": "Tourism New Zealand describes kia ora as an informal greeting."
         },
         {
           "id": "nz_q03",
           "question": "Where is Waitangi Treaty Grounds?",
           "options": [
-            "Bay of Islands",
-            "Fiordland",
             "Otago",
+            "Fiordland",
+            "Bay of Islands",
             "Canterbury"
           ],
-          "correct_index": 0,
+          "correct_index": 2,
           "explanation": "Waitangi Treaty Grounds are in the Bay of Islands in Northland."
         },
         {
           "id": "nz_q04",
           "question": "Which park is a UNESCO-listed mixed cultural and natural property?",
           "options": [
-            "Tongariro National Park",
+            "Lake Wānaka",
             "Abel Tasman National Park",
             "Auckland Domain",
-            "Lake Wānaka"
+            "Tongariro National Park"
           ],
-          "correct_index": 0,
+          "correct_index": 3,
           "explanation": "UNESCO lists Tongariro National Park as a mixed property."
         },
         {
@@ -560,36 +572,36 @@
           "id": "nz_q06",
           "question": "Where is Milford Sound / Piopiotahi?",
           "options": [
-            "Fiordland, South Island",
             "Northland",
+            "Fiordland, South Island",
             "Auckland",
             "Bay of Plenty"
           ],
-          "correct_index": 0,
+          "correct_index": 1,
           "explanation": "Milford Sound / Piopiotahi is in Fiordland on the South Island."
         },
         {
           "id": "nz_q07",
           "question": "What should you check before driving to Milford Sound?",
           "options": [
-            "Road and weather notices",
-            "Only cafe menus",
             "Nothing; roads never close",
+            "Only cafe menus",
+            "Road and weather notices",
             "Auckland ferry times"
           ],
-          "correct_index": 0,
+          "correct_index": 2,
           "explanation": "The Milford Road is long and conditions can be weather-sensitive."
         },
         {
           "id": "nz_q08",
           "question": "Which phrase is used for a formal greeting to one person?",
           "options": [
-            "Tēnā koe",
+            "Mōrena only",
             "Tēnā koutou",
             "Mā te wā",
-            "Mōrena only"
+            "Tēnā koe"
           ],
-          "correct_index": 0,
+          "correct_index": 3,
           "explanation": "Tēnā koe is a formal greeting to one person."
         },
         {
@@ -608,36 +620,36 @@
           "id": "nz_q10",
           "question": "Which food can contain shellfish?",
           "options": [
-            "Green-lipped mussels",
             "Hokey pokey ice cream",
+            "Green-lipped mussels",
             "Feijoa",
             "Flat white"
           ],
-          "correct_index": 0,
+          "correct_index": 1,
           "explanation": "Mussels are shellfish; ask about sauces and cross-contact."
         },
         {
           "id": "nz_q11",
           "question": "What does “Mōrena” mean?",
           "options": [
-            "Good morning",
-            "Thank you only",
             "Goodbye",
+            "Thank you only",
+            "Good morning",
             "Where is the bus?"
           ],
-          "correct_index": 0,
+          "correct_index": 2,
           "explanation": "Tourism New Zealand lists mōrena as “Good morning”."
         },
         {
           "id": "nz_q12",
           "question": "What is a sensible plan for a mountain walk?",
           "options": [
-            "Check DOC alerts and weather",
+            "Leave the marked track",
             "Ignore closures",
             "Assume phone coverage everywhere",
-            "Leave the marked track"
+            "Check DOC alerts and weather"
           ],
-          "correct_index": 0,
+          "correct_index": 3,
           "explanation": "Weather and access can change; use official Department of Conservation notices."
         }
       ]
@@ -809,6 +821,20 @@
       "title": "New Zealand Police: Non-emergency reporting (105)",
       "url": "https://www.police.govt.nz/advice-services/how-report-crime-or-incident",
       "checked_on": "2026-12-09"
+    },
+    {
+      "id": "image_auckland",
+      "title": "Wikimedia Commons image: Auckland CBD.jpg",
+      "publisher": "Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:Auckland_CBD.jpg",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "image_hangi",
+      "title": "Wikimedia Commons image: Hangi prepare.jpg",
+      "publisher": "Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:Hangi_prepare.jpg",
+      "checked_on": "2026-12-10"
     }
   ]
 }

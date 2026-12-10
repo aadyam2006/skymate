@@ -1,0 +1,656 @@
+{
+  "manifest": {
+    "package_id": "indonesia_id_v1",
+    "destination_id": "indonesia",
+    "name": "Indonesia",
+    "country": "Indonesia",
+    "region": null,
+    "coverage_scope": "country",
+    "version": 2,
+    "schema_version": "1.0.0",
+    "created_at": "2026-12-10T00:00:00Z",
+    "size_bytes": 122880,
+    "checksum_sha256": "a3a5de23493f0eba0a1b6809efcb78f43547f6a49c16afca1201d1441eecaa63",
+    "checksum_file": "indonesia_id_v1.sqlite",
+    "capabilities": {
+      "offline_fts": true,
+      "offline_maps": true,
+      "audio_phrases": false
+    }
+  },
+  "overview": {
+    "tagline": "Explore Indonesia beyond one city, with a country-wide offline guide.",
+    "summary": "A practical country guide to major places, regional food, useful language and cultural context across Indonesia.",
+    "currency": {
+      "name": "Indonesian rupiah",
+      "code": "IDR",
+      "symbol": "Rp",
+      "tipping_culture": "Practices vary by service and region; check the bill and ask locally rather than assume a fixed percentage."
+    },
+    "language": "Indonesian",
+    "timezone": "Several time zones across the archipelago; check local time for each island.",
+    "emergency_numbers": {
+      "police": "110",
+      "ambulance": "119",
+      "emergency": "112 where available; coverage varies"
+    },
+    "cultural_dos_and_donts": {
+      "dos": [
+        "Use the right hand when giving or receiving food and money.",
+        "Dress modestly at temples and follow local clothing rules.",
+        "Never touch, feed or approach wild animals without an authorized guide."
+      ],
+      "donts": [
+        "Do not assume one city represents the whole country.",
+        "Do not enter sacred or private areas without permission.",
+        "Do not rely on old opening or transport schedules; confirm locally."
+      ]
+    }
+  },
+  "landmarks": [
+    {
+      "id": "borobudur",
+      "name": "Borobudur Temple",
+      "category": "Cultural and natural destination",
+      "neighborhood": "Central Java",
+      "description": "A 9th-century Buddhist monument near Magelang, built in terraces and decorated with relief panels and stupas.",
+      "tips": [
+        "Arrive early, follow site rules and check current visitor arrangements.",
+        "Opening times, permits and access can change; verify with the official local operator."
+      ],
+      "tags": [
+        "Indonesia",
+        "Central Java",
+        "travel"
+      ],
+      "source_id": "unesco",
+      "image_asset": "images/borobudur.webp",
+      "image_author": "Philip Nalangan",
+      "image_license": "CC BY 4.0",
+      "image_license_url": "https://creativecommons.org/licenses/by/4.0",
+      "image_source_url": "https://commons.wikimedia.org/wiki/File:Borobudur_Indonesia_6.jpg",
+      "image_credit": "Philip Nalangan, CC BY 4.0; “Borobudur Indonesia 6.jpg” — https://commons.wikimedia.org/wiki/File:Borobudur_Indonesia_6.jpg; license: https://creativecommons.org/licenses/by/4.0"
+    },
+    {
+      "id": "prambanan",
+      "name": "Prambanan Temple Compounds",
+      "category": "Cultural and natural destination",
+      "neighborhood": "Yogyakarta region",
+      "description": "A large Hindu temple complex with tall shrines dedicated to Shiva, Vishnu and Brahma.",
+      "tips": [
+        "Allow time for the wider compound and check performance schedules.",
+        "Opening times, permits and access can change; verify with the official local operator."
+      ],
+      "tags": [
+        "Indonesia",
+        "Yogyakarta region",
+        "travel"
+      ],
+      "source_id": "unesco"
+    },
+    {
+      "id": "komodo",
+      "name": "Komodo National Park",
+      "category": "Cultural and natural destination",
+      "neighborhood": "East Nusa Tenggara",
+      "description": "A protected island and marine landscape known for Komodo dragons, reefs and dry hills.",
+      "tips": [
+        "Visit with authorized operators, keep distance from wildlife and follow ranger guidance.",
+        "Opening times, permits and access can change; verify with the official local operator."
+      ],
+      "tags": [
+        "Indonesia",
+        "East Nusa Tenggara",
+        "travel"
+      ],
+      "source_id": "unesco"
+    },
+    {
+      "id": "bromo",
+      "name": "Mount Bromo",
+      "category": "Cultural and natural destination",
+      "neighborhood": "East Java",
+      "description": "An active volcano within the Tengger caldera, surrounded by a broad volcanic sand plain.",
+      "tips": [
+        "Check volcanic advisories and use designated routes.",
+        "Opening times, permits and access can change; verify with the official local operator."
+      ],
+      "tags": [
+        "Indonesia",
+        "East Java",
+        "travel"
+      ],
+      "source_id": "unesco"
+    },
+    {
+      "id": "raja_ampat",
+      "name": "Raja Ampat",
+      "category": "Cultural and natural destination",
+      "neighborhood": "Southwest Papua",
+      "description": "An island group celebrated for coral reefs, clear water and high marine biodiversity.",
+      "tips": [
+        "Plan boats and permits in advance; protect reefs and respect community rules.",
+        "Opening times, permits and access can change; verify with the official local operator."
+      ],
+      "tags": [
+        "Indonesia",
+        "Southwest Papua",
+        "travel"
+      ],
+      "source_id": "unesco"
+    },
+    {
+      "id": "lake_toba",
+      "name": "Lake Toba",
+      "category": "Cultural and natural destination",
+      "neighborhood": "North Sumatra",
+      "description": "A vast volcanic lake with Samosir Island at its center and Batak cultural sites nearby.",
+      "tips": [
+        "Allow extra travel time between lakeside towns and confirm ferry timetables.",
+        "Opening times, permits and access can change; verify with the official local operator."
+      ],
+      "tags": [
+        "Indonesia",
+        "North Sumatra",
+        "travel"
+      ],
+      "source_id": "unesco"
+    },
+    {
+      "id": "tana_toraja",
+      "name": "Tana Toraja",
+      "category": "Cultural and natural destination",
+      "neighborhood": "South Sulawesi",
+      "description": "A highland region known for tongkonan houses, carved facades and distinctive traditions.",
+      "tips": [
+        "Ask permission before photographing ceremonies or homes.",
+        "Opening times, permits and access can change; verify with the official local operator."
+      ],
+      "tags": [
+        "Indonesia",
+        "South Sulawesi",
+        "travel"
+      ],
+      "source_id": "unesco"
+    },
+    {
+      "id": "kota_tua",
+      "name": "Kota Tua Jakarta",
+      "category": "Cultural and natural destination",
+      "neighborhood": "Jakarta",
+      "description": "A historic quarter around Fatahillah Square with museums and Dutch-era civic buildings.",
+      "tips": [
+        "Visit during daylight and check museum opening days.",
+        "Opening times, permits and access can change; verify with the official local operator."
+      ],
+      "tags": [
+        "Indonesia",
+        "Jakarta",
+        "travel"
+      ],
+      "source_id": "tourism"
+    },
+    {
+      "id": "ubud",
+      "name": "Ubud",
+      "category": "Cultural and natural destination",
+      "neighborhood": "Bali",
+      "description": "A Balinese town known for arts, temples, rice terraces and forested river valleys.",
+      "tips": [
+        "Use marked paths and avoid entering private fields.",
+        "Opening times, permits and access can change; verify with the official local operator."
+      ],
+      "tags": [
+        "Indonesia",
+        "Bali",
+        "travel"
+      ],
+      "source_id": "unesco"
+    },
+    {
+      "id": "wakatobi",
+      "name": "Wakatobi National Park",
+      "category": "Cultural and natural destination",
+      "neighborhood": "Southeast Sulawesi",
+      "description": "A remote marine park of islands and reefs in the Coral Triangle.",
+      "tips": [
+        "Arrange transport with local operators and follow marine-park rules.",
+        "Opening times, permits and access can change; verify with the official local operator."
+      ],
+      "tags": [
+        "Indonesia",
+        "Southeast Sulawesi",
+        "travel"
+      ],
+      "source_id": "unesco"
+    }
+  ],
+  "foods": [
+    {
+      "id": "nasi_goreng",
+      "name": "Nasi goreng",
+      "category": "Local food",
+      "description": "Seasoned fried rice commonly made with kecap manis, aromatics and egg; toppings vary.",
+      "where_to_try": "Warungs and restaurants nationwide.",
+      "dietary_notes": "Often contains egg and soy; may include shrimp paste.",
+      "source_id": "tourism",
+      "image_asset": "images/nasi_goreng.webp",
+      "image_author": "Sakurai Midori",
+      "image_license": "CC BY-SA 3.0",
+      "image_license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "image_source_url": "https://commons.wikimedia.org/wiki/File:Nasi_goreng.jpg",
+      "image_credit": "Sakurai Midori, CC BY-SA 3.0; “Nasi goreng.jpg” — https://commons.wikimedia.org/wiki/File:Nasi_goreng.jpg; license: http://creativecommons.org/licenses/by-sa/3.0/"
+    },
+    {
+      "id": "rendang",
+      "name": "Rendang",
+      "category": "Local food",
+      "description": "A Minangkabau dish of meat simmered with coconut milk and spices until deeply flavored.",
+      "where_to_try": "Padang restaurants; regional recipes vary.",
+      "dietary_notes": "Usually meat-based; ask about coconut, allergens and heat.",
+      "source_id": "tourism"
+    },
+    {
+      "id": "sate",
+      "name": "Sate / satay",
+      "category": "Local food",
+      "description": "Marinated skewers grilled over charcoal and served with regionally varied sauces.",
+      "where_to_try": "Street stalls and regional eateries.",
+      "dietary_notes": "Sauces may contain peanuts; confirm before ordering.",
+      "source_id": "tourism"
+    },
+    {
+      "id": "gado_gado",
+      "name": "Gado-gado",
+      "category": "Local food",
+      "description": "Blanched vegetables, tofu and egg served with a peanut dressing.",
+      "where_to_try": "Food stalls and Indonesian restaurants.",
+      "dietary_notes": "Contains peanuts and often egg; ask about shrimp paste.",
+      "source_id": "tourism"
+    },
+    {
+      "id": "soto",
+      "name": "Soto",
+      "category": "Local food",
+      "description": "A family of aromatic soups whose broth and toppings vary by island.",
+      "where_to_try": "Local markets and neighborhood food shops.",
+      "dietary_notes": "Broths may contain meat, egg or fried toppings.",
+      "source_id": "tourism"
+    },
+    {
+      "id": "pempek",
+      "name": "Pempek",
+      "category": "Local food",
+      "description": "South Sumatran fish cakes commonly served with a tangy dark cuko sauce.",
+      "where_to_try": "Palembang eateries and Indonesian restaurants.",
+      "dietary_notes": "Contains fish; sauces and recipes vary.",
+      "source_id": "tourism"
+    },
+    {
+      "id": "martabak",
+      "name": "Martabak",
+      "category": "Local food",
+      "description": "A popular savory or sweet griddled stuffed pancake with regional versions.",
+      "where_to_try": "Evening street-food stalls.",
+      "dietary_notes": "May contain egg, dairy, nuts or meat; ask the vendor.",
+      "source_id": "tourism"
+    },
+    {
+      "id": "sate_lilit",
+      "name": "Sate lilit",
+      "category": "Local food",
+      "description": "Balinese minced seafood or meat wrapped around lemongrass or bamboo skewers.",
+      "where_to_try": "Balinese warungs and markets.",
+      "dietary_notes": "Ingredients vary; may contain fish, coconut and chili.",
+      "source_id": "tourism"
+    }
+  ],
+  "phrases": [
+    {
+      "id": "phrase_01",
+      "category": "Travel basics",
+      "english": "Good morning",
+      "translated": "Selamat pagi",
+      "phonetic": "suh-LAH-maht PAH-gee",
+      "context_tip": "Use a polite tone; point to the text if pronunciation is difficult."
+    },
+    {
+      "id": "phrase_02",
+      "category": "Travel basics",
+      "english": "Hello",
+      "translated": "Halo",
+      "phonetic": "HAH-loh",
+      "context_tip": "Use a polite tone; point to the text if pronunciation is difficult."
+    },
+    {
+      "id": "phrase_03",
+      "category": "Travel basics",
+      "english": "Thank you",
+      "translated": "Terima kasih",
+      "phonetic": "tuh-REE-mah KAH-see",
+      "context_tip": "Use a polite tone; point to the text if pronunciation is difficult."
+    },
+    {
+      "id": "phrase_04",
+      "category": "Travel basics",
+      "english": "Please / help",
+      "translated": "Tolong",
+      "phonetic": "TOH-long",
+      "context_tip": "Use a polite tone; point to the text if pronunciation is difficult."
+    },
+    {
+      "id": "phrase_05",
+      "category": "Travel basics",
+      "english": "Excuse me",
+      "translated": "Permisi",
+      "phonetic": "per-MEE-see",
+      "context_tip": "Use a polite tone; point to the text if pronunciation is difficult."
+    },
+    {
+      "id": "phrase_06",
+      "category": "Travel basics",
+      "english": "I am sorry",
+      "translated": "Maaf",
+      "phonetic": "mah-AHF",
+      "context_tip": "Use a polite tone; point to the text if pronunciation is difficult."
+    },
+    {
+      "id": "phrase_07",
+      "category": "Travel basics",
+      "english": "How much is this?",
+      "translated": "Berapa harganya?",
+      "phonetic": "buh-RAH-pah har-GAH-nyah",
+      "context_tip": "Use a polite tone; point to the text if pronunciation is difficult."
+    },
+    {
+      "id": "phrase_08",
+      "category": "Travel basics",
+      "english": "Where is the toilet?",
+      "translated": "Toilet di mana?",
+      "phonetic": "TOY-let dee MAH-nah",
+      "context_tip": "Use a polite tone; point to the text if pronunciation is difficult."
+    },
+    {
+      "id": "phrase_09",
+      "category": "Travel basics",
+      "english": "Water, please",
+      "translated": "Air, tolong",
+      "phonetic": "AH-eer TOH-long",
+      "context_tip": "Use a polite tone; point to the text if pronunciation is difficult."
+    },
+    {
+      "id": "phrase_10",
+      "category": "Travel basics",
+      "english": "Not spicy, please",
+      "translated": "Tidak pedas, ya",
+      "phonetic": "TEE-dahk puh-DAHS yah",
+      "context_tip": "Use a polite tone; point to the text if pronunciation is difficult."
+    },
+    {
+      "id": "phrase_11",
+      "category": "Travel basics",
+      "english": "I have a food allergy",
+      "translated": "Saya punya alergi makanan",
+      "phonetic": "SAH-yah POO-nyah ah-LER-gee mah-KAH-nan",
+      "context_tip": "Use a polite tone; point to the text if pronunciation is difficult."
+    },
+    {
+      "id": "phrase_12",
+      "category": "Travel basics",
+      "english": "Can you help me?",
+      "translated": "Bisa bantu saya?",
+      "phonetic": "BEE-sah BAHN-too SAH-yah",
+      "context_tip": "Use a polite tone; point to the text if pronunciation is difficult."
+    }
+  ],
+  "quizzes": [
+    {
+      "id": "indonesia_country_quiz_v1",
+      "title": "Indonesia Travel and Culture Quiz",
+      "difficulty": "easy",
+      "questions": [
+        {
+          "id": "id_q01",
+          "question": "Which destination matches this guide note: A 9th-century Buddhist monument near Magelang, built in terraces and decorated with relief panels and stupas.",
+          "options": [
+            "Borobudur Temple",
+            "Komodo National Park",
+            "Mount Bromo",
+            "Raja Ampat"
+          ],
+          "correct_index": 0,
+          "explanation": "Borobudur Temple: A 9th-century Buddhist monument near Magelang, built in terraces and decorated with relief panels and stupas."
+        },
+        {
+          "id": "id_q02",
+          "question": "Which destination matches this guide note: A large Hindu temple complex with tall shrines dedicated to Shiva, Vishnu and Brahma.",
+          "options": [
+            "Mount Bromo",
+            "Prambanan Temple Compounds",
+            "Raja Ampat",
+            "Lake Toba"
+          ],
+          "correct_index": 1,
+          "explanation": "Prambanan Temple Compounds: A large Hindu temple complex with tall shrines dedicated to Shiva, Vishnu and Brahma."
+        },
+        {
+          "id": "id_q03",
+          "question": "Which destination matches this guide note: A protected island and marine landscape known for Komodo dragons, reefs and dry hills.",
+          "options": [
+            "Raja Ampat",
+            "Lake Toba",
+            "Komodo National Park",
+            "Tana Toraja"
+          ],
+          "correct_index": 2,
+          "explanation": "Komodo National Park: A protected island and marine landscape known for Komodo dragons, reefs and dry hills."
+        },
+        {
+          "id": "id_q04",
+          "question": "Which destination matches this guide note: An active volcano within the Tengger caldera, surrounded by a broad volcanic sand plain.",
+          "options": [
+            "Lake Toba",
+            "Tana Toraja",
+            "Kota Tua Jakarta",
+            "Mount Bromo"
+          ],
+          "correct_index": 3,
+          "explanation": "Mount Bromo: An active volcano within the Tengger caldera, surrounded by a broad volcanic sand plain."
+        },
+        {
+          "id": "id_q05",
+          "question": "Which destination matches this guide note: An island group celebrated for coral reefs, clear water and high marine biodiversity.",
+          "options": [
+            "Raja Ampat",
+            "Tana Toraja",
+            "Kota Tua Jakarta",
+            "Ubud"
+          ],
+          "correct_index": 0,
+          "explanation": "Raja Ampat: An island group celebrated for coral reefs, clear water and high marine biodiversity."
+        },
+        {
+          "id": "id_q06",
+          "question": "Which destination matches this guide note: A vast volcanic lake with Samosir Island at its center and Batak cultural sites nearby.",
+          "options": [
+            "Kota Tua Jakarta",
+            "Lake Toba",
+            "Ubud",
+            "Wakatobi National Park"
+          ],
+          "correct_index": 1,
+          "explanation": "Lake Toba: A vast volcanic lake with Samosir Island at its center and Batak cultural sites nearby."
+        },
+        {
+          "id": "id_q07",
+          "question": "Which destination matches this guide note: A highland region known for tongkonan houses, carved facades and distinctive traditions.",
+          "options": [
+            "Ubud",
+            "Wakatobi National Park",
+            "Tana Toraja",
+            "Borobudur Temple"
+          ],
+          "correct_index": 2,
+          "explanation": "Tana Toraja: A highland region known for tongkonan houses, carved facades and distinctive traditions."
+        },
+        {
+          "id": "id_q08",
+          "question": "Which destination matches this guide note: A historic quarter around Fatahillah Square with museums and Dutch-era civic buildings.",
+          "options": [
+            "Wakatobi National Park",
+            "Borobudur Temple",
+            "Prambanan Temple Compounds",
+            "Kota Tua Jakarta"
+          ],
+          "correct_index": 3,
+          "explanation": "Kota Tua Jakarta: A historic quarter around Fatahillah Square with museums and Dutch-era civic buildings."
+        },
+        {
+          "id": "id_q09",
+          "question": "Which destination matches this guide note: A Balinese town known for arts, temples, rice terraces and forested river valleys.",
+          "options": [
+            "Ubud",
+            "Borobudur Temple",
+            "Prambanan Temple Compounds",
+            "Komodo National Park"
+          ],
+          "correct_index": 0,
+          "explanation": "Ubud: A Balinese town known for arts, temples, rice terraces and forested river valleys."
+        },
+        {
+          "id": "id_q10",
+          "question": "Which destination matches this guide note: A remote marine park of islands and reefs in the Coral Triangle.",
+          "options": [
+            "Prambanan Temple Compounds",
+            "Wakatobi National Park",
+            "Komodo National Park",
+            "Mount Bromo"
+          ],
+          "correct_index": 1,
+          "explanation": "Wakatobi National Park: A remote marine park of islands and reefs in the Coral Triangle."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "id": "fact_01",
+      "topic": "Places",
+      "fact": "Borobudur Temple is in Central Java: A 9th-century Buddhist monument near Magelang, built in terraces and decorated with relief panels and stupas."
+    },
+    {
+      "id": "fact_02",
+      "topic": "Places",
+      "fact": "Prambanan Temple Compounds is in Yogyakarta region: A large Hindu temple complex with tall shrines dedicated to Shiva, Vishnu and Brahma."
+    },
+    {
+      "id": "fact_03",
+      "topic": "Places",
+      "fact": "Komodo National Park is in East Nusa Tenggara: A protected island and marine landscape known for Komodo dragons, reefs and dry hills."
+    },
+    {
+      "id": "fact_04",
+      "topic": "Places",
+      "fact": "Mount Bromo is in East Java: An active volcano within the Tengger caldera, surrounded by a broad volcanic sand plain."
+    },
+    {
+      "id": "fact_05",
+      "topic": "Places",
+      "fact": "Raja Ampat is in Southwest Papua: An island group celebrated for coral reefs, clear water and high marine biodiversity."
+    },
+    {
+      "id": "fact_06",
+      "topic": "Places",
+      "fact": "Lake Toba is in North Sumatra: A vast volcanic lake with Samosir Island at its center and Batak cultural sites nearby."
+    },
+    {
+      "id": "fact_07",
+      "topic": "Places",
+      "fact": "Tana Toraja is in South Sulawesi: A highland region known for tongkonan houses, carved facades and distinctive traditions."
+    },
+    {
+      "id": "fact_08",
+      "topic": "Places",
+      "fact": "Kota Tua Jakarta is in Jakarta: A historic quarter around Fatahillah Square with museums and Dutch-era civic buildings."
+    }
+  ],
+  "hotels": [
+    {
+      "id": "stay_jakarta",
+      "name": "Suggested base area: Jakarta",
+      "neighborhood": "Jakarta",
+      "tier": "Stay-area suggestion, not a hotel listing",
+      "price_night": "Rates and availability vary by property; check providers directly.",
+      "description": "Use Jakarta as one possible base for exploring this region; compare location, transport and current reviews.",
+      "tips": "Confirm accessibility, cancellation terms and the exact location before booking."
+    },
+    {
+      "id": "stay_yogyakarta",
+      "name": "Suggested base area: Yogyakarta",
+      "neighborhood": "Yogyakarta",
+      "tier": "Stay-area suggestion, not a hotel listing",
+      "price_night": "Rates and availability vary by property; check providers directly.",
+      "description": "Use Yogyakarta as one possible base for exploring this region; compare location, transport and current reviews.",
+      "tips": "Confirm accessibility, cancellation terms and the exact location before booking."
+    },
+    {
+      "id": "stay_bali",
+      "name": "Suggested base area: Bali",
+      "neighborhood": "Bali",
+      "tier": "Stay-area suggestion, not a hotel listing",
+      "price_night": "Rates and availability vary by property; check providers directly.",
+      "description": "Use Bali as one possible base for exploring this region; compare location, transport and current reviews.",
+      "tips": "Confirm accessibility, cancellation terms and the exact location before booking."
+    }
+  ],
+  "airports": [
+    {
+      "id": "airport_id1",
+      "name": "Soekarno-Hatta International Airport",
+      "code": "CGK",
+      "distance_to_center": "Journey time and distance depend on the destination city and route.",
+      "express_train": "Check current official airport and transit information for available connections.",
+      "taxi_estimate": "Use official airport taxi or licensed ride-hailing information; fares change.",
+      "arrival_tips": "Confirm the correct terminal and current transport options using the airport’s official site."
+    },
+    {
+      "id": "airport_id2",
+      "name": "I Gusti Ngurah Rai International Airport",
+      "code": "DPS",
+      "distance_to_center": "Journey time and distance depend on the destination city and route.",
+      "express_train": "Check current official airport and transit information for available connections.",
+      "taxi_estimate": "Use official airport taxi or licensed ride-hailing information; fares change.",
+      "arrival_tips": "Confirm the correct terminal and current transport options using the airport’s official site."
+    }
+  ],
+  "content_sources": [
+    {
+      "id": "tourism",
+      "title": "Indonesia official tourism guide",
+      "publisher": "National or official tourism authority",
+      "url": "https://www.indonesia.travel/",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "unesco",
+      "title": "Indonesia World Heritage sites",
+      "publisher": "UNESCO World Heritage Centre",
+      "url": "https://whc.unesco.org/en/statesparties/id",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "image_borobudur",
+      "title": "Wikimedia Commons image: Borobudur Indonesia 6.jpg",
+      "publisher": "Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:Borobudur_Indonesia_6.jpg",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "image_nasi_goreng",
+      "title": "Wikimedia Commons image: Nasi goreng.jpg",
+      "publisher": "Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:Nasi_goreng.jpg",
+      "checked_on": "2026-12-10"
+    }
+  ]
+}

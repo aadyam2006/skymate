@@ -4,11 +4,11 @@
     "destination_id": "egypt",
     "name": "Egypt",
     "country": "Egypt",
-    "version": 1,
+    "version": 2,
     "schema_version": "1.0.0",
     "created_at": "2026-12-09T00:00:00Z",
     "size_bytes": 131072,
-    "checksum_sha256": "86e73aa4133a177b55b5b254d2ca8bf9621a4f0fda605edebc114434bae6543f",
+    "checksum_sha256": "15af72e6a00d137e3c78ba497ce6f0121f300737f60d130b054446bfc298f465",
     "checksum_file": "egypt_ar_v1.sqlite",
     "capabilities": {
       "offline_fts": true,
@@ -76,7 +76,13 @@
         "ancient Egypt",
         "UNESCO"
       ],
-      "source_id": "unesco_giza"
+      "source_id": "unesco_giza",
+      "image_asset": "images/giza_pyramid_fields.webp",
+      "image_author": "Mona Hassan Abo-Abda",
+      "image_license": "CC BY-SA 4.0",
+      "image_license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "image_source_url": "https://commons.wikimedia.org/wiki/File:Giza_Pyramids_during_%22Forever_is_Now%22_exhibition.jpg",
+      "image_credit": "Mona Hassan Abo-Abda, CC BY-SA 4.0; “Giza Pyramids during \"Forever is Now\" exhibition.jpg” — https://commons.wikimedia.org/wiki/File:Giza_Pyramids_during_%22Forever_is_Now%22_exhibition.jpg; license: https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "historic_cairo",
@@ -290,7 +296,13 @@
       "description": "A popular combination of rice, pasta, lentils and chickpeas with tomato-garlic sauce and fried onions.",
       "where_to_try": "Koshari shops and street counters in cities; choose a busy, clean venue.",
       "dietary_notes": "Often meat-free by recipe, but preparation and toppings vary; ask about shared utensils, sauces and allergens.",
-      "source_id": "egypt_cuisine"
+      "source_id": "egypt_cuisine",
+      "image_asset": "images/koshari.webp",
+      "image_author": "Basma",
+      "image_license": "CC BY-SA 4.0",
+      "image_license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "image_source_url": "https://commons.wikimedia.org/wiki/File:Egyptian_Koshari.jpg",
+      "image_credit": "Basma, CC BY-SA 4.0; “Egyptian Koshari.jpg” — https://commons.wikimedia.org/wiki/File:Egyptian_Koshari.jpg; license: https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "ful_medames",
@@ -522,12 +534,12 @@
           "id": "eg_q03",
           "question": "Where is Karnak located?",
           "options": [
-            "Luxor",
-            "Alexandria",
             "Siwa",
+            "Alexandria",
+            "Luxor",
             "Cairo"
           ],
-          "correct_index": 0,
+          "correct_index": 2,
           "explanation": "Karnak is in the Luxor area and belongs to the Ancient Thebes heritage landscape."
         },
         {
@@ -535,11 +547,11 @@
           "question": "Which food combines pasta, rice, lentils and chickpeas in the tourism guide's description?",
           "options": [
             "Ful medames",
-            "Koshari",
+            "Aish baladi",
             "Ta'ameya",
-            "Aish baladi"
+            "Koshari"
           ],
-          "correct_index": 1,
+          "correct_index": 3,
           "explanation": "Koshari combines pasta, rice, lentils and chickpeas with sauce and toppings."
         },
         {
@@ -571,23 +583,23 @@
           "question": "Which city is Egypt's Mediterranean port city highlighted in the official visitor guide?",
           "options": [
             "Aswan",
-            "Alexandria",
             "Luxor",
+            "Alexandria",
             "Farafra"
           ],
-          "correct_index": 1,
+          "correct_index": 2,
           "explanation": "The official visitor guide describes Alexandria as a historic port city on the Mediterranean."
         },
         {
           "id": "eg_q08",
           "question": "What is ful medames primarily made from?",
           "options": [
-            "Fava beans",
+            "Eggplant",
             "Wheat noodles",
             "Grilled fish",
-            "Eggplant"
+            "Fava beans"
           ],
-          "correct_index": 0,
+          "correct_index": 3,
           "explanation": "Ful medames is a dish of beans, often served with varied toppings."
         },
         {
@@ -606,36 +618,36 @@
           "id": "eg_q10",
           "question": "What is a respectful step before photographing someone?",
           "options": [
-            "Ask permission",
             "Assume all photos are welcome",
+            "Ask permission",
             "Photograph during worship",
             "Ignore posted rules"
           ],
-          "correct_index": 0,
+          "correct_index": 1,
           "explanation": "Ask permission before photographing people, religious services or private property."
         },
         {
           "id": "eg_q11",
           "question": "Which Egyptian oasis is described in the official visitor guide as being in the Western Desert?",
           "options": [
-            "Siwa",
-            "Philae",
             "Karnak",
+            "Philae",
+            "Siwa",
             "Qaitbay"
           ],
-          "correct_index": 0,
+          "correct_index": 2,
           "explanation": "Siwa is a remote oasis in Egypt's Western Desert."
         },
         {
           "id": "eg_q12",
           "question": "Which ingredient is a potential allergen in tahini?",
           "options": [
-            "Sesame",
+            "Tomato",
             "Rice",
             "Lentils",
-            "Tomato"
+            "Sesame"
           ],
-          "correct_index": 0,
+          "correct_index": 3,
           "explanation": "Tahini is sesame paste; travelers should confirm ingredients and cross-contact."
         }
       ]
@@ -816,6 +828,20 @@
       "title": "Egypt Expo & Convention Authority: International Visitor Information",
       "url": "https://eeca.gov.eg/glance.html",
       "checked_on": "2026-12-09"
+    },
+    {
+      "id": "image_koshari",
+      "title": "Wikimedia Commons image: Egyptian Koshari.jpg",
+      "publisher": "Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:Egyptian_Koshari.jpg",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "image_giza_pyramid_fields",
+      "title": "Wikimedia Commons image: Giza Pyramids during \"Forever is Now\" exhibition.jpg",
+      "publisher": "Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:Giza_Pyramids_during_%22Forever_is_Now%22_exhibition.jpg",
+      "checked_on": "2026-12-10"
     }
   ]
 }

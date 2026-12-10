@@ -1,0 +1,656 @@
+{
+  "manifest": {
+    "package_id": "south_korea_kr_v1",
+    "destination_id": "south_korea",
+    "name": "South Korea",
+    "country": "South Korea",
+    "region": null,
+    "coverage_scope": "country",
+    "version": 2,
+    "schema_version": "1.0.0",
+    "created_at": "2026-12-10T00:00:00Z",
+    "size_bytes": 126976,
+    "checksum_sha256": "b86142412af20d1678df309cf9fa83a80e3866405d8f7b280b8598ff1ebfbbd3",
+    "checksum_file": "south_korea_kr_v1.sqlite",
+    "capabilities": {
+      "offline_fts": true,
+      "offline_maps": true,
+      "audio_phrases": false
+    }
+  },
+  "overview": {
+    "tagline": "Explore South Korea beyond one city, with a country-wide offline guide.",
+    "summary": "A practical country guide to major places, regional food, useful language and cultural context across South Korea.",
+    "currency": {
+      "name": "South Korean won",
+      "code": "KRW",
+      "symbol": "₩",
+      "tipping_culture": "Practices vary by service and region; check the bill and ask locally rather than assume a fixed percentage."
+    },
+    "language": "Korean",
+    "timezone": "Korea Standard Time (UTC+9).",
+    "emergency_numbers": {
+      "police": "112",
+      "fire/ambulance": "119",
+      "tourism helpline": "1330"
+    },
+    "cultural_dos_and_donts": {
+      "dos": [
+        "Remove shoes where signs or hosts request it.",
+        "Use both hands when giving or receiving something from an older person.",
+        "Keep voices low on public transport and follow queue markings."
+      ],
+      "donts": [
+        "Do not assume one city represents the whole country.",
+        "Do not enter sacred or private areas without permission.",
+        "Do not rely on old opening or transport schedules; confirm locally."
+      ]
+    }
+  },
+  "landmarks": [
+    {
+      "id": "gyeongbokgung",
+      "name": "Gyeongbokgung Palace",
+      "category": "Cultural and natural destination",
+      "neighborhood": "Seoul",
+      "description": "The largest of Seoul’s five grand palaces, originally built in the Joseon period.",
+      "tips": [
+        "Check opening days and ceremony times; the palace grounds are extensive.",
+        "Opening times, permits and access can change; verify with the official local operator."
+      ],
+      "tags": [
+        "South Korea",
+        "Seoul",
+        "travel"
+      ],
+      "source_id": "unesco",
+      "image_asset": "images/gyeongbokgung.webp",
+      "image_author": "Frank Schulenburg",
+      "image_license": "CC BY-SA 4.0",
+      "image_license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "image_source_url": "https://commons.wikimedia.org/wiki/File:Gyeonghoeru_(Royal_Banquet_Hall)_at_Gyeongbokgung_Palace,_Seoul.jpg",
+      "image_credit": "Frank Schulenburg, CC BY-SA 4.0; “Gyeonghoeru (Royal Banquet Hall) at Gyeongbokgung Palace, Seoul.jpg” — https://commons.wikimedia.org/wiki/File:Gyeonghoeru_(Royal_Banquet_Hall)_at_Gyeongbokgung_Palace,_Seoul.jpg; license: https://creativecommons.org/licenses/by-sa/4.0"
+    },
+    {
+      "id": "changdeokgung",
+      "name": "Changdeokgung Palace Complex",
+      "category": "Cultural and natural destination",
+      "neighborhood": "Seoul",
+      "description": "A palace complex known for architecture designed to sit within its wooded landscape.",
+      "tips": [
+        "Secret Garden visits use timed admission; reserve where possible.",
+        "Opening times, permits and access can change; verify with the official local operator."
+      ],
+      "tags": [
+        "South Korea",
+        "Seoul",
+        "travel"
+      ],
+      "source_id": "unesco"
+    },
+    {
+      "id": "busan",
+      "name": "Busan",
+      "category": "Cultural and natural destination",
+      "neighborhood": "Busan",
+      "description": "A major port city with beaches, markets, temples and hillside neighborhoods.",
+      "tips": [
+        "Allow travel time across the city and check seasonal beach conditions.",
+        "Opening times, permits and access can change; verify with the official local operator."
+      ],
+      "tags": [
+        "South Korea",
+        "Busan",
+        "travel"
+      ],
+      "source_id": "unesco"
+    },
+    {
+      "id": "jeju",
+      "name": "Jeju Volcanic Island and Lava Tubes",
+      "category": "Cultural and natural destination",
+      "neighborhood": "Jeju Island",
+      "description": "A volcanic island with lava tubes, Hallasan and distinctive coastal scenery.",
+      "tips": [
+        "Weather can disrupt ferries and flights; check transport before leaving.",
+        "Opening times, permits and access can change; verify with the official local operator."
+      ],
+      "tags": [
+        "South Korea",
+        "Jeju Island",
+        "travel"
+      ],
+      "source_id": "unesco"
+    },
+    {
+      "id": "gyeongju",
+      "name": "Gyeongju Historic Areas",
+      "category": "Cultural and natural destination",
+      "neighborhood": "North Gyeongsang",
+      "description": "An archaeological landscape of Silla-era tombs, temples and observatory remains.",
+      "tips": [
+        "Sites are spread across the city; plan transit between clusters.",
+        "Opening times, permits and access can change; verify with the official local operator."
+      ],
+      "tags": [
+        "South Korea",
+        "North Gyeongsang",
+        "travel"
+      ],
+      "source_id": "unesco"
+    },
+    {
+      "id": "seoraksan",
+      "name": "Seoraksan National Park",
+      "category": "Cultural and natural destination",
+      "neighborhood": "Gangwon",
+      "description": "A rugged mountain park with granite peaks, forest trails and seasonal foliage.",
+      "tips": [
+        "Trail access depends on weather; check park notices and carry water.",
+        "Opening times, permits and access can change; verify with the official local operator."
+      ],
+      "tags": [
+        "South Korea",
+        "Gangwon",
+        "travel"
+      ],
+      "source_id": "unesco"
+    },
+    {
+      "id": "suwon",
+      "name": "Hwaseong Fortress",
+      "category": "Cultural and natural destination",
+      "neighborhood": "Suwon",
+      "description": "An 18th-century city wall with gates, watchtowers and a palace complex.",
+      "tips": [
+        "Use the walking route map and check event schedules.",
+        "Opening times, permits and access can change; verify with the official local operator."
+      ],
+      "tags": [
+        "South Korea",
+        "Suwon",
+        "travel"
+      ],
+      "source_id": "unesco"
+    },
+    {
+      "id": "hahoe",
+      "name": "Hahoe Folk Village",
+      "category": "Cultural and natural destination",
+      "neighborhood": "Andong",
+      "description": "A historic riverside village preserving traditional houses and mask-dance heritage.",
+      "tips": [
+        "Respect residents’ privacy in lived-in areas.",
+        "Opening times, permits and access can change; verify with the official local operator."
+      ],
+      "tags": [
+        "South Korea",
+        "Andong",
+        "travel"
+      ],
+      "source_id": "tourism"
+    },
+    {
+      "id": "jeonju",
+      "name": "Jeonju Hanok Village",
+      "category": "Cultural and natural destination",
+      "neighborhood": "Jeonju",
+      "description": "A neighborhood of traditional houses, craft shops and regional food culture.",
+      "tips": [
+        "It is a residential area; keep noise low and avoid private courtyards.",
+        "Opening times, permits and access can change; verify with the official local operator."
+      ],
+      "tags": [
+        "South Korea",
+        "Jeonju",
+        "travel"
+      ],
+      "source_id": "unesco"
+    },
+    {
+      "id": "jongmyo",
+      "name": "Jongmyo Shrine",
+      "category": "Cultural and natural destination",
+      "neighborhood": "Seoul",
+      "description": "A royal ancestral shrine associated with Joseon ritual music and ceremonies.",
+      "tips": [
+        "Guided visits and ceremony access may be scheduled; verify ahead.",
+        "Opening times, permits and access can change; verify with the official local operator."
+      ],
+      "tags": [
+        "South Korea",
+        "Seoul",
+        "travel"
+      ],
+      "source_id": "unesco"
+    }
+  ],
+  "foods": [
+    {
+      "id": "kimchi",
+      "name": "Kimchi",
+      "category": "Local food",
+      "description": "A family of salted and fermented vegetables, often seasoned with chili and garlic.",
+      "where_to_try": "Banchan side dishes and markets.",
+      "dietary_notes": "Some recipes contain fish sauce or shellfish.",
+      "source_id": "tourism",
+      "image_asset": "images/kimchi.webp",
+      "image_author": "국립국어원",
+      "image_license": "CC BY-SA 2.0 kr",
+      "image_license_url": "https://creativecommons.org/licenses/by-sa/2.0/kr/deed.en",
+      "image_source_url": "https://commons.wikimedia.org/wiki/File:Various_kimchi.jpg",
+      "image_credit": "국립국어원, CC BY-SA 2.0 kr; “Various kimchi.jpg” — https://commons.wikimedia.org/wiki/File:Various_kimchi.jpg; license: https://creativecommons.org/licenses/by-sa/2.0/kr/deed.en"
+    },
+    {
+      "id": "bibimbap",
+      "name": "Bibimbap",
+      "category": "Local food",
+      "description": "Rice topped with seasoned vegetables, egg and optional meat, often mixed with gochujang.",
+      "where_to_try": "Restaurants and market food stalls.",
+      "dietary_notes": "May contain egg, sesame, soy and chili paste.",
+      "source_id": "tourism"
+    },
+    {
+      "id": "bulgogi",
+      "name": "Bulgogi",
+      "category": "Local food",
+      "description": "Thinly sliced marinated beef grilled or pan-cooked with a sweet-savory sauce.",
+      "where_to_try": "Korean barbecue restaurants.",
+      "dietary_notes": "Common marinades contain soy and sesame.",
+      "source_id": "tourism"
+    },
+    {
+      "id": "tteokbokki",
+      "name": "Tteokbokki",
+      "category": "Local food",
+      "description": "Chewy rice cakes simmered in a spicy-sweet sauce, sometimes with fish cakes.",
+      "where_to_try": "Market and street-food stalls.",
+      "dietary_notes": "Often spicy and may contain fish, soy or wheat.",
+      "source_id": "tourism"
+    },
+    {
+      "id": "gimbap",
+      "name": "Gimbap",
+      "category": "Local food",
+      "description": "Seasoned rice and fillings rolled in seaweed; fillings vary by shop.",
+      "where_to_try": "Snack shops and markets.",
+      "dietary_notes": "May include egg, fish cake, meat or sesame.",
+      "source_id": "tourism"
+    },
+    {
+      "id": "japchae",
+      "name": "Japchae",
+      "category": "Local food",
+      "description": "Stir-fried sweet-potato noodles with vegetables and often beef.",
+      "where_to_try": "Korean restaurants and celebrations.",
+      "dietary_notes": "Often contains soy and sesame; check for meat.",
+      "source_id": "tourism"
+    },
+    {
+      "id": "samgyeopsal",
+      "name": "Samgyeopsal",
+      "category": "Local food",
+      "description": "Pork belly cooked at the table and wrapped in lettuce with side dishes.",
+      "where_to_try": "Korean barbecue restaurants.",
+      "dietary_notes": "Pork-based; shared grills may create cross-contact.",
+      "source_id": "tourism"
+    },
+    {
+      "id": "hotteok",
+      "name": "Hotteok",
+      "category": "Local food",
+      "description": "A griddled pancake commonly filled with brown sugar, nuts and cinnamon.",
+      "where_to_try": "Street-food stalls and markets.",
+      "dietary_notes": "May contain wheat and nuts; fillings vary.",
+      "source_id": "tourism"
+    }
+  ],
+  "phrases": [
+    {
+      "id": "phrase_01",
+      "category": "Travel basics",
+      "english": "Hello",
+      "translated": "안녕하세요",
+      "phonetic": "an-nyeong-ha-se-yo",
+      "context_tip": "Use a polite tone; point to the text if pronunciation is difficult."
+    },
+    {
+      "id": "phrase_02",
+      "category": "Travel basics",
+      "english": "Thank you",
+      "translated": "감사합니다",
+      "phonetic": "kam-sa-ham-ni-da",
+      "context_tip": "Use a polite tone; point to the text if pronunciation is difficult."
+    },
+    {
+      "id": "phrase_03",
+      "category": "Travel basics",
+      "english": "Please",
+      "translated": "주세요",
+      "phonetic": "ju-se-yo",
+      "context_tip": "Use a polite tone; point to the text if pronunciation is difficult."
+    },
+    {
+      "id": "phrase_04",
+      "category": "Travel basics",
+      "english": "Excuse me",
+      "translated": "실례합니다",
+      "phonetic": "sil-lye-ham-ni-da",
+      "context_tip": "Use a polite tone; point to the text if pronunciation is difficult."
+    },
+    {
+      "id": "phrase_05",
+      "category": "Travel basics",
+      "english": "I am sorry",
+      "translated": "미안합니다",
+      "phonetic": "mi-an-ham-ni-da",
+      "context_tip": "Use a polite tone; point to the text if pronunciation is difficult."
+    },
+    {
+      "id": "phrase_06",
+      "category": "Travel basics",
+      "english": "How much is it?",
+      "translated": "얼마예요?",
+      "phonetic": "eol-ma-ye-yo",
+      "context_tip": "Use a polite tone; point to the text if pronunciation is difficult."
+    },
+    {
+      "id": "phrase_07",
+      "category": "Travel basics",
+      "english": "Where is the restroom?",
+      "translated": "화장실이 어디예요?",
+      "phonetic": "hwa-jang-sil-i eo-di-ye-yo",
+      "context_tip": "Use a polite tone; point to the text if pronunciation is difficult."
+    },
+    {
+      "id": "phrase_08",
+      "category": "Travel basics",
+      "english": "Water, please",
+      "translated": "물 주세요",
+      "phonetic": "mul ju-se-yo",
+      "context_tip": "Use a polite tone; point to the text if pronunciation is difficult."
+    },
+    {
+      "id": "phrase_09",
+      "category": "Travel basics",
+      "english": "Not spicy, please",
+      "translated": "맵지 않게 해 주세요",
+      "phonetic": "maep-ji an-ke hae ju-se-yo",
+      "context_tip": "Use a polite tone; point to the text if pronunciation is difficult."
+    },
+    {
+      "id": "phrase_10",
+      "category": "Travel basics",
+      "english": "This one, please",
+      "translated": "이거 주세요",
+      "phonetic": "i-geo ju-se-yo",
+      "context_tip": "Use a polite tone; point to the text if pronunciation is difficult."
+    },
+    {
+      "id": "phrase_11",
+      "category": "Travel basics",
+      "english": "I have a food allergy",
+      "translated": "음식 알레르기가 있어요",
+      "phonetic": "eum-sik al-le-reu-gi-ga i-sseo-yo",
+      "context_tip": "Use a polite tone; point to the text if pronunciation is difficult."
+    },
+    {
+      "id": "phrase_12",
+      "category": "Travel basics",
+      "english": "Please help me",
+      "translated": "도와주세요",
+      "phonetic": "do-wa-ju-se-yo",
+      "context_tip": "Use a polite tone; point to the text if pronunciation is difficult."
+    }
+  ],
+  "quizzes": [
+    {
+      "id": "south_korea_country_quiz_v1",
+      "title": "South Korea Travel and Culture Quiz",
+      "difficulty": "easy",
+      "questions": [
+        {
+          "id": "kr_q01",
+          "question": "Which destination matches this guide note: The largest of Seoul’s five grand palaces, originally built in the Joseon period.",
+          "options": [
+            "Gyeongbokgung Palace",
+            "Busan",
+            "Jeju Volcanic Island and Lava Tubes",
+            "Gyeongju Historic Areas"
+          ],
+          "correct_index": 0,
+          "explanation": "Gyeongbokgung Palace: The largest of Seoul’s five grand palaces, originally built in the Joseon period."
+        },
+        {
+          "id": "kr_q02",
+          "question": "Which destination matches this guide note: A palace complex known for architecture designed to sit within its wooded landscape.",
+          "options": [
+            "Jeju Volcanic Island and Lava Tubes",
+            "Changdeokgung Palace Complex",
+            "Gyeongju Historic Areas",
+            "Seoraksan National Park"
+          ],
+          "correct_index": 1,
+          "explanation": "Changdeokgung Palace Complex: A palace complex known for architecture designed to sit within its wooded landscape."
+        },
+        {
+          "id": "kr_q03",
+          "question": "Which destination matches this guide note: A major port city with beaches, markets, temples and hillside neighborhoods.",
+          "options": [
+            "Gyeongju Historic Areas",
+            "Seoraksan National Park",
+            "Busan",
+            "Hwaseong Fortress"
+          ],
+          "correct_index": 2,
+          "explanation": "Busan: A major port city with beaches, markets, temples and hillside neighborhoods."
+        },
+        {
+          "id": "kr_q04",
+          "question": "Which destination matches this guide note: A volcanic island with lava tubes, Hallasan and distinctive coastal scenery.",
+          "options": [
+            "Seoraksan National Park",
+            "Hwaseong Fortress",
+            "Hahoe Folk Village",
+            "Jeju Volcanic Island and Lava Tubes"
+          ],
+          "correct_index": 3,
+          "explanation": "Jeju Volcanic Island and Lava Tubes: A volcanic island with lava tubes, Hallasan and distinctive coastal scenery."
+        },
+        {
+          "id": "kr_q05",
+          "question": "Which destination matches this guide note: An archaeological landscape of Silla-era tombs, temples and observatory remains.",
+          "options": [
+            "Gyeongju Historic Areas",
+            "Hwaseong Fortress",
+            "Hahoe Folk Village",
+            "Jeonju Hanok Village"
+          ],
+          "correct_index": 0,
+          "explanation": "Gyeongju Historic Areas: An archaeological landscape of Silla-era tombs, temples and observatory remains."
+        },
+        {
+          "id": "kr_q06",
+          "question": "Which destination matches this guide note: A rugged mountain park with granite peaks, forest trails and seasonal foliage.",
+          "options": [
+            "Hahoe Folk Village",
+            "Seoraksan National Park",
+            "Jeonju Hanok Village",
+            "Jongmyo Shrine"
+          ],
+          "correct_index": 1,
+          "explanation": "Seoraksan National Park: A rugged mountain park with granite peaks, forest trails and seasonal foliage."
+        },
+        {
+          "id": "kr_q07",
+          "question": "Which destination matches this guide note: An 18th-century city wall with gates, watchtowers and a palace complex.",
+          "options": [
+            "Jeonju Hanok Village",
+            "Jongmyo Shrine",
+            "Hwaseong Fortress",
+            "Gyeongbokgung Palace"
+          ],
+          "correct_index": 2,
+          "explanation": "Hwaseong Fortress: An 18th-century city wall with gates, watchtowers and a palace complex."
+        },
+        {
+          "id": "kr_q08",
+          "question": "Which destination matches this guide note: A historic riverside village preserving traditional houses and mask-dance heritage.",
+          "options": [
+            "Jongmyo Shrine",
+            "Gyeongbokgung Palace",
+            "Changdeokgung Palace Complex",
+            "Hahoe Folk Village"
+          ],
+          "correct_index": 3,
+          "explanation": "Hahoe Folk Village: A historic riverside village preserving traditional houses and mask-dance heritage."
+        },
+        {
+          "id": "kr_q09",
+          "question": "Which destination matches this guide note: A neighborhood of traditional houses, craft shops and regional food culture.",
+          "options": [
+            "Jeonju Hanok Village",
+            "Gyeongbokgung Palace",
+            "Changdeokgung Palace Complex",
+            "Busan"
+          ],
+          "correct_index": 0,
+          "explanation": "Jeonju Hanok Village: A neighborhood of traditional houses, craft shops and regional food culture."
+        },
+        {
+          "id": "kr_q10",
+          "question": "Which destination matches this guide note: A royal ancestral shrine associated with Joseon ritual music and ceremonies.",
+          "options": [
+            "Changdeokgung Palace Complex",
+            "Jongmyo Shrine",
+            "Busan",
+            "Jeju Volcanic Island and Lava Tubes"
+          ],
+          "correct_index": 1,
+          "explanation": "Jongmyo Shrine: A royal ancestral shrine associated with Joseon ritual music and ceremonies."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "id": "fact_01",
+      "topic": "Places",
+      "fact": "Gyeongbokgung Palace is in Seoul: The largest of Seoul’s five grand palaces, originally built in the Joseon period."
+    },
+    {
+      "id": "fact_02",
+      "topic": "Places",
+      "fact": "Changdeokgung Palace Complex is in Seoul: A palace complex known for architecture designed to sit within its wooded landscape."
+    },
+    {
+      "id": "fact_03",
+      "topic": "Places",
+      "fact": "Busan is in Busan: A major port city with beaches, markets, temples and hillside neighborhoods."
+    },
+    {
+      "id": "fact_04",
+      "topic": "Places",
+      "fact": "Jeju Volcanic Island and Lava Tubes is in Jeju Island: A volcanic island with lava tubes, Hallasan and distinctive coastal scenery."
+    },
+    {
+      "id": "fact_05",
+      "topic": "Places",
+      "fact": "Gyeongju Historic Areas is in North Gyeongsang: An archaeological landscape of Silla-era tombs, temples and observatory remains."
+    },
+    {
+      "id": "fact_06",
+      "topic": "Places",
+      "fact": "Seoraksan National Park is in Gangwon: A rugged mountain park with granite peaks, forest trails and seasonal foliage."
+    },
+    {
+      "id": "fact_07",
+      "topic": "Places",
+      "fact": "Hwaseong Fortress is in Suwon: An 18th-century city wall with gates, watchtowers and a palace complex."
+    },
+    {
+      "id": "fact_08",
+      "topic": "Places",
+      "fact": "Hahoe Folk Village is in Andong: A historic riverside village preserving traditional houses and mask-dance heritage."
+    }
+  ],
+  "hotels": [
+    {
+      "id": "stay_seoul",
+      "name": "Suggested base area: Seoul",
+      "neighborhood": "Seoul",
+      "tier": "Stay-area suggestion, not a hotel listing",
+      "price_night": "Rates and availability vary by property; check providers directly.",
+      "description": "Use Seoul as one possible base for exploring this region; compare location, transport and current reviews.",
+      "tips": "Confirm accessibility, cancellation terms and the exact location before booking."
+    },
+    {
+      "id": "stay_busan",
+      "name": "Suggested base area: Busan",
+      "neighborhood": "Busan",
+      "tier": "Stay-area suggestion, not a hotel listing",
+      "price_night": "Rates and availability vary by property; check providers directly.",
+      "description": "Use Busan as one possible base for exploring this region; compare location, transport and current reviews.",
+      "tips": "Confirm accessibility, cancellation terms and the exact location before booking."
+    },
+    {
+      "id": "stay_jeju",
+      "name": "Suggested base area: Jeju",
+      "neighborhood": "Jeju",
+      "tier": "Stay-area suggestion, not a hotel listing",
+      "price_night": "Rates and availability vary by property; check providers directly.",
+      "description": "Use Jeju as one possible base for exploring this region; compare location, transport and current reviews.",
+      "tips": "Confirm accessibility, cancellation terms and the exact location before booking."
+    }
+  ],
+  "airports": [
+    {
+      "id": "airport_kr1",
+      "name": "Incheon International Airport",
+      "code": "ICN",
+      "distance_to_center": "Journey time and distance depend on the destination city and route.",
+      "express_train": "Check current official airport and transit information for available connections.",
+      "taxi_estimate": "Use official airport taxi or licensed ride-hailing information; fares change.",
+      "arrival_tips": "Confirm the correct terminal and current transport options using the airport’s official site."
+    },
+    {
+      "id": "airport_kr2",
+      "name": "Gimpo International Airport",
+      "code": "GMP",
+      "distance_to_center": "Journey time and distance depend on the destination city and route.",
+      "express_train": "Check current official airport and transit information for available connections.",
+      "taxi_estimate": "Use official airport taxi or licensed ride-hailing information; fares change.",
+      "arrival_tips": "Confirm the correct terminal and current transport options using the airport’s official site."
+    }
+  ],
+  "content_sources": [
+    {
+      "id": "tourism",
+      "title": "South Korea official tourism guide",
+      "publisher": "National or official tourism authority",
+      "url": "https://english.visitkorea.or.kr/",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "unesco",
+      "title": "South Korea World Heritage sites",
+      "publisher": "UNESCO World Heritage Centre",
+      "url": "https://whc.unesco.org/en/statesparties/kr",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "image_gyeongbokgung",
+      "title": "Wikimedia Commons image: Gyeonghoeru (Royal Banquet Hall) at Gyeongbokgung Palace, Seoul.jpg",
+      "publisher": "Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:Gyeonghoeru_(Royal_Banquet_Hall)_at_Gyeongbokgung_Palace,_Seoul.jpg",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "image_kimchi",
+      "title": "Wikimedia Commons image: Various kimchi.jpg",
+      "publisher": "Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:Various_kimchi.jpg",
+      "checked_on": "2026-12-10"
+    }
+  ]
+}
