@@ -34,7 +34,13 @@ for (const entry of index.packages || []) {
       let assetRelativePath;
       if (originalAsset.replaceAll('\\', '/').startsWith('assets/images/')) {
         source = path.join(appRoot, originalAsset.replaceAll('/', path.sep));
-        assetRelativePath = path.posix.join('images', path.posix.basename(originalAsset));
+        if (!fs.existsSync(source)) {
+          throw new Error(`${entry.destination_id}: missing photo ${originalAsset}`);
+        }
+        // Legacy city photos already live in the shared Flutter image folder.
+        // Keep one copy instead of duplicating each photo in its guide folder.
+        imageCount += 1;
+        continue;
       } else {
         assetRelativePath = originalAsset.replaceAll('\\', '/');
         source = path.join(sourceDir, assetRelativePath);
@@ -84,6 +90,8 @@ const assetsBlock = [
   '',
 ].join('\n');
 const updatedPubspec = pubspec.replace(/  assets:\r?\n(?:    - .*\r?\n)*/m, assetsBlock);
-if (updatedPubspec === pubspec) throw new Error('Could not update pubspec assets.');
+if (!/  assets:\r?\n(?:    - .*\r?\n)*/m.test(pubspec)) {
+  throw new Error('Could not find the pubspec assets block.');
+}
 fs.writeFileSync(pubspecPath, updatedPubspec, 'utf8');
 console.log(`Bundled ${index.packages.length} guide packages and ${imageCount} photos.`);
