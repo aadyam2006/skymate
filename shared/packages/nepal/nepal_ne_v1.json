@@ -1,0 +1,717 @@
+{
+  "manifest": {
+    "package_id": "nepal_ne_v1",
+    "destination_id": "nepal",
+    "name": "Nepal",
+    "country": "Nepal",
+    "region": null,
+    "coverage_scope": "country",
+    "version": 3,
+    "schema_version": "1.0.0",
+    "created_at": "2026-12-10T00:00:00Z",
+    "size_bytes": 139264,
+    "checksum_sha256": "32367d8dba900fffa47eccf1c0c2b13c5f69d8cabee1682ebc2f7c790773ae0f",
+    "checksum_file": "nepal_ne_v1.sqlite",
+    "capabilities": {
+      "offline_fts": true,
+      "offline_maps": true,
+      "audio_phrases": false
+    },
+    "content_license": "CC BY-SA 4.0 for reused Wikivoyage text; see content_sources for attribution and history links."
+  },
+  "overview": {
+    "tagline": "Nepal: country-wide travel guide",
+    "summary": "Nepal ( Nepali : नेपाल Nepāl ) is a landlocked country in the Himalayas of South Asia . It has eight of the world's 10 highest peaks, including Mount Everest , the world's tallest, on the border with Tibet , as well as Lumbini , the birthplace of Gautama Buddha, the founder of Buddhism. Once many small kingdoms, then united as a monarchy for two centuries, Nepal has been a republic since 2008",
+    "currency": {
+      "name": "Nepalese Rupee",
+      "code": "NPR",
+      "symbol": "—",
+      "tipping_culture": "Tipping customs vary by service and region; check the bill and ask locally."
+    },
+    "language": "Nepali (macrolanguage)",
+    "timezone": "UTC+05:45",
+    "emergency_numbers": {},
+    "cultural_dos_and_donts": {
+      "dos": [
+        "Follow posted guidance at cultural, religious and protected sites.",
+        "Ask permission before photographing people or private places."
+      ],
+      "donts": [
+        "Do not enter sacred, protected or private areas without permission.",
+        "Check current local travel and safety guidance before setting out."
+      ]
+    }
+  },
+  "landmarks": [
+    {
+      "id": "kathmandu",
+      "name": "Kathmandu",
+      "category": "City in the country guide",
+      "neighborhood": "Nepal",
+      "description": "capital and cultural centre of Nepal, with its Hanumandhoka Durbar Square and the stupas at Boudhanath and Swayambhunath",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Nepal",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 27.71,
+        "lng": 85.32
+      },
+      "image_asset": "images/kathmandu.webp",
+      "image_author": "Gaurav Dhwaj Khadka",
+      "image_license": "CC BY-SA 4.0",
+      "image_license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "image_source_url": "https://commons.wikimedia.org/wiki/File:Kathmandu_3.jpg",
+      "image_credit": "Gaurav Dhwaj Khadka, CC BY-SA 4.0; “Kathmandu 3.jpg” — https://commons.wikimedia.org/wiki/File:Kathmandu_3.jpg; license: https://creativecommons.org/licenses/by-sa/4.0"
+    },
+    {
+      "id": "bhaktapur",
+      "name": "Bhaktapur",
+      "category": "City in the country guide",
+      "neighborhood": "Nepal",
+      "description": "a well-preserved historical city, centre of pilgrimage and Nepali pottery-making; no motorised vehicles allowed",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Nepal",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 27.672222,
+        "lng": 85.427778
+      }
+    },
+    {
+      "id": "biratnagar",
+      "name": "Biratnagar",
+      "category": "City in the country guide",
+      "neighborhood": "Nepal",
+      "description": "an important agricultural and industrial centre, and a centre for politics in eastern Nepal",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Nepal",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 26.483333,
+        "lng": 87.283333
+      }
+    },
+    {
+      "id": "janakpur",
+      "name": "Janakpur",
+      "category": "City in the country guide",
+      "neighborhood": "Nepal",
+      "description": "a historical religious centre and home to the 500-year old Janaki Temple",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Nepal",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 26.712222,
+        "lng": 85.921667
+      }
+    },
+    {
+      "id": "namche_bazaar",
+      "name": "Namche Bazaar",
+      "category": "City in the country guide",
+      "neighborhood": "Nepal",
+      "description": "a Sherpa settlement in the Solu Khumbu region popular with trekkers",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Nepal",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 27.804444,
+        "lng": 86.71
+      }
+    },
+    {
+      "id": "nepalgunj",
+      "name": "Nepalgunj",
+      "category": "City in the country guide",
+      "neighborhood": "Nepal",
+      "description": "the main hub for the Mid- and Far-Western Development Region; Bardiya National Park and Banke National Park are close by",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Nepal",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 28.05,
+        "lng": 81.616667
+      }
+    },
+    {
+      "id": "patan",
+      "name": "Patan",
+      "category": "City in the country guide",
+      "neighborhood": "Nepal",
+      "description": "beautiful, historic Patan Durbar Square was designated as a World Heritage Site by UNESCO in 1979",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Nepal",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 27.6833,
+        "lng": 85.3333
+      }
+    },
+    {
+      "id": "pokhara",
+      "name": "Pokhara",
+      "category": "City in the country guide",
+      "neighborhood": "Nepal",
+      "description": "picturesque lake-side town fast becoming the destination of choice for travellers due to the scenery, adventure sports, dining, hotels and live music scene",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Nepal",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 28.209722,
+        "lng": 83.985278
+      }
+    },
+    {
+      "id": "annapurna",
+      "name": "Annapurna",
+      "category": "Region in the country guide",
+      "neighborhood": "Nepal",
+      "description": "Popular trekking region of Nepal with the world-famous Annapurna Circuit",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Nepal",
+        "region",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 28.596111,
+        "lng": 83.820278
+      }
+    },
+    {
+      "id": "chitwan_national_park",
+      "name": "Chitwan National Park",
+      "category": "Region in the country guide",
+      "neighborhood": "Nepal",
+      "description": "World Heritage site with tigers, rhinos and jungle animals",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Nepal",
+        "region",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 27.5,
+        "lng": 84.333333
+      }
+    },
+    {
+      "id": "daman",
+      "name": "Daman",
+      "category": "Region in the country guide",
+      "neighborhood": "Nepal",
+      "description": "Tiny village in the mountains offering panoramic views of the Himalayas; especially stunning at sunrise and sunset",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Nepal",
+        "region",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 27.683333,
+        "lng": 85.116667
+      }
+    },
+    {
+      "id": "haleshi",
+      "name": "Haleshi",
+      "category": "Region in the country guide",
+      "neighborhood": "Nepal",
+      "description": "(Tibetan: Maratika ) — The site of a mountain cave where Padmasambhava attained a state beyond life and death",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Nepal",
+        "region",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 27.1941,
+        "lng": 86.624
+      }
+    }
+  ],
+  "foods": [
+    {
+      "id": "daal_bhaat_tarkaari",
+      "name": "daal-bhaat-tarkaari",
+      "category": "Local food",
+      "description": "The Nepali national meal is . It is spiced lentils poured over boiled rice, and served with tarkari: vegetables cooked with spices. This is served in most Nepalese homes and teahouses, two meals a day at about 10:00 and 19:00 or 20:00. If rice is scarce the grain part may be cornmeal mush called aata, barley, or sukkha roti (whole wheat 'tortillas'). The meal may be accompanied by dahi (yogurt) and a small helping",
+      "where_to_try": "Look for daal-bhaat-tarkaari at restaurants and markets in Nepal; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "dahi",
+      "name": "dahi",
+      "category": "Local food",
+      "description": "The Nepali national meal is daal-bhaat-tarkaari . It is spiced lentils poured over boiled rice, and served with tarkari: vegetables cooked with spices. This is served in most Nepalese homes and teahouses, two meals a day at about 10:00 and 19:00 or 20:00. If rice is scarce the grain part may be cornmeal mush called aata, barley, or sukkha roti (whole wheat 'tortillas'). The meal may be accompanied by (yogurt) and a",
+      "where_to_try": "Look for dahi at restaurants and markets in Nepal; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "chutney",
+      "name": "chutney",
+      "category": "Local food",
+      "description": "The Nepali national meal is daal-bhaat-tarkaari . It is spiced lentils poured over boiled rice, and served with tarkari: vegetables cooked with spices. This is served in most Nepalese homes and teahouses, two meals a day at about 10:00 and 19:00 or 20:00. If rice is scarce the grain part may be cornmeal mush called aata, barley, or sukkha roti (whole wheat 'tortillas'). The meal may be accompanied by dahi (yogurt)",
+      "where_to_try": "Look for chutney at restaurants and markets in Nepal; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "achaar",
+      "name": "achaar",
+      "category": "Local food",
+      "description": "The Nepali national meal is daal-bhaat-tarkaari . It is spiced lentils poured over boiled rice, and served with tarkari: vegetables cooked with spices. This is served in most Nepalese homes and teahouses, two meals a day at about 10:00 and 19:00 or 20:00. If rice is scarce the grain part may be cornmeal mush called aata, barley, or sukkha roti (whole wheat 'tortillas'). The meal may be accompanied by dahi (yogurt)",
+      "where_to_try": "Look for achaar at restaurants and markets in Nepal; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "momos",
+      "name": "momos",
+      "category": "Local food",
+      "description": "Some dishes, particularly in the Himalayan region, are Tibetan in origin and not at all spicy. Some dishes to look for include , a meat- or vegetable-filled dumpling, which is similar to Chinese pot-stickers. Momos has become very popular in past few decades. Momos can be found almost everywhere in Kathmandu and other towns in Nepal, whether it be a big hotel or a small restaurant. Other dishes like Tibetan Bread",
+      "where_to_try": "Look for momos at restaurants and markets in Nepal; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "tibetan_bread_and_honey",
+      "name": "Tibetan Bread and Honey",
+      "category": "Local food",
+      "description": "Some dishes, particularly in the Himalayan region, are Tibetan in origin and not at all spicy. Some dishes to look for include momos , a meat- or vegetable-filled dumpling, which is similar to Chinese pot-stickers. Momos has become very popular in past few decades. Momos can be found almost everywhere in Kathmandu and other towns in Nepal, whether it be a big hotel or a small restaurant. Other dishes like a puffy",
+      "where_to_try": "Look for Tibetan Bread and Honey at restaurants and markets in Nepal; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "rikikul",
+      "name": "rikikul",
+      "category": "Local food",
+      "description": "Some dishes, particularly in the Himalayan region, are Tibetan in origin and not at all spicy. Some dishes to look for include momos , a meat- or vegetable-filled dumpling, which is similar to Chinese pot-stickers. Momos has become very popular in past few decades. Momos can be found almost everywhere in Kathmandu and other towns in Nepal, whether it be a big hotel or a small restaurant. Other dishes like Tibetan",
+      "where_to_try": "Look for rikikul at restaurants and markets in Nepal; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "nepali_pickle_made_of_dalle_khursani",
+      "name": "Nepali pickle made of Dalle Khursani",
+      "category": "Local food",
+      "description": "Nepali pickle made of Dalle Khursani is listed as a local food in the cited cuisine reference. Recipes and ingredients vary by region and cook.",
+      "where_to_try": "Ask at local restaurants or markets; availability varies by region and season.",
+      "dietary_notes": "Ingredients and cross-contact vary by recipe and venue. Ask staff about allergens and preparation.",
+      "source_id": "wikipedia_cuisine"
+    }
+  ],
+  "phrases": [
+    {
+      "id": "phrase_hello",
+      "category": "Basics",
+      "english": "Hello",
+      "translated": "नमस्ते। Namaste",
+      "phonetic": "Namaste",
+      "context_tip": "Use the wording and pronunciation from the linked phrasebook; regional usage may vary."
+    },
+    {
+      "id": "phrase_how_are_you_formal",
+      "category": "Basics",
+      "english": "How are you? (formal)",
+      "translated": "तपाईँ कस्तो हुनुहुन्छ ? Tapaii Kasto Hununts'ha?",
+      "phonetic": "Tapaii Kasto Hununts'ha?",
+      "context_tip": "Use the wording and pronunciation from the linked phrasebook; regional usage may vary."
+    },
+    {
+      "id": "phrase_fine_thank_you",
+      "category": "Basics",
+      "english": "Fine, thank you",
+      "translated": "सञ्चै छु धन्यबाद । Santsai ts'hu, Dhanyabad.",
+      "phonetic": "Santsai ts'hu, Dhanyabad",
+      "context_tip": "Use the wording and pronunciation from the linked phrasebook; regional usage may vary."
+    },
+    {
+      "id": "phrase_how_about_you",
+      "category": "Basics",
+      "english": "How about you?",
+      "translated": "तपाई चाहिँ? Tapai tsai?",
+      "phonetic": "Tapai tsai?",
+      "context_tip": "Use the wording and pronunciation from the linked phrasebook; regional usage may vary."
+    },
+    {
+      "id": "phrase_what_s_your_name_formal",
+      "category": "Basics",
+      "english": "What's your name? (formal)",
+      "translated": "तपाईँको नाम के हो ? Tapaiko nam ke ho?",
+      "phonetic": "Tapaiko nam ke ho?",
+      "context_tip": "Use the wording and pronunciation from the linked phrasebook; regional usage may vary."
+    },
+    {
+      "id": "phrase_my_name_is",
+      "category": "Basics",
+      "english": "My name is",
+      "translated": "मेरो नाम ...हो। Mero nam ... ho.",
+      "phonetic": "Mero nam ... ho",
+      "context_tip": "Use the wording and pronunciation from the linked phrasebook; regional usage may vary."
+    },
+    {
+      "id": "phrase_nice_to_meet_you_formal_lit_i_am_happy_to_meet_you",
+      "category": "Basics",
+      "english": "Nice to meet you. (formal)(lit. I am happy to meet you)",
+      "translated": "तपाईँलाई भेटेर खुसी लाग्यो। Tapai lai bhetera Khusi Lagyo",
+      "phonetic": "Tapai lai bhetera Khusi Lagyo",
+      "context_tip": "Use the wording and pronunciation from the linked phrasebook; regional usage may vary."
+    },
+    {
+      "id": "phrase_please_request",
+      "category": "Basics",
+      "english": "Please. (request)",
+      "translated": "कृपया Kripaya.",
+      "phonetic": "Kripaya",
+      "context_tip": "Use the wording and pronunciation from the linked phrasebook; regional usage may vary."
+    },
+    {
+      "id": "phrase_this_person_is_when_introducing_somebody",
+      "category": "Basics",
+      "english": "This person is ... . (when introducing somebody)",
+      "translated": "यो... हो Yo ... ho",
+      "phonetic": "Yo ... ho",
+      "context_tip": "Use the wording and pronunciation from the linked phrasebook; regional usage may vary."
+    },
+    {
+      "id": "phrase_thank_you_very_much_formal",
+      "category": "Basics",
+      "english": "Thank you very much. (formal)",
+      "translated": "धेरै धेरै धन्यवाद। Dherai Dherai Dhanyabad",
+      "phonetic": "Dherai Dherai Dhanyabad",
+      "context_tip": "Use the wording and pronunciation from the linked phrasebook; regional usage may vary."
+    },
+    {
+      "id": "phrase_thank_you_normal",
+      "category": "Basics",
+      "english": "Thank you. (normal)",
+      "translated": "धन्यवाद। Dhanyabad",
+      "phonetic": "Dhanyabad",
+      "context_tip": "Use the wording and pronunciation from the linked phrasebook; regional usage may vary."
+    },
+    {
+      "id": "phrase_yes",
+      "category": "Basics",
+      "english": "yes",
+      "translated": "हो hai",
+      "phonetic": "hai",
+      "context_tip": "Use the wording and pronunciation from the linked phrasebook; regional usage may vary."
+    }
+  ],
+  "quizzes": [
+    {
+      "id": "nepal_country_quiz_v1",
+      "title": "Nepal Places and Phrases Quiz",
+      "difficulty": "easy",
+      "questions": [
+        {
+          "id": "nepal_q01",
+          "question": "Which destination is described this way: capital and cultural centre of Nepal, with its Hanumandhoka Durbar Square and the stupas at Boudhanath and Swayambhunath",
+          "options": [
+            "Kathmandu",
+            "Bhaktapur",
+            "Biratnagar",
+            "Janakpur"
+          ],
+          "correct_index": 0,
+          "explanation": "Kathmandu: capital and cultural centre of Nepal, with its Hanumandhoka Durbar Square and the stupas at Boudhanath and Swayambhunath"
+        },
+        {
+          "id": "nepal_q02",
+          "question": "Which destination is described this way: a well-preserved historical city, centre of pilgrimage and Nepali pottery-making; no motorised vehicles allowed",
+          "options": [
+            "Janakpur",
+            "Bhaktapur",
+            "Namche Bazaar",
+            "Nepalgunj"
+          ],
+          "correct_index": 1,
+          "explanation": "Bhaktapur: a well-preserved historical city, centre of pilgrimage and Nepali pottery-making; no motorised vehicles allowed"
+        },
+        {
+          "id": "nepal_q03",
+          "question": "Which destination is described this way: an important agricultural and industrial centre, and a centre for politics in eastern Nepal",
+          "options": [
+            "Janakpur",
+            "Nepalgunj",
+            "Biratnagar",
+            "Patan"
+          ],
+          "correct_index": 2,
+          "explanation": "Biratnagar: an important agricultural and industrial centre, and a centre for politics in eastern Nepal"
+        },
+        {
+          "id": "nepal_q04",
+          "question": "Which destination is described this way: a historical religious centre and home to the 500-year old Janaki Temple",
+          "options": [
+            "Namche Bazaar",
+            "Nepalgunj",
+            "Pokhara",
+            "Janakpur"
+          ],
+          "correct_index": 3,
+          "explanation": "Janakpur: a historical religious centre and home to the 500-year old Janaki Temple"
+        },
+        {
+          "id": "nepal_q05",
+          "question": "Which destination is described this way: a Sherpa settlement in the Solu Khumbu region popular with trekkers",
+          "options": [
+            "Namche Bazaar",
+            "Nepalgunj",
+            "Patan",
+            "Pokhara"
+          ],
+          "correct_index": 0,
+          "explanation": "Namche Bazaar: a Sherpa settlement in the Solu Khumbu region popular with trekkers"
+        },
+        {
+          "id": "nepal_q06",
+          "question": "Which destination is described this way: the main hub for the Mid- and Far-Western Development Region; Bardiya National Park and Banke National Park are close by",
+          "options": [
+            "Pokhara",
+            "Nepalgunj",
+            "Annapurna",
+            "Chitwan National Park"
+          ],
+          "correct_index": 1,
+          "explanation": "Nepalgunj: the main hub for the Mid- and Far-Western Development Region; Bardiya National Park and Banke National Park are close by"
+        },
+        {
+          "id": "nepal_q07",
+          "question": "Which destination is described this way: beautiful, historic Patan Durbar Square was designated as a World Heritage Site by UNESCO in 1979",
+          "options": [
+            "Pokhara",
+            "Chitwan National Park",
+            "Patan",
+            "Daman"
+          ],
+          "correct_index": 2,
+          "explanation": "Patan: beautiful, historic Patan Durbar Square was designated as a World Heritage Site by UNESCO in 1979"
+        },
+        {
+          "id": "nepal_q08",
+          "question": "Which destination is described this way: picturesque lake-side town fast becoming the destination of choice for travellers due to the scenery, adventure sports, dining, hotels and live music scene",
+          "options": [
+            "Annapurna",
+            "Chitwan National Park",
+            "Haleshi",
+            "Pokhara"
+          ],
+          "correct_index": 3,
+          "explanation": "Pokhara: picturesque lake-side town fast becoming the destination of choice for travellers due to the scenery, adventure sports, dining, hotels and live music scene"
+        },
+        {
+          "id": "nepal_q09",
+          "question": "Which destination is described this way: Popular trekking region of Nepal with the world-famous Annapurna Circuit",
+          "options": [
+            "Annapurna",
+            "Chitwan National Park",
+            "Daman",
+            "Haleshi"
+          ],
+          "correct_index": 0,
+          "explanation": "Annapurna: Popular trekking region of Nepal with the world-famous Annapurna Circuit"
+        },
+        {
+          "id": "nepal_q10",
+          "question": "Which destination is described this way: World Heritage site with tigers, rhinos and jungle animals",
+          "options": [
+            "Haleshi",
+            "Chitwan National Park",
+            "Kathmandu",
+            "Bhaktapur"
+          ],
+          "correct_index": 1,
+          "explanation": "Chitwan National Park: World Heritage site with tigers, rhinos and jungle animals"
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "id": "fact_01",
+      "topic": "Country context",
+      "fact": "Nepal can be divided into the following geographic regions, south to north"
+    },
+    {
+      "id": "fact_02",
+      "topic": "Country context",
+      "fact": "Also river basins are important geographic divisions. The Mahabharat Range is a major hydrologic barrier in Nepal and other parts of the Himalaya. South-flowing rivers converge in candelabra shapes to break through this range in a few narrow gorges. Travel is usually easier within these candelabra drainage systems than between them, so high divides between river systems became historically"
+    },
+    {
+      "id": "fact_03",
+      "topic": "Country context",
+      "fact": "The Karnali system in the far west is the birthplace of Pahari ('hill') culture. It was settled by people called the Khas , speaking an Indo-European language called Khaskura ('Khas talk') that was related to other north Indian languages and all claiming descent from classical Sanskrit"
+    },
+    {
+      "id": "fact_04",
+      "topic": "Country context",
+      "fact": "East of the Karnali proper, along a major tributary called the Bheri and further east in another basin called the Rapti lived a Tibeto-Burman people called Kham . Khas and Kham people seem to have been allies and probably intermarried to create the synthesis of aryan and mongoloid features that especially characterises the second-highest Chhetri (Kshatriya) caste. It appears that Khas kings"
+    },
+    {
+      "id": "fact_05",
+      "topic": "Country context",
+      "fact": "Nepal has one of the world's highest birthrates because Hindu women usually marry by their early teens, causing their entire reproductive potential to be utilised. Furthermore, men who can afford it often take multiple wives. This may trace back to Khas culture, explaining relentless Khas colonisation eastward as finite amounts of land suitable for rice cultivation were inevitably outstripped by"
+    },
+    {
+      "id": "fact_06",
+      "topic": "Country context",
+      "fact": "The Rapti river system east of the Karnali-Bheri had few lowlands suitable for growing rice and extensive highlands that were not attractive for Khas settlement but were a barrier to migration. However the Rapti's upper tributaries rose somewhat south of the Himalaya. Between these tributaries and the Dhaulagiri range of the Himalaya, a large east–west valley called Dhorpatan branching off the"
+    },
+    {
+      "id": "fact_07",
+      "topic": "Country context",
+      "fact": "Within the Chaubisi kingdoms of the Gandaki basin, Gorkha was a small valley east of Pokhara ruled by a Khas family now called Shah, an honorific title that may have come later, however any earlier name seems to be forgotten. In 1743 AD Prithvi Narayan Shah became the ruler of Gorkha after his father Nara Bhupal Shah died. Prithvi Narayan already had a reputation as a hotheaded upstart. Resolving"
+    },
+    {
+      "id": "fact_08",
+      "topic": "Country context",
+      "fact": "Prithvi Narayan must have been a charismatic figure, for he recruited, equipped and trained a formidable army and persuaded his subjects to underwrite all this from his ascension to the throne until his death in 1775. Through conquest and treaty, he consolidated several Chaubisi kingdoms. As his domain expanded, Khaskura became known as Gorkhali , i.e. the language of the Gorkha kingdom. Then he"
+    }
+  ],
+  "hotels": [
+    {
+      "id": "base_kathmandu",
+      "name": "Suggested base area: Kathmandu",
+      "neighborhood": "Kathmandu",
+      "tier": "Area suggestion, not a hotel listing",
+      "price_night": "Rates and availability vary by property; check providers directly.",
+      "description": "Kathmandu is one of the guide-listed cities to consider as a base. Compare location, transport and current reviews.",
+      "tips": "Verify current prices and availability with the property or booking provider."
+    },
+    {
+      "id": "base_bhaktapur",
+      "name": "Suggested base area: Bhaktapur",
+      "neighborhood": "Bhaktapur",
+      "tier": "Area suggestion, not a hotel listing",
+      "price_night": "Rates and availability vary by property; check providers directly.",
+      "description": "Bhaktapur is one of the guide-listed cities to consider as a base. Compare location, transport and current reviews.",
+      "tips": "Verify current prices and availability with the property or booking provider."
+    },
+    {
+      "id": "base_biratnagar",
+      "name": "Suggested base area: Biratnagar",
+      "neighborhood": "Biratnagar",
+      "tier": "Area suggestion, not a hotel listing",
+      "price_night": "Rates and availability vary by property; check providers directly.",
+      "description": "Biratnagar is one of the guide-listed cities to consider as a base. Compare location, transport and current reviews.",
+      "tips": "Verify current prices and availability with the property or booking provider."
+    }
+  ],
+  "airports": [],
+  "content_sources": [
+    {
+      "id": "wikivoyage_country",
+      "title": "Wikivoyage: Nepal country guide and revision history",
+      "publisher": "Wikivoyage contributors",
+      "url": "https://en.wikivoyage.org/wiki/Nepal",
+      "history_url": "https://en.wikivoyage.org/w/index.php?title=Nepal&action=history",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "changes_made": "Selected entries and descriptions were shortened and structured into an offline guide.",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "image_kathmandu",
+      "title": "Wikimedia Commons image: Kathmandu 3.jpg",
+      "publisher": "Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:Kathmandu_3.jpg",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "country_metadata_reference",
+      "title": "CountryInfo and pycountry reference data",
+      "publisher": "CountryInfo contributors; pycountry contributors",
+      "url": "https://github.com/porimol/countryinfo",
+      "history_url": "https://github.com/porimol/countryinfo/commits/main",
+      "license": "CountryInfo MIT; ISO reference values from pycountry",
+      "changes_made": "Country currency code, language code and timezone fields copied from packaged reference data; confirm before travel."
+    },
+    {
+      "id": "wikivoyage_phrasebook",
+      "title": "Wikivoyage phrasebook: Nepali phrasebook",
+      "publisher": "Wikivoyage contributors",
+      "url": "https://en.wikivoyage.org/wiki/Nepali_phrasebook",
+      "history_url": "https://en.wikivoyage.org/w/index.php?title=Nepali_phrasebook&action=history",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "changes_made": "Selected phrasebook entries were shortened and structured for offline travel use.",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "wikipedia_cuisine",
+      "title": "Wikipedia: Nepalese cuisine",
+      "publisher": "Wikipedia contributors",
+      "url": "https://en.wikipedia.org/wiki/Nepalese_cuisine",
+      "history_url": "https://en.wikipedia.org/w/index.php?title=Nepalese_cuisine&action=history",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "changes_made": "Selected local dish names were structured for the offline guide.",
+      "checked_on": "2026-12-10"
+    }
+  ]
+}

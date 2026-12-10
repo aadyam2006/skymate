@@ -6,11 +6,11 @@
     "country": "Bhutan",
     "region": null,
     "coverage_scope": "country",
-    "version": 2,
+    "version": 3,
     "schema_version": "1.0.0",
     "created_at": "2026-12-10T00:00:00Z",
-    "size_bytes": 143360,
-    "checksum_sha256": "3608dec46cfb669a94ad50aae0e310fe49cbe21f46d20bf43bc9db7358597f78",
+    "size_bytes": 147456,
+    "checksum_sha256": "5da4f9c83283e5ed492ded082b4308b9415d19a65582ce6440a6b4337ed2cb41",
     "checksum_file": "bhutan_bh_v1.sqlite",
     "capabilities": {
       "offline_fts": true,
@@ -23,13 +23,13 @@
     "tagline": "Bhutan: country-wide travel guide",
     "summary": "The Kingdom of Bhutan ( Dzongkha : འབྲུག་ཡུལ་ , Druk Yul ) is a small country in the Himalayas between Tibet and India . Besides the stunning natural scenery, the enduring image of the country for most visitors is the strong sense of culture and tradition that binds the kingdom and clearly distinguishes it from its larger neighbours. Bhutan is famously known as the Land of the Thunder Dragon. Bhutan is a bastion of Vajrayana Buddhism, and the profound teachings of this tradition remain well preserved and exert a strong influence in all aspects of life",
     "currency": {
-      "name": "Check local currency information",
-      "code": "",
+      "name": "Ngultrum",
+      "code": "BTN",
       "symbol": "—",
       "tipping_culture": "Tipping customs vary by service and region; check the bill and ask locally."
     },
-    "language": "See linked country guide",
-    "timezone": "Check local time information",
+    "language": "Dzongkha",
+    "timezone": "UTC+06:00",
     "emergency_numbers": {},
     "cultural_dos_and_donts": {
       "dos": [
@@ -506,38 +506,6 @@
       "translated": "Gademchi",
       "phonetic": "Gademchi",
       "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
-    },
-    {
-      "id": "phrase_what_is_the_problem",
-      "category": "Problems",
-      "english": "What is the Problem?",
-      "translated": "Choe gi Ka Ngyel ga chi mo?",
-      "phonetic": "Choe gi Ka Ngyel ga chi mo?",
-      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
-    },
-    {
-      "id": "phrase_o_clock",
-      "category": "Problems",
-      "english": "o'clock",
-      "translated": "bazaar",
-      "phonetic": "bazaar",
-      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
-    },
-    {
-      "id": "phrase_8_o_clock",
-      "category": "Problems",
-      "english": "8 o'clock",
-      "translated": "bazaar gyed/ chhutsed gyed",
-      "phonetic": "bazaar gyed/ chhutsed gyed",
-      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
-    },
-    {
-      "id": "phrase_minute_s",
-      "category": "Problems",
-      "english": "_____ minute(s)",
-      "translated": "karma",
-      "phonetic": "karma",
-      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
     }
   ],
   "quizzes": [
@@ -777,6 +745,15 @@
       "publisher": "Wikimedia Commons",
       "url": "https://commons.wikimedia.org/wiki/File:Buff_Ema_datshi.jpg",
       "checked_on": "2026-12-10"
+    },
+    {
+      "id": "country_metadata_reference",
+      "title": "CountryInfo and pycountry reference data",
+      "publisher": "CountryInfo contributors; pycountry contributors",
+      "url": "https://github.com/porimol/countryinfo",
+      "history_url": "https://github.com/porimol/countryinfo/commits/main",
+      "license": "CountryInfo MIT; ISO reference values from pycountry",
+      "changes_made": "Country currency code, language code and timezone fields copied from packaged reference data; confirm before travel."
     }
   ]
 }

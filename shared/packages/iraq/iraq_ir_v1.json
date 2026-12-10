@@ -6,11 +6,11 @@
     "country": "Iraq",
     "region": null,
     "coverage_scope": "country",
-    "version": 2,
+    "version": 3,
     "schema_version": "1.0.0",
     "created_at": "2026-12-10T00:00:00Z",
     "size_bytes": 139264,
-    "checksum_sha256": "8a9d83fb234a2a689df354ee5d9c8401ca517489fac09ff6a1147adbc2a14198",
+    "checksum_sha256": "2f168d8109b0a149e1469323f699e8e263ae5fb623b7f42416b77d52b7be22d3",
     "checksum_file": "iraq_ir_v1.sqlite",
     "capabilities": {
       "offline_fts": true,
@@ -23,13 +23,13 @@
     "tagline": "Iraq: country-wide travel guide",
     "summary": "Iraq ( Arabic : العراق Al-Irāq , Kurdish : عێراق Êraq ) is a republic in the Middle East . It has an extremely rich history and culture that is still visible today, although accessing it may pose some challenges to visitors. It was once host to the region of ancient Mesopotamia , often called the \"cradle of civilisation\". After the rise of Islam, Baghdad became a center of learning and the arts during the Islamic Golden Age . Its holy cities of Najaf and Karbala now accept millions of pilgrims per year from throughout the Middle East",
     "currency": {
-      "name": "Check local currency information",
-      "code": "",
+      "name": "Iraqi Dinar",
+      "code": "IQD",
       "symbol": "—",
       "tipping_culture": "Tipping customs vary by service and region; check the bill and ask locally."
     },
-    "language": "See linked country guide",
-    "timezone": "Check local time information",
+    "language": "Arabic, Kurdish",
+    "timezone": "UTC+03:00",
     "emergency_numbers": {},
     "cultural_dos_and_donts": {
       "dos": [
@@ -65,7 +65,13 @@
       "coordinates": {
         "lat": 33.315278,
         "lng": 44.366111
-      }
+      },
+      "image_asset": "images/baghdad.webp",
+      "image_author": "Safa.daneshvar",
+      "image_license": "CC BY-SA 4.0",
+      "image_license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "image_source_url": "https://commons.wikimedia.org/wiki/File:001125-Kadhemiya-Baghdad-IMG_8124-2.jpg",
+      "image_credit": "Safa.daneshvar, CC BY-SA 4.0; “001125-Kadhemiya-Baghdad-IMG 8124-2.jpg” — https://commons.wikimedia.org/wiki/File:001125-Kadhemiya-Baghdad-IMG_8124-2.jpg; license: https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "ar_rutba",
@@ -473,38 +479,6 @@
       "translated": "لحظة /laH-dha",
       "phonetic": "لحظة /laH-dha",
       "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
-    },
-    {
-      "id": "phrase_you_m",
-      "category": "Transportation",
-      "english": "you (m)",
-      "translated": "انتَ anta",
-      "phonetic": "انتَ anta",
-      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
-    },
-    {
-      "id": "phrase_you_f",
-      "category": "Transportation",
-      "english": "you (f)",
-      "translated": "انتِ anti",
-      "phonetic": "انتِ anti",
-      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
-    },
-    {
-      "id": "phrase_you_two_people",
-      "category": "Transportation",
-      "english": "you (two people)",
-      "translated": "انتما antuma",
-      "phonetic": "انتما antuma",
-      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
-    },
-    {
-      "id": "phrase_you_m_mixed",
-      "category": "Transportation",
-      "english": "you (m/mixed)",
-      "translated": "انتم antum",
-      "phonetic": "انتم antum",
-      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
     }
   ],
   "quizzes": [
@@ -737,6 +711,22 @@
       "publisher": "Wikimedia Commons",
       "url": "https://commons.wikimedia.org/wiki/File:Masgouf.jpg",
       "checked_on": "2026-12-10"
+    },
+    {
+      "id": "image_baghdad",
+      "title": "Wikimedia Commons image: 001125-Kadhemiya-Baghdad-IMG 8124-2.jpg",
+      "publisher": "Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:001125-Kadhemiya-Baghdad-IMG_8124-2.jpg",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "country_metadata_reference",
+      "title": "CountryInfo and pycountry reference data",
+      "publisher": "CountryInfo contributors; pycountry contributors",
+      "url": "https://github.com/porimol/countryinfo",
+      "history_url": "https://github.com/porimol/countryinfo/commits/main",
+      "license": "CountryInfo MIT; ISO reference values from pycountry",
+      "changes_made": "Country currency code, language code and timezone fields copied from packaged reference data; confirm before travel."
     }
   ]
 }

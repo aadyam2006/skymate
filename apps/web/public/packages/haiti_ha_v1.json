@@ -6,11 +6,11 @@
     "country": "Haiti",
     "region": null,
     "coverage_scope": "country",
-    "version": 2,
+    "version": 4,
     "schema_version": "1.0.0",
     "created_at": "2026-12-10T00:00:00Z",
-    "size_bytes": 126976,
-    "checksum_sha256": "962d6575d7c16cb24f04ea5c4defbe399b52a9d95075ed365df74d7dbd0d9b60",
+    "size_bytes": 135168,
+    "checksum_sha256": "2daa693780c1c17566d39f6db90d17b902bef15700d278c3df6b4e32cd65f2a5",
     "checksum_file": "haiti_ha_v1.sqlite",
     "capabilities": {
       "offline_fts": true,
@@ -23,13 +23,13 @@
     "tagline": "Haiti: country-wide travel guide",
     "summary": "Haiti ( Haitian Creole : Ayiti , French : Haïti ) is a Caribbean country on the western half of the island of Hispaniola . The poorest country in the Western Hemisphere, the country suffers from a myriad of social, economic, and political problems and since the 1950s, it has been in the news for all the wrong reasons. However, for those with patience and an open mind, Haiti reveals a rich culture that is unique among post-colonial nations. This is the only country in the world that was established by a successful slave revolt, the first country in the Americas to abolish slavery, and all of the country's first leaders were former slaves. Haiti has a sizeable diaspora around the world, and many influential figures including W.E.B. Du Bois, Jean Baptiste Point du Sable (the founder of Chicago ) and former Canadian Governor-General Michaëlle Jean were of Haitian origin",
     "currency": {
-      "name": "Check local currency information",
-      "code": "",
+      "name": "Gourde",
+      "code": "HTG",
       "symbol": "—",
       "tipping_culture": "Tipping customs vary by service and region; check the bill and ask locally."
     },
-    "language": "See linked country guide",
-    "timezone": "Check local time information",
+    "language": "French, Haitian",
+    "timezone": "UTC−05:00",
     "emergency_numbers": {},
     "cultural_dos_and_donts": {
       "dos": [
@@ -250,7 +250,86 @@
       }
     }
   ],
-  "foods": [],
+  "foods": [
+    {
+      "id": "barbacoa",
+      "name": "barbacoa",
+      "category": "Local food",
+      "description": "barbacoa is listed as a local food in the cited cuisine reference. Recipes and ingredients vary by region and cook.",
+      "where_to_try": "Ask at local restaurants or markets; availability varies by region and season.",
+      "dietary_notes": "Ingredients and cross-contact vary by recipe and venue. Ask staff about allergens and preparation.",
+      "source_id": "wikipedia_cuisine",
+      "image_asset": "images/barbacoa.webp",
+      "image_author": "Elton Rodriguez",
+      "image_license": "CC BY-SA 3.0",
+      "image_license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "image_source_url": "https://commons.wikimedia.org/wiki/File:Barbacoa_(en_Hidalgo).JPG",
+      "image_credit": "Elton Rodriguez, CC BY-SA 3.0; “Barbacoa (en Hidalgo).JPG” — https://commons.wikimedia.org/wiki/File:Barbacoa_(en_Hidalgo).JPG; license: https://creativecommons.org/licenses/by-sa/3.0"
+    },
+    {
+      "id": "oxford_english_dictionary",
+      "name": "Oxford English Dictionary",
+      "category": "Local food",
+      "description": "Oxford English Dictionary is listed as a local food in the cited cuisine reference. Recipes and ingredients vary by region and cook.",
+      "where_to_try": "Ask at local restaurants or markets; availability varies by region and season.",
+      "dietary_notes": "Ingredients and cross-contact vary by recipe and venue. Ask staff about allergens and preparation.",
+      "source_id": "wikipedia_cuisine"
+    },
+    {
+      "id": "poul_nan_s_s",
+      "name": "Poul nan sòs",
+      "category": "Local food",
+      "description": "Poul nan sòs is listed as a local food in the cited cuisine reference. Recipes and ingredients vary by region and cook.",
+      "where_to_try": "Ask at local restaurants or markets; availability varies by region and season.",
+      "dietary_notes": "Ingredients and cross-contact vary by recipe and venue. Ask staff about allergens and preparation.",
+      "source_id": "wikipedia_cuisine"
+    },
+    {
+      "id": "la_isla_espanola",
+      "name": "La Isla Espanola",
+      "category": "Local food",
+      "description": "La Isla Espanola is listed as a local food in the cited cuisine reference. Recipes and ingredients vary by region and cook.",
+      "where_to_try": "Ask at local restaurants or markets; availability varies by region and season.",
+      "dietary_notes": "Ingredients and cross-contact vary by recipe and venue. Ask staff about allergens and preparation.",
+      "source_id": "wikipedia_cuisine"
+    },
+    {
+      "id": "gumbo",
+      "name": "gumbo",
+      "category": "Local food",
+      "description": "gumbo is listed as a local food in the cited cuisine reference. Recipes and ingredients vary by region and cook.",
+      "where_to_try": "Ask at local restaurants or markets; availability varies by region and season.",
+      "dietary_notes": "Ingredients and cross-contact vary by recipe and venue. Ask staff about allergens and preparation.",
+      "source_id": "wikipedia_cuisine"
+    },
+    {
+      "id": "affranchis",
+      "name": "affranchis",
+      "category": "Local food",
+      "description": "affranchis is listed as a local food in the cited cuisine reference. Recipes and ingredients vary by region and cook.",
+      "where_to_try": "Ask at local restaurants or markets; availability varies by region and season.",
+      "dietary_notes": "Ingredients and cross-contact vary by recipe and venue. Ask staff about allergens and preparation.",
+      "source_id": "wikipedia_cuisine"
+    },
+    {
+      "id": "gens_de_couleur_libres",
+      "name": "gens de couleur libres",
+      "category": "Local food",
+      "description": "gens de couleur libres is listed as a local food in the cited cuisine reference. Recipes and ingredients vary by region and cook.",
+      "where_to_try": "Ask at local restaurants or markets; availability varies by region and season.",
+      "dietary_notes": "Ingredients and cross-contact vary by recipe and venue. Ask staff about allergens and preparation.",
+      "source_id": "wikipedia_cuisine"
+    },
+    {
+      "id": "bay_leaf",
+      "name": "Bay leaf",
+      "category": "Local food",
+      "description": "Bay leaf is listed as a local food in the cited cuisine reference. Recipes and ingredients vary by region and cook.",
+      "where_to_try": "Ask at local restaurants or markets; availability varies by region and season.",
+      "dietary_notes": "Ingredients and cross-contact vary by recipe and venue. Ask staff about allergens and preparation.",
+      "source_id": "wikipedia_cuisine"
+    }
+  ],
   "phrases": [
     {
       "id": "phrase_a_a_a",
@@ -346,38 +425,6 @@
       "english": "ay, éi",
       "translated": "é and i smooshed together",
       "phonetic": "é",
-      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
-    },
-    {
-      "id": "phrase_opening_hours",
-      "category": "Basics",
-      "english": "OPENING HOURS",
-      "translated": "Horaires d'ouverture",
-      "phonetic": "Oh-RAIR doo-VAIR-tuur",
-      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
-    },
-    {
-      "id": "phrase_emergency_exit",
-      "category": "Basics",
-      "english": "EMERGENCY EXIT",
-      "translated": "Sortie de secours",
-      "phonetic": "sor-TEE duh suh-COOR",
-      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
-    },
-    {
-      "id": "phrase_no_parking",
-      "category": "Basics",
-      "english": "NO PARKING",
-      "translated": "Stationnement interdit, Défense de stationner",
-      "phonetic": "STAH-syonn-mon an-tair-DEE, day-FAHNS duh STAH-syonn-ay",
-      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
-    },
-    {
-      "id": "phrase_yield_give_way",
-      "category": "Basics",
-      "english": "YIELD / GIVE WAY",
-      "translated": "Cédez le passage",
-      "phonetic": "SAY-day luh pah-SAHZH",
       "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
     }
   ],
@@ -610,6 +657,33 @@
       "title": "Wikimedia Commons image: With Pipe in Port-au-Prince.jpg",
       "publisher": "Wikimedia Commons",
       "url": "https://commons.wikimedia.org/wiki/File:With_Pipe_in_Port-au-Prince.jpg",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "country_metadata_reference",
+      "title": "CountryInfo and pycountry reference data",
+      "publisher": "CountryInfo contributors; pycountry contributors",
+      "url": "https://github.com/porimol/countryinfo",
+      "history_url": "https://github.com/porimol/countryinfo/commits/main",
+      "license": "CountryInfo MIT; ISO reference values from pycountry",
+      "changes_made": "Country currency code, language code and timezone fields copied from packaged reference data; confirm before travel."
+    },
+    {
+      "id": "wikipedia_cuisine",
+      "title": "Wikipedia: Haitian cuisine",
+      "publisher": "Wikipedia contributors",
+      "url": "https://en.wikipedia.org/wiki/Haitian_cuisine",
+      "history_url": "https://en.wikipedia.org/w/index.php?title=Haitian_cuisine&action=history",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "changes_made": "Selected local dish names were structured for the offline guide.",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "image_barbacoa",
+      "title": "Wikimedia Commons image: Barbacoa (en Hidalgo).JPG",
+      "publisher": "Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:Barbacoa_(en_Hidalgo).JPG",
       "checked_on": "2026-12-10"
     }
   ]

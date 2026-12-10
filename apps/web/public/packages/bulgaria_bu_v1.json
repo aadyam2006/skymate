@@ -6,11 +6,11 @@
     "country": "Bulgaria",
     "region": null,
     "coverage_scope": "country",
-    "version": 2,
+    "version": 3,
     "schema_version": "1.0.0",
     "created_at": "2026-12-10T00:00:00Z",
-    "size_bytes": 167936,
-    "checksum_sha256": "ce902db9a122eb0933702ca6e3a70e2df7b2a3c8e8cc4d90808e05bef7c3eae7",
+    "size_bytes": 163840,
+    "checksum_sha256": "09a91b5f0c97c67f15cd7a3fba23708762efbde45450644382dc099e98d428ac",
     "checksum_file": "bulgaria_bu_v1.sqlite",
     "capabilities": {
       "offline_fts": true,
@@ -23,13 +23,13 @@
     "tagline": "Bulgaria: country-wide travel guide",
     "summary": "Bulgaria ( Bulgarian : България), officially known as the Republic of Bulgaria (Република България), is a country in the Balkan region of Europe , west of the Black Sea and south of the Danube river",
     "currency": {
-      "name": "Check local currency information",
-      "code": "",
-      "symbol": "—",
+      "name": "Euro",
+      "code": "EUR",
+      "symbol": "€",
       "tipping_culture": "Tipping customs vary by service and region; check the bill and ask locally."
     },
-    "language": "See linked country guide",
-    "timezone": "Check local time information",
+    "language": "Bulgarian",
+    "timezone": "UTC+02:00",
     "emergency_numbers": {},
     "cultural_dos_and_donts": {
       "dos": [
@@ -496,38 +496,6 @@
       "translated": "Спешен случай!",
       "phonetic": "speshen sluchay!",
       "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
-    },
-    {
-      "id": "phrase_i_m_lost",
-      "category": "Problems",
-      "english": "I'm lost",
-      "translated": "Загубих се.",
-      "phonetic": "zagubikh se",
-      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
-    },
-    {
-      "id": "phrase_i_lost_my_bag",
-      "category": "Problems",
-      "english": "I lost my bag",
-      "translated": "Изгубих си чантата.",
-      "phonetic": "izgubikh si chantata",
-      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
-    },
-    {
-      "id": "phrase_i_lost_my_wallet",
-      "category": "Problems",
-      "english": "I lost my wallet",
-      "translated": "Изгубих си портфейла.",
-      "phonetic": "izgubikh si portfeyla",
-      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
-    },
-    {
-      "id": "phrase_i_m_sick",
-      "category": "Problems",
-      "english": "I'm sick",
-      "translated": "Аз съм болен/болна. ( az some bolen/ bolna ) [male/female speaker]",
-      "phonetic": "az some bolen/ bolna",
-      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
     }
   ],
   "quizzes": [
@@ -760,6 +728,15 @@
       "publisher": "Wikimedia Commons",
       "url": "https://commons.wikimedia.org/wiki/File:Blick_auf_Sofia_vom_Witoscha.jpg",
       "checked_on": "2026-12-10"
+    },
+    {
+      "id": "country_metadata_reference",
+      "title": "CountryInfo and pycountry reference data",
+      "publisher": "CountryInfo contributors; pycountry contributors",
+      "url": "https://github.com/porimol/countryinfo",
+      "history_url": "https://github.com/porimol/countryinfo/commits/main",
+      "license": "CountryInfo MIT; ISO reference values from pycountry",
+      "changes_made": "Country currency code, language code and timezone fields copied from packaged reference data; confirm before travel."
     }
   ]
 }

@@ -6,11 +6,11 @@
     "country": "El Salvador",
     "region": null,
     "coverage_scope": "country",
-    "version": 2,
+    "version": 3,
     "schema_version": "1.0.0",
     "created_at": "2026-12-10T00:00:00Z",
-    "size_bytes": 131072,
-    "checksum_sha256": "b5fae23b15e5f3c8b2ff1a7c0dfb54a522207d199430a16e62c5cf46789252d6",
+    "size_bytes": 135168,
+    "checksum_sha256": "bc486dcde6b7a70ca329d61589ee6d27dd95c86a887684574a22929331030878",
     "checksum_file": "el_salvador_el_v1.sqlite",
     "capabilities": {
       "offline_fts": true,
@@ -23,13 +23,13 @@
     "tagline": "El Salvador: country-wide travel guide",
     "summary": "El Salvador has many natural riches, such as beautiful and secluded beaches on the Pacific coast of Central America , majestic forests in the mountains and striking volcanoes. The countryside of El Salvador is breathtaking, with volcanoes and mountains offering \"green\" adventurers exactly what they are looking for. Many environmentally-oriented community-based organizations promote eco-tourism",
     "currency": {
-      "name": "Check local currency information",
-      "code": "",
+      "name": "El Salvador Colon",
+      "code": "SVC",
       "symbol": "—",
       "tipping_culture": "Tipping customs vary by service and region; check the bill and ask locally."
     },
-    "language": "See linked country guide",
-    "timezone": "Check local time information",
+    "language": "Spanish",
+    "timezone": "UTC−06:00",
     "emergency_numbers": {},
     "cultural_dos_and_donts": {
       "dos": [
@@ -298,7 +298,76 @@
       "description": "The typical Salvadoran diet includes lots of rice and beans, seafood (particularly among those who live on the coast), and the most common Salvadoran dish, the famous , a round corn tortilla filled with cheese and other elements, usually chicharon (shredded pork meat). It's widely agreed that the best pupusas in the country can be bought in Olocuilta, which you can get to along the highway on the way to the Comalapa",
       "where_to_try": "Look for Pupusa at restaurants and markets in El Salvador; individual listings change.",
       "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
-      "source_id": "wikivoyage_country"
+      "source_id": "wikivoyage_country",
+      "image_asset": "images/pupusa.webp",
+      "image_author": "JMRAFFi",
+      "image_license": "CC BY-SA 4.0",
+      "image_license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "image_source_url": "https://commons.wikimedia.org/wiki/File:La_pupusa_mas_grande_El_Salvador.jpg",
+      "image_credit": "JMRAFFi, CC BY-SA 4.0; “La pupusa mas grande El Salvador.jpg” — https://commons.wikimedia.org/wiki/File:La_pupusa_mas_grande_El_Salvador.jpg; license: https://creativecommons.org/licenses/by-sa/4.0"
+    },
+    {
+      "id": "sopa_de_pata",
+      "name": "Sopa de pata",
+      "category": "Local food",
+      "description": "Sopa de pata is listed as a local food in the cited cuisine reference. Recipes and ingredients vary by region and cook.",
+      "where_to_try": "Ask at local restaurants or markets; availability varies by region and season.",
+      "dietary_notes": "Ingredients and cross-contact vary by recipe and venue. Ask staff about allergens and preparation.",
+      "source_id": "wikipedia_cuisine"
+    },
+    {
+      "id": "sopa_de_res",
+      "name": "Sopa de res",
+      "category": "Local food",
+      "description": "Sopa de res is listed as a local food in the cited cuisine reference. Recipes and ingredients vary by region and cook.",
+      "where_to_try": "Ask at local restaurants or markets; availability varies by region and season.",
+      "dietary_notes": "Ingredients and cross-contact vary by recipe and venue. Ask staff about allergens and preparation.",
+      "source_id": "wikipedia_cuisine"
+    },
+    {
+      "id": "gallo_en_chicha",
+      "name": "Gallo en chicha",
+      "category": "Local food",
+      "description": "Gallo en chicha is listed as a local food in the cited cuisine reference. Recipes and ingredients vary by region and cook.",
+      "where_to_try": "Ask at local restaurants or markets; availability varies by region and season.",
+      "dietary_notes": "Ingredients and cross-contact vary by recipe and venue. Ask staff about allergens and preparation.",
+      "source_id": "wikipedia_cuisine"
+    },
+    {
+      "id": "dulce_de_tapa",
+      "name": "dulce de tapa",
+      "category": "Local food",
+      "description": "dulce de tapa is listed as a local food in the cited cuisine reference. Recipes and ingredients vary by region and cook.",
+      "where_to_try": "Ask at local restaurants or markets; availability varies by region and season.",
+      "dietary_notes": "Ingredients and cross-contact vary by recipe and venue. Ask staff about allergens and preparation.",
+      "source_id": "wikipedia_cuisine"
+    },
+    {
+      "id": "sopa_de_pescado",
+      "name": "Sopa de pescado",
+      "category": "Local food",
+      "description": "Sopa de pescado is listed as a local food in the cited cuisine reference. Recipes and ingredients vary by region and cook.",
+      "where_to_try": "Ask at local restaurants or markets; availability varies by region and season.",
+      "dietary_notes": "Ingredients and cross-contact vary by recipe and venue. Ask staff about allergens and preparation.",
+      "source_id": "wikipedia_cuisine"
+    },
+    {
+      "id": "sopa_de_pollo",
+      "name": "Sopa de pollo",
+      "category": "Local food",
+      "description": "Sopa de pollo is listed as a local food in the cited cuisine reference. Recipes and ingredients vary by region and cook.",
+      "where_to_try": "Ask at local restaurants or markets; availability varies by region and season.",
+      "dietary_notes": "Ingredients and cross-contact vary by recipe and venue. Ask staff about allergens and preparation.",
+      "source_id": "wikipedia_cuisine"
+    },
+    {
+      "id": "consomm",
+      "name": "consommé",
+      "category": "Local food",
+      "description": "consommé is listed as a local food in the cited cuisine reference. Recipes and ingredients vary by region and cook.",
+      "where_to_try": "Ask at local restaurants or markets; availability varies by region and season.",
+      "dietary_notes": "Ingredients and cross-contact vary by recipe and venue. Ask staff about allergens and preparation.",
+      "source_id": "wikipedia_cuisine"
     }
   ],
   "phrases": [
@@ -396,38 +465,6 @@
       "english": "I lost my wallet",
       "translated": "Perdí la cartera/billetera.",
       "phonetic": "pehr-DEE lah kahr-TEH-rah / bee-yeh-TEH-rah",
-      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
-    },
-    {
-      "id": "phrase_i_m_sick",
-      "category": "Problems",
-      "english": "I'm sick",
-      "translated": "Estoy enfermo/a.",
-      "phonetic": "ehs-TOY ehn-FEHR-moh/mah",
-      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
-    },
-    {
-      "id": "phrase_i_ve_been_injured",
-      "category": "Problems",
-      "english": "I've been injured",
-      "translated": "Estoy herido/a.",
-      "phonetic": "ehs-TOY heh-REE-doh/dah",
-      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
-    },
-    {
-      "id": "phrase_i_need_a_doctor",
-      "category": "Problems",
-      "english": "I need a doctor",
-      "translated": "Necesito un médico.",
-      "phonetic": "neh-seh-SEE-toh OON MEH-dee-coh",
-      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
-    },
-    {
-      "id": "phrase_can_i_use_your_phone",
-      "category": "Problems",
-      "english": "Can I use your phone?",
-      "translated": "¿Puedo usar su teléfono?",
-      "phonetic": "PWEH-doh oo-SAHR soo teh-LEH-foh-noh?",
       "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
     }
   ],
@@ -660,6 +697,33 @@
       "title": "Wikimedia Commons image: San Salvador 2023.jpg",
       "publisher": "Wikimedia Commons",
       "url": "https://commons.wikimedia.org/wiki/File:San_Salvador_2023.jpg",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "country_metadata_reference",
+      "title": "CountryInfo and pycountry reference data",
+      "publisher": "CountryInfo contributors; pycountry contributors",
+      "url": "https://github.com/porimol/countryinfo",
+      "history_url": "https://github.com/porimol/countryinfo/commits/main",
+      "license": "CountryInfo MIT; ISO reference values from pycountry",
+      "changes_made": "Country currency code, language code and timezone fields copied from packaged reference data; confirm before travel."
+    },
+    {
+      "id": "wikipedia_cuisine",
+      "title": "Wikipedia: Salvadoran cuisine",
+      "publisher": "Wikipedia contributors",
+      "url": "https://en.wikipedia.org/wiki/Salvadoran_cuisine",
+      "history_url": "https://en.wikipedia.org/w/index.php?title=Salvadoran_cuisine&action=history",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "changes_made": "Selected local dish names were structured for the offline guide.",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "image_pupusa",
+      "title": "Wikimedia Commons image: La pupusa mas grande El Salvador.jpg",
+      "publisher": "Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:La_pupusa_mas_grande_El_Salvador.jpg",
       "checked_on": "2026-12-10"
     }
   ]

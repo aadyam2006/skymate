@@ -1,0 +1,612 @@
+{
+  "manifest": {
+    "package_id": "liechtenstein_li_v1",
+    "destination_id": "liechtenstein",
+    "name": "Liechtenstein",
+    "country": "Liechtenstein",
+    "region": null,
+    "coverage_scope": "country",
+    "version": 3,
+    "schema_version": "1.0.0",
+    "created_at": "2026-12-10T00:00:00Z",
+    "size_bytes": 131072,
+    "checksum_sha256": "a91769678311464a087e4a0901557000490a8d4f1e59a4f81bd320810032c6ea",
+    "checksum_file": "liechtenstein_li_v1.sqlite",
+    "capabilities": {
+      "offline_fts": true,
+      "offline_maps": true,
+      "audio_phrases": false
+    },
+    "content_license": "CC BY-SA 4.0 for reused Wikivoyage text; see content_sources for attribution and history links."
+  },
+  "overview": {
+    "tagline": "Liechtenstein: country-wide travel guide",
+    "summary": "The Principality of Liechtenstein ( German : Fürstentum Liechtenstein ) is a tiny, alpine, German-speaking country with a population of 38,000, doubly landlocked by Switzerland and Austria",
+    "currency": {
+      "name": "Swiss Franc",
+      "code": "CHF",
+      "symbol": "—",
+      "tipping_culture": "Tipping customs vary by service and region; check the bill and ask locally."
+    },
+    "language": "German",
+    "timezone": "UTC+01:00",
+    "emergency_numbers": {},
+    "cultural_dos_and_donts": {
+      "dos": [
+        "Follow posted guidance at cultural, religious and protected sites.",
+        "Ask permission before photographing people or private places."
+      ],
+      "donts": [
+        "Do not enter sacred, protected or private areas without permission.",
+        "Check current local travel and safety guidance before setting out."
+      ]
+    }
+  },
+  "landmarks": [
+    {
+      "id": "balzers_castle",
+      "name": "Balzers Castle",
+      "category": "Sight in the country guide",
+      "neighborhood": "Liechtenstein",
+      "description": "is a spectacular Gothic building",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Liechtenstein",
+        "sight",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "image_asset": "images/balzers_castle.webp",
+      "image_author": "Kevin J. Viefhues-Bailey (Branvanfan)",
+      "image_license": "CC BY-SA 3.0",
+      "image_license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "image_source_url": "https://commons.wikimedia.org/wiki/File:Balzers_Gutenberg_Castle.jpg",
+      "image_credit": "Kevin J. Viefhues-Bailey (Branvanfan), CC BY-SA 3.0; “Balzers Gutenberg Castle.jpg” — https://commons.wikimedia.org/wiki/File:Balzers_Gutenberg_Castle.jpg; license: http://creativecommons.org/licenses/by-sa/3.0/"
+    },
+    {
+      "id": "vaduz",
+      "name": "Vaduz",
+      "category": "Sight in the country guide",
+      "neighborhood": "Liechtenstein",
+      "description": "Schloss Vaduz in Vaduz - This imposing and historic castle, home to the royal family, overlooks the city of Vaduz and is approachable on the main Vaduz-Triesenberg road (bus route 21). It is not open to the public, but it is possible to view it from quite close up",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Liechtenstein",
+        "sight",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "balzers",
+      "name": "Balzers",
+      "category": "City in the country guide",
+      "neighborhood": "Liechtenstein",
+      "description": "this town is home to a very beautiful church and castle",
+      "tips": [
+        "Check current local access, transport and opening details before setting out."
+      ],
+      "tags": [
+        "Liechtenstein",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "malbun",
+      "name": "Malbun",
+      "category": "City in the country guide",
+      "neighborhood": "Liechtenstein",
+      "description": "an area for skiing and snowboarding",
+      "tips": [
+        "Check current local access, transport and opening details before setting out."
+      ],
+      "tags": [
+        "Liechtenstein",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "schaan",
+      "name": "Schaan",
+      "category": "City in the country guide",
+      "neighborhood": "Liechtenstein",
+      "description": "the largest populated area in the country",
+      "tips": [
+        "Check current local access, transport and opening details before setting out."
+      ],
+      "tags": [
+        "Liechtenstein",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "triesen",
+      "name": "Triesen",
+      "category": "City in the country guide",
+      "neighborhood": "Liechtenstein",
+      "description": "a small town south of Vaduz",
+      "tips": [
+        "Check current local access, transport and opening details before setting out."
+      ],
+      "tags": [
+        "Liechtenstein",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "triesenberg",
+      "name": "Triesenberg",
+      "category": "City in the country guide",
+      "neighborhood": "Liechtenstein",
+      "description": "an alpine town high in Liechtenstein's mountains",
+      "tips": [
+        "Check current local access, transport and opening details before setting out."
+      ],
+      "tags": [
+        "Liechtenstein",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "bendern",
+      "name": "Bendern",
+      "category": "City in the country guide",
+      "neighborhood": "Liechtenstein",
+      "description": "where Liechtenstein was born in 1699",
+      "tips": [
+        "Check current local access, transport and opening details before setting out."
+      ],
+      "tags": [
+        "Liechtenstein",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "nendeln",
+      "name": "Nendeln",
+      "category": "City in the country guide",
+      "neighborhood": "Liechtenstein",
+      "description": "where there are a ceramics works and Roman ruins",
+      "tips": [
+        "Check current local access, transport and opening details before setting out."
+      ],
+      "tags": [
+        "Liechtenstein",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "schellenberg",
+      "name": "Schellenberg",
+      "category": "City in the country guide",
+      "neighborhood": "Liechtenstein",
+      "description": "a town with a museum of rural homes",
+      "tips": [
+        "Check current local access, transport and opening details before setting out."
+      ],
+      "tags": [
+        "Liechtenstein",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country"
+    }
+  ],
+  "foods": [
+    {
+      "id": "asparagus",
+      "name": "Asparagus",
+      "category": "Local food",
+      "description": "Asparagus is listed as a local food in the cited cuisine reference. Recipes and ingredients vary by region and cook.",
+      "where_to_try": "Ask at local restaurants or markets; availability varies by region and season.",
+      "dietary_notes": "Ingredients and cross-contact vary by recipe and venue. Ask staff about allergens and preparation.",
+      "source_id": "wikipedia_cuisine",
+      "image_asset": "images/asparagus.webp",
+      "image_author": "Rasbak",
+      "image_license": "CC BY-SA 3.0",
+      "image_license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "image_source_url": "https://commons.wikimedia.org/wiki/File:Asperge_planten_Asparagus_officinalis.jpg",
+      "image_credit": "Rasbak, CC BY-SA 3.0; “Asperge planten Asparagus officinalis.jpg” — https://commons.wikimedia.org/wiki/File:Asperge_planten_Asparagus_officinalis.jpg; license: http://creativecommons.org/licenses/by-sa/3.0/"
+    },
+    {
+      "id": "soup",
+      "name": "soup",
+      "category": "Local food",
+      "description": "soup is listed as a local food in the cited cuisine reference. Recipes and ingredients vary by region and cook.",
+      "where_to_try": "Ask at local restaurants or markets; availability varies by region and season.",
+      "dietary_notes": "Ingredients and cross-contact vary by recipe and venue. Ask staff about allergens and preparation.",
+      "source_id": "wikipedia_cuisine"
+    },
+    {
+      "id": "kasknopfl",
+      "name": "Kasknopfl",
+      "category": "Local food",
+      "description": "Kasknopfl is listed as a local food in the cited cuisine reference. Recipes and ingredients vary by region and cook.",
+      "where_to_try": "Ask at local restaurants or markets; availability varies by region and season.",
+      "dietary_notes": "Ingredients and cross-contact vary by recipe and venue. Ask staff about allergens and preparation.",
+      "source_id": "wikipedia_cuisine"
+    },
+    {
+      "id": "muesli",
+      "name": "Muesli",
+      "category": "Local food",
+      "description": "Muesli is listed as a local food in the cited cuisine reference. Recipes and ingredients vary by region and cook.",
+      "where_to_try": "Ask at local restaurants or markets; availability varies by region and season.",
+      "dietary_notes": "Ingredients and cross-contact vary by recipe and venue. Ask staff about allergens and preparation.",
+      "source_id": "wikipedia_cuisine"
+    },
+    {
+      "id": "pastries",
+      "name": "Pastries",
+      "category": "Local food",
+      "description": "Pastries is listed as a local food in the cited cuisine reference. Recipes and ingredients vary by region and cook.",
+      "where_to_try": "Ask at local restaurants or markets; availability varies by region and season.",
+      "dietary_notes": "Ingredients and cross-contact vary by recipe and venue. Ask staff about allergens and preparation.",
+      "source_id": "wikipedia_cuisine"
+    },
+    {
+      "id": "grain",
+      "name": "grain",
+      "category": "Local food",
+      "description": "grain is listed as a local food in the cited cuisine reference. Recipes and ingredients vary by region and cook.",
+      "where_to_try": "Ask at local restaurants or markets; availability varies by region and season.",
+      "dietary_notes": "Ingredients and cross-contact vary by recipe and venue. Ask staff about allergens and preparation.",
+      "source_id": "wikipedia_cuisine"
+    },
+    {
+      "id": "r_sti",
+      "name": "Rösti",
+      "category": "Local food",
+      "description": "Rösti is listed as a local food in the cited cuisine reference. Recipes and ingredients vary by region and cook.",
+      "where_to_try": "Ask at local restaurants or markets; availability varies by region and season.",
+      "dietary_notes": "Ingredients and cross-contact vary by recipe and venue. Ask staff about allergens and preparation.",
+      "source_id": "wikipedia_cuisine"
+    },
+    {
+      "id": "sandwiches",
+      "name": "Sandwiches",
+      "category": "Local food",
+      "description": "Sandwiches is listed as a local food in the cited cuisine reference. Recipes and ingredients vary by region and cook.",
+      "where_to_try": "Ask at local restaurants or markets; availability varies by region and season.",
+      "dietary_notes": "Ingredients and cross-contact vary by recipe and venue. Ask staff about allergens and preparation.",
+      "source_id": "wikipedia_cuisine"
+    }
+  ],
+  "phrases": [
+    {
+      "id": "phrase_herr_pl_herren",
+      "category": "Travel basics",
+      "english": "Herr (pl., Herren)",
+      "translated": "for men (equivalent to Mister in English). This word also means \"master, owner, ruler, gentleman, sir\" and is also a form of address for the Christian God",
+      "phonetic": "English equivalent: Lord",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_frau_pl_frauen",
+      "category": "Travel basics",
+      "english": "Frau (pl., Frauen)",
+      "translated": "for women (equivalent to Ms. and Mrs. in English). This word means \"woman\" and is used in everyday speech for \"wife\"",
+      "phonetic": "equivalent to Ms. and Mrs. in English",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_dame_pl_damen_dah_me_not_deim",
+      "category": "Travel basics",
+      "english": "Dame (pl. Damen) ( DAH-me , NOT deim )",
+      "translated": "the formal German word for a woman. The salutation \"Ladies and Gentlemen\" would be translated to \" meine Damen und Herren \"",
+      "phonetic": "meine Damen und Herren",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_emergency_exit",
+      "category": "Basics",
+      "english": "EMERGENCY EXIT",
+      "translated": "Notausgang",
+      "phonetic": "Notausgang",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_no_parking",
+      "category": "Basics",
+      "english": "NO PARKING",
+      "translated": "Parken verboten / Parkverbot",
+      "phonetic": "Parken verboten / Parkverbot",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_yield_give_way",
+      "category": "Basics",
+      "english": "YIELD / GIVE WAY",
+      "translated": "Vorfahrt gewähren!",
+      "phonetic": "Vorfahrt gewähren!",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_leave_me_alone",
+      "category": "Problems",
+      "english": "Leave me alone",
+      "translated": "Lass / Lassen Sie mich in Ruhe. ( LAHS(-un) zee meech een ROO-uh )",
+      "phonetic": "LAHS(-un) zee meech een ROO-uh",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_don_t_touch_me",
+      "category": "Problems",
+      "english": "Don't touch me!",
+      "translated": "Fass / Fassen Sie mich nicht an! ( FAHS(-un) zee meech neekt AHN! )",
+      "phonetic": "FAHS(-un) zee meech neekt AHN!",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_i_ll_call_the_police",
+      "category": "Problems",
+      "english": "I'll call the police",
+      "translated": "Ich rufe die Polizei.",
+      "phonetic": "eekh ROO-fuh dee poh-lee-TSIGH",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_stop_thief",
+      "category": "Problems",
+      "english": "Stop! Thief!",
+      "translated": "Halt! Ein Dieb!",
+      "phonetic": "HAHLT! ighn DEEB!",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_i_need_your_help",
+      "category": "Problems",
+      "english": "I need your help",
+      "translated": "Ich brauche deine/Ihre Hilfe.",
+      "phonetic": "eekh BROW-khuh DIGH-nuh/EE-ruh HEEL-fuh",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_it_s_an_emergency",
+      "category": "Problems",
+      "english": "It's an emergency",
+      "translated": "Das ist ein Notfall.",
+      "phonetic": "dahs eest ighn NOHT-fahl",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    }
+  ],
+  "quizzes": [
+    {
+      "id": "liechtenstein_country_quiz_v1",
+      "title": "Liechtenstein Travel and Culture Quiz",
+      "difficulty": "easy",
+      "questions": [
+        {
+          "id": "liechtenstein_q01",
+          "question": "Which destination is described this way: is a spectacular Gothic building",
+          "options": [
+            "Balzers Castle",
+            "Vaduz"
+          ],
+          "correct_index": 0,
+          "explanation": "Balzers Castle: is a spectacular Gothic building"
+        },
+        {
+          "id": "liechtenstein_q02",
+          "question": "Which destination is described this way: Schloss Vaduz in Vaduz - This imposing and historic castle, home to the royal family, overlooks the city of Vaduz and is approachable on the main Vaduz-Triesenberg road (bus route 21). It is not open to the public, but it is possible to view it from quite close up",
+          "options": [
+            "Vaduz"
+          ],
+          "correct_index": 1,
+          "explanation": "Vaduz: Schloss Vaduz in Vaduz - This imposing and historic castle, home to the royal family, overlooks the city of Vaduz and is approachable on the main Vaduz-Triesenberg road (bus route 21). It is not open to the public, but it is possible to view it from quite close up"
+        },
+        {
+          "id": "liechtenstein_li_v1_phrase_q01",
+          "question": "How do you say “Herr (pl., Herren)” in the local language?",
+          "options": [
+            "for women (equivalent to Ms. and Mrs. in English). This word means \"woman\" and is used in everyday speech for \"wife\"",
+            "Notausgang",
+            "the formal German word for a woman. The salutation \"Ladies and Gentlemen\" would be translated to \" meine Damen und Herren \"",
+            "for men (equivalent to Mister in English). This word also means \"master, owner, ruler, gentleman, sir\" and is also a form of address for the Christian God"
+          ],
+          "correct_index": 3,
+          "explanation": "Herr (pl., Herren): for men (equivalent to Mister in English). This word also means \"master, owner, ruler, gentleman, sir\" and is also a form of address for the Christian God"
+        },
+        {
+          "id": "liechtenstein_li_v1_phrase_q02",
+          "question": "How do you say “Frau (pl., Frauen)” in the local language?",
+          "options": [
+            "for men (equivalent to Mister in English). This word also means \"master, owner, ruler, gentleman, sir\" and is also a form of address for the Christian God",
+            "Notausgang",
+            "for women (equivalent to Ms. and Mrs. in English). This word means \"woman\" and is used in everyday speech for \"wife\"",
+            "the formal German word for a woman. The salutation \"Ladies and Gentlemen\" would be translated to \" meine Damen und Herren \""
+          ],
+          "correct_index": 2,
+          "explanation": "Frau (pl., Frauen): for women (equivalent to Ms. and Mrs. in English). This word means \"woman\" and is used in everyday speech for \"wife\""
+        },
+        {
+          "id": "liechtenstein_li_v1_phrase_q03",
+          "question": "How do you say “Dame (pl. Damen) ( DAH-me , NOT deim )” in the local language?",
+          "options": [
+            "Notausgang",
+            "for men (equivalent to Mister in English). This word also means \"master, owner, ruler, gentleman, sir\" and is also a form of address for the Christian God",
+            "for women (equivalent to Ms. and Mrs. in English). This word means \"woman\" and is used in everyday speech for \"wife\"",
+            "the formal German word for a woman. The salutation \"Ladies and Gentlemen\" would be translated to \" meine Damen und Herren \""
+          ],
+          "correct_index": 3,
+          "explanation": "Dame (pl. Damen) ( DAH-me , NOT deim ): the formal German word for a woman. The salutation \"Ladies and Gentlemen\" would be translated to \" meine Damen und Herren \""
+        },
+        {
+          "id": "liechtenstein_li_v1_phrase_q04",
+          "question": "How do you say “EMERGENCY EXIT” in the local language?",
+          "options": [
+            "for women (equivalent to Ms. and Mrs. in English). This word means \"woman\" and is used in everyday speech for \"wife\"",
+            "the formal German word for a woman. The salutation \"Ladies and Gentlemen\" would be translated to \" meine Damen und Herren \"",
+            "Notausgang",
+            "for men (equivalent to Mister in English). This word also means \"master, owner, ruler, gentleman, sir\" and is also a form of address for the Christian God"
+          ],
+          "correct_index": 2,
+          "explanation": "EMERGENCY EXIT: Notausgang"
+        },
+        {
+          "id": "liechtenstein_li_v1_phrase_q05",
+          "question": "How do you say “NO PARKING” in the local language?",
+          "options": [
+            "for women (equivalent to Ms. and Mrs. in English). This word means \"woman\" and is used in everyday speech for \"wife\"",
+            "the formal German word for a woman. The salutation \"Ladies and Gentlemen\" would be translated to \" meine Damen und Herren \"",
+            "Parken verboten / Parkverbot",
+            "for men (equivalent to Mister in English). This word also means \"master, owner, ruler, gentleman, sir\" and is also a form of address for the Christian God"
+          ],
+          "correct_index": 2,
+          "explanation": "NO PARKING: Parken verboten / Parkverbot"
+        },
+        {
+          "id": "liechtenstein_li_v1_phrase_q06",
+          "question": "How do you say “YIELD / GIVE WAY” in the local language?",
+          "options": [
+            "for men (equivalent to Mister in English). This word also means \"master, owner, ruler, gentleman, sir\" and is also a form of address for the Christian God",
+            "the formal German word for a woman. The salutation \"Ladies and Gentlemen\" would be translated to \" meine Damen und Herren \"",
+            "Vorfahrt gewähren!",
+            "for women (equivalent to Ms. and Mrs. in English). This word means \"woman\" and is used in everyday speech for \"wife\""
+          ],
+          "correct_index": 2,
+          "explanation": "YIELD / GIVE WAY: Vorfahrt gewähren!"
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "id": "fact_01",
+      "topic": "Country context",
+      "fact": "What is now the Principality of Liechtenstein was for a long time the minor holdings of a powerful noble family from elsewhere. It was part of the Holy Roman Empire and later became part of the German Confederation"
+    },
+    {
+      "id": "fact_02",
+      "topic": "Country context",
+      "fact": "In 1866 Liechtenstein changed its alignment from the by then-dissolved German Confederation to Austria-Hungary until the end of World War I , when the economic devastation and the breakdown of the dual monarchy caused by that conflict forced Liechtenstein to conclude a customs and monetary union with Switzerland. Since World War II (in which Liechtenstein remained neutral), the country's"
+    },
+    {
+      "id": "fact_03",
+      "topic": "Country context",
+      "fact": "The Liechtensteinian flag is, by pure accident of history, identical to that of Haiti except for the emblems placed on both. During the 1936 Olympics, which were apparently the first time the two flags were displayed close to each other, this was discovered as Haitian civil flags at the time omitted the coat of arms and Liechtenstein added the crown as a symbol of its monarchy and to distinguish"
+    },
+    {
+      "id": "fact_04",
+      "topic": "Country context",
+      "fact": "Shortcomings in banking regulatory oversight have resulted in concerns about the use of the financial institutions for money laundering and tax evasion. However, the days of bringing suitcases of money into banks for deposit with no questions asked are over"
+    },
+    {
+      "id": "fact_05",
+      "topic": "Country context",
+      "fact": "Liechtensteiners are also very proud of the fact that their nation has never been involved in a battle or military confrontation with an enemy state. They see their flag as a banner of peace"
+    },
+    {
+      "id": "fact_06",
+      "topic": "Country context",
+      "fact": "For a European country, the aristocratic element in the constitution is rather strong and the prince/regent has a lot of powers both in theory and in reality (unlike say the British monarch). However, unlike almost all monarchies in the world there is a provision in the constitution that the prince has to resign and the monarchy has to be abandoned if a majority of the people so desire"
+    },
+    {
+      "id": "fact_07",
+      "topic": "Country context",
+      "fact": "Despite its small size and limited natural resources, Liechtenstein has developed into a prosperous, highly industrialized, free-enterprise economy with a vital financial service sector and living standards on a par with the urban areas of its large European neighbours. The Liechtenstein economy is widely diversified with a large number of small businesses. Low business taxes, the maximum tax"
+    },
+    {
+      "id": "fact_08",
+      "topic": "Country context",
+      "fact": "Liechtenstein participates in a customs union with Switzerland and uses Swiss francs as its national currency interchangeably with the Liechtenstein frank. It imports more than 90% of its energy requirements. Liechtenstein has been, since May 1995, a member of the European Economic Area, an organization serving as a bridge between the EFTA and the EU. The government is working to harmonize its"
+    }
+  ],
+  "hotels": [
+    {
+      "id": "base_balzers_castle",
+      "name": "Suggested base area: Balzers Castle",
+      "neighborhood": "Balzers Castle",
+      "tier": "Area suggestion, not a hotel listing",
+      "price_night": "Rates and availability vary by property; check providers directly.",
+      "description": "Balzers Castle is one of the guide-listed cities to consider as a base. Compare location, transport and current reviews.",
+      "tips": "Verify current prices and availability with the property or booking provider."
+    },
+    {
+      "id": "base_vaduz",
+      "name": "Suggested base area: Vaduz",
+      "neighborhood": "Vaduz",
+      "tier": "Area suggestion, not a hotel listing",
+      "price_night": "Rates and availability vary by property; check providers directly.",
+      "description": "Vaduz is one of the guide-listed cities to consider as a base. Compare location, transport and current reviews.",
+      "tips": "Verify current prices and availability with the property or booking provider."
+    }
+  ],
+  "airports": [],
+  "content_sources": [
+    {
+      "id": "wikivoyage_country",
+      "title": "Wikivoyage: Liechtenstein country guide and revision history",
+      "publisher": "Wikivoyage contributors",
+      "url": "https://en.wikivoyage.org/wiki/Liechtenstein",
+      "history_url": "https://en.wikivoyage.org/w/index.php?title=Liechtenstein&action=history",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "changes_made": "Selected entries and descriptions were shortened and structured into an offline guide.",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "wikivoyage_phrasebook",
+      "title": "Wikivoyage phrasebook: German phrasebook",
+      "publisher": "Wikivoyage contributors",
+      "url": "https://en.wikivoyage.org/wiki/German_phrasebook",
+      "history_url": "https://en.wikivoyage.org/w/index.php?title=German_phrasebook&action=history",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "changes_made": "Selected phrasebook entries were shortened and structured for offline use.",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "image_balzers_castle",
+      "title": "Wikimedia Commons image: Balzers Gutenberg Castle.jpg",
+      "publisher": "Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:Balzers_Gutenberg_Castle.jpg",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "country_metadata_reference",
+      "title": "CountryInfo and pycountry reference data",
+      "publisher": "CountryInfo contributors; pycountry contributors",
+      "url": "https://github.com/porimol/countryinfo",
+      "history_url": "https://github.com/porimol/countryinfo/commits/main",
+      "license": "CountryInfo MIT; ISO reference values from pycountry",
+      "changes_made": "Country currency code, language code and timezone fields copied from packaged reference data; confirm before travel."
+    },
+    {
+      "id": "wikipedia_cuisine",
+      "title": "Wikipedia: Liechtenstein cuisine",
+      "publisher": "Wikipedia contributors",
+      "url": "https://en.wikipedia.org/wiki/Liechtenstein_cuisine",
+      "history_url": "https://en.wikipedia.org/w/index.php?title=Liechtenstein_cuisine&action=history",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "changes_made": "Selected local dish names were structured for the offline guide.",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "image_asparagus",
+      "title": "Wikimedia Commons image: Asperge planten Asparagus officinalis.jpg",
+      "publisher": "Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:Asperge_planten_Asparagus_officinalis.jpg",
+      "checked_on": "2026-12-10"
+    }
+  ]
+}

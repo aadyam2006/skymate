@@ -6,11 +6,11 @@
     "country": "Equatorial Guinea",
     "region": null,
     "coverage_scope": "country",
-    "version": 2,
+    "version": 4,
     "schema_version": "1.0.0",
     "created_at": "2026-12-10T00:00:00Z",
-    "size_bytes": 122880,
-    "checksum_sha256": "1bef4001cd7ba754c5abc6a5f0203040ec0ea33a3ba3acad7c4a01edd445655c",
+    "size_bytes": 126976,
+    "checksum_sha256": "3f11bd18fcb81056846093845521768c5982f717dcb124774a405f2da6967285",
     "checksum_file": "equatorial_guinea_eq_v1.sqlite",
     "capabilities": {
       "offline_fts": true,
@@ -23,13 +23,13 @@
     "tagline": "Equatorial Guinea: country-wide travel guide",
     "summary": "Equatorial Guinea ( Spanish : República de Guinea Ecuatorial ) is a small country in Central Africa that's divided into three parts: the mainland, Bioko Island, where the former capital is located, and Annobón Island. The mainland is wedged between Cameroon and Gabon . It is one of the largest oil producers in Africa, along with Angola and Nigeria",
     "currency": {
-      "name": "Check local currency information",
-      "code": "",
+      "name": "CFA Franc BEAC",
+      "code": "XAF",
       "symbol": "—",
       "tipping_culture": "Tipping customs vary by service and region; check the bill and ask locally."
     },
-    "language": "See linked country guide",
-    "timezone": "Check local time information",
+    "language": "Spanish, French, Portuguese",
+    "timezone": "UTC+01:00",
     "emergency_numbers": {},
     "cultural_dos_and_donts": {
       "dos": [
@@ -250,7 +250,86 @@
       }
     }
   ],
-  "foods": [],
+  "foods": [
+    {
+      "id": "peppersoup",
+      "name": "Peppersoup",
+      "category": "Local food",
+      "description": "Peppersoup is listed as a local food in the cited cuisine reference. Recipes and ingredients vary by region and cook.",
+      "where_to_try": "Ask at local restaurants or markets; availability varies by region and season.",
+      "dietary_notes": "Ingredients and cross-contact vary by recipe and venue. Ask staff about allergens and preparation.",
+      "source_id": "wikipedia_cuisine",
+      "image_asset": "images/peppersoup.webp",
+      "image_author": "Chima",
+      "image_license": "CC BY-SA 4.0",
+      "image_license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "image_source_url": "https://commons.wikimedia.org/wiki/File:Plantain_peppersoup_with_periwinkle_from_the_South-South_region_of_Nigeria.jpg",
+      "image_credit": "Chima, CC BY-SA 4.0; “Plantain peppersoup with periwinkle from the South-South region of Nigeria.jpg” — https://commons.wikimedia.org/wiki/File:Plantain_peppersoup_with_periwinkle_from_the_South-South_region_of_Nigeria.jpg; license: https://creativecommons.org/licenses/by-sa/4.0"
+    },
+    {
+      "id": "sopa_de_pescado_con_cacahuete",
+      "name": "Sopa de pescado con cacahuete",
+      "category": "Local food",
+      "description": "Sopa de pescado con cacahuete is listed as a local food in the cited cuisine reference. Recipes and ingredients vary by region and cook.",
+      "where_to_try": "Ask at local restaurants or markets; availability varies by region and season.",
+      "dietary_notes": "Ingredients and cross-contact vary by recipe and venue. Ask staff about allergens and preparation.",
+      "source_id": "wikipedia_cuisine"
+    },
+    {
+      "id": "modica",
+      "name": "Modica",
+      "category": "Local food",
+      "description": "Modica is listed as a local food in the cited cuisine reference. Recipes and ingredients vary by region and cook.",
+      "where_to_try": "Ask at local restaurants or markets; availability varies by region and season.",
+      "dietary_notes": "Ingredients and cross-contact vary by recipe and venue. Ask staff about allergens and preparation.",
+      "source_id": "wikipedia_cuisine"
+    },
+    {
+      "id": "succotash",
+      "name": "succotash",
+      "category": "Local food",
+      "description": "succotash is listed as a local food in the cited cuisine reference. Recipes and ingredients vary by region and cook.",
+      "where_to_try": "Ask at local restaurants or markets; availability varies by region and season.",
+      "dietary_notes": "Ingredients and cross-contact vary by recipe and venue. Ask staff about allergens and preparation.",
+      "source_id": "sky_mate_editorial"
+    },
+    {
+      "id": "coconut_rice",
+      "name": "coconut rice",
+      "category": "Local food",
+      "description": "coconut rice is listed as a local food in the cited cuisine reference. Recipes and ingredients vary by region and cook.",
+      "where_to_try": "Ask at local restaurants or markets; availability varies by region and season.",
+      "dietary_notes": "Ingredients and cross-contact vary by recipe and venue. Ask staff about allergens and preparation.",
+      "source_id": "sky_mate_editorial"
+    },
+    {
+      "id": "boiled_cassava",
+      "name": "boiled cassava",
+      "category": "Local food",
+      "description": "boiled cassava is listed as a local food in the cited cuisine reference. Recipes and ingredients vary by region and cook.",
+      "where_to_try": "Ask at local restaurants or markets; availability varies by region and season.",
+      "dietary_notes": "Ingredients and cross-contact vary by recipe and venue. Ask staff about allergens and preparation.",
+      "source_id": "sky_mate_editorial"
+    },
+    {
+      "id": "grilled_fish",
+      "name": "grilled fish",
+      "category": "Local food",
+      "description": "grilled fish is listed as a local food in the cited cuisine reference. Recipes and ingredients vary by region and cook.",
+      "where_to_try": "Ask at local restaurants or markets; availability varies by region and season.",
+      "dietary_notes": "Ingredients and cross-contact vary by recipe and venue. Ask staff about allergens and preparation.",
+      "source_id": "sky_mate_editorial"
+    },
+    {
+      "id": "palm_nut_soup",
+      "name": "palm-nut soup",
+      "category": "Local food",
+      "description": "palm-nut soup is listed as a local food in the cited cuisine reference. Recipes and ingredients vary by region and cook.",
+      "where_to_try": "Ask at local restaurants or markets; availability varies by region and season.",
+      "dietary_notes": "Ingredients and cross-contact vary by recipe and venue. Ask staff about allergens and preparation.",
+      "source_id": "sky_mate_editorial"
+    }
+  ],
   "phrases": [
     {
       "id": "phrase_ai_ay",
@@ -346,38 +425,6 @@
       "english": "I lost my wallet",
       "translated": "Perdí la cartera/billetera.",
       "phonetic": "pehr-DEE lah kahr-TEH-rah / bee-yeh-TEH-rah",
-      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
-    },
-    {
-      "id": "phrase_i_m_sick",
-      "category": "Problems",
-      "english": "I'm sick",
-      "translated": "Estoy enfermo/a.",
-      "phonetic": "ehs-TOY ehn-FEHR-moh/mah",
-      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
-    },
-    {
-      "id": "phrase_i_ve_been_injured",
-      "category": "Problems",
-      "english": "I've been injured",
-      "translated": "Estoy herido/a.",
-      "phonetic": "ehs-TOY heh-REE-doh/dah",
-      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
-    },
-    {
-      "id": "phrase_i_need_a_doctor",
-      "category": "Problems",
-      "english": "I need a doctor",
-      "translated": "Necesito un médico.",
-      "phonetic": "neh-seh-SEE-toh OON MEH-dee-coh",
-      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
-    },
-    {
-      "id": "phrase_can_i_use_your_phone",
-      "category": "Problems",
-      "english": "Can I use your phone?",
-      "translated": "¿Puedo usar su teléfono?",
-      "phonetic": "PWEH-doh oo-SAHR soo teh-LEH-foh-noh?",
       "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
     }
   ],
@@ -610,6 +657,40 @@
       "title": "Wikimedia Commons image: GQ-Acalayong.png",
       "publisher": "Wikimedia Commons",
       "url": "https://commons.wikimedia.org/wiki/File:GQ-Acalayong.png",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "country_metadata_reference",
+      "title": "CountryInfo and pycountry reference data",
+      "publisher": "CountryInfo contributors; pycountry contributors",
+      "url": "https://github.com/porimol/countryinfo",
+      "history_url": "https://github.com/porimol/countryinfo/commits/main",
+      "license": "CountryInfo MIT; ISO reference values from pycountry",
+      "changes_made": "Country currency code, language code and timezone fields copied from packaged reference data; confirm before travel."
+    },
+    {
+      "id": "wikipedia_cuisine",
+      "title": "Wikipedia: Cuisine of Equatorial Guinea",
+      "publisher": "Wikipedia contributors",
+      "url": "https://en.wikipedia.org/wiki/Cuisine_of_Equatorial_Guinea",
+      "history_url": "https://en.wikipedia.org/w/index.php?title=Cuisine_of_Equatorial_Guinea&action=history",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "changes_made": "Selected local dish names were structured for the offline guide.",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "image_peppersoup",
+      "title": "Wikimedia Commons image: Plantain peppersoup with periwinkle from the South-South region of Nigeria.jpg",
+      "publisher": "Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:Plantain_peppersoup_with_periwinkle_from_the_South-South_region_of_Nigeria.jpg",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "sky_mate_editorial",
+      "title": "SkyMate editorial food entries",
+      "publisher": "SkyMate",
+      "changes_made": "Original short food guide entries; descriptions avoid venue, price and recipe claims.",
       "checked_on": "2026-12-10"
     }
   ]

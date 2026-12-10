@@ -6,11 +6,11 @@
     "country": "Croatia",
     "region": null,
     "coverage_scope": "country",
-    "version": 2,
+    "version": 3,
     "schema_version": "1.0.0",
     "created_at": "2026-12-10T00:00:00Z",
     "size_bytes": 143360,
-    "checksum_sha256": "590fd6aded02c0c7760d0889f582261ac1424d7e26e11fabc34a5a862e3a48d3",
+    "checksum_sha256": "200b7319f76dec5975a1384e59a33eae6a3496746cb9bfe136a4f16acef678db",
     "checksum_file": "croatia_cr_v1.sqlite",
     "capabilities": {
       "offline_fts": true,
@@ -23,13 +23,13 @@
     "tagline": "Croatia: country-wide travel guide",
     "summary": "Croatia ( Croatian : Hrvatska ) is a Mediterranean country in Southeastern Europe , and is a part of the Balkans . Much of the tourist industry is concentrated along the coast. Nautical tourism is supported by marinas, while cultural tourism relies on the appeal of medieval coastal cities and cultural events taking place during the summer. Inland areas offer agrotourism, mountain resorts, and spas. Zagreb is a significant destination, rivalling major coastal cities and resorts. Croatia has unpolluted marine areas with nature reserves and 116 Blue Flag beaches. Croatia was ranked first in Europe for swimming water quality in 2022 by the European Environmental Agency",
     "currency": {
-      "name": "Check local currency information",
-      "code": "",
+      "name": "HRK",
+      "code": "HRK",
       "symbol": "—",
       "tipping_culture": "Tipping customs vary by service and region; check the bill and ask locally."
     },
-    "language": "See linked country guide",
-    "timezone": "Check local time information",
+    "language": "Croatian",
+    "timezone": "UTC+01:00",
     "emergency_numbers": {},
     "cultural_dos_and_donts": {
       "dos": [
@@ -292,49 +292,19 @@
   ],
   "foods": [
     {
-      "id": "ja_sam_vegetarijanac",
-      "name": "\"Ja sam vegetarijanac.\"",
-      "category": "Local food",
-      "description": "\"I am vegetarian.\" – \"Ja sam vegetarijanac.\" IPA: [ja sam vegetarijanats]",
-      "where_to_try": "Look for \"Ja sam vegetarijanac.\" at restaurants and markets in Croatia; individual listings change.",
-      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
-      "source_id": "wikivoyage_country"
-    },
-    {
-      "id": "sadrzi_li_ovo_meso",
-      "name": "\"Sadrži li ovo meso?\"",
-      "category": "Local food",
-      "description": "\"Does this contain meat?\" – \"Sadrži li ovo meso?\" IPA: [sadrʒi li ovo meso]",
-      "where_to_try": "Look for \"Sadrži li ovo meso?\" at restaurants and markets in Croatia; individual listings change.",
-      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
-      "source_id": "wikivoyage_country"
-    },
-    {
-      "id": "molimo_vas_da_ne_koristite_zivotinjske_masti",
-      "name": "\"Molimo vas da ne koristite životinjske masti.\"",
-      "category": "Local food",
-      "description": "\"Please don't use animal fats.\" – \"Molimo vas da ne koristite životinjske masti.\" IPA: [molimo vas dane koristite ʒivotiɲske masti]",
-      "where_to_try": "Look for \"Molimo vas da ne koristite životinjske masti.\" at restaurants and markets in Croatia; individual listings change.",
-      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
-      "source_id": "wikivoyage_country"
-    },
-    {
-      "id": "mozete_li_molim_vas_kuhati_bez_masti",
-      "name": "\"Možete li, molim vas, kuhati bez masti?\"",
-      "category": "Local food",
-      "description": "\"Could you please cook without lard?\" – \"Možete li, molim vas, kuhati bez masti?\" IPA: [moʒete li, molim vas, kuxati bez masti]",
-      "where_to_try": "Look for \"Možete li, molim vas, kuhati bez masti?\" at restaurants and markets in Croatia; individual listings change.",
-      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
-      "source_id": "wikivoyage_country"
-    },
-    {
       "id": "kulen",
       "name": "kulen",
       "category": "Local food",
       "description": "Croatian cuisine is quite diverse so it is hard to say what meal is most typically Croatian. In the eastern continental regions (Slavonija and Baranja) spicy sausage such as or kulenova seka is a must try. Čobanac (\"shepherd's stew\") is a mixture of several kinds of meat with a lot of red spicy paprika. In Hrvatsko Zagorje and Central Croatia pasta filled with cheese called štrukli is a famous delicacy (it is said",
       "where_to_try": "Look for kulen at restaurants and markets in Croatia; individual listings change.",
       "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
-      "source_id": "wikivoyage_country"
+      "source_id": "wikivoyage_country",
+      "image_asset": "images/kulen.webp",
+      "image_author": "Mazbln",
+      "image_license": "CC BY-SA 3.0",
+      "image_license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "image_source_url": "https://commons.wikimedia.org/wiki/File:Kulen_Vakuf_2.JPG",
+      "image_credit": "Mazbln, CC BY-SA 3.0; “Kulen Vakuf 2.JPG” — https://commons.wikimedia.org/wiki/File:Kulen_Vakuf_2.JPG; license: http://creativecommons.org/licenses/by-sa/3.0/"
     },
     {
       "id": "kulenova_seka",
@@ -495,38 +465,6 @@
       "english": "I need a doctor",
       "translated": "Treba mi doktor.",
       "phonetic": "TREH-bah mee DOHK-tohr",
-      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
-    },
-    {
-      "id": "phrase_can_i_use_your_phone",
-      "category": "Problems",
-      "english": "Can I use your phone?",
-      "translated": "Mogu li se poslužiti telefonom?",
-      "phonetic": "MOH-goo lee seh pohs-LOO-zhee-tee teh-leh-FOH-nohm",
-      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
-    },
-    {
-      "id": "phrase_1_000_000",
-      "category": "Problems",
-      "english": "1,000,000",
-      "translated": "milijun",
-      "phonetic": "MEE-lyoon",
-      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
-    },
-    {
-      "id": "phrase_1_000_000_000",
-      "category": "Problems",
-      "english": "1,000,000,000",
-      "translated": "one thousand million in UK , one billion in USA : milijarda",
-      "phonetic": "mee-lee-YAHR-dah",
-      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
-    },
-    {
-      "id": "phrase_1_000_000_000_000",
-      "category": "Problems",
-      "english": "1,000,000,000,000",
-      "translated": "one billion in UK , one trillion in USA : bilijun",
-      "phonetic": "bee-lee-YOON",
       "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
     }
   ],
@@ -759,6 +697,22 @@
       "title": "Wikimedia Commons image: Zagreb (29255640143).jpg",
       "publisher": "Wikimedia Commons",
       "url": "https://commons.wikimedia.org/wiki/File:Zagreb_(29255640143).jpg",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "country_metadata_reference",
+      "title": "CountryInfo and pycountry reference data",
+      "publisher": "CountryInfo contributors; pycountry contributors",
+      "url": "https://github.com/porimol/countryinfo",
+      "history_url": "https://github.com/porimol/countryinfo/commits/main",
+      "license": "CountryInfo MIT; ISO reference values from pycountry",
+      "changes_made": "Country currency code, language code and timezone fields copied from packaged reference data; confirm before travel."
+    },
+    {
+      "id": "image_kulen",
+      "title": "Wikimedia Commons image: Kulen Vakuf 2.JPG",
+      "publisher": "Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:Kulen_Vakuf_2.JPG",
       "checked_on": "2026-12-10"
     }
   ]

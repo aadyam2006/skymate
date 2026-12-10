@@ -1,0 +1,730 @@
+{
+  "manifest": {
+    "package_id": "papua_new_guinea_pa_v1",
+    "destination_id": "papua_new_guinea",
+    "name": "Papua New Guinea",
+    "country": "Papua New Guinea",
+    "region": null,
+    "coverage_scope": "country",
+    "version": 4,
+    "schema_version": "1.0.0",
+    "created_at": "2026-12-10T00:00:00Z",
+    "size_bytes": 135168,
+    "checksum_sha256": "758bc22942909920723015c70a1238f6eb6318764bcf23b5d9fc9eaf089a10f3",
+    "checksum_file": "papua_new_guinea_pa_v1.sqlite",
+    "capabilities": {
+      "offline_fts": true,
+      "offline_maps": true,
+      "audio_phrases": false
+    },
+    "content_license": "CC BY-SA 4.0 for reused Wikivoyage text; see content_sources for attribution and history links."
+  },
+  "overview": {
+    "tagline": "Papua New Guinea: country-wide travel guide",
+    "summary": "The Independent State of Papua New Guinea ( PNG , Tok Pisin : Papua Niugini , Hiri Motu: Papua Niu Gini ) comprises the eastern part of the world's largest and highest tropical island, New Guinea , together with many smaller offshore islands",
+    "currency": {
+      "name": "Kina",
+      "code": "PGK",
+      "symbol": "—",
+      "tipping_culture": "Tipping customs vary by service and region; check the bill and ask locally."
+    },
+    "language": "English, Hiri Motu, Tok Pisin",
+    "timezone": "UTC+10:00",
+    "emergency_numbers": {},
+    "cultural_dos_and_donts": {
+      "dos": [
+        "Follow posted guidance at cultural, religious and protected sites.",
+        "Ask permission before photographing people or private places."
+      ],
+      "donts": [
+        "Do not enter sacred, protected or private areas without permission.",
+        "Check current local travel and safety guidance before setting out."
+      ]
+    }
+  },
+  "landmarks": [
+    {
+      "id": "port_moresby",
+      "name": "Port Moresby",
+      "category": "City in the country guide",
+      "neighborhood": "Papua New Guinea",
+      "description": "the capital city with its interesting Zoological gardens, the Parliament building, the museum, and general Melanesian atmosphere",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Papua New Guinea",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": -9.478889,
+        "lng": 147.149444
+      },
+      "image_asset": "images/port_moresby.webp",
+      "image_author": "MSchlauch",
+      "image_license": "Public domain",
+      "image_license_url": "https://commons.wikimedia.org/wiki/File:Port_Moresby_Town2_Mschlauch.jpg",
+      "image_source_url": "https://commons.wikimedia.org/wiki/File:Port_Moresby_Town2_Mschlauch.jpg",
+      "image_credit": "MSchlauch, Public domain; “Port Moresby Town2 Mschlauch.jpg” — https://commons.wikimedia.org/wiki/File:Port_Moresby_Town2_Mschlauch.jpg; license: https://commons.wikimedia.org/wiki/File:Port_Moresby_Town2_Mschlauch.jpg"
+    },
+    {
+      "id": "alotau",
+      "name": "Alotau",
+      "category": "City in the country guide",
+      "neighborhood": "Papua New Guinea",
+      "description": "laid-back capital of Milne Bay province and gateway to some fascinating but remote islands",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Papua New Guinea",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": -10.316667,
+        "lng": 150.433333
+      }
+    },
+    {
+      "id": "goroka",
+      "name": "Goroka",
+      "category": "City in the country guide",
+      "neighborhood": "Papua New Guinea",
+      "description": "an attractive highland town with pleasant climate and the annual Goroka Show, centre of the country's coffee industry",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Papua New Guinea",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": -6.083333,
+        "lng": 145.383333
+      }
+    },
+    {
+      "id": "lae",
+      "name": "Lae",
+      "category": "City in the country guide",
+      "neighborhood": "Papua New Guinea",
+      "description": "the country's second city, main commercial centre and gateway to the highlands",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Papua New Guinea",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": -6.730278,
+        "lng": 147.000833
+      }
+    },
+    {
+      "id": "madang",
+      "name": "Madang",
+      "category": "City in the country guide",
+      "neighborhood": "Papua New Guinea",
+      "description": "a beautiful city with breathtaking flights of bats in the evening (it is illegal to hurt them), and even more breathtaking diving",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Papua New Guinea",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": -5.216667,
+        "lng": 145.8
+      }
+    },
+    {
+      "id": "mount_hagen",
+      "name": "Mount Hagen",
+      "category": "City in the country guide",
+      "neighborhood": "Papua New Guinea",
+      "description": "the 'wild-west' frontier town in the Highlands, which will introduce you to the cool, crisp Highlands weather and Highlands culture",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Papua New Guinea",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": -5.866667,
+        "lng": 144.216667
+      }
+    },
+    {
+      "id": "rabaul",
+      "name": "Rabaul",
+      "category": "City in the country guide",
+      "neighborhood": "Papua New Guinea",
+      "description": "the city at the foot of an active volcano which was evacuated and severely damaged by a major eruption in 1994",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Papua New Guinea",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": -4.198056,
+        "lng": 152.168056
+      }
+    },
+    {
+      "id": "vanimo",
+      "name": "Vanimo",
+      "category": "City in the country guide",
+      "neighborhood": "Papua New Guinea",
+      "description": "the border town if you want to make your way to or from the province of Papua in neighbouring Indonesia; popular surfing destination",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Papua New Guinea",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": -2.681667,
+        "lng": 141.301389
+      }
+    },
+    {
+      "id": "wewak",
+      "name": "Wewak",
+      "category": "City in the country guide",
+      "neighborhood": "Papua New Guinea",
+      "description": "the gateway to the Sepik river, where you can experience Sepik culture, the river itself, and the elaborate carvings typical of the region",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Papua New Guinea",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": -3.55,
+        "lng": 143.633333
+      }
+    },
+    {
+      "id": "kokoda_track",
+      "name": "Kokoda Track",
+      "category": "Region in the country guide",
+      "neighborhood": "Papua New Guinea",
+      "description": "one of the most popular experiences in PNG, a 96 km hike along a historic trail across the Owen Stanley Range, famous for its part in World War II",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Papua New Guinea",
+        "region",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": -9.38,
+        "lng": 148.4
+      }
+    },
+    {
+      "id": "louisiade_archipelago",
+      "name": "Louisiade Archipelago",
+      "category": "Region in the country guide",
+      "neighborhood": "Papua New Guinea",
+      "description": "beautiful island group well off-the-beaten-path; world-class diving and yachting heaven",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Papua New Guinea",
+        "region",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": -11.2,
+        "lng": 153.0
+      }
+    },
+    {
+      "id": "trobriand_islands",
+      "name": "Trobriand Islands",
+      "category": "Region in the country guide",
+      "neighborhood": "Papua New Guinea",
+      "description": "referred to by the anthropologist, Malinowski, as the \"Islands of Love\"",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Papua New Guinea",
+        "region",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": -8.63753,
+        "lng": 150.85245
+      }
+    }
+  ],
+  "foods": [
+    {
+      "id": "mumu",
+      "name": "Mumu",
+      "category": "Local food",
+      "description": "The food is largely devoid of spices. A typical way of cooking is a , an underground oven in which meat and vegetables, such as Kaukau (sweet potatoes), are cooked. In just about every meal, there is rice and another form of starch",
+      "where_to_try": "Look for Mumu at restaurants and markets in Papua New Guinea; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country",
+      "image_asset": "images/mumu.webp",
+      "image_author": "Jay Evennett",
+      "image_license": "CC0",
+      "image_license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "image_source_url": "https://commons.wikimedia.org/wiki/File:A_Mumu_in_Papua_New_Guinea.jpg",
+      "image_credit": "Jay Evennett, CC0; “A Mumu in Papua New Guinea.jpg” — https://commons.wikimedia.org/wiki/File:A_Mumu_in_Papua_New_Guinea.jpg; license: http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+    },
+    {
+      "id": "kaukau",
+      "name": "Kaukau",
+      "category": "Local food",
+      "description": "The food is largely devoid of spices. A typical way of cooking is a Mumu , an underground oven in which meat and vegetables, such as (sweet potatoes), are cooked. In just about every meal, there is rice and another form of starch",
+      "where_to_try": "Look for Kaukau at restaurants and markets in Papua New Guinea; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "ulu",
+      "name": "ulu",
+      "category": "Local food",
+      "description": "ulu is listed as a local food in the cited cuisine reference. Recipes and ingredients vary by region and cook.",
+      "where_to_try": "Ask at local restaurants or markets; availability varies by region and season.",
+      "dietary_notes": "Ingredients and cross-contact vary by recipe and venue. Ask staff about allergens and preparation.",
+      "source_id": "wikipedia_cuisine"
+    },
+    {
+      "id": "coconut_cream",
+      "name": "coconut cream",
+      "category": "Local food",
+      "description": "coconut cream is listed as a local food in the cited cuisine reference. Recipes and ingredients vary by region and cook.",
+      "where_to_try": "Ask at local restaurants or markets; availability varies by region and season.",
+      "dietary_notes": "Ingredients and cross-contact vary by recipe and venue. Ask staff about allergens and preparation.",
+      "source_id": "wikipedia_cuisine"
+    },
+    {
+      "id": "ceviche",
+      "name": "ceviche",
+      "category": "Local food",
+      "description": "ceviche is listed as a local food in the cited cuisine reference. Recipes and ingredients vary by region and cook.",
+      "where_to_try": "Ask at local restaurants or markets; availability varies by region and season.",
+      "dietary_notes": "Ingredients and cross-contact vary by recipe and venue. Ask staff about allergens and preparation.",
+      "source_id": "wikipedia_cuisine"
+    },
+    {
+      "id": "aigir",
+      "name": "Aigir",
+      "category": "Local food",
+      "description": "Aigir is listed as a local food in the cited cuisine reference. Recipes and ingredients vary by region and cook.",
+      "where_to_try": "Ask at local restaurants or markets; availability varies by region and season.",
+      "dietary_notes": "Ingredients and cross-contact vary by recipe and venue. Ask staff about allergens and preparation.",
+      "source_id": "wikipedia_cuisine"
+    },
+    {
+      "id": "kokoda",
+      "name": "Kokoda",
+      "category": "Local food",
+      "description": "Kokoda is listed as a local food in the cited cuisine reference. Recipes and ingredients vary by region and cook.",
+      "where_to_try": "Ask at local restaurants or markets; availability varies by region and season.",
+      "dietary_notes": "Ingredients and cross-contact vary by recipe and venue. Ask staff about allergens and preparation.",
+      "source_id": "wikipedia_cuisine"
+    },
+    {
+      "id": "saksak",
+      "name": "Saksak",
+      "category": "Local food",
+      "description": "Saksak is listed as a local food in the cited cuisine reference. Recipes and ingredients vary by region and cook.",
+      "where_to_try": "Ask at local restaurants or markets; availability varies by region and season.",
+      "dietary_notes": "Ingredients and cross-contact vary by recipe and venue. Ask staff about allergens and preparation.",
+      "source_id": "wikipedia_cuisine"
+    }
+  ],
+  "phrases": [
+    {
+      "id": "phrase_hello",
+      "category": "Basics",
+      "english": "Hello",
+      "translated": "Gude.",
+      "phonetic": "goo-DAY",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_hello_informal",
+      "category": "Basics",
+      "english": "Hello. ( informal )",
+      "translated": "Hi. Hai.",
+      "phonetic": "HIGH",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_how_are_you",
+      "category": "Basics",
+      "english": "How are you?",
+      "translated": "Yu stap gut?",
+      "phonetic": "yoo stahp goot?",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_fine_thank_you",
+      "category": "Basics",
+      "english": "Fine, thank you",
+      "translated": "Mi stap gut.",
+      "phonetic": "mee stahp goot",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_what_is_your_name",
+      "category": "Basics",
+      "english": "What is your name?",
+      "translated": "Husat nem bilong yu?",
+      "phonetic": "HOO-zaht naym bee-LONG yoo?",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_my_name_is",
+      "category": "Basics",
+      "english": "My name is ______",
+      "translated": "Nem bilong mi emi ______ .",
+      "phonetic": "naym bee-LONG mee em ee _____",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_nice_to_meet_you",
+      "category": "Basics",
+      "english": "Nice to meet you",
+      "translated": "Gutpela long bungim yu.",
+      "phonetic": "GOOT-peh-lah long BOONG-im YOO",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_please",
+      "category": "Basics",
+      "english": "Please",
+      "translated": "Plis.",
+      "phonetic": "plees",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_thank_you",
+      "category": "Basics",
+      "english": "Thank you",
+      "translated": "Tenkiu.",
+      "phonetic": "TENK-yoo",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_you_re_welcome",
+      "category": "Basics",
+      "english": "You're welcome",
+      "translated": "Nogat samting.",
+      "phonetic": "NO-gaht sahm-ting",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_yes",
+      "category": "Basics",
+      "english": "Yes",
+      "translated": "Yes.",
+      "phonetic": "YESS",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_excuse_me_getting_attention",
+      "category": "Basics",
+      "english": "Excuse me. ( getting attention )",
+      "translated": "Skius.",
+      "phonetic": "skyooz",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    }
+  ],
+  "quizzes": [
+    {
+      "id": "papua_new_guinea_country_quiz_v1",
+      "title": "Papua New Guinea Places and Phrases Quiz",
+      "difficulty": "easy",
+      "questions": [
+        {
+          "id": "papua_new_guinea_q01",
+          "question": "Which destination is described this way: the capital city with its interesting Zoological gardens, the Parliament building, the museum, and general Melanesian atmosphere",
+          "options": [
+            "Port Moresby",
+            "Alotau",
+            "Goroka",
+            "Lae"
+          ],
+          "correct_index": 0,
+          "explanation": "Port Moresby: the capital city with its interesting Zoological gardens, the Parliament building, the museum, and general Melanesian atmosphere"
+        },
+        {
+          "id": "papua_new_guinea_q02",
+          "question": "Which destination is described this way: laid-back capital of Milne Bay province and gateway to some fascinating but remote islands",
+          "options": [
+            "Lae",
+            "Alotau",
+            "Madang",
+            "Mount Hagen"
+          ],
+          "correct_index": 1,
+          "explanation": "Alotau: laid-back capital of Milne Bay province and gateway to some fascinating but remote islands"
+        },
+        {
+          "id": "papua_new_guinea_q03",
+          "question": "Which destination is described this way: an attractive highland town with pleasant climate and the annual Goroka Show, centre of the country's coffee industry",
+          "options": [
+            "Lae",
+            "Mount Hagen",
+            "Goroka",
+            "Rabaul"
+          ],
+          "correct_index": 2,
+          "explanation": "Goroka: an attractive highland town with pleasant climate and the annual Goroka Show, centre of the country's coffee industry"
+        },
+        {
+          "id": "papua_new_guinea_q04",
+          "question": "Which destination is described this way: the country's second city, main commercial centre and gateway to the highlands",
+          "options": [
+            "Madang",
+            "Mount Hagen",
+            "Vanimo",
+            "Lae"
+          ],
+          "correct_index": 3,
+          "explanation": "Lae: the country's second city, main commercial centre and gateway to the highlands"
+        },
+        {
+          "id": "papua_new_guinea_q05",
+          "question": "Which destination is described this way: a beautiful city with breathtaking flights of bats in the evening (it is illegal to hurt them), and even more breathtaking diving",
+          "options": [
+            "Madang",
+            "Mount Hagen",
+            "Rabaul",
+            "Vanimo"
+          ],
+          "correct_index": 0,
+          "explanation": "Madang: a beautiful city with breathtaking flights of bats in the evening (it is illegal to hurt them), and even more breathtaking diving"
+        },
+        {
+          "id": "papua_new_guinea_q06",
+          "question": "Which destination is described this way: the 'wild-west' frontier town in the Highlands, which will introduce you to the cool, crisp Highlands weather and Highlands culture",
+          "options": [
+            "Vanimo",
+            "Mount Hagen",
+            "Wewak",
+            "Kokoda Track"
+          ],
+          "correct_index": 1,
+          "explanation": "Mount Hagen: the 'wild-west' frontier town in the Highlands, which will introduce you to the cool, crisp Highlands weather and Highlands culture"
+        },
+        {
+          "id": "papua_new_guinea_q07",
+          "question": "Which destination is described this way: the city at the foot of an active volcano which was evacuated and severely damaged by a major eruption in 1994",
+          "options": [
+            "Vanimo",
+            "Kokoda Track",
+            "Rabaul",
+            "Louisiade Archipelago"
+          ],
+          "correct_index": 2,
+          "explanation": "Rabaul: the city at the foot of an active volcano which was evacuated and severely damaged by a major eruption in 1994"
+        },
+        {
+          "id": "papua_new_guinea_q08",
+          "question": "Which destination is described this way: the border town if you want to make your way to or from the province of Papua in neighbouring Indonesia; popular surfing destination",
+          "options": [
+            "Wewak",
+            "Kokoda Track",
+            "Trobriand Islands",
+            "Vanimo"
+          ],
+          "correct_index": 3,
+          "explanation": "Vanimo: the border town if you want to make your way to or from the province of Papua in neighbouring Indonesia; popular surfing destination"
+        },
+        {
+          "id": "papua_new_guinea_q09",
+          "question": "Which destination is described this way: the gateway to the Sepik river, where you can experience Sepik culture, the river itself, and the elaborate carvings typical of the region",
+          "options": [
+            "Wewak",
+            "Kokoda Track",
+            "Louisiade Archipelago",
+            "Trobriand Islands"
+          ],
+          "correct_index": 0,
+          "explanation": "Wewak: the gateway to the Sepik river, where you can experience Sepik culture, the river itself, and the elaborate carvings typical of the region"
+        },
+        {
+          "id": "papua_new_guinea_q10",
+          "question": "Which destination is described this way: one of the most popular experiences in PNG, a 96 km hike along a historic trail across the Owen Stanley Range, famous for its part in World War II",
+          "options": [
+            "Trobriand Islands",
+            "Kokoda Track",
+            "Port Moresby",
+            "Alotau"
+          ],
+          "correct_index": 1,
+          "explanation": "Kokoda Track: one of the most popular experiences in PNG, a 96 km hike along a historic trail across the Owen Stanley Range, famous for its part in World War II"
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "id": "fact_01",
+      "topic": "Country context",
+      "fact": "There is evidence of human settlement as long ago as 35,000 years in what is now Papua New Guinea. This comes from an archaeological site at Matenkupkum, just south of Namatanai in New Ireland province. Other archaeological digs at several locations in New Ireland have discovered tools and food residue dating back 20,000 years"
+    },
+    {
+      "id": "fact_02",
+      "topic": "Country context",
+      "fact": "In more modern times, Papua New Guinea, the eastern half of the island of New Guinea (which is the second largest island in the world), was divided between Germany ('German New Guinea') and Great Britain ('British Papua') in 1884. The Dutch had West Papua, now the Indonesian territory of Papua . The southeast part of the island, also known as Papua, was owned by the UK but administered by"
+    },
+    {
+      "id": "fact_03",
+      "topic": "Country context",
+      "fact": "During the Pacific War , New Guinea was the site of fierce fighting on land (at Buin and on the Kokoda Track ) and sea (at the Battle of the Coral Sea). It was the first place in the war where the Japanese advance was checked and then reversed. After the war, both New Guinea and Papua were administered from the government centre of Port Moresby on the south coast, in Papua. While it became a"
+    },
+    {
+      "id": "fact_04",
+      "topic": "Country context",
+      "fact": "The attempts by Bougainville to break away at the time of Independence led to a decision to offer the regions of the country a certain amount of political autonomy and Bougainville is expected to become independent around 2027. Decentralisation led to the establishment of nineteen provincial governments and the process of dividing up the country into unviable administrative units seems to be"
+    },
+    {
+      "id": "fact_05",
+      "topic": "Country context",
+      "fact": "In 2009, Papua New Guinea received 125,000 visitors, but only around 20% of these declared themselves as tourists. The country offers the traveller a true paradox. With little tourist infrastructure outside the main tourist areas, getting around can be tough. But Papua New Guineans themselves are wonderfully welcoming people who will go to great lengths to accommodate strangers. Tourism is well"
+    },
+    {
+      "id": "fact_06",
+      "topic": "Country context",
+      "fact": "For people who can make it out here, the experience is unforgettable. The incredible natural beauty is simply indescribable. Its unique flora and fauna includes enormous radiations of marsupials and birds, including the Raggiana bird-of-paradise (the national symbol) and several species of tree kangaroos. Untouched coral reefs compete with spectacular World War II wrecks for the attention of"
+    },
+    {
+      "id": "fact_07",
+      "topic": "Country context",
+      "fact": "The central highlands of Papua New Guinea were not mapped until the 1930s and not effectively brought under government control until the late 1960s. As a result, the people are as interesting as the geography, flora, and fauna. Papua New Guinea is a place that often markets itself as 'the Last Unknown' or a place where you can still find 'Stone Age People'. Of course, telling a Papua New Guinean"
+    },
+    {
+      "id": "fact_08",
+      "topic": "Country context",
+      "fact": "Papua New Guinea is just to the south of the equator and has a tropical climate. In the highlands, though, temperatures are distinctly cool. The (very) wet season runs from about December to March. The best months for trekking are June to September"
+    }
+  ],
+  "hotels": [
+    {
+      "id": "base_port_moresby",
+      "name": "Suggested base area: Port Moresby",
+      "neighborhood": "Port Moresby",
+      "tier": "Area suggestion, not a hotel listing",
+      "price_night": "Rates and availability vary by property; check providers directly.",
+      "description": "Port Moresby is one of the guide-listed cities to consider as a base. Compare location, transport and current reviews.",
+      "tips": "Verify current prices and availability with the property or booking provider."
+    },
+    {
+      "id": "base_alotau",
+      "name": "Suggested base area: Alotau",
+      "neighborhood": "Alotau",
+      "tier": "Area suggestion, not a hotel listing",
+      "price_night": "Rates and availability vary by property; check providers directly.",
+      "description": "Alotau is one of the guide-listed cities to consider as a base. Compare location, transport and current reviews.",
+      "tips": "Verify current prices and availability with the property or booking provider."
+    },
+    {
+      "id": "base_goroka",
+      "name": "Suggested base area: Goroka",
+      "neighborhood": "Goroka",
+      "tier": "Area suggestion, not a hotel listing",
+      "price_night": "Rates and availability vary by property; check providers directly.",
+      "description": "Goroka is one of the guide-listed cities to consider as a base. Compare location, transport and current reviews.",
+      "tips": "Verify current prices and availability with the property or booking provider."
+    }
+  ],
+  "airports": [],
+  "content_sources": [
+    {
+      "id": "wikivoyage_country",
+      "title": "Wikivoyage: Papua New Guinea country guide and revision history",
+      "publisher": "Wikivoyage contributors",
+      "url": "https://en.wikivoyage.org/wiki/Papua_New_Guinea",
+      "history_url": "https://en.wikivoyage.org/w/index.php?title=Papua_New_Guinea&action=history",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "changes_made": "Selected entries and descriptions were shortened and structured into an offline guide.",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "wikivoyage_phrasebook",
+      "title": "Wikivoyage phrasebook: Tok Pisin phrasebook",
+      "publisher": "Wikivoyage contributors",
+      "url": "https://en.wikivoyage.org/wiki/Tok_Pisin_phrasebook",
+      "history_url": "https://en.wikivoyage.org/w/index.php?title=Tok_Pisin_phrasebook&action=history",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "changes_made": "Selected phrasebook entries were shortened and structured for offline use.",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "image_port_moresby",
+      "title": "Wikimedia Commons image: Port Moresby Town2 Mschlauch.jpg",
+      "publisher": "Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:Port_Moresby_Town2_Mschlauch.jpg",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "country_metadata_reference",
+      "title": "CountryInfo and pycountry reference data",
+      "publisher": "CountryInfo contributors; pycountry contributors",
+      "url": "https://github.com/porimol/countryinfo",
+      "history_url": "https://github.com/porimol/countryinfo/commits/main",
+      "license": "CountryInfo MIT; ISO reference values from pycountry",
+      "changes_made": "Country currency code, language code and timezone fields copied from packaged reference data; confirm before travel."
+    },
+    {
+      "id": "wikipedia_cuisine",
+      "title": "Wikipedia: Papua New Guinean cuisine",
+      "publisher": "Wikipedia contributors",
+      "url": "https://en.wikipedia.org/wiki/Papua_New_Guinean_cuisine",
+      "history_url": "https://en.wikipedia.org/w/index.php?title=Papua_New_Guinean_cuisine&action=history",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "changes_made": "Selected local dish names were structured for the offline guide.",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "image_mumu",
+      "title": "Wikimedia Commons image: A Mumu in Papua New Guinea.jpg",
+      "publisher": "Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:A_Mumu_in_Papua_New_Guinea.jpg",
+      "checked_on": "2026-12-10"
+    }
+  ]
+}

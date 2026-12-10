@@ -6,11 +6,11 @@
     "country": "Comoros",
     "region": null,
     "coverage_scope": "country",
-    "version": 2,
+    "version": 4,
     "schema_version": "1.0.0",
     "created_at": "2026-12-10T00:00:00Z",
     "size_bytes": 126976,
-    "checksum_sha256": "72902c84e613afe653f3422b90ce7a563f28909e2277a9586139d3429431efe9",
+    "checksum_sha256": "e5eec984017c1383b5c9e6db50d547f46147be4f320b72d73bd62f1c7fb66ecf",
     "checksum_file": "comoros_co_v1.sqlite",
     "capabilities": {
       "offline_fts": true,
@@ -23,13 +23,13 @@
     "tagline": "Comoros: country-wide travel guide",
     "summary": "The Comoros ( French : Comores; Arabic: جزر القمر Juzur al-Qumur ) is an island nation off the coast of East Africa , in the Indian Ocean between northern Mozambique and northern Madagascar",
     "currency": {
-      "name": "Check local currency information",
-      "code": "",
+      "name": "Comorian Franc",
+      "code": "KMF",
       "symbol": "—",
       "tipping_culture": "Tipping customs vary by service and region; check the bill and ask locally."
     },
-    "language": "See linked country guide",
-    "timezone": "Check local time information",
+    "language": "Arabic, French",
+    "timezone": "UTC+03:00",
     "emergency_numbers": {},
     "cultural_dos_and_donts": {
       "dos": [
@@ -202,6 +202,38 @@
         "travel"
       ],
       "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "itsamiya",
+      "name": "Itsamiya",
+      "category": "Sight in the country guide",
+      "neighborhood": "Comoros",
+      "description": "Giant Sea Turtles laying eggs at Itsamiya on Moheli",
+      "tips": [
+        "Check current local access, transport and opening details before setting out."
+      ],
+      "tags": [
+        "Comoros",
+        "sight",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "mitsamiouli",
+      "name": "Mitsamiouli",
+      "category": "Sight in the country guide",
+      "neighborhood": "Comoros",
+      "description": "White sand beaches - Maloudja beach in Mitsamiouli is probably the most beautiful and most popular. Other popular beach destinations, some with bungalows nearby, include Ndroude and Bouni in the northeast of Grande Comore, Chomoni in the southeast, and Chindini in the south",
+      "tips": [
+        "Check current local access, transport and opening details before setting out."
+      ],
+      "tags": [
+        "Comoros",
+        "sight",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country"
     }
   ],
   "foods": [
@@ -249,6 +281,33 @@
       "where_to_try": "Look for sambusa at restaurants and markets in Comoros; individual listings change.",
       "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
       "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "langouste_la_vanille",
+      "name": "langouste à la vanille",
+      "category": "Local food",
+      "description": "langouste à la vanille is listed as a local food in the cited cuisine reference. Recipes and ingredients vary by region and cook.",
+      "where_to_try": "Ask at local restaurants or markets; availability varies by region and season.",
+      "dietary_notes": "Ingredients and cross-contact vary by recipe and venue. Ask staff about allergens and preparation.",
+      "source_id": "sky_mate_editorial"
+    },
+    {
+      "id": "pilao",
+      "name": "pilao",
+      "category": "Local food",
+      "description": "pilao is listed as a local food in the cited cuisine reference. Recipes and ingredients vary by region and cook.",
+      "where_to_try": "Ask at local restaurants or markets; availability varies by region and season.",
+      "dietary_notes": "Ingredients and cross-contact vary by recipe and venue. Ask staff about allergens and preparation.",
+      "source_id": "sky_mate_editorial"
+    },
+    {
+      "id": "mkatra_foutra",
+      "name": "mkatra foutra",
+      "category": "Local food",
+      "description": "mkatra foutra is listed as a local food in the cited cuisine reference. Recipes and ingredients vary by region and cook.",
+      "where_to_try": "Ask at local restaurants or markets; availability varies by region and season.",
+      "dietary_notes": "Ingredients and cross-contact vary by recipe and venue. Ask staff about allergens and preparation.",
+      "source_id": "sky_mate_editorial"
     }
   ],
   "phrases": [
@@ -346,38 +405,6 @@
       "english": "ay, éi",
       "translated": "é and i smooshed together",
       "phonetic": "é",
-      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
-    },
-    {
-      "id": "phrase_opening_hours",
-      "category": "Basics",
-      "english": "OPENING HOURS",
-      "translated": "Horaires d'ouverture",
-      "phonetic": "Oh-RAIR doo-VAIR-tuur",
-      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
-    },
-    {
-      "id": "phrase_emergency_exit",
-      "category": "Basics",
-      "english": "EMERGENCY EXIT",
-      "translated": "Sortie de secours",
-      "phonetic": "sor-TEE duh suh-COOR",
-      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
-    },
-    {
-      "id": "phrase_no_parking",
-      "category": "Basics",
-      "english": "NO PARKING",
-      "translated": "Stationnement interdit, Défense de stationner",
-      "phonetic": "STAH-syonn-mon an-tair-DEE, day-FAHNS duh STAH-syonn-ay",
-      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
-    },
-    {
-      "id": "phrase_yield_give_way",
-      "category": "Basics",
-      "english": "YIELD / GIVE WAY",
-      "translated": "Cédez le passage",
-      "phonetic": "SAY-day luh pah-SAHZH",
       "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
     }
   ],
@@ -586,6 +613,22 @@
       "title": "Wikimedia Commons image: Moroni harbour (2).jpg",
       "publisher": "Wikimedia Commons",
       "url": "https://commons.wikimedia.org/wiki/File:Moroni_harbour_(2).jpg",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "country_metadata_reference",
+      "title": "CountryInfo and pycountry reference data",
+      "publisher": "CountryInfo contributors; pycountry contributors",
+      "url": "https://github.com/porimol/countryinfo",
+      "history_url": "https://github.com/porimol/countryinfo/commits/main",
+      "license": "CountryInfo MIT; ISO reference values from pycountry",
+      "changes_made": "Country currency code, language code and timezone fields copied from packaged reference data; confirm before travel."
+    },
+    {
+      "id": "sky_mate_editorial",
+      "title": "SkyMate editorial food entries",
+      "publisher": "SkyMate",
+      "changes_made": "Original short food guide entries; descriptions avoid venue, price and recipe claims.",
       "checked_on": "2026-12-10"
     }
   ]

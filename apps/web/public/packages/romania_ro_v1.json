@@ -1,0 +1,755 @@
+{
+  "manifest": {
+    "package_id": "romania_ro_v1",
+    "destination_id": "romania",
+    "name": "Romania",
+    "country": "Romania",
+    "region": null,
+    "coverage_scope": "country",
+    "version": 3,
+    "schema_version": "1.0.0",
+    "created_at": "2026-12-10T00:00:00Z",
+    "size_bytes": 163840,
+    "checksum_sha256": "4d9b3f2fbb528473f6c9259c6bc57c5d5833f1878959db049f5d4bfe0928c90a",
+    "checksum_file": "romania_ro_v1.sqlite",
+    "capabilities": {
+      "offline_fts": true,
+      "offline_maps": true,
+      "audio_phrases": false
+    },
+    "content_license": "CC BY-SA 4.0 for reused Wikivoyage text; see content_sources for attribution and history links."
+  },
+  "overview": {
+    "tagline": "Romania: country-wide travel guide",
+    "summary": "Romania ( Romanian : România ) is a country of great natural beauty and diversity and a rich cultural heritage, including a variety of ethnic, linguistic, and confessional groups. Romania enchants visitors with its scenic mountain landscapes and unspoilt rural areas, but also with its historic cities and busy capital. There has been significant development, especially since it joined the European Union in 2007. Still, it may surprise some of its visitors who are used to western Europe. It has one natural and six cultural UNESCO world heritage sites",
+    "currency": {
+      "name": "Romanian Leu",
+      "code": "RON",
+      "symbol": "—",
+      "tipping_culture": "Tipping customs vary by service and region; check the bill and ask locally."
+    },
+    "language": "Romanian",
+    "timezone": "UTC+02:00",
+    "emergency_numbers": {},
+    "cultural_dos_and_donts": {
+      "dos": [
+        "Follow posted guidance at cultural, religious and protected sites.",
+        "Ask permission before photographing people or private places."
+      ],
+      "donts": [
+        "Do not enter sacred, protected or private areas without permission.",
+        "Check current local travel and safety guidance before setting out."
+      ]
+    }
+  },
+  "landmarks": [
+    {
+      "id": "bucharest",
+      "name": "Bucharest",
+      "category": "City in the country guide",
+      "neighborhood": "Romania",
+      "description": "( București ) — the capital of Romania, in which megalomanic monuments, including \"House of the People\", built during Ceaușescu's reign, overlook medieval neighbourhoods",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Romania",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 44.4325,
+        "lng": 26.103889
+      },
+      "image_asset": "images/bucharest.webp",
+      "image_author": "seisdeagosto",
+      "image_license": "CC BY-SA 2.0",
+      "image_license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+      "image_source_url": "https://commons.wikimedia.org/wiki/File:Bucharest-Skyline-01.jpg",
+      "image_credit": "seisdeagosto, CC BY-SA 2.0; “Bucharest-Skyline-01.jpg” — https://commons.wikimedia.org/wiki/File:Bucharest-Skyline-01.jpg; license: https://creativecommons.org/licenses/by-sa/2.0"
+    },
+    {
+      "id": "brasov",
+      "name": "Brașov",
+      "category": "City in the country guide",
+      "neighborhood": "Romania",
+      "description": "in south-eastern Transylvania, its main attractions are the well kept medieval downtown, the nearby luxury resort of Poiana Brașov and the proximity to the Râșnov fortress and the Bran Castle",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Romania",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 45.666667,
+        "lng": 25.616667
+      }
+    },
+    {
+      "id": "cluj_napoca",
+      "name": "Cluj-Napoca",
+      "category": "City in the country guide",
+      "neighborhood": "Romania",
+      "description": "the largest town in Transylvania and the second largest Romanian city, a major economic centre and also a very youthful city, as it has one of the largest universities in Europe",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Romania",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 46.766667,
+        "lng": 23.583333
+      }
+    },
+    {
+      "id": "constanta",
+      "name": "Constanța",
+      "category": "City in the country guide",
+      "neighborhood": "Romania",
+      "description": "Romania's main Black Sea port and one of the major commercial hubs in the region. The northernmost district, Mamaia , is one of the best Black Sea resorts",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Romania",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 44.166667,
+        "lng": 28.633333
+      }
+    },
+    {
+      "id": "iasi",
+      "name": "Iași",
+      "category": "City in the country guide",
+      "neighborhood": "Romania",
+      "description": "the 3rd largest Romanian city, it was the capital of the Moldavian principality until 1861 and then briefly capital of Romania. Today it remains one of the major economic and cultural centres in the country",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Romania",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 47.156944,
+        "lng": 27.590278
+      }
+    },
+    {
+      "id": "sibiu",
+      "name": "Sibiu",
+      "category": "City in the country guide",
+      "neighborhood": "Romania",
+      "description": "one of the most beautiful cities in the region, it has the best preserved historical sites in the country, numerous museums and exhibitions, proximity to the stunning Făgăraș mountains, for which reasons it became the 2007 European Capital of Culture",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Romania",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 45.792778,
+        "lng": 24.151944
+      }
+    },
+    {
+      "id": "sighisoara",
+      "name": "Sighișoara",
+      "category": "City in the country guide",
+      "neighborhood": "Romania",
+      "description": "the city's downtown area, the Sighișoara Citadel, is the last inhabited medieval citadel in Europe and one of the best preserved",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Romania",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 46.216944,
+        "lng": 24.791111
+      }
+    },
+    {
+      "id": "suceava",
+      "name": "Suceava",
+      "category": "City in the country guide",
+      "neighborhood": "Romania",
+      "description": "the main city in Bukovina and the medieval capital of Moldavia; it can be used as starting point for visiting the Painted Monasteries of the region",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Romania",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 47.651389,
+        "lng": 26.255556
+      }
+    },
+    {
+      "id": "timisoara",
+      "name": "Timișoara",
+      "category": "City in the country guide",
+      "neighborhood": "Romania",
+      "description": "the largest town in the Banat region, one of the most prosperous and modernised cities in Romania; it was here that the 1989 Romanian anti-communist revolution began",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Romania",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 45.759722,
+        "lng": 21.23
+      }
+    },
+    {
+      "id": "corvin_castle",
+      "name": "Corvin Castle",
+      "category": "Region in the country guide",
+      "neighborhood": "Romania",
+      "description": "Gothic-Renaissance castle sometimes considered (wrongly) a source of inspiration for Dracula's Castle",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Romania",
+        "region",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 45.769722,
+        "lng": 22.920278
+      }
+    },
+    {
+      "id": "sinaia",
+      "name": "Sinaia",
+      "category": "Region in the country guide",
+      "neighborhood": "Romania",
+      "description": "Ski resorts of 2 Sinaia , 3 Predeal , 4 Poiana Brașov , 5 Băile Herculane",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Romania",
+        "region",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 45.35,
+        "lng": 25.551389
+      }
+    },
+    {
+      "id": "transylvanian_alps",
+      "name": "Transylvanian Alps",
+      "category": "Region in the country guide",
+      "neighborhood": "Romania",
+      "description": "within the Carpathian Mountains",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Romania",
+        "region",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 45.5,
+        "lng": 24.25
+      }
+    }
+  ],
+  "foods": [
+    {
+      "id": "sarmale",
+      "name": "sarmale",
+      "category": "Local food",
+      "description": "Romanian food is distinct yet familiar to most people, being a mixture of Balkan cuisine and Central European cuisine , but it has some unique elements. The local dishes are the delicious , ardei umpluți (stuffed peppers), mămăligă (pr. muhmuhliguh, polenta), bulz (traditional roasted polenta, filled with at least two kinds of cheeses, bacon and sour cream), friptură (steak), salată de boeuf (finely chopped cooked",
+      "where_to_try": "Look for sarmale at restaurants and markets in Romania; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country",
+      "image_asset": "images/sarmale.webp",
+      "image_author": "Andrei",
+      "image_license": "CC0",
+      "image_license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "image_source_url": "https://commons.wikimedia.org/wiki/File:Sarmale_Romania.jpg",
+      "image_credit": "Andrei, CC0; “Sarmale Romania.jpg” — https://commons.wikimedia.org/wiki/File:Sarmale_Romania.jpg; license: http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+    },
+    {
+      "id": "ardei_umpluti",
+      "name": "ardei umpluți",
+      "category": "Local food",
+      "description": "Romanian food is distinct yet familiar to most people, being a mixture of Balkan cuisine and Central European cuisine , but it has some unique elements. The local dishes are the delicious sarmale , (stuffed peppers), mămăligă (pr. muhmuhliguh, polenta), bulz (traditional roasted polenta, filled with at least two kinds of cheeses, bacon and sour cream), friptură (steak), salată de boeuf (finely chopped cooked veggies",
+      "where_to_try": "Look for ardei umpluți at restaurants and markets in Romania; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "mamaliga",
+      "name": "mămăligă",
+      "category": "Local food",
+      "description": "Romanian food is distinct yet familiar to most people, being a mixture of Balkan cuisine and Central European cuisine , but it has some unique elements. The local dishes are the delicious sarmale , ardei umpluți (stuffed peppers), (pr. muhmuhliguh, polenta), bulz (traditional roasted polenta, filled with at least two kinds of cheeses, bacon and sour cream), friptură (steak), salată de boeuf (finely chopped cooked",
+      "where_to_try": "Look for mămăligă at restaurants and markets in Romania; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "bulz",
+      "name": "bulz",
+      "category": "Local food",
+      "description": "Romanian food is distinct yet familiar to most people, being a mixture of Balkan cuisine and Central European cuisine , but it has some unique elements. The local dishes are the delicious sarmale , ardei umpluți (stuffed peppers), mămăligă (pr. muhmuhliguh, polenta), (traditional roasted polenta, filled with at least two kinds of cheeses, bacon and sour cream), friptură (steak), salată de boeuf (finely chopped",
+      "where_to_try": "Look for bulz at restaurants and markets in Romania; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "friptura",
+      "name": "friptură",
+      "category": "Local food",
+      "description": "Romanian food is distinct yet familiar to most people, being a mixture of Balkan cuisine and Central European cuisine , but it has some unique elements. The local dishes are the delicious sarmale , ardei umpluți (stuffed peppers), mămăligă (pr. muhmuhliguh, polenta), bulz (traditional roasted polenta, filled with at least two kinds of cheeses, bacon and sour cream), (steak), salată de boeuf (finely chopped cooked",
+      "where_to_try": "Look for friptură at restaurants and markets in Romania; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "salata_de_boeuf",
+      "name": "salată de boeuf",
+      "category": "Local food",
+      "description": "Romanian food is distinct yet familiar to most people, being a mixture of Balkan cuisine and Central European cuisine , but it has some unique elements. The local dishes are the delicious sarmale , ardei umpluți (stuffed peppers), mămăligă (pr. muhmuhliguh, polenta), bulz (traditional roasted polenta, filled with at least two kinds of cheeses, bacon and sour cream), friptură (steak), (finely chopped cooked veggies",
+      "where_to_try": "Look for salată de boeuf at restaurants and markets in Romania; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "zacusca",
+      "name": "zacuscă",
+      "category": "Local food",
+      "description": "Romanian food is distinct yet familiar to most people, being a mixture of Balkan cuisine and Central European cuisine , but it has some unique elements. The local dishes are the delicious sarmale , ardei umpluți (stuffed peppers), mămăligă (pr. muhmuhliguh, polenta), bulz (traditional roasted polenta, filled with at least two kinds of cheeses, bacon and sour cream), friptură (steak), salată de boeuf (finely chopped",
+      "where_to_try": "Look for zacuscă at restaurants and markets in Romania; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "tocana",
+      "name": "tocană",
+      "category": "Local food",
+      "description": "Romanian food is distinct yet familiar to most people, being a mixture of Balkan cuisine and Central European cuisine , but it has some unique elements. The local dishes are the delicious sarmale , ardei umpluți (stuffed peppers), mămăligă (pr. muhmuhliguh, polenta), bulz (traditional roasted polenta, filled with at least two kinds of cheeses, bacon and sour cream), friptură (steak), salată de boeuf (finely chopped",
+      "where_to_try": "Look for tocană at restaurants and markets in Romania; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "tochitura",
+      "name": "tochitură",
+      "category": "Local food",
+      "description": "Romanian food is distinct yet familiar to most people, being a mixture of Balkan cuisine and Central European cuisine , but it has some unique elements. The local dishes are the delicious sarmale , ardei umpluți (stuffed peppers), mămăligă (pr. muhmuhliguh, polenta), bulz (traditional roasted polenta, filled with at least two kinds of cheeses, bacon and sour cream), friptură (steak), salată de boeuf (finely chopped",
+      "where_to_try": "Look for tochitură at restaurants and markets in Romania; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "mici",
+      "name": "mici",
+      "category": "Local food",
+      "description": "Romanian food is distinct yet familiar to most people, being a mixture of Balkan cuisine and Central European cuisine , but it has some unique elements. The local dishes are the delicious sarmale , ardei umpluți (stuffed peppers), mămăligă (pr. muhmuhliguh, polenta), bulz (traditional roasted polenta, filled with at least two kinds of cheeses, bacon and sour cream), friptură (steak), salată de boeuf (finely chopped",
+      "where_to_try": "Look for mici at restaurants and markets in Romania; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "mici_si_bere",
+      "name": "mici și bere",
+      "category": "Local food",
+      "description": "Romanian food is distinct yet familiar to most people, being a mixture of Balkan cuisine and Central European cuisine , but it has some unique elements. The local dishes are the delicious sarmale , ardei umpluți (stuffed peppers), mămăligă (pr. muhmuhliguh, polenta), bulz (traditional roasted polenta, filled with at least two kinds of cheeses, bacon and sour cream), friptură (steak), salată de boeuf (finely chopped",
+      "where_to_try": "Look for mici și bere at restaurants and markets in Romania; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "iahnie",
+      "name": "iahnie",
+      "category": "Local food",
+      "description": "Romanian food is distinct yet familiar to most people, being a mixture of Balkan cuisine and Central European cuisine , but it has some unique elements. The local dishes are the delicious sarmale , ardei umpluți (stuffed peppers), mămăligă (pr. muhmuhliguh, polenta), bulz (traditional roasted polenta, filled with at least two kinds of cheeses, bacon and sour cream), friptură (steak), salată de boeuf (finely chopped",
+      "where_to_try": "Look for iahnie at restaurants and markets in Romania; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country"
+    }
+  ],
+  "phrases": [
+    {
+      "id": "phrase_a_i",
+      "category": "Travel basics",
+      "english": "â, î",
+      "translated": "somewhat like ros e s ( IPA : ɨ ). î is used at the beginning and at the end of words, â in all other cases",
+      "phonetic": " IPA : ɨ ",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_leave_me_alone",
+      "category": "Problems",
+      "english": "Leave me alone",
+      "translated": "\"Lasă-mă în pace.\"",
+      "phonetic": "LAH-suh muh oohn PAH-cheh",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_don_t_touch_me",
+      "category": "Problems",
+      "english": "Don't touch me!",
+      "translated": "\"Nu mă atinge!\"",
+      "phonetic": "NOO muh ah-TIN-jeh",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_i_ll_call_the_police",
+      "category": "Problems",
+      "english": "I'll call the police",
+      "translated": "\"Chem poliția.\"",
+      "phonetic": "kem poh-LEE-tzee-ah",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_stop_thief",
+      "category": "Problems",
+      "english": "Stop! Thief!",
+      "translated": "\"Stai! Opriți hoțul!\"",
+      "phonetic": "STAAY! Oh-preetz hoh-tzul!",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_i_need_your_help_formal_your",
+      "category": "Problems",
+      "english": "I need your help (formal \"your\")",
+      "translated": "\"Am nevoie de ajutorul dumneavoastra\"",
+      "phonetic": "AHM neh-VOY-eh deh ah-ZHOO-tohr-ool doom-nyah-VWAH-strah",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_i_need_your_help_informal_your",
+      "category": "Problems",
+      "english": "I need your help (informal \"your\")",
+      "translated": "\"Am nevoie de ajutorul tău\"",
+      "phonetic": "AHM neh-VOY-eh deh ah-ZHOO-tor-ool tuh-oo",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_it_s_an_emergency",
+      "category": "Problems",
+      "english": "It's an emergency",
+      "translated": "\"E o urgență\"",
+      "phonetic": "YEH oh oor-JEHN-tzuh",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_i_m_lost",
+      "category": "Problems",
+      "english": "I'm lost",
+      "translated": "\"M-am rătăcit\"",
+      "phonetic": "mahm ruh-tuh-CHEET",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_i_lost_my_bag",
+      "category": "Problems",
+      "english": "I lost my bag",
+      "translated": "\"Mi-am pierdut valiza\"",
+      "phonetic": "mee-AHM pee-ehr-DOOT vah-LEE-zah",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_i_lost_my_wallet",
+      "category": "Problems",
+      "english": "I lost my wallet",
+      "translated": "\"Mi-am pierdut portmoneul/portofelul.\"",
+      "phonetic": "mee-AHM pee-ehr-DOOT POHRT-mohn-eh-ool/POHRT-o-FEH-Loo",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_i_m_sick",
+      "category": "Problems",
+      "english": "I'm sick",
+      "translated": "\"Sunt bolnav.\"",
+      "phonetic": "SOONT bohl-NAHV",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    }
+  ],
+  "quizzes": [
+    {
+      "id": "romania_country_quiz_v1",
+      "title": "Romania Places and Phrases Quiz",
+      "difficulty": "easy",
+      "questions": [
+        {
+          "id": "romania_q01",
+          "question": "Which destination is described this way: ( București ) — the capital of Romania, in which megalomanic monuments, including \"House of the People\", built during Ceaușescu's reign, overlook medieval neighbourhoods",
+          "options": [
+            "Bucharest",
+            "Brașov",
+            "Cluj-Napoca",
+            "Constanța"
+          ],
+          "correct_index": 0,
+          "explanation": "Bucharest: ( București ) — the capital of Romania, in which megalomanic monuments, including \"House of the People\", built during Ceaușescu's reign, overlook medieval neighbourhoods"
+        },
+        {
+          "id": "romania_q02",
+          "question": "Which destination is described this way: in south-eastern Transylvania, its main attractions are the well kept medieval downtown, the nearby luxury resort of Poiana Brașov and the proximity to the Râșnov fortress and the Bran Castle",
+          "options": [
+            "Constanța",
+            "Brașov",
+            "Iași",
+            "Sibiu"
+          ],
+          "correct_index": 1,
+          "explanation": "Brașov: in south-eastern Transylvania, its main attractions are the well kept medieval downtown, the nearby luxury resort of Poiana Brașov and the proximity to the Râșnov fortress and the Bran Castle"
+        },
+        {
+          "id": "romania_q03",
+          "question": "Which destination is described this way: the largest town in Transylvania and the second largest Romanian city, a major economic centre and also a very youthful city, as it has one of the largest universities in Europe",
+          "options": [
+            "Constanța",
+            "Sibiu",
+            "Cluj-Napoca",
+            "Sighișoara"
+          ],
+          "correct_index": 2,
+          "explanation": "Cluj-Napoca: the largest town in Transylvania and the second largest Romanian city, a major economic centre and also a very youthful city, as it has one of the largest universities in Europe"
+        },
+        {
+          "id": "romania_q04",
+          "question": "Which destination is described this way: Romania's main Black Sea port and one of the major commercial hubs in the region. The northernmost district, Mamaia , is one of the best Black Sea resorts",
+          "options": [
+            "Iași",
+            "Sibiu",
+            "Suceava",
+            "Constanța"
+          ],
+          "correct_index": 3,
+          "explanation": "Constanța: Romania's main Black Sea port and one of the major commercial hubs in the region. The northernmost district, Mamaia , is one of the best Black Sea resorts"
+        },
+        {
+          "id": "romania_q05",
+          "question": "Which destination is described this way: the 3rd largest Romanian city, it was the capital of the Moldavian principality until 1861 and then briefly capital of Romania. Today it remains one of the major economic and cultural centres in the country",
+          "options": [
+            "Iași",
+            "Sibiu",
+            "Sighișoara",
+            "Suceava"
+          ],
+          "correct_index": 0,
+          "explanation": "Iași: the 3rd largest Romanian city, it was the capital of the Moldavian principality until 1861 and then briefly capital of Romania. Today it remains one of the major economic and cultural centres in the country"
+        },
+        {
+          "id": "romania_q06",
+          "question": "Which destination is described this way: one of the most beautiful cities in the region, it has the best preserved historical sites in the country, numerous museums and exhibitions, proximity to the stunning Făgăraș mountains, for which reasons it became the 2007 European Capital of Culture",
+          "options": [
+            "Suceava",
+            "Sibiu",
+            "Timișoara",
+            "Corvin Castle"
+          ],
+          "correct_index": 1,
+          "explanation": "Sibiu: one of the most beautiful cities in the region, it has the best preserved historical sites in the country, numerous museums and exhibitions, proximity to the stunning Făgăraș mountains, for which reasons it became the 2007 European Capital of Culture"
+        },
+        {
+          "id": "romania_q07",
+          "question": "Which destination is described this way: the city's downtown area, the Sighișoara Citadel, is the last inhabited medieval citadel in Europe and one of the best preserved",
+          "options": [
+            "Suceava",
+            "Corvin Castle",
+            "Sighișoara",
+            "Sinaia"
+          ],
+          "correct_index": 2,
+          "explanation": "Sighișoara: the city's downtown area, the Sighișoara Citadel, is the last inhabited medieval citadel in Europe and one of the best preserved"
+        },
+        {
+          "id": "romania_q08",
+          "question": "Which destination is described this way: the main city in Bukovina and the medieval capital of Moldavia; it can be used as starting point for visiting the Painted Monasteries of the region",
+          "options": [
+            "Timișoara",
+            "Corvin Castle",
+            "Transylvanian Alps",
+            "Suceava"
+          ],
+          "correct_index": 3,
+          "explanation": "Suceava: the main city in Bukovina and the medieval capital of Moldavia; it can be used as starting point for visiting the Painted Monasteries of the region"
+        },
+        {
+          "id": "romania_q09",
+          "question": "Which destination is described this way: the largest town in the Banat region, one of the most prosperous and modernised cities in Romania; it was here that the 1989 Romanian anti-communist revolution began",
+          "options": [
+            "Timișoara",
+            "Corvin Castle",
+            "Sinaia",
+            "Transylvanian Alps"
+          ],
+          "correct_index": 0,
+          "explanation": "Timișoara: the largest town in the Banat region, one of the most prosperous and modernised cities in Romania; it was here that the 1989 Romanian anti-communist revolution began"
+        },
+        {
+          "id": "romania_q10",
+          "question": "Which destination is described this way: Gothic-Renaissance castle sometimes considered (wrongly) a source of inspiration for Dracula's Castle",
+          "options": [
+            "Transylvanian Alps",
+            "Corvin Castle",
+            "Bucharest",
+            "Brașov"
+          ],
+          "correct_index": 1,
+          "explanation": "Corvin Castle: Gothic-Renaissance castle sometimes considered (wrongly) a source of inspiration for Dracula's Castle"
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "id": "fact_01",
+      "topic": "Country context",
+      "fact": "With a Black Sea coast to the east, it is bordered by Bulgaria to the south, Serbia to the southwest, Hungary to the northwest, Moldova to the northeast and Ukraine in both the north and the east. While its southern regions are usually seen as part of Southeastern Europe (Balkans), Transylvania , its largest region, is in Central Europe"
+    },
+    {
+      "id": "fact_02",
+      "topic": "Country context",
+      "fact": "The country is enjoying better standards since the Communist periods, with foreign investment on the rise. It is even considered to be the one of the fastest developing countries in the world due to its rapid GDP growth year by year and infrastructure improvements"
+    },
+    {
+      "id": "fact_03",
+      "topic": "Country context",
+      "fact": "The area between the Southern Carpathians and Danube had been inhabited since the dawn of mankind. The human remains found in Peștera cu Oase (\"The Cave with Bones\"), radiocarbon dated as being from circa 40,000 years ago, represent the oldest known Homo sapiens in Europe"
+    },
+    {
+      "id": "fact_04",
+      "topic": "Country context",
+      "fact": "In ancient times the territory of present-day Romania was inhabited mainly by Dacian tribes, which were a remarkable, although not very well known, culture. The Dacian kingdom reached the height of its power in the 1st century BC, when their king Burebista ruled from his power base in the Carpathian Mountains over a vast territory stretching from Central Europe to the Black Sea. The intriguing"
+    },
+    {
+      "id": "fact_05",
+      "topic": "Country context",
+      "fact": "In 106 AD, after two fiercely fought wars, the Dacians led by king Decebalus were defeated by the Roman legions under Emperor Trajan and most of their homeland became part of the Roman Empire under the name \"Dacia Felix\""
+    },
+    {
+      "id": "fact_06",
+      "topic": "Country context",
+      "fact": "Being very rich in natural resources (especially gold), the region prospered under the Roman administration: cities developed rapidly, important roads were built and people from all over the Empire settled here. That's why, although Roman rule lasted only 169 years (106-275 AD), a population with a distinctive Latin culture, character and language emerged"
+    },
+    {
+      "id": "fact_07",
+      "topic": "Country context",
+      "fact": "In the Early Middle Ages Hungarians began to settle in the area today known as Transylvania, which would eventually become part of the Kingdom of Hungary , and later the Austro-Hungarian Empire . Germans also settled in that area (in several waves) and in Banat, some coming as early as the 12th century. In order to protect themselves from the frequent Tartar and Turkish invasions they set about"
+    },
+    {
+      "id": "fact_08",
+      "topic": "Country context",
+      "fact": "For a short period in 1600, Michael the Brave (Mihai Viteazu) ruled over all three principalities, thus briefly becoming the de facto ruler of a unified Romania. His union fell apart a short while later"
+    }
+  ],
+  "hotels": [
+    {
+      "id": "base_bucharest",
+      "name": "Suggested base area: Bucharest",
+      "neighborhood": "Bucharest",
+      "tier": "Area suggestion, not a hotel listing",
+      "price_night": "Rates and availability vary by property; check providers directly.",
+      "description": "Bucharest is one of the guide-listed cities to consider as a base. Compare location, transport and current reviews.",
+      "tips": "Verify current prices and availability with the property or booking provider."
+    },
+    {
+      "id": "base_brasov",
+      "name": "Suggested base area: Brașov",
+      "neighborhood": "Brașov",
+      "tier": "Area suggestion, not a hotel listing",
+      "price_night": "Rates and availability vary by property; check providers directly.",
+      "description": "Brașov is one of the guide-listed cities to consider as a base. Compare location, transport and current reviews.",
+      "tips": "Verify current prices and availability with the property or booking provider."
+    },
+    {
+      "id": "base_cluj_napoca",
+      "name": "Suggested base area: Cluj-Napoca",
+      "neighborhood": "Cluj-Napoca",
+      "tier": "Area suggestion, not a hotel listing",
+      "price_night": "Rates and availability vary by property; check providers directly.",
+      "description": "Cluj-Napoca is one of the guide-listed cities to consider as a base. Compare location, transport and current reviews.",
+      "tips": "Verify current prices and availability with the property or booking provider."
+    }
+  ],
+  "airports": [],
+  "content_sources": [
+    {
+      "id": "wikivoyage_country",
+      "title": "Wikivoyage: Romania country guide and revision history",
+      "publisher": "Wikivoyage contributors",
+      "url": "https://en.wikivoyage.org/wiki/Romania",
+      "history_url": "https://en.wikivoyage.org/w/index.php?title=Romania&action=history",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "changes_made": "Selected entries and descriptions were shortened and structured into an offline guide.",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "wikivoyage_phrasebook",
+      "title": "Wikivoyage phrasebook: Romanian phrasebook",
+      "publisher": "Wikivoyage contributors",
+      "url": "https://en.wikivoyage.org/wiki/Romanian_phrasebook",
+      "history_url": "https://en.wikivoyage.org/w/index.php?title=Romanian_phrasebook&action=history",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "changes_made": "Selected phrasebook entries were shortened and structured for offline use.",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "image_bucharest",
+      "title": "Wikimedia Commons image: Bucharest-Skyline-01.jpg",
+      "publisher": "Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:Bucharest-Skyline-01.jpg",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "country_metadata_reference",
+      "title": "CountryInfo and pycountry reference data",
+      "publisher": "CountryInfo contributors; pycountry contributors",
+      "url": "https://github.com/porimol/countryinfo",
+      "history_url": "https://github.com/porimol/countryinfo/commits/main",
+      "license": "CountryInfo MIT; ISO reference values from pycountry",
+      "changes_made": "Country currency code, language code and timezone fields copied from packaged reference data; confirm before travel."
+    },
+    {
+      "id": "image_sarmale",
+      "title": "Wikimedia Commons image: Sarmale Romania.jpg",
+      "publisher": "Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:Sarmale_Romania.jpg",
+      "checked_on": "2026-12-10"
+    }
+  ]
+}

@@ -6,11 +6,11 @@
     "country": "Dominican Republic",
     "region": null,
     "coverage_scope": "country",
-    "version": 2,
+    "version": 3,
     "schema_version": "1.0.0",
     "created_at": "2026-12-10T00:00:00Z",
-    "size_bytes": 122880,
-    "checksum_sha256": "43d8ca6abf984adc476798653e7a0ba87102e40bc5dfd8c519785f653627bb9a",
+    "size_bytes": 126976,
+    "checksum_sha256": "d1fb8411a8f6895d2d00c9a427fbdff747bc58e568487cd1fc01d25544c0c812",
     "checksum_file": "dominican_republic_do_v1.sqlite",
     "capabilities": {
       "offline_fts": true,
@@ -23,13 +23,13 @@
     "tagline": "Dominican Republic: country-wide travel guide",
     "summary": "The Dominican Republic ( Spanish : República Dominicana ) is a Caribbean country that occupies the eastern half of the island of Hispaniola , which it shares with Haiti . Besides white sand beaches and mountain landscapes, the country is home to the oldest European city in the Americas, now part of Santo Domingo . Due to its Hispanic heritage, the Dominican Republic is called the Cradle of the Americas",
     "currency": {
-      "name": "Check local currency information",
-      "code": "",
+      "name": "Dominican Peso",
+      "code": "DOP",
       "symbol": "—",
       "tipping_culture": "Tipping customs vary by service and region; check the bill and ask locally."
     },
-    "language": "See linked country guide",
-    "timezone": "Check local time information",
+    "language": "Spanish",
+    "timezone": "UTC−04:00",
     "emergency_numbers": {},
     "cultural_dos_and_donts": {
       "dos": [
@@ -290,7 +290,80 @@
       }
     }
   ],
-  "foods": [],
+  "foods": [
+    {
+      "id": "mab",
+      "name": "Mabí",
+      "category": "Local food",
+      "description": "Mabí is listed as a local food in the cited cuisine reference. Recipes and ingredients vary by region and cook.",
+      "where_to_try": "Ask at local restaurants or markets; availability varies by region and season.",
+      "dietary_notes": "Ingredients and cross-contact vary by recipe and venue. Ask staff about allergens and preparation.",
+      "source_id": "wikipedia_cuisine"
+    },
+    {
+      "id": "casabe",
+      "name": "Casabe",
+      "category": "Local food",
+      "description": "Casabe is listed as a local food in the cited cuisine reference. Recipes and ingredients vary by region and cook.",
+      "where_to_try": "Ask at local restaurants or markets; availability varies by region and season.",
+      "dietary_notes": "Ingredients and cross-contact vary by recipe and venue. Ask staff about allergens and preparation.",
+      "source_id": "wikipedia_cuisine"
+    },
+    {
+      "id": "pera_pi_a",
+      "name": "Pera piña",
+      "category": "Local food",
+      "description": "Pera piña is listed as a local food in the cited cuisine reference. Recipes and ingredients vary by region and cook.",
+      "where_to_try": "Ask at local restaurants or markets; availability varies by region and season.",
+      "dietary_notes": "Ingredients and cross-contact vary by recipe and venue. Ask staff about allergens and preparation.",
+      "source_id": "wikipedia_cuisine"
+    },
+    {
+      "id": "guarapo_de_pi_a",
+      "name": "Guarapo de piña",
+      "category": "Local food",
+      "description": "Guarapo de piña is listed as a local food in the cited cuisine reference. Recipes and ingredients vary by region and cook.",
+      "where_to_try": "Ask at local restaurants or markets; availability varies by region and season.",
+      "dietary_notes": "Ingredients and cross-contact vary by recipe and venue. Ask staff about allergens and preparation.",
+      "source_id": "wikipedia_cuisine"
+    },
+    {
+      "id": "tamales",
+      "name": "tamales",
+      "category": "Local food",
+      "description": "tamales is listed as a local food in the cited cuisine reference. Recipes and ingredients vary by region and cook.",
+      "where_to_try": "Ask at local restaurants or markets; availability varies by region and season.",
+      "dietary_notes": "Ingredients and cross-contact vary by recipe and venue. Ask staff about allergens and preparation.",
+      "source_id": "wikipedia_cuisine"
+    },
+    {
+      "id": "arroz_con_dulce",
+      "name": "Arroz con dulce",
+      "category": "Local food",
+      "description": "Arroz con dulce is listed as a local food in the cited cuisine reference. Recipes and ingredients vary by region and cook.",
+      "where_to_try": "Ask at local restaurants or markets; availability varies by region and season.",
+      "dietary_notes": "Ingredients and cross-contact vary by recipe and venue. Ask staff about allergens and preparation.",
+      "source_id": "wikipedia_cuisine"
+    },
+    {
+      "id": "bu_uelos_de_bacalao",
+      "name": "Buñuelos de bacalao",
+      "category": "Local food",
+      "description": "Buñuelos de bacalao is listed as a local food in the cited cuisine reference. Recipes and ingredients vary by region and cook.",
+      "where_to_try": "Ask at local restaurants or markets; availability varies by region and season.",
+      "dietary_notes": "Ingredients and cross-contact vary by recipe and venue. Ask staff about allergens and preparation.",
+      "source_id": "wikipedia_cuisine"
+    },
+    {
+      "id": "cr_me_caramel",
+      "name": "Crème caramel",
+      "category": "Local food",
+      "description": "Crème caramel is listed as a local food in the cited cuisine reference. Recipes and ingredients vary by region and cook.",
+      "where_to_try": "Ask at local restaurants or markets; availability varies by region and season.",
+      "dietary_notes": "Ingredients and cross-contact vary by recipe and venue. Ask staff about allergens and preparation.",
+      "source_id": "wikipedia_cuisine"
+    }
+  ],
   "phrases": [
     {
       "id": "phrase_a_a_a",
@@ -386,38 +459,6 @@
       "english": "ay, éi",
       "translated": "é and i smooshed together",
       "phonetic": "é",
-      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
-    },
-    {
-      "id": "phrase_opening_hours",
-      "category": "Basics",
-      "english": "OPENING HOURS",
-      "translated": "Horaires d'ouverture",
-      "phonetic": "Oh-RAIR doo-VAIR-tuur",
-      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
-    },
-    {
-      "id": "phrase_emergency_exit",
-      "category": "Basics",
-      "english": "EMERGENCY EXIT",
-      "translated": "Sortie de secours",
-      "phonetic": "sor-TEE duh suh-COOR",
-      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
-    },
-    {
-      "id": "phrase_no_parking",
-      "category": "Basics",
-      "english": "NO PARKING",
-      "translated": "Stationnement interdit, Défense de stationner",
-      "phonetic": "STAH-syonn-mon an-tair-DEE, day-FAHNS duh STAH-syonn-ay",
-      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
-    },
-    {
-      "id": "phrase_yield_give_way",
-      "category": "Basics",
-      "english": "YIELD / GIVE WAY",
-      "translated": "Cédez le passage",
-      "phonetic": "SAY-day luh pah-SAHZH",
       "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
     }
   ],
@@ -650,6 +691,26 @@
       "title": "Wikimedia Commons image: Santo Domingo - 55370469900.jpg",
       "publisher": "Wikimedia Commons",
       "url": "https://commons.wikimedia.org/wiki/File:Santo_Domingo_-_55370469900.jpg",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "country_metadata_reference",
+      "title": "CountryInfo and pycountry reference data",
+      "publisher": "CountryInfo contributors; pycountry contributors",
+      "url": "https://github.com/porimol/countryinfo",
+      "history_url": "https://github.com/porimol/countryinfo/commits/main",
+      "license": "CountryInfo MIT; ISO reference values from pycountry",
+      "changes_made": "Country currency code, language code and timezone fields copied from packaged reference data; confirm before travel."
+    },
+    {
+      "id": "wikipedia_cuisine",
+      "title": "Wikipedia: Dominican Republic cuisine",
+      "publisher": "Wikipedia contributors",
+      "url": "https://en.wikipedia.org/wiki/Dominican_Republic_cuisine",
+      "history_url": "https://en.wikipedia.org/w/index.php?title=Dominican_Republic_cuisine&action=history",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "changes_made": "Selected local dish names were structured for the offline guide.",
       "checked_on": "2026-12-10"
     }
   ]

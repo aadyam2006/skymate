@@ -1,0 +1,695 @@
+{
+  "manifest": {
+    "package_id": "sierra_leone_si_v1",
+    "destination_id": "sierra_leone",
+    "name": "Sierra Leone",
+    "country": "Sierra Leone",
+    "region": null,
+    "coverage_scope": "country",
+    "version": 4,
+    "schema_version": "1.0.0",
+    "created_at": "2026-12-10T00:00:00Z",
+    "size_bytes": 126976,
+    "checksum_sha256": "bfe640ca982e5801d721c659a28342c79a3088f5e191754126286eec1c0f7892",
+    "checksum_file": "sierra_leone_si_v1.sqlite",
+    "capabilities": {
+      "offline_fts": true,
+      "offline_maps": true,
+      "audio_phrases": false
+    },
+    "content_license": "CC BY-SA 4.0 for reused Wikivoyage text; see content_sources for attribution and history links."
+  },
+  "overview": {
+    "tagline": "Sierra Leone: country-wide travel guide",
+    "summary": "Sierra Leone is on the West Coast of Africa . The potential for tourism is vast, but largely unrealised, despite the end of the Civil War in 2002, and tour operators are looking closely at what the country has to offer. Sierra Leone is rich in natural resources. It has some of the best beaches in the world, a rich heritage, and some stunning scenery, but its greatest asset is its welcoming, friendly populace",
+    "currency": {
+      "name": "SLL",
+      "code": "SLL",
+      "symbol": "—",
+      "tipping_culture": "Tipping customs vary by service and region; check the bill and ask locally."
+    },
+    "language": "English",
+    "timezone": "UTC",
+    "emergency_numbers": {},
+    "cultural_dos_and_donts": {
+      "dos": [
+        "18 February – 19 March 2026 ( 1447 AH )",
+        "8 February – 8 March 2027 ( 1448 AH )",
+        "28 January – 25 February 2028 ( 1449 AH )",
+        "16 January – 12 February 2029 ( 1450 AH )"
+      ],
+      "donts": [
+        "Do not enter sacred, protected or private areas without permission.",
+        "Check current local travel and safety guidance before setting out."
+      ]
+    }
+  },
+  "landmarks": [
+    {
+      "id": "freetown",
+      "name": "Freetown",
+      "category": "City in the country guide",
+      "neighborhood": "Sierra Leone",
+      "description": "capital city in the western part of the country",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Sierra Leone",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 8.487222,
+        "lng": -13.235556
+      },
+      "image_asset": "images/freetown.webp",
+      "image_author": "David Hond",
+      "image_license": "CC BY 2.0",
+      "image_license_url": "https://creativecommons.org/licenses/by/2.0",
+      "image_source_url": "https://commons.wikimedia.org/wiki/File:Freetown-aerialview.jpg",
+      "image_credit": "David Hond, CC BY 2.0; “Freetown-aerialview.jpg” — https://commons.wikimedia.org/wiki/File:Freetown-aerialview.jpg; license: https://creativecommons.org/licenses/by/2.0"
+    },
+    {
+      "id": "bo",
+      "name": "Bo",
+      "category": "City in the country guide",
+      "neighborhood": "Sierra Leone",
+      "description": "second largest city and capital of the southern region",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Sierra Leone",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 7.956389,
+        "lng": -11.74
+      }
+    },
+    {
+      "id": "bonthe",
+      "name": "Bonthe",
+      "category": "City in the country guide",
+      "neighborhood": "Sierra Leone",
+      "description": "An old administrative town on Sherbro Island, now quiet and charmingly decayed",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Sierra Leone",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 7.526389,
+        "lng": -12.505
+      }
+    },
+    {
+      "id": "kenema",
+      "name": "Kenema",
+      "category": "City in the country guide",
+      "neighborhood": "Sierra Leone",
+      "description": "Major town in the eastern part of the country",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Sierra Leone",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 7.883333,
+        "lng": -11.183333
+      }
+    },
+    {
+      "id": "koidu",
+      "name": "Koidu",
+      "category": "City in the country guide",
+      "neighborhood": "Sierra Leone",
+      "description": "Another town in the east, capital of the diamond mining Kono district",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Sierra Leone",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 8.643889,
+        "lng": -10.971667
+      }
+    },
+    {
+      "id": "makeni",
+      "name": "Makeni",
+      "category": "City in the country guide",
+      "neighborhood": "Sierra Leone",
+      "description": "Fast developing town in the north",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Sierra Leone",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 8.881667,
+        "lng": -12.044167
+      }
+    },
+    {
+      "id": "magburaka",
+      "name": "Magburaka",
+      "category": "City in the country guide",
+      "neighborhood": "Sierra Leone",
+      "description": "Former capital of the northern region and end of the defunct railway branch line",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Sierra Leone",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 8.721111,
+        "lng": -11.949444
+      }
+    },
+    {
+      "id": "banana_islands",
+      "name": "Banana Islands",
+      "category": "Region in the country guide",
+      "neighborhood": "Sierra Leone",
+      "description": "prime tourist spot in Sierra Leone with the idyllic environment of pristine tropical islands",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Sierra Leone",
+        "region",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 8.117222,
+        "lng": -13.211667
+      }
+    },
+    {
+      "id": "gola_rainforest_national_park",
+      "name": "Gola Rainforest National Park",
+      "category": "Region in the country guide",
+      "neighborhood": "Sierra Leone",
+      "description": "at the Liberian border, protecting Sierra Leone's largest tract of rainforest",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Sierra Leone",
+        "region",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 7.5,
+        "lng": -10.983333
+      }
+    },
+    {
+      "id": "mount_bintumani",
+      "name": "Mount Bintumani",
+      "category": "Region in the country guide",
+      "neighborhood": "Sierra Leone",
+      "description": "highest peak between Morocco and Cameroon",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Sierra Leone",
+        "region",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 9.225,
+        "lng": -11.116667
+      }
+    },
+    {
+      "id": "tiwai_island",
+      "name": "Tiwai Island",
+      "category": "Region in the country guide",
+      "neighborhood": "Sierra Leone",
+      "description": "river island and wildlife sanctuary",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Sierra Leone",
+        "region",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 7.5425,
+        "lng": -11.345833
+      }
+    }
+  ],
+  "foods": [
+    {
+      "id": "cassava_leaf_stew",
+      "name": "cassava leaf stew",
+      "category": "Local food",
+      "description": "cassava leaf stew is listed as a local food in the cited cuisine reference. Recipes and ingredients vary by region and cook.",
+      "where_to_try": "Ask at local restaurants or markets; availability varies by region and season.",
+      "dietary_notes": "Ingredients and cross-contact vary by recipe and venue. Ask staff about allergens and preparation.",
+      "source_id": "sky_mate_editorial"
+    },
+    {
+      "id": "groundnut_stew",
+      "name": "groundnut stew",
+      "category": "Local food",
+      "description": "groundnut stew is listed as a local food in the cited cuisine reference. Recipes and ingredients vary by region and cook.",
+      "where_to_try": "Ask at local restaurants or markets; availability varies by region and season.",
+      "dietary_notes": "Ingredients and cross-contact vary by recipe and venue. Ask staff about allergens and preparation.",
+      "source_id": "sky_mate_editorial"
+    },
+    {
+      "id": "krain_krain",
+      "name": "krain-krain",
+      "category": "Local food",
+      "description": "krain-krain is listed as a local food in the cited cuisine reference. Recipes and ingredients vary by region and cook.",
+      "where_to_try": "Ask at local restaurants or markets; availability varies by region and season.",
+      "dietary_notes": "Ingredients and cross-contact vary by recipe and venue. Ask staff about allergens and preparation.",
+      "source_id": "sky_mate_editorial"
+    },
+    {
+      "id": "plasas",
+      "name": "plasas",
+      "category": "Local food",
+      "description": "plasas is listed as a local food in the cited cuisine reference. Recipes and ingredients vary by region and cook.",
+      "where_to_try": "Ask at local restaurants or markets; availability varies by region and season.",
+      "dietary_notes": "Ingredients and cross-contact vary by recipe and venue. Ask staff about allergens and preparation.",
+      "source_id": "sky_mate_editorial"
+    },
+    {
+      "id": "foofoo",
+      "name": "foofoo",
+      "category": "Local food",
+      "description": "foofoo is listed as a local food in the cited cuisine reference. Recipes and ingredients vary by region and cook.",
+      "where_to_try": "Ask at local restaurants or markets; availability varies by region and season.",
+      "dietary_notes": "Ingredients and cross-contact vary by recipe and venue. Ask staff about allergens and preparation.",
+      "source_id": "sky_mate_editorial"
+    },
+    {
+      "id": "jollof_rice",
+      "name": "jollof rice",
+      "category": "Local food",
+      "description": "jollof rice is listed as a local food in the cited cuisine reference. Recipes and ingredients vary by region and cook.",
+      "where_to_try": "Ask at local restaurants or markets; availability varies by region and season.",
+      "dietary_notes": "Ingredients and cross-contact vary by recipe and venue. Ask staff about allergens and preparation.",
+      "source_id": "sky_mate_editorial"
+    },
+    {
+      "id": "akara",
+      "name": "akara",
+      "category": "Local food",
+      "description": "akara is listed as a local food in the cited cuisine reference. Recipes and ingredients vary by region and cook.",
+      "where_to_try": "Ask at local restaurants or markets; availability varies by region and season.",
+      "dietary_notes": "Ingredients and cross-contact vary by recipe and venue. Ask staff about allergens and preparation.",
+      "source_id": "sky_mate_editorial"
+    },
+    {
+      "id": "ginger_beer",
+      "name": "ginger beer",
+      "category": "Local food",
+      "description": "ginger beer is listed as a local food in the cited cuisine reference. Recipes and ingredients vary by region and cook.",
+      "where_to_try": "Ask at local restaurants or markets; availability varies by region and season.",
+      "dietary_notes": "Ingredients and cross-contact vary by recipe and venue. Ask staff about allergens and preparation.",
+      "source_id": "sky_mate_editorial"
+    }
+  ],
+  "phrases": [
+    {
+      "id": "phrase_y_oy",
+      "category": "Travel basics",
+      "english": "ɔy oy",
+      "translated": "like c o y",
+      "phonetic": "like c o y",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_hello",
+      "category": "Basics",
+      "english": "Hello",
+      "translated": "Kushɛ / Adu.",
+      "phonetic": "koo-sheh",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_how_are_you",
+      "category": "Basics",
+      "english": "How are you?",
+      "translated": "Aw Di bodi? / Aw di go de go?",
+      "phonetic": "Aw Di boh-di ?",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_fine_thank_you",
+      "category": "Basics",
+      "english": "Fine, thank you",
+      "translated": "Di Bɔdi fayn / nɔ bad.",
+      "phonetic": "Di Bɔdi fayn",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_what_is_your_name",
+      "category": "Basics",
+      "english": "What is your name?",
+      "translated": "Wetin na yu nem? / Wetin na yu nem?",
+      "phonetic": "weh-teen naa you nehm?",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_my_name_is",
+      "category": "Basics",
+      "english": "My name is ______",
+      "translated": "Mi nem ______ / Mi nem na ______ .",
+      "phonetic": "mee nehm _____. / Mi nehm na ______",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_nice_to_meet_you",
+      "category": "Basics",
+      "english": "Nice to meet you",
+      "translated": "Ah gladi fɔ mit yu.",
+      "phonetic": "ah glah-dee foh meet yoo",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_please",
+      "category": "Basics",
+      "english": "Please",
+      "translated": "(Bo) Duya. ( (bo) doo-yah )",
+      "phonetic": "(bo) doo-yah",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_thank_you",
+      "category": "Basics",
+      "english": "Thank you",
+      "translated": "tɛnki.",
+      "phonetic": "tehn-kee",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_yes",
+      "category": "Basics",
+      "english": "Yes",
+      "translated": "Yes.",
+      "phonetic": "Yehs",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_excuse_me_getting_attention",
+      "category": "Basics",
+      "english": "Excuse me. ( getting attention )",
+      "translated": "Bo duya.",
+      "phonetic": "Bo do-ya",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_excuse_me_i_need_to_get_past",
+      "category": "Basics",
+      "english": "Excuse me. ( I need to get past )",
+      "translated": "Kɔmɔt na rod.",
+      "phonetic": "koh-moht nah rohd",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    }
+  ],
+  "quizzes": [
+    {
+      "id": "sierra_leone_country_quiz_v1",
+      "title": "Sierra Leone Places and Phrases Quiz",
+      "difficulty": "easy",
+      "questions": [
+        {
+          "id": "sierra_leone_q01",
+          "question": "Which destination is described this way: capital city in the western part of the country",
+          "options": [
+            "Freetown",
+            "Bo",
+            "Bonthe",
+            "Kenema"
+          ],
+          "correct_index": 0,
+          "explanation": "Freetown: capital city in the western part of the country"
+        },
+        {
+          "id": "sierra_leone_q02",
+          "question": "Which destination is described this way: second largest city and capital of the southern region",
+          "options": [
+            "Kenema",
+            "Bo",
+            "Koidu",
+            "Makeni"
+          ],
+          "correct_index": 1,
+          "explanation": "Bo: second largest city and capital of the southern region"
+        },
+        {
+          "id": "sierra_leone_q03",
+          "question": "Which destination is described this way: An old administrative town on Sherbro Island, now quiet and charmingly decayed",
+          "options": [
+            "Kenema",
+            "Makeni",
+            "Bonthe",
+            "Magburaka"
+          ],
+          "correct_index": 2,
+          "explanation": "Bonthe: An old administrative town on Sherbro Island, now quiet and charmingly decayed"
+        },
+        {
+          "id": "sierra_leone_q04",
+          "question": "Which destination is described this way: Major town in the eastern part of the country",
+          "options": [
+            "Koidu",
+            "Makeni",
+            "Banana Islands",
+            "Kenema"
+          ],
+          "correct_index": 3,
+          "explanation": "Kenema: Major town in the eastern part of the country"
+        },
+        {
+          "id": "sierra_leone_q05",
+          "question": "Which destination is described this way: Another town in the east, capital of the diamond mining Kono district",
+          "options": [
+            "Koidu",
+            "Makeni",
+            "Magburaka",
+            "Banana Islands"
+          ],
+          "correct_index": 0,
+          "explanation": "Koidu: Another town in the east, capital of the diamond mining Kono district"
+        },
+        {
+          "id": "sierra_leone_q06",
+          "question": "Which destination is described this way: Fast developing town in the north",
+          "options": [
+            "Banana Islands",
+            "Makeni",
+            "Gola Rainforest National Park",
+            "Mount Bintumani"
+          ],
+          "correct_index": 1,
+          "explanation": "Makeni: Fast developing town in the north"
+        },
+        {
+          "id": "sierra_leone_q07",
+          "question": "Which destination is described this way: Former capital of the northern region and end of the defunct railway branch line",
+          "options": [
+            "Banana Islands",
+            "Mount Bintumani",
+            "Magburaka",
+            "Tiwai Island"
+          ],
+          "correct_index": 2,
+          "explanation": "Magburaka: Former capital of the northern region and end of the defunct railway branch line"
+        },
+        {
+          "id": "sierra_leone_q08",
+          "question": "Which destination is described this way: prime tourist spot in Sierra Leone with the idyllic environment of pristine tropical islands",
+          "options": [
+            "Gola Rainforest National Park",
+            "Mount Bintumani",
+            "Freetown",
+            "Banana Islands"
+          ],
+          "correct_index": 3,
+          "explanation": "Banana Islands: prime tourist spot in Sierra Leone with the idyllic environment of pristine tropical islands"
+        },
+        {
+          "id": "sierra_leone_q09",
+          "question": "Which destination is described this way: at the Liberian border, protecting Sierra Leone's largest tract of rainforest",
+          "options": [
+            "Gola Rainforest National Park",
+            "Mount Bintumani",
+            "Tiwai Island",
+            "Freetown"
+          ],
+          "correct_index": 0,
+          "explanation": "Gola Rainforest National Park: at the Liberian border, protecting Sierra Leone's largest tract of rainforest"
+        },
+        {
+          "id": "sierra_leone_q10",
+          "question": "Which destination is described this way: highest peak between Morocco and Cameroon",
+          "options": [
+            "Freetown",
+            "Mount Bintumani",
+            "Bo",
+            "Bonthe"
+          ],
+          "correct_index": 1,
+          "explanation": "Mount Bintumani: highest peak between Morocco and Cameroon"
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "id": "fact_01",
+      "topic": "Country context",
+      "fact": "Sierra Leone was founded as a colony for freed slaves originating in the British Empire"
+    },
+    {
+      "id": "fact_02",
+      "topic": "Country context",
+      "fact": "Sierra Leone achieved its independence from Britain in 1961. Since the end of its civil war in 2002, the government, with considerable international assistance, has made noticeable improvements in the country's infrastructure which should help the tourism sector: most major trunk roads are tarred to a high standard and Bumbuna hydroelectric dam supplies electricity when water levels are high"
+    },
+    {
+      "id": "fact_03",
+      "topic": "Country context",
+      "fact": "In 2014, the outbreak of Ebola virus, which crossed the border from Guinea threatened to set back the improvements in the countries economy and development. More than a year of development was lost whilst the country focused on the fight against the disease. The country had not recovered fully when it was hit by the global COVID pandemic"
+    },
+    {
+      "id": "fact_04",
+      "topic": "Country context",
+      "fact": "Sierra Leone has a tropical climate, typified by warm temperatures and high humidity. Night time temperatures rarely drop below 24 °C and daytime temperatures reach 30 °C throughout the year. From October to March the weather is generally dry with many fine, hot, sunny days. From April to September is the rainy season. The rainfall increases to a peak in July and August and then decreases until"
+    },
+    {
+      "id": "fact_05",
+      "topic": "Country context",
+      "fact": "The country has a coastal belt of mangrove swamps with wooded hill country, upland plateau and mountains in the east. The highest point is Loma Mansa (Bintimani) at 1,948 m. It has 402 km (250 mi) of coastline"
+    },
+    {
+      "id": "fact_06",
+      "topic": "Country context",
+      "fact": "From an approximate coastal belt 100 km (62 mi) long of low-lying land, the country rises to a mountain plateau near the eastern frontier rising 1,200 m (3,900 ft) to 2,000 m (6,600 ft) with an important timber forest region"
+    },
+    {
+      "id": "fact_07",
+      "topic": "Country context",
+      "fact": "The peninsula, on which the capital and main commercial centre of Freetown stands, is 40 km (25 mi) long and 17 km (11 mi) wide with a mountainous interior"
+    },
+    {
+      "id": "fact_08",
+      "topic": "Country context",
+      "fact": "Electricity is 220 V/50 Hz. Sockets are British standard. Supplies are unreliable, but parts of Freetown do now get a reasonable supply. The Bumbuna Dam hydro-electric project was commissioned on 6 November 2009 and links to other West African countries supplement this, however, this even with additional thermal power does not meet rapidly increasing demand. Away from Freetown , mains electricity"
+    }
+  ],
+  "hotels": [
+    {
+      "id": "base_freetown",
+      "name": "Suggested base area: Freetown",
+      "neighborhood": "Freetown",
+      "tier": "Area suggestion, not a hotel listing",
+      "price_night": "Rates and availability vary by property; check providers directly.",
+      "description": "Freetown is one of the guide-listed cities to consider as a base. Compare location, transport and current reviews.",
+      "tips": "Verify current prices and availability with the property or booking provider."
+    },
+    {
+      "id": "base_bo",
+      "name": "Suggested base area: Bo",
+      "neighborhood": "Bo",
+      "tier": "Area suggestion, not a hotel listing",
+      "price_night": "Rates and availability vary by property; check providers directly.",
+      "description": "Bo is one of the guide-listed cities to consider as a base. Compare location, transport and current reviews.",
+      "tips": "Verify current prices and availability with the property or booking provider."
+    },
+    {
+      "id": "base_bonthe",
+      "name": "Suggested base area: Bonthe",
+      "neighborhood": "Bonthe",
+      "tier": "Area suggestion, not a hotel listing",
+      "price_night": "Rates and availability vary by property; check providers directly.",
+      "description": "Bonthe is one of the guide-listed cities to consider as a base. Compare location, transport and current reviews.",
+      "tips": "Verify current prices and availability with the property or booking provider."
+    }
+  ],
+  "airports": [],
+  "content_sources": [
+    {
+      "id": "wikivoyage_country",
+      "title": "Wikivoyage: Sierra Leone country guide and revision history",
+      "publisher": "Wikivoyage contributors",
+      "url": "https://en.wikivoyage.org/wiki/Sierra_Leone",
+      "history_url": "https://en.wikivoyage.org/w/index.php?title=Sierra_Leone&action=history",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "changes_made": "Selected entries and descriptions were shortened and structured into an offline guide.",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "wikivoyage_phrasebook",
+      "title": "Wikivoyage phrasebook: Krio phrasebook",
+      "publisher": "Wikivoyage contributors",
+      "url": "https://en.wikivoyage.org/wiki/Krio_phrasebook",
+      "history_url": "https://en.wikivoyage.org/w/index.php?title=Krio_phrasebook&action=history",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "changes_made": "Selected phrasebook entries were shortened and structured for offline use.",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "image_freetown",
+      "title": "Wikimedia Commons image: Freetown-aerialview.jpg",
+      "publisher": "Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:Freetown-aerialview.jpg",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "country_metadata_reference",
+      "title": "CountryInfo and pycountry reference data",
+      "publisher": "CountryInfo contributors; pycountry contributors",
+      "url": "https://github.com/porimol/countryinfo",
+      "history_url": "https://github.com/porimol/countryinfo/commits/main",
+      "license": "CountryInfo MIT; ISO reference values from pycountry",
+      "changes_made": "Country currency code, language code and timezone fields copied from packaged reference data; confirm before travel."
+    },
+    {
+      "id": "sky_mate_editorial",
+      "title": "SkyMate editorial food entries",
+      "publisher": "SkyMate",
+      "changes_made": "Original short food guide entries; descriptions avoid venue, price and recipe claims.",
+      "checked_on": "2026-12-10"
+    }
+  ]
+}

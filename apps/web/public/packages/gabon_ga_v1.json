@@ -6,11 +6,11 @@
     "country": "Gabon",
     "region": null,
     "coverage_scope": "country",
-    "version": 1,
+    "version": 3,
     "schema_version": "1.0.0",
     "created_at": "2026-12-10T00:00:00Z",
-    "size_bytes": 118784,
-    "checksum_sha256": "cf941d184ac8a69d6078d0c14343b18de72d911bc483f4ca5c5af3930febdf75",
+    "size_bytes": 131072,
+    "checksum_sha256": "145f66c1c58cf5f135881f3e2cf20ff6ca78acd36964651e510de2b1f4f0ac8f",
     "checksum_file": "gabon_ga_v1.sqlite",
     "capabilities": {
       "offline_fts": true,
@@ -23,13 +23,13 @@
     "tagline": "Gabon: country-wide travel guide",
     "summary": "Gabon is a country in Central Africa with an array of landscapes and wildlife in its 13 national parks",
     "currency": {
-      "name": "Check local currency information",
-      "code": "",
+      "name": "CFA Franc BEAC",
+      "code": "XAF",
       "symbol": "—",
       "tipping_culture": "Tipping customs vary by service and region; check the bill and ask locally."
     },
-    "language": "See linked country guide",
-    "timezone": "Check local time information",
+    "language": "French",
+    "timezone": "UTC+01:00",
     "emergency_numbers": {},
     "cultural_dos_and_donts": {
       "dos": [
@@ -61,7 +61,13 @@
       "coordinates": {
         "lat": 0.407778,
         "lng": 9.440278
-      }
+      },
+      "image_asset": "images/libreville.webp",
+      "image_author": "Kani Beat",
+      "image_license": "CC BY-SA 4.0",
+      "image_license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "image_source_url": "https://commons.wikimedia.org/wiki/File:Produit_agricole_du_Gabon_07.jpg",
+      "image_credit": "Kani Beat, CC BY-SA 4.0; “Produit agricole du Gabon 07.jpg” — https://commons.wikimedia.org/wiki/File:Produit_agricole_du_Gabon_07.jpg; license: https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "franceville",
@@ -284,8 +290,184 @@
       }
     }
   ],
-  "foods": [],
-  "phrases": [],
+  "foods": [
+    {
+      "id": "dacryodes_edulis",
+      "name": "Dacryodes edulis",
+      "category": "Local food",
+      "description": "Dacryodes edulis is listed as a local food in the cited cuisine reference. Recipes and ingredients vary by region and cook.",
+      "where_to_try": "Ask at local restaurants or markets; availability varies by region and season.",
+      "dietary_notes": "Ingredients and cross-contact vary by recipe and venue. Ask staff about allergens and preparation.",
+      "source_id": "wikipedia_cuisine",
+      "image_asset": "images/dacryodes_edulis.webp",
+      "image_author": "BayoCine",
+      "image_license": "CC BY-SA 4.0",
+      "image_license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "image_source_url": "https://commons.wikimedia.org/wiki/File:Dacryodes_edulis_bark.jpg",
+      "image_credit": "BayoCine, CC BY-SA 4.0; “Dacryodes edulis bark.jpg” — https://commons.wikimedia.org/wiki/File:Dacryodes_edulis_bark.jpg; license: https://creativecommons.org/licenses/by-sa/4.0"
+    },
+    {
+      "id": "beignets",
+      "name": "Beignets",
+      "category": "Local food",
+      "description": "Beignets is listed as a local food in the cited cuisine reference. Recipes and ingredients vary by region and cook.",
+      "where_to_try": "Ask at local restaurants or markets; availability varies by region and season.",
+      "dietary_notes": "Ingredients and cross-contact vary by recipe and venue. Ask staff about allergens and preparation.",
+      "source_id": "wikipedia_cuisine"
+    },
+    {
+      "id": "brochettes",
+      "name": "Brochettes",
+      "category": "Local food",
+      "description": "Brochettes is listed as a local food in the cited cuisine reference. Recipes and ingredients vary by region and cook.",
+      "where_to_try": "Ask at local restaurants or markets; availability varies by region and season.",
+      "dietary_notes": "Ingredients and cross-contact vary by recipe and venue. Ask staff about allergens and preparation.",
+      "source_id": "wikipedia_cuisine"
+    },
+    {
+      "id": "fufu",
+      "name": "Fufu",
+      "category": "Local food",
+      "description": "Fufu is listed as a local food in the cited cuisine reference. Recipes and ingredients vary by region and cook.",
+      "where_to_try": "Ask at local restaurants or markets; availability varies by region and season.",
+      "dietary_notes": "Ingredients and cross-contact vary by recipe and venue. Ask staff about allergens and preparation.",
+      "source_id": "wikipedia_cuisine"
+    },
+    {
+      "id": "stews",
+      "name": "stews",
+      "category": "Local food",
+      "description": "stews is listed as a local food in the cited cuisine reference. Recipes and ingredients vary by region and cook.",
+      "where_to_try": "Ask at local restaurants or markets; availability varies by region and season.",
+      "dietary_notes": "Ingredients and cross-contact vary by recipe and venue. Ask staff about allergens and preparation.",
+      "source_id": "wikipedia_cuisine"
+    },
+    {
+      "id": "trichoscypha_acuminata",
+      "name": "Trichoscypha acuminata",
+      "category": "Local food",
+      "description": "Trichoscypha acuminata is listed as a local food in the cited cuisine reference. Recipes and ingredients vary by region and cook.",
+      "where_to_try": "Ask at local restaurants or markets; availability varies by region and season.",
+      "dietary_notes": "Ingredients and cross-contact vary by recipe and venue. Ask staff about allergens and preparation.",
+      "source_id": "wikipedia_cuisine"
+    },
+    {
+      "id": "gari",
+      "name": "Gari",
+      "category": "Local food",
+      "description": "Gari is listed as a local food in the cited cuisine reference. Recipes and ingredients vary by region and cook.",
+      "where_to_try": "Ask at local restaurants or markets; availability varies by region and season.",
+      "dietary_notes": "Ingredients and cross-contact vary by recipe and venue. Ask staff about allergens and preparation.",
+      "source_id": "wikipedia_cuisine"
+    },
+    {
+      "id": "atanga",
+      "name": "Atanga",
+      "category": "Local food",
+      "description": "Atanga is listed as a local food in the cited cuisine reference. Recipes and ingredients vary by region and cook.",
+      "where_to_try": "Ask at local restaurants or markets; availability varies by region and season.",
+      "dietary_notes": "Ingredients and cross-contact vary by recipe and venue. Ask staff about allergens and preparation.",
+      "source_id": "wikipedia_cuisine"
+    }
+  ],
+  "phrases": [
+    {
+      "id": "phrase_opening_hours",
+      "category": "Basics",
+      "english": "OPENING HOURS",
+      "translated": "Horaires d'ouverture",
+      "phonetic": "Oh-RAIR doo-VAIR-tuur",
+      "context_tip": "Use the wording and pronunciation from the linked phrasebook; regional usage may vary."
+    },
+    {
+      "id": "phrase_emergency_exit",
+      "category": "Basics",
+      "english": "EMERGENCY EXIT",
+      "translated": "Sortie de secours",
+      "phonetic": "sor-TEE duh suh-COOR",
+      "context_tip": "Use the wording and pronunciation from the linked phrasebook; regional usage may vary."
+    },
+    {
+      "id": "phrase_no_parking",
+      "category": "Basics",
+      "english": "NO PARKING",
+      "translated": "Stationnement interdit, Défense de stationner",
+      "phonetic": "STAH-syonn-mon an-tair-DEE, day-FAHNS duh STAH-syonn-ay",
+      "context_tip": "Use the wording and pronunciation from the linked phrasebook; regional usage may vary."
+    },
+    {
+      "id": "phrase_yield_give_way",
+      "category": "Basics",
+      "english": "YIELD / GIVE WAY",
+      "translated": "Cédez le passage",
+      "phonetic": "SAY-day luh pah-SAHZH",
+      "context_tip": "Use the wording and pronunciation from the linked phrasebook; regional usage may vary."
+    },
+    {
+      "id": "phrase_hello_formal",
+      "category": "Basics",
+      "english": "Hello. (formal)",
+      "translated": "Bonjour. ( bawn-ZHOOR ) (in the day) / Bonsoir. ( bawn-SWAHR ) (in evening ( after 5 pm ) )",
+      "phonetic": "bawn-ZHOOR",
+      "context_tip": "Use the wording and pronunciation from the linked phrasebook; regional usage may vary."
+    },
+    {
+      "id": "phrase_hello_informal",
+      "category": "Basics",
+      "english": "Hello. (informal)",
+      "translated": "Salut.",
+      "phonetic": "sah-LUU",
+      "context_tip": "Use the wording and pronunciation from the linked phrasebook; regional usage may vary."
+    },
+    {
+      "id": "phrase_how_are_you_formal",
+      "category": "Basics",
+      "english": "How are you? (formal)",
+      "translated": "Comment allez-vous ?",
+      "phonetic": "koh-moh t-AH-lay VOO",
+      "context_tip": "Use the wording and pronunciation from the linked phrasebook; regional usage may vary."
+    },
+    {
+      "id": "phrase_how_are_you_informal",
+      "category": "Basics",
+      "english": "How are you? (informal)",
+      "translated": "Comment vas-tu ? ( koh-mahng va TUU ); Comment ça va ? ( koh-moh sah VAH ): Ça va ?",
+      "phonetic": "koh-mahng va TUU",
+      "context_tip": "Use the wording and pronunciation from the linked phrasebook; regional usage may vary."
+    },
+    {
+      "id": "phrase_fine_thank_you",
+      "category": "Basics",
+      "english": "Fine, thank you",
+      "translated": "(Ça va) Bien, merci.",
+      "phonetic": "byang, merr-SEE",
+      "context_tip": "Use the wording and pronunciation from the linked phrasebook; regional usage may vary."
+    },
+    {
+      "id": "phrase_what_is_your_name",
+      "category": "Basics",
+      "english": "What is your name?",
+      "translated": "Comment vous appelez-vous ? ( koh-moh vooz AHP-lay VOO? ); lit. \"How do you call yourself?\"",
+      "phonetic": "koh-moh vooz AHP-lay VOO?",
+      "context_tip": "Use the wording and pronunciation from the linked phrasebook; regional usage may vary."
+    },
+    {
+      "id": "phrase_what_is_your_name_informal",
+      "category": "Basics",
+      "english": "What is your name? (informal)",
+      "translated": "Comment t'appelles-tu ? ( koh-moh tah-pell TOO? ): Comments tu t'appelles ?",
+      "phonetic": "koh-moh tah-pell TOO?",
+      "context_tip": "Use the wording and pronunciation from the linked phrasebook; regional usage may vary."
+    },
+    {
+      "id": "phrase_my_name_is",
+      "category": "Basics",
+      "english": "My name is ______",
+      "translated": "Je m'appelle ______ .",
+      "phonetic": "zhuh mah-PELL _____",
+      "context_tip": "Use the wording and pronunciation from the linked phrasebook; regional usage may vary."
+    }
+  ],
   "quizzes": [
     {
       "id": "gabon_country_quiz_v1",
@@ -487,6 +669,51 @@
       "license": "CC BY-SA 4.0",
       "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
       "changes_made": "Selected entries and descriptions were shortened and structured into an offline guide.",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "image_libreville",
+      "title": "Wikimedia Commons image: Produit agricole du Gabon 07.jpg",
+      "publisher": "Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:Produit_agricole_du_Gabon_07.jpg",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "country_metadata_reference",
+      "title": "CountryInfo and pycountry reference data",
+      "publisher": "CountryInfo contributors; pycountry contributors",
+      "url": "https://github.com/porimol/countryinfo",
+      "history_url": "https://github.com/porimol/countryinfo/commits/main",
+      "license": "CountryInfo MIT; ISO reference values from pycountry",
+      "changes_made": "Country currency code, language code and timezone fields copied from packaged reference data; confirm before travel."
+    },
+    {
+      "id": "wikivoyage_phrasebook",
+      "title": "Wikivoyage phrasebook: French phrasebook",
+      "publisher": "Wikivoyage contributors",
+      "url": "https://en.wikivoyage.org/wiki/French_phrasebook",
+      "history_url": "https://en.wikivoyage.org/w/index.php?title=French_phrasebook&action=history",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "changes_made": "Selected phrasebook entries were shortened and structured for offline travel use.",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "wikipedia_cuisine",
+      "title": "Wikipedia: Gabonese cuisine",
+      "publisher": "Wikipedia contributors",
+      "url": "https://en.wikipedia.org/wiki/Gabonese_cuisine",
+      "history_url": "https://en.wikipedia.org/w/index.php?title=Gabonese_cuisine&action=history",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "changes_made": "Selected local dish names were structured for the offline guide.",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "image_dacryodes_edulis",
+      "title": "Wikimedia Commons image: Dacryodes edulis bark.jpg",
+      "publisher": "Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:Dacryodes_edulis_bark.jpg",
       "checked_on": "2026-12-10"
     }
   ]

@@ -6,11 +6,11 @@
     "country": "Angola",
     "region": null,
     "coverage_scope": "country",
-    "version": 2,
+    "version": 3,
     "schema_version": "1.0.0",
     "created_at": "2026-12-10T00:00:00Z",
     "size_bytes": 135168,
-    "checksum_sha256": "05a4dd0ec7881a4b205d3baa9b65f3434904942ecb2b08a013af1b531b0e7ab8",
+    "checksum_sha256": "9c639df8472b2e370370c1dd5912d6b33c8fd36c42fb8edda2a50294fad93ea5",
     "checksum_file": "angola_an_v1.sqlite",
     "capabilities": {
       "offline_fts": true,
@@ -23,13 +23,13 @@
     "tagline": "Angola: country-wide travel guide",
     "summary": "Angola is a beautiful nation in Central Africa endowed with lovely waterfalls, rivers, national parks, and coastlines. There is plenty to do and see",
     "currency": {
-      "name": "Check local currency information",
-      "code": "",
+      "name": "Kwanza",
+      "code": "AOA",
       "symbol": "—",
       "tipping_culture": "Tipping customs vary by service and region; check the bill and ask locally."
     },
-    "language": "See linked country guide",
-    "timezone": "Check local time information",
+    "language": "Portuguese",
+    "timezone": "UTC+01:00",
     "emergency_numbers": {},
     "cultural_dos_and_donts": {
       "dos": [
@@ -330,15 +330,6 @@
       "source_id": "wikivoyage_country"
     },
     {
-      "id": "seafood",
-      "name": "seafood",
-      "category": "Local food",
-      "description": "Angolan is abundant and very good, and the Angolan coast is a special place to eat fresh lobster right off the fisherman's boat",
-      "where_to_try": "Look for seafood at restaurants and markets in Angola; individual listings change.",
-      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
-      "source_id": "wikivoyage_country"
-    },
-    {
       "id": "tropical_fruit",
       "name": "Tropical fruit",
       "category": "Local food",
@@ -346,6 +337,33 @@
       "where_to_try": "Look for Tropical fruit at restaurants and markets in Angola; individual listings change.",
       "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
       "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "funge",
+      "name": "Funge",
+      "category": "Local food",
+      "description": "Funge is listed as a local food in the cited cuisine reference. Recipes and ingredients vary by region and cook.",
+      "where_to_try": "Ask at local restaurants or markets; availability varies by region and season.",
+      "dietary_notes": "Ingredients and cross-contact vary by recipe and venue. Ask staff about allergens and preparation.",
+      "source_id": "wikipedia_cuisine"
+    },
+    {
+      "id": "cabidela",
+      "name": "Cabidela",
+      "category": "Local food",
+      "description": "Cabidela is listed as a local food in the cited cuisine reference. Recipes and ingredients vary by region and cook.",
+      "where_to_try": "Ask at local restaurants or markets; availability varies by region and season.",
+      "dietary_notes": "Ingredients and cross-contact vary by recipe and venue. Ask staff about allergens and preparation.",
+      "source_id": "wikipedia_cuisine"
+    },
+    {
+      "id": "kald_j_a_k_itu",
+      "name": "[kaldɐjˈɾaðɐ ðɨ kɐˈβɾitu]",
+      "category": "Local food",
+      "description": "[kaldɐjˈɾaðɐ ðɨ kɐˈβɾitu] is listed as a local food in the cited cuisine reference. Recipes and ingredients vary by region and cook.",
+      "where_to_try": "Ask at local restaurants or markets; availability varies by region and season.",
+      "dietary_notes": "Ingredients and cross-contact vary by recipe and venue. Ask staff about allergens and preparation.",
+      "source_id": "wikipedia_cuisine"
     }
   ],
   "phrases": [
@@ -443,38 +461,6 @@
       "english": "TOILET/RESTROOM",
       "translated": "Casa de banho ( KAH-zuh d(ih) BUH-nyoo , /ˈka.zɐ dɨ ˈbɐ.ɲu/)",
       "phonetic": "KAH-zuh d(ih) BUH-nyoo",
-      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
-    },
-    {
-      "id": "phrase_leave_me_alone",
-      "category": "Problems",
-      "english": "Leave me alone!",
-      "translated": "Deixe-me em paz! ( DAY-sh(ih)-m(ih) ehm pahsh! , /ˈdɐj.ʃɨ mɨ ɐ̃j ˈpaʃ/)",
-      "phonetic": "DAY-sh(ih)-m(ih) ehm pahsh!",
-      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
-    },
-    {
-      "id": "phrase_don_t_touch_me",
-      "category": "Problems",
-      "english": "Don't touch me!",
-      "translated": "Não me toque! ( nuhnw m(ih) TOH-k(ih)! , /ˈnɐ̃w mɨ ˈto.kɨ/)",
-      "phonetic": "nuhnw m(ih) TOH-k(ih)!",
-      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
-    },
-    {
-      "id": "phrase_i_ll_call_the_police",
-      "category": "Problems",
-      "english": "I'll call the police",
-      "translated": "Vou chamar a polícia.",
-      "phonetic": "voh shuh-MAHR uh poo-LEE-see-uh",
-      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
-    },
-    {
-      "id": "phrase_stop_thief",
-      "category": "Problems",
-      "english": "Stop! Thief!",
-      "translated": "Pára! Ladrão!",
-      "phonetic": "PAH-ruh luh-DRUHNW",
       "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
     }
   ],
@@ -714,6 +700,26 @@
       "title": "Wikimedia Commons image: Muamba.jpg",
       "publisher": "Wikimedia Commons",
       "url": "https://commons.wikimedia.org/wiki/File:Muamba.jpg",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "country_metadata_reference",
+      "title": "CountryInfo and pycountry reference data",
+      "publisher": "CountryInfo contributors; pycountry contributors",
+      "url": "https://github.com/porimol/countryinfo",
+      "history_url": "https://github.com/porimol/countryinfo/commits/main",
+      "license": "CountryInfo MIT; ISO reference values from pycountry",
+      "changes_made": "Country currency code, language code and timezone fields copied from packaged reference data; confirm before travel."
+    },
+    {
+      "id": "wikipedia_cuisine",
+      "title": "Wikipedia: Angolan cuisine",
+      "publisher": "Wikipedia contributors",
+      "url": "https://en.wikipedia.org/wiki/Angolan_cuisine",
+      "history_url": "https://en.wikipedia.org/w/index.php?title=Angolan_cuisine&action=history",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "changes_made": "Selected local dish names were structured for the offline guide.",
       "checked_on": "2026-12-10"
     }
   ]

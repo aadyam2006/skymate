@@ -1,0 +1,726 @@
+{
+  "manifest": {
+    "package_id": "monaco_mo_v1",
+    "destination_id": "monaco",
+    "name": "Monaco",
+    "country": "Monaco",
+    "region": null,
+    "coverage_scope": "country",
+    "version": 3,
+    "schema_version": "1.0.0",
+    "created_at": "2026-12-10T00:00:00Z",
+    "size_bytes": 159744,
+    "checksum_sha256": "32a0aad0f5a19322d2b6d652cc8a9452b4131cdf822eee05bd8a2adcbc992c11",
+    "checksum_file": "monaco_mo_v1.sqlite",
+    "capabilities": {
+      "offline_fts": true,
+      "offline_maps": true,
+      "audio_phrases": false
+    },
+    "content_license": "CC BY-SA 4.0 for reused Wikivoyage text; see content_sources for attribution and history links."
+  },
+  "overview": {
+    "tagline": "Monaco: country-wide travel guide",
+    "summary": "The Principality of Monaco ( French : Principauté de Monaco ) is a wealthy city-state on the Mediterranean Sea, bounded by the French Riviera . Though tiny, the country is packed with entertainment for those with money to burn: think yachts and casinos, plus the annual Formula 1 Grand Prix",
+    "currency": {
+      "name": "Euro",
+      "code": "EUR",
+      "symbol": "€",
+      "tipping_culture": "Tipping customs vary by service and region; check the bill and ask locally."
+    },
+    "language": "French",
+    "timezone": "UTC+01:00",
+    "emergency_numbers": {},
+    "cultural_dos_and_donts": {
+      "dos": [
+        "Follow posted guidance at cultural, religious and protected sites.",
+        "Ask permission before photographing people or private places."
+      ],
+      "donts": [
+        "Do not enter sacred, protected or private areas without permission.",
+        "Check current local travel and safety guidance before setting out."
+      ]
+    }
+  },
+  "landmarks": [
+    {
+      "id": "monte_carlo_casino",
+      "name": "Monte Carlo Casino",
+      "category": "Sight in the country guide",
+      "neighborhood": "Monaco",
+      "description": "( Grand Casino ), , ☏ , vip@montecarlocasinos.com . . The Monte Carlo Casino is a gambling and entertainment complex which includes a casino, the Opéra de Monaco, and the office of Les Ballets de Monte Carlo. Owned and operated by the Société des bains de mer de Monaco (SBM), a public company in which the Monaco government and the ruling family have a majority interest. The company also owns the principal hotels,",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Monaco",
+        "sight",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 43.73917,
+        "lng": 7.42796
+      },
+      "image_asset": "images/monte_carlo_casino.webp",
+      "image_author": "Amin",
+      "image_license": "CC BY-SA 4.0",
+      "image_license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "image_source_url": "https://commons.wikimedia.org/wiki/File:Monte_Carlo_Casino_Monaco.jpg",
+      "image_credit": "Amin, CC BY-SA 4.0; “Monte Carlo Casino Monaco.jpg” — https://commons.wikimedia.org/wiki/File:Monte_Carlo_Casino_Monaco.jpg; license: https://creativecommons.org/licenses/by-sa/4.0"
+    },
+    {
+      "id": "formula_1",
+      "name": "Formula 1",
+      "category": "Sight in the country guide",
+      "neighborhood": "Monaco",
+      "description": "22 Monaco Grand Prix ( Grand Prix de Monaco ), ☏ , location@formula1monaco.com . Monaco's streets hosts the best known Formula 1 Grand Prix. It is also one of Europe's premier social highlights of the year. The Automobile Club of Monaco (ACM) organizes this spectacular race each year in late May, with the next on 4-6 June 2027. The Grand Prix is 78 laps around 3.34 kilometers of Monte Carlo's most narrow and twisted",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Monaco",
+        "sight",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "opera_de_monaco",
+      "name": "Opéra de Monaco",
+      "category": "Sight in the country guide",
+      "neighborhood": "Monaco",
+      "description": "( Monaco Opera House ) ( On the backside of the Casino ), ☏ . . The Monaco Opera House or \"Salle Garnier\" was built by the famous architect Charles Garnier. The auditorium of the opera house is decorated in red and gold and has frescoes and sculptures all around the auditorium. Looking up to the ceiling of the auditorium, the visitor will be blown away by the superb paintings. The opera house is flamboyant but at",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Monaco",
+        "sight",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 43.73886,
+        "lng": 7.428481
+      }
+    },
+    {
+      "id": "monaco_ville",
+      "name": "Monaco-Ville",
+      "category": "Sight in the country guide",
+      "neighborhood": "Monaco",
+      "description": "( Monaco City ). Take a walk through Monaco-Ville, also known as “Le Rocher” or “The rock.” Monaco-Ville is still a medieval village at heart and an astonishingly picturesque site. It is made up almost entirely of pedestrian streets and passageways and most previous-century houses still remain. There a number of hotels, restaurant and souvenir shops tourists can stay, eat and shop at. You can also visit the Prince's",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Monaco",
+        "sight",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 43.731022,
+        "lng": 7.423502
+      }
+    },
+    {
+      "id": "palais_princier",
+      "name": "Palais Princier",
+      "category": "Sight in the country guide",
+      "neighborhood": "Monaco",
+      "description": "( Prince's Palace ), ☏ , visites@palais.mc . . The Palais Princier is in old Monaco-Ville and is worth a visit. There are self-paced, audio-guided tours of the palace. The palace also offers a breathtaking panoramic view overlooking the Port and Monte-Carlo. Everyday at 11:55, in front of the Palace's main entrance visitors can watch the changing of the guard ceremony performed by the \"Carabiniers\". “Carabiniers”",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Monaco",
+        "sight",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 43.73091,
+        "lng": 7.420125
+      }
+    },
+    {
+      "id": "cathedrale_notre_dame_immaculee",
+      "name": "Cathédrale Notre-Dame-Immaculée",
+      "category": "Sight in the country guide",
+      "neighborhood": "Monaco",
+      "description": "( Saint Nicholas Cathedral ), ☏ , cathedrale@cathedrale.mc . . The Monaco Cathedral was built in 1875 and stands on the site of a 13th-century earlier church. It is a Romanesque-Byzantine church dedicated to Saint Nicolas and houses the remains of former Princes of Monaco and Princess Grace. The church square also contains some of Monaco-Ville's finest restaurants. ( updated Sep 2016 )",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Monaco",
+        "sight",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 43.729988,
+        "lng": 7.422645
+      }
+    },
+    {
+      "id": "jardins_saint_martin",
+      "name": "Jardins Saint-Martin",
+      "category": "Sight in the country guide",
+      "neighborhood": "Monaco",
+      "description": "( Saint-Martin Gardens ), ( South of Cathédrale Notre-Dame-Immaculée ). Beautiful park along the ridge at the southern end of Le Rocher. ( updated Sep 2016 ) Musée Océanographique facing the sea",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Monaco",
+        "sight",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 43.729622,
+        "lng": 7.424203
+      }
+    },
+    {
+      "id": "musee_oceanographique",
+      "name": "Musée océanographique",
+      "category": "Sight in the country guide",
+      "neighborhood": "Monaco",
+      "description": "( Oceanographic Museum and Aquarium ), , ☏ , musee@oceano.org . . The Oceanographic Museum and Aquarium is a world-renowned attraction. Located 279 above sea level, the museum contains stunning collections of marine fauna, numerous specimens of sea creatures (stuffed or in skeleton form), models of Prince Albert’s laboratory ships, and craft ware made from the sea’s natural products. On the ground floor, exhibitions",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Monaco",
+        "sight",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 43.730808,
+        "lng": 7.425384
+      }
+    },
+    {
+      "id": "musee_de_l_automobile_de_monaco",
+      "name": "Musée de l'automobile de Monaco",
+      "category": "Sight in the country guide",
+      "neighborhood": "Monaco",
+      "description": "( The Prince of Monaco’s Vintage Car Collection ), , ☏ , mtcc@mtcc.mc . . For any car enthusiast this is the place to go. There is everything, from carriages and old cars to Formula 1 race cars. Around 100 vehicles are on display here. Adults €10, students €5 . ( updated Feb 2021 )",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Monaco",
+        "sight",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 43.730894,
+        "lng": 7.417149
+      }
+    },
+    {
+      "id": "musee_des_timbres_et_des_monnaies",
+      "name": "Musée des Timbres et des Monnaies",
+      "category": "Sight in the country guide",
+      "neighborhood": "Monaco",
+      "description": "( Museum of Stamps and Coins ), , ☏ , mtm@gouv.mc . . A museum about the postal history of the principality. It contains a display of Monegasque money dating back to 1640. Also contains a shop which sells the latest issues of postage stamps, commemorative items and coin sets. €3 . ( updated May 2021 )",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Monaco",
+        "sight",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 43.73088,
+        "lng": 7.41759
+      }
+    },
+    {
+      "id": "jardin_exotique",
+      "name": "Jardin Exotique",
+      "category": "Sight in the country guide",
+      "neighborhood": "Monaco",
+      "description": "( Exotic Gardens ), , ☏ , jardin-exotique@mairie.mc . . The Jardin Exotique is one of the many gardens Monaco has to offer. It is also one of Monaco’s finest tourist attractions. Several thousand rare plants from around the world are presented in a walking tour that is quite memorable for the views as well as the flora and plants. Due to the rise in altitude, not only are there many displays of desert plants but",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Monaco",
+        "sight",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 43.731511,
+        "lng": 7.413778
+      }
+    },
+    {
+      "id": "yacht_club_monaco",
+      "name": "Yacht Club Monaco",
+      "category": "Sight in the country guide",
+      "neighborhood": "Monaco",
+      "description": "☏ . Founded in 1953 by Prince Rainier and presided over by Prince Albert II since 1984, the Yacht Club de Monaco brings together more than 1200 members from 60 nationalities. Many of the world’s most prestigious private yachts fly the Yacht Club de Monaco’s burgee, testimony to its unique position on the international yachting scene. The new building designed by Lord Foster is in the heart of Port Hercule, in front",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Monaco",
+        "sight",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 43.73749,
+        "lng": 7.42792
+      }
+    }
+  ],
+  "foods": [
+    {
+      "id": "socca",
+      "name": "Socca",
+      "category": "Local food",
+      "description": "43.732433 7.420169 1 Chez Roger ( In the market hall east of Place d'Armes ), ☏ +377 93508020 . Mon-Sat 09:45-13:30 . Try the typical food of the region. Socca (chickpea pancakes) for €3 and Pissaladière (caramelized onion and anchovy tart) for €2 (Aug 2020). The Monégasque speciality Barbajuan , which is a kind of fritter stuffed with spinach and other ingredients, can be bought in the shop to the right of Chez",
+      "where_to_try": "Look for Socca at restaurants and markets in Monaco; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country",
+      "image_asset": "images/socca.webp",
+      "image_author": "Arnaud 25",
+      "image_license": "CC BY-SA 4.0",
+      "image_license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "image_source_url": "https://commons.wikimedia.org/wiki/File:Socca_01.jpg",
+      "image_credit": "Arnaud 25, CC BY-SA 4.0; “Socca 01.jpg” — https://commons.wikimedia.org/wiki/File:Socca_01.jpg; license: https://creativecommons.org/licenses/by-sa/4.0"
+    },
+    {
+      "id": "pissaladiere",
+      "name": "Pissaladière",
+      "category": "Local food",
+      "description": "43.732433 7.420169 1 Chez Roger ( In the market hall east of Place d'Armes ), ☏ +377 93508020 . Mon-Sat 09:45-13:30 . Try the typical food of the region. Socca (chickpea pancakes) for €3 and (caramelized onion and anchovy tart) for €2 (Aug 2020). The Monégasque speciality Barbajuan , which is a kind of fritter stuffed with spinach and other ingredients, can be bought in the shop to the right of Chez Roger's. (",
+      "where_to_try": "Look for Pissaladière at restaurants and markets in Monaco; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "barbajuan",
+      "name": "Barbajuan",
+      "category": "Local food",
+      "description": "43.732433 7.420169 1 Chez Roger ( In the market hall east of Place d'Armes ), ☏ +377 93508020 . Mon-Sat 09:45-13:30 . Try the typical food of the region. Socca (chickpea pancakes) for €3 and Pissaladière (caramelized onion and anchovy tart) for €2 (Aug 2020). The Monégasque speciality , which is a kind of fritter stuffed with spinach and other ingredients, can be bought in the shop to the right of Chez Roger's. (",
+      "where_to_try": "Look for Barbajuan at restaurants and markets in Monaco; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "travels_through_france_and_italy",
+      "name": "Travels Through France and Italy",
+      "category": "Local food",
+      "description": "Travels Through France and Italy is listed as a local food in the cited cuisine reference. Recipes and ingredients vary by region and cook.",
+      "where_to_try": "Ask at local restaurants or markets; availability varies by region and season.",
+      "dietary_notes": "Ingredients and cross-contact vary by recipe and venue. Ask staff about allergens and preparation.",
+      "source_id": "wikipedia_cuisine"
+    },
+    {
+      "id": "crudit_s",
+      "name": "crudités",
+      "category": "Local food",
+      "description": "crudités is listed as a local food in the cited cuisine reference. Recipes and ingredients vary by region and cook.",
+      "where_to_try": "Ask at local restaurants or markets; availability varies by region and season.",
+      "dietary_notes": "Ingredients and cross-contact vary by recipe and venue. Ask staff about allergens and preparation.",
+      "source_id": "wikipedia_cuisine"
+    },
+    {
+      "id": "daubes",
+      "name": "daubes",
+      "category": "Local food",
+      "description": "daubes is listed as a local food in the cited cuisine reference. Recipes and ingredients vary by region and cook.",
+      "where_to_try": "Ask at local restaurants or markets; availability varies by region and season.",
+      "dietary_notes": "Ingredients and cross-contact vary by recipe and venue. Ask staff about allergens and preparation.",
+      "source_id": "wikipedia_cuisine"
+    },
+    {
+      "id": "anchoiade",
+      "name": "Anchoiade",
+      "category": "Local food",
+      "description": "Anchoiade is listed as a local food in the cited cuisine reference. Recipes and ingredients vary by region and cook.",
+      "where_to_try": "Ask at local restaurants or markets; availability varies by region and season.",
+      "dietary_notes": "Ingredients and cross-contact vary by recipe and venue. Ask staff about allergens and preparation.",
+      "source_id": "wikipedia_cuisine"
+    },
+    {
+      "id": "barbagiuan",
+      "name": "Barbagiuan",
+      "category": "Local food",
+      "description": "Barbagiuan is listed as a local food in the cited cuisine reference. Recipes and ingredients vary by region and cook.",
+      "where_to_try": "Ask at local restaurants or markets; availability varies by region and season.",
+      "dietary_notes": "Ingredients and cross-contact vary by recipe and venue. Ask staff about allergens and preparation.",
+      "source_id": "wikipedia_cuisine"
+    }
+  ],
+  "phrases": [
+    {
+      "id": "phrase_a_a_a",
+      "category": "Travel basics",
+      "english": "a, à, â",
+      "translated": "like f a ther (U.S. English) or c a t (UK English); ( IPA : a ). In Quebec French, sometimes more like \"aw\" as in the standard UK pronunciation of n o t",
+      "phonetic": " IPA : ɔ ",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_e_ai_er_es_ez_et",
+      "category": "Travel basics",
+      "english": "é, ai, -er, -es, -ez, -et",
+      "translated": "similar to d ay but shorter",
+      "phonetic": " IPA : e ",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_e_e",
+      "category": "Travel basics",
+      "english": "è, ê",
+      "translated": "more open, like s e t ( IPA : ɛ ). Sometimes diphthongised in Quebec French",
+      "phonetic": " IPA : ɛɪ̯ ",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_i_i",
+      "category": "Travel basics",
+      "english": "i, î",
+      "translated": "like s ee , but shorter and tenser",
+      "phonetic": " IPA : i ",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_o_o_au_eau",
+      "category": "Travel basics",
+      "english": "o, ô, au, eau",
+      "translated": "generally like b oa t",
+      "phonetic": " IPA : o ",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_l_ll",
+      "category": "Travel basics",
+      "english": "l, ll",
+      "translated": "light L (higher-pitched, non-dental), like British l ight ( IPA : l ); some exceptions for \"ll\" in the combination \"ille\" (sometimes pronounced ee-yuh, IPA : j ), or in \"guillotine\"",
+      "phonetic": "sometimes pronounced ee-yuh, IPA : j ",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_q_u",
+      "category": "Travel basics",
+      "english": "q(u)",
+      "translated": "most of the time k, like qu ick only in loanwords",
+      "phonetic": "most of the time k, like qu ick only in loanwords",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_t_th",
+      "category": "Travel basics",
+      "english": "t, th",
+      "translated": "like s t ill but pronounced with the tongue touching the teeth ( IPA : t̪ ); in Quebec, like ca ts ( IPA : t͡s ) when before \"i\" or \"y\"; like the second pronunciation of c in tion",
+      "phonetic": "tion",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_an_en_em",
+      "category": "Travel basics",
+      "english": "an, en, em",
+      "translated": "nasal a ( IPA : ɑ̃ ). Not always pronounced as a nasal, especially if the n or m is doubled: Emmanuel is pronounced as a normal \"emm\" sound",
+      "phonetic": "Emmanuel",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_in_ain",
+      "category": "Travel basics",
+      "english": "in, ain",
+      "translated": "nasal è",
+      "phonetic": " IPA : ɛ̃ ",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_ai_ail",
+      "category": "Travel basics",
+      "english": "aï, ail",
+      "translated": "like the English pronoun I",
+      "phonetic": " IPA : aj ",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_ay_ei",
+      "category": "Travel basics",
+      "english": "ay, éi",
+      "translated": "é and i smooshed together",
+      "phonetic": "é",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    }
+  ],
+  "quizzes": [
+    {
+      "id": "monaco_country_quiz_v1",
+      "title": "Monaco Places and Phrases Quiz",
+      "difficulty": "easy",
+      "questions": [
+        {
+          "id": "monaco_q01",
+          "question": "Which destination is described this way: 22 Monaco Grand Prix ( Grand Prix de Monaco ), ☏ , location@formula1monaco.com . Monaco's streets hosts the best known Formula 1 Grand Prix. It is also one of Europe's premier social highlights of the year. The Automobile Club of Monaco (ACM) organizes this spectacular race each year in late May, with the next on 4-6 June 2027. The Grand Prix is 78 laps around 3.34 kilometers of Monte Carlo's most narrow and twisted",
+          "options": [
+            "Formula 1",
+            "Monte Carlo Casino",
+            "Opéra de Monaco",
+            "Monaco-Ville"
+          ],
+          "correct_index": 0,
+          "explanation": "Formula 1: 22 Monaco Grand Prix ( Grand Prix de Monaco ), ☏ , location@formula1monaco.com . Monaco's streets hosts the best known Formula 1 Grand Prix. It is also one of Europe's premier social highlights of the year. The Automobile Club of Monaco (ACM) organizes this spectacular race each year in late May, with the next on 4-6 June 2027. The Grand Prix is 78 laps around 3.34 kilometers of Monte Carlo's most narrow and twisted"
+        },
+        {
+          "id": "monaco_q02",
+          "question": "Which destination is described this way: ( Grand Casino ), , ☏ , vip@montecarlocasinos.com . . The Monte Carlo Casino is a gambling and entertainment complex which includes a casino, the Opéra de Monaco, and the office of Les Ballets de Monte Carlo. Owned and operated by the Société des bains de mer de Monaco (SBM), a public company in which the Monaco government and the ruling family have a majority interest. The company also owns the principal hotels,",
+          "options": [
+            "Monaco-Ville",
+            "Monte Carlo Casino",
+            "Palais Princier",
+            "Cathédrale Notre-Dame-Immaculée"
+          ],
+          "correct_index": 1,
+          "explanation": "Monte Carlo Casino: ( Grand Casino ), , ☏ , vip@montecarlocasinos.com . . The Monte Carlo Casino is a gambling and entertainment complex which includes a casino, the Opéra de Monaco, and the office of Les Ballets de Monte Carlo. Owned and operated by the Société des bains de mer de Monaco (SBM), a public company in which the Monaco government and the ruling family have a majority interest. The company also owns the principal hotels,"
+        },
+        {
+          "id": "monaco_q03",
+          "question": "Which destination is described this way: ( Monaco Opera House ) ( On the backside of the Casino ), ☏ . . The Monaco Opera House or \"Salle Garnier\" was built by the famous architect Charles Garnier. The auditorium of the opera house is decorated in red and gold and has frescoes and sculptures all around the auditorium. Looking up to the ceiling of the auditorium, the visitor will be blown away by the superb paintings. The opera house is flamboyant but at",
+          "options": [
+            "Monaco-Ville",
+            "Cathédrale Notre-Dame-Immaculée",
+            "Opéra de Monaco",
+            "Jardins Saint-Martin"
+          ],
+          "correct_index": 2,
+          "explanation": "Opéra de Monaco: ( Monaco Opera House ) ( On the backside of the Casino ), ☏ . . The Monaco Opera House or \"Salle Garnier\" was built by the famous architect Charles Garnier. The auditorium of the opera house is decorated in red and gold and has frescoes and sculptures all around the auditorium. Looking up to the ceiling of the auditorium, the visitor will be blown away by the superb paintings. The opera house is flamboyant but at"
+        },
+        {
+          "id": "monaco_q04",
+          "question": "Which destination is described this way: ( Monaco City ). Take a walk through Monaco-Ville, also known as “Le Rocher” or “The rock.” Monaco-Ville is still a medieval village at heart and an astonishingly picturesque site. It is made up almost entirely of pedestrian streets and passageways and most previous-century houses still remain. There a number of hotels, restaurant and souvenir shops tourists can stay, eat and shop at. You can also visit the Prince's",
+          "options": [
+            "Palais Princier",
+            "Cathédrale Notre-Dame-Immaculée",
+            "Musée océanographique",
+            "Monaco-Ville"
+          ],
+          "correct_index": 3,
+          "explanation": "Monaco-Ville: ( Monaco City ). Take a walk through Monaco-Ville, also known as “Le Rocher” or “The rock.” Monaco-Ville is still a medieval village at heart and an astonishingly picturesque site. It is made up almost entirely of pedestrian streets and passageways and most previous-century houses still remain. There a number of hotels, restaurant and souvenir shops tourists can stay, eat and shop at. You can also visit the Prince's"
+        },
+        {
+          "id": "monaco_q05",
+          "question": "Which destination is described this way: ( Prince's Palace ), ☏ , visites@palais.mc . . The Palais Princier is in old Monaco-Ville and is worth a visit. There are self-paced, audio-guided tours of the palace. The palace also offers a breathtaking panoramic view overlooking the Port and Monte-Carlo. Everyday at 11:55, in front of the Palace's main entrance visitors can watch the changing of the guard ceremony performed by the \"Carabiniers\". “Carabiniers”",
+          "options": [
+            "Palais Princier",
+            "Cathédrale Notre-Dame-Immaculée",
+            "Jardins Saint-Martin",
+            "Musée océanographique"
+          ],
+          "correct_index": 0,
+          "explanation": "Palais Princier: ( Prince's Palace ), ☏ , visites@palais.mc . . The Palais Princier is in old Monaco-Ville and is worth a visit. There are self-paced, audio-guided tours of the palace. The palace also offers a breathtaking panoramic view overlooking the Port and Monte-Carlo. Everyday at 11:55, in front of the Palace's main entrance visitors can watch the changing of the guard ceremony performed by the \"Carabiniers\". “Carabiniers”"
+        },
+        {
+          "id": "monaco_q06",
+          "question": "Which destination is described this way: ( Saint Nicholas Cathedral ), ☏ , cathedrale@cathedrale.mc . . The Monaco Cathedral was built in 1875 and stands on the site of a 13th-century earlier church. It is a Romanesque-Byzantine church dedicated to Saint Nicolas and houses the remains of former Princes of Monaco and Princess Grace. The church square also contains some of Monaco-Ville's finest restaurants. ( updated Sep 2016 )",
+          "options": [
+            "Musée océanographique",
+            "Cathédrale Notre-Dame-Immaculée",
+            "Musée de l'automobile de Monaco",
+            "Musée des Timbres et des Monnaies"
+          ],
+          "correct_index": 1,
+          "explanation": "Cathédrale Notre-Dame-Immaculée: ( Saint Nicholas Cathedral ), ☏ , cathedrale@cathedrale.mc . . The Monaco Cathedral was built in 1875 and stands on the site of a 13th-century earlier church. It is a Romanesque-Byzantine church dedicated to Saint Nicolas and houses the remains of former Princes of Monaco and Princess Grace. The church square also contains some of Monaco-Ville's finest restaurants. ( updated Sep 2016 )"
+        },
+        {
+          "id": "monaco_q07",
+          "question": "Which destination is described this way: ( Saint-Martin Gardens ), ( South of Cathédrale Notre-Dame-Immaculée ). Beautiful park along the ridge at the southern end of Le Rocher. ( updated Sep 2016 ) Musée Océanographique facing the sea",
+          "options": [
+            "Musée océanographique",
+            "Musée des Timbres et des Monnaies",
+            "Jardins Saint-Martin",
+            "Jardin Exotique"
+          ],
+          "correct_index": 2,
+          "explanation": "Jardins Saint-Martin: ( Saint-Martin Gardens ), ( South of Cathédrale Notre-Dame-Immaculée ). Beautiful park along the ridge at the southern end of Le Rocher. ( updated Sep 2016 ) Musée Océanographique facing the sea"
+        },
+        {
+          "id": "monaco_q08",
+          "question": "Which destination is described this way: ( Oceanographic Museum and Aquarium ), , ☏ , musee@oceano.org . . The Oceanographic Museum and Aquarium is a world-renowned attraction. Located 279 above sea level, the museum contains stunning collections of marine fauna, numerous specimens of sea creatures (stuffed or in skeleton form), models of Prince Albert’s laboratory ships, and craft ware made from the sea’s natural products. On the ground floor, exhibitions",
+          "options": [
+            "Musée de l'automobile de Monaco",
+            "Musée des Timbres et des Monnaies",
+            "Yacht Club Monaco",
+            "Musée océanographique"
+          ],
+          "correct_index": 3,
+          "explanation": "Musée océanographique: ( Oceanographic Museum and Aquarium ), , ☏ , musee@oceano.org . . The Oceanographic Museum and Aquarium is a world-renowned attraction. Located 279 above sea level, the museum contains stunning collections of marine fauna, numerous specimens of sea creatures (stuffed or in skeleton form), models of Prince Albert’s laboratory ships, and craft ware made from the sea’s natural products. On the ground floor, exhibitions"
+        },
+        {
+          "id": "monaco_q09",
+          "question": "Which destination is described this way: ( The Prince of Monaco’s Vintage Car Collection ), , ☏ , mtcc@mtcc.mc . . For any car enthusiast this is the place to go. There is everything, from carriages and old cars to Formula 1 race cars. Around 100 vehicles are on display here. Adults €10, students €5 . ( updated Feb 2021 )",
+          "options": [
+            "Musée de l'automobile de Monaco",
+            "Musée des Timbres et des Monnaies",
+            "Jardin Exotique",
+            "Yacht Club Monaco"
+          ],
+          "correct_index": 0,
+          "explanation": "Musée de l'automobile de Monaco: ( The Prince of Monaco’s Vintage Car Collection ), , ☏ , mtcc@mtcc.mc . . For any car enthusiast this is the place to go. There is everything, from carriages and old cars to Formula 1 race cars. Around 100 vehicles are on display here. Adults €10, students €5 . ( updated Feb 2021 )"
+        },
+        {
+          "id": "monaco_q10",
+          "question": "Which destination is described this way: ( Museum of Stamps and Coins ), , ☏ , mtm@gouv.mc . . A museum about the postal history of the principality. It contains a display of Monegasque money dating back to 1640. Also contains a shop which sells the latest issues of postage stamps, commemorative items and coin sets. €3 . ( updated May 2021 )",
+          "options": [
+            "Yacht Club Monaco",
+            "Musée des Timbres et des Monnaies",
+            "Formula 1",
+            "Monte Carlo Casino"
+          ],
+          "correct_index": 1,
+          "explanation": "Musée des Timbres et des Monnaies: ( Museum of Stamps and Coins ), , ☏ , mtm@gouv.mc . . A museum about the postal history of the principality. It contains a display of Monegasque money dating back to 1640. Also contains a shop which sells the latest issues of postage stamps, commemorative items and coin sets. €3 . ( updated May 2021 )"
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "id": "fact_01",
+      "topic": "Country context",
+      "fact": "This is the second smallest independent state in the world (after the Vatican ) and is entirely urban. Monte Carlo is not the capital of Monaco but a government district. The country is divided into nine sectors: Monaco-Ville (the old city), the Condamine (port quarter), Monte-Carlo (business and recreation) and Fontvieille (recreation, second port for smaller boats and light industry) are the"
+    },
+    {
+      "id": "fact_02",
+      "topic": "Country context",
+      "fact": "With no natural resources to exploit other than its location and climate, the principality has become a resort for tourists and a tax haven for wealthy people. Monaco is six times the size of the Vatican and the world's most densely populated country. While its borders have not moved since 1861 (when it lost over 80% of its territory to France), Monaco has still grown its territory by creating"
+    },
+    {
+      "id": "fact_03",
+      "topic": "Country context",
+      "fact": "Formula 1: 22 Monaco Grand Prix ( Grand Prix de Monaco ), ☏ , location@formula1monaco.com . Monaco's streets hosts the best known Formula 1 Grand Prix. It is also one of Europe's premier social highlights of the year. The Automobile Club of Monaco (ACM) organizes this spectacular race each year in late May, with the next on 4-6 June 2027. The Grand Prix is 78 laps around 3.34 kilometers of Monte Carlo's most narrow and twisted"
+    },
+    {
+      "id": "fact_04",
+      "topic": "Country context",
+      "fact": "Monte Carlo Casino: ( Grand Casino ), , ☏ , vip@montecarlocasinos.com . . The Monte Carlo Casino is a gambling and entertainment complex which includes a casino, the Opéra de Monaco, and the office of Les Ballets de Monte Carlo. Owned and operated by the Société des bains de mer de Monaco (SBM), a public company in which the Monaco government and the ruling family have a majority interest. The company also owns the principal hotels,"
+    },
+    {
+      "id": "fact_05",
+      "topic": "Country context",
+      "fact": "Opéra de Monaco: ( Monaco Opera House ) ( On the backside of the Casino ), ☏ . . The Monaco Opera House or \"Salle Garnier\" was built by the famous architect Charles Garnier. The auditorium of the opera house is decorated in red and gold and has frescoes and sculptures all around the auditorium. Looking up to the ceiling of the auditorium, the visitor will be blown away by the superb paintings. The opera house is flamboyant but at"
+    },
+    {
+      "id": "fact_06",
+      "topic": "Country context",
+      "fact": "Monaco-Ville: ( Monaco City ). Take a walk through Monaco-Ville, also known as “Le Rocher” or “The rock.” Monaco-Ville is still a medieval village at heart and an astonishingly picturesque site. It is made up almost entirely of pedestrian streets and passageways and most previous-century houses still remain. There a number of hotels, restaurant and souvenir shops tourists can stay, eat and shop at. You can also visit the Prince's"
+    },
+    {
+      "id": "fact_07",
+      "topic": "Country context",
+      "fact": "Palais Princier: ( Prince's Palace ), ☏ , visites@palais.mc . . The Palais Princier is in old Monaco-Ville and is worth a visit. There are self-paced, audio-guided tours of the palace. The palace also offers a breathtaking panoramic view overlooking the Port and Monte-Carlo. Everyday at 11:55, in front of the Palace's main entrance visitors can watch the changing of the guard ceremony performed by the \"Carabiniers\". “Carabiniers”"
+    },
+    {
+      "id": "fact_08",
+      "topic": "Country context",
+      "fact": "Cathédrale Notre-Dame-Immaculée: ( Saint Nicholas Cathedral ), ☏ , cathedrale@cathedrale.mc . . The Monaco Cathedral was built in 1875 and stands on the site of a 13th-century earlier church. It is a Romanesque-Byzantine church dedicated to Saint Nicolas and houses the remains of former Princes of Monaco and Princess Grace. The church square also contains some of Monaco-Ville's finest restaurants. ( updated Sep 2016 )"
+    }
+  ],
+  "hotels": [
+    {
+      "id": "base_formula_1",
+      "name": "Suggested base area: Formula 1",
+      "neighborhood": "Formula 1",
+      "tier": "Area suggestion, not a hotel listing",
+      "price_night": "Rates and availability vary by property; check providers directly.",
+      "description": "Formula 1 is one of the guide-listed cities to consider as a base. Compare location, transport and current reviews.",
+      "tips": "Verify current prices and availability with the property or booking provider."
+    },
+    {
+      "id": "base_monte_carlo_casino",
+      "name": "Suggested base area: Monte Carlo Casino",
+      "neighborhood": "Monte Carlo Casino",
+      "tier": "Area suggestion, not a hotel listing",
+      "price_night": "Rates and availability vary by property; check providers directly.",
+      "description": "Monte Carlo Casino is one of the guide-listed cities to consider as a base. Compare location, transport and current reviews.",
+      "tips": "Verify current prices and availability with the property or booking provider."
+    },
+    {
+      "id": "base_opera_de_monaco",
+      "name": "Suggested base area: Opéra de Monaco",
+      "neighborhood": "Opéra de Monaco",
+      "tier": "Area suggestion, not a hotel listing",
+      "price_night": "Rates and availability vary by property; check providers directly.",
+      "description": "Opéra de Monaco is one of the guide-listed cities to consider as a base. Compare location, transport and current reviews.",
+      "tips": "Verify current prices and availability with the property or booking provider."
+    }
+  ],
+  "airports": [],
+  "content_sources": [
+    {
+      "id": "wikivoyage_country",
+      "title": "Wikivoyage: Monaco country guide and revision history",
+      "publisher": "Wikivoyage contributors",
+      "url": "https://en.wikivoyage.org/wiki/Monaco",
+      "history_url": "https://en.wikivoyage.org/w/index.php?title=Monaco&action=history",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "changes_made": "Selected entries and descriptions were shortened and structured into an offline guide.",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "wikivoyage_phrasebook",
+      "title": "Wikivoyage phrasebook: French phrasebook",
+      "publisher": "Wikivoyage contributors",
+      "url": "https://en.wikivoyage.org/wiki/French_phrasebook",
+      "history_url": "https://en.wikivoyage.org/w/index.php?title=French_phrasebook&action=history",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "changes_made": "Selected phrasebook entries were shortened and structured for offline use.",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "image_socca",
+      "title": "Wikimedia Commons image: Socca 01.jpg",
+      "publisher": "Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:Socca_01.jpg",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "image_monte_carlo_casino",
+      "title": "Wikimedia Commons image: Monte Carlo Casino Monaco.jpg",
+      "publisher": "Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:Monte_Carlo_Casino_Monaco.jpg",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "country_metadata_reference",
+      "title": "CountryInfo and pycountry reference data",
+      "publisher": "CountryInfo contributors; pycountry contributors",
+      "url": "https://github.com/porimol/countryinfo",
+      "history_url": "https://github.com/porimol/countryinfo/commits/main",
+      "license": "CountryInfo MIT; ISO reference values from pycountry",
+      "changes_made": "Country currency code, language code and timezone fields copied from packaged reference data; confirm before travel."
+    },
+    {
+      "id": "wikipedia_cuisine",
+      "title": "Wikipedia: Monégasque cuisine",
+      "publisher": "Wikipedia contributors",
+      "url": "https://en.wikipedia.org/wiki/Monégasque_cuisine",
+      "history_url": "https://en.wikipedia.org/w/index.php?title=Monégasque_cuisine&action=history",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "changes_made": "Selected local dish names were structured for the offline guide.",
+      "checked_on": "2026-12-10"
+    }
+  ]
+}

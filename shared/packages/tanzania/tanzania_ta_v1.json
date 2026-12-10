@@ -1,0 +1,728 @@
+{
+  "manifest": {
+    "package_id": "tanzania_ta_v1",
+    "destination_id": "tanzania",
+    "name": "Tanzania",
+    "country": "Tanzania",
+    "region": null,
+    "coverage_scope": "country",
+    "version": 4,
+    "schema_version": "1.0.0",
+    "created_at": "2026-12-10T00:00:00Z",
+    "size_bytes": 131072,
+    "checksum_sha256": "07458ba291cfd1ea712504dc9ef6fefb5e9c4ae06a92b7055f86e5ce93f18798",
+    "checksum_file": "tanzania_ta_v1.sqlite",
+    "capabilities": {
+      "offline_fts": true,
+      "offline_maps": true,
+      "audio_phrases": false
+    },
+    "content_license": "CC BY-SA 4.0 for reused Wikivoyage text; see content_sources for attribution and history links."
+  },
+  "overview": {
+    "tagline": "Tanzania: country-wide travel guide",
+    "summary": "Tanzania is the largest country in East Africa . From the picture-perfect coasts of Zanzibar to the world-renowned wildlife of the Serengeti , from the snowy slopes of Mount Kilimanjaro to the coral houses of Mikindani , Tanzania is the heart and soul of East Africa. Tanzania has several national parks and game reserves, where you can see some of the finest African flora and fauna",
+    "currency": {
+      "name": "Tanzanian Shilling",
+      "code": "TZS",
+      "symbol": "—",
+      "tipping_culture": "Tipping customs vary by service and region; check the bill and ask locally."
+    },
+    "language": "Swahili (macrolanguage), English",
+    "timezone": "UTC+03:00",
+    "emergency_numbers": {},
+    "cultural_dos_and_donts": {
+      "dos": [
+        "18 February – 19 March 2026 ( 1447 AH )",
+        "8 February – 8 March 2027 ( 1448 AH )",
+        "28 January – 25 February 2028 ( 1449 AH )",
+        "16 January – 12 February 2029 ( 1450 AH )"
+      ],
+      "donts": [
+        "Do not enter sacred, protected or private areas without permission.",
+        "Check current local travel and safety guidance before setting out."
+      ]
+    }
+  },
+  "landmarks": [
+    {
+      "id": "dodoma",
+      "name": "Dodoma",
+      "category": "City in the country guide",
+      "neighborhood": "Tanzania",
+      "description": "the capital",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Tanzania",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": -6.1835,
+        "lng": 35.746
+      },
+      "image_asset": "images/dodoma.webp",
+      "image_author": "Victor Mikheev",
+      "image_license": "CC BY-SA 4.0",
+      "image_license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "image_source_url": "https://commons.wikimedia.org/wiki/File:Central_Dodoma.JPG",
+      "image_credit": "Victor Mikheev, CC BY-SA 4.0; “Central Dodoma.JPG” — https://commons.wikimedia.org/wiki/File:Central_Dodoma.JPG; license: https://creativecommons.org/licenses/by-sa/4.0"
+    },
+    {
+      "id": "arusha",
+      "name": "Arusha",
+      "category": "City in the country guide",
+      "neighborhood": "Tanzania",
+      "description": "Arusha is a city at the base of volcanic Mt. Meru",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Tanzania",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": -3.366667,
+        "lng": 36.683333
+      }
+    },
+    {
+      "id": "dar_es_salaam",
+      "name": "Dar es Salaam",
+      "category": "City in the country guide",
+      "neighborhood": "Tanzania",
+      "description": "largest city and cultural capital with a mix of African, colonial, and Indian Ocean influences",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Tanzania",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": -6.816111,
+        "lng": 39.280278
+      }
+    },
+    {
+      "id": "kigoma",
+      "name": "Kigoma",
+      "category": "City in the country guide",
+      "neighborhood": "Tanzania",
+      "description": "city on Lake Tanganyika and gateway to Gombe Stream National Park",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Tanzania",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": -4.883333,
+        "lng": 29.633333
+      }
+    },
+    {
+      "id": "mbeya",
+      "name": "Mbeya",
+      "category": "City in the country guide",
+      "neighborhood": "Tanzania",
+      "description": "Mbeya is a city in southwest Tanzania. It sits at the base of soaring Loleza Peak, between the Mbeya and Poroto mountain ranges",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Tanzania",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": -8.9,
+        "lng": 33.45
+      }
+    },
+    {
+      "id": "morogoro",
+      "name": "Morogoro",
+      "category": "City in the country guide",
+      "neighborhood": "Tanzania",
+      "description": "Morogoro is listed as a destination in the country guide. Check current local visitor information before traveling.",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Tanzania",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": -6.824167,
+        "lng": 37.663333
+      }
+    },
+    {
+      "id": "moshi",
+      "name": "Moshi",
+      "category": "City in the country guide",
+      "neighborhood": "Tanzania",
+      "description": "Moshi is listed as a destination in the country guide. Check current local visitor information before traveling.",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Tanzania",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": -3.334883,
+        "lng": 37.340381
+      }
+    },
+    {
+      "id": "mtwara",
+      "name": "Mtwara",
+      "category": "City in the country guide",
+      "neighborhood": "Tanzania",
+      "description": "Mtwara is listed as a destination in the country guide. Check current local visitor information before traveling.",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Tanzania",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": -10.273611,
+        "lng": 40.182778
+      }
+    },
+    {
+      "id": "mwanza",
+      "name": "Mwanza",
+      "category": "City in the country guide",
+      "neighborhood": "Tanzania",
+      "description": "Mwanza is listed as a destination in the country guide. Check current local visitor information before traveling.",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Tanzania",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": -2.516667,
+        "lng": 32.9
+      }
+    },
+    {
+      "id": "arusha_national_park",
+      "name": "Arusha National Park",
+      "category": "Region in the country guide",
+      "neighborhood": "Tanzania",
+      "description": "includes Mount Meru, a 4,562 m active stratovolcano",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Tanzania",
+        "region",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": -3.25,
+        "lng": 36.833333
+      }
+    },
+    {
+      "id": "mikumi_national_park",
+      "name": "Mikumi National Park",
+      "category": "Region in the country guide",
+      "neighborhood": "Tanzania",
+      "description": "Mikumi National Park is listed as a destination in the country guide. Check current local visitor information before traveling.",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Tanzania",
+        "region",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": -7.35,
+        "lng": 37.15
+      }
+    },
+    {
+      "id": "mount_kilimanjaro",
+      "name": "Mount Kilimanjaro",
+      "category": "Region in the country guide",
+      "neighborhood": "Tanzania",
+      "description": "Africa's highest peak and the world's highest freestanding mountain, which you can climb with a guide",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Tanzania",
+        "region",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": -3.066667,
+        "lng": 37.359167
+      }
+    }
+  ],
+  "foods": [
+    {
+      "id": "mtori",
+      "name": "Mtori",
+      "category": "Local food",
+      "description": "Local dishes include Mtori - cooked beef and bananas - and Mchicha , a vegetable stew with meat or fish in it",
+      "where_to_try": "Look for Mtori at restaurants and markets in Tanzania; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country",
+      "image_asset": "images/mtori.webp",
+      "image_author": "LittleT889",
+      "image_license": "CC BY-SA 4.0",
+      "image_license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "image_source_url": "https://commons.wikimedia.org/wiki/File:Mtori.jpg",
+      "image_credit": "LittleT889, CC BY-SA 4.0; “Mtori.jpg” — https://commons.wikimedia.org/wiki/File:Mtori.jpg; license: https://creativecommons.org/licenses/by-sa/4.0"
+    },
+    {
+      "id": "ugali",
+      "name": "Ugali",
+      "category": "Local food",
+      "description": "If there is anything that can be called Tanzania's national dish, then Ugali would most likely win out. A polenta-style dish made with corn flour, it accompanies cooked meat and a variety of stews, and it's eaten with your hands. Recipes vary from village to village, and everyone has their own way of making it. Many foreigners find it bland and unappealing, but it's worth a try, and some upscale establishments serve",
+      "where_to_try": "Look for Ugali at restaurants and markets in Tanzania; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "mandazi",
+      "name": "Mandazi",
+      "category": "Local food",
+      "description": "is a sweet doughnut-styled food that is mostly made fresh each morning. Great with coffee in the morning, it makes an ideal snack",
+      "where_to_try": "Look for Mandazi at restaurants and markets in Tanzania; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "chipsi_mayai",
+      "name": "Chipsi Mayai",
+      "category": "Local food",
+      "description": "chips cooked in an omelet",
+      "where_to_try": "Look for Chipsi Mayai at restaurants and markets in Tanzania; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "mchicha",
+      "name": "Mchicha",
+      "category": "Local food",
+      "description": "Local dishes include Mtori - cooked beef and bananas - and , a vegetable stew with meat or fish in it",
+      "where_to_try": "Look for Mchicha at restaurants and markets in Tanzania; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "nyama_choma",
+      "name": "nyama choma",
+      "category": "Local food",
+      "description": "nyama choma is listed as a local food in the cited cuisine reference. Recipes and ingredients vary by region and cook.",
+      "where_to_try": "Ask at local restaurants or markets; availability varies by region and season.",
+      "dietary_notes": "Ingredients and cross-contact vary by recipe and venue. Ask staff about allergens and preparation.",
+      "source_id": "sky_mate_editorial"
+    },
+    {
+      "id": "pilau",
+      "name": "pilau",
+      "category": "Local food",
+      "description": "pilau is listed as a local food in the cited cuisine reference. Recipes and ingredients vary by region and cook.",
+      "where_to_try": "Ask at local restaurants or markets; availability varies by region and season.",
+      "dietary_notes": "Ingredients and cross-contact vary by recipe and venue. Ask staff about allergens and preparation.",
+      "source_id": "sky_mate_editorial"
+    },
+    {
+      "id": "mishkaki",
+      "name": "mishkaki",
+      "category": "Local food",
+      "description": "mishkaki is listed as a local food in the cited cuisine reference. Recipes and ingredients vary by region and cook.",
+      "where_to_try": "Ask at local restaurants or markets; availability varies by region and season.",
+      "dietary_notes": "Ingredients and cross-contact vary by recipe and venue. Ask staff about allergens and preparation.",
+      "source_id": "sky_mate_editorial"
+    }
+  ],
+  "phrases": [
+    {
+      "id": "phrase_hello_to_one_person",
+      "category": "Basics",
+      "english": "Hello (to one person)",
+      "translated": "Jambo",
+      "phonetic": "response: Sijambo",
+      "context_tip": "Use the wording and pronunciation from the linked phrasebook; regional usage may vary."
+    },
+    {
+      "id": "phrase_hello_to_a_group",
+      "category": "Basics",
+      "english": "Hello (to a group)",
+      "translated": "Hamjambo",
+      "phonetic": "response: Hatujambo",
+      "context_tip": "Use the wording and pronunciation from the linked phrasebook; regional usage may vary."
+    },
+    {
+      "id": "phrase_hello_to_an_older_person_or_authority_figure",
+      "category": "Basics",
+      "english": "Hello to an older person or authority figure",
+      "translated": "Shikamoo (response: Marahaba). Typically only used in traditional settings",
+      "phonetic": "response: Marahaba",
+      "context_tip": "Use the wording and pronunciation from the linked phrasebook; regional usage may vary."
+    },
+    {
+      "id": "phrase_hello_informal",
+      "category": "Basics",
+      "english": "Hello ( informal )",
+      "translated": "Mambo vipi?",
+      "phonetic": "How are things?",
+      "context_tip": "Use the wording and pronunciation from the linked phrasebook; regional usage may vary."
+    },
+    {
+      "id": "phrase_response_to_informal_hello",
+      "category": "Basics",
+      "english": "Response to informal hello",
+      "translated": "Mzuri (good), Safi (clean/in order), Poa (cool), Poa kichizi kama ndizi",
+      "phonetic": "crazy cool like a banana",
+      "context_tip": "Use the wording and pronunciation from the linked phrasebook; regional usage may vary."
+    },
+    {
+      "id": "phrase_how_are_you",
+      "category": "Basics",
+      "english": "How are you?",
+      "translated": "Habari yako?",
+      "phonetic": "Your news?",
+      "context_tip": "Use the wording and pronunciation from the linked phrasebook; regional usage may vary."
+    },
+    {
+      "id": "phrase_how_are_you_alternative",
+      "category": "Basics",
+      "english": "How are you? (alternative)",
+      "translated": "Ukoje?",
+      "phonetic": "response: niko salama",
+      "context_tip": "Use the wording and pronunciation from the linked phrasebook; regional usage may vary."
+    },
+    {
+      "id": "phrase_how_are_you_today",
+      "category": "Basics",
+      "english": "How are you today?",
+      "translated": "Habari za leo?",
+      "phonetic": "Habari za leo?",
+      "context_tip": "Use the wording and pronunciation from the linked phrasebook; regional usage may vary."
+    },
+    {
+      "id": "phrase_how_are_you_this_morning",
+      "category": "Basics",
+      "english": "How are you this morning?",
+      "translated": "Habari za asubuhi?",
+      "phonetic": "Habari za asubuhi?",
+      "context_tip": "Use the wording and pronunciation from the linked phrasebook; regional usage may vary."
+    },
+    {
+      "id": "phrase_how_are_you_this_afternoon",
+      "category": "Basics",
+      "english": "How are you this afternoon?",
+      "translated": "Habari za mchana?",
+      "phonetic": "Habari za mchana?",
+      "context_tip": "Use the wording and pronunciation from the linked phrasebook; regional usage may vary."
+    },
+    {
+      "id": "phrase_how_are_you_this_evening",
+      "category": "Basics",
+      "english": "How are you this evening?",
+      "translated": "Habari za jioni?",
+      "phonetic": "Habari za jioni?",
+      "context_tip": "Use the wording and pronunciation from the linked phrasebook; regional usage may vary."
+    },
+    {
+      "id": "phrase_how_was_your_journey_trip_safari",
+      "category": "Basics",
+      "english": "How was your journey / trip / safari?",
+      "translated": "Habari za safari?",
+      "phonetic": "Habari za safari?",
+      "context_tip": "Use the wording and pronunciation from the linked phrasebook; regional usage may vary."
+    }
+  ],
+  "quizzes": [
+    {
+      "id": "tanzania_country_quiz_v1",
+      "title": "Tanzania Places and Phrases Quiz",
+      "difficulty": "easy",
+      "questions": [
+        {
+          "id": "tanzania_q01",
+          "question": "Which destination is described this way: the capital",
+          "options": [
+            "Dodoma",
+            "Arusha",
+            "Dar es Salaam",
+            "Kigoma"
+          ],
+          "correct_index": 0,
+          "explanation": "Dodoma: the capital"
+        },
+        {
+          "id": "tanzania_q02",
+          "question": "Which destination is described this way: Arusha is a city at the base of volcanic Mt. Meru",
+          "options": [
+            "Kigoma",
+            "Arusha",
+            "Mbeya",
+            "Morogoro"
+          ],
+          "correct_index": 1,
+          "explanation": "Arusha: Arusha is a city at the base of volcanic Mt. Meru"
+        },
+        {
+          "id": "tanzania_q03",
+          "question": "Which destination is described this way: largest city and cultural capital with a mix of African, colonial, and Indian Ocean influences",
+          "options": [
+            "Kigoma",
+            "Morogoro",
+            "Dar es Salaam",
+            "Moshi"
+          ],
+          "correct_index": 2,
+          "explanation": "Dar es Salaam: largest city and cultural capital with a mix of African, colonial, and Indian Ocean influences"
+        },
+        {
+          "id": "tanzania_q04",
+          "question": "Which destination is described this way: city on Lake Tanganyika and gateway to Gombe Stream National Park",
+          "options": [
+            "Mbeya",
+            "Morogoro",
+            "Mtwara",
+            "Kigoma"
+          ],
+          "correct_index": 3,
+          "explanation": "Kigoma: city on Lake Tanganyika and gateway to Gombe Stream National Park"
+        },
+        {
+          "id": "tanzania_q05",
+          "question": "Which destination is described this way: Mbeya is a city in southwest Tanzania. It sits at the base of soaring Loleza Peak, between the Mbeya and Poroto mountain ranges",
+          "options": [
+            "Mbeya",
+            "Morogoro",
+            "Moshi",
+            "Mtwara"
+          ],
+          "correct_index": 0,
+          "explanation": "Mbeya: Mbeya is a city in southwest Tanzania. It sits at the base of soaring Loleza Peak, between the Mbeya and Poroto mountain ranges"
+        },
+        {
+          "id": "tanzania_q06",
+          "question": "Which destination is described this way: Morogoro is listed as a destination in the country guide. Check current local visitor information before traveling.",
+          "options": [
+            "Mtwara",
+            "Morogoro",
+            "Mwanza",
+            "Arusha National Park"
+          ],
+          "correct_index": 1,
+          "explanation": "Morogoro: Morogoro is listed as a destination in the country guide. Check current local visitor information before traveling."
+        },
+        {
+          "id": "tanzania_q07",
+          "question": "Which destination is described this way: Moshi is listed as a destination in the country guide. Check current local visitor information before traveling.",
+          "options": [
+            "Mtwara",
+            "Arusha National Park",
+            "Moshi",
+            "Mikumi National Park"
+          ],
+          "correct_index": 2,
+          "explanation": "Moshi: Moshi is listed as a destination in the country guide. Check current local visitor information before traveling."
+        },
+        {
+          "id": "tanzania_q08",
+          "question": "Which destination is described this way: Mtwara is listed as a destination in the country guide. Check current local visitor information before traveling.",
+          "options": [
+            "Mwanza",
+            "Arusha National Park",
+            "Mount Kilimanjaro",
+            "Mtwara"
+          ],
+          "correct_index": 3,
+          "explanation": "Mtwara: Mtwara is listed as a destination in the country guide. Check current local visitor information before traveling."
+        },
+        {
+          "id": "tanzania_q09",
+          "question": "Which destination is described this way: Mwanza is listed as a destination in the country guide. Check current local visitor information before traveling.",
+          "options": [
+            "Mwanza",
+            "Arusha National Park",
+            "Mikumi National Park",
+            "Mount Kilimanjaro"
+          ],
+          "correct_index": 0,
+          "explanation": "Mwanza: Mwanza is listed as a destination in the country guide. Check current local visitor information before traveling."
+        },
+        {
+          "id": "tanzania_q10",
+          "question": "Which destination is described this way: includes Mount Meru, a 4,562 m active stratovolcano",
+          "options": [
+            "Mount Kilimanjaro",
+            "Arusha National Park",
+            "Dodoma",
+            "Arusha"
+          ],
+          "correct_index": 1,
+          "explanation": "Arusha National Park: includes Mount Meru, a 4,562 m active stratovolcano"
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "id": "fact_01",
+      "topic": "Country context",
+      "fact": "Tanzania is probably one of the oldest known continuously inhabited areas on Earth; fossil remains of humans and pre-human hominids have been found dating back over two million years. Later, Tanzania is believed to have been populated by hunter-gatherer communities, probably Cushitic and Khoisan speaking people. About 2,000 years ago, Bantu-speaking people began to arrive from western Africa in a"
+    },
+    {
+      "id": "fact_02",
+      "topic": "Country context",
+      "fact": "Travellers and merchants from the Persian Gulf and Western India have visited the East African coast since early in the first millennium CE. Islam was practised on the Swahili Coast as early as the eighth or ninth century CE. The Swahili Coast eventually grew to encompass several wealthy city-states, which included Zanzibar and Kilwa Kisiwani . Zanzibar in particular became the main centre of the"
+    },
+    {
+      "id": "fact_03",
+      "topic": "Country context",
+      "fact": "In the late 19th century, Imperial Germany conquered the regions that are now Tanzania (minus Zanzibar), Rwanda, and Burundi, and incorporated them into German East Africa . The post-World War I accords and the League of Nations charter designated the area a British Mandate, except for a small area in the northwest, which was ceded to Belgium and later became Rwanda and Burundi)"
+    },
+    {
+      "id": "fact_04",
+      "topic": "Country context",
+      "fact": "British rule came to an end in 1961 after a relatively peaceful (compared with neighbouring Kenya, for instance) transition to independence. In 1954, Julius Nyerere transformed an organization into the politically oriented Tanganyika African National Union (TANU). Nyerere became Minister of British-administered Tanganyika in 1960 and continued as Prime Minister when Tanganyika became independent"
+    },
+    {
+      "id": "fact_05",
+      "topic": "Country context",
+      "fact": "In the 1970s, Tanzania repelled a Ugandan invasion waged by tyrant Idi Amin. The Tanzanian military fought back and ultimately overthrown Amin's government with Ugandan dissidents, but mass mobilization and war damages means Tanzanian economy took a turn for the worse. Tanzania also aligned with China, seeking Chinese aid. The Chinese were quick to comply, but with the condition that all projects"
+    },
+    {
+      "id": "fact_06",
+      "topic": "Country context",
+      "fact": "A large central plateau makes up most of the mainland, at between 900 m and 1800 m. The mountain ranges of the Eastern Arc and the Southern and Northern Highlands cut across the country to form part of the Great Rift Valley"
+    },
+    {
+      "id": "fact_07",
+      "topic": "Country context",
+      "fact": "A land of geographical extremes, Tanzania houses the highest peak (Mount Kilimanjaro), the lowest point (the lake bed of Lake Tanganyika), and a portion of the largest lake (Lake Victoria, shared with Uganda and Kenya ) on the African continent"
+    },
+    {
+      "id": "fact_08",
+      "topic": "Country context",
+      "fact": "Tanzania's weather varies from humid and hot in low lying areas, such as Dar es Salaam, to hot during the day and cool at night in Arusha. There are no discernible seasons, such as winter and summer -- only the dry and wet seasons. Tanzania has two rainy seasons: The short rains from late-October to late-December, a.k.a. the Mango Rains, and the long rains from March to May"
+    }
+  ],
+  "hotels": [
+    {
+      "id": "base_dodoma",
+      "name": "Suggested base area: Dodoma",
+      "neighborhood": "Dodoma",
+      "tier": "Area suggestion, not a hotel listing",
+      "price_night": "Rates and availability vary by property; check providers directly.",
+      "description": "Dodoma is one of the guide-listed cities to consider as a base. Compare location, transport and current reviews.",
+      "tips": "Verify current prices and availability with the property or booking provider."
+    },
+    {
+      "id": "base_arusha",
+      "name": "Suggested base area: Arusha",
+      "neighborhood": "Arusha",
+      "tier": "Area suggestion, not a hotel listing",
+      "price_night": "Rates and availability vary by property; check providers directly.",
+      "description": "Arusha is one of the guide-listed cities to consider as a base. Compare location, transport and current reviews.",
+      "tips": "Verify current prices and availability with the property or booking provider."
+    },
+    {
+      "id": "base_dar_es_salaam",
+      "name": "Suggested base area: Dar es Salaam",
+      "neighborhood": "Dar es Salaam",
+      "tier": "Area suggestion, not a hotel listing",
+      "price_night": "Rates and availability vary by property; check providers directly.",
+      "description": "Dar es Salaam is one of the guide-listed cities to consider as a base. Compare location, transport and current reviews.",
+      "tips": "Verify current prices and availability with the property or booking provider."
+    }
+  ],
+  "airports": [],
+  "content_sources": [
+    {
+      "id": "wikivoyage_country",
+      "title": "Wikivoyage: Tanzania country guide and revision history",
+      "publisher": "Wikivoyage contributors",
+      "url": "https://en.wikivoyage.org/wiki/Tanzania",
+      "history_url": "https://en.wikivoyage.org/w/index.php?title=Tanzania&action=history",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "changes_made": "Selected entries and descriptions were shortened and structured into an offline guide.",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "image_dodoma",
+      "title": "Wikimedia Commons image: Central Dodoma.JPG",
+      "publisher": "Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:Central_Dodoma.JPG",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "image_mtori",
+      "title": "Wikimedia Commons image: Mtori.jpg",
+      "publisher": "Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:Mtori.jpg",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "country_metadata_reference",
+      "title": "CountryInfo and pycountry reference data",
+      "publisher": "CountryInfo contributors; pycountry contributors",
+      "url": "https://github.com/porimol/countryinfo",
+      "history_url": "https://github.com/porimol/countryinfo/commits/main",
+      "license": "CountryInfo MIT; ISO reference values from pycountry",
+      "changes_made": "Country currency code, language code and timezone fields copied from packaged reference data; confirm before travel."
+    },
+    {
+      "id": "wikivoyage_phrasebook",
+      "title": "Wikivoyage phrasebook: Swahili phrasebook",
+      "publisher": "Wikivoyage contributors",
+      "url": "https://en.wikivoyage.org/wiki/Swahili_phrasebook",
+      "history_url": "https://en.wikivoyage.org/w/index.php?title=Swahili_phrasebook&action=history",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "changes_made": "Selected phrasebook entries were shortened and structured for offline travel use.",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "sky_mate_editorial",
+      "title": "SkyMate editorial food entries",
+      "publisher": "SkyMate",
+      "changes_made": "Original short food guide entries; descriptions avoid venue, price and recipe claims.",
+      "checked_on": "2026-12-10"
+    }
+  ]
+}

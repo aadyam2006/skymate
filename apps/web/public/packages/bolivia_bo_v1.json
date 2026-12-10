@@ -6,11 +6,11 @@
     "country": "Bolivia",
     "region": null,
     "coverage_scope": "country",
-    "version": 2,
+    "version": 3,
     "schema_version": "1.0.0",
     "created_at": "2026-12-10T00:00:00Z",
-    "size_bytes": 139264,
-    "checksum_sha256": "030fce4b23c046bd2c1c2284bbcb70324daef23914b368c410ecd8dc8d11a010",
+    "size_bytes": 135168,
+    "checksum_sha256": "7bac71fe1ceaff776616f74c8dd39c7e40efb63d1f2f1933ec21def27e871874",
     "checksum_file": "bolivia_bo_v1.sqlite",
     "capabilities": {
       "offline_fts": true,
@@ -23,13 +23,13 @@
     "tagline": "Bolivia: country-wide travel guide",
     "summary": "Bolivia is a beautiful, geographically rich, and multiethnic country in the heart of South America , visited for its stunning mountain landscapes and vibrant indigenous culture",
     "currency": {
-      "name": "Check local currency information",
-      "code": "",
+      "name": "Boliviano",
+      "code": "BOB",
       "symbol": "—",
       "tipping_culture": "Tipping customs vary by service and region; check the bill and ask locally."
     },
-    "language": "See linked country guide",
-    "timezone": "Check local time information",
+    "language": "Spanish, Aymara, Quechua",
+    "timezone": "UTC−04:00",
     "emergency_numbers": {},
     "cultural_dos_and_donts": {
       "dos": [
@@ -502,38 +502,6 @@
       "translated": "Perdí la cartera/billetera.",
       "phonetic": "pehr-DEE lah kahr-TEH-rah / bee-yeh-TEH-rah",
       "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
-    },
-    {
-      "id": "phrase_i_m_sick",
-      "category": "Problems",
-      "english": "I'm sick",
-      "translated": "Estoy enfermo/a.",
-      "phonetic": "ehs-TOY ehn-FEHR-moh/mah",
-      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
-    },
-    {
-      "id": "phrase_i_ve_been_injured",
-      "category": "Problems",
-      "english": "I've been injured",
-      "translated": "Estoy herido/a.",
-      "phonetic": "ehs-TOY heh-REE-doh/dah",
-      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
-    },
-    {
-      "id": "phrase_i_need_a_doctor",
-      "category": "Problems",
-      "english": "I need a doctor",
-      "translated": "Necesito un médico.",
-      "phonetic": "neh-seh-SEE-toh OON MEH-dee-coh",
-      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
-    },
-    {
-      "id": "phrase_can_i_use_your_phone",
-      "category": "Problems",
-      "english": "Can I use your phone?",
-      "translated": "¿Puedo usar su teléfono?",
-      "phonetic": "PWEH-doh oo-SAHR soo teh-LEH-foh-noh?",
-      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
     }
   ],
   "quizzes": [
@@ -773,6 +741,15 @@
       "publisher": "Wikimedia Commons",
       "url": "https://commons.wikimedia.org/wiki/File:Pique_macho.jpg",
       "checked_on": "2026-12-10"
+    },
+    {
+      "id": "country_metadata_reference",
+      "title": "CountryInfo and pycountry reference data",
+      "publisher": "CountryInfo contributors; pycountry contributors",
+      "url": "https://github.com/porimol/countryinfo",
+      "history_url": "https://github.com/porimol/countryinfo/commits/main",
+      "license": "CountryInfo MIT; ISO reference values from pycountry",
+      "changes_made": "Country currency code, language code and timezone fields copied from packaged reference data; confirm before travel."
     }
   ]
 }

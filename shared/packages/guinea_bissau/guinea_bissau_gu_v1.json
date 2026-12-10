@@ -6,11 +6,11 @@
     "country": "Guinea-Bissau",
     "region": null,
     "coverage_scope": "country",
-    "version": 2,
+    "version": 4,
     "schema_version": "1.0.0",
     "created_at": "2026-12-10T00:00:00Z",
     "size_bytes": 126976,
-    "checksum_sha256": "4f98f398a544f48715c504c6148fed5c0e5c3a5359b3ad0f475ba8b08943f1f9",
+    "checksum_sha256": "a43fc2a692b2d0f864460b4e02e7bf1bab2c9c9e671ad239c7d84c989905d783",
     "checksum_file": "guinea_bissau_gu_v1.sqlite",
     "capabilities": {
       "offline_fts": true,
@@ -23,13 +23,13 @@
     "tagline": "Guinea-Bissau: country-wide travel guide",
     "summary": "Guinea-Bissau is an off-the-beaten-path destination on the west coast of Africa. It is primarily an agricultural and fishing country of just over 2 million people (2023). This former Portuguese colony is one of the poorest countries in the world. Most tourists come to visit the Bijagós (Bissagos) Archipelago, said to be the most beautiful islands in Africa",
     "currency": {
-      "name": "Check local currency information",
-      "code": "",
+      "name": "CFA Franc BCEAO",
+      "code": "XOF",
       "symbol": "—",
       "tipping_culture": "Tipping customs vary by service and region; check the bill and ask locally."
     },
-    "language": "See linked country guide",
-    "timezone": "Check local time information",
+    "language": "Portuguese",
+    "timezone": "UTC",
     "emergency_numbers": {},
     "cultural_dos_and_donts": {
       "dos": [
@@ -252,7 +252,80 @@
       }
     }
   ],
-  "foods": [],
+  "foods": [
+    {
+      "id": "arroz_com_iogurte",
+      "name": "Arroz com iogurte",
+      "category": "Local food",
+      "description": "Arroz com iogurte is listed as a local food in the cited cuisine reference. Recipes and ingredients vary by region and cook.",
+      "where_to_try": "Ask at local restaurants or markets; availability varies by region and season.",
+      "dietary_notes": "Ingredients and cross-contact vary by recipe and venue. Ask staff about allergens and preparation.",
+      "source_id": "wikipedia_cuisine"
+    },
+    {
+      "id": "caldo_de_mancarra",
+      "name": "Caldo de mancarra",
+      "category": "Local food",
+      "description": "Caldo de mancarra is listed as a local food in the cited cuisine reference. Recipes and ingredients vary by region and cook.",
+      "where_to_try": "Ask at local restaurants or markets; availability varies by region and season.",
+      "dietary_notes": "Ingredients and cross-contact vary by recipe and venue. Ask staff about allergens and preparation.",
+      "source_id": "wikipedia_cuisine"
+    },
+    {
+      "id": "caldo_de_tchebem",
+      "name": "Caldo de Tchebem",
+      "category": "Local food",
+      "description": "Caldo de Tchebem is listed as a local food in the cited cuisine reference. Recipes and ingredients vary by region and cook.",
+      "where_to_try": "Ask at local restaurants or markets; availability varies by region and season.",
+      "dietary_notes": "Ingredients and cross-contact vary by recipe and venue. Ask staff about allergens and preparation.",
+      "source_id": "wikipedia_cuisine"
+    },
+    {
+      "id": "yassa",
+      "name": "yassa",
+      "category": "Local food",
+      "description": "yassa is listed as a local food in the cited cuisine reference. Recipes and ingredients vary by region and cook.",
+      "where_to_try": "Ask at local restaurants or markets; availability varies by region and season.",
+      "dietary_notes": "Ingredients and cross-contact vary by recipe and venue. Ask staff about allergens and preparation.",
+      "source_id": "wikipedia_cuisine"
+    },
+    {
+      "id": "cafriela",
+      "name": "cafriela",
+      "category": "Local food",
+      "description": "cafriela is listed as a local food in the cited cuisine reference. Recipes and ingredients vary by region and cook.",
+      "where_to_try": "Ask at local restaurants or markets; availability varies by region and season.",
+      "dietary_notes": "Ingredients and cross-contact vary by recipe and venue. Ask staff about allergens and preparation.",
+      "source_id": "sky_mate_editorial"
+    },
+    {
+      "id": "chab_u_rice",
+      "name": "chabéu rice",
+      "category": "Local food",
+      "description": "chabéu rice is listed as a local food in the cited cuisine reference. Recipes and ingredients vary by region and cook.",
+      "where_to_try": "Ask at local restaurants or markets; availability varies by region and season.",
+      "dietary_notes": "Ingredients and cross-contact vary by recipe and venue. Ask staff about allergens and preparation.",
+      "source_id": "sky_mate_editorial"
+    },
+    {
+      "id": "grilled_oysters",
+      "name": "grilled oysters",
+      "category": "Local food",
+      "description": "grilled oysters is listed as a local food in the cited cuisine reference. Recipes and ingredients vary by region and cook.",
+      "where_to_try": "Ask at local restaurants or markets; availability varies by region and season.",
+      "dietary_notes": "Ingredients and cross-contact vary by recipe and venue. Ask staff about allergens and preparation.",
+      "source_id": "sky_mate_editorial"
+    },
+    {
+      "id": "cashew_fruit_juice",
+      "name": "cashew fruit juice",
+      "category": "Local food",
+      "description": "cashew fruit juice is listed as a local food in the cited cuisine reference. Recipes and ingredients vary by region and cook.",
+      "where_to_try": "Ask at local restaurants or markets; availability varies by region and season.",
+      "dietary_notes": "Ingredients and cross-contact vary by recipe and venue. Ask staff about allergens and preparation.",
+      "source_id": "sky_mate_editorial"
+    }
+  ],
   "phrases": [
     {
       "id": "phrase_a_am_an_am_an",
@@ -348,38 +421,6 @@
       "english": "TOILET/RESTROOM",
       "translated": "Casa de banho ( KAH-zuh d(ih) BUH-nyoo , /ˈka.zɐ dɨ ˈbɐ.ɲu/)",
       "phonetic": "KAH-zuh d(ih) BUH-nyoo",
-      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
-    },
-    {
-      "id": "phrase_leave_me_alone",
-      "category": "Problems",
-      "english": "Leave me alone!",
-      "translated": "Deixe-me em paz! ( DAY-sh(ih)-m(ih) ehm pahsh! , /ˈdɐj.ʃɨ mɨ ɐ̃j ˈpaʃ/)",
-      "phonetic": "DAY-sh(ih)-m(ih) ehm pahsh!",
-      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
-    },
-    {
-      "id": "phrase_don_t_touch_me",
-      "category": "Problems",
-      "english": "Don't touch me!",
-      "translated": "Não me toque! ( nuhnw m(ih) TOH-k(ih)! , /ˈnɐ̃w mɨ ˈto.kɨ/)",
-      "phonetic": "nuhnw m(ih) TOH-k(ih)!",
-      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
-    },
-    {
-      "id": "phrase_i_ll_call_the_police",
-      "category": "Problems",
-      "english": "I'll call the police",
-      "translated": "Vou chamar a polícia.",
-      "phonetic": "voh shuh-MAHR uh poo-LEE-see-uh",
-      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
-    },
-    {
-      "id": "phrase_stop_thief",
-      "category": "Problems",
-      "english": "Stop! Thief!",
-      "translated": "Pára! Ladrão!",
-      "phonetic": "PAH-ruh luh-DRUHNW",
       "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
     }
   ],
@@ -607,6 +648,33 @@
       "title": "Wikimedia Commons image: BISSAU.jpg",
       "publisher": "Wikimedia Commons",
       "url": "https://commons.wikimedia.org/wiki/File:BISSAU.jpg",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "country_metadata_reference",
+      "title": "CountryInfo and pycountry reference data",
+      "publisher": "CountryInfo contributors; pycountry contributors",
+      "url": "https://github.com/porimol/countryinfo",
+      "history_url": "https://github.com/porimol/countryinfo/commits/main",
+      "license": "CountryInfo MIT; ISO reference values from pycountry",
+      "changes_made": "Country currency code, language code and timezone fields copied from packaged reference data; confirm before travel."
+    },
+    {
+      "id": "wikipedia_cuisine",
+      "title": "Wikipedia: Bissau-Guinean cuisine",
+      "publisher": "Wikipedia contributors",
+      "url": "https://en.wikipedia.org/wiki/Bissau-Guinean_cuisine",
+      "history_url": "https://en.wikipedia.org/w/index.php?title=Bissau-Guinean_cuisine&action=history",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "changes_made": "Selected local dish names were structured for the offline guide.",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "sky_mate_editorial",
+      "title": "SkyMate editorial food entries",
+      "publisher": "SkyMate",
+      "changes_made": "Original short food guide entries; descriptions avoid venue, price and recipe claims.",
       "checked_on": "2026-12-10"
     }
   ]

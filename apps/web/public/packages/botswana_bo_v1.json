@@ -6,11 +6,11 @@
     "country": "Botswana",
     "region": null,
     "coverage_scope": "country",
-    "version": 2,
+    "version": 3,
     "schema_version": "1.0.0",
     "created_at": "2026-12-10T00:00:00Z",
     "size_bytes": 131072,
-    "checksum_sha256": "93303d51dd58f14898b04827264dc092f6aede8d77b6540b349d1e8c0ffee307",
+    "checksum_sha256": "dac452d826f0b88731d68bd7bca450a5a55dba94972bf79ed7700933017d7e24",
     "checksum_file": "botswana_bo_v1.sqlite",
     "capabilities": {
       "offline_fts": true,
@@ -23,13 +23,13 @@
     "tagline": "Botswana: country-wide travel guide",
     "summary": "Botswana is a landlocked country in Southern Africa , completely surrounded by four countries: Namibia , South Africa , Zambia , and Zimbabwe . Botswana is a true gem among African nations, boasting a remarkable level of wealth and tranquility that few other countries on the continent can match. With its high standard of living and extremely low crime rates, Botswana has established itself as an oasis of stability amidst the many challenges faced by its neighbours. But Botswana is much more than just a peaceful haven. This captivating country is also home to a wealth of attractions that are sure to delight any traveller. From the stunning Tsodilo Hills and Chobe National Park to the Moremi Game Reserve in the Okavango Delta and the Central Kalahari Game Reserve, there is no shortage of natural wonders to explore",
     "currency": {
-      "name": "Check local currency information",
-      "code": "",
+      "name": "Pula",
+      "code": "BWP",
       "symbol": "—",
       "tipping_culture": "Tipping customs vary by service and region; check the bill and ask locally."
     },
-    "language": "See linked country guide",
-    "timezone": "Check local time information",
+    "language": "English, Tswana",
+    "timezone": "UTC+02:00",
     "emergency_numbers": {},
     "cultural_dos_and_donts": {
       "dos": [
@@ -359,6 +359,15 @@
       "where_to_try": "Look for bogobe jwa lerotse at restaurants and markets in Botswana; individual listings change.",
       "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
       "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "ditloo",
+      "name": "ditloo",
+      "category": "Local food",
+      "description": "ditloo is listed as a local food in the cited cuisine reference. Recipes and ingredients vary by region and cook.",
+      "where_to_try": "Ask at local restaurants or markets; availability varies by region and season.",
+      "dietary_notes": "Ingredients and cross-contact vary by recipe and venue. Ask staff about allergens and preparation.",
+      "source_id": "wikipedia_cuisine"
     }
   ],
   "phrases": [
@@ -687,6 +696,26 @@
       "title": "Wikimedia Commons image: Pap Ndiaye (cropped 1-1).jpg",
       "publisher": "Wikimedia Commons",
       "url": "https://commons.wikimedia.org/wiki/File:Pap_Ndiaye_(cropped_1-1).jpg",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "country_metadata_reference",
+      "title": "CountryInfo and pycountry reference data",
+      "publisher": "CountryInfo contributors; pycountry contributors",
+      "url": "https://github.com/porimol/countryinfo",
+      "history_url": "https://github.com/porimol/countryinfo/commits/main",
+      "license": "CountryInfo MIT; ISO reference values from pycountry",
+      "changes_made": "Country currency code, language code and timezone fields copied from packaged reference data; confirm before travel."
+    },
+    {
+      "id": "wikipedia_cuisine",
+      "title": "Wikipedia: Botswana cuisine",
+      "publisher": "Wikipedia contributors",
+      "url": "https://en.wikipedia.org/wiki/Botswana_cuisine",
+      "history_url": "https://en.wikipedia.org/w/index.php?title=Botswana_cuisine&action=history",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "changes_made": "Selected local dish names were structured for the offline guide.",
       "checked_on": "2026-12-10"
     }
   ]

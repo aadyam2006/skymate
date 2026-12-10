@@ -6,11 +6,11 @@
     "country": "Ecuador",
     "region": null,
     "coverage_scope": "country",
-    "version": 2,
+    "version": 4,
     "schema_version": "1.0.0",
     "created_at": "2026-12-10T00:00:00Z",
-    "size_bytes": 126976,
-    "checksum_sha256": "e29e6b69c25f5ebc271a13039796a901f4a766e0eed5ac816aedb14baaee7dd0",
+    "size_bytes": 122880,
+    "checksum_sha256": "4ada2d4e4e23726a6a29427efd4e5ad8f3865e9d9249e357c532f7f8b73a2f87",
     "checksum_file": "ecuador_ec_v1.sqlite",
     "capabilities": {
       "offline_fts": true,
@@ -23,13 +23,13 @@
     "tagline": "Ecuador: country-wide travel guide",
     "summary": "Ecuador is a country on the Equator in northwestern South America . Several places in the country have been declared UNESCO World Heritage Sites , including the Galapagos Islands and the cities of Quito and Cuenca , which lie in the Andes that run from north to south through the country. The Ecuadorian Andes are also home to some of the highest active volcanoes such as the Cotopaxi",
     "currency": {
-      "name": "Check local currency information",
-      "code": "",
-      "symbol": "—",
+      "name": "US Dollar",
+      "code": "USD",
+      "symbol": "$",
       "tipping_culture": "Tipping customs vary by service and region; check the bill and ask locally."
     },
-    "language": "See linked country guide",
-    "timezone": "Check local time information",
+    "language": "Spanish",
+    "timezone": "UTC−06:00, UTC−05:00",
     "emergency_numbers": {},
     "cultural_dos_and_donts": {
       "dos": [
@@ -292,22 +292,19 @@
   ],
   "foods": [
     {
-      "id": "almuerzo",
-      "name": "almuerzo",
-      "category": "Local food",
-      "description": "If you're on a budget, your best bet for a good and local meal is to order an (lunch) or a merienda (dinner). These normally consist of a soup, a meat main course and a dessert for $1-2",
-      "where_to_try": "Look for almuerzo at restaurants and markets in Ecuador; individual listings change.",
-      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
-      "source_id": "wikivoyage_country"
-    },
-    {
       "id": "merienda",
       "name": "merienda",
       "category": "Local food",
       "description": "If you're on a budget, your best bet for a good and local meal is to order an almuerzo (lunch) or a (dinner). These normally consist of a soup, a meat main course and a dessert for $1-2",
       "where_to_try": "Look for merienda at restaurants and markets in Ecuador; individual listings change.",
       "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
-      "source_id": "wikivoyage_country"
+      "source_id": "wikivoyage_country",
+      "image_asset": "images/merienda.webp",
+      "image_author": "Pipirafa",
+      "image_license": "CC BY-SA 4.0",
+      "image_license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "image_source_url": "https://commons.wikimedia.org/wiki/File:Merienda_rica.jpg",
+      "image_credit": "Pipirafa, CC BY-SA 4.0; “Merienda rica.jpg” — https://commons.wikimedia.org/wiki/File:Merienda_rica.jpg; license: https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "locro_de_papa",
@@ -468,38 +465,6 @@
       "english": "I lost my wallet",
       "translated": "Perdí la cartera/billetera.",
       "phonetic": "pehr-DEE lah kahr-TEH-rah / bee-yeh-TEH-rah",
-      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
-    },
-    {
-      "id": "phrase_i_m_sick",
-      "category": "Problems",
-      "english": "I'm sick",
-      "translated": "Estoy enfermo/a.",
-      "phonetic": "ehs-TOY ehn-FEHR-moh/mah",
-      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
-    },
-    {
-      "id": "phrase_i_ve_been_injured",
-      "category": "Problems",
-      "english": "I've been injured",
-      "translated": "Estoy herido/a.",
-      "phonetic": "ehs-TOY heh-REE-doh/dah",
-      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
-    },
-    {
-      "id": "phrase_i_need_a_doctor",
-      "category": "Problems",
-      "english": "I need a doctor",
-      "translated": "Necesito un médico.",
-      "phonetic": "neh-seh-SEE-toh OON MEH-dee-coh",
-      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
-    },
-    {
-      "id": "phrase_can_i_use_your_phone",
-      "category": "Problems",
-      "english": "Can I use your phone?",
-      "translated": "¿Puedo usar su teléfono?",
-      "phonetic": "PWEH-doh oo-SAHR soo teh-LEH-foh-noh?",
       "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
     }
   ],
@@ -712,6 +677,22 @@
       "title": "Wikimedia Commons image: Tarjeta ciudad Quito.png",
       "publisher": "Wikimedia Commons",
       "url": "https://commons.wikimedia.org/wiki/File:Tarjeta_ciudad_Quito.png",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "country_metadata_reference",
+      "title": "CountryInfo and pycountry reference data",
+      "publisher": "CountryInfo contributors; pycountry contributors",
+      "url": "https://github.com/porimol/countryinfo",
+      "history_url": "https://github.com/porimol/countryinfo/commits/main",
+      "license": "CountryInfo MIT; ISO reference values from pycountry",
+      "changes_made": "Country currency code, language code and timezone fields copied from packaged reference data; confirm before travel."
+    },
+    {
+      "id": "image_merienda",
+      "title": "Wikimedia Commons image: Merienda rica.jpg",
+      "publisher": "Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:Merienda_rica.jpg",
       "checked_on": "2026-12-10"
     }
   ]

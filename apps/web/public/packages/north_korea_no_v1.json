@@ -1,0 +1,730 @@
+{
+  "manifest": {
+    "package_id": "north_korea_no_v1",
+    "destination_id": "north_korea",
+    "name": "North Korea",
+    "country": "North Korea",
+    "region": null,
+    "coverage_scope": "country",
+    "version": 3,
+    "schema_version": "1.0.0",
+    "created_at": "2026-12-10T00:00:00Z",
+    "size_bytes": 131072,
+    "checksum_sha256": "20b7646e918a5a79abb830247522db9c7d9111c6105aafc8373d7da750a4eb68",
+    "checksum_file": "north_korea_no_v1.sqlite",
+    "capabilities": {
+      "offline_fts": true,
+      "offline_maps": true,
+      "audio_phrases": false
+    },
+    "content_license": "CC BY-SA 4.0 for reused Wikivoyage text; see content_sources for attribution and history links."
+  },
+  "overview": {
+    "tagline": "North Korea: country-wide travel guide",
+    "summary": "North Korea ( Korean : 조선 Chosŏn ), officially the Democratic People's Republic of Korea or DPRK (조선민주주의인민공화국, Chosŏn Minjujuŭi Inmin Konghwaguk ), is the world's most isolated country and has usually been referred to as the \"Hermit Kingdom\". It's on the Korean Peninsula in East Asia , which has been divided between North and South Korea since the 1950s",
+    "currency": {
+      "name": "North Korean Won",
+      "code": "KPW",
+      "symbol": "—",
+      "tipping_culture": "Tipping customs vary by service and region; check the bill and ask locally."
+    },
+    "language": "Korean",
+    "timezone": "UTC+09:00",
+    "emergency_numbers": {},
+    "cultural_dos_and_donts": {
+      "dos": [
+        "Follow posted guidance at cultural, religious and protected sites.",
+        "Ask permission before photographing people or private places."
+      ],
+      "donts": [
+        "Do not enter sacred, protected or private areas without permission.",
+        "Check current local travel and safety guidance before setting out."
+      ]
+    }
+  },
+  "landmarks": [
+    {
+      "id": "pyongyang",
+      "name": "Pyongyang",
+      "category": "City in the country guide",
+      "neighborhood": "North Korea",
+      "description": "(평양) — the capital city and the former capital of Goguryeo during the Three Kingdoms period",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "North Korea",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 39.019,
+        "lng": 125.738
+      },
+      "image_asset": "images/pyongyang.webp",
+      "image_author": "ASDFGHJ ( talk )",
+      "image_license": "CC BY-SA 2.0",
+      "image_license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+      "image_source_url": "https://commons.wikimedia.org/wiki/File:Pyongyang_montage.png",
+      "image_credit": "ASDFGHJ ( talk ), CC BY-SA 2.0; “Pyongyang montage.png” — https://commons.wikimedia.org/wiki/File:Pyongyang_montage.png; license: https://creativecommons.org/licenses/by-sa/2.0"
+    },
+    {
+      "id": "chongjin",
+      "name": "Chongjin",
+      "category": "City in the country guide",
+      "neighborhood": "North Korea",
+      "description": "(청진) — Industrial city in the North East, very rarely visited by tourists",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "North Korea",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 41.783,
+        "lng": 129.766
+      }
+    },
+    {
+      "id": "hamhung",
+      "name": "Hamhung",
+      "category": "City in the country guide",
+      "neighborhood": "North Korea",
+      "description": "(함흥) — Northern city, also rarely on official travel itineraries",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "North Korea",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 39.916,
+        "lng": 127.533
+      }
+    },
+    {
+      "id": "kaechon",
+      "name": "Kaechon",
+      "category": "City in the country guide",
+      "neighborhood": "North Korea",
+      "description": "(개천) — home of the Songam Cavern",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "North Korea",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 39.698,
+        "lng": 125.906
+      }
+    },
+    {
+      "id": "kaesong",
+      "name": "Kaesong",
+      "category": "City in the country guide",
+      "neighborhood": "North Korea",
+      "description": "(개성) — former capital during the Goryeo dynasty",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "North Korea",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 37.966,
+        "lng": 126.55
+      }
+    },
+    {
+      "id": "nampho",
+      "name": "Nampho",
+      "category": "City in the country guide",
+      "neighborhood": "North Korea",
+      "description": "(남포) — industrial centre and port on the western coast",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "North Korea",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 38.733,
+        "lng": 125.4
+      }
+    },
+    {
+      "id": "rason",
+      "name": "Rason",
+      "category": "City in the country guide",
+      "neighborhood": "North Korea",
+      "description": "(라선) — Free trade zone on the Russian border, complete with casino",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "North Korea",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 42.344,
+        "lng": 130.384
+      }
+    },
+    {
+      "id": "sinuiju",
+      "name": "Sinuiju",
+      "category": "City in the country guide",
+      "neighborhood": "North Korea",
+      "description": "(신의주) — bleak industrial city right on the border with China. Probably the easiest ways to look into the country from the outside",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "North Korea",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 40.1,
+        "lng": 124.4
+      }
+    },
+    {
+      "id": "wonsan",
+      "name": "Wonsan",
+      "category": "City in the country guide",
+      "neighborhood": "North Korea",
+      "description": "(원산) — East coast port city slowly opening to tourists, and it has the first ski resort in the country",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "North Korea",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 39.147,
+        "lng": 127.446
+      }
+    },
+    {
+      "id": "kumgangsan",
+      "name": "Kumgangsan",
+      "category": "Region in the country guide",
+      "neighborhood": "North Korea",
+      "description": "(금강산) — the scenic Diamond Mountain",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "North Korea",
+        "region",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 38.688056,
+        "lng": 128.200278
+      }
+    },
+    {
+      "id": "myohyangsan",
+      "name": "Myohyangsan",
+      "category": "Region in the country guide",
+      "neighborhood": "North Korea",
+      "description": "(묘향산) — this Mysterious Fragrant Mountain is one of the North's best hiking spots",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "North Korea",
+        "region",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 40.018611,
+        "lng": 126.333056
+      }
+    },
+    {
+      "id": "baekdu_mountains",
+      "name": "Baekdu Mountains",
+      "category": "Region in the country guide",
+      "neighborhood": "North Korea",
+      "description": "(백두산) — the tallest mountain in Korea and the Kim dynasty's mythical birthplace",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "North Korea",
+        "region",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 42.005556,
+        "lng": 128.055278
+      }
+    }
+  ],
+  "foods": [
+    {
+      "id": "hibachi",
+      "name": "Hibachi",
+      "category": "Local food",
+      "description": "The restaurant in the Haedanghwa Health Complex in Pyongyang",
+      "where_to_try": "Look for Hibachi at restaurants and markets in North Korea; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country",
+      "image_asset": "images/hibachi.webp",
+      "image_author": "DryPot",
+      "image_license": "CC BY 2.5",
+      "image_license_url": "https://creativecommons.org/licenses/by/2.5",
+      "image_source_url": "https://commons.wikimedia.org/wiki/File:Japanese_Edo_Naga_hibachi.jpg",
+      "image_credit": "DryPot, CC BY 2.5; “Japanese Edo Naga hibachi.jpg” — https://commons.wikimedia.org/wiki/File:Japanese_Edo_Naga_hibachi.jpg; license: https://creativecommons.org/licenses/by/2.5"
+    },
+    {
+      "id": "pueblo",
+      "name": "Pueblo",
+      "category": "Local food",
+      "description": "There are a few Western food options now in Pyongyang and these restaurants can usually be visited if arranged with the guides in advance. They will usually require additional payment though, unless you have discussed this already with your tour operator, as the costs are not included in the per diem fee charged by the Korean Travel Company. There are two Italian restaurants (one on Kwangbok Street which is near the",
+      "where_to_try": "Look for Pueblo at restaurants and markets in North Korea; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "p_y_ngyang_raengmy_n",
+      "name": "P'yŏngyang - raengmyŏn",
+      "category": "Local food",
+      "description": "P'yŏngyang - raengmyŏn is listed as a local food in the cited cuisine reference. Recipes and ingredients vary by region and cook.",
+      "where_to_try": "Ask at local restaurants or markets; availability varies by region and season.",
+      "dietary_notes": "Ingredients and cross-contact vary by recipe and venue. Ask staff about allergens and preparation.",
+      "source_id": "wikipedia_cuisine"
+    },
+    {
+      "id": "naengmyeon",
+      "name": "naengmyeon",
+      "category": "Local food",
+      "description": "naengmyeon is listed as a local food in the cited cuisine reference. Recipes and ingredients vary by region and cook.",
+      "where_to_try": "Ask at local restaurants or markets; availability varies by region and season.",
+      "dietary_notes": "Ingredients and cross-contact vary by recipe and venue. Ask staff about allergens and preparation.",
+      "source_id": "wikipedia_cuisine"
+    },
+    {
+      "id": "",
+      "name": "( 냉면 )",
+      "category": "Local food",
+      "description": "( 냉면 ) is listed as a local food in the cited cuisine reference. Recipes and ingredients vary by region and cook.",
+      "where_to_try": "Ask at local restaurants or markets; availability varies by region and season.",
+      "dietary_notes": "Ingredients and cross-contact vary by recipe and venue. Ask staff about allergens and preparation.",
+      "source_id": "wikipedia_cuisine"
+    },
+    {
+      "id": "raengmy_n",
+      "name": "raengmyŏn ( 랭면 )",
+      "category": "Local food",
+      "description": "raengmyŏn ( 랭면 ) is listed as a local food in the cited cuisine reference. Recipes and ingredients vary by region and cook.",
+      "where_to_try": "Ask at local restaurants or markets; availability varies by region and season.",
+      "dietary_notes": "Ingredients and cross-contact vary by recipe and venue. Ask staff about allergens and preparation.",
+      "source_id": "wikipedia_cuisine"
+    },
+    {
+      "id": "tongch_imi",
+      "name": "tongch'imi",
+      "category": "Local food",
+      "description": "tongch'imi is listed as a local food in the cited cuisine reference. Recipes and ingredients vary by region and cook.",
+      "where_to_try": "Ask at local restaurants or markets; availability varies by region and season.",
+      "dietary_notes": "Ingredients and cross-contact vary by recipe and venue. Ask staff about allergens and preparation.",
+      "source_id": "wikipedia_cuisine"
+    },
+    {
+      "id": "hoe_raengmy_n",
+      "name": "hoe raengmyŏn",
+      "category": "Local food",
+      "description": "hoe raengmyŏn is listed as a local food in the cited cuisine reference. Recipes and ingredients vary by region and cook.",
+      "where_to_try": "Ask at local restaurants or markets; availability varies by region and season.",
+      "dietary_notes": "Ingredients and cross-contact vary by recipe and venue. Ask staff about allergens and preparation.",
+      "source_id": "wikipedia_cuisine"
+    }
+  ],
+  "phrases": [
+    {
+      "id": "phrase_eo_o",
+      "category": "Travel basics",
+      "english": "eo (ŏ) ㅓ",
+      "translated": "like the \"uh\" in \"lust\"",
+      "phonetic": "like the \"uh\" in \"lust\"",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_eu_u",
+      "category": "Travel basics",
+      "english": "eu (ŭ) ㅡ",
+      "translated": "like 'i' in \"cous i n\", \"dozen\". Like the Turkish \"ı\", Polish \"y\" or Russian \"ы\". Kind of similar to the French \"eu\", but as a clearer, purer vowel sound",
+      "phonetic": "like 'i' in \"cous i n\", \"dozen\". Like the Turkish \"ı\", Polish \"y\" or Russian \"ы\". Kind of similar to the French \"eu\", but as a clearer, purer vowel sound",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_b_p",
+      "category": "Travel basics",
+      "english": "b (p) ㅂ",
+      "translated": "like 'p' in \"spit\"",
+      "phonetic": "unaspirated",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_p_p_ph",
+      "category": "Travel basics",
+      "english": "p (p', ph) ㅍ",
+      "translated": "like 'p' in \"pig\"",
+      "phonetic": "aspirated",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_yeo_nyeo",
+      "category": "Travel basics",
+      "english": "女 (여/녀 yeo/nyeo )",
+      "translated": "Women",
+      "phonetic": "Women",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_hello_formal",
+      "category": "Basics",
+      "english": "Hello. ( formal )",
+      "translated": "안녕하십니까. ( annyeonghasimnikka ) Common in North Korea, Yanbian, provincial South Korea",
+      "phonetic": "annyeonghasimnikka",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_hello",
+      "category": "Basics",
+      "english": "Hello",
+      "translated": "안녕하세요. ( annyeonghaseyo ) Common in South Korea. to older people or to the people to meet first",
+      "phonetic": "annyeonghaseyo",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_hello_informal",
+      "category": "Basics",
+      "english": "Hello. ( informal )",
+      "translated": "안녕. ( annyeong ) to your friend or younger people",
+      "phonetic": "annyeong",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_hello_on_the_phone",
+      "category": "Basics",
+      "english": "Hello. ( on the phone )",
+      "translated": "여보세요. ( yeoboseyo ) when you answer the phone",
+      "phonetic": "yeoboseyo",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_how_are_you",
+      "category": "Basics",
+      "english": "How are you?",
+      "translated": "어떻게 지내십니까?",
+      "phonetic": "eotteoke jinaesimnikka?",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_fine_thank_you",
+      "category": "Basics",
+      "english": "Fine, thank you",
+      "translated": "잘 지냅니다, 감사합니다.",
+      "phonetic": "jal jinaemnida, gamsahamnida",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_what_is_your_name",
+      "category": "Basics",
+      "english": "What is your name?",
+      "translated": "성함이 어떻게 되세요?",
+      "phonetic": "seonghami eotteoke doeseyo?",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    }
+  ],
+  "quizzes": [
+    {
+      "id": "north_korea_country_quiz_v1",
+      "title": "North Korea Places and Phrases Quiz",
+      "difficulty": "easy",
+      "questions": [
+        {
+          "id": "north_korea_q01",
+          "question": "Which destination is described this way: (평양) — the capital city and the former capital of Goguryeo during the Three Kingdoms period",
+          "options": [
+            "Pyongyang",
+            "Chongjin",
+            "Hamhung",
+            "Kaechon"
+          ],
+          "correct_index": 0,
+          "explanation": "Pyongyang: (평양) — the capital city and the former capital of Goguryeo during the Three Kingdoms period"
+        },
+        {
+          "id": "north_korea_q02",
+          "question": "Which destination is described this way: (청진) — Industrial city in the North East, very rarely visited by tourists",
+          "options": [
+            "Kaechon",
+            "Chongjin",
+            "Kaesong",
+            "Nampho"
+          ],
+          "correct_index": 1,
+          "explanation": "Chongjin: (청진) — Industrial city in the North East, very rarely visited by tourists"
+        },
+        {
+          "id": "north_korea_q03",
+          "question": "Which destination is described this way: (함흥) — Northern city, also rarely on official travel itineraries",
+          "options": [
+            "Kaechon",
+            "Nampho",
+            "Hamhung",
+            "Rason"
+          ],
+          "correct_index": 2,
+          "explanation": "Hamhung: (함흥) — Northern city, also rarely on official travel itineraries"
+        },
+        {
+          "id": "north_korea_q04",
+          "question": "Which destination is described this way: (개천) — home of the Songam Cavern",
+          "options": [
+            "Kaesong",
+            "Nampho",
+            "Sinuiju",
+            "Kaechon"
+          ],
+          "correct_index": 3,
+          "explanation": "Kaechon: (개천) — home of the Songam Cavern"
+        },
+        {
+          "id": "north_korea_q05",
+          "question": "Which destination is described this way: (개성) — former capital during the Goryeo dynasty",
+          "options": [
+            "Kaesong",
+            "Nampho",
+            "Rason",
+            "Sinuiju"
+          ],
+          "correct_index": 0,
+          "explanation": "Kaesong: (개성) — former capital during the Goryeo dynasty"
+        },
+        {
+          "id": "north_korea_q06",
+          "question": "Which destination is described this way: (남포) — industrial centre and port on the western coast",
+          "options": [
+            "Sinuiju",
+            "Nampho",
+            "Wonsan",
+            "Kumgangsan"
+          ],
+          "correct_index": 1,
+          "explanation": "Nampho: (남포) — industrial centre and port on the western coast"
+        },
+        {
+          "id": "north_korea_q07",
+          "question": "Which destination is described this way: (라선) — Free trade zone on the Russian border, complete with casino",
+          "options": [
+            "Sinuiju",
+            "Kumgangsan",
+            "Rason",
+            "Myohyangsan"
+          ],
+          "correct_index": 2,
+          "explanation": "Rason: (라선) — Free trade zone on the Russian border, complete with casino"
+        },
+        {
+          "id": "north_korea_q08",
+          "question": "Which destination is described this way: (신의주) — bleak industrial city right on the border with China. Probably the easiest ways to look into the country from the outside",
+          "options": [
+            "Wonsan",
+            "Kumgangsan",
+            "Baekdu Mountains",
+            "Sinuiju"
+          ],
+          "correct_index": 3,
+          "explanation": "Sinuiju: (신의주) — bleak industrial city right on the border with China. Probably the easiest ways to look into the country from the outside"
+        },
+        {
+          "id": "north_korea_q09",
+          "question": "Which destination is described this way: (원산) — East coast port city slowly opening to tourists, and it has the first ski resort in the country",
+          "options": [
+            "Wonsan",
+            "Kumgangsan",
+            "Myohyangsan",
+            "Baekdu Mountains"
+          ],
+          "correct_index": 0,
+          "explanation": "Wonsan: (원산) — East coast port city slowly opening to tourists, and it has the first ski resort in the country"
+        },
+        {
+          "id": "north_korea_q10",
+          "question": "Which destination is described this way: (금강산) — the scenic Diamond Mountain",
+          "options": [
+            "Baekdu Mountains",
+            "Kumgangsan",
+            "Pyongyang",
+            "Chongjin"
+          ],
+          "correct_index": 1,
+          "explanation": "Kumgangsan: (금강산) — the scenic Diamond Mountain"
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "id": "fact_01",
+      "topic": "Country context",
+      "fact": "Archaeological finds of prehistoric toolmaking on the Korean Peninsula date back to 70,000 BC with the first pottery found around 8000 BC. Comb-pattern pottery culture peaked around 3500-2000 BC"
+    },
+    {
+      "id": "fact_02",
+      "topic": "Country context",
+      "fact": "Legend has it that Korea began with the founding of Gojoseon (also called Ancient Chosun ) by the legendary Dangun in 2333 BC. Archeological and contemporaneous written records of Gojoseon as a kingdom date back to around 7th-4th century BC. Gojoseon was eventually defeated by the Chinese Han Dynasty in 108 BC and its territories were governed by four Chinese commanderies, but this did not last"
+    },
+    {
+      "id": "fact_03",
+      "topic": "Country context",
+      "fact": "Unified Silla was replaced by the Goryeo (also called Koryo ) dynasty, from which the modern name \"Korea\" derives. One highlight of the Goryeo dynasty was that in 1234 the world's first metal movable type was invented by a Korean named Choe Yun-ui (200 years before Gutenberg's printing press)"
+    },
+    {
+      "id": "fact_04",
+      "topic": "Country context",
+      "fact": "Buddhist learning spread during this time and the former Baekje and Goguryeo leaders were treated well. The kingdom saw relative peace until the 8th and 9th centuries when clan leaders led uprisings and toppled the Silla, establishing the Goryeo Dynasty from which the name \"Korea\" was derived by Westerners. During this period, the nation suffered Mongol invasions, which led to unrest and the"
+    },
+    {
+      "id": "fact_05",
+      "topic": "Country context",
+      "fact": "The Joseon Dynasty was one of the longest-running dynasties in the world (512 years), ruling from 1392 until 1910. King Sejong the Great' s rule was especially celebrated, as he helped create the Korean script, choson'gul , which allowed even the commoners to become literate. He also expanded the nation's military power to drive out Japanese pirates and northern nomads and regain territories that"
+    },
+    {
+      "id": "fact_06",
+      "topic": "Country context",
+      "fact": "Rapid modernisation stirred by the Second Industrial Revolution created tension between China and Japan as they felt the pressures of Western expansionism, each wanting to extend their influence over Korea. Ensuing wars between Japan, China and Russia led to increasing Japanese influence over the peninsula, resulting in Korea's status as a vassal state of Imperial China ending in 1895, and Japan"
+    },
+    {
+      "id": "fact_07",
+      "topic": "Country context",
+      "fact": "Japan ruled Korea as a colony until its defeat in World War II in 1945. During that period, the Japanese committed numerous atrocities including massacres, and forced many Korean women to become \"comfort women\", sex slaves in Japanese military brothels. Moreover, Japan instituted a cultural assimilation policy, forcing the Koreans to adopt Japanese names, and forbidding them from speaking the"
+    },
+    {
+      "id": "fact_08",
+      "topic": "Country context",
+      "fact": "Japan was forced to give up control of all its colonies after is defeat in World War II in 1945, and the Allied Powers divided Korea along the 38th Parallel, with the Soviet Union occupying the northern half and the United States occupying the southern half. The divide was supposed to be temporary; however, the political power struggle between the two nations to gain influence over the unified"
+    }
+  ],
+  "hotels": [
+    {
+      "id": "base_pyongyang",
+      "name": "Suggested base area: Pyongyang",
+      "neighborhood": "Pyongyang",
+      "tier": "Area suggestion, not a hotel listing",
+      "price_night": "Rates and availability vary by property; check providers directly.",
+      "description": "Pyongyang is one of the guide-listed cities to consider as a base. Compare location, transport and current reviews.",
+      "tips": "Verify current prices and availability with the property or booking provider."
+    },
+    {
+      "id": "base_chongjin",
+      "name": "Suggested base area: Chongjin",
+      "neighborhood": "Chongjin",
+      "tier": "Area suggestion, not a hotel listing",
+      "price_night": "Rates and availability vary by property; check providers directly.",
+      "description": "Chongjin is one of the guide-listed cities to consider as a base. Compare location, transport and current reviews.",
+      "tips": "Verify current prices and availability with the property or booking provider."
+    },
+    {
+      "id": "base_hamhung",
+      "name": "Suggested base area: Hamhung",
+      "neighborhood": "Hamhung",
+      "tier": "Area suggestion, not a hotel listing",
+      "price_night": "Rates and availability vary by property; check providers directly.",
+      "description": "Hamhung is one of the guide-listed cities to consider as a base. Compare location, transport and current reviews.",
+      "tips": "Verify current prices and availability with the property or booking provider."
+    }
+  ],
+  "airports": [],
+  "content_sources": [
+    {
+      "id": "wikivoyage_country",
+      "title": "Wikivoyage: North Korea country guide and revision history",
+      "publisher": "Wikivoyage contributors",
+      "url": "https://en.wikivoyage.org/wiki/North_Korea",
+      "history_url": "https://en.wikivoyage.org/w/index.php?title=North_Korea&action=history",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "changes_made": "Selected entries and descriptions were shortened and structured into an offline guide.",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "wikivoyage_phrasebook",
+      "title": "Wikivoyage phrasebook: Korean phrasebook",
+      "publisher": "Wikivoyage contributors",
+      "url": "https://en.wikivoyage.org/wiki/Korean_phrasebook",
+      "history_url": "https://en.wikivoyage.org/w/index.php?title=Korean_phrasebook&action=history",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "changes_made": "Selected phrasebook entries were shortened and structured for offline use.",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "image_pyongyang",
+      "title": "Wikimedia Commons image: Pyongyang montage.png",
+      "publisher": "Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:Pyongyang_montage.png",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "image_hibachi",
+      "title": "Wikimedia Commons image: Japanese Edo Naga hibachi.jpg",
+      "publisher": "Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:Japanese_Edo_Naga_hibachi.jpg",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "country_metadata_reference",
+      "title": "CountryInfo and pycountry reference data",
+      "publisher": "CountryInfo contributors; pycountry contributors",
+      "url": "https://github.com/porimol/countryinfo",
+      "history_url": "https://github.com/porimol/countryinfo/commits/main",
+      "license": "CountryInfo MIT; ISO reference values from pycountry",
+      "changes_made": "Country currency code, language code and timezone fields copied from packaged reference data; confirm before travel."
+    },
+    {
+      "id": "wikipedia_cuisine",
+      "title": "Wikipedia: North Korean cuisine",
+      "publisher": "Wikipedia contributors",
+      "url": "https://en.wikipedia.org/wiki/North_Korean_cuisine",
+      "history_url": "https://en.wikipedia.org/w/index.php?title=North_Korean_cuisine&action=history",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "changes_made": "Selected local dish names were structured for the offline guide.",
+      "checked_on": "2026-12-10"
+    }
+  ]
+}

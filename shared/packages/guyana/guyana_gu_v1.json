@@ -6,11 +6,11 @@
     "country": "Guyana",
     "region": null,
     "coverage_scope": "country",
-    "version": 2,
+    "version": 4,
     "schema_version": "1.0.0",
     "created_at": "2026-12-10T00:00:00Z",
-    "size_bytes": 114688,
-    "checksum_sha256": "99c48ef2a10e31e44f74760cd7cd60ea2f7829edfd07910cff0792b1fbb17ae3",
+    "size_bytes": 126976,
+    "checksum_sha256": "690d8be66e573d53a7f26ee37718abfa8e27cc964811bd3ecaecd6037a1fc73a",
     "checksum_file": "guyana_gu_v1.sqlite",
     "capabilities": {
       "offline_fts": true,
@@ -23,13 +23,13 @@
     "tagline": "Guyana: country-wide travel guide",
     "summary": "Guyana is an English-speaking country where you can find untouched South American nature, amazing wildlife and birding experiences, rich culture and heritage, and a multiethnic Caribbean vibe. 90% of the population live along the coast, leaving the country's interior untouched, and to be explored",
     "currency": {
-      "name": "Check local currency information",
-      "code": "",
+      "name": "Guyana Dollar",
+      "code": "GYD",
       "symbol": "—",
       "tipping_culture": "Tipping customs vary by service and region; check the bill and ask locally."
     },
-    "language": "See linked country guide",
-    "timezone": "Check local time information",
+    "language": "English",
+    "timezone": "UTC−04:00",
     "emergency_numbers": {},
     "cultural_dos_and_donts": {
       "dos": [
@@ -292,22 +292,166 @@
   ],
   "foods": [
     {
-      "id": "lethem",
-      "name": "Lethem",
+      "id": "pepperpot",
+      "name": "pepperpot",
       "category": "Local food",
-      "description": "Chinese restaurants are common, with noodle dishes such as chow mein and lo mein along with meat and rice dishes. The growing Brazilian population have led to several outdoor BBQ restaurants and churrascarias opening in the capital and near the border in",
-      "where_to_try": "Look for Lethem at restaurants and markets in Guyana; individual listings change.",
-      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
-      "source_id": "wikivoyage_country",
-      "image_asset": "images/lethem.webp",
-      "image_author": "Larry D. Moore",
-      "image_license": "CC BY 4.0",
-      "image_license_url": "https://creativecommons.org/licenses/by/4.0",
-      "image_source_url": "https://commons.wikimedia.org/wiki/File:Jonathan_Lethem_2015.jpg",
-      "image_credit": "Larry D. Moore, CC BY 4.0; “Jonathan Lethem 2015.jpg” — https://commons.wikimedia.org/wiki/File:Jonathan_Lethem_2015.jpg; license: https://creativecommons.org/licenses/by/4.0"
+      "description": "pepperpot is listed as a local food in the cited cuisine reference. Recipes and ingredients vary by region and cook.",
+      "where_to_try": "Ask at local restaurants or markets; availability varies by region and season.",
+      "dietary_notes": "Ingredients and cross-contact vary by recipe and venue. Ask staff about allergens and preparation.",
+      "source_id": "sky_mate_editorial",
+      "image_asset": "images/pepperpot.webp",
+      "image_author": "Simon Abrams from Brooklyn, USA",
+      "image_license": "CC BY 2.0",
+      "image_license_url": "https://creativecommons.org/licenses/by/2.0",
+      "image_source_url": "https://commons.wikimedia.org/wiki/File:Pepperpot_(16135006279).jpg",
+      "image_credit": "Simon Abrams from Brooklyn, USA, CC BY 2.0; “Pepperpot (16135006279).jpg” — https://commons.wikimedia.org/wiki/File:Pepperpot_(16135006279).jpg; license: https://creativecommons.org/licenses/by/2.0"
+    },
+    {
+      "id": "metemgee",
+      "name": "metemgee",
+      "category": "Local food",
+      "description": "metemgee is listed as a local food in the cited cuisine reference. Recipes and ingredients vary by region and cook.",
+      "where_to_try": "Ask at local restaurants or markets; availability varies by region and season.",
+      "dietary_notes": "Ingredients and cross-contact vary by recipe and venue. Ask staff about allergens and preparation.",
+      "source_id": "sky_mate_editorial"
+    },
+    {
+      "id": "cook_up_rice",
+      "name": "cook-up rice",
+      "category": "Local food",
+      "description": "cook-up rice is listed as a local food in the cited cuisine reference. Recipes and ingredients vary by region and cook.",
+      "where_to_try": "Ask at local restaurants or markets; availability varies by region and season.",
+      "dietary_notes": "Ingredients and cross-contact vary by recipe and venue. Ask staff about allergens and preparation.",
+      "source_id": "sky_mate_editorial"
+    },
+    {
+      "id": "garlic_pork",
+      "name": "garlic pork",
+      "category": "Local food",
+      "description": "garlic pork is listed as a local food in the cited cuisine reference. Recipes and ingredients vary by region and cook.",
+      "where_to_try": "Ask at local restaurants or markets; availability varies by region and season.",
+      "dietary_notes": "Ingredients and cross-contact vary by recipe and venue. Ask staff about allergens and preparation.",
+      "source_id": "sky_mate_editorial"
+    },
+    {
+      "id": "cassava_bread",
+      "name": "cassava bread",
+      "category": "Local food",
+      "description": "cassava bread is listed as a local food in the cited cuisine reference. Recipes and ingredients vary by region and cook.",
+      "where_to_try": "Ask at local restaurants or markets; availability varies by region and season.",
+      "dietary_notes": "Ingredients and cross-contact vary by recipe and venue. Ask staff about allergens and preparation.",
+      "source_id": "sky_mate_editorial"
+    },
+    {
+      "id": "pine_tart",
+      "name": "pine tart",
+      "category": "Local food",
+      "description": "pine tart is listed as a local food in the cited cuisine reference. Recipes and ingredients vary by region and cook.",
+      "where_to_try": "Ask at local restaurants or markets; availability varies by region and season.",
+      "dietary_notes": "Ingredients and cross-contact vary by recipe and venue. Ask staff about allergens and preparation.",
+      "source_id": "sky_mate_editorial"
+    },
+    {
+      "id": "black_cake",
+      "name": "black cake",
+      "category": "Local food",
+      "description": "black cake is listed as a local food in the cited cuisine reference. Recipes and ingredients vary by region and cook.",
+      "where_to_try": "Ask at local restaurants or markets; availability varies by region and season.",
+      "dietary_notes": "Ingredients and cross-contact vary by recipe and venue. Ask staff about allergens and preparation.",
+      "source_id": "sky_mate_editorial"
+    },
+    {
+      "id": "mauby",
+      "name": "mauby",
+      "category": "Local food",
+      "description": "mauby is listed as a local food in the cited cuisine reference. Recipes and ingredients vary by region and cook.",
+      "where_to_try": "Ask at local restaurants or markets; availability varies by region and season.",
+      "dietary_notes": "Ingredients and cross-contact vary by recipe and venue. Ask staff about allergens and preparation.",
+      "source_id": "sky_mate_editorial"
     }
   ],
-  "phrases": [],
+  "phrases": [
+    {
+      "id": "english_01",
+      "category": "English travel phrases",
+      "english": "Hello",
+      "translated": "Hello",
+      "phonetic": "",
+      "context_tip": "Use this polite opener when approaching a shop, hotel desk or resident."
+    },
+    {
+      "id": "english_02",
+      "category": "English travel phrases",
+      "english": "Could you help me, please?",
+      "translated": "Could you help me, please?",
+      "phonetic": "",
+      "context_tip": "A clear, courteous request for assistance."
+    },
+    {
+      "id": "english_03",
+      "category": "English travel phrases",
+      "english": "Thank you.",
+      "translated": "Thank you.",
+      "phonetic": "",
+      "context_tip": "A simple way to show appreciation after help or service."
+    },
+    {
+      "id": "english_04",
+      "category": "English travel phrases",
+      "english": "Excuse me.",
+      "translated": "Excuse me.",
+      "phonetic": "",
+      "context_tip": "Use before asking a question or politely getting someone’s attention."
+    },
+    {
+      "id": "english_05",
+      "category": "English travel phrases",
+      "english": "Where is the nearest restroom?",
+      "translated": "Where is the nearest restroom?",
+      "phonetic": "",
+      "context_tip": "Useful in public places; “toilet” is also widely understood."
+    },
+    {
+      "id": "english_06",
+      "category": "English travel phrases",
+      "english": "How much does this cost?",
+      "translated": "How much does this cost?",
+      "phonetic": "",
+      "context_tip": "Ask before buying; confirm whether the price is in local currency."
+    },
+    {
+      "id": "english_07",
+      "category": "English travel phrases",
+      "english": "Could I see the menu, please?",
+      "translated": "Could I see the menu, please?",
+      "phonetic": "",
+      "context_tip": "Useful when ordering at a restaurant or café."
+    },
+    {
+      "id": "english_08",
+      "category": "English travel phrases",
+      "english": "Is there a bus or ferry to ___?",
+      "translated": "Is there a bus or ferry to ___?",
+      "phonetic": "",
+      "context_tip": "Ask about the route and next departure; verify the schedule locally."
+    },
+    {
+      "id": "english_09",
+      "category": "English travel phrases",
+      "english": "Could you write the address down, please?",
+      "translated": "Could you write the address down, please?",
+      "phonetic": "",
+      "context_tip": "A written destination can help when arranging transport."
+    },
+    {
+      "id": "english_10",
+      "category": "English travel phrases",
+      "english": "I need a doctor. Where is the nearest clinic?",
+      "translated": "I need a doctor. Where is the nearest clinic?",
+      "phonetic": "",
+      "context_tip": "Use to ask for medical help; ask hotel or local staff to direct you."
+    }
+  ],
   "quizzes": [
     {
       "id": "guyana_country_quiz_v1",
@@ -533,6 +677,35 @@
       "title": "Wikimedia Commons image: Jonathan Lethem 2015.jpg",
       "publisher": "Wikimedia Commons",
       "url": "https://commons.wikimedia.org/wiki/File:Jonathan_Lethem_2015.jpg",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "country_metadata_reference",
+      "title": "CountryInfo and pycountry reference data",
+      "publisher": "CountryInfo contributors; pycountry contributors",
+      "url": "https://github.com/porimol/countryinfo",
+      "history_url": "https://github.com/porimol/countryinfo/commits/main",
+      "license": "CountryInfo MIT; ISO reference values from pycountry",
+      "changes_made": "Country currency code, language code and timezone fields copied from packaged reference data; confirm before travel."
+    },
+    {
+      "id": "skymate_english_travel_phrases",
+      "title": "SkyMate original English travel phrases",
+      "publisher": "SkyMate",
+      "changes_made": "Original practical English prompts for destinations where this offline dataset lists English as an official or commonly used language."
+    },
+    {
+      "id": "image_pepperpot",
+      "title": "Wikimedia Commons image: Pepperpot (16135006279).jpg",
+      "publisher": "Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:Pepperpot_(16135006279).jpg",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "sky_mate_editorial",
+      "title": "SkyMate editorial food entries",
+      "publisher": "SkyMate",
+      "changes_made": "Original short food guide entries; descriptions avoid venue, price and recipe claims.",
       "checked_on": "2026-12-10"
     }
   ]

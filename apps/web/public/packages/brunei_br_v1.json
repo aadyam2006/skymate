@@ -6,11 +6,11 @@
     "country": "Brunei",
     "region": null,
     "coverage_scope": "country",
-    "version": 2,
+    "version": 4,
     "schema_version": "1.0.0",
     "created_at": "2026-12-10T00:00:00Z",
-    "size_bytes": 143360,
-    "checksum_sha256": "e3a4037b23af35132ad473cd81d4ad9741be1935487757dace8fe0a49dc7ad3c",
+    "size_bytes": 126976,
+    "checksum_sha256": "5ef0f866e7e8345ae78d3948a52f32ff33cf67761675b0c6c832746bf1fd7a45",
     "checksum_file": "brunei_br_v1.sqlite",
     "capabilities": {
       "offline_fts": true,
@@ -23,13 +23,13 @@
     "tagline": "Brunei: country-wide travel guide",
     "summary": "The Sultanate of Brunei is a small but — thanks to natural gas and petroleum resources — very rich country on the island of Borneo in Southeast Asia . Although Brunei is not on most travellers' radar, it is a country of tranquil mosques, pristine jungles, and friendly inhabitants. Its full name is Negara Brunei Darussalam , with Darussalam appropriately meaning \"Abode of Peace\"",
     "currency": {
-      "name": "Check local currency information",
-      "code": "",
+      "name": "Brunei Dollar",
+      "code": "BND",
       "symbol": "—",
       "tipping_culture": "Tipping customs vary by service and region; check the bill and ask locally."
     },
-    "language": "See linked country guide",
-    "timezone": "Check local time information",
+    "language": "Malay (macrolanguage)",
+    "timezone": "UTC+08:00",
     "emergency_numbers": {},
     "cultural_dos_and_donts": {
       "dos": [
@@ -278,15 +278,6 @@
       "source_id": "wikivoyage_country"
     },
     {
-      "id": "halal",
-      "name": "halal",
-      "category": "Local food",
-      "description": "Since Brunei is Muslim, nearly all food sold in the country is , the exception being most Chinese food stalls and restaurants, which are allowed to sell pork",
-      "where_to_try": "Look for halal at restaurants and markets in Brunei; individual listings change.",
-      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
-      "source_id": "wikivoyage_country"
-    },
-    {
       "id": "vegetarians",
       "name": "Vegetarians",
       "category": "Local food",
@@ -301,15 +292,6 @@
       "category": "Local food",
       "description": "Vegetarians should look for South Asian restaurants serving the large community of foreign workers. Another option is Chinese Buddhist vegetarian restaurants, as many ethnic Chinese in Brunei go on vegetarian fasts for specific Buddhist festivals. These can mainly be found in the suburbs of Bandar Seri Begawan, but you will need to make an effort to seek them out. Chinese Buddhist vegetarian restaurants are also the",
       "where_to_try": "Look for vegans at restaurants and markets in Brunei; individual listings change.",
-      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
-      "source_id": "wikivoyage_country"
-    },
-    {
-      "id": "illegal",
-      "name": "illegal",
-      "category": "Local food",
-      "description": "It is to eat in public during daylight hours in Ramadan, and most stalls and restaurants will be closed during the day. However, Chinese restaurants are permitted to remain open and sell takeaway meals to non-Muslims for consumption in private",
-      "where_to_try": "Look for illegal at restaurants and markets in Brunei; individual listings change.",
       "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
       "source_id": "wikivoyage_country"
     },
@@ -427,38 +409,6 @@
       "english": "Stop! Rapist!",
       "translated": "Berhenti! Perogol!",
       "phonetic": "bur-HEHN-tee! puh-ROH-gohl!",
-      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
-    },
-    {
-      "id": "phrase_stop_thief",
-      "category": "Problems",
-      "english": "Stop! Thief!",
-      "translated": "Berhenti! Pencuri!",
-      "phonetic": "bur-HEHN-tee! pun-CHOO-ree!",
-      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
-    },
-    {
-      "id": "phrase_please_help_me",
-      "category": "Problems",
-      "english": "Please help me",
-      "translated": "Tolonglah saya.",
-      "phonetic": "TOH-lohng-lah SAH-yuh",
-      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
-    },
-    {
-      "id": "phrase_it_s_an_emergency",
-      "category": "Problems",
-      "english": "It's an emergency",
-      "translated": "Ini kecemasan.",
-      "phonetic": "ee-nee kuh-chuh-MAH-sahn",
-      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
-    },
-    {
-      "id": "phrase_i_m_lost",
-      "category": "Problems",
-      "english": "I'm lost",
-      "translated": "Saya tersesat. ( SAH-yuh tuhr-SEH-sah(t) )",
-      "phonetic": "SAH-yuh tuhr-SEH-sah(t)",
       "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
     }
   ],
@@ -692,6 +642,15 @@
       "publisher": "Wikimedia Commons",
       "url": "https://commons.wikimedia.org/wiki/File:Bandar_Seri_Begawan_in_1844.jpg",
       "checked_on": "2026-12-10"
+    },
+    {
+      "id": "country_metadata_reference",
+      "title": "CountryInfo and pycountry reference data",
+      "publisher": "CountryInfo contributors; pycountry contributors",
+      "url": "https://github.com/porimol/countryinfo",
+      "history_url": "https://github.com/porimol/countryinfo/commits/main",
+      "license": "CountryInfo MIT; ISO reference values from pycountry",
+      "changes_made": "Country currency code, language code and timezone fields copied from packaged reference data; confirm before travel."
     }
   ]
 }

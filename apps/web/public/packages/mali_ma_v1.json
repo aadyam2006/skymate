@@ -1,0 +1,712 @@
+{
+  "manifest": {
+    "package_id": "mali_ma_v1",
+    "destination_id": "mali",
+    "name": "Mali",
+    "country": "Mali",
+    "region": null,
+    "coverage_scope": "country",
+    "version": 5,
+    "schema_version": "1.0.0",
+    "created_at": "2026-12-10T00:00:00Z",
+    "size_bytes": 135168,
+    "checksum_sha256": "8b59beebf12aa37144444020afa3066d31f5e625804e79dec728312cbd74caed",
+    "checksum_file": "mali_ma_v1.sqlite",
+    "capabilities": {
+      "offline_fts": true,
+      "offline_maps": true,
+      "audio_phrases": false
+    },
+    "content_license": "CC BY-SA 4.0 for reused Wikivoyage text; see content_sources for attribution and history links."
+  },
+  "overview": {
+    "tagline": "Mali: country-wide travel guide",
+    "summary": "A landlocked country in the Sahel , Mali remains one of the poorest countries in the world, but it has wonderful musicians and some incredible sights, including four UNESCO World Heritage sites and the historic city of Timbuktu",
+    "currency": {
+      "name": "CFA Franc BCEAO",
+      "code": "XOF",
+      "symbol": "—",
+      "tipping_culture": "Tipping customs vary by service and region; check the bill and ask locally."
+    },
+    "language": "French",
+    "timezone": "UTC",
+    "emergency_numbers": {},
+    "cultural_dos_and_donts": {
+      "dos": [
+        "18 February – 19 March 2026 ( 1447 AH )",
+        "8 February – 8 March 2027 ( 1448 AH )",
+        "28 January – 25 February 2028 ( 1449 AH )",
+        "16 January – 12 February 2029 ( 1450 AH )"
+      ],
+      "donts": [
+        "\"Bonjour. ça va?\" (Good morning. Are you all right)?",
+        "\"Et votre famille?\" (And your family?)",
+        "\"Et vos enfants?\" (And your children?)",
+        "\"Et votre travail?\" (And your job?)"
+      ]
+    }
+  },
+  "landmarks": [
+    {
+      "id": "bamako",
+      "name": "Bamako",
+      "category": "City in the country guide",
+      "neighborhood": "Mali",
+      "description": "the booming capital and largest city by far, fastest growing city in Africa, with a good claim to be the music capital of West Africa",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Mali",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 12.645833,
+        "lng": -7.992222
+      },
+      "image_asset": "images/bamako.webp",
+      "image_author": "Arensond",
+      "image_license": "Public domain",
+      "image_license_url": "https://commons.wikimedia.org/wiki/File:Bamako_037.jpg",
+      "image_source_url": "https://commons.wikimedia.org/wiki/File:Bamako_037.jpg",
+      "image_credit": "Arensond, Public domain; “Bamako 037.jpg” — https://commons.wikimedia.org/wiki/File:Bamako_037.jpg; license: https://commons.wikimedia.org/wiki/File:Bamako_037.jpg"
+    },
+    {
+      "id": "gao",
+      "name": "Gao",
+      "category": "City in the country guide",
+      "neighborhood": "Mali",
+      "description": "small city on the Niger in the far east of the country, one time capital of the Songhai Empire, and home to the Tomb of Askia",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Mali",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 16.266667,
+        "lng": -0.05
+      }
+    },
+    {
+      "id": "kayes",
+      "name": "Kayes",
+      "category": "City in the country guide",
+      "neighborhood": "Mali",
+      "description": "Mali's westernmost big city, by the border with Senegal , and best known for being the hottest continuously inhabited location in Africa",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Mali",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 14.449694,
+        "lng": -11.43675
+      }
+    },
+    {
+      "id": "kidal",
+      "name": "Kidal",
+      "category": "City in the country guide",
+      "neighborhood": "Mali",
+      "description": "a remote Tuareg city, with notoriety as a centre of the Tuareg rebel movement and for Al Qaeda activity",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Mali",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 18.433333,
+        "lng": 1.4
+      }
+    },
+    {
+      "id": "mopti",
+      "name": "Mopti",
+      "category": "City in the country guide",
+      "neighborhood": "Mali",
+      "description": "a city across three islands in the middle of the Niger; gateway to Dogon Country",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Mali",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 14.4873,
+        "lng": -4.1896
+      }
+    },
+    {
+      "id": "segou",
+      "name": "Ségou",
+      "category": "City in the country guide",
+      "neighborhood": "Mali",
+      "description": "Mali's third largest city and one-time capital of the Bamana Empire",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Mali",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 13.45,
+        "lng": -6.266667
+      }
+    },
+    {
+      "id": "sikasso",
+      "name": "Sikasso",
+      "category": "City in the country guide",
+      "neighborhood": "Mali",
+      "description": "Mali's second largest city and one-time capital of the Kénédougou Empire",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Mali",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 11.316667,
+        "lng": -5.666667
+      }
+    },
+    {
+      "id": "timbuktu",
+      "name": "Timbuktu",
+      "category": "City in the country guide",
+      "neighborhood": "Mali",
+      "description": "the legendary Saharan city of gold, trans-Saharan trade, and Islamic scholarship is nowadays a (fairly commercialized) centre of Tuareg culture",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Mali",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 16.773333,
+        "lng": -2.999444
+      }
+    },
+    {
+      "id": "adrar_des_ifoghas",
+      "name": "Adrar des Ifoghas",
+      "category": "Region in the country guide",
+      "neighborhood": "Mali",
+      "description": "a sandstone plateau in the Sahara home to rock paintings, salt mines operated for centuries, and a surprising array of wildlife",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Mali",
+        "region",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 19.116667,
+        "lng": 1.75
+      }
+    },
+    {
+      "id": "dogon_country",
+      "name": "Dogon Country",
+      "category": "Region in the country guide",
+      "neighborhood": "Mali",
+      "description": "a trek through this landscape of scattered cliff-side villages is not to be missed by any Mali visitor. The famous Bandiagara Escarpment is a World Heritage Site",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Mali",
+        "region",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "djenne",
+      "name": "Djenné",
+      "category": "Region in the country guide",
+      "neighborhood": "Mali",
+      "description": "once a religious and commercial centre to rival Timbuktu, this small town of multi-storey mud buildings is quite a sight. It has declared a World Heritage site by UNESCO. Seeing Djenné from a rooftop offers an intriguing and unusual landscape, with its soft texture, rounded lines and melancholic colouring. It also features the largest mosque in the world made completely out of mud, which is restored every year by",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Mali",
+        "region",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 13.9,
+        "lng": -4.55
+      }
+    }
+  ],
+  "foods": [
+    {
+      "id": "mopti",
+      "name": "Mopti",
+      "category": "Local food",
+      "description": "Street food in",
+      "where_to_try": "Look for Mopti at restaurants and markets in Mali; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country",
+      "image_asset": "images/mopti.webp",
+      "image_author": "Angeline A. van Achterberg",
+      "image_license": "CC BY-SA 4.0",
+      "image_license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "image_source_url": "https://commons.wikimedia.org/wiki/File:ASC_Leiden_-_van_Achterberg_Collection_-_03_-_88_-_%C3%80_la_passerelle_du_ferry_de_S%C3%A9gou_%C3%A0_Mopti_se_tient_une_foule_avec_des_v%C3%AAtements_color%C3%A9s_-_Diafarab%C3%A9,_Mali_-_novembre-d%C3%A9cembre_1993.tif",
+      "image_credit": "Angeline A. van Achterberg, CC BY-SA 4.0; “ASC Leiden - van Achterberg Collection - 03 - 88 - À la passerelle du ferry de Ségou à Mopti se tient une foule avec des vêtements colorés - Diafarabé, Mali - novembre-décembre 1993.tif” — https://commons.wikimedia.org/wiki/File:ASC_Leiden_-_van_Achterberg_Collection_-_03_-_88_-_%C3%80_la_passerelle_du_ferry_de_S%C3%A9gou_%C3%A0_Mopti_se_tient_une_foule_avec_des_v%C3%AAtements_color%C3%A9s_-_Diafarab%C3%A9,_Mali_-_novembre-d%C3%A9cembre_1993.tif; license: https://creativecommons.org/licenses/by-sa/4.0"
+    },
+    {
+      "id": "tigad_gu_na",
+      "name": "tigadèguèna",
+      "category": "Local food",
+      "description": "tigadèguèna is listed as a local food in the cited cuisine reference. Recipes and ingredients vary by region and cook.",
+      "where_to_try": "Ask at local restaurants or markets; availability varies by region and season.",
+      "dietary_notes": "Ingredients and cross-contact vary by recipe and venue. Ask staff about allergens and preparation.",
+      "source_id": "sky_mate_editorial"
+    },
+    {
+      "id": "foutou",
+      "name": "foutou",
+      "category": "Local food",
+      "description": "foutou is listed as a local food in the cited cuisine reference. Recipes and ingredients vary by region and cook.",
+      "where_to_try": "Ask at local restaurants or markets; availability varies by region and season.",
+      "dietary_notes": "Ingredients and cross-contact vary by recipe and venue. Ask staff about allergens and preparation.",
+      "source_id": "sky_mate_editorial"
+    },
+    {
+      "id": "fakoye",
+      "name": "fakoye",
+      "category": "Local food",
+      "description": "fakoye is listed as a local food in the cited cuisine reference. Recipes and ingredients vary by region and cook.",
+      "where_to_try": "Ask at local restaurants or markets; availability varies by region and season.",
+      "dietary_notes": "Ingredients and cross-contact vary by recipe and venue. Ask staff about allergens and preparation.",
+      "source_id": "sky_mate_editorial"
+    },
+    {
+      "id": "maafe",
+      "name": "maafe",
+      "category": "Local food",
+      "description": "maafe is listed as a local food in the cited cuisine reference. Recipes and ingredients vary by region and cook.",
+      "where_to_try": "Ask at local restaurants or markets; availability varies by region and season.",
+      "dietary_notes": "Ingredients and cross-contact vary by recipe and venue. Ask staff about allergens and preparation.",
+      "source_id": "sky_mate_editorial"
+    },
+    {
+      "id": "riz_gras",
+      "name": "riz gras",
+      "category": "Local food",
+      "description": "riz gras is listed as a local food in the cited cuisine reference. Recipes and ingredients vary by region and cook.",
+      "where_to_try": "Ask at local restaurants or markets; availability varies by region and season.",
+      "dietary_notes": "Ingredients and cross-contact vary by recipe and venue. Ask staff about allergens and preparation.",
+      "source_id": "sky_mate_editorial"
+    },
+    {
+      "id": "djouka",
+      "name": "djouka",
+      "category": "Local food",
+      "description": "djouka is listed as a local food in the cited cuisine reference. Recipes and ingredients vary by region and cook.",
+      "where_to_try": "Ask at local restaurants or markets; availability varies by region and season.",
+      "dietary_notes": "Ingredients and cross-contact vary by recipe and venue. Ask staff about allergens and preparation.",
+      "source_id": "sky_mate_editorial"
+    },
+    {
+      "id": "fonio_couscous",
+      "name": "fonio couscous",
+      "category": "Local food",
+      "description": "fonio couscous is listed as a local food in the cited cuisine reference. Recipes and ingredients vary by region and cook.",
+      "where_to_try": "Ask at local restaurants or markets; availability varies by region and season.",
+      "dietary_notes": "Ingredients and cross-contact vary by recipe and venue. Ask staff about allergens and preparation.",
+      "source_id": "sky_mate_editorial"
+    }
+  ],
+  "phrases": [
+    {
+      "id": "phrase_a_a_a",
+      "category": "Travel basics",
+      "english": "a, à, â",
+      "translated": "like f a ther (U.S. English) or c a t (UK English); ( IPA : a ). In Quebec French, sometimes more like \"aw\" as in the standard UK pronunciation of n o t",
+      "phonetic": " IPA : ɔ ",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_e_ai_er_es_ez_et",
+      "category": "Travel basics",
+      "english": "é, ai, -er, -es, -ez, -et",
+      "translated": "similar to d ay but shorter",
+      "phonetic": " IPA : e ",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_e_e",
+      "category": "Travel basics",
+      "english": "è, ê",
+      "translated": "more open, like s e t ( IPA : ɛ ). Sometimes diphthongised in Quebec French",
+      "phonetic": " IPA : ɛɪ̯ ",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_i_i",
+      "category": "Travel basics",
+      "english": "i, î",
+      "translated": "like s ee , but shorter and tenser",
+      "phonetic": " IPA : i ",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_o_o_au_eau",
+      "category": "Travel basics",
+      "english": "o, ô, au, eau",
+      "translated": "generally like b oa t",
+      "phonetic": " IPA : o ",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_l_ll",
+      "category": "Travel basics",
+      "english": "l, ll",
+      "translated": "light L (higher-pitched, non-dental), like British l ight ( IPA : l ); some exceptions for \"ll\" in the combination \"ille\" (sometimes pronounced ee-yuh, IPA : j ), or in \"guillotine\"",
+      "phonetic": "sometimes pronounced ee-yuh, IPA : j ",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_q_u",
+      "category": "Travel basics",
+      "english": "q(u)",
+      "translated": "most of the time k, like qu ick only in loanwords",
+      "phonetic": "most of the time k, like qu ick only in loanwords",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_t_th",
+      "category": "Travel basics",
+      "english": "t, th",
+      "translated": "like s t ill but pronounced with the tongue touching the teeth ( IPA : t̪ ); in Quebec, like ca ts ( IPA : t͡s ) when before \"i\" or \"y\"; like the second pronunciation of c in tion",
+      "phonetic": "tion",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_an_en_em",
+      "category": "Travel basics",
+      "english": "an, en, em",
+      "translated": "nasal a ( IPA : ɑ̃ ). Not always pronounced as a nasal, especially if the n or m is doubled: Emmanuel is pronounced as a normal \"emm\" sound",
+      "phonetic": "Emmanuel",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_in_ain",
+      "category": "Travel basics",
+      "english": "in, ain",
+      "translated": "nasal è",
+      "phonetic": " IPA : ɛ̃ ",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_ai_ail",
+      "category": "Travel basics",
+      "english": "aï, ail",
+      "translated": "like the English pronoun I",
+      "phonetic": " IPA : aj ",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_ay_ei",
+      "category": "Travel basics",
+      "english": "ay, éi",
+      "translated": "é and i smooshed together",
+      "phonetic": "é",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    }
+  ],
+  "quizzes": [
+    {
+      "id": "mali_country_quiz_v1",
+      "title": "Mali Places and Phrases Quiz",
+      "difficulty": "easy",
+      "questions": [
+        {
+          "id": "mali_q01",
+          "question": "Which destination is described this way: the booming capital and largest city by far, fastest growing city in Africa, with a good claim to be the music capital of West Africa",
+          "options": [
+            "Bamako",
+            "Gao",
+            "Kayes",
+            "Kidal"
+          ],
+          "correct_index": 0,
+          "explanation": "Bamako: the booming capital and largest city by far, fastest growing city in Africa, with a good claim to be the music capital of West Africa"
+        },
+        {
+          "id": "mali_q02",
+          "question": "Which destination is described this way: small city on the Niger in the far east of the country, one time capital of the Songhai Empire, and home to the Tomb of Askia",
+          "options": [
+            "Kidal",
+            "Gao",
+            "Mopti",
+            "Ségou"
+          ],
+          "correct_index": 1,
+          "explanation": "Gao: small city on the Niger in the far east of the country, one time capital of the Songhai Empire, and home to the Tomb of Askia"
+        },
+        {
+          "id": "mali_q03",
+          "question": "Which destination is described this way: Mali's westernmost big city, by the border with Senegal , and best known for being the hottest continuously inhabited location in Africa",
+          "options": [
+            "Kidal",
+            "Ségou",
+            "Kayes",
+            "Sikasso"
+          ],
+          "correct_index": 2,
+          "explanation": "Kayes: Mali's westernmost big city, by the border with Senegal , and best known for being the hottest continuously inhabited location in Africa"
+        },
+        {
+          "id": "mali_q04",
+          "question": "Which destination is described this way: a remote Tuareg city, with notoriety as a centre of the Tuareg rebel movement and for Al Qaeda activity",
+          "options": [
+            "Mopti",
+            "Ségou",
+            "Timbuktu",
+            "Kidal"
+          ],
+          "correct_index": 3,
+          "explanation": "Kidal: a remote Tuareg city, with notoriety as a centre of the Tuareg rebel movement and for Al Qaeda activity"
+        },
+        {
+          "id": "mali_q05",
+          "question": "Which destination is described this way: a city across three islands in the middle of the Niger; gateway to Dogon Country",
+          "options": [
+            "Mopti",
+            "Ségou",
+            "Sikasso",
+            "Timbuktu"
+          ],
+          "correct_index": 0,
+          "explanation": "Mopti: a city across three islands in the middle of the Niger; gateway to Dogon Country"
+        },
+        {
+          "id": "mali_q06",
+          "question": "Which destination is described this way: Mali's third largest city and one-time capital of the Bamana Empire",
+          "options": [
+            "Timbuktu",
+            "Ségou",
+            "Adrar des Ifoghas",
+            "Dogon Country"
+          ],
+          "correct_index": 1,
+          "explanation": "Ségou: Mali's third largest city and one-time capital of the Bamana Empire"
+        },
+        {
+          "id": "mali_q07",
+          "question": "Which destination is described this way: Mali's second largest city and one-time capital of the Kénédougou Empire",
+          "options": [
+            "Timbuktu",
+            "Dogon Country",
+            "Sikasso",
+            "Djenné"
+          ],
+          "correct_index": 2,
+          "explanation": "Sikasso: Mali's second largest city and one-time capital of the Kénédougou Empire"
+        },
+        {
+          "id": "mali_q08",
+          "question": "Which destination is described this way: the legendary Saharan city of gold, trans-Saharan trade, and Islamic scholarship is nowadays a (fairly commercialized) centre of Tuareg culture",
+          "options": [
+            "Adrar des Ifoghas",
+            "Dogon Country",
+            "Bamako",
+            "Timbuktu"
+          ],
+          "correct_index": 3,
+          "explanation": "Timbuktu: the legendary Saharan city of gold, trans-Saharan trade, and Islamic scholarship is nowadays a (fairly commercialized) centre of Tuareg culture"
+        },
+        {
+          "id": "mali_q09",
+          "question": "Which destination is described this way: a sandstone plateau in the Sahara home to rock paintings, salt mines operated for centuries, and a surprising array of wildlife",
+          "options": [
+            "Adrar des Ifoghas",
+            "Dogon Country",
+            "Djenné",
+            "Bamako"
+          ],
+          "correct_index": 0,
+          "explanation": "Adrar des Ifoghas: a sandstone plateau in the Sahara home to rock paintings, salt mines operated for centuries, and a surprising array of wildlife"
+        },
+        {
+          "id": "mali_q10",
+          "question": "Which destination is described this way: a trek through this landscape of scattered cliff-side villages is not to be missed by any Mali visitor. The famous Bandiagara Escarpment is a World Heritage Site",
+          "options": [
+            "Bamako",
+            "Dogon Country",
+            "Gao",
+            "Kayes"
+          ],
+          "correct_index": 1,
+          "explanation": "Dogon Country: a trek through this landscape of scattered cliff-side villages is not to be missed by any Mali visitor. The famous Bandiagara Escarpment is a World Heritage Site"
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "id": "fact_01",
+      "topic": "Country context",
+      "fact": "The Sudanese Republic and Senegal became independent of France on 22 Sept 1960 as the Mali Federation. Senegal withdrew after only a few months, and the Sudanese Republic was renamed Mali. The country was then governed by dictatorships until 1991. In 1992 the country's first democratic presidential elections were held, but since then, Mali has regressed back into a military regime embroiled in a"
+    },
+    {
+      "id": "fact_02",
+      "topic": "Country context",
+      "fact": "Just under half the population is less than 15 years old. The great majority of Malians are Muslim, some also practice indigenous beliefs, and a tiny number are Christian. Around 10% of the population is nomadic. Most Malians work in agriculture and fishing"
+    },
+    {
+      "id": "fact_03",
+      "topic": "Country context",
+      "fact": "Mali was once part of three famed West African empires which controlled trans-Saharan trade in gold, salt, slaves, and other precious commodities. These Sahelian kingdoms had neither rigid geopolitical boundaries nor rigid ethnic identities. The earliest of these empires was the Ghana Empire which expanded throughout West Africa from the 8th century until 1078"
+    },
+    {
+      "id": "fact_04",
+      "topic": "Country context",
+      "fact": "The Mali Empire later formed on the upper Niger, and reached the height of power in the 14th century. Under the Mali Empire, the ancient cities of Djenné and Timbuktu were centres of both trade and Islamic learning. Mansa Musa, who ruled in the early 14th century, is regarded as the wealthiest person in history (est. $400 billion adjusted for inflation!) owing to the Malian Empire's production of"
+    },
+    {
+      "id": "fact_05",
+      "topic": "Country context",
+      "fact": "In the colonial era, Mali fell under the control of the French beginning in the late 19th century. By 1905, most of the area was under firm French control as a part of French Sudan. In early 1959, Mali (then the Sudanese Republic) and Senegal united to become the Mali Federation and gained independence from France on June 20, 1960. Senegal withdrew from the federation in August 1960, which"
+    },
+    {
+      "id": "fact_06",
+      "topic": "Country context",
+      "fact": "The country's climate ranges from tropical savannah (trees and grass, with tree density increasing as one travels south) in the south to arid desert in the north, with the Sahel in between. Much of the country receives negligible rainfall; droughts are frequent. Late May or early June (depending on how north one is) to mid or late October or early November is the rainy season. During this time,"
+    },
+    {
+      "id": "fact_07",
+      "topic": "Country context",
+      "fact": "Mali consists of diverse Sub-Saharan ethnic groups sharing similar, historic, cultural and religious traditions. Various Mandé ethnicities (e.g., Bambara, Khassonké, Mandinka and Soninké) constitute more than half of Mali's population. Other significant ethnic groups include the Fula, Tuaregs and Moors, known as Azawagh Arabs"
+    }
+  ],
+  "hotels": [
+    {
+      "id": "base_bamako",
+      "name": "Suggested base area: Bamako",
+      "neighborhood": "Bamako",
+      "tier": "Area suggestion, not a hotel listing",
+      "price_night": "Rates and availability vary by property; check providers directly.",
+      "description": "Bamako is one of the guide-listed cities to consider as a base. Compare location, transport and current reviews.",
+      "tips": "Verify current prices and availability with the property or booking provider."
+    },
+    {
+      "id": "base_gao",
+      "name": "Suggested base area: Gao",
+      "neighborhood": "Gao",
+      "tier": "Area suggestion, not a hotel listing",
+      "price_night": "Rates and availability vary by property; check providers directly.",
+      "description": "Gao is one of the guide-listed cities to consider as a base. Compare location, transport and current reviews.",
+      "tips": "Verify current prices and availability with the property or booking provider."
+    },
+    {
+      "id": "base_kayes",
+      "name": "Suggested base area: Kayes",
+      "neighborhood": "Kayes",
+      "tier": "Area suggestion, not a hotel listing",
+      "price_night": "Rates and availability vary by property; check providers directly.",
+      "description": "Kayes is one of the guide-listed cities to consider as a base. Compare location, transport and current reviews.",
+      "tips": "Verify current prices and availability with the property or booking provider."
+    }
+  ],
+  "airports": [],
+  "content_sources": [
+    {
+      "id": "wikivoyage_country",
+      "title": "Wikivoyage: Mali country guide and revision history",
+      "publisher": "Wikivoyage contributors",
+      "url": "https://en.wikivoyage.org/wiki/Mali",
+      "history_url": "https://en.wikivoyage.org/w/index.php?title=Mali&action=history",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "changes_made": "Selected entries and descriptions were shortened and structured into an offline guide.",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "wikivoyage_phrasebook",
+      "title": "Wikivoyage phrasebook: French phrasebook",
+      "publisher": "Wikivoyage contributors",
+      "url": "https://en.wikivoyage.org/wiki/French_phrasebook",
+      "history_url": "https://en.wikivoyage.org/w/index.php?title=French_phrasebook&action=history",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "changes_made": "Selected phrasebook entries were shortened and structured for offline use.",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "image_bamako",
+      "title": "Wikimedia Commons image: Bamako 037.jpg",
+      "publisher": "Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:Bamako_037.jpg",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "country_metadata_reference",
+      "title": "CountryInfo and pycountry reference data",
+      "publisher": "CountryInfo contributors; pycountry contributors",
+      "url": "https://github.com/porimol/countryinfo",
+      "history_url": "https://github.com/porimol/countryinfo/commits/main",
+      "license": "CountryInfo MIT; ISO reference values from pycountry",
+      "changes_made": "Country currency code, language code and timezone fields copied from packaged reference data; confirm before travel."
+    },
+    {
+      "id": "wikipedia_cuisine",
+      "title": "Wikipedia: Malian cuisine",
+      "publisher": "Wikipedia contributors",
+      "url": "https://en.wikipedia.org/wiki/Malian_cuisine",
+      "history_url": "https://en.wikipedia.org/w/index.php?title=Malian_cuisine&action=history",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "changes_made": "Selected local dish names were structured for the offline guide.",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "image_mopti",
+      "title": "Wikimedia Commons image: ASC Leiden - van Achterberg Collection - 03 - 88 - À la passerelle du ferry de Ségou à Mopti se tient une foule avec des vêtements colorés - Diafarabé, Mali - novembre-décembre 1993.tif",
+      "publisher": "Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:ASC_Leiden_-_van_Achterberg_Collection_-_03_-_88_-_%C3%80_la_passerelle_du_ferry_de_S%C3%A9gou_%C3%A0_Mopti_se_tient_une_foule_avec_des_v%C3%AAtements_color%C3%A9s_-_Diafarab%C3%A9,_Mali_-_novembre-d%C3%A9cembre_1993.tif",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "sky_mate_editorial",
+      "title": "SkyMate editorial food entries",
+      "publisher": "SkyMate",
+      "changes_made": "Original short food guide entries; descriptions avoid venue, price and recipe claims.",
+      "checked_on": "2026-12-10"
+    }
+  ]
+}

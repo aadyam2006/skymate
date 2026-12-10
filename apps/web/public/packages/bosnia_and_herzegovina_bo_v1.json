@@ -6,11 +6,11 @@
     "country": "Bosnia and Herzegovina",
     "region": null,
     "coverage_scope": "country",
-    "version": 2,
+    "version": 3,
     "schema_version": "1.0.0",
     "created_at": "2026-12-10T00:00:00Z",
     "size_bytes": 143360,
-    "checksum_sha256": "17352620501f48cc123a1fe12e8565d14094630950109825e715966091f741d7",
+    "checksum_sha256": "c3b6cb2c45ef29ae30c60e3c4331f19a1db45254358c01b59eeedcab7112fee5",
     "checksum_file": "bosnia_and_herzegovina_bo_v1.sqlite",
     "capabilities": {
       "offline_fts": true,
@@ -23,13 +23,13 @@
     "tagline": "Bosnia and Herzegovina: country-wide travel guide",
     "summary": "Bosnia and Herzegovina ( Bosnian : Bosna i Hercegovina , Босна и Херцеговина, usually shortened to BiH ) is a European country on the Balkan Peninsula . Mostly mountainous, it has access to a tiny portion of the Adriatic Sea coastline in the south. Visitors find well-restored historic cities, a warm and welcoming atmosphere, bustling city life and medieval monuments",
     "currency": {
-      "name": "Check local currency information",
-      "code": "",
+      "name": "Convertible Mark",
+      "code": "BAM",
       "symbol": "—",
       "tipping_culture": "Tipping customs vary by service and region; check the bill and ask locally."
     },
-    "language": "See linked country guide",
-    "timezone": "Check local time information",
+    "language": "Bosnian, Croatian, Serbian",
+    "timezone": "UTC+01:00",
     "emergency_numbers": {},
     "cultural_dos_and_donts": {
       "dos": [
@@ -361,15 +361,6 @@
       "source_id": "wikivoyage_country"
     },
     {
-      "id": "bread",
-      "name": "Bread",
-      "category": "Local food",
-      "description": "No matter what food you order, you are bound to be served bread, commonly consumed throughout some parts of Europe with all savoury foods. Most cookbooks on South Slavonic cooking are packed with hundreds of varieties of breads, this being one of the most bread-crazy regions in the world. Yet, just about the only type of bread in most Bosnians' homes is the store-bought French stick, which the Bosnians would never",
-      "where_to_try": "Look for Bread at restaurants and markets in Bosnia and Herzegovina; individual listings change.",
-      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
-      "source_id": "wikivoyage_country"
-    },
-    {
       "id": "dolma",
       "name": "Dolma",
       "category": "Local food",
@@ -501,38 +492,6 @@
       "english": "I need a doctor",
       "translated": "Treba mi doktor.",
       "phonetic": "TREH-bah mee DOHK-tohr",
-      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
-    },
-    {
-      "id": "phrase_can_i_use_your_telephone",
-      "category": "Problems",
-      "english": "Can I use your telephone?",
-      "translated": "Mogu li se poslužiti vašim telefonom?",
-      "phonetic": "MOH-goo lee seh POHS-loo-zhee-tee VAH-sheem teh-LEH-foh-nohm?",
-      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
-    },
-    {
-      "id": "phrase_1_000_000",
-      "category": "Problems",
-      "english": "1,000,000",
-      "translated": "milion",
-      "phonetic": "MEE-lyohn",
-      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
-    },
-    {
-      "id": "phrase_1_000_000_000",
-      "category": "Problems",
-      "english": "1,000,000,000",
-      "translated": "bilion/milijarda",
-      "phonetic": "BEE-lyohn/ mee-LYAHR-dah",
-      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
-    },
-    {
-      "id": "phrase_1_000_000_000_000",
-      "category": "Problems",
-      "english": "1,000,000,000,000",
-      "translated": "trilion",
-      "phonetic": "TREE-lyohn",
       "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
     }
   ],
@@ -773,6 +732,15 @@
       "publisher": "Wikimedia Commons",
       "url": "https://commons.wikimedia.org/wiki/File:Cevapi_s_kajmakom.jpg",
       "checked_on": "2026-12-10"
+    },
+    {
+      "id": "country_metadata_reference",
+      "title": "CountryInfo and pycountry reference data",
+      "publisher": "CountryInfo contributors; pycountry contributors",
+      "url": "https://github.com/porimol/countryinfo",
+      "history_url": "https://github.com/porimol/countryinfo/commits/main",
+      "license": "CountryInfo MIT; ISO reference values from pycountry",
+      "changes_made": "Country currency code, language code and timezone fields copied from packaged reference data; confirm before travel."
     }
   ]
 }

@@ -1,0 +1,637 @@
+{
+  "manifest": {
+    "package_id": "somalia_so_v1",
+    "destination_id": "somalia",
+    "name": "Somalia",
+    "country": "Somalia",
+    "region": null,
+    "coverage_scope": "country",
+    "version": 3,
+    "schema_version": "1.0.0",
+    "created_at": "2026-12-10T00:00:00Z",
+    "size_bytes": 126976,
+    "checksum_sha256": "cd3511646a4ce3fbd9469986aa9a42fc217654ff21602fb0cf948bb546c7fe19",
+    "checksum_file": "somalia_so_v1.sqlite",
+    "capabilities": {
+      "offline_fts": true,
+      "offline_maps": true,
+      "audio_phrases": false
+    },
+    "content_license": "CC BY-SA 4.0 for reused Wikivoyage text; see content_sources for attribution and history links."
+  },
+  "overview": {
+    "tagline": "Somalia: country-wide travel guide",
+    "summary": "Somalia ( Somali : Soomaaliya ; Arabic : الصومال‎ aṣ-Ṣūmāl ) is a country on the Horn of Africa. Once the centre of many powerful sultanates and an Italian colony, the country has been in a state of chaos and turmoil since the 1980s. The country suffers from a myriad of social problems such as warfare, terrorism, corruption, political instability, and general lawlessness, and it isn't exactly your typical family destination",
+    "currency": {
+      "name": "Somali Shilling",
+      "code": "SOS",
+      "symbol": "—",
+      "tipping_culture": "Tipping customs vary by service and region; check the bill and ask locally."
+    },
+    "language": "Somali, Arabic",
+    "timezone": "UTC+03:00",
+    "emergency_numbers": {},
+    "cultural_dos_and_donts": {
+      "dos": [
+        "18 February – 19 March 2026 ( 1447 AH )",
+        "8 February – 8 March 2027 ( 1448 AH )",
+        "28 January – 25 February 2028 ( 1449 AH )",
+        "16 January – 12 February 2029 ( 1450 AH )"
+      ],
+      "donts": [
+        "If you've been invited to a Somali home, you may be given snacks, refreshments, or both. Refusing any of these would offend your hosts",
+        "It is completely normal to turn up to someone's house unannounced",
+        "Utensils are not used when eating. People tend to eat with their right hands. The left hand is considered unclean",
+        "Religion is a huge deal to many Somali people. Criticising religion or discussing religion from an agnostic point of view is likely to anger Somalis or be met with total incomprehension"
+      ]
+    }
+  },
+  "landmarks": [
+    {
+      "id": "mogadishu",
+      "name": "Mogadishu",
+      "category": "City in the country guide",
+      "neighborhood": "Somalia",
+      "description": "Major port city, varied and thriving commerce, the national capital, and generally the preeminent metropolitan city in Somalia",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Somalia",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 2.039167,
+        "lng": 45.341944
+      },
+      "image_asset": "images/mogadishu.webp",
+      "image_author": "Atmis Somalia",
+      "image_license": "CC0",
+      "image_license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "image_source_url": "https://commons.wikimedia.org/wiki/File:Mogadishu_Beach.jpg",
+      "image_credit": "Atmis Somalia, CC0; “Mogadishu Beach.jpg” — https://commons.wikimedia.org/wiki/File:Mogadishu_Beach.jpg; license: http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+    },
+    {
+      "id": "kismayo",
+      "name": "Kismayo",
+      "category": "City in the country guide",
+      "neighborhood": "Somalia",
+      "description": "Gedo Region's most important port city and the second largest city in Somalia proper. Too dangerous for travel",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Somalia",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": -0.360278,
+        "lng": 42.548889
+      }
+    },
+    {
+      "id": "galkacyo",
+      "name": "Galkacyo",
+      "category": "City in the country guide",
+      "neighborhood": "Somalia",
+      "description": "An important city in central Somalia",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Somalia",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": -0.360278,
+        "lng": 42.548889
+      }
+    },
+    {
+      "id": "las_khorey",
+      "name": "Las Khorey",
+      "category": "City in the country guide",
+      "neighborhood": "Somalia",
+      "description": "an ancient port city in Khatumo / Maakhir",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Somalia",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 11.183333,
+        "lng": 48.216667
+      }
+    },
+    {
+      "id": "taleh",
+      "name": "Taleh",
+      "category": "City in the country guide",
+      "neighborhood": "Somalia",
+      "description": "former capital of Diiriye Guure, the only non-emperor African king to militarily maintain his independence throughout the Scramble for Africa period",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Somalia",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 9.148333,
+        "lng": 48.421111
+      }
+    },
+    {
+      "id": "somaliland",
+      "name": "Somaliland",
+      "category": "Region in the country guide",
+      "neighborhood": "Somalia",
+      "description": "We cover Somaliland in separate articles",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Somalia",
+        "region",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "gedo_region_s",
+      "name": "Gedo Region's",
+      "category": "Sight in the country guide",
+      "neighborhood": "Somalia",
+      "description": "2 Kismayo – Gedo Region's most important port city and the second largest city in Somalia proper. Too dangerous for travel",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Somalia",
+        "sight",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "southern_somalia",
+      "name": "Southern Somalia",
+      "category": "Region in the country guide",
+      "neighborhood": "Somalia",
+      "description": "Home to the capital Mogadishu and the majority of the fighting",
+      "tips": [
+        "Check current local access, transport and opening details before setting out."
+      ],
+      "tags": [
+        "Somalia",
+        "region",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "galmudug",
+      "name": "Galmudug",
+      "category": "Region in the country guide",
+      "neighborhood": "Somalia",
+      "description": "The central portion of the country, around the Galguduud and Mudug regions",
+      "tips": [
+        "Check current local access, transport and opening details before setting out."
+      ],
+      "tags": [
+        "Somalia",
+        "region",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "puntland",
+      "name": "Puntland",
+      "category": "Region in the country guide",
+      "neighborhood": "Somalia",
+      "description": "A historic, autonomous region on the Horn with long standing tribal leadership system",
+      "tips": [
+        "Check current local access, transport and opening details before setting out."
+      ],
+      "tags": [
+        "Somalia",
+        "region",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country"
+    }
+  ],
+  "foods": [
+    {
+      "id": "sambusas",
+      "name": "sambusas",
+      "category": "Local food",
+      "description": "sambusas is listed among foods in this country travel guide. Ask about ingredients and preparation locally",
+      "where_to_try": "Look for sambusas at restaurants and markets in Somalia; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "canjeero_laxoox",
+      "name": "canjeero/laxoox",
+      "category": "Local food",
+      "description": "Other common foods include a type of homemade bread called (like a large, spongy pancake) and sambusas (like the Indian samosas ), which are deep-fried triangular-shaped pastries filled with meat or vegetables",
+      "where_to_try": "Look for canjeero/laxoox at restaurants and markets in Somalia; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "samosas",
+      "name": "samosas",
+      "category": "Local food",
+      "description": "Other common foods include a type of homemade bread called canjeero/laxoox (like a large, spongy pancake) and sambusas (like the Indian ), which are deep-fried triangular-shaped pastries filled with meat or vegetables",
+      "where_to_try": "Look for samosas at restaurants and markets in Somalia; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "sambuus",
+      "name": "Sambuus",
+      "category": "Local food",
+      "description": "Sambuus is listed as a local food in the cited cuisine reference. Recipes and ingredients vary by region and cook.",
+      "where_to_try": "Ask at local restaurants or markets; availability varies by region and season.",
+      "dietary_notes": "Ingredients and cross-contact vary by recipe and venue. Ask staff about allergens and preparation.",
+      "source_id": "wikipedia_cuisine"
+    },
+    {
+      "id": "afur",
+      "name": "afur",
+      "category": "Local food",
+      "description": "afur is listed as a local food in the cited cuisine reference. Recipes and ingredients vary by region and cook.",
+      "where_to_try": "Ask at local restaurants or markets; availability varies by region and season.",
+      "dietary_notes": "Ingredients and cross-contact vary by recipe and venue. Ask staff about allergens and preparation.",
+      "source_id": "wikipedia_cuisine"
+    },
+    {
+      "id": "bur",
+      "name": "bur",
+      "category": "Local food",
+      "description": "bur is listed as a local food in the cited cuisine reference. Recipes and ingredients vary by region and cook.",
+      "where_to_try": "Ask at local restaurants or markets; availability varies by region and season.",
+      "dietary_notes": "Ingredients and cross-contact vary by recipe and venue. Ask staff about allergens and preparation.",
+      "source_id": "wikipedia_cuisine"
+    },
+    {
+      "id": "kofta",
+      "name": "kofta",
+      "category": "Local food",
+      "description": "kofta is listed as a local food in the cited cuisine reference. Recipes and ingredients vary by region and cook.",
+      "where_to_try": "Ask at local restaurants or markets; availability varies by region and season.",
+      "dietary_notes": "Ingredients and cross-contact vary by recipe and venue. Ask staff about allergens and preparation.",
+      "source_id": "wikipedia_cuisine"
+    },
+    {
+      "id": "bajiyo",
+      "name": "bajiyo",
+      "category": "Local food",
+      "description": "bajiyo is listed as a local food in the cited cuisine reference. Recipes and ingredients vary by region and cook.",
+      "where_to_try": "Ask at local restaurants or markets; availability varies by region and season.",
+      "dietary_notes": "Ingredients and cross-contact vary by recipe and venue. Ask staff about allergens and preparation.",
+      "source_id": "wikipedia_cuisine"
+    }
+  ],
+  "phrases": [
+    {
+      "id": "phrase_hello",
+      "category": "Basics",
+      "english": "Hello",
+      "translated": "salaam alaykum",
+      "phonetic": "salaam alaykum",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_how_are_you",
+      "category": "Basics",
+      "english": "How are you?",
+      "translated": "sidee tahay?",
+      "phonetic": "sidee tahay?",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_fine_thanks_and_you",
+      "category": "Basics",
+      "english": "Fine, thanks, and you?",
+      "translated": "waan wanaagsanahay, mahadsanid, adiguna?",
+      "phonetic": "waan wanaagsanahay, mahadsanid, adiguna?",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_what_is_your_name",
+      "category": "Basics",
+      "english": "What is your name?",
+      "translated": "magacaa",
+      "phonetic": "mah-gah-'ah",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_my_name_is",
+      "category": "Basics",
+      "english": "My name is ______",
+      "translated": "magacay waa ___",
+      "phonetic": "MAH-gah-IGH wah _____",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_nice_to_meet_you",
+      "category": "Basics",
+      "english": "Nice to meet you",
+      "translated": "kulanti wanaagsan",
+      "phonetic": "kulanti wanaagsan",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_please",
+      "category": "Basics",
+      "english": "Please",
+      "translated": "fadlan",
+      "phonetic": "FAHD-lahn",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_thank_you",
+      "category": "Basics",
+      "english": "Thank you",
+      "translated": "mahadsanid",
+      "phonetic": "ma-HAD SAN-eed",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_you_re_welcome",
+      "category": "Basics",
+      "english": "You're welcome",
+      "translated": "adaa mudan",
+      "phonetic": " ",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_yes",
+      "category": "Basics",
+      "english": "Yes",
+      "translated": "haa",
+      "phonetic": "hah",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_excuse_me_getting_attention",
+      "category": "Basics",
+      "english": "Excuse me. ( getting attention )",
+      "translated": "iga raali ahow",
+      "phonetic": " ",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_i_m_sorry",
+      "category": "Basics",
+      "english": "I'm sorry",
+      "translated": "Raali ahow/noqo",
+      "phonetic": "Raali ahow/noqo",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    }
+  ],
+  "quizzes": [
+    {
+      "id": "somalia_country_quiz_v1",
+      "title": "Somalia Travel and Culture Quiz",
+      "difficulty": "easy",
+      "questions": [
+        {
+          "id": "somalia_q01",
+          "question": "Which destination is described this way: Major port city, varied and thriving commerce, the national capital, and generally the preeminent metropolitan city in Somalia",
+          "options": [
+            "Mogadishu",
+            "Kismayo",
+            "Galkacyo",
+            "Las Khorey"
+          ],
+          "correct_index": 0,
+          "explanation": "Mogadishu: Major port city, varied and thriving commerce, the national capital, and generally the preeminent metropolitan city in Somalia"
+        },
+        {
+          "id": "somalia_q02",
+          "question": "Which destination is described this way: Gedo Region's most important port city and the second largest city in Somalia proper. Too dangerous for travel",
+          "options": [
+            "Las Khorey",
+            "Kismayo",
+            "Taleh",
+            "Somaliland"
+          ],
+          "correct_index": 1,
+          "explanation": "Kismayo: Gedo Region's most important port city and the second largest city in Somalia proper. Too dangerous for travel"
+        },
+        {
+          "id": "somalia_q03",
+          "question": "Which destination is described this way: An important city in central Somalia",
+          "options": [
+            "Las Khorey",
+            "Somaliland",
+            "Galkacyo",
+            "Gedo Region's"
+          ],
+          "correct_index": 2,
+          "explanation": "Galkacyo: An important city in central Somalia"
+        },
+        {
+          "id": "somalia_q04",
+          "question": "Which destination is described this way: an ancient port city in Khatumo / Maakhir",
+          "options": [
+            "Taleh",
+            "Somaliland",
+            "Mogadishu",
+            "Las Khorey"
+          ],
+          "correct_index": 3,
+          "explanation": "Las Khorey: an ancient port city in Khatumo / Maakhir"
+        },
+        {
+          "id": "somalia_q05",
+          "question": "Which destination is described this way: former capital of Diiriye Guure, the only non-emperor African king to militarily maintain his independence throughout the Scramble for Africa period",
+          "options": [
+            "Taleh",
+            "Somaliland",
+            "Gedo Region's",
+            "Mogadishu"
+          ],
+          "correct_index": 0,
+          "explanation": "Taleh: former capital of Diiriye Guure, the only non-emperor African king to militarily maintain his independence throughout the Scramble for Africa period"
+        },
+        {
+          "id": "somalia_q06",
+          "question": "Which destination is described this way: We cover Somaliland in separate articles",
+          "options": [
+            "Mogadishu",
+            "Somaliland",
+            "Kismayo",
+            "Galkacyo"
+          ],
+          "correct_index": 1,
+          "explanation": "Somaliland: We cover Somaliland in separate articles"
+        },
+        {
+          "id": "somalia_q07",
+          "question": "Which destination is described this way: 2 Kismayo – Gedo Region's most important port city and the second largest city in Somalia proper. Too dangerous for travel",
+          "options": [
+            "Mogadishu",
+            "Galkacyo",
+            "Gedo Region's",
+            "Las Khorey"
+          ],
+          "correct_index": 2,
+          "explanation": "Gedo Region's: 2 Kismayo – Gedo Region's most important port city and the second largest city in Somalia proper. Too dangerous for travel"
+        },
+        {
+          "id": "somalia_so_v1_food_q01",
+          "question": "Which dish matches this description: sambusas is listed among foods in this country travel guide. Ask about ingredients and preparation locally",
+          "options": [
+            "halal",
+            "sambusas",
+            "haram",
+            "canjeero/laxoox"
+          ],
+          "correct_index": 1,
+          "explanation": "sambusas: sambusas is listed among foods in this country travel guide. Ask about ingredients and preparation locally"
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "id": "fact_01",
+      "topic": "Country context",
+      "fact": "The history of the Somali people dates back many centuries. The first time the word Somali was mentioned in a history book was 3,500 years ago, when the queen of Egypt Hatshepsut sent a fleet of 5 large ships and a crew of 250 men to Somalia which the Egyptians called The Land of Punt. Punt means “the land of spices” from the aromatic plants that grow there. The Egyptians wanted to trade and they"
+    },
+    {
+      "id": "fact_02",
+      "topic": "Country context",
+      "fact": "Between the 7th and 9th centuries, immigrant Muslim Arabs and Persians established trading posts along the Somali coast. Over the next two centuries, a string of trading empires arose along the northeast coast"
+    },
+    {
+      "id": "fact_03",
+      "topic": "Country context",
+      "fact": "In the 14th century, Ibn Battuta , the great Berber traveller, visited Mogadishu and wrote about the people, their food and clothing and how they ruled themselves. In his book he mentioned that the people in the city were very fat and everybody ate as much as they could. The Mogadishans wore very nice white clothes and turbans and their sultan was very powerful"
+    },
+    {
+      "id": "fact_04",
+      "topic": "Country context",
+      "fact": "Somalia was an unknown country for European explorers until the Portuguese explorers reached the coastal cities of Somalia on their way to India. They called it Terra Incognita , which means an unknown land. These new discoveries encouraged many other European navigators to sail on the Somali coasts"
+    },
+    {
+      "id": "fact_05",
+      "topic": "Country context",
+      "fact": "British, Italian and French imperialism all played an active role in the region in the 19th century. In 1884 at the European powers' conference in Berlin, Somalia was divided into five parts to dilute the homogeneity imposed by its language, religion, and ethnicity"
+    },
+    {
+      "id": "fact_06",
+      "topic": "Country context",
+      "fact": "The colonial powers divided Somalia into British Somaliland in the north, Italian Somalia in the south, the French Somali coast in Djibouti, Ogaden or Huwan in the west and the Northern Frontier District of Kenya (NFD). In the late 19th century a Dhulbahante sultanate called the Dervish State or Darawiish Sultanate of Diiriye Guure in the Khatumo region emerged in 1895 with Diiriye Guure"
+    },
+    {
+      "id": "fact_07",
+      "topic": "Country context",
+      "fact": "In 1969, General Siad Barre seized power in a coup d'état, and the country was under a military government when the previous president was assassinated. The military government established large-scale public works programs and successfully implemented an urban and rural literacy campaign, which helped dramatically increase the literacy rate. In addition to a nationalization program of industry"
+    },
+    {
+      "id": "fact_08",
+      "topic": "Country context",
+      "fact": "As a result, General Barre was ousted, and a civil war started in 1991 following Somaliland's declaration of de facto independence. The civil war saw the breakdown of centralized government and anarchy in regions outside the capital, causing Somalis to leave the country in large numbers to settle in safer parts of the world. The economy, however, improved during the transitional period, as the"
+    }
+  ],
+  "hotels": [
+    {
+      "id": "base_mogadishu",
+      "name": "Suggested base area: Mogadishu",
+      "neighborhood": "Mogadishu",
+      "tier": "Area suggestion, not a hotel listing",
+      "price_night": "Rates and availability vary by property; check providers directly.",
+      "description": "Mogadishu is one of the guide-listed cities to consider as a base. Compare location, transport and current reviews.",
+      "tips": "Verify current prices and availability with the property or booking provider."
+    },
+    {
+      "id": "base_kismayo",
+      "name": "Suggested base area: Kismayo",
+      "neighborhood": "Kismayo",
+      "tier": "Area suggestion, not a hotel listing",
+      "price_night": "Rates and availability vary by property; check providers directly.",
+      "description": "Kismayo is one of the guide-listed cities to consider as a base. Compare location, transport and current reviews.",
+      "tips": "Verify current prices and availability with the property or booking provider."
+    },
+    {
+      "id": "base_galkacyo",
+      "name": "Suggested base area: Galkacyo",
+      "neighborhood": "Galkacyo",
+      "tier": "Area suggestion, not a hotel listing",
+      "price_night": "Rates and availability vary by property; check providers directly.",
+      "description": "Galkacyo is one of the guide-listed cities to consider as a base. Compare location, transport and current reviews.",
+      "tips": "Verify current prices and availability with the property or booking provider."
+    }
+  ],
+  "airports": [],
+  "content_sources": [
+    {
+      "id": "wikivoyage_country",
+      "title": "Wikivoyage: Somalia country guide and revision history",
+      "publisher": "Wikivoyage contributors",
+      "url": "https://en.wikivoyage.org/wiki/Somalia",
+      "history_url": "https://en.wikivoyage.org/w/index.php?title=Somalia&action=history",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "changes_made": "Selected entries and descriptions were shortened and structured into an offline guide.",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "wikivoyage_phrasebook",
+      "title": "Wikivoyage phrasebook: Somali phrasebook",
+      "publisher": "Wikivoyage contributors",
+      "url": "https://en.wikivoyage.org/wiki/Somali_phrasebook",
+      "history_url": "https://en.wikivoyage.org/w/index.php?title=Somali_phrasebook&action=history",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "changes_made": "Selected phrasebook entries were shortened and structured for offline use.",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "image_mogadishu",
+      "title": "Wikimedia Commons image: Mogadishu Beach.jpg",
+      "publisher": "Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:Mogadishu_Beach.jpg",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "country_metadata_reference",
+      "title": "CountryInfo and pycountry reference data",
+      "publisher": "CountryInfo contributors; pycountry contributors",
+      "url": "https://github.com/porimol/countryinfo",
+      "history_url": "https://github.com/porimol/countryinfo/commits/main",
+      "license": "CountryInfo MIT; ISO reference values from pycountry",
+      "changes_made": "Country currency code, language code and timezone fields copied from packaged reference data; confirm before travel."
+    },
+    {
+      "id": "wikipedia_cuisine",
+      "title": "Wikipedia: Somali cuisine",
+      "publisher": "Wikipedia contributors",
+      "url": "https://en.wikipedia.org/wiki/Somali_cuisine",
+      "history_url": "https://en.wikipedia.org/w/index.php?title=Somali_cuisine&action=history",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "changes_made": "Selected local dish names were structured for the offline guide.",
+      "checked_on": "2026-12-10"
+    }
+  ]
+}

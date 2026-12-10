@@ -6,11 +6,11 @@
     "country": "Andorra",
     "region": null,
     "coverage_scope": "country",
-    "version": 2,
+    "version": 3,
     "schema_version": "1.0.0",
     "created_at": "2026-12-10T00:00:00Z",
-    "size_bytes": 122880,
-    "checksum_sha256": "b8b22da268927ad6240befb7aeb06f371c6b0dd6b97bcab92edb68d7515934fb",
+    "size_bytes": 126976,
+    "checksum_sha256": "c85bb4205992834eeee382da7928e7873291fbbab519d0accf7ebc9098dc27f3",
     "checksum_file": "andorra_an_v1.sqlite",
     "capabilities": {
       "offline_fts": true,
@@ -23,13 +23,13 @@
     "tagline": "Andorra: country-wide travel guide",
     "summary": "Andorra is a small, mountainous country in Western Europe , up in the Pyrenees between France and Spain . Full of beautiful mountains and charming old villages, the country thrives on tourism, mainly visitors from nearby countries who come for shopping, skiing, hiking, and banking",
     "currency": {
-      "name": "Check local currency information",
-      "code": "",
-      "symbol": "—",
+      "name": "Euro",
+      "code": "EUR",
+      "symbol": "€",
       "tipping_culture": "Tipping customs vary by service and region; check the bill and ask locally."
     },
-    "language": "See linked country guide",
-    "timezone": "Check local time information",
+    "language": "Catalan, French, Spanish, Occitan (post 1500)",
+    "timezone": "UTC+01:00",
     "emergency_numbers": {},
     "cultural_dos_and_donts": {
       "dos": [
@@ -288,6 +288,60 @@
       "where_to_try": "Look for Trinxat at restaurants and markets in Andorra; individual listings change.",
       "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
       "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "mar_i_muntanya",
+      "name": "mar i muntanya",
+      "category": "Local food",
+      "description": "mar i muntanya is listed as a local food in the cited cuisine reference. Recipes and ingredients vary by region and cook.",
+      "where_to_try": "Ask at local restaurants or markets; availability varies by region and season.",
+      "dietary_notes": "Ingredients and cross-contact vary by recipe and venue. Ask staff about allergens and preparation.",
+      "source_id": "wikipedia_cuisine"
+    },
+    {
+      "id": "pollastre_amb_llagosta",
+      "name": "pollastre amb llagosta",
+      "category": "Local food",
+      "description": "pollastre amb llagosta is listed as a local food in the cited cuisine reference. Recipes and ingredients vary by region and cook.",
+      "where_to_try": "Ask at local restaurants or markets; availability varies by region and season.",
+      "dietary_notes": "Ingredients and cross-contact vary by recipe and venue. Ask staff about allergens and preparation.",
+      "source_id": "wikipedia_cuisine"
+    },
+    {
+      "id": "pollastre_amb_escarmalans",
+      "name": "pollastre amb escarmalans",
+      "category": "Local food",
+      "description": "pollastre amb escarmalans is listed as a local food in the cited cuisine reference. Recipes and ingredients vary by region and cook.",
+      "where_to_try": "Ask at local restaurants or markets; availability varies by region and season.",
+      "dietary_notes": "Ingredients and cross-contact vary by recipe and venue. Ask staff about allergens and preparation.",
+      "source_id": "wikipedia_cuisine"
+    },
+    {
+      "id": "arr_s_mar_i_muntanya",
+      "name": "arròs mar i muntanya",
+      "category": "Local food",
+      "description": "arròs mar i muntanya is listed as a local food in the cited cuisine reference. Recipes and ingredients vary by region and cook.",
+      "where_to_try": "Ask at local restaurants or markets; availability varies by region and season.",
+      "dietary_notes": "Ingredients and cross-contact vary by recipe and venue. Ask staff about allergens and preparation.",
+      "source_id": "wikipedia_cuisine"
+    },
+    {
+      "id": "s_pia_amb_mandonguilles",
+      "name": "sípia amb mandonguilles",
+      "category": "Local food",
+      "description": "sípia amb mandonguilles is listed as a local food in the cited cuisine reference. Recipes and ingredients vary by region and cook.",
+      "where_to_try": "Ask at local restaurants or markets; availability varies by region and season.",
+      "dietary_notes": "Ingredients and cross-contact vary by recipe and venue. Ask staff about allergens and preparation.",
+      "source_id": "wikipedia_cuisine"
+    },
+    {
+      "id": "botifarra",
+      "name": "botifarra",
+      "category": "Local food",
+      "description": "botifarra is listed as a local food in the cited cuisine reference. Recipes and ingredients vary by region and cook.",
+      "where_to_try": "Ask at local restaurants or markets; availability varies by region and season.",
+      "dietary_notes": "Ingredients and cross-contact vary by recipe and venue. Ask staff about allergens and preparation.",
+      "source_id": "wikipedia_cuisine"
     }
   ],
   "phrases": [
@@ -385,38 +439,6 @@
       "english": "I need a doctor",
       "translated": "Necessito un metge.",
       "phonetic": "nuh-ssuh-SSEE-too oon MEHT-zhuh",
-      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
-    },
-    {
-      "id": "phrase_can_i_use_your_phone",
-      "category": "Problems",
-      "english": "Can I use your phone?",
-      "translated": "Puc utilitzar el seu telèfon?",
-      "phonetic": "pook oo-tee-leet-ZAH uhl seh-oo tuh-LEH-foon?",
-      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
-    },
-    {
-      "id": "phrase_the_fire_department",
-      "category": "Problems",
-      "english": "The Fire Department",
-      "translated": "El Departament de Bombers:",
-      "phonetic": "uhl thuh-puhr-tuh-MEHN thuh boom-BEHS",
-      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
-    },
-    {
-      "id": "phrase_1_000_000",
-      "category": "Problems",
-      "english": "1,000,000",
-      "translated": "un milió",
-      "phonetic": "oon mee-lee-OH",
-      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
-    },
-    {
-      "id": "phrase_1_000_000_000",
-      "category": "Problems",
-      "english": "1,000,000,000",
-      "translated": "mil milions",
-      "phonetic": "meel mee-lee-OHNS",
       "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
     }
   ],
@@ -649,6 +671,26 @@
       "title": "Wikimedia Commons image: Tribunal Constitucional, Andorra la Vella.jpg",
       "publisher": "Wikimedia Commons",
       "url": "https://commons.wikimedia.org/wiki/File:Tribunal_Constitucional,_Andorra_la_Vella.jpg",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "country_metadata_reference",
+      "title": "CountryInfo and pycountry reference data",
+      "publisher": "CountryInfo contributors; pycountry contributors",
+      "url": "https://github.com/porimol/countryinfo",
+      "history_url": "https://github.com/porimol/countryinfo/commits/main",
+      "license": "CountryInfo MIT; ISO reference values from pycountry",
+      "changes_made": "Country currency code, language code and timezone fields copied from packaged reference data; confirm before travel."
+    },
+    {
+      "id": "wikipedia_cuisine",
+      "title": "Wikipedia: Catalan cuisine",
+      "publisher": "Wikipedia contributors",
+      "url": "https://en.wikipedia.org/wiki/Catalan_cuisine",
+      "history_url": "https://en.wikipedia.org/w/index.php?title=Catalan_cuisine&action=history",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "changes_made": "Selected local dish names were structured for the offline guide.",
       "checked_on": "2026-12-10"
     }
   ]

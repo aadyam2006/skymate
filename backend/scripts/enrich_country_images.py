@@ -29,6 +29,63 @@ QUERY_ALIASES = {
     "Auckland and Tāmaki Makaurau": "Auckland New Zealand",
     "Hāngī": "hangi",
     "Swedish meatballs (köttbullar)": "Swedish meatballs",
+    "Baghdad": "Baghdad Iraq",
+    "Libreville": "Libreville Gabon",
+    "Palikir": "Palikir Federated States of Micronesia",
+    "Chișinău": "Chisinau Moldova",
+    "Lake Te'Nggano": "Lake Tenggano Solomon Islands",
+    "Colombo": "Colombo Sri Lanka",
+    "Dushanbe": "Dushanbe Tajikistan",
+    "Tongatapu": "Tongatapu Tonga",
+    "Port-of-Spain": "Port of Spain Trinidad and Tobago",
+    "Ajai Game Reserve": "Ajai Wildlife Reserve Uganda",
+    "Monte Carlo Casino": "Monte Carlo Casino Monaco",
+    "Nan Madol": "Nan Madol",
+    "Honiara": "Honiara",
+    "Bwindi Impenetrable National Park": "Bwindi",
+    "Brik": "Tunisian brik pastry",
+    "Escudella De Pages": "Andorran escudella stew",
+    "foon-gee": "Antiguan fungi cornmeal",
+    "Machboos": "Bahraini machboos rice dish",
+    "pirazhki": "Belarusian pirozhki pies",
+    "Boulettes de Poulet avec Sauce Rouge": "Benin chicken boulettes red sauce",
+    "Kueh melayu": "Malay kuih cake",
+    "Shkembe chorba (tripe soup)": "Bulgarian shkembe chorba tripe soup",
+    "Poisson brézè": "Cameroon grilled fish",
+    "beef brochettes": "Burundi beef brochettes",
+    "papas saladas": "Colombian papas saladas potatoes",
+    "Lagostada": "Cape Verde lobster stew",
+    "mabawa": "Comorian grilled chicken wings",
+    "Mabí": "Dominican mabi drink",
+    "Akple": "Ghana akple maize dumpling",
+    "Benachin": "Gambian benachin jollof rice",
+    "megruli (მეგრული) or mingrelian": "Georgian megruli khachapuri cheese bread",
+    "Kabāb bakhtiāri": "Iranian kabab bakhtiari grilled kebab",
+    "tabouleh": "Lebanese tabbouleh salad",
+    "Nakati": "Ugandan nakati greens dish",
+    "daal-bhaat-tarkaari": "Nepali dal bhat tarkari meal",
+    "dumbou": "Niger dumbou millet dish",
+    "Mumu": "Papua New Guinea mumu earth oven food",
+    "Batar da'an": "Timor-Leste batar daan corn mung bean stew",
+    "Laghman": "Tajik laghman noodles",
+    "plov": "Turkmen plov rice dish",
+    "taketake": "Tuvalu taketake food",
+    "jar jow": "British Chinese jar jow dish",
+    "Foul": "Sudanese ful medames beans",
+    "sambusas": "Somali sambusa pastry",
+    "Lepinja": "Serbian lepinja flatbread",
+    "fagioli con le cotiche": "San Marino beans with pork rind stew",
+    "roast breadfruit and jackfish": "Saint Vincent roasted breadfruit jackfish",
+    "ceebu jen": "Senegal thieboudienne ceebu jen fish rice",
+    "Umu": "Samoan umu food earth oven",
+    "Shuwaa": "Qatari shuwa meat dish",
+    "Ikra": "Russian ikra caviar",
+    "Zingalo": "Rwandan zingalo food",
+    "sishwala": "Eswatini sishwala maize porridge",
+    "palusami": "Fijian palusami taro coconut",
+    "rooh-guy": "Mauritian rougaille curry",
+    "kemem": "Marshallese bwiro breadfruit",
+    "coconut fish": "Nauru coconut fish dish",
 }
 
 if hasattr(sys.stdout, "reconfigure"):
@@ -58,7 +115,7 @@ def open_retry(request, timeout):
 def clean(value):
     return re.sub(r"\s+", " ", html.unescape(re.sub(r"<[^>]+>", " ", value or ""))).strip()
 
-def commons_image(query):
+def commons_image(query, country=None):
     query = QUERY_ALIASES.get(query, query)
     params = {
         "action": "query", "generator": "search",
@@ -127,7 +184,7 @@ def main():
     results = {}
     errors = []
     with ThreadPoolExecutor(max_workers=3) as pool:
-        futures = {pool.submit(commons_image, item[3]["name"]): item for item in jobs}
+        futures = {pool.submit(commons_image, item[3]["name"], item[0]["country"]): item for item in jobs}
         for done, future in enumerate(as_completed(futures), start=1):
             job = futures[future]
             try:

@@ -6,11 +6,11 @@
     "country": "Armenia",
     "region": null,
     "coverage_scope": "country",
-    "version": 2,
+    "version": 3,
     "schema_version": "1.0.0",
     "created_at": "2026-12-10T00:00:00Z",
     "size_bytes": 147456,
-    "checksum_sha256": "13aad3d4c5f6205d29d82a1c09275339cf19436e1fa63f537270a635934e7221",
+    "checksum_sha256": "bff7441e76eda9501e64c45b840d3ce5ee14f226994dc135c861afdbbedf2df1",
     "checksum_file": "armenia_ar_v1.sqlite",
     "capabilities": {
       "offline_fts": true,
@@ -23,13 +23,13 @@
     "tagline": "Armenia: country-wide travel guide",
     "summary": "Armenia (Armenian: Հայաստան Hayastan ) is a landlocked country in the Caucasus . Once the centre of an empire, this former Soviet republic straddles the line between Europe and Asia. Armenia has a rich, ancient history, and it is most famously known for being the first country in the world to adopt Christianity as the state religion",
     "currency": {
-      "name": "Check local currency information",
-      "code": "",
+      "name": "Armenian Dram",
+      "code": "AMD",
       "symbol": "—",
       "tipping_culture": "Tipping customs vary by service and region; check the bill and ask locally."
     },
-    "language": "See linked country guide",
-    "timezone": "Check local time information",
+    "language": "Armenian, Russian, German, Modern Greek (1453-), Kurdish, Ukrainian",
+    "timezone": "UTC+04:00",
     "emergency_numbers": {},
     "cultural_dos_and_donts": {
       "dos": [
@@ -493,38 +493,6 @@
       "translated": "Ինձ բժիշկ է հարկավոր",
       "phonetic": "INDZ be-ZHISHK EH har-kah-VOR",
       "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
-    },
-    {
-      "id": "phrase_can_i_use_your_phone",
-      "category": "Problems",
-      "english": "Can I use your phone?",
-      "translated": "Կարո՞ղ եմ օգտվել ձեր հեռախոսից",
-      "phonetic": "kah-ROGH EHM oq-TVEHL DZER heh-rah-KHO-sitz?",
-      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
-    },
-    {
-      "id": "phrase_one_o_clock_am",
-      "category": "Problems",
-      "english": "one o'clock AM",
-      "translated": "գիշերվա ժամը մեկը",
-      "phonetic": "ghee-shere-VAH ZHAH-meh MEH-ke",
-      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
-    },
-    {
-      "id": "phrase_two_o_clock_am",
-      "category": "Problems",
-      "english": "two o'clock AM",
-      "translated": "գիշերվա ժամը երկուսը",
-      "phonetic": "ghee-shere-VAH ZHAH-meh yehr-KOU-se",
-      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
-    },
-    {
-      "id": "phrase_ten_o_clock_am",
-      "category": "Problems",
-      "english": "ten o'clock AM",
-      "translated": "առավոտյան ժամը տասը",
-      "phonetic": "ah-rah-vote-YAHN ZHAH-meh TAH-se",
-      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
     }
   ],
   "quizzes": [
@@ -764,6 +732,15 @@
       "publisher": "Wikimedia Commons",
       "url": "https://commons.wikimedia.org/wiki/File:Khorovats_in_Sevan.jpg",
       "checked_on": "2026-12-10"
+    },
+    {
+      "id": "country_metadata_reference",
+      "title": "CountryInfo and pycountry reference data",
+      "publisher": "CountryInfo contributors; pycountry contributors",
+      "url": "https://github.com/porimol/countryinfo",
+      "history_url": "https://github.com/porimol/countryinfo/commits/main",
+      "license": "CountryInfo MIT; ISO reference values from pycountry",
+      "changes_made": "Country currency code, language code and timezone fields copied from packaged reference data; confirm before travel."
     }
   ]
 }

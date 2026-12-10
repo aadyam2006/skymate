@@ -6,11 +6,11 @@
     "country": "Hungary",
     "region": null,
     "coverage_scope": "country",
-    "version": 2,
+    "version": 3,
     "schema_version": "1.0.0",
     "created_at": "2026-12-10T00:00:00Z",
     "size_bytes": 147456,
-    "checksum_sha256": "10976fff238b9489bd4c084f98acb034af1cc9293d6a23a838683fc526465453",
+    "checksum_sha256": "17a3a35f18691d70f243312fa19db48c9ac711d9282f1049cdfec459127abb6e",
     "checksum_file": "hungary_hu_v1.sqlite",
     "capabilities": {
       "offline_fts": true,
@@ -23,13 +23,13 @@
     "tagline": "Hungary: country-wide travel guide",
     "summary": "Hungary ( Hungarian : Magyarország ) is a small landlocked country in central Europe , at a historical crossroads between the Balkans and the Great Eurasian Steppe. Its capital city, Budapest , boasts Habsburg architecture, and ornate Turkish bathhouses remnant of its Ottoman past, while its villages preserve strong folk traditions. Straddling the Peri-Carpathian Steppe and the Carpathian Mountains, Hungary offers a diverse range of landscapes—from relatively low mountain ranges and thermal hot springs, to the Great Plain in the east, along with a variety of lakes and rivers. The vast Lake Balaton is a key destination for Hungary's warm summers",
     "currency": {
-      "name": "Check local currency information",
-      "code": "",
+      "name": "Forint",
+      "code": "HUF",
       "symbol": "—",
       "tipping_culture": "Tipping customs vary by service and region; check the bill and ask locally."
     },
-    "language": "See linked country guide",
-    "timezone": "Check local time information",
+    "language": "Hungarian",
+    "timezone": "UTC+01:00",
     "emergency_numbers": {},
     "cultural_dos_and_donts": {
       "dos": [
@@ -486,38 +486,6 @@
       "translated": "Szükségem van egy orvosra.",
       "phonetic": "SŮK-shey-gem vån edj Or-vosh-rå",
       "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
-    },
-    {
-      "id": "phrase_can_i_use_your_phone",
-      "category": "Problems",
-      "english": "Can I use your phone?",
-      "translated": "Használhatom a telefonját?",
-      "phonetic": "HÅS-nal-hå-tom å TE-le-fon-yat",
-      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
-    },
-    {
-      "id": "phrase_1_000_000",
-      "category": "Problems",
-      "english": "1,000,000",
-      "translated": "millió",
-      "phonetic": "MIL-li-oa",
-      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
-    },
-    {
-      "id": "phrase_1_000_000_000",
-      "category": "Problems",
-      "english": "1,000,000,000",
-      "translated": "milliárd",
-      "phonetic": "MIL-li-ard",
-      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
-    },
-    {
-      "id": "phrase_1_000_000_000_000",
-      "category": "Problems",
-      "english": "1,000,000,000,000",
-      "translated": "billió",
-      "phonetic": "BI-li-oa",
-      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
     }
   ],
   "quizzes": [
@@ -757,6 +725,15 @@
       "publisher": "Wikimedia Commons",
       "url": "https://commons.wikimedia.org/wiki/File:Guly%C3%A1s_Gergely.JPG",
       "checked_on": "2026-12-10"
+    },
+    {
+      "id": "country_metadata_reference",
+      "title": "CountryInfo and pycountry reference data",
+      "publisher": "CountryInfo contributors; pycountry contributors",
+      "url": "https://github.com/porimol/countryinfo",
+      "history_url": "https://github.com/porimol/countryinfo/commits/main",
+      "license": "CountryInfo MIT; ISO reference values from pycountry",
+      "changes_made": "Country currency code, language code and timezone fields copied from packaged reference data; confirm before travel."
     }
   ]
 }

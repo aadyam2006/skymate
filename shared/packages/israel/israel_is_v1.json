@@ -6,11 +6,11 @@
     "country": "Israel",
     "region": null,
     "coverage_scope": "country",
-    "version": 2,
+    "version": 3,
     "schema_version": "1.0.0",
     "created_at": "2026-12-10T00:00:00Z",
     "size_bytes": 155648,
-    "checksum_sha256": "8f8b1fcb19e36e9d1528d76655838d5c2969e00538520100b161db72cc177ad5",
+    "checksum_sha256": "c2b37c09d520f79f390c7f1debe91d7fc53d4a097dadc7d095abb51b31053e94",
     "checksum_file": "israel_is_v1.sqlite",
     "capabilities": {
       "offline_fts": true,
@@ -23,13 +23,13 @@
     "tagline": "Israel: country-wide travel guide",
     "summary": "Israel ( Hebrew : מדינת ישראל Medinat Yisra'el ; Arabic: دولة إسرائيل dawlat ʔisrāʔīl ) is a small yet diverse Middle Eastern country. The modern State of Israel was established in 1948 as a homeland for the Jewish people, but the region contains thousands of years of history for many peoples and religions in addition to the Jews. Israel is considered part of the Holy Land (together with areas of Jordan , Egypt and the Palestinian territories ), and of the Levant and in ancient history of the Fertile Crescent . The three major Abrahamic religions of Judaism , Christianity and Islam , as well as the Baha'i Faith , have strong ties to this land, and their holy and historic sites are major destinations for pilgrims and tourists from around the world. The Israeli population is about 74% Jews, 21% Arabs, and 5% non-Arab Christians and others. Most of the Jews are descended from Olim",
     "currency": {
-      "name": "Check local currency information",
-      "code": "",
-      "symbol": "—",
+      "name": "New Israeli Sheqel",
+      "code": "ILS",
+      "symbol": "₪",
       "tipping_culture": "Tipping customs vary by service and region; check the bill and ask locally."
     },
-    "language": "See linked country guide",
-    "timezone": "Check local time information",
+    "language": "Hebrew, Arabic",
+    "timezone": "UTC+02:00",
     "emergency_numbers": {},
     "cultural_dos_and_donts": {
       "dos": [
@@ -496,38 +496,6 @@
       "translated": "?מה העיניינים",
       "phonetic": "mah ha-`inyanim? - mah ha-`in-ya-NIM?",
       "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
-    },
-    {
-      "id": "phrase_thank_you",
-      "category": "Basics",
-      "english": "Thank you",
-      "translated": "תודה",
-      "phonetic": "todah - toh-DAH",
-      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
-    },
-    {
-      "id": "phrase_please_you_re_welcome",
-      "category": "Basics",
-      "english": "Please/ You're welcome",
-      "translated": "בבקשה",
-      "phonetic": "bevakashah - be-vah-kuh-SHAH",
-      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
-    },
-    {
-      "id": "phrase_excuse_me",
-      "category": "Basics",
-      "english": "Excuse me",
-      "translated": "סליחה",
-      "phonetic": "sli h ah - slee-KHAH",
-      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
-    },
-    {
-      "id": "phrase_i_don_t_understand_said_by_a_man",
-      "category": "Basics",
-      "english": "I don't understand (said by a man)",
-      "translated": "אני לא מבין",
-      "phonetic": "ani lo mevin - ahni loh meh-VEEN",
-      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
     }
   ],
   "quizzes": [
@@ -760,6 +728,15 @@
       "publisher": "Wikimedia Commons",
       "url": "https://commons.wikimedia.org/wiki/File:Jerusalem_Damaskustor_BW_1.jpg",
       "checked_on": "2026-12-10"
+    },
+    {
+      "id": "country_metadata_reference",
+      "title": "CountryInfo and pycountry reference data",
+      "publisher": "CountryInfo contributors; pycountry contributors",
+      "url": "https://github.com/porimol/countryinfo",
+      "history_url": "https://github.com/porimol/countryinfo/commits/main",
+      "license": "CountryInfo MIT; ISO reference values from pycountry",
+      "changes_made": "Country currency code, language code and timezone fields copied from packaged reference data; confirm before travel."
     }
   ]
 }

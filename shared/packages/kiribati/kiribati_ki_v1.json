@@ -1,0 +1,610 @@
+{
+  "manifest": {
+    "package_id": "kiribati_ki_v1",
+    "destination_id": "kiribati",
+    "name": "Kiribati",
+    "country": "Kiribati",
+    "region": null,
+    "coverage_scope": "country",
+    "version": 4,
+    "schema_version": "1.0.0",
+    "created_at": "2026-12-10T00:00:00Z",
+    "size_bytes": 131072,
+    "checksum_sha256": "a5afa5a95f546f8425fe3e64bcfa482603074386ee18d5fcb94f9b5d68a1cd75",
+    "checksum_file": "kiribati_ki_v1.sqlite",
+    "capabilities": {
+      "offline_fts": true,
+      "offline_maps": true,
+      "audio_phrases": false
+    },
+    "content_license": "CC BY-SA 4.0 for reused Wikivoyage text; see content_sources for attribution and history links."
+  },
+  "overview": {
+    "tagline": "Kiribati: country-wide travel guide",
+    "summary": "Kiribati (pronounced Kiribahs ) is a remote archipelago nation in Micronesia , at the equator. It consists of 33 atolls widely dispersed through 3.5 million km² of sea territory. Kiribati is a tranquil paradise. While most of its local lifestyle remains communal, its main highlight are aquamarine waters set around an 800-km² island backdrop",
+    "currency": {
+      "name": "Australian Dollar",
+      "code": "AUD",
+      "symbol": "A$",
+      "tipping_culture": "Tipping customs vary by service and region; check the bill and ask locally."
+    },
+    "language": "English",
+    "timezone": "UTC+12:00, UTC+13:00, UTC+14:00",
+    "emergency_numbers": {},
+    "cultural_dos_and_donts": {
+      "dos": [
+        "Follow posted guidance at cultural, religious and protected sites.",
+        "Ask permission before photographing people or private places."
+      ],
+      "donts": [
+        "Do not enter sacred, protected or private areas without permission.",
+        "Check current local travel and safety guidance before setting out."
+      ]
+    }
+  },
+  "landmarks": [
+    {
+      "id": "tarawa",
+      "name": "Tarawa",
+      "category": "City in the country guide",
+      "neighborhood": "Kiribati",
+      "description": "the country's tiny capital",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Kiribati",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 1.433333,
+        "lng": 173.0
+      },
+      "image_asset": "images/tarawa.webp",
+      "image_author": "Wikimedia Commons contributor",
+      "image_license": "Public domain",
+      "image_license_url": "https://commons.wikimedia.org/wiki/File:Tarawa_Map.jpg",
+      "image_source_url": "https://commons.wikimedia.org/wiki/File:Tarawa_Map.jpg",
+      "image_credit": "Wikimedia Commons contributor, Public domain; “Tarawa Map.jpg” — https://commons.wikimedia.org/wiki/File:Tarawa_Map.jpg; license: https://commons.wikimedia.org/wiki/File:Tarawa_Map.jpg"
+    },
+    {
+      "id": "butaritari",
+      "name": "Butaritari",
+      "category": "Sight in the country guide",
+      "neighborhood": "Kiribati",
+      "description": "The islands of Kiribati saw some of the bloodiest fighting of World War II and remnants of that war are still all around. Tarawa (and Betio in particular), Butaritari , Abemama and Banaba island are home to the most prominent World War II sights, including coastal defence guns, bunkers and pillboxes. Tanks, ship wrecks, Amtracs and plane wrecks are still visible at the coasts of Tarawa and Butaritari, especially",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Kiribati",
+        "sight",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "abemama",
+      "name": "Abemama",
+      "category": "Sight in the country guide",
+      "neighborhood": "Kiribati",
+      "description": "The islands of Kiribati saw some of the bloodiest fighting of World War II and remnants of that war are still all around. Tarawa (and Betio in particular), Butaritari , Abemama and Banaba island are home to the most prominent World War II sights, including coastal defence guns, bunkers and pillboxes. Tanks, ship wrecks, Amtracs and plane wrecks are still visible at the coasts of Tarawa and Butaritari, especially",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Kiribati",
+        "sight",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "gilbert_islands",
+      "name": "Gilbert Islands",
+      "category": "Region in the country guide",
+      "neighborhood": "Kiribati",
+      "description": "Gilbert Islands is listed in the country guide. Check local visitor information for current access and transport details",
+      "tips": [
+        "Check current local access, transport and opening details before setting out."
+      ],
+      "tags": [
+        "Kiribati",
+        "region",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "line_islands",
+      "name": "Line Islands",
+      "category": "Region in the country guide",
+      "neighborhood": "Kiribati",
+      "description": "Line Islands is listed in the country guide. Check local visitor information for current access and transport details",
+      "tips": [
+        "Check current local access, transport and opening details before setting out."
+      ],
+      "tags": [
+        "Kiribati",
+        "region",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "phoenix_islands",
+      "name": "Phoenix Islands",
+      "category": "Region in the country guide",
+      "neighborhood": "Kiribati",
+      "description": "Phoenix Islands is listed in the country guide. Check local visitor information for current access and transport details",
+      "tips": [
+        "Check current local access, transport and opening details before setting out."
+      ],
+      "tags": [
+        "Kiribati",
+        "region",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "sight_kiritimati_island",
+      "name": "Kiritimati Island",
+      "category": "Place and local sightseeing",
+      "neighborhood": "Line Islands",
+      "description": "Kiribati’s largest coral atoll, noted in the guide for its lagoons, wildlife and bone-fishing area.",
+      "tips": [
+        "Check sanctuary access permissions and infrequent flights before planning a visit."
+      ],
+      "tags": [
+        "Kiribati",
+        "Line Islands",
+        "travel"
+      ],
+      "source_id": "wikivoyage_sight_kiribati"
+    },
+    {
+      "id": "sight_abaiang_atoll",
+      "name": "Abaiang Atoll",
+      "category": "Place and local sightseeing",
+      "neighborhood": "Gilbert Islands",
+      "description": "An outer island with lagoon scenery, beaches and historic church sites described in the island guide.",
+      "tips": [
+        "Arrange local transport and confirm boat or flight schedules before travel."
+      ],
+      "tags": [
+        "Kiribati",
+        "Gilbert Islands",
+        "travel"
+      ],
+      "source_id": "wikivoyage_sight_kiribati"
+    },
+    {
+      "id": "sight_marakei_atoll",
+      "name": "Marakei Atoll",
+      "category": "Place and local sightseeing",
+      "neighborhood": "Gilbert Islands",
+      "description": "An outer atoll known for its traditional welcome for first-time visitors and village life.",
+      "tips": [
+        "Ask local hosts about access, customs and transport before visiting."
+      ],
+      "tags": [
+        "Kiribati",
+        "Gilbert Islands",
+        "travel"
+      ],
+      "source_id": "wikivoyage_sight_kiribati"
+    },
+    {
+      "id": "sight_phoenix_islands_protected_area",
+      "name": "Phoenix Islands Protected Area",
+      "category": "Place and local sightseeing",
+      "neighborhood": "Phoenix Islands",
+      "description": "A remote protected marine area with coral atolls and ocean habitats; visits require careful planning.",
+      "tips": [
+        "Do not travel without confirmed local authorization, transport and support."
+      ],
+      "tags": [
+        "Kiribati",
+        "Phoenix Islands",
+        "travel"
+      ],
+      "source_id": "wikivoyage_sight_kiribati"
+    }
+  ],
+  "foods": [
+    {
+      "id": "marys",
+      "name": "Marys",
+      "category": "Local food",
+      "description": "Western-style meals are best found at the two hotels: and the Otintaai . There is also a variety of Chinese restaurants",
+      "where_to_try": "Look for Marys at restaurants and markets in Kiribati; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country",
+      "image_asset": "images/marys.webp",
+      "image_author": "Balcer",
+      "image_license": "CC BY 2.5",
+      "image_license_url": "https://creativecommons.org/licenses/by/2.5",
+      "image_source_url": "https://commons.wikimedia.org/wiki/File:St_Marys_Ontario_Queen_St_E_1.jpg",
+      "image_credit": "Balcer, CC BY 2.5; “St Marys Ontario Queen St E 1.jpg” — https://commons.wikimedia.org/wiki/File:St_Marys_Ontario_Queen_St_E_1.jpg; license: https://creativecommons.org/licenses/by/2.5"
+    },
+    {
+      "id": "otintaai",
+      "name": "Otintaai",
+      "category": "Local food",
+      "description": "Western-style meals are best found at the two hotels: Marys and the . There is also a variety of Chinese restaurants",
+      "where_to_try": "Look for Otintaai at restaurants and markets in Kiribati; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "te_bua_toro_ni_baukin",
+      "name": "te bua toro ni baukin",
+      "category": "Local food",
+      "description": "te bua toro ni baukin is listed as a local food in the cited cuisine reference. Recipes and ingredients vary by region and cook.",
+      "where_to_try": "Ask at local restaurants or markets; availability varies by region and season.",
+      "dietary_notes": "Ingredients and cross-contact vary by recipe and venue. Ask staff about allergens and preparation.",
+      "source_id": "sky_mate_editorial"
+    },
+    {
+      "id": "palu_sami",
+      "name": "palu sami",
+      "category": "Local food",
+      "description": "palu sami is listed as a local food in the cited cuisine reference. Recipes and ingredients vary by region and cook.",
+      "where_to_try": "Ask at local restaurants or markets; availability varies by region and season.",
+      "dietary_notes": "Ingredients and cross-contact vary by recipe and venue. Ask staff about allergens and preparation.",
+      "source_id": "sky_mate_editorial"
+    },
+    {
+      "id": "babai",
+      "name": "babai",
+      "category": "Local food",
+      "description": "babai is listed as a local food in the cited cuisine reference. Recipes and ingredients vary by region and cook.",
+      "where_to_try": "Ask at local restaurants or markets; availability varies by region and season.",
+      "dietary_notes": "Ingredients and cross-contact vary by recipe and venue. Ask staff about allergens and preparation.",
+      "source_id": "sky_mate_editorial"
+    },
+    {
+      "id": "tuna_with_coconut",
+      "name": "tuna with coconut",
+      "category": "Local food",
+      "description": "tuna with coconut is listed as a local food in the cited cuisine reference. Recipes and ingredients vary by region and cook.",
+      "where_to_try": "Ask at local restaurants or markets; availability varies by region and season.",
+      "dietary_notes": "Ingredients and cross-contact vary by recipe and venue. Ask staff about allergens and preparation.",
+      "source_id": "sky_mate_editorial"
+    },
+    {
+      "id": "ika_mata",
+      "name": "ika mata",
+      "category": "Local food",
+      "description": "ika mata is listed as a local food in the cited cuisine reference. Recipes and ingredients vary by region and cook.",
+      "where_to_try": "Ask at local restaurants or markets; availability varies by region and season.",
+      "dietary_notes": "Ingredients and cross-contact vary by recipe and venue. Ask staff about allergens and preparation.",
+      "source_id": "sky_mate_editorial"
+    },
+    {
+      "id": "breadfruit",
+      "name": "breadfruit",
+      "category": "Local food",
+      "description": "breadfruit is listed as a local food in the cited cuisine reference. Recipes and ingredients vary by region and cook.",
+      "where_to_try": "Ask at local restaurants or markets; availability varies by region and season.",
+      "dietary_notes": "Ingredients and cross-contact vary by recipe and venue. Ask staff about allergens and preparation.",
+      "source_id": "sky_mate_editorial"
+    }
+  ],
+  "phrases": [
+    {
+      "id": "english_01",
+      "category": "English travel phrases",
+      "english": "Hello",
+      "translated": "Hello",
+      "phonetic": "",
+      "context_tip": "Use this polite opener when approaching a shop, hotel desk or resident."
+    },
+    {
+      "id": "english_02",
+      "category": "English travel phrases",
+      "english": "Could you help me, please?",
+      "translated": "Could you help me, please?",
+      "phonetic": "",
+      "context_tip": "A clear, courteous request for assistance."
+    },
+    {
+      "id": "english_03",
+      "category": "English travel phrases",
+      "english": "Thank you.",
+      "translated": "Thank you.",
+      "phonetic": "",
+      "context_tip": "A simple way to show appreciation after help or service."
+    },
+    {
+      "id": "english_04",
+      "category": "English travel phrases",
+      "english": "Excuse me.",
+      "translated": "Excuse me.",
+      "phonetic": "",
+      "context_tip": "Use before asking a question or politely getting someone’s attention."
+    },
+    {
+      "id": "english_05",
+      "category": "English travel phrases",
+      "english": "Where is the nearest restroom?",
+      "translated": "Where is the nearest restroom?",
+      "phonetic": "",
+      "context_tip": "Useful in public places; “toilet” is also widely understood."
+    },
+    {
+      "id": "english_06",
+      "category": "English travel phrases",
+      "english": "How much does this cost?",
+      "translated": "How much does this cost?",
+      "phonetic": "",
+      "context_tip": "Ask before buying; confirm whether the price is in local currency."
+    },
+    {
+      "id": "english_07",
+      "category": "English travel phrases",
+      "english": "Could I see the menu, please?",
+      "translated": "Could I see the menu, please?",
+      "phonetic": "",
+      "context_tip": "Useful when ordering at a restaurant or café."
+    },
+    {
+      "id": "english_08",
+      "category": "English travel phrases",
+      "english": "Is there a bus or ferry to ___?",
+      "translated": "Is there a bus or ferry to ___?",
+      "phonetic": "",
+      "context_tip": "Ask about the route and next departure; verify the schedule locally."
+    },
+    {
+      "id": "english_09",
+      "category": "English travel phrases",
+      "english": "Could you write the address down, please?",
+      "translated": "Could you write the address down, please?",
+      "phonetic": "",
+      "context_tip": "A written destination can help when arranging transport."
+    },
+    {
+      "id": "english_10",
+      "category": "English travel phrases",
+      "english": "I need a doctor. Where is the nearest clinic?",
+      "translated": "I need a doctor. Where is the nearest clinic?",
+      "phonetic": "",
+      "context_tip": "Use to ask for medical help; ask hotel or local staff to direct you."
+    }
+  ],
+  "quizzes": [
+    {
+      "id": "kiribati_country_quiz_v1",
+      "title": "Kiribati Travel and Culture Quiz",
+      "difficulty": "easy",
+      "questions": [
+        {
+          "id": "kiribati_q01",
+          "question": "Which destination is described this way: the country's tiny capital",
+          "options": [
+            "Tarawa",
+            "Butaritari",
+            "Abemama"
+          ],
+          "correct_index": 0,
+          "explanation": "Tarawa: the country's tiny capital"
+        },
+        {
+          "id": "kiribati_q02",
+          "question": "Which destination is described this way: The islands of Kiribati saw some of the bloodiest fighting of World War II and remnants of that war are still all around. Tarawa (and Betio in particular), Butaritari , Abemama and Banaba island are home to the most prominent World War II sights, including coastal defence guns, bunkers and pillboxes. Tanks, ship wrecks, Amtracs and plane wrecks are still visible at the coasts of Tarawa and Butaritari, especially",
+          "options": [
+            "Tarawa",
+            "Butaritari"
+          ],
+          "correct_index": 1,
+          "explanation": "Butaritari: The islands of Kiribati saw some of the bloodiest fighting of World War II and remnants of that war are still all around. Tarawa (and Betio in particular), Butaritari , Abemama and Banaba island are home to the most prominent World War II sights, including coastal defence guns, bunkers and pillboxes. Tanks, ship wrecks, Amtracs and plane wrecks are still visible at the coasts of Tarawa and Butaritari, especially"
+        },
+        {
+          "id": "kiribati_q03",
+          "question": "Which destination is described this way: The islands of Kiribati saw some of the bloodiest fighting of World War II and remnants of that war are still all around. Tarawa (and Betio in particular), Butaritari , Abemama and Banaba island are home to the most prominent World War II sights, including coastal defence guns, bunkers and pillboxes. Tanks, ship wrecks, Amtracs and plane wrecks are still visible at the coasts of Tarawa and Butaritari, especially",
+          "options": [
+            "Tarawa",
+            "Abemama"
+          ],
+          "correct_index": 2,
+          "explanation": "Abemama: The islands of Kiribati saw some of the bloodiest fighting of World War II and remnants of that war are still all around. Tarawa (and Betio in particular), Butaritari , Abemama and Banaba island are home to the most prominent World War II sights, including coastal defence guns, bunkers and pillboxes. Tanks, ship wrecks, Amtracs and plane wrecks are still visible at the coasts of Tarawa and Butaritari, especially"
+        },
+        {
+          "id": "kiribati_ki_v1_food_q01",
+          "question": "Which dish matches this description: Western-style meals are best found at the two hotels: and the Otintaai . There is also a variety of Chinese restaurants",
+          "options": [
+            "Tarawa",
+            "Marys",
+            "Otintaai",
+            "Butaritari"
+          ],
+          "correct_index": 1,
+          "explanation": "Marys: Western-style meals are best found at the two hotels: and the Otintaai . There is also a variety of Chinese restaurants"
+        },
+        {
+          "id": "kiribati_ki_v1_food_q02",
+          "question": "Which dish matches this description: Western-style meals are best found at the two hotels: Marys and the . There is also a variety of Chinese restaurants",
+          "options": [
+            "Tarawa",
+            "Butaritari",
+            "Marys",
+            "Otintaai"
+          ],
+          "correct_index": 3,
+          "explanation": "Otintaai: Western-style meals are best found at the two hotels: Marys and the . There is also a variety of Chinese restaurants"
+        },
+        {
+          "id": "kiribati_ki_v1_fact_q03",
+          "question": "Which statement is included in this country guide?",
+          "options": [
+            "With few natural resources and geographic isolation, income per capita is very low. Most of it comes from remittance, foreign aid, and fishing",
+            "Half the population, most of them being very poor, live on South Tarawa",
+            "Other islands have far fewer people, and getting to them can be difficult, and conditions are even more primitive. Most tourists, especially from the US, go to Kiritimati (Christmas Island). Conditions there are somewhat better than in the rest of Kiribati",
+            "While the islands are on both sides of the 180th meridian, the International Date Line has been drawn east of them all, placing Kiribati islands in the same day, in time zones UTC +12, +13 and +14. The Line Islands are in the latter time zones, and are therefore the first part of Earth to see every new day and the first place to celebrate the New Year"
+          ],
+          "correct_index": 0,
+          "explanation": "With few natural resources and geographic isolation, income per capita is very low. Most of it comes from remittance, foreign aid, and fishing"
+        },
+        {
+          "id": "kiribati_ki_v1_fact_q04",
+          "question": "Which statement is included in this country guide?",
+          "options": [
+            "Half the population, most of them being very poor, live on South Tarawa",
+            "With few natural resources and geographic isolation, income per capita is very low. Most of it comes from remittance, foreign aid, and fishing",
+            "While the islands are on both sides of the 180th meridian, the International Date Line has been drawn east of them all, placing Kiribati islands in the same day, in time zones UTC +12, +13 and +14. The Line Islands are in the latter time zones, and are therefore the first part of Earth to see every new day and the first place to celebrate the New Year",
+            "Other islands have far fewer people, and getting to them can be difficult, and conditions are even more primitive. Most tourists, especially from the US, go to Kiritimati (Christmas Island). Conditions there are somewhat better than in the rest of Kiribati"
+          ],
+          "correct_index": 0,
+          "explanation": "Half the population, most of them being very poor, live on South Tarawa"
+        },
+        {
+          "id": "kiribati_ki_v1_fact_q05",
+          "question": "Which statement is included in this country guide?",
+          "options": [
+            "While the islands are on both sides of the 180th meridian, the International Date Line has been drawn east of them all, placing Kiribati islands in the same day, in time zones UTC +12, +13 and +14. The Line Islands are in the latter time zones, and are therefore the first part of Earth to see every new day and the first place to celebrate the New Year",
+            "Half the population, most of them being very poor, live on South Tarawa",
+            "With few natural resources and geographic isolation, income per capita is very low. Most of it comes from remittance, foreign aid, and fishing",
+            "Other islands have far fewer people, and getting to them can be difficult, and conditions are even more primitive. Most tourists, especially from the US, go to Kiritimati (Christmas Island). Conditions there are somewhat better than in the rest of Kiribati"
+          ],
+          "correct_index": 3,
+          "explanation": "Other islands have far fewer people, and getting to them can be difficult, and conditions are even more primitive. Most tourists, especially from the US, go to Kiritimati (Christmas Island). Conditions there are somewhat better than in the rest of Kiribati"
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "id": "fact_01",
+      "topic": "Country context",
+      "fact": "With few natural resources and geographic isolation, income per capita is very low. Most of it comes from remittance, foreign aid, and fishing"
+    },
+    {
+      "id": "fact_02",
+      "topic": "Country context",
+      "fact": "Half the population, most of them being very poor, live on South Tarawa"
+    },
+    {
+      "id": "fact_03",
+      "topic": "Country context",
+      "fact": "Other islands have far fewer people, and getting to them can be difficult, and conditions are even more primitive. Most tourists, especially from the US, go to Kiritimati (Christmas Island). Conditions there are somewhat better than in the rest of Kiribati"
+    },
+    {
+      "id": "fact_04",
+      "topic": "Country context",
+      "fact": "While the islands are on both sides of the 180th meridian, the International Date Line has been drawn east of them all, placing Kiribati islands in the same day, in time zones UTC +12, +13 and +14. The Line Islands are in the latter time zones, and are therefore the first part of Earth to see every new day and the first place to celebrate the New Year"
+    },
+    {
+      "id": "fact_05",
+      "topic": "Country context",
+      "fact": "Kiribati was inhabited for 2000 years prior to European contact. Under British colonial rule, it was known as the Gilbert Islands: the name \"Kiribati\" comes from the local pronunciation of \"Gilberts\""
+    },
+    {
+      "id": "fact_06",
+      "topic": "Country context",
+      "fact": "In the Pacific War , Kiribati saw harsh combat between American and Japanese troops, with the devastating Battle of Tarawa in November 1943"
+    },
+    {
+      "id": "fact_07",
+      "topic": "Country context",
+      "fact": "Kiribati was granted self-rule by the United Kingdom in 1971 and complete independence in 1979. The US relinquished all claims to the sparsely inhabited Phoenix and Line Island groups in a 1979 treaty of friendship with Kiribati. The name \"Kiribati\" is pronounced \"Kiri-bass\", which is the closest local equivalent to \"Gilberts\""
+    },
+    {
+      "id": "fact_08",
+      "topic": "Country context",
+      "fact": "The Phoenix and Line Islands were generally held to be on the east side of the International Date Line and are in different time zones from the Gilbert Islands group, but on 1 January 1995, Kiribati proclaimed that all of its territory was on the same calendar day (skipping 31 December 1994 in those island groups), effectively extending the Date Line further eastward to accommodate this. This"
+    }
+  ],
+  "hotels": [
+    {
+      "id": "base_tarawa",
+      "name": "Suggested base area: Tarawa",
+      "neighborhood": "Tarawa",
+      "tier": "Area suggestion, not a hotel listing",
+      "price_night": "Rates and availability vary by property; check providers directly.",
+      "description": "Tarawa is one of the guide-listed cities to consider as a base. Compare location, transport and current reviews.",
+      "tips": "Verify current prices and availability with the property or booking provider."
+    },
+    {
+      "id": "base_butaritari",
+      "name": "Suggested base area: Butaritari",
+      "neighborhood": "Butaritari",
+      "tier": "Area suggestion, not a hotel listing",
+      "price_night": "Rates and availability vary by property; check providers directly.",
+      "description": "Butaritari is one of the guide-listed cities to consider as a base. Compare location, transport and current reviews.",
+      "tips": "Verify current prices and availability with the property or booking provider."
+    },
+    {
+      "id": "base_abemama",
+      "name": "Suggested base area: Abemama",
+      "neighborhood": "Abemama",
+      "tier": "Area suggestion, not a hotel listing",
+      "price_night": "Rates and availability vary by property; check providers directly.",
+      "description": "Abemama is one of the guide-listed cities to consider as a base. Compare location, transport and current reviews.",
+      "tips": "Verify current prices and availability with the property or booking provider."
+    }
+  ],
+  "airports": [],
+  "content_sources": [
+    {
+      "id": "wikivoyage_country",
+      "title": "Wikivoyage: Kiribati country guide and revision history",
+      "publisher": "Wikivoyage contributors",
+      "url": "https://en.wikivoyage.org/wiki/Kiribati",
+      "history_url": "https://en.wikivoyage.org/w/index.php?title=Kiribati&action=history",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "changes_made": "Selected entries and descriptions were shortened and structured into an offline guide.",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "image_tarawa",
+      "title": "Wikimedia Commons image: Tarawa Map.jpg",
+      "publisher": "Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:Tarawa_Map.jpg",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "image_marys",
+      "title": "Wikimedia Commons image: St Marys Ontario Queen St E 1.jpg",
+      "publisher": "Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:St_Marys_Ontario_Queen_St_E_1.jpg",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "country_metadata_reference",
+      "title": "CountryInfo and pycountry reference data",
+      "publisher": "CountryInfo contributors; pycountry contributors",
+      "url": "https://github.com/porimol/countryinfo",
+      "history_url": "https://github.com/porimol/countryinfo/commits/main",
+      "license": "CountryInfo MIT; ISO reference values from pycountry",
+      "changes_made": "Country currency code, language code and timezone fields copied from packaged reference data; confirm before travel."
+    },
+    {
+      "id": "skymate_english_travel_phrases",
+      "title": "SkyMate original English travel phrases",
+      "publisher": "SkyMate",
+      "changes_made": "Original practical English prompts for destinations where this offline dataset lists English as an official or commonly used language."
+    },
+    {
+      "id": "wikivoyage_sight_kiribati",
+      "title": "Wikivoyage: Kiritimati",
+      "publisher": "Wikivoyage contributors",
+      "url": "https://en.wikivoyage.org/wiki/Kiritimati",
+      "history_url": "https://en.wikivoyage.org/w/index.php?title=Kiritimati&action=history",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "changes_made": "Selected place names and concise visitor descriptions were structured for the offline guide."
+    },
+    {
+      "id": "sky_mate_editorial",
+      "title": "SkyMate editorial food entries",
+      "publisher": "SkyMate",
+      "changes_made": "Original short food guide entries; descriptions avoid venue, price and recipe claims.",
+      "checked_on": "2026-12-10"
+    }
+  ]
+}

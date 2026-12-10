@@ -1,0 +1,595 @@
+{
+  "manifest": {
+    "package_id": "tuvalu_tu_v1",
+    "destination_id": "tuvalu",
+    "name": "Tuvalu",
+    "country": "Tuvalu",
+    "region": null,
+    "coverage_scope": "country",
+    "version": 3,
+    "schema_version": "1.0.0",
+    "created_at": "2026-12-10T00:00:00Z",
+    "size_bytes": 126976,
+    "checksum_sha256": "6360b972921a60f7ee72405bcddd26bf337ee2c39793e421b7a868f7453a1369",
+    "checksum_file": "tuvalu_tu_v1.sqlite",
+    "capabilities": {
+      "offline_fts": true,
+      "offline_maps": true,
+      "audio_phrases": false
+    },
+    "content_license": "CC BY-SA 4.0 for reused Wikivoyage text; see content_sources for attribution and history links."
+  },
+  "overview": {
+    "tagline": "Tuvalu: country-wide travel guide",
+    "summary": "Tuvalu is a group of nine low-lying islands and atolls in the South Pacific that form the fourth smallest country in the world. It is also one of the most isolated and remote independent countries in the world. Since its highest point is 3 metres above sea level, some studies predict that the majority of the land will be regularly inundated by the sea by the end of this century due to climate change. While the nation makes preparations for its possible demise, it still welcomes tourists to its beautiful beaches",
+    "currency": {
+      "name": "Australian Dollar",
+      "code": "AUD",
+      "symbol": "A$",
+      "tipping_culture": "Tipping customs vary by service and region; check the bill and ask locally."
+    },
+    "language": "English",
+    "timezone": "UTC+12:00",
+    "emergency_numbers": {},
+    "cultural_dos_and_donts": {
+      "dos": [
+        "Follow posted guidance at cultural, religious and protected sites.",
+        "Ask permission before photographing people or private places."
+      ],
+      "donts": [
+        "Do not enter sacred, protected or private areas without permission.",
+        "Check current local travel and safety guidance before setting out."
+      ]
+    }
+  },
+  "landmarks": [
+    {
+      "id": "fongafale",
+      "name": "Fongafale",
+      "category": "City in the country guide",
+      "neighborhood": "Tuvalu",
+      "description": "Fongafale is listed as a destination in the country guide. Check current local visitor information before traveling.",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Tuvalu",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": -8.520558,
+        "lng": 179.198731
+      },
+      "image_asset": "images/fongafale.webp",
+      "image_author": "Angela K. Kepler",
+      "image_license": "Public domain",
+      "image_license_url": "https://commons.wikimedia.org/wiki/File:Beach_on_Fongafale_Islet.jpg",
+      "image_source_url": "https://commons.wikimedia.org/wiki/File:Beach_on_Fongafale_Islet.jpg",
+      "image_credit": "Angela K. Kepler, Public domain; “Beach on Fongafale Islet.jpg” — https://commons.wikimedia.org/wiki/File:Beach_on_Fongafale_Islet.jpg; license: https://commons.wikimedia.org/wiki/File:Beach_on_Fongafale_Islet.jpg"
+    },
+    {
+      "id": "funafuti",
+      "name": "Funafuti",
+      "category": "Sight in the country guide",
+      "neighborhood": "Tuvalu",
+      "description": "The Funafuti Conservation Area on the western side of the Funafuti atoll has some of the best natural sights, and includes reefs, the gorgeous lagoon, channel, parts of the ocean and island habitats. Its diversity in marine life makes it an excellent place for scuba diving or snorkelling",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Tuvalu",
+        "sight",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "nanumanga",
+      "name": "Nanumanga",
+      "category": "Region in the country guide",
+      "neighborhood": "Tuvalu",
+      "description": "Nanumanga is one of the named island or regional areas in the Tuvalu travel guide. Check local access and transport before visiting",
+      "tips": [
+        "Check current local access, transport and opening details before setting out."
+      ],
+      "tags": [
+        "Tuvalu",
+        "region",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "nanumea",
+      "name": "Nanumea",
+      "category": "Region in the country guide",
+      "neighborhood": "Tuvalu",
+      "description": "Nanumea is one of the named island or regional areas in the Tuvalu travel guide. Check local access and transport before visiting",
+      "tips": [
+        "Check current local access, transport and opening details before setting out."
+      ],
+      "tags": [
+        "Tuvalu",
+        "region",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "niulakita",
+      "name": "Niulakita",
+      "category": "Region in the country guide",
+      "neighborhood": "Tuvalu",
+      "description": "Niulakita is one of the named island or regional areas in the Tuvalu travel guide. Check local access and transport before visiting",
+      "tips": [
+        "Check current local access, transport and opening details before setting out."
+      ],
+      "tags": [
+        "Tuvalu",
+        "region",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "niutao",
+      "name": "Niutao",
+      "category": "Region in the country guide",
+      "neighborhood": "Tuvalu",
+      "description": "Niutao is one of the named island or regional areas in the Tuvalu travel guide. Check local access and transport before visiting",
+      "tips": [
+        "Check current local access, transport and opening details before setting out."
+      ],
+      "tags": [
+        "Tuvalu",
+        "region",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "nui",
+      "name": "Nui",
+      "category": "Region in the country guide",
+      "neighborhood": "Tuvalu",
+      "description": "Nui is one of the named island or regional areas in the Tuvalu travel guide. Check local access and transport before visiting",
+      "tips": [
+        "Check current local access, transport and opening details before setting out."
+      ],
+      "tags": [
+        "Tuvalu",
+        "region",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "nukufetau",
+      "name": "Nukufetau",
+      "category": "Region in the country guide",
+      "neighborhood": "Tuvalu",
+      "description": "Nukufetau is one of the named island or regional areas in the Tuvalu travel guide. Check local access and transport before visiting",
+      "tips": [
+        "Check current local access, transport and opening details before setting out."
+      ],
+      "tags": [
+        "Tuvalu",
+        "region",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "nukulaelae",
+      "name": "Nukulaelae",
+      "category": "Region in the country guide",
+      "neighborhood": "Tuvalu",
+      "description": "Nukulaelae is one of the named island or regional areas in the Tuvalu travel guide. Check local access and transport before visiting",
+      "tips": [
+        "Check current local access, transport and opening details before setting out."
+      ],
+      "tags": [
+        "Tuvalu",
+        "region",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "vaitupu",
+      "name": "Vaitupu",
+      "category": "Region in the country guide",
+      "neighborhood": "Tuvalu",
+      "description": "Vaitupu is one of the named island or regional areas in the Tuvalu travel guide. Check local access and transport before visiting",
+      "tips": [
+        "Check current local access, transport and opening details before setting out."
+      ],
+      "tags": [
+        "Tuvalu",
+        "region",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country"
+    }
+  ],
+  "foods": [
+    {
+      "id": "taketake",
+      "name": "taketake",
+      "category": "Local food",
+      "description": "taketake is listed as a local food in the cited cuisine reference. Recipes and ingredients vary by region and cook.",
+      "where_to_try": "Ask at local restaurants or markets; availability varies by region and season.",
+      "dietary_notes": "Ingredients and cross-contact vary by recipe and venue. Ask staff about allergens and preparation.",
+      "source_id": "wikipedia_cuisine"
+    },
+    {
+      "id": "akiaki",
+      "name": "akiaki",
+      "category": "Local food",
+      "description": "akiaki is listed as a local food in the cited cuisine reference. Recipes and ingredients vary by region and cook.",
+      "where_to_try": "Ask at local restaurants or markets; availability varies by region and season.",
+      "dietary_notes": "Ingredients and cross-contact vary by recipe and venue. Ask staff about allergens and preparation.",
+      "source_id": "wikipedia_cuisine"
+    },
+    {
+      "id": "fateles",
+      "name": "fateles",
+      "category": "Local food",
+      "description": "fateles is listed as a local food in the cited cuisine reference. Recipes and ingredients vary by region and cook.",
+      "where_to_try": "Ask at local restaurants or markets; availability varies by region and season.",
+      "dietary_notes": "Ingredients and cross-contact vary by recipe and venue. Ask staff about allergens and preparation.",
+      "source_id": "wikipedia_cuisine"
+    },
+    {
+      "id": "lolo",
+      "name": "lolo",
+      "category": "Local food",
+      "description": "lolo is listed as a local food in the cited cuisine reference. Recipes and ingredients vary by region and cook.",
+      "where_to_try": "Ask at local restaurants or markets; availability varies by region and season.",
+      "dietary_notes": "Ingredients and cross-contact vary by recipe and venue. Ask staff about allergens and preparation.",
+      "source_id": "wikipedia_cuisine"
+    },
+    {
+      "id": "tulolo",
+      "name": "tulolo",
+      "category": "Local food",
+      "description": "tulolo is listed as a local food in the cited cuisine reference. Recipes and ingredients vary by region and cook.",
+      "where_to_try": "Ask at local restaurants or markets; availability varies by region and season.",
+      "dietary_notes": "Ingredients and cross-contact vary by recipe and venue. Ask staff about allergens and preparation.",
+      "source_id": "wikipedia_cuisine"
+    },
+    {
+      "id": "tulolo_pulaka",
+      "name": "tulolo pulaka",
+      "category": "Local food",
+      "description": "tulolo pulaka is listed as a local food in the cited cuisine reference. Recipes and ingredients vary by region and cook.",
+      "where_to_try": "Ask at local restaurants or markets; availability varies by region and season.",
+      "dietary_notes": "Ingredients and cross-contact vary by recipe and venue. Ask staff about allergens and preparation.",
+      "source_id": "wikipedia_cuisine"
+    },
+    {
+      "id": "fakapapa",
+      "name": "fakapapa",
+      "category": "Local food",
+      "description": "fakapapa is listed as a local food in the cited cuisine reference. Recipes and ingredients vary by region and cook.",
+      "where_to_try": "Ask at local restaurants or markets; availability varies by region and season.",
+      "dietary_notes": "Ingredients and cross-contact vary by recipe and venue. Ask staff about allergens and preparation.",
+      "source_id": "wikipedia_cuisine"
+    },
+    {
+      "id": "fekei",
+      "name": "Fekei",
+      "category": "Local food",
+      "description": "Fekei is listed as a local food in the cited cuisine reference. Recipes and ingredients vary by region and cook.",
+      "where_to_try": "Ask at local restaurants or markets; availability varies by region and season.",
+      "dietary_notes": "Ingredients and cross-contact vary by recipe and venue. Ask staff about allergens and preparation.",
+      "source_id": "wikipedia_cuisine"
+    }
+  ],
+  "phrases": [
+    {
+      "id": "phrase_leave_me_alone",
+      "category": "Problems",
+      "english": "Leave me alone",
+      "translated": "Fano keātea.",
+      "phonetic": " . ",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_don_t_touch_me",
+      "category": "Problems",
+      "english": "Don't touch me!",
+      "translated": "!",
+      "phonetic": "!",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_stop_thief",
+      "category": "Problems",
+      "english": "Stop! Thief!",
+      "translated": "! !",
+      "phonetic": "! !",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_can_i_use_your_phone",
+      "category": "Problems",
+      "english": "Can I use your phone?",
+      "translated": "?",
+      "phonetic": "?",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_year_s",
+      "category": "Problems",
+      "english": "_____ year(s)",
+      "translated": "Tausaga.",
+      "phonetic": " ",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_grey_gray",
+      "category": "Problems",
+      "english": "grey/gray",
+      "translated": "Sinā.",
+      "phonetic": " ",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_turn_left",
+      "category": "Transportation",
+      "english": "Turn left",
+      "translated": "I te fakamaui.",
+      "phonetic": " ",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_turn_right",
+      "category": "Transportation",
+      "english": "Turn right",
+      "translated": "I te fakātamai.",
+      "phonetic": " ",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_tea_meal",
+      "category": "Eating",
+      "english": "tea ( meal )",
+      "translated": "ti",
+      "phonetic": " ",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_fresh_vegetables",
+      "category": "Eating",
+      "english": "(fresh) vegetables",
+      "translated": "vesiapolo",
+      "phonetic": " ",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_fresh_fruit",
+      "category": "Eating",
+      "english": "(fresh) fruit",
+      "translated": "fuaga",
+      "phonetic": " ",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    }
+  ],
+  "quizzes": [
+    {
+      "id": "tuvalu_country_quiz_v1",
+      "title": "Tuvalu Travel and Culture Quiz",
+      "difficulty": "easy",
+      "questions": [
+        {
+          "id": "tuvalu_q01",
+          "question": "Which destination is described this way: Fongafale is listed as a destination in the country guide. Check current local visitor information before traveling.",
+          "options": [
+            "Fongafale",
+            "Funafuti"
+          ],
+          "correct_index": 0,
+          "explanation": "Fongafale: Fongafale is listed as a destination in the country guide. Check current local visitor information before traveling."
+        },
+        {
+          "id": "tuvalu_q02",
+          "question": "Which destination is described this way: The Funafuti Conservation Area on the western side of the Funafuti atoll has some of the best natural sights, and includes reefs, the gorgeous lagoon, channel, parts of the ocean and island habitats. Its diversity in marine life makes it an excellent place for scuba diving or snorkelling",
+          "options": [
+            "Funafuti"
+          ],
+          "correct_index": 1,
+          "explanation": "Funafuti: The Funafuti Conservation Area on the western side of the Funafuti atoll has some of the best natural sights, and includes reefs, the gorgeous lagoon, channel, parts of the ocean and island habitats. Its diversity in marine life makes it an excellent place for scuba diving or snorkelling"
+        },
+        {
+          "id": "tuvalu_tu_v1_phrase_q01",
+          "question": "How do you say “Leave me alone” in the local language?",
+          "options": [
+            "! !",
+            "?",
+            "!",
+            "Fano keātea."
+          ],
+          "correct_index": 3,
+          "explanation": "Leave me alone: Fano keātea."
+        },
+        {
+          "id": "tuvalu_tu_v1_phrase_q02",
+          "question": "How do you say “Don't touch me!” in the local language?",
+          "options": [
+            "Fano keātea.",
+            "!",
+            "! !",
+            "?"
+          ],
+          "correct_index": 1,
+          "explanation": "Don't touch me!: !"
+        },
+        {
+          "id": "tuvalu_tu_v1_phrase_q03",
+          "question": "How do you say “Stop! Thief!” in the local language?",
+          "options": [
+            "?",
+            "!",
+            "Fano keātea.",
+            "! !"
+          ],
+          "correct_index": 3,
+          "explanation": "Stop! Thief!: ! !"
+        },
+        {
+          "id": "tuvalu_tu_v1_phrase_q04",
+          "question": "How do you say “Can I use your phone?” in the local language?",
+          "options": [
+            "?",
+            "! !",
+            "Fano keātea.",
+            "!"
+          ],
+          "correct_index": 0,
+          "explanation": "Can I use your phone?: ?"
+        },
+        {
+          "id": "tuvalu_tu_v1_phrase_q05",
+          "question": "How do you say “_____ year(s)” in the local language?",
+          "options": [
+            "!",
+            "! !",
+            "Fano keātea.",
+            "Tausaga."
+          ],
+          "correct_index": 3,
+          "explanation": "_____ year(s): Tausaga."
+        },
+        {
+          "id": "tuvalu_tu_v1_phrase_q06",
+          "question": "How do you say “grey/gray” in the local language?",
+          "options": [
+            "!",
+            "! !",
+            "Fano keātea.",
+            "Sinā."
+          ],
+          "correct_index": 3,
+          "explanation": "grey/gray: Sinā."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "id": "fact_01",
+      "topic": "Country context",
+      "fact": "Tuvalu is one of the world's least-visited island nations. It offers an unspoiled tropical escape with pristine beauty and a slice of paradise. Instead of resorts, tourism here is entirely non-commercialised, and features simple guesthouses, fragile seascapes, and a slow leisurely pace of life"
+    },
+    {
+      "id": "fact_02",
+      "topic": "Country context",
+      "fact": "Tuvalu’s history is shaped by the ocean that surrounds it, the voyagers who first settled its atolls, and the global forces that later swept across the Pacific. Long before Europeans arrived, the islands were home to Polynesian navigators who travelled vast distances using stars, currents, and winds. These early settlers established small but resilient communities on the narrow coral atolls,"
+    },
+    {
+      "id": "fact_03",
+      "topic": "Country context",
+      "fact": "European contact began in the 16th and 17th centuries, when Spanish explorers sighted some of the islands, though sustained interaction did not occur until the 19th century. During this period, Tuvalu experienced the disruptive effects of the Pacific labour trade, in which many islanders were coerced or tricked into working on plantations abroad. Missionaries soon followed, introducing"
+    },
+    {
+      "id": "fact_04",
+      "topic": "Country context",
+      "fact": "In 1892, Tuvalu—then known as part of the Ellice Islands —became a British protectorate, later forming the Gilbert and Ellice Islands Colony with present‑day Kiribati. The two groups, however, had distinct cultures and identities, and tensions grew over governance and resource allocation. By the 1970s, the Ellice Islanders sought political separation, leading to a referendum in 1974 in which they"
+    },
+    {
+      "id": "fact_05",
+      "topic": "Country context",
+      "fact": "Tuvalu gained full independence on 1 October 1978, becoming one of the world’s smallest sovereign nations. In the decades since, it has maintained close ties with the Commonwealth and regional partners while navigating the challenges of limited natural resources and geographic isolation. The country’s economy has relied on fishing rights, remittances, international assistance, and creative"
+    },
+    {
+      "id": "fact_06",
+      "topic": "Country context",
+      "fact": "In the early 21st century, Tuvalu has become a global symbol in discussions about climate change . Rising sea levels, coastal erosion, and saltwater intrusion threaten homes, crops, and freshwater supplies. Tuvaluan leaders have been outspoken advocates for stronger international action, emphasising the cultural and human stakes of environmental change. Despite these challenges, Tuvalu’s"
+    },
+    {
+      "id": "fact_07",
+      "topic": "Country context",
+      "fact": "Tuvalu is a constitutional monarchy and parliamentary democracy, with the British monarch serving as the ceremonial head of state and a Governor‑General representing the Crown locally. Day‑to‑day governance is carried out by the Prime Minister and a small, unicameral parliament known as the Fale i Fono , which has just 16 members—one of the smallest legislatures in the world. Members are elected"
+    },
+    {
+      "id": "fact_08",
+      "topic": "Country context",
+      "fact": "Politics in Tuvalu tends to be consensus‑driven, shaped by the close‑knit nature of its communities. Parliamentary majorities can be slim, and governments sometimes change through votes of no confidence rather than elections. Despite its size, Tuvalu maintains an active presence in regional and international forums, especially on issues affecting small island states"
+    }
+  ],
+  "hotels": [
+    {
+      "id": "base_fongafale",
+      "name": "Suggested base area: Fongafale",
+      "neighborhood": "Fongafale",
+      "tier": "Area suggestion, not a hotel listing",
+      "price_night": "Rates and availability vary by property; check providers directly.",
+      "description": "Fongafale is one of the guide-listed cities to consider as a base. Compare location, transport and current reviews.",
+      "tips": "Verify current prices and availability with the property or booking provider."
+    },
+    {
+      "id": "base_funafuti",
+      "name": "Suggested base area: Funafuti",
+      "neighborhood": "Funafuti",
+      "tier": "Area suggestion, not a hotel listing",
+      "price_night": "Rates and availability vary by property; check providers directly.",
+      "description": "Funafuti is one of the guide-listed cities to consider as a base. Compare location, transport and current reviews.",
+      "tips": "Verify current prices and availability with the property or booking provider."
+    }
+  ],
+  "airports": [],
+  "content_sources": [
+    {
+      "id": "wikivoyage_country",
+      "title": "Wikivoyage: Tuvalu country guide and revision history",
+      "publisher": "Wikivoyage contributors",
+      "url": "https://en.wikivoyage.org/wiki/Tuvalu",
+      "history_url": "https://en.wikivoyage.org/w/index.php?title=Tuvalu&action=history",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "changes_made": "Selected entries and descriptions were shortened and structured into an offline guide.",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "wikivoyage_phrasebook",
+      "title": "Wikivoyage phrasebook: Tuvaluan phrasebook",
+      "publisher": "Wikivoyage contributors",
+      "url": "https://en.wikivoyage.org/wiki/Tuvaluan_phrasebook",
+      "history_url": "https://en.wikivoyage.org/w/index.php?title=Tuvaluan_phrasebook&action=history",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "changes_made": "Selected phrasebook entries were shortened and structured for offline use.",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "image_fongafale",
+      "title": "Wikimedia Commons image: Beach on Fongafale Islet.jpg",
+      "publisher": "Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:Beach_on_Fongafale_Islet.jpg",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "country_metadata_reference",
+      "title": "CountryInfo and pycountry reference data",
+      "publisher": "CountryInfo contributors; pycountry contributors",
+      "url": "https://github.com/porimol/countryinfo",
+      "history_url": "https://github.com/porimol/countryinfo/commits/main",
+      "license": "CountryInfo MIT; ISO reference values from pycountry",
+      "changes_made": "Country currency code, language code and timezone fields copied from packaged reference data; confirm before travel."
+    },
+    {
+      "id": "wikipedia_cuisine",
+      "title": "Wikipedia: Tuvaluan cuisine",
+      "publisher": "Wikipedia contributors",
+      "url": "https://en.wikipedia.org/wiki/Tuvaluan_cuisine",
+      "history_url": "https://en.wikipedia.org/w/index.php?title=Tuvaluan_cuisine&action=history",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "changes_made": "Selected local dish names were structured for the offline guide.",
+      "checked_on": "2026-12-10"
+    }
+  ]
+}

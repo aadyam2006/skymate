@@ -6,11 +6,11 @@
     "country": "Gambia",
     "region": null,
     "coverage_scope": "country",
-    "version": 2,
+    "version": 3,
     "schema_version": "1.0.0",
     "created_at": "2026-12-10T00:00:00Z",
-    "size_bytes": 122880,
-    "checksum_sha256": "360f626fce92c20055bf6e317c7f65f5b7edb0a21b3204b60c4ca4c180bfc150",
+    "size_bytes": 126976,
+    "checksum_sha256": "fc662549ae34cacdb6703a1b29a62c97ca65ce28f9106777cf3405a90388a7b8",
     "checksum_file": "gambia_ga_v1.sqlite",
     "capabilities": {
       "offline_fts": true,
@@ -23,12 +23,12 @@
     "tagline": "Gambia: country-wide travel guide",
     "summary": "The Gambia is a small, narrow country along the length of the Gambia River in West Africa , almost completely surrounded by Senegal . Besides beaches and wildlife, The Gambia is known for the town of Juffureh , made famous by Alex Haley's Roots . It is known as the Smiling Coast. Famed for its warm winter weather, the Gambia's inland landscape provides lush river scenery and spiritual cultures",
     "currency": {
-      "name": "Check local currency information",
-      "code": "",
+      "name": "Dalasi",
+      "code": "GMD",
       "symbol": "—",
       "tipping_culture": "Tipping customs vary by service and region; check the bill and ask locally."
     },
-    "language": "See linked country guide",
+    "language": "English",
     "timezone": "Check local time information",
     "emergency_numbers": {},
     "cultural_dos_and_donts": {
@@ -321,15 +321,6 @@
       "source_id": "wikivoyage_country"
     },
     {
-      "id": "peanuts",
-      "name": "peanuts",
-      "category": "Local food",
-      "description": "Lots and lots of peanuts , the main crop of The Gambia",
-      "where_to_try": "Look for peanuts at restaurants and markets in Gambia; individual listings change.",
-      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
-      "source_id": "wikivoyage_country"
-    },
-    {
       "id": "jollof_rice",
       "name": "Jollof rice",
       "category": "Local food",
@@ -337,9 +328,142 @@
       "where_to_try": "Look for Jollof rice at restaurants and markets in Gambia; individual listings change.",
       "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
       "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "caldo",
+      "name": "Caldo",
+      "category": "Local food",
+      "description": "Caldo is listed as a local food in the cited cuisine reference. Recipes and ingredients vary by region and cook.",
+      "where_to_try": "Ask at local restaurants or markets; availability varies by region and season.",
+      "dietary_notes": "Ingredients and cross-contact vary by recipe and venue. Ask staff about allergens and preparation.",
+      "source_id": "wikipedia_cuisine"
+    },
+    {
+      "id": "wolof_mbaxal_serer_mbahal",
+      "name": "Wolof : Mbaxal , Serer : Mbahal",
+      "category": "Local food",
+      "description": "Wolof : Mbaxal , Serer : Mbahal is listed as a local food in the cited cuisine reference. Recipes and ingredients vary by region and cook.",
+      "where_to_try": "Ask at local restaurants or markets; availability varies by region and season.",
+      "dietary_notes": "Ingredients and cross-contact vary by recipe and venue. Ask staff about allergens and preparation.",
+      "source_id": "wikipedia_cuisine"
+    },
+    {
+      "id": "nyambeh_nyebbeh",
+      "name": "Nyambeh nyebbeh",
+      "category": "Local food",
+      "description": "Nyambeh nyebbeh is listed as a local food in the cited cuisine reference. Recipes and ingredients vary by region and cook.",
+      "where_to_try": "Ask at local restaurants or markets; availability varies by region and season.",
+      "dietary_notes": "Ingredients and cross-contact vary by recipe and venue. Ask staff about allergens and preparation.",
+      "source_id": "wikipedia_cuisine"
+    },
+    {
+      "id": "pity_pois_or_petit_pois",
+      "name": "Pity pois or Petit pois",
+      "category": "Local food",
+      "description": "Pity pois or Petit pois is listed as a local food in the cited cuisine reference. Recipes and ingredients vary by region and cook.",
+      "where_to_try": "Ask at local restaurants or markets; availability varies by region and season.",
+      "dietary_notes": "Ingredients and cross-contact vary by recipe and venue. Ask staff about allergens and preparation.",
+      "source_id": "wikipedia_cuisine"
     }
   ],
-  "phrases": [],
+  "phrases": [
+    {
+      "id": "phrase_hello",
+      "category": "Basics",
+      "english": "Hello",
+      "translated": "Salamalekum (This is Arabic) / Response: Malekum Salaam",
+      "phonetic": "Salamalekum",
+      "context_tip": "Use the wording and pronunciation from the linked phrasebook; regional usage may vary."
+    },
+    {
+      "id": "phrase_hello_informal",
+      "category": "Basics",
+      "english": "Hello. ( informal )",
+      "translated": "( Ça va )French",
+      "phonetic": "Ça va",
+      "context_tip": "Use the wording and pronunciation from the linked phrasebook; regional usage may vary."
+    },
+    {
+      "id": "phrase_how_are_you",
+      "category": "Basics",
+      "english": "How are you?",
+      "translated": "Na'nga def?",
+      "phonetic": "?",
+      "context_tip": "Use the wording and pronunciation from the linked phrasebook; regional usage may vary."
+    },
+    {
+      "id": "phrase_fine_thank_you",
+      "category": "Basics",
+      "english": "Fine, thank you",
+      "translated": "Mangi fi rekk.",
+      "phonetic": "jama rek",
+      "context_tip": "Use the wording and pronunciation from the linked phrasebook; regional usage may vary."
+    },
+    {
+      "id": "phrase_what_is_your_name",
+      "category": "Basics",
+      "english": "What is your name?",
+      "translated": "Nanga tudd?",
+      "phonetic": "Nanga tudd?",
+      "context_tip": "Use the wording and pronunciation from the linked phrasebook; regional usage may vary."
+    },
+    {
+      "id": "phrase_my_name_is",
+      "category": "Basics",
+      "english": "My name is",
+      "translated": "Mangi tudd",
+      "phonetic": "Mangi tudd",
+      "context_tip": "Use the wording and pronunciation from the linked phrasebook; regional usage may vary."
+    },
+    {
+      "id": "phrase_thank_you",
+      "category": "Basics",
+      "english": "Thank you",
+      "translated": "Jere jef.",
+      "phonetic": " ",
+      "context_tip": "Use the wording and pronunciation from the linked phrasebook; regional usage may vary."
+    },
+    {
+      "id": "phrase_you_re_welcome",
+      "category": "Basics",
+      "english": "You're welcome",
+      "translated": "ñoku boku.",
+      "phonetic": " ",
+      "context_tip": "Use the wording and pronunciation from the linked phrasebook; regional usage may vary."
+    },
+    {
+      "id": "phrase_goodbye",
+      "category": "Basics",
+      "english": "Goodbye",
+      "translated": "Be benen yoon.",
+      "phonetic": "Means see you next time, or a la prochaine in French",
+      "context_tip": "Use the wording and pronunciation from the linked phrasebook; regional usage may vary."
+    },
+    {
+      "id": "phrase_see_you_very_soon",
+      "category": "Basics",
+      "english": "See you very soon",
+      "translated": "Leegi leegi",
+      "phonetic": "Leegi leegi",
+      "context_tip": "Use the wording and pronunciation from the linked phrasebook; regional usage may vary."
+    },
+    {
+      "id": "phrase_see_you_later",
+      "category": "Basics",
+      "english": "See you later",
+      "translated": "Ba ci kanam",
+      "phonetic": "Ba ci kanam",
+      "context_tip": "Use the wording and pronunciation from the linked phrasebook; regional usage may vary."
+    },
+    {
+      "id": "phrase_i_can_t_speak_wolof_well",
+      "category": "Basics",
+      "english": "I can't speak Wolof [well]",
+      "translated": "[ ].",
+      "phonetic": "[Man degguma ?????? ]",
+      "context_tip": "Use the wording and pronunciation from the linked phrasebook; regional usage may vary."
+    }
+  ],
   "quizzes": [
     {
       "id": "gambia_country_quiz_v1",
@@ -558,6 +682,37 @@
       "title": "Wikimedia Commons image: Banjul districts-ar.png",
       "publisher": "Wikimedia Commons",
       "url": "https://commons.wikimedia.org/wiki/File:Banjul_districts-ar.png",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "country_metadata_reference",
+      "title": "CountryInfo and pycountry reference data",
+      "publisher": "CountryInfo contributors; pycountry contributors",
+      "url": "https://github.com/porimol/countryinfo",
+      "history_url": "https://github.com/porimol/countryinfo/commits/main",
+      "license": "CountryInfo MIT; ISO reference values from pycountry",
+      "changes_made": "Country currency code, language code and timezone fields copied from packaged reference data; confirm before travel."
+    },
+    {
+      "id": "wikivoyage_phrasebook",
+      "title": "Wikivoyage phrasebook: Wolof phrasebook",
+      "publisher": "Wikivoyage contributors",
+      "url": "https://en.wikivoyage.org/wiki/Wolof_phrasebook",
+      "history_url": "https://en.wikivoyage.org/w/index.php?title=Wolof_phrasebook&action=history",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "changes_made": "Selected phrasebook entries were shortened and structured for offline travel use.",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "wikipedia_cuisine",
+      "title": "Wikipedia: Gambian cuisine",
+      "publisher": "Wikipedia contributors",
+      "url": "https://en.wikipedia.org/wiki/Gambian_cuisine",
+      "history_url": "https://en.wikipedia.org/w/index.php?title=Gambian_cuisine&action=history",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "changes_made": "Selected local dish names were structured for the offline guide.",
       "checked_on": "2026-12-10"
     }
   ]

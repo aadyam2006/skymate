@@ -4,11 +4,11 @@
     "destination_id": "new_zealand",
     "name": "New Zealand",
     "country": "New Zealand",
-    "version": 2,
+    "version": 3,
     "schema_version": "1.0.0",
     "created_at": "2026-12-09T00:00:00Z",
     "size_bytes": 139264,
-    "checksum_sha256": "a64bbcd7927c533695fd668e1c6dddd1d66d506280fca011819b0b6660427570",
+    "checksum_sha256": "d72a91e9cf1bff725653bdc37fccd0c8bc6e5d6fd043283d2df6af9dc82772e2",
     "checksum_file": "new_zealand_en_v1.sqlite",
     "capabilities": {
       "offline_fts": true,
@@ -27,7 +27,7 @@
       "tipping_culture": "Tipping is not generally expected in every setting; customs vary by service and venue. Check the bill and decide based on the situation rather than assuming a fixed percentage."
     },
     "language": "English, te reo Māori and New Zealand Sign Language are official languages. This guide includes practical English and a few basic te reo Māori greetings with context; it is not a substitute for learning from Māori speakers or local communities.",
-    "timezone": "New Zealand uses New Zealand Standard Time and observes daylight saving seasonally; the Chatham Islands use a separate offset. Check local time for your itinerary.",
+    "timezone": "UTC−11:00, UTC−10:00, UTC+12:00, UTC+12:45, UTC+13:00",
     "emergency_numbers": {
       "national_emergency": "111 (Police, Fire or Ambulance)",
       "police_non_emergency": "105 (non-emergency Police matters)"
@@ -484,22 +484,6 @@
       "translated": "Could you help me, please?",
       "phonetic": "",
       "context_tip": "A polite request for assistance."
-    },
-    {
-      "id": "nz_phrase_13",
-      "category": "Travel English",
-      "english": "I need emergency help",
-      "translated": "I need emergency help",
-      "phonetic": "",
-      "context_tip": "Call 111 for Police, Fire or Ambulance in an emergency."
-    },
-    {
-      "id": "nz_phrase_14",
-      "category": "Travel English",
-      "english": "How much does this cost?",
-      "translated": "How much does this cost?",
-      "phonetic": "",
-      "context_tip": "Ask before purchasing or booking."
     }
   ],
   "quizzes": [
@@ -835,6 +819,15 @@
       "publisher": "Wikimedia Commons",
       "url": "https://commons.wikimedia.org/wiki/File:Hangi_prepare.jpg",
       "checked_on": "2026-12-10"
+    },
+    {
+      "id": "country_metadata_reference",
+      "title": "CountryInfo and pycountry reference data",
+      "publisher": "CountryInfo contributors; pycountry contributors",
+      "url": "https://github.com/porimol/countryinfo",
+      "history_url": "https://github.com/porimol/countryinfo/commits/main",
+      "license": "CountryInfo MIT; ISO reference values from pycountry",
+      "changes_made": "Country currency code, language code and timezone fields copied from packaged reference data; confirm before travel."
     }
   ]
 }

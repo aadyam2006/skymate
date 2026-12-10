@@ -13,6 +13,8 @@ import unicodedata
 import urllib.error
 import urllib.parse
 import urllib.request
+import threading
+from concurrent.futures import ThreadPoolExecutor, as_completed
 from datetime import date
 from pathlib import Path
 
@@ -32,10 +34,14 @@ ALIAS={
  'Bahamas':'Bahamas','Cabo Verde':'Cape Verde','Congo':'Republic of the Congo',
  "Côte d’Ivoire":"Côte d'Ivoire", "Côte d'Ivoire":"Côte d'Ivoire",'Eswatini':'Eswatini',
  'Brunei':'Brunei','Antigua and Barbuda':'Antigua and Barbuda','Georgia':'Georgia (country)',
+ 'Türkiye':'Turkey','Vatican City (Holy See)':'Rome/Vatican','Palestine':'Palestinian territories',
+ 'Sao Tome and Principe':'São Tomé and Príncipe',
+ 'Micronesia':'Federated States of Micronesia',
 }
 CACHE=Path.home()/'.codex'/'cache'/'skymate-wikivoyage-100'
 CACHE.mkdir(parents=True,exist_ok=True)
 _last_request=0.0
+_request_lock=threading.Lock()
 
 def http_json(url):
     global _last_request
@@ -45,13 +51,15 @@ def http_json(url):
         try:return json.loads(cp.read_text(encoding='utf-8'))
         except Exception:cp.unlink(missing_ok=True)
     for attempt in range(7):
-        wait=.65-(time.monotonic()-_last_request)
-        if wait>0:time.sleep(wait)
+        global _last_request
+        with _request_lock:
+            wait=.65-(time.monotonic()-_last_request)
+            if wait>0:time.sleep(wait)
+            _last_request=time.monotonic()
         req=urllib.request.Request(url,headers={'User-Agent':UA,'Accept':'application/json'})
         try:
             with urllib.request.urlopen(req,timeout=45) as response:
                 data=json.loads(response.read().decode('utf-8'))
-            _last_request=time.monotonic()
             cp.write_text(json.dumps(data,ensure_ascii=False),encoding='utf-8')
             return data
         except urllib.error.HTTPError as exc:
@@ -138,15 +146,15 @@ def list_destinations(section,kind):
 def supplemental_destinations(soup, existing):
     """Capture linked entries from region/island lists that lack listing templates."""
     output=[];seen={norm(p['name']) for p in existing}
-    for section_name in ('Regions','Islands','Cities','Other destinations','See'):
+    for section_name in ('Regions','Islands','Cities','Towns','Other destinations','See'):
         section=section_html(soup,section_name)
-        for li in section.select('li, p, dd'):
-          for a in li.select('a[href^="/wiki/"]'):
+        for a in section.select('a[href^="/wiki/"]'):
             if not a:continue
             name=clean(a.get_text(' ',strip=True))
             key=norm(name)
             if len(key)<3 or key in seen or key in {'edit','see also','main page'}:continue
-            clone=BeautifulSoup(str(li),'html.parser')
+            container=a.find_parent(['li','p','dd']) or a.parent
+            clone=BeautifulSoup(str(container),'html.parser')
             for el in clone.select('.listing-coordinates,.geo,.noprint,.listing-hours,.listing-phone,.listing-address,.listing-map'):
                 el.decompose()
             text=clean(clone.get_text(' ',strip=True))
@@ -206,6 +214,41 @@ def foods_from(section):
             desc=clean(parent.get_text(' ',strip=True)).replace(name,'',1).lstrip(' –—-:;,.')
             if len(desc)<12:continue
             seen.add(key);out.append({'name':name,'description':sentence(desc,420)})
+    # A number of country guides describe food in prose rather than bullets
+    # (for example “local dishes include X, Y and Z”). Capture only names that
+    # are explicitly named in those sentences; do not invent additional dishes.
+    generic_foods={
+        'food','foods','dish','dishes','meal','meals','cuisine','specialty','specialties',
+        'chicken','fish','meat','rice','vegetables','fruit','fruits','snacks','soup','bread',
+        'international food','local food','traditional food','western food','food and beverages',
+        'vegetarian options','curry','curries','seafood','pasta','plantains','potatoes',
+    }
+    patterns=(
+        r"(?:(?:local|traditional|national|popular|typical|regional|famous)\s+)?(?:dishes|foods|meals|specialties)\s+(?:such as|like|including|include|includes|are|is)\s+([^.;]+)",
+        r"(?:(?:national|popular|local|traditional|typical)\s+)?dish\s+(?:is|called)\s+([^.;]+)",
+        r"(?:must[- ]try|try|known for)\s+([^.;]+)",
+        r"(?:the most common are|common are)\s+([^.;]+)",
+    )
+    for p in section.select('p,li'):
+        raw=clean(p.get_text(' ',strip=True))
+        if len(raw)<25:continue
+        for pattern in patterns:
+            for match in re.finditer(pattern,raw,re.I):
+                fragment=match.group(1)
+                fragment=re.split(r"\b(?:which|that|served|made|cooked|consists|are served|is served|will)\b",fragment,maxsplit=1,flags=re.I)[0]
+                bits=re.split(r"\s*,\s*|\s+(?:and|or)\s+|\s*;\s*",fragment,flags=re.I)
+                for bit in bits:
+                    name=clean(bit)
+                    name=re.sub(r"\s*\([^)]*\)\s*$",'',name).strip()
+                    name=re.sub(r"^(?:the|a|an|including|such as)\s+",'',name,flags=re.I)
+                    key=norm(name)
+                    if not key or key in seen or key in generic_foods:continue
+                    if len(name)<3 or len(name)>65 or len(name.split())>7:continue
+                    if re.search(r"[.!?;:]|\b(?:there are|you can|restaurants|options|cuisines|variety of|eaten in|may be|can be|people|western|international)\b",name,re.I):continue
+                    # Avoid adding plural produce/ingredients as separate dishes.
+                    if key in {'banana','bananas','mango','mangos','peanuts','okra','garlic','onions','corn','tomatoes','pepper','spices'}:continue
+                    seen.add(key)
+                    out.append({'name':name,'description':sentence(raw,420)})
     return out
 
 def phrasebook_from(country_soup,official_language):
@@ -216,73 +259,77 @@ def phrasebook_from(country_soup,official_language):
         title=urllib.parse.unquote(a.get('href','').split('/wiki/')[-1]).replace('_',' ')
         if 'phrasebook' in title.lower():
             links.append((clean(a.get_text(' ',strip=True)),title))
-    if not links:
-        # General phrasebooks can provide a common language when the article has no direct link.
-        aliases={'Bengali':'Bengali','Dutch':'Dutch','French':'French','Spanish':'Spanish','Portuguese':'Portuguese','Arabic':'Arabic','Persian':'Persian','Albanian':'Albanian','Armenian':'Armenian','Georgian':'Georgian','Hebrew':'Hebrew','Hungarian':'Hungarian','Greek':'Greek','Italian':'Italian','German':'German','Russian':'Russian','English':'English','Croatian':'Croatian','Bosnian':'Bosnian','Bulgarian':'Bulgarian','Algerian Arabic':'Arabic','Turkish':'Turkish','Malay':'Malay','Indonesian':'Indonesian','Khmer':'Khmer','Lao':'Lao','Thai':'Thai','Mandarin':'Chinese','Hindi':'Hindi','Urdu':'Urdu','Swahili':'Swahili','Yoruba':'Yoruba','Amharic':'Amharic','Hausa':'Hausa','Somali':'Somali','Wolof':'Wolof','Mandinka':'Mandinka','Fula':'Fula','Fulani':'Fulani'}
-        candidates=re.split(r'[,;/()]',official_language)+[lang for lang in aliases if re.search(r'\b'+re.escape(lang)+r'\b',talk_text,re.I)]
-        for lang in candidates:
-            lang=clean(lang)
-            for key,val in aliases.items():
-                if norm(key)==norm(lang):links.append((lang,val+' phrasebook'));break
-            if links:break
+    # Also try the destination's stated language and any specifically named
+    # local languages. A dead link in the source article must not block these.
+    aliases={'Bengali':'Bengali','Dutch':'Dutch','French':'French','Spanish':'Spanish','Portuguese':'Portuguese','Arabic':'Arabic','Persian':'Persian','Albanian':'Albanian','Armenian':'Armenian','Georgian':'Georgian','Hebrew':'Hebrew','Hungarian':'Hungarian','Greek':'Greek','Italian':'Italian','German':'German','Russian':'Russian','English':'English','Croatian':'Croatian','Bosnian':'Bosnian','Bulgarian':'Bulgarian','Algerian Arabic':'Arabic','Turkish':'Turkish','Malay':'Malay','Indonesian':'Indonesian','Khmer':'Khmer','Lao':'Lao','Thai':'Thai','Mandarin':'Chinese','Hindi':'Hindi','Urdu':'Urdu','Nepali':'Nepali','Swahili':'Swahili','Kiswahili':'Swahili','SiSwati':'Swazi','Swati':'Swazi','Jamaican Creole':'Jamaican Patois','Jamaican Patois':'Jamaican Patois','Yoruba':'Yoruba','Amharic':'Amharic','Hausa':'Hausa','Somali':'Somali','Wolof':'Wolof','Mandinka':'Mandinka','Fula':'Fula','Fulani':'Fulani'}
+    candidates=[lang for lang in aliases if re.search(r'\b'+re.escape(lang)+r'\b',talk_text,re.I)]+re.split(r'[,;/()]',official_language)
+    for lang in candidates:
+        lang=clean(lang)
+        for key,val in aliases.items():
+            if norm(key)==norm(lang):
+                links.append((lang,val+' phrasebook'))
+                break
     if not links:return None,[]
     # Prefer the stated language, then try other locally spoken languages.
     target=norm(official_language)
-    links.sort(key=lambda x:0 if norm(x[0]) in target or target in norm(x[0]) else 1)
+    # Prefer a supported non-English local phrasebook when the destination
+    # page says English is official but also documents a local language.
+    has_local_language=any(norm(lang)!='english' for lang,_ in links)
+    links.sort(key=lambda x:(
+        0 if has_local_language and norm(x[0])!='english' else 1 if has_local_language else 0,
+        0 if norm(x[0]) in target or target in norm(x[0]) else 1,
+    ))
     title=None;soup=None;page=''
+    page_aliases={
+        'siswati phrasebook':['Swazi phrasebook'],
+        'jamaican patois phrasebook':['Jamaican Patois phrasebook'],
+        'french phrasebook':['French phrasebook'],
+    }
     for _,candidate in links:
-        try:
-            title,soup,_=parse_page(candidate);page=candidate;break
-        except Exception:
-            if candidate.lower().endswith('phrasebook'):continue
-            try:title,soup,_=parse_page(candidate+' phrasebook');page=candidate+' phrasebook';break
-            except Exception:continue
+        variants=[candidate,*page_aliases.get(norm(candidate),[])]
+        if not candidate.lower().endswith('phrasebook'):
+            variants.append(candidate+' phrasebook')
+        for variant in dict.fromkeys(variants):
+            try:
+                candidate_title,candidate_soup,_=parse_page(variant)
+                if candidate_soup.find_all('dl') or candidate_soup.find_all('table'):
+                    title,soup,page=candidate_title,candidate_soup,variant
+                    break
+            except Exception:
+                continue
+        if soup is not None:break
     if soup is None:return None,[]
     phrases=[];seen=set()
-    headings=soup.find_all(['h2','h3','h4'])
-    current_category='Travel basics'
-    for heading in headings:
-        cat=clean(heading.get_text(' ',strip=True))
-        if norm(cat) in ('basics','problems','transportation','lodging','money','eating','emergencies','authority','shopping'):
-            current_category=cat
-        for dl in heading.find_all_next('dl',limit=1):
-            # Stop if next section heading appears before the list.
-            between=[]
-            for node in heading.next_elements:
-                if node is dl:break
-                if getattr(node,'name',None) in ('h2','h3','h4'):between.append(node)
-            if between:break
-            for dt in dl.find_all('dt'):
-                english=clean(dt.get_text(' ',strip=True))
-                if len(english)<3 or len(english)>100:continue
-                dd=dt.find_next_sibling('dd')
-                if not dd:continue
-                translated=clean(dd.get_text(' ',strip=True))
-                if not translated or len(translated)>220:continue
-                # Drop explanatory/phonetic parentheticals from translation but preserve pronunciation.
-                phon=''
-                ital=dd.find('i') or dd.find('em')
-                if ital:phon=clean(ital.get_text(' ',strip=True))
-                if not phon:
-                    parens=re.findall(r'\(([^()]*)\)',translated)
-                    if parens:phon=parens[-1]
-                translated=re.sub(r'\s*\([^()]*\)\s*$','',translated).strip()
-                key=norm(english)
-                if key in seen or len(translated)<1:continue
-                # Restrict to phrases, skipping pronunciation tables and single vocabulary words.
-                if len(key.split())<2 and key not in ('yes','no','hello','goodbye','thanks','please'):continue
-                seen.add(key);phrases.append({'id':'phrase_'+slug(english),'category':current_category,'english':english,'translated':translated,'phonetic':phon or translated,'context_tip':'Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations.'})
-    if len(phrases)<8:
-        # Broaden to all definition lists where English prompts are present.
-        for dl in soup.find_all('dl'):
-            for dt in dl.find_all('dt'):
-                english=clean(dt.get_text(' ',strip=True));dd=dt.find_next_sibling('dd')
-                if not dd:continue
-                translated=clean(dd.get_text(' ',strip=True));key=norm(english)
-                if key in seen or len(key.split())<2 or not translated or len(translated)>220:continue
-                ital=dd.find('i') or dd.find('em');phon=clean(ital.get_text(' ',strip=True)) if ital else translated
-                translated=re.sub(r'\s*\([^()]*\)\s*$','',translated).strip()
-                seen.add(key);phrases.append({'id':'phrase_'+slug(english),'category':'Travel basics','english':english,'translated':translated,'phonetic':phon,'context_tip':'Use a polite tone; see the linked phrasebook for context.'})
+    # Phrasebook entries are definition lists below headings such as Basics,
+    # Problems and Eating. Walk each list once; the previous heading-based
+    # traversal skipped entries because MediaWiki places headings in wrappers.
+    for dl in soup.find_all('dl'):
+        heading=dl.find_previous(['h2','h3','h4'])
+        category=clean(heading.get_text(' ',strip=True)) if heading else 'Travel basics'
+        if norm(category) not in ('basics','problems','problem','transportation','lodging','money','eating','emergencies','authority','shopping','bars','driving'):
+            continue
+        for dt in dl.find_all('dt'):
+            english=clean(dt.get_text(' ',strip=True))
+            dd=dt.find_next_sibling('dd')
+            if not dd:continue
+            translated=clean(dd.get_text(' ',strip=True));key=norm(english)
+            if len(english)<3 or len(english)>100 or not translated or len(translated)>260 or key in seen:continue
+            # Exclude vocabulary and pronunciation tables; retain common one-word greetings.
+            if len(key.split())<2 and key not in ('yes','no','hello','goodbye','thanks','please','cheers'):continue
+            if not re.search(r'[A-Za-z]',english):continue
+            if re.match(r'^(?:[0-9]+|one|two|three|four|five|six|seven|eight|nine|ten)\b',english,re.I):continue
+            phon='';ital=dd.find('i') or dd.find('em')
+            if ital:phon=clean(ital.get_text(' ',strip=True))
+            if not phon:
+                parens=re.findall(r'\(([^()]*)\)',translated)
+                if parens:phon=parens[-1]
+            translated=re.sub(r'\s*\([^()]*\)\s*$','',translated).strip()
+            # Phrasebooks often append literal/gloss notes; keep the useful translation.
+            translated=re.split(r'\s*(?:\(literally:|\(lit\.|:JLU:)',translated,maxsplit=1,flags=re.I)[0].strip()
+            if not translated:continue
+            seen.add(key)
+            phrases.append({'id':'phrase_'+slug(english),'category':category,'english':english,'translated':translated,'phonetic':phon or translated,'context_tip':'Use the wording and pronunciation from the linked phrasebook; regional usage may vary.'})
+            if len(phrases)>=16:return title,phrases
     return title,phrases[:16]
 
 def country_metadata(name,rest):
@@ -322,12 +369,12 @@ def build_country(name,rest):
     timezone=', '.join(zones) if zones else 'Check local time information'
 
     places=[]
-    for section_name,kind in [('Cities','city'),('Other destinations','region')]:
+    for section_name,kind in [('Cities','city'),('Towns','city'),('Other destinations','region')]:
         places.extend(list_destinations(section_html(soup,section_name),kind))
     if len(places)<10:
         places.extend(supplemental_destinations(soup,places))
     if len(places)<10:
-        places.extend(list_destinations(section_html(soup,'See'),'sight'))
+        places.extend(list_destinations(section_html(soup,'See'),'see'))
     # De-duplicate by name and keep source descriptions.
     unique=[];seen=set()
     for p in places:
@@ -388,21 +435,25 @@ def main():
     index=json.loads((ROOT/'shared/packages/index.json').read_text(encoding='utf-8'))
     covered={x.get('country') for x in index['packages'] if x.get('coverage_scope')=='country'}
     catalog=json.loads((ROOT/'shared/destination-catalog.json').read_text(encoding='utf-8'))['countries']
-    batch=[x for x in catalog if x not in covered][:100-len(covered)]
+    target_count=len(catalog)
+    batch=[x for x in catalog if x not in covered][:target_count-len(covered)]
     # Keep guide generation independent of metadata services that now require
     # credentials. Wikivoyage itself is the content source; unknown metadata is
     # explicitly labelled so the app does not present guessed values as facts.
     rest=[]
-    good=[];fail=[]
-    for i,name in enumerate(batch,1):
-        try:
-            result=build_country(name,rest);good.append(result)
-            print(f"[{i}/{len(batch)}] {name}: {result['places']} places, {result['foods']} foods, {result['phrases']} phrases, {result['quiz']} quiz Qs ({result['phrasebook']})",flush=True)
-        except Exception as exc:
-            fail.append((name,str(exc)))
-            print(f"[{i}/{len(batch)}] SKIP {name}: {exc}",flush=True)
+    good=[];fail=[];completed=0
+    with ThreadPoolExecutor(max_workers=4) as pool:
+        futures={pool.submit(build_country,name,rest):name for name in batch}
+        for future in as_completed(futures):
+            name=futures[future];completed+=1
+            try:
+                result=future.result();good.append(result)
+                print(f"[{completed}/{len(batch)}] {name}: {result['places']} places, {result['foods']} foods, {result['phrases']} phrases, {result['quiz']} quiz Qs ({result['phrasebook']})",flush=True)
+            except Exception as exc:
+                fail.append((name,str(exc)))
+                print(f"[{completed}/{len(batch)}] SKIP {name}: {exc}",flush=True)
     report={'generated_on':TODAY,'successes':good,'failures':[{'country':n,'reason':e} for n,e in fail]}
-    (ROOT/'backend'/'scripts'/'country_batch_38_100_report.json').write_text(json.dumps(report,ensure_ascii=False,indent=2)+'\n',encoding='utf-8',newline='\n')
+    (ROOT/'backend'/'scripts'/'country_batch_to_195_report.json').write_text(json.dumps(report,ensure_ascii=False,indent=2)+'\n',encoding='utf-8',newline='\n')
     print(f"\nCreated {len(good)}/{len(batch)} country guides; {len(fail)} need follow-up.")
 
 if __name__=='__main__':main()

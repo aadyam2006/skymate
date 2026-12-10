@@ -6,11 +6,11 @@
     "country": "Cambodia",
     "region": null,
     "coverage_scope": "country",
-    "version": 2,
+    "version": 3,
     "schema_version": "1.0.0",
     "created_at": "2026-12-10T00:00:00Z",
     "size_bytes": 131072,
-    "checksum_sha256": "ea9beab37be2b4e0a4698015b03c21225d52572bf27e00679a0255755acc5fe7",
+    "checksum_sha256": "ddd2284698dc004235cb3935b8c1e795c0193a1684e21c1d0758afd6b85c815c",
     "checksum_file": "cambodia_ca_v1.sqlite",
     "capabilities": {
       "offline_fts": true,
@@ -23,13 +23,13 @@
     "tagline": "Cambodia: country-wide travel guide",
     "summary": "The Kingdom of Cambodia (កម្ពុជា kampuciə ) is in Southeast Asia . While the Angkor Wat commemorates Cambodia's glorious history, the country has been ravaged by colonialism, the Indochina Wars , and the Khmer Rouge regime, and remains one of Asia's poorest countries. However, in the 21st century, the country is getting back on its feet, its economy is growing as fast as Vietnam's, and Cambodia has become one of Asia's most popular tourist destinations",
     "currency": {
-      "name": "Check local currency information",
-      "code": "",
+      "name": "Riel",
+      "code": "KHR",
       "symbol": "—",
       "tipping_culture": "Tipping customs vary by service and region; check the bill and ask locally."
     },
-    "language": "See linked country guide",
-    "timezone": "Check local time information",
+    "language": "Khmer",
+    "timezone": "UTC+07:00",
     "emergency_numbers": {},
     "cultural_dos_and_donts": {
       "dos": [
@@ -475,38 +475,6 @@
       "translated": "សូមទោស",
       "phonetic": "soum toh",
       "context_tip": "Use a polite tone; see the linked phrasebook for context."
-    },
-    {
-      "id": "phrase_i_m_sorry",
-      "category": "Travel basics",
-      "english": "I'm sorry",
-      "translated": "សូមទោស",
-      "phonetic": "soum toh",
-      "context_tip": "Use a polite tone; see the linked phrasebook for context."
-    },
-    {
-      "id": "phrase_goodbye_informal",
-      "category": "Travel basics",
-      "english": "Goodbye ( informal )",
-      "translated": "",
-      "phonetic": "leah seun hai",
-      "context_tip": "Use a polite tone; see the linked phrasebook for context."
-    },
-    {
-      "id": "phrase_i_can_t_speak_khmer",
-      "category": "Travel basics",
-      "english": "I can't speak Khmer",
-      "translated": "",
-      "phonetic": "k'nyom ot seu cheh niyeay pia'saa khmae teh",
-      "context_tip": "Use a polite tone; see the linked phrasebook for context."
-    },
-    {
-      "id": "phrase_do_you_speak_english",
-      "category": "Travel basics",
-      "english": "Do you speak English?",
-      "translated": "",
-      "phonetic": "cheh niyeay pia'saa Anglais baan teh?",
-      "context_tip": "Use a polite tone; see the linked phrasebook for context."
     }
   ],
   "quizzes": [
@@ -746,6 +714,15 @@
       "publisher": "Wikimedia Commons",
       "url": "https://commons.wikimedia.org/wiki/File:Amok_trey.jpg",
       "checked_on": "2026-12-10"
+    },
+    {
+      "id": "country_metadata_reference",
+      "title": "CountryInfo and pycountry reference data",
+      "publisher": "CountryInfo contributors; pycountry contributors",
+      "url": "https://github.com/porimol/countryinfo",
+      "history_url": "https://github.com/porimol/countryinfo/commits/main",
+      "license": "CountryInfo MIT; ISO reference values from pycountry",
+      "changes_made": "Country currency code, language code and timezone fields copied from packaged reference data; confirm before travel."
     }
   ]
 }

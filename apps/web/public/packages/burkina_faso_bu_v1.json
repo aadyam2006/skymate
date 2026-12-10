@@ -6,11 +6,11 @@
     "country": "Burkina Faso",
     "region": null,
     "coverage_scope": "country",
-    "version": 2,
+    "version": 4,
     "schema_version": "1.0.0",
     "created_at": "2026-12-10T00:00:00Z",
-    "size_bytes": 122880,
-    "checksum_sha256": "8c4b671a102027b24ea1c495831e7b547d2988277e063dc0ace984b5a4995fd7",
+    "size_bytes": 126976,
+    "checksum_sha256": "0a3312df42691a75d911c3d4394bba6b87e7e2a948b605ace1d58f08c103fb5b",
     "checksum_file": "burkina_faso_bu_v1.sqlite",
     "capabilities": {
       "offline_fts": true,
@@ -23,13 +23,13 @@
     "tagline": "Burkina Faso: country-wide travel guide",
     "summary": "Burkina Faso is a landlocked country in West Africa . Burkina Faso is one of the friendliest countries in all of Africa. Until unrest began in the late 2010s that made travel to the country unsafe, it received only a few tourists per year, and was an excellent destination for anyone interested in seeing a beautiful West African country and exploring African culture and music. It offers a diverse traditional culture, history, tribal art and a variety of landscapes",
     "currency": {
-      "name": "Check local currency information",
-      "code": "",
+      "name": "CFA Franc BCEAO",
+      "code": "XOF",
       "symbol": "—",
       "tipping_culture": "Tipping customs vary by service and region; check the bill and ask locally."
     },
-    "language": "See linked country guide",
-    "timezone": "Check local time information",
+    "language": "French, Fulah",
+    "timezone": "UTC",
     "emergency_numbers": {},
     "cultural_dos_and_donts": {
       "dos": [
@@ -316,6 +316,60 @@
       "where_to_try": "Look for samsa at restaurants and markets in Burkina Faso; individual listings change.",
       "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
       "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "riz_gras",
+      "name": "Riz gras",
+      "category": "Local food",
+      "description": "Riz gras is listed as a local food in the cited cuisine reference. Recipes and ingredients vary by region and cook.",
+      "where_to_try": "Ask at local restaurants or markets; availability varies by region and season.",
+      "dietary_notes": "Ingredients and cross-contact vary by recipe and venue. Ask staff about allergens and preparation.",
+      "source_id": "wikipedia_cuisine"
+    },
+    {
+      "id": "brochettes",
+      "name": "Brochettes",
+      "category": "Local food",
+      "description": "Brochettes is listed as a local food in the cited cuisine reference. Recipes and ingredients vary by region and cook.",
+      "where_to_try": "Ask at local restaurants or markets; availability varies by region and season.",
+      "dietary_notes": "Ingredients and cross-contact vary by recipe and venue. Ask staff about allergens and preparation.",
+      "source_id": "wikipedia_cuisine"
+    },
+    {
+      "id": "foufou",
+      "name": "foufou",
+      "category": "Local food",
+      "description": "foufou is listed as a local food in the cited cuisine reference. Recipes and ingredients vary by region and cook.",
+      "where_to_try": "Ask at local restaurants or markets; availability varies by region and season.",
+      "dietary_notes": "Ingredients and cross-contact vary by recipe and venue. Ask staff about allergens and preparation.",
+      "source_id": "wikipedia_cuisine"
+    },
+    {
+      "id": "saghbo",
+      "name": "saghbo",
+      "category": "Local food",
+      "description": "saghbo is listed as a local food in the cited cuisine reference. Recipes and ingredients vary by region and cook.",
+      "where_to_try": "Ask at local restaurants or markets; availability varies by region and season.",
+      "dietary_notes": "Ingredients and cross-contact vary by recipe and venue. Ask staff about allergens and preparation.",
+      "source_id": "wikipedia_cuisine"
+    },
+    {
+      "id": "sumbala",
+      "name": "sumbala",
+      "category": "Local food",
+      "description": "sumbala is listed as a local food in the cited cuisine reference. Recipes and ingredients vary by region and cook.",
+      "where_to_try": "Ask at local restaurants or markets; availability varies by region and season.",
+      "dietary_notes": "Ingredients and cross-contact vary by recipe and venue. Ask staff about allergens and preparation.",
+      "source_id": "wikipedia_cuisine"
+    },
+    {
+      "id": "poulet_bicyclette",
+      "name": "Poulet bicyclette",
+      "category": "Local food",
+      "description": "Poulet bicyclette is listed as a local food in the cited cuisine reference. Recipes and ingredients vary by region and cook.",
+      "where_to_try": "Ask at local restaurants or markets; availability varies by region and season.",
+      "dietary_notes": "Ingredients and cross-contact vary by recipe and venue. Ask staff about allergens and preparation.",
+      "source_id": "wikipedia_cuisine"
     }
   ],
   "phrases": [
@@ -382,6 +436,22 @@
       "translated": "Laafi bala!",
       "phonetic": "Laafi bala!",
       "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_do_you_speak_english",
+      "category": "Basics",
+      "english": "Do you speak English?",
+      "translated": "Fo gomda Anglai bii?",
+      "phonetic": "",
+      "context_tip": "Verify pronunciation with a local speaker."
+    },
+    {
+      "id": "phrase_i_do_not_understand",
+      "category": "Basics",
+      "english": "I do not understand.",
+      "translated": "M’pa woumd yé.",
+      "phonetic": "",
+      "context_tip": "Verify pronunciation with a local speaker."
     }
   ],
   "quizzes": [
@@ -620,6 +690,26 @@
       "title": "Wikimedia Commons image: Riz sauce graine.jpg",
       "publisher": "Wikimedia Commons",
       "url": "https://commons.wikimedia.org/wiki/File:Riz_sauce_graine.jpg",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "country_metadata_reference",
+      "title": "CountryInfo and pycountry reference data",
+      "publisher": "CountryInfo contributors; pycountry contributors",
+      "url": "https://github.com/porimol/countryinfo",
+      "history_url": "https://github.com/porimol/countryinfo/commits/main",
+      "license": "CountryInfo MIT; ISO reference values from pycountry",
+      "changes_made": "Country currency code, language code and timezone fields copied from packaged reference data; confirm before travel."
+    },
+    {
+      "id": "wikipedia_cuisine",
+      "title": "Wikipedia: Burkinabe cuisine",
+      "publisher": "Wikipedia contributors",
+      "url": "https://en.wikipedia.org/wiki/Burkinabe_cuisine",
+      "history_url": "https://en.wikipedia.org/w/index.php?title=Burkinabe_cuisine&action=history",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "changes_made": "Selected local dish names were structured for the offline guide.",
       "checked_on": "2026-12-10"
     }
   ]

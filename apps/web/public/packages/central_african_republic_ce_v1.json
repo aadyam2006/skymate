@@ -6,11 +6,11 @@
     "country": "Central African Republic",
     "region": null,
     "coverage_scope": "country",
-    "version": 2,
+    "version": 3,
     "schema_version": "1.0.0",
     "created_at": "2026-12-10T00:00:00Z",
-    "size_bytes": 126976,
-    "checksum_sha256": "e0afc5d3bd174a80d7b588160e494d86b5d002340c8bfab7c7024f2ebd49f9be",
+    "size_bytes": 131072,
+    "checksum_sha256": "c22bda612232ad620a9c47b024bb2d6d06ad3109e6bd820fee1222bdbb66518c",
     "checksum_file": "central_african_republic_ce_v1.sqlite",
     "capabilities": {
       "offline_fts": true,
@@ -23,13 +23,13 @@
     "tagline": "Central African Republic: country-wide travel guide",
     "summary": "The Central African Republic ( French : République centrafricaine or Centrafrique , Sangho: Ködörösêse tî Bêafrîka ), also known by the acronym CAR , is located in the heart of Africa . The former French colony has borders with six countries and has had a very troubled history since the 1960s",
     "currency": {
-      "name": "Check local currency information",
-      "code": "",
+      "name": "CFA Franc BEAC",
+      "code": "XAF",
       "symbol": "—",
       "tipping_culture": "Tipping customs vary by service and region; check the bill and ask locally."
     },
-    "language": "See linked country guide",
-    "timezone": "Check local time information",
+    "language": "French, Sango",
+    "timezone": "UTC+01:00",
     "emergency_numbers": {},
     "cultural_dos_and_donts": {
       "dos": [
@@ -250,7 +250,86 @@
       }
     }
   ],
-  "foods": [],
+  "foods": [
+    {
+      "id": "bushmeat",
+      "name": "Bushmeat",
+      "category": "Local food",
+      "description": "Bushmeat is listed as a local food in the cited cuisine reference. Recipes and ingredients vary by region and cook.",
+      "where_to_try": "Ask at local restaurants or markets; availability varies by region and season.",
+      "dietary_notes": "Ingredients and cross-contact vary by recipe and venue. Ask staff about allergens and preparation.",
+      "source_id": "wikipedia_cuisine",
+      "image_asset": "images/bushmeat.webp",
+      "image_author": "NiferO",
+      "image_license": "CC BY-SA 4.0",
+      "image_license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "image_source_url": "https://commons.wikimedia.org/wiki/File:Bushmeat_for_pepper_soup.jpg",
+      "image_credit": "NiferO, CC BY-SA 4.0; “Bushmeat for pepper soup.jpg” — https://commons.wikimedia.org/wiki/File:Bushmeat_for_pepper_soup.jpg; license: https://creativecommons.org/licenses/by-sa/4.0"
+    },
+    {
+      "id": "chichinga",
+      "name": "Chichinga",
+      "category": "Local food",
+      "description": "Chichinga is listed as a local food in the cited cuisine reference. Recipes and ingredients vary by region and cook.",
+      "where_to_try": "Ask at local restaurants or markets; availability varies by region and season.",
+      "dietary_notes": "Ingredients and cross-contact vary by recipe and venue. Ask staff about allergens and preparation.",
+      "source_id": "wikipedia_cuisine"
+    },
+    {
+      "id": "egusi_sauce",
+      "name": "Egusi sauce",
+      "category": "Local food",
+      "description": "Egusi sauce is listed as a local food in the cited cuisine reference. Recipes and ingredients vary by region and cook.",
+      "where_to_try": "Ask at local restaurants or markets; availability varies by region and season.",
+      "dietary_notes": "Ingredients and cross-contact vary by recipe and venue. Ask staff about allergens and preparation.",
+      "source_id": "wikipedia_cuisine"
+    },
+    {
+      "id": "foutou",
+      "name": "Foutou",
+      "category": "Local food",
+      "description": "Foutou is listed as a local food in the cited cuisine reference. Recipes and ingredients vary by region and cook.",
+      "where_to_try": "Ask at local restaurants or markets; availability varies by region and season.",
+      "dietary_notes": "Ingredients and cross-contact vary by recipe and venue. Ask staff about allergens and preparation.",
+      "source_id": "wikipedia_cuisine"
+    },
+    {
+      "id": "porridge",
+      "name": "porridge",
+      "category": "Local food",
+      "description": "porridge is listed as a local food in the cited cuisine reference. Recipes and ingredients vary by region and cook.",
+      "where_to_try": "Ask at local restaurants or markets; availability varies by region and season.",
+      "dietary_notes": "Ingredients and cross-contact vary by recipe and venue. Ask staff about allergens and preparation.",
+      "source_id": "wikipedia_cuisine"
+    },
+    {
+      "id": "muamba_de_galinha",
+      "name": "Muamba de galinha",
+      "category": "Local food",
+      "description": "Muamba de galinha is listed as a local food in the cited cuisine reference. Recipes and ingredients vary by region and cook.",
+      "where_to_try": "Ask at local restaurants or markets; availability varies by region and season.",
+      "dietary_notes": "Ingredients and cross-contact vary by recipe and venue. Ask staff about allergens and preparation.",
+      "source_id": "wikipedia_cuisine"
+    },
+    {
+      "id": "spinach",
+      "name": "Spinach",
+      "category": "Local food",
+      "description": "Spinach is listed as a local food in the cited cuisine reference. Recipes and ingredients vary by region and cook.",
+      "where_to_try": "Ask at local restaurants or markets; availability varies by region and season.",
+      "dietary_notes": "Ingredients and cross-contact vary by recipe and venue. Ask staff about allergens and preparation.",
+      "source_id": "wikipedia_cuisine"
+    },
+    {
+      "id": "a_manioc",
+      "name": "A manioc",
+      "category": "Local food",
+      "description": "A manioc is listed as a local food in the cited cuisine reference. Recipes and ingredients vary by region and cook.",
+      "where_to_try": "Ask at local restaurants or markets; availability varies by region and season.",
+      "dietary_notes": "Ingredients and cross-contact vary by recipe and venue. Ask staff about allergens and preparation.",
+      "source_id": "wikipedia_cuisine"
+    }
+  ],
   "phrases": [
     {
       "id": "phrase_a_a_a",
@@ -346,38 +425,6 @@
       "english": "ay, éi",
       "translated": "é and i smooshed together",
       "phonetic": "é",
-      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
-    },
-    {
-      "id": "phrase_opening_hours",
-      "category": "Basics",
-      "english": "OPENING HOURS",
-      "translated": "Horaires d'ouverture",
-      "phonetic": "Oh-RAIR doo-VAIR-tuur",
-      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
-    },
-    {
-      "id": "phrase_emergency_exit",
-      "category": "Basics",
-      "english": "EMERGENCY EXIT",
-      "translated": "Sortie de secours",
-      "phonetic": "sor-TEE duh suh-COOR",
-      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
-    },
-    {
-      "id": "phrase_no_parking",
-      "category": "Basics",
-      "english": "NO PARKING",
-      "translated": "Stationnement interdit, Défense de stationner",
-      "phonetic": "STAH-syonn-mon an-tair-DEE, day-FAHNS duh STAH-syonn-ay",
-      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
-    },
-    {
-      "id": "phrase_yield_give_way",
-      "category": "Basics",
-      "english": "YIELD / GIVE WAY",
-      "translated": "Cédez le passage",
-      "phonetic": "SAY-day luh pah-SAHZH",
       "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
     }
   ],
@@ -610,6 +657,33 @@
       "title": "Wikimedia Commons image: Bangui, CAR.jpg",
       "publisher": "Wikimedia Commons",
       "url": "https://commons.wikimedia.org/wiki/File:Bangui,_CAR.jpg",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "country_metadata_reference",
+      "title": "CountryInfo and pycountry reference data",
+      "publisher": "CountryInfo contributors; pycountry contributors",
+      "url": "https://github.com/porimol/countryinfo",
+      "history_url": "https://github.com/porimol/countryinfo/commits/main",
+      "license": "CountryInfo MIT; ISO reference values from pycountry",
+      "changes_made": "Country currency code, language code and timezone fields copied from packaged reference data; confirm before travel."
+    },
+    {
+      "id": "wikipedia_cuisine",
+      "title": "Wikipedia: Cuisine of the Central African Republic",
+      "publisher": "Wikipedia contributors",
+      "url": "https://en.wikipedia.org/wiki/Cuisine_of_the_Central_African_Republic",
+      "history_url": "https://en.wikipedia.org/w/index.php?title=Cuisine_of_the_Central_African_Republic&action=history",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "changes_made": "Selected local dish names were structured for the offline guide.",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "image_bushmeat",
+      "title": "Wikimedia Commons image: Bushmeat for pepper soup.jpg",
+      "publisher": "Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:Bushmeat_for_pepper_soup.jpg",
       "checked_on": "2026-12-10"
     }
   ]

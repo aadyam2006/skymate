@@ -1,0 +1,730 @@
+{
+  "manifest": {
+    "package_id": "venezuela_ve_v1",
+    "destination_id": "venezuela",
+    "name": "Venezuela",
+    "country": "Venezuela",
+    "region": null,
+    "coverage_scope": "country",
+    "version": 3,
+    "schema_version": "1.0.0",
+    "created_at": "2026-12-10T00:00:00Z",
+    "size_bytes": 143360,
+    "checksum_sha256": "167ef5bc723b0e1cf804d0c66c7df5398132983d02a2309b4873b575d6aee0f8",
+    "checksum_file": "venezuela_ve_v1.sqlite",
+    "capabilities": {
+      "offline_fts": true,
+      "offline_maps": true,
+      "audio_phrases": false
+    },
+    "content_license": "CC BY-SA 4.0 for reused Wikivoyage text; see content_sources for attribution and history links."
+  },
+  "overview": {
+    "tagline": "Venezuela: country-wide travel guide",
+    "summary": "Venezuela is replete with stunning natural wonders and sights such as countless national parks, magnificent waterfalls, and three UNESCO World Heritage Sites . The world's tallest waterfall, the Angel Falls (Kerepakupai Vená), is found here",
+    "currency": {
+      "name": "VEF",
+      "code": "VEF",
+      "symbol": "—",
+      "tipping_culture": "Tipping customs vary by service and region; check the bill and ask locally."
+    },
+    "language": "Spanish",
+    "timezone": "UTC−04:30",
+    "emergency_numbers": {},
+    "cultural_dos_and_donts": {
+      "dos": [
+        "Follow posted guidance at cultural, religious and protected sites.",
+        "Ask permission before photographing people or private places."
+      ],
+      "donts": [
+        "Do not enter sacred, protected or private areas without permission.",
+        "Check current local travel and safety guidance before setting out."
+      ]
+    }
+  },
+  "landmarks": [
+    {
+      "id": "caracas",
+      "name": "Caracas",
+      "category": "City in the country guide",
+      "neighborhood": "Venezuela",
+      "description": "Being the capital and the largest city in Venezuela, Caracas is known for being one of the most cosmopolitan and modern cities in South America. There are lots of places to visit, such as theaters, malls, museums, art galleries, parks, well-conserved colonial architecture and even gourmet restaurants",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Venezuela",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 10.5,
+        "lng": -66.916667
+      },
+      "image_asset": "images/caracas.webp",
+      "image_author": "Olga Berrios",
+      "image_license": "CC BY 2.0",
+      "image_license_url": "https://creativecommons.org/licenses/by/2.0",
+      "image_source_url": "https://commons.wikimedia.org/wiki/File:Caracas_desde_el_%C3%A1vila.jpg",
+      "image_credit": "Olga Berrios, CC BY 2.0; “Caracas desde el ávila.jpg” — https://commons.wikimedia.org/wiki/File:Caracas_desde_el_%C3%A1vila.jpg; license: https://creativecommons.org/licenses/by/2.0"
+    },
+    {
+      "id": "coro",
+      "name": "Coro",
+      "category": "City in the country guide",
+      "neighborhood": "Venezuela",
+      "description": "The first capital of Venezuela and a city of rich colonial architecture, a unique natural scenery and tourist attractions. Its historical downtown is considered as a cultural World Heritage Site",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Venezuela",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 11.417,
+        "lng": -69.67
+      }
+    },
+    {
+      "id": "ciudad_bolivar",
+      "name": "Ciudad Bolívar",
+      "category": "City in the country guide",
+      "neighborhood": "Venezuela",
+      "description": "Stop-off point for flights to Angel Falls, and a comfortable stopover to Brazil",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Venezuela",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 8.088279,
+        "lng": -63.553555
+      }
+    },
+    {
+      "id": "ciudad_guayana",
+      "name": "Ciudad Guayana",
+      "category": "City in the country guide",
+      "neighborhood": "Venezuela",
+      "description": "Dominated by heavy industry, it is Venezuela´s most organized city and the main gateway to the Orinoco Delta and the Gran Sabana. It is locally still known as either Puerto Ordaz or San Félix",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Venezuela",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 8.366312,
+        "lng": -62.649681
+      }
+    },
+    {
+      "id": "maracaibo",
+      "name": "Maracaibo",
+      "category": "City in the country guide",
+      "neighborhood": "Venezuela",
+      "description": "Venezuela's second largest city, swelteringly hot and built on oil",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Venezuela",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 10.65,
+        "lng": -71.633333
+      }
+    },
+    {
+      "id": "maracay",
+      "name": "Maracay",
+      "category": "City in the country guide",
+      "neighborhood": "Venezuela",
+      "description": "Once the capital of Venezuela, now home to the main military garrison",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Venezuela",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 10.246944,
+        "lng": -67.596111
+      }
+    },
+    {
+      "id": "merida",
+      "name": "Mérida",
+      "category": "City in the country guide",
+      "neighborhood": "Venezuela",
+      "description": "A charming university town in the Andes mountains, popular for outdoor activities",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Venezuela",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 8.6,
+        "lng": -71.15
+      }
+    },
+    {
+      "id": "puerto_la_cruz",
+      "name": "Puerto La Cruz",
+      "category": "City in the country guide",
+      "neighborhood": "Venezuela",
+      "description": "The city to go to if you want to visit the beaches in Eastern Venezuela",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Venezuela",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 10.2,
+        "lng": -64.633333
+      }
+    },
+    {
+      "id": "san_cristobal",
+      "name": "San Cristóbal",
+      "category": "City in the country guide",
+      "neighborhood": "Venezuela",
+      "description": "A leafy industrious city in the Andes mountains, bordering Colombia",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Venezuela",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 7.766667,
+        "lng": -72.233333
+      }
+    },
+    {
+      "id": "angel_falls_salto_angel_in_canaima_national_park_parque_nacional_canaima",
+      "name": "Angel Falls ( Salto Ángel ) in Canaima National Park ( Parque Nacional Canaima )",
+      "category": "Region in the country guide",
+      "neighborhood": "Venezuela",
+      "description": "the world's highest waterfall",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Venezuela",
+        "region",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 5.9675,
+        "lng": -62.535556
+      }
+    },
+    {
+      "id": "choroni_beach",
+      "name": "Choroní Beach",
+      "category": "Region in the country guide",
+      "neighborhood": "Venezuela",
+      "description": "( Playa Grande or El Malecon )",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Venezuela",
+        "region",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 10.506944,
+        "lng": -67.606389
+      }
+    },
+    {
+      "id": "los_roques_archipelago",
+      "name": "Los Roques Archipelago",
+      "category": "Region in the country guide",
+      "neighborhood": "Venezuela",
+      "description": "( Archipiélago Los Roque )",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Venezuela",
+        "region",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 11.8575,
+        "lng": -66.7575
+      }
+    }
+  ],
+  "foods": [
+    {
+      "id": "reina_pepiada",
+      "name": "reina pepiada",
+      "category": "Local food",
+      "description": "Arepas, thick corn tortillas which are split and stuffed with myriad fillings, are the quintessential Venezuelan dish. The most famous variations are the \" \" (shredded chicken salad with avocado) and “ dominó ” (stuffed with black beans and shredded white cheese). Hallacas (Venezuela's homegrown version of the tamale, with meat, olives, raisins covered in cornmeal and wrapped in plantain leaves to be steamed) are a",
+      "where_to_try": "Look for reina pepiada at restaurants and markets in Venezuela; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country",
+      "image_asset": "images/reina_pepiada.webp",
+      "image_author": "Mitdralla",
+      "image_license": "CC BY-SA 4.0",
+      "image_license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "image_source_url": "https://commons.wikimedia.org/wiki/File:Arepa-reina-pepiada-arepasdelgringo.jpg",
+      "image_credit": "Mitdralla, CC BY-SA 4.0; “Arepa-reina-pepiada-arepasdelgringo.jpg” — https://commons.wikimedia.org/wiki/File:Arepa-reina-pepiada-arepasdelgringo.jpg; license: https://creativecommons.org/licenses/by-sa/4.0"
+    },
+    {
+      "id": "domino",
+      "name": "dominó",
+      "category": "Local food",
+      "description": "Arepas, thick corn tortillas which are split and stuffed with myriad fillings, are the quintessential Venezuelan dish. The most famous variations are the \" reina pepiada \" (shredded chicken salad with avocado) and “ ” (stuffed with black beans and shredded white cheese). Hallacas (Venezuela's homegrown version of the tamale, with meat, olives, raisins covered in cornmeal and wrapped in plantain leaves to be steamed)",
+      "where_to_try": "Look for dominó at restaurants and markets in Venezuela; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "telita",
+      "name": "telita",
+      "category": "Local food",
+      "description": "Arepas, thick corn tortillas which are split and stuffed with myriad fillings, are the quintessential Venezuelan dish. The most famous variations are the \" reina pepiada \" (shredded chicken salad with avocado) and “ dominó ” (stuffed with black beans and shredded white cheese). Hallacas (Venezuela's homegrown version of the tamale, with meat, olives, raisins covered in cornmeal and wrapped in plantain leaves to be",
+      "where_to_try": "Look for telita at restaurants and markets in Venezuela; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "queso_de_mano",
+      "name": "queso de mano",
+      "category": "Local food",
+      "description": "Arepas, thick corn tortillas which are split and stuffed with myriad fillings, are the quintessential Venezuelan dish. The most famous variations are the \" reina pepiada \" (shredded chicken salad with avocado) and “ dominó ” (stuffed with black beans and shredded white cheese). Hallacas (Venezuela's homegrown version of the tamale, with meat, olives, raisins covered in cornmeal and wrapped in plantain leaves to be",
+      "where_to_try": "Look for queso de mano at restaurants and markets in Venezuela; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "perros_calientes",
+      "name": "perros calientes",
+      "category": "Local food",
+      "description": "Arepas, thick corn tortillas which are split and stuffed with myriad fillings, are the quintessential Venezuelan dish. The most famous variations are the \" reina pepiada \" (shredded chicken salad with avocado) and “ dominó ” (stuffed with black beans and shredded white cheese). Hallacas (Venezuela's homegrown version of the tamale, with meat, olives, raisins covered in cornmeal and wrapped in plantain leaves to be",
+      "where_to_try": "Look for perros calientes at restaurants and markets in Venezuela; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "pepitos",
+      "name": "pepitos",
+      "category": "Local food",
+      "description": "Arepas, thick corn tortillas which are split and stuffed with myriad fillings, are the quintessential Venezuelan dish. The most famous variations are the \" reina pepiada \" (shredded chicken salad with avocado) and “ dominó ” (stuffed with black beans and shredded white cheese). Hallacas (Venezuela's homegrown version of the tamale, with meat, olives, raisins covered in cornmeal and wrapped in plantain leaves to be",
+      "where_to_try": "Look for pepitos at restaurants and markets in Venezuela; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "pabellon",
+      "name": "pabellón",
+      "category": "Local food",
+      "description": "The traditional Venezuelan lunch is \" \", and consists of rice, black beans, and shredded meat, with a side of fried plantain slices. The above dishes are known as \"comida criolla\", or Creole food",
+      "where_to_try": "Look for pabellón at restaurants and markets in Venezuela; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "budare",
+      "name": "budare",
+      "category": "Local food",
+      "description": "budare is listed as a local food in the cited cuisine reference. Recipes and ingredients vary by region and cook.",
+      "where_to_try": "Ask at local restaurants or markets; availability varies by region and season.",
+      "dietary_notes": "Ingredients and cross-contact vary by recipe and venue. Ask staff about allergens and preparation.",
+      "source_id": "wikipedia_cuisine"
+    }
+  ],
+  "phrases": [
+    {
+      "id": "phrase_ai_ay",
+      "category": "Travel basics",
+      "english": "ai, ay",
+      "translated": "like 'eye': baile",
+      "phonetic": "baile",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_ei_ey",
+      "category": "Travel basics",
+      "english": "ei, ey",
+      "translated": "like 'ay' in \"say\": reina, rey.",
+      "phonetic": "reina, rey",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_don_t_smoke",
+      "category": "Basics",
+      "english": "DON'T SMOKE",
+      "translated": "No fumar/fume",
+      "phonetic": "noh foo-MAHR/FOO-meh",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_leave_me_alone",
+      "category": "Problems",
+      "english": "Leave me alone",
+      "translated": "Déjame en paz.",
+      "phonetic": "DEH-hah-meh ehn PAHS",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_don_t_touch_me",
+      "category": "Problems",
+      "english": "Don't touch me!",
+      "translated": "¡No me toques!",
+      "phonetic": "noh meh TOH-kehs!",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_i_ll_call_the_police",
+      "category": "Problems",
+      "english": "I'll call the police",
+      "translated": "Llamaré a la policía.",
+      "phonetic": "yah-mah-REH ah lah poh-lee-SEE-ah",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_stop_thief",
+      "category": "Problems",
+      "english": "Stop! Thief!",
+      "translated": "¡Alto, ladrón!",
+      "phonetic": "AHL-toh, lah-DROHN!",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_i_need_help",
+      "category": "Problems",
+      "english": "I need help",
+      "translated": "Necesito ayuda.",
+      "phonetic": "neh-seh-SEE-toh ah-YOO-dah",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_it_s_an_emergency",
+      "category": "Problems",
+      "english": "It's an emergency",
+      "translated": "Es una emergencia.",
+      "phonetic": "ehs OO-nah eh-mehr-HEHN-syah",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_i_m_lost",
+      "category": "Problems",
+      "english": "I'm lost",
+      "translated": "Estoy perdido/a",
+      "phonetic": "ehs-TOY pehr-DEE-doh/dah",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_i_lost_my_purse_handbag",
+      "category": "Problems",
+      "english": "I lost my purse/handbag",
+      "translated": "Perdí mi bolsa/bolso/cartera.",
+      "phonetic": "pehr-DEE mee BOHL-sah / BOHL-soh / kahr-TEH-rah",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_i_lost_my_wallet",
+      "category": "Problems",
+      "english": "I lost my wallet",
+      "translated": "Perdí la cartera/billetera.",
+      "phonetic": "pehr-DEE lah kahr-TEH-rah / bee-yeh-TEH-rah",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    }
+  ],
+  "quizzes": [
+    {
+      "id": "venezuela_country_quiz_v1",
+      "title": "Venezuela Places and Phrases Quiz",
+      "difficulty": "easy",
+      "questions": [
+        {
+          "id": "venezuela_q01",
+          "question": "Which destination is described this way: Being the capital and the largest city in Venezuela, Caracas is known for being one of the most cosmopolitan and modern cities in South America. There are lots of places to visit, such as theaters, malls, museums, art galleries, parks, well-conserved colonial architecture and even gourmet restaurants",
+          "options": [
+            "Caracas",
+            "Coro",
+            "Ciudad Bolívar",
+            "Ciudad Guayana"
+          ],
+          "correct_index": 0,
+          "explanation": "Caracas: Being the capital and the largest city in Venezuela, Caracas is known for being one of the most cosmopolitan and modern cities in South America. There are lots of places to visit, such as theaters, malls, museums, art galleries, parks, well-conserved colonial architecture and even gourmet restaurants"
+        },
+        {
+          "id": "venezuela_q02",
+          "question": "Which destination is described this way: The first capital of Venezuela and a city of rich colonial architecture, a unique natural scenery and tourist attractions. Its historical downtown is considered as a cultural World Heritage Site",
+          "options": [
+            "Ciudad Guayana",
+            "Coro",
+            "Maracaibo",
+            "Maracay"
+          ],
+          "correct_index": 1,
+          "explanation": "Coro: The first capital of Venezuela and a city of rich colonial architecture, a unique natural scenery and tourist attractions. Its historical downtown is considered as a cultural World Heritage Site"
+        },
+        {
+          "id": "venezuela_q03",
+          "question": "Which destination is described this way: Stop-off point for flights to Angel Falls, and a comfortable stopover to Brazil",
+          "options": [
+            "Ciudad Guayana",
+            "Maracay",
+            "Ciudad Bolívar",
+            "Mérida"
+          ],
+          "correct_index": 2,
+          "explanation": "Ciudad Bolívar: Stop-off point for flights to Angel Falls, and a comfortable stopover to Brazil"
+        },
+        {
+          "id": "venezuela_q04",
+          "question": "Which destination is described this way: Dominated by heavy industry, it is Venezuela´s most organized city and the main gateway to the Orinoco Delta and the Gran Sabana. It is locally still known as either Puerto Ordaz or San Félix",
+          "options": [
+            "Maracaibo",
+            "Maracay",
+            "Puerto La Cruz",
+            "Ciudad Guayana"
+          ],
+          "correct_index": 3,
+          "explanation": "Ciudad Guayana: Dominated by heavy industry, it is Venezuela´s most organized city and the main gateway to the Orinoco Delta and the Gran Sabana. It is locally still known as either Puerto Ordaz or San Félix"
+        },
+        {
+          "id": "venezuela_q05",
+          "question": "Which destination is described this way: Venezuela's second largest city, swelteringly hot and built on oil",
+          "options": [
+            "Maracaibo",
+            "Maracay",
+            "Mérida",
+            "Puerto La Cruz"
+          ],
+          "correct_index": 0,
+          "explanation": "Maracaibo: Venezuela's second largest city, swelteringly hot and built on oil"
+        },
+        {
+          "id": "venezuela_q06",
+          "question": "Which destination is described this way: Once the capital of Venezuela, now home to the main military garrison",
+          "options": [
+            "Puerto La Cruz",
+            "Maracay",
+            "San Cristóbal",
+            "Angel Falls ( Salto Ángel ) in Canaima National Park ( Parque Nacional Canaima )"
+          ],
+          "correct_index": 1,
+          "explanation": "Maracay: Once the capital of Venezuela, now home to the main military garrison"
+        },
+        {
+          "id": "venezuela_q07",
+          "question": "Which destination is described this way: A charming university town in the Andes mountains, popular for outdoor activities",
+          "options": [
+            "Puerto La Cruz",
+            "Angel Falls ( Salto Ángel ) in Canaima National Park ( Parque Nacional Canaima )",
+            "Mérida",
+            "Choroní Beach"
+          ],
+          "correct_index": 2,
+          "explanation": "Mérida: A charming university town in the Andes mountains, popular for outdoor activities"
+        },
+        {
+          "id": "venezuela_q08",
+          "question": "Which destination is described this way: The city to go to if you want to visit the beaches in Eastern Venezuela",
+          "options": [
+            "San Cristóbal",
+            "Angel Falls ( Salto Ángel ) in Canaima National Park ( Parque Nacional Canaima )",
+            "Los Roques Archipelago",
+            "Puerto La Cruz"
+          ],
+          "correct_index": 3,
+          "explanation": "Puerto La Cruz: The city to go to if you want to visit the beaches in Eastern Venezuela"
+        },
+        {
+          "id": "venezuela_q09",
+          "question": "Which destination is described this way: A leafy industrious city in the Andes mountains, bordering Colombia",
+          "options": [
+            "San Cristóbal",
+            "Angel Falls ( Salto Ángel ) in Canaima National Park ( Parque Nacional Canaima )",
+            "Choroní Beach",
+            "Los Roques Archipelago"
+          ],
+          "correct_index": 0,
+          "explanation": "San Cristóbal: A leafy industrious city in the Andes mountains, bordering Colombia"
+        },
+        {
+          "id": "venezuela_q10",
+          "question": "Which destination is described this way: the world's highest waterfall",
+          "options": [
+            "Los Roques Archipelago",
+            "Angel Falls ( Salto Ángel ) in Canaima National Park ( Parque Nacional Canaima )",
+            "Caracas",
+            "Coro"
+          ],
+          "correct_index": 1,
+          "explanation": "Angel Falls ( Salto Ángel ) in Canaima National Park ( Parque Nacional Canaima ): the world's highest waterfall"
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "id": "fact_01",
+      "topic": "Country context",
+      "fact": "Venezuela is home to the world's highest waterfall, Angel Falls and the second longest river in South America, the Orinoco. It also has the longest coastline to the Caribbean sea. Venezuela is the world's fifth-largest oil exporter and also has vast untapped reserves of natural gas. Ecologically, Venezuela is considered among the 20 Megadiverse countries of the planet; more than 40% of its"
+    },
+    {
+      "id": "fact_02",
+      "topic": "Country context",
+      "fact": "Although geologically diverse, the effects of climate change have gravely affected Venezuela's ecodiversity. May 2024 marked the date of when the country became the first Andean country and one of the first in the modern world to lose all of its glaciers"
+    },
+    {
+      "id": "fact_03",
+      "topic": "Country context",
+      "fact": "Andes Mountains and Maracaibo Lowlands in the northwest; central plains (llanos); Guiana Highlands in the southeast. Nueva Esparta islands in the northeast"
+    },
+    {
+      "id": "fact_04",
+      "topic": "Country context",
+      "fact": "Venezuela was inhabited by Pre-Columbian peoples when it was claimed as a possession of the Spanish Empire by Christopher Columbus during his third voyage in 1498"
+    },
+    {
+      "id": "fact_05",
+      "topic": "Country context",
+      "fact": "Venezuela was one of the three countries that emerged from the collapse of Gran Colombia in 1830 (the others being Colombia and Ecuador). For most of the first half of the 20th century, Venezuela was ruled by military strongmen and the country was largely underdeveloped, depending mainly on agriculture"
+    },
+    {
+      "id": "fact_06",
+      "topic": "Country context",
+      "fact": "During World War I, large, massive, and plentiful oil and gas reserves were discovered in Lake Maracaibo. This proved to be pivotal for the country — standards of living markedly improved, the country became more industrialised, the country received a great deal of immigrants from all over the world, and it enjoyed an economic boom that lasted well over several decades"
+    },
+    {
+      "id": "fact_07",
+      "topic": "Country context",
+      "fact": "Overreliance on oil and gas reserves soon proved to be Venezuela's undoing — the economy was badly damaged by the sudden shift in global oil prices during the 1980s, culminating in economic collapse, dissatisfaction with the government, and widespread political and social unrest. A number of banks became bankrupt in the mid-1990s, further complicating matters"
+    },
+    {
+      "id": "fact_08",
+      "topic": "Country context",
+      "fact": "The collapse of confidence in the government led to Hugo Chávez being elected president in the late 1990s"
+    }
+  ],
+  "hotels": [
+    {
+      "id": "base_caracas",
+      "name": "Suggested base area: Caracas",
+      "neighborhood": "Caracas",
+      "tier": "Area suggestion, not a hotel listing",
+      "price_night": "Rates and availability vary by property; check providers directly.",
+      "description": "Caracas is one of the guide-listed cities to consider as a base. Compare location, transport and current reviews.",
+      "tips": "Verify current prices and availability with the property or booking provider."
+    },
+    {
+      "id": "base_coro",
+      "name": "Suggested base area: Coro",
+      "neighborhood": "Coro",
+      "tier": "Area suggestion, not a hotel listing",
+      "price_night": "Rates and availability vary by property; check providers directly.",
+      "description": "Coro is one of the guide-listed cities to consider as a base. Compare location, transport and current reviews.",
+      "tips": "Verify current prices and availability with the property or booking provider."
+    },
+    {
+      "id": "base_ciudad_bolivar",
+      "name": "Suggested base area: Ciudad Bolívar",
+      "neighborhood": "Ciudad Bolívar",
+      "tier": "Area suggestion, not a hotel listing",
+      "price_night": "Rates and availability vary by property; check providers directly.",
+      "description": "Ciudad Bolívar is one of the guide-listed cities to consider as a base. Compare location, transport and current reviews.",
+      "tips": "Verify current prices and availability with the property or booking provider."
+    }
+  ],
+  "airports": [],
+  "content_sources": [
+    {
+      "id": "wikivoyage_country",
+      "title": "Wikivoyage: Venezuela country guide and revision history",
+      "publisher": "Wikivoyage contributors",
+      "url": "https://en.wikivoyage.org/wiki/Venezuela",
+      "history_url": "https://en.wikivoyage.org/w/index.php?title=Venezuela&action=history",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "changes_made": "Selected entries and descriptions were shortened and structured into an offline guide.",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "wikivoyage_phrasebook",
+      "title": "Wikivoyage phrasebook: Spanish phrasebook",
+      "publisher": "Wikivoyage contributors",
+      "url": "https://en.wikivoyage.org/wiki/Spanish_phrasebook",
+      "history_url": "https://en.wikivoyage.org/w/index.php?title=Spanish_phrasebook&action=history",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "changes_made": "Selected phrasebook entries were shortened and structured for offline use.",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "image_caracas",
+      "title": "Wikimedia Commons image: Caracas desde el ávila.jpg",
+      "publisher": "Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:Caracas_desde_el_%C3%A1vila.jpg",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "image_reina_pepiada",
+      "title": "Wikimedia Commons image: Arepa-reina-pepiada-arepasdelgringo.jpg",
+      "publisher": "Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:Arepa-reina-pepiada-arepasdelgringo.jpg",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "country_metadata_reference",
+      "title": "CountryInfo and pycountry reference data",
+      "publisher": "CountryInfo contributors; pycountry contributors",
+      "url": "https://github.com/porimol/countryinfo",
+      "history_url": "https://github.com/porimol/countryinfo/commits/main",
+      "license": "CountryInfo MIT; ISO reference values from pycountry",
+      "changes_made": "Country currency code, language code and timezone fields copied from packaged reference data; confirm before travel."
+    },
+    {
+      "id": "wikipedia_cuisine",
+      "title": "Wikipedia: Venezuelan cuisine",
+      "publisher": "Wikipedia contributors",
+      "url": "https://en.wikipedia.org/wiki/Venezuelan_cuisine",
+      "history_url": "https://en.wikipedia.org/w/index.php?title=Venezuelan_cuisine&action=history",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "changes_made": "Selected local dish names were structured for the offline guide.",
+      "checked_on": "2026-12-10"
+    }
+  ]
+}

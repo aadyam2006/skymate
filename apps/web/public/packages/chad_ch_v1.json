@@ -6,11 +6,11 @@
     "country": "Chad",
     "region": null,
     "coverage_scope": "country",
-    "version": 2,
+    "version": 3,
     "schema_version": "1.0.0",
     "created_at": "2026-12-10T00:00:00Z",
     "size_bytes": 122880,
-    "checksum_sha256": "be67139d424be1c9c4afb2ab1ce1850c7dc1d28a95346af587006c115ece6ceb",
+    "checksum_sha256": "f1b13bef81e89a5defa7ba11a15eb93d1de492b3beff56ff8f31a59101bdb5e6",
     "checksum_file": "chad_ch_v1.sqlite",
     "capabilities": {
       "offline_fts": true,
@@ -23,13 +23,13 @@
     "tagline": "Chad: country-wide travel guide",
     "summary": "Chad (Arabic: تشاد , French: Tchad ) is a landlocked country situated in the centre of Africa. Chad is home to more than 200 different ethnic groups (making it one of the most diverse countries in the world) and there are national parks, desert lakes, sand dunes, canyons and camel caravans that will interest the daring and adventurous",
     "currency": {
-      "name": "Check local currency information",
-      "code": "",
+      "name": "CFA Franc BEAC",
+      "code": "XAF",
       "symbol": "—",
       "tipping_culture": "Tipping customs vary by service and region; check the bill and ask locally."
     },
-    "language": "See linked country guide",
-    "timezone": "Check local time information",
+    "language": "French, Arabic",
+    "timezone": "UTC+01:00",
     "emergency_numbers": {},
     "cultural_dos_and_donts": {
       "dos": [
@@ -248,7 +248,86 @@
       "source_id": "wikivoyage_country"
     }
   ],
-  "foods": [],
+  "foods": [
+    {
+      "id": "salted",
+      "name": "salted",
+      "category": "Local food",
+      "description": "salted is listed as a local food in the cited cuisine reference. Recipes and ingredients vary by region and cook.",
+      "where_to_try": "Ask at local restaurants or markets; availability varies by region and season.",
+      "dietary_notes": "Ingredients and cross-contact vary by recipe and venue. Ask staff about allergens and preparation.",
+      "source_id": "wikipedia_cuisine",
+      "image_asset": "images/salted.webp",
+      "image_author": "Amuzujoe",
+      "image_license": "CC BY-SA 4.0",
+      "image_license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "image_source_url": "https://commons.wikimedia.org/wiki/File:Salted_fish_009.jpg",
+      "image_credit": "Amuzujoe, CC BY-SA 4.0; “Salted fish 009.jpg” — https://commons.wikimedia.org/wiki/File:Salted_fish_009.jpg; license: https://creativecommons.org/licenses/by-sa/4.0"
+    },
+    {
+      "id": "esh",
+      "name": "Esh",
+      "category": "Local food",
+      "description": "Esh is listed as a local food in the cited cuisine reference. Recipes and ingredients vary by region and cook.",
+      "where_to_try": "Ask at local restaurants or markets; availability varies by region and season.",
+      "dietary_notes": "Ingredients and cross-contact vary by recipe and venue. Ask staff about allergens and preparation.",
+      "source_id": "wikipedia_cuisine"
+    },
+    {
+      "id": "cr_pe",
+      "name": "crêpe",
+      "category": "Local food",
+      "description": "crêpe is listed as a local food in the cited cuisine reference. Recipes and ingredients vary by region and cook.",
+      "where_to_try": "Ask at local restaurants or markets; availability varies by region and season.",
+      "dietary_notes": "Ingredients and cross-contact vary by recipe and venue. Ask staff about allergens and preparation.",
+      "source_id": "wikipedia_cuisine"
+    },
+    {
+      "id": "la_bouillie",
+      "name": "La Bouillie",
+      "category": "Local food",
+      "description": "La Bouillie is listed as a local food in the cited cuisine reference. Recipes and ingredients vary by region and cook.",
+      "where_to_try": "Ask at local restaurants or markets; availability varies by region and season.",
+      "dietary_notes": "Ingredients and cross-contact vary by recipe and venue. Ask staff about allergens and preparation.",
+      "source_id": "wikipedia_cuisine"
+    },
+    {
+      "id": "pancakes",
+      "name": "pancakes",
+      "category": "Local food",
+      "description": "pancakes is listed as a local food in the cited cuisine reference. Recipes and ingredients vary by region and cook.",
+      "where_to_try": "Ask at local restaurants or markets; availability varies by region and season.",
+      "dietary_notes": "Ingredients and cross-contact vary by recipe and venue. Ask staff about allergens and preparation.",
+      "source_id": "wikipedia_cuisine"
+    },
+    {
+      "id": "nile_perch",
+      "name": "Nile perch",
+      "category": "Local food",
+      "description": "Nile perch is listed as a local food in the cited cuisine reference. Recipes and ingredients vary by region and cook.",
+      "where_to_try": "Ask at local restaurants or markets; availability varies by region and season.",
+      "dietary_notes": "Ingredients and cross-contact vary by recipe and venue. Ask staff about allergens and preparation.",
+      "source_id": "wikipedia_cuisine"
+    },
+    {
+      "id": "gumbo",
+      "name": "gumbo",
+      "category": "Local food",
+      "description": "gumbo is listed as a local food in the cited cuisine reference. Recipes and ingredients vary by region and cook.",
+      "where_to_try": "Ask at local restaurants or markets; availability varies by region and season.",
+      "dietary_notes": "Ingredients and cross-contact vary by recipe and venue. Ask staff about allergens and preparation.",
+      "source_id": "wikipedia_cuisine"
+    },
+    {
+      "id": "peanut_butter",
+      "name": "Peanut butter",
+      "category": "Local food",
+      "description": "Peanut butter is listed as a local food in the cited cuisine reference. Recipes and ingredients vary by region and cook.",
+      "where_to_try": "Ask at local restaurants or markets; availability varies by region and season.",
+      "dietary_notes": "Ingredients and cross-contact vary by recipe and venue. Ask staff about allergens and preparation.",
+      "source_id": "wikipedia_cuisine"
+    }
+  ],
   "phrases": [
     {
       "id": "phrase_a_a_a",
@@ -344,38 +423,6 @@
       "english": "ay, éi",
       "translated": "é and i smooshed together",
       "phonetic": "é",
-      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
-    },
-    {
-      "id": "phrase_opening_hours",
-      "category": "Basics",
-      "english": "OPENING HOURS",
-      "translated": "Horaires d'ouverture",
-      "phonetic": "Oh-RAIR doo-VAIR-tuur",
-      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
-    },
-    {
-      "id": "phrase_emergency_exit",
-      "category": "Basics",
-      "english": "EMERGENCY EXIT",
-      "translated": "Sortie de secours",
-      "phonetic": "sor-TEE duh suh-COOR",
-      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
-    },
-    {
-      "id": "phrase_no_parking",
-      "category": "Basics",
-      "english": "NO PARKING",
-      "translated": "Stationnement interdit, Défense de stationner",
-      "phonetic": "STAH-syonn-mon an-tair-DEE, day-FAHNS duh STAH-syonn-ay",
-      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
-    },
-    {
-      "id": "phrase_yield_give_way",
-      "category": "Basics",
-      "english": "YIELD / GIVE WAY",
-      "translated": "Cédez le passage",
-      "phonetic": "SAY-day luh pah-SAHZH",
       "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
     }
   ],
@@ -608,6 +655,33 @@
       "title": "Wikimedia Commons image: École du centre de N'djamena.jpg",
       "publisher": "Wikimedia Commons",
       "url": "https://commons.wikimedia.org/wiki/File:%C3%89cole_du_centre_de_N%27djamena.jpg",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "country_metadata_reference",
+      "title": "CountryInfo and pycountry reference data",
+      "publisher": "CountryInfo contributors; pycountry contributors",
+      "url": "https://github.com/porimol/countryinfo",
+      "history_url": "https://github.com/porimol/countryinfo/commits/main",
+      "license": "CountryInfo MIT; ISO reference values from pycountry",
+      "changes_made": "Country currency code, language code and timezone fields copied from packaged reference data; confirm before travel."
+    },
+    {
+      "id": "wikipedia_cuisine",
+      "title": "Wikipedia: Chadian cuisine",
+      "publisher": "Wikipedia contributors",
+      "url": "https://en.wikipedia.org/wiki/Chadian_cuisine",
+      "history_url": "https://en.wikipedia.org/w/index.php?title=Chadian_cuisine&action=history",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "changes_made": "Selected local dish names were structured for the offline guide.",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "image_salted",
+      "title": "Wikimedia Commons image: Salted fish 009.jpg",
+      "publisher": "Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:Salted_fish_009.jpg",
       "checked_on": "2026-12-10"
     }
   ]

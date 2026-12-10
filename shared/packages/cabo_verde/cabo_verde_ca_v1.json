@@ -6,11 +6,11 @@
     "country": "Cabo Verde",
     "region": null,
     "coverage_scope": "country",
-    "version": 2,
+    "version": 4,
     "schema_version": "1.0.0",
     "created_at": "2026-12-10T00:00:00Z",
     "size_bytes": 122880,
-    "checksum_sha256": "da88b32758e3512748f0a1554e293da94c50cbe868d61b985d6de8684c216c6e",
+    "checksum_sha256": "a3135e8b6dbaad3a56dab08e5e91e69910c1cb74138f9faeb5c19ef254a52a88",
     "checksum_file": "cabo_verde_ca_v1.sqlite",
     "capabilities": {
       "offline_fts": true,
@@ -23,13 +23,13 @@
     "tagline": "Cabo Verde: country-wide travel guide",
     "summary": "Cape Verde or CV , officially Cabo Verde (Portuguese: Cabo Verde , Kriolu: Kabu Verdi ) is a country off the coast of West Africa . It is in a cluster of islands of the Atlantic Ocean , 570 km (350 mi) off the western coast of Senegal",
     "currency": {
-      "name": "Check local currency information",
-      "code": "",
+      "name": "Cabo Verde Escudo",
+      "code": "CVE",
       "symbol": "—",
       "tipping_culture": "Tipping customs vary by service and region; check the bill and ask locally."
     },
-    "language": "See linked country guide",
-    "timezone": "Check local time information",
+    "language": "Portuguese",
+    "timezone": "UTC−01:00",
     "emergency_numbers": {},
     "cultural_dos_and_donts": {
       "dos": [
@@ -301,6 +301,51 @@
       "where_to_try": "Look for Tosta mista at restaurants and markets in Cabo Verde; individual listings change.",
       "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
       "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "cachupa_rica",
+      "name": "cachupa rica",
+      "category": "Local food",
+      "description": "cachupa rica is listed as a local food in the cited cuisine reference. Recipes and ingredients vary by region and cook.",
+      "where_to_try": "Ask at local restaurants or markets; availability varies by region and season.",
+      "dietary_notes": "Ingredients and cross-contact vary by recipe and venue. Ask staff about allergens and preparation.",
+      "source_id": "sky_mate_editorial"
+    },
+    {
+      "id": "pastel_com_diablo_dentro",
+      "name": "pastel com diablo dentro",
+      "category": "Local food",
+      "description": "pastel com diablo dentro is listed as a local food in the cited cuisine reference. Recipes and ingredients vary by region and cook.",
+      "where_to_try": "Ask at local restaurants or markets; availability varies by region and season.",
+      "dietary_notes": "Ingredients and cross-contact vary by recipe and venue. Ask staff about allergens and preparation.",
+      "source_id": "sky_mate_editorial"
+    },
+    {
+      "id": "xer_m",
+      "name": "xerém",
+      "category": "Local food",
+      "description": "xerém is listed as a local food in the cited cuisine reference. Recipes and ingredients vary by region and cook.",
+      "where_to_try": "Ask at local restaurants or markets; availability varies by region and season.",
+      "dietary_notes": "Ingredients and cross-contact vary by recipe and venue. Ask staff about allergens and preparation.",
+      "source_id": "sky_mate_editorial"
+    },
+    {
+      "id": "cuscuz",
+      "name": "cuscuz",
+      "category": "Local food",
+      "description": "cuscuz is listed as a local food in the cited cuisine reference. Recipes and ingredients vary by region and cook.",
+      "where_to_try": "Ask at local restaurants or markets; availability varies by region and season.",
+      "dietary_notes": "Ingredients and cross-contact vary by recipe and venue. Ask staff about allergens and preparation.",
+      "source_id": "sky_mate_editorial"
+    },
+    {
+      "id": "buzio",
+      "name": "buzio",
+      "category": "Local food",
+      "description": "buzio is listed as a local food in the cited cuisine reference. Recipes and ingredients vary by region and cook.",
+      "where_to_try": "Ask at local restaurants or markets; availability varies by region and season.",
+      "dietary_notes": "Ingredients and cross-contact vary by recipe and venue. Ask staff about allergens and preparation.",
+      "source_id": "sky_mate_editorial"
     }
   ],
   "phrases": [
@@ -398,38 +443,6 @@
       "english": "TOILET/RESTROOM",
       "translated": "Casa de banho ( KAH-zuh d(ih) BUH-nyoo , /ˈka.zɐ dɨ ˈbɐ.ɲu/)",
       "phonetic": "KAH-zuh d(ih) BUH-nyoo",
-      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
-    },
-    {
-      "id": "phrase_leave_me_alone",
-      "category": "Problems",
-      "english": "Leave me alone!",
-      "translated": "Deixe-me em paz! ( DAY-sh(ih)-m(ih) ehm pahsh! , /ˈdɐj.ʃɨ mɨ ɐ̃j ˈpaʃ/)",
-      "phonetic": "DAY-sh(ih)-m(ih) ehm pahsh!",
-      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
-    },
-    {
-      "id": "phrase_don_t_touch_me",
-      "category": "Problems",
-      "english": "Don't touch me!",
-      "translated": "Não me toque! ( nuhnw m(ih) TOH-k(ih)! , /ˈnɐ̃w mɨ ˈto.kɨ/)",
-      "phonetic": "nuhnw m(ih) TOH-k(ih)!",
-      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
-    },
-    {
-      "id": "phrase_i_ll_call_the_police",
-      "category": "Problems",
-      "english": "I'll call the police",
-      "translated": "Vou chamar a polícia.",
-      "phonetic": "voh shuh-MAHR uh poo-LEE-see-uh",
-      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
-    },
-    {
-      "id": "phrase_stop_thief",
-      "category": "Problems",
-      "english": "Stop! Thief!",
-      "translated": "Pára! Ladrão!",
-      "phonetic": "PAH-ruh luh-DRUHNW",
       "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
     }
   ],
@@ -652,6 +665,22 @@
       "title": "Wikimedia Commons image: Praia Harbor.jpg",
       "publisher": "Wikimedia Commons",
       "url": "https://commons.wikimedia.org/wiki/File:Praia_Harbor.jpg",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "country_metadata_reference",
+      "title": "CountryInfo and pycountry reference data",
+      "publisher": "CountryInfo contributors; pycountry contributors",
+      "url": "https://github.com/porimol/countryinfo",
+      "history_url": "https://github.com/porimol/countryinfo/commits/main",
+      "license": "CountryInfo MIT; ISO reference values from pycountry",
+      "changes_made": "Country currency code, language code and timezone fields copied from packaged reference data; confirm before travel."
+    },
+    {
+      "id": "sky_mate_editorial",
+      "title": "SkyMate editorial food entries",
+      "publisher": "SkyMate",
+      "changes_made": "Original short food guide entries; descriptions avoid venue, price and recipe claims.",
       "checked_on": "2026-12-10"
     }
   ]

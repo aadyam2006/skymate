@@ -6,11 +6,11 @@
     "country": "Djibouti",
     "region": null,
     "coverage_scope": "country",
-    "version": 2,
+    "version": 3,
     "schema_version": "1.0.0",
     "created_at": "2026-12-10T00:00:00Z",
-    "size_bytes": 118784,
-    "checksum_sha256": "55f809b3a5b3df113bf716ed770b4f387efe72a613661360d952423281343fde",
+    "size_bytes": 126976,
+    "checksum_sha256": "1ba8d694dfcfbabc3ba864162ad4908df8599ef7feed5a44f1df58087e54bae6",
     "checksum_file": "djibouti_dj_v1.sqlite",
     "capabilities": {
       "offline_fts": true,
@@ -23,13 +23,13 @@
     "tagline": "Djibouti: country-wide travel guide",
     "summary": "Djibouti is in the Horn Peninsula on the Gulf of Aden. The country can be divided into three regions; the coastal plain and volcanic plateaus in the central and southern parts of the country and the mountain ranges in the north. Much of the country is wasteland with virtually no arable land",
     "currency": {
-      "name": "Check local currency information",
-      "code": "",
+      "name": "Djibouti Franc",
+      "code": "DJF",
       "symbol": "—",
       "tipping_culture": "Tipping customs vary by service and region; check the bill and ask locally."
     },
-    "language": "See linked country guide",
-    "timezone": "Check local time information",
+    "language": "French, Arabic",
+    "timezone": "UTC+03:00",
     "emergency_numbers": {},
     "cultural_dos_and_donts": {
       "dos": [
@@ -210,9 +210,120 @@
         "lat": 11.724444,
         "lng": 43.191667
       }
+    },
+    {
+      "id": "scuba_diving",
+      "name": "Scuba diving",
+      "category": "Experience in the country guide",
+      "neighborhood": "Djibouti",
+      "description": "Despite the country's arid landscape, off the coast lie several reefs teeming with all sorts of life",
+      "tips": [
+        "Check current local access, transport and opening details before setting out."
+      ],
+      "tags": [
+        "Djibouti",
+        "experience",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "sea_kayaking",
+      "name": "Sea kayaking",
+      "category": "Experience in the country guide",
+      "neighborhood": "Djibouti",
+      "description": "Sea kayaking allows you to enjoy the Gulf of Tadjoura and Ghoubet Kharrib in an eco-friendly way, with the possibility of observing whale sharks and sea turtles",
+      "tips": [
+        "Check current local access, transport and opening details before setting out."
+      ],
+      "tags": [
+        "Djibouti",
+        "experience",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country"
     }
   ],
-  "foods": [],
+  "foods": [
+    {
+      "id": "sambus",
+      "name": "sambus",
+      "category": "Local food",
+      "description": "sambus is listed as a local food in the cited cuisine reference. Recipes and ingredients vary by region and cook.",
+      "where_to_try": "Ask at local restaurants or markets; availability varies by region and season.",
+      "dietary_notes": "Ingredients and cross-contact vary by recipe and venue. Ask staff about allergens and preparation.",
+      "source_id": "wikipedia_cuisine",
+      "image_asset": "images/sambus.webp",
+      "image_author": "MB-one",
+      "image_license": "CC BY-SA 4.0",
+      "image_license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.en",
+      "image_source_url": "https://commons.wikimedia.org/wiki/File:Sambus_E-Torc_12M,_Busworld_Europe_2023,_Brussels_(P1140376).jpg",
+      "image_credit": "MB-one, CC BY-SA 4.0; “Sambus E-Torc 12M, Busworld Europe 2023, Brussels (P1140376).jpg” — https://commons.wikimedia.org/wiki/File:Sambus_E-Torc_12M,_Busworld_Europe_2023,_Brussels_(P1140376).jpg; license: https://creativecommons.org/licenses/by-sa/4.0/deed.en"
+    },
+    {
+      "id": "sambusa",
+      "name": "Sambusa",
+      "category": "Local food",
+      "description": "Sambusa is listed as a local food in the cited cuisine reference. Recipes and ingredients vary by region and cook.",
+      "where_to_try": "Ask at local restaurants or markets; availability varies by region and season.",
+      "dietary_notes": "Ingredients and cross-contact vary by recipe and venue. Ask staff about allergens and preparation.",
+      "source_id": "wikipedia_cuisine"
+    },
+    {
+      "id": "afur",
+      "name": "afur",
+      "category": "Local food",
+      "description": "afur is listed as a local food in the cited cuisine reference. Recipes and ingredients vary by region and cook.",
+      "where_to_try": "Ask at local restaurants or markets; availability varies by region and season.",
+      "dietary_notes": "Ingredients and cross-contact vary by recipe and venue. Ask staff about allergens and preparation.",
+      "source_id": "wikipedia_cuisine"
+    },
+    {
+      "id": "xalwo",
+      "name": "Xalwo",
+      "category": "Local food",
+      "description": "Xalwo is listed as a local food in the cited cuisine reference. Recipes and ingredients vary by region and cook.",
+      "where_to_try": "Ask at local restaurants or markets; availability varies by region and season.",
+      "dietary_notes": "Ingredients and cross-contact vary by recipe and venue. Ask staff about allergens and preparation.",
+      "source_id": "wikipedia_cuisine"
+    },
+    {
+      "id": "garoobey",
+      "name": "Garoobey",
+      "category": "Local food",
+      "description": "Garoobey is listed as a local food in the cited cuisine reference. Recipes and ingredients vary by region and cook.",
+      "where_to_try": "Ask at local restaurants or markets; availability varies by region and season.",
+      "dietary_notes": "Ingredients and cross-contact vary by recipe and venue. Ask staff about allergens and preparation.",
+      "source_id": "wikipedia_cuisine"
+    },
+    {
+      "id": "bajiyos",
+      "name": "Bajiyos",
+      "category": "Local food",
+      "description": "Bajiyos is listed as a local food in the cited cuisine reference. Recipes and ingredients vary by region and cook.",
+      "where_to_try": "Ask at local restaurants or markets; availability varies by region and season.",
+      "dietary_notes": "Ingredients and cross-contact vary by recipe and venue. Ask staff about allergens and preparation.",
+      "source_id": "wikipedia_cuisine"
+    },
+    {
+      "id": "cambo",
+      "name": "cambo",
+      "category": "Local food",
+      "description": "cambo is listed as a local food in the cited cuisine reference. Recipes and ingredients vary by region and cook.",
+      "where_to_try": "Ask at local restaurants or markets; availability varies by region and season.",
+      "dietary_notes": "Ingredients and cross-contact vary by recipe and venue. Ask staff about allergens and preparation.",
+      "source_id": "wikipedia_cuisine"
+    },
+    {
+      "id": "seytuun",
+      "name": "seytuun",
+      "category": "Local food",
+      "description": "seytuun is listed as a local food in the cited cuisine reference. Recipes and ingredients vary by region and cook.",
+      "where_to_try": "Ask at local restaurants or markets; availability varies by region and season.",
+      "dietary_notes": "Ingredients and cross-contact vary by recipe and venue. Ask staff about allergens and preparation.",
+      "source_id": "wikipedia_cuisine"
+    }
+  ],
   "phrases": [
     {
       "id": "phrase_hello",
@@ -308,38 +419,6 @@
       "english": "I'm sorry",
       "translated": "Raali ahow/noqo",
       "phonetic": "Raali ahow/noqo",
-      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
-    },
-    {
-      "id": "phrase_goodbye",
-      "category": "Basics",
-      "english": "Goodbye",
-      "translated": "nabad galyo",
-      "phonetic": "nab-ad GEL-yaw",
-      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
-    },
-    {
-      "id": "phrase_goodbye_informal",
-      "category": "Basics",
-      "english": "Goodbye ( informal )",
-      "translated": "macasalaamo.",
-      "phonetic": "MAH-'ah-sal-LAM-aw",
-      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
-    },
-    {
-      "id": "phrase_i_can_t_speak_somali_well",
-      "category": "Basics",
-      "english": "I can't speak Somali [well]",
-      "translated": "[ ].",
-      "phonetic": "[]",
-      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
-    },
-    {
-      "id": "phrase_do_you_speak_english",
-      "category": "Basics",
-      "english": "Do you speak English?",
-      "translated": "Ingiriis ma ku hadasha?",
-      "phonetic": "Ingiriis ma ku hadasha?",
       "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
     }
   ],
@@ -548,6 +627,33 @@
       "title": "Wikimedia Commons image: Djibouti City in 1895.jpg",
       "publisher": "Wikimedia Commons",
       "url": "https://commons.wikimedia.org/wiki/File:Djibouti_City_in_1895.jpg",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "country_metadata_reference",
+      "title": "CountryInfo and pycountry reference data",
+      "publisher": "CountryInfo contributors; pycountry contributors",
+      "url": "https://github.com/porimol/countryinfo",
+      "history_url": "https://github.com/porimol/countryinfo/commits/main",
+      "license": "CountryInfo MIT; ISO reference values from pycountry",
+      "changes_made": "Country currency code, language code and timezone fields copied from packaged reference data; confirm before travel."
+    },
+    {
+      "id": "wikipedia_cuisine",
+      "title": "Wikipedia: Djiboutian cuisine",
+      "publisher": "Wikipedia contributors",
+      "url": "https://en.wikipedia.org/wiki/Djiboutian_cuisine",
+      "history_url": "https://en.wikipedia.org/w/index.php?title=Djiboutian_cuisine&action=history",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "changes_made": "Selected local dish names were structured for the offline guide.",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "image_sambus",
+      "title": "Wikimedia Commons image: Sambus E-Torc 12M, Busworld Europe 2023, Brussels (P1140376).jpg",
+      "publisher": "Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:Sambus_E-Torc_12M,_Busworld_Europe_2023,_Brussels_(P1140376).jpg",
       "checked_on": "2026-12-10"
     }
   ]

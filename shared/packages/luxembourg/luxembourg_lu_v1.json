@@ -1,0 +1,690 @@
+{
+  "manifest": {
+    "package_id": "luxembourg_lu_v1",
+    "destination_id": "luxembourg",
+    "name": "Luxembourg",
+    "country": "Luxembourg",
+    "region": null,
+    "coverage_scope": "country",
+    "version": 3,
+    "schema_version": "1.0.0",
+    "created_at": "2026-12-10T00:00:00Z",
+    "size_bytes": 126976,
+    "checksum_sha256": "e37963eb677ab8b7c0a25f5702eb0dcce23cda10ea2e230b78cb474a0f117527",
+    "checksum_file": "luxembourg_lu_v1.sqlite",
+    "capabilities": {
+      "offline_fts": true,
+      "offline_maps": true,
+      "audio_phrases": false
+    },
+    "content_license": "CC BY-SA 4.0 for reused Wikivoyage text; see content_sources for attribution and history links."
+  },
+  "overview": {
+    "tagline": "Luxembourg: country-wide travel guide",
+    "summary": "The Grand Duchy of Luxembourg ( Luxembourgish : Groussherzogtum Lëtzebuerg , French : Grand-Duché de Luxembourg , German : Großherzogtum Luxemburg ), is a landlocked Benelux country at the crossroads of Germanic and Latin cultures",
+    "currency": {
+      "name": "Euro",
+      "code": "EUR",
+      "symbol": "€",
+      "tipping_culture": "Tipping customs vary by service and region; check the bill and ask locally."
+    },
+    "language": "French, German, Luxembourgish",
+    "timezone": "UTC+01:00",
+    "emergency_numbers": {},
+    "cultural_dos_and_donts": {
+      "dos": [
+        "Follow posted guidance at cultural, religious and protected sites.",
+        "Ask permission before photographing people or private places."
+      ],
+      "donts": [
+        "Do not enter sacred, protected or private areas without permission.",
+        "Check current local travel and safety guidance before setting out."
+      ]
+    }
+  },
+  "landmarks": [
+    {
+      "id": "luxembourg_city",
+      "name": "Luxembourg City",
+      "category": "City in the country guide",
+      "neighborhood": "Luxembourg",
+      "description": "Capital of the Grand Duchy, divided by two deep river valleys",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Luxembourg",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 49.610556,
+        "lng": 6.132778
+      },
+      "image_asset": "images/luxembourg_city.webp",
+      "image_author": "Krzysztof Golik",
+      "image_license": "CC BY-SA 4.0",
+      "image_license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "image_source_url": "https://commons.wikimedia.org/wiki/File:City_Hall_of_Luxembourg_City_01.jpg",
+      "image_credit": "Krzysztof Golik, CC BY-SA 4.0; “City Hall of Luxembourg City 01.jpg” — https://commons.wikimedia.org/wiki/File:City_Hall_of_Luxembourg_City_01.jpg; license: https://creativecommons.org/licenses/by-sa/4.0"
+    },
+    {
+      "id": "clervaux",
+      "name": "Clervaux",
+      "category": "City in the country guide",
+      "neighborhood": "Luxembourg",
+      "description": "Small castle town home to the Family of Man photo exposition",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Luxembourg",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 50.05,
+        "lng": 6.033333
+      }
+    },
+    {
+      "id": "diekirch",
+      "name": "Diekirch",
+      "category": "City in the country guide",
+      "neighborhood": "Luxembourg",
+      "description": "Town known for its World War II history",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Luxembourg",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 49.868056,
+        "lng": 6.156667
+      }
+    },
+    {
+      "id": "echternach",
+      "name": "Echternach",
+      "category": "City in the country guide",
+      "neighborhood": "Luxembourg",
+      "description": "Small town known for the basilica containing the crypt of Saint Willibrord",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Luxembourg",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 49.811667,
+        "lng": 6.421667
+      }
+    },
+    {
+      "id": "ettelbruck",
+      "name": "Ettelbruck",
+      "category": "City in the country guide",
+      "neighborhood": "Luxembourg",
+      "description": "Transport hub for northern Luxembourg",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Luxembourg",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 49.846389,
+        "lng": 6.099167
+      }
+    },
+    {
+      "id": "esch_sur_alzette",
+      "name": "Esch-sur-Alzette",
+      "category": "City in the country guide",
+      "neighborhood": "Luxembourg",
+      "description": "Former mining town now home to the country's university, Luxembourg's second city",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Luxembourg",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 49.496944,
+        "lng": 5.980556
+      }
+    },
+    {
+      "id": "mondorf_les_bains",
+      "name": "Mondorf-les-Bains",
+      "category": "City in the country guide",
+      "neighborhood": "Luxembourg",
+      "description": "Spa town with casino located on the Luxembourg-France border",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Luxembourg",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 49.506944,
+        "lng": 6.280556
+      }
+    },
+    {
+      "id": "vianden",
+      "name": "Vianden",
+      "category": "City in the country guide",
+      "neighborhood": "Luxembourg",
+      "description": "Quaint small town presided over by a rather splendid château",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Luxembourg",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 49.933611,
+        "lng": 6.2075
+      }
+    },
+    {
+      "id": "esch_sur_sure",
+      "name": "Esch-sur-Sûre",
+      "category": "Region in the country guide",
+      "neighborhood": "Luxembourg",
+      "description": "A very small town built around a hilltop castle. Not far downstream the Lac de la Haute Sûre is found",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Luxembourg",
+        "region",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 49.911,
+        "lng": 5.93467
+      }
+    },
+    {
+      "id": "schengen",
+      "name": "Schengen",
+      "category": "Region in the country guide",
+      "neighborhood": "Luxembourg",
+      "description": "The namesake village of the Schengen treaty, located on the border with France and Germany",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Luxembourg",
+        "region",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 49.47,
+        "lng": 6.36
+      }
+    }
+  ],
+  "foods": [
+    {
+      "id": "judd_mat_gaardebounen",
+      "name": "Judd mat gaardebounen",
+      "category": "Local food",
+      "description": "served with potatoes and washed down with a Diekirch beer",
+      "where_to_try": "Look for Judd mat gaardebounen at restaurants and markets in Luxembourg; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country",
+      "image_asset": "images/judd_mat_gaardebounen.webp",
+      "image_author": "UnorthodoxY",
+      "image_license": "CC BY-SA 2.0",
+      "image_license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+      "image_source_url": "https://commons.wikimedia.org/wiki/File:Judd_mat_Gaardebounen.jpg",
+      "image_credit": "UnorthodoxY, CC BY-SA 2.0; “Judd mat Gaardebounen.jpg” — https://commons.wikimedia.org/wiki/File:Judd_mat_Gaardebounen.jpg; license: https://creativecommons.org/licenses/by-sa/2.0"
+    },
+    {
+      "id": "gromperekichelchen",
+      "name": "gromperekichelchen",
+      "category": "Local food",
+      "description": "Traditional dishes are largely based on pork and potatoes and the influence of German cooking is undeniable. The unofficial national dish is judd mat gaardebounen , or smoked neck of pork served with boiled broad beans. A must to try if you do get the opportunity are (literally, potato biscuits) which are a type of fried shredded potato cake containing onions, shallots and parsley. Typically found served at outdoor",
+      "where_to_try": "Look for gromperekichelchen at restaurants and markets in Luxembourg; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "th_ringer",
+      "name": "Thüringer",
+      "category": "Local food",
+      "description": "Thüringer is listed as a local food in the cited cuisine reference. Recipes and ingredients vary by region and cook.",
+      "where_to_try": "Ask at local restaurants or markets; availability varies by region and season.",
+      "dietary_notes": "Ingredients and cross-contact vary by recipe and venue. Ask staff about allergens and preparation.",
+      "source_id": "wikipedia_cuisine"
+    },
+    {
+      "id": "gromperekichelcher",
+      "name": "Gromperekichelcher",
+      "category": "Local food",
+      "description": "Gromperekichelcher is listed as a local food in the cited cuisine reference. Recipes and ingredients vary by region and cook.",
+      "where_to_try": "Ask at local restaurants or markets; availability varies by region and season.",
+      "dietary_notes": "Ingredients and cross-contact vary by recipe and venue. Ask staff about allergens and preparation.",
+      "source_id": "wikipedia_cuisine"
+    },
+    {
+      "id": "meat_pie",
+      "name": "meat pie",
+      "category": "Local food",
+      "description": "meat pie is listed as a local food in the cited cuisine reference. Recipes and ingredients vary by region and cook.",
+      "where_to_try": "Ask at local restaurants or markets; availability varies by region and season.",
+      "dietary_notes": "Ingredients and cross-contact vary by recipe and venue. Ask staff about allergens and preparation.",
+      "source_id": "wikipedia_cuisine"
+    },
+    {
+      "id": "p_t",
+      "name": "Pâté",
+      "category": "Local food",
+      "description": "Pâté is listed as a local food in the cited cuisine reference. Recipes and ingredients vary by region and cook.",
+      "where_to_try": "Ask at local restaurants or markets; availability varies by region and season.",
+      "dietary_notes": "Ingredients and cross-contact vary by recipe and venue. Ask staff about allergens and preparation.",
+      "source_id": "wikipedia_cuisine"
+    },
+    {
+      "id": "quetschentaart",
+      "name": "Quetschentaart",
+      "category": "Local food",
+      "description": "Quetschentaart is listed as a local food in the cited cuisine reference. Recipes and ingredients vary by region and cook.",
+      "where_to_try": "Ask at local restaurants or markets; availability varies by region and season.",
+      "dietary_notes": "Ingredients and cross-contact vary by recipe and venue. Ask staff about allergens and preparation.",
+      "source_id": "wikipedia_cuisine"
+    },
+    {
+      "id": "p_tisseries",
+      "name": "pâtisseries",
+      "category": "Local food",
+      "description": "pâtisseries is listed as a local food in the cited cuisine reference. Recipes and ingredients vary by region and cook.",
+      "where_to_try": "Ask at local restaurants or markets; availability varies by region and season.",
+      "dietary_notes": "Ingredients and cross-contact vary by recipe and venue. Ask staff about allergens and preparation.",
+      "source_id": "wikipedia_cuisine"
+    }
+  ],
+  "phrases": [
+    {
+      "id": "phrase_leave_me_alone",
+      "category": "Problems",
+      "english": "Leave me alone",
+      "translated": "Looss mech eleng.",
+      "phonetic": "loos mesh el-EHNG",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_don_t_touch_me",
+      "category": "Problems",
+      "english": "Don't touch me!",
+      "translated": "Beréiert mech net!",
+      "phonetic": "beh-RYE-ert mesh neht!",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_i_ll_call_the_police",
+      "category": "Problems",
+      "english": "I'll call the police",
+      "translated": "Ech ruffen d'Police un.",
+      "phonetic": "esh ROOF-en duh-pol-EESE uhn",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_stop_thief",
+      "category": "Problems",
+      "english": "Stop! Thief!",
+      "translated": "Ophalen! Déif!",
+      "phonetic": "OP-hall-ehn! dayf!",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_i_need_your_help",
+      "category": "Problems",
+      "english": "I need your help",
+      "translated": "Ech brauch deng Hëllef.",
+      "phonetic": "esh browsh dehng HEL-ef",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_it_s_an_emergency",
+      "category": "Problems",
+      "english": "It's an emergency",
+      "translated": "Et ass en Noutfall.",
+      "phonetic": "et ahs ehn NOOT-fahl",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_i_m_lost",
+      "category": "Problems",
+      "english": "I'm lost",
+      "translated": "Ech si verluer.",
+      "phonetic": "esh see fehr-LOO-er",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_i_lost_my_bag",
+      "category": "Problems",
+      "english": "I lost my bag",
+      "translated": "Ech hu mäi Sak verluer.",
+      "phonetic": "esh hoo my SAHK fehr-LOO-er",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_i_lost_my_wallet",
+      "category": "Problems",
+      "english": "I lost my wallet",
+      "translated": "Ech hu mäi Portemonnaie verluer.",
+      "phonetic": "esh hoo my POR-teh-mon-ay fehr-LOO-er",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_i_m_sick",
+      "category": "Problems",
+      "english": "I'm sick",
+      "translated": "Ech si krank.",
+      "phonetic": "esh see krahnk",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_i_ve_been_injured",
+      "category": "Problems",
+      "english": "I've been injured",
+      "translated": "Ech sinn blesséiert ginn.",
+      "phonetic": "esh seen bles-AY-ert gin",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_i_need_a_doctor",
+      "category": "Problems",
+      "english": "I need a doctor",
+      "translated": "Ech brauch en Dokter.",
+      "phonetic": "esh browsh ehn DOHK-ter",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    }
+  ],
+  "quizzes": [
+    {
+      "id": "luxembourg_country_quiz_v1",
+      "title": "Luxembourg Places and Phrases Quiz",
+      "difficulty": "easy",
+      "questions": [
+        {
+          "id": "luxembourg_q01",
+          "question": "Which destination is described this way: Capital of the Grand Duchy, divided by two deep river valleys",
+          "options": [
+            "Luxembourg City",
+            "Clervaux",
+            "Diekirch",
+            "Echternach"
+          ],
+          "correct_index": 0,
+          "explanation": "Luxembourg City: Capital of the Grand Duchy, divided by two deep river valleys"
+        },
+        {
+          "id": "luxembourg_q02",
+          "question": "Which destination is described this way: Small castle town home to the Family of Man photo exposition",
+          "options": [
+            "Echternach",
+            "Clervaux",
+            "Ettelbruck",
+            "Esch-sur-Alzette"
+          ],
+          "correct_index": 1,
+          "explanation": "Clervaux: Small castle town home to the Family of Man photo exposition"
+        },
+        {
+          "id": "luxembourg_q03",
+          "question": "Which destination is described this way: Town known for its World War II history",
+          "options": [
+            "Echternach",
+            "Esch-sur-Alzette",
+            "Diekirch",
+            "Mondorf-les-Bains"
+          ],
+          "correct_index": 2,
+          "explanation": "Diekirch: Town known for its World War II history"
+        },
+        {
+          "id": "luxembourg_q04",
+          "question": "Which destination is described this way: Small town known for the basilica containing the crypt of Saint Willibrord",
+          "options": [
+            "Ettelbruck",
+            "Esch-sur-Alzette",
+            "Vianden",
+            "Echternach"
+          ],
+          "correct_index": 3,
+          "explanation": "Echternach: Small town known for the basilica containing the crypt of Saint Willibrord"
+        },
+        {
+          "id": "luxembourg_q05",
+          "question": "Which destination is described this way: Transport hub for northern Luxembourg",
+          "options": [
+            "Ettelbruck",
+            "Esch-sur-Alzette",
+            "Mondorf-les-Bains",
+            "Vianden"
+          ],
+          "correct_index": 0,
+          "explanation": "Ettelbruck: Transport hub for northern Luxembourg"
+        },
+        {
+          "id": "luxembourg_q06",
+          "question": "Which destination is described this way: Former mining town now home to the country's university, Luxembourg's second city",
+          "options": [
+            "Vianden",
+            "Esch-sur-Alzette",
+            "Esch-sur-Sûre",
+            "Schengen"
+          ],
+          "correct_index": 1,
+          "explanation": "Esch-sur-Alzette: Former mining town now home to the country's university, Luxembourg's second city"
+        },
+        {
+          "id": "luxembourg_q07",
+          "question": "Which destination is described this way: Spa town with casino located on the Luxembourg-France border",
+          "options": [
+            "Vianden",
+            "Schengen",
+            "Mondorf-les-Bains",
+            "Luxembourg City"
+          ],
+          "correct_index": 2,
+          "explanation": "Mondorf-les-Bains: Spa town with casino located on the Luxembourg-France border"
+        },
+        {
+          "id": "luxembourg_q08",
+          "question": "Which destination is described this way: Quaint small town presided over by a rather splendid château",
+          "options": [
+            "Esch-sur-Sûre",
+            "Schengen",
+            "Clervaux",
+            "Vianden"
+          ],
+          "correct_index": 3,
+          "explanation": "Vianden: Quaint small town presided over by a rather splendid château"
+        },
+        {
+          "id": "luxembourg_q09",
+          "question": "Which destination is described this way: A very small town built around a hilltop castle. Not far downstream the Lac de la Haute Sûre is found",
+          "options": [
+            "Esch-sur-Sûre",
+            "Schengen",
+            "Luxembourg City",
+            "Clervaux"
+          ],
+          "correct_index": 0,
+          "explanation": "Esch-sur-Sûre: A very small town built around a hilltop castle. Not far downstream the Lac de la Haute Sûre is found"
+        },
+        {
+          "id": "luxembourg_q10",
+          "question": "Which destination is described this way: The namesake village of the Schengen treaty, located on the border with France and Germany",
+          "options": [
+            "Clervaux",
+            "Schengen",
+            "Diekirch",
+            "Echternach"
+          ],
+          "correct_index": 1,
+          "explanation": "Schengen: The namesake village of the Schengen treaty, located on the border with France and Germany"
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "id": "fact_01",
+      "topic": "Country context",
+      "fact": "The city of Luxembourg proper was founded in 963, and its strategic position soon promised it a great future. Luxembourg was at the crossroads of Western Europe and became heavily fortified. You can still see the extensive city walls and towers which form its distinctive cityscape. Due to its key position, Luxembourg became a duchy that once included a much larger territory stretching into"
+    },
+    {
+      "id": "fact_02",
+      "topic": "Country context",
+      "fact": "After the Napoleonic Wars , the Duchy of Luxembourg was granted to the Netherlands. It had a special status as a member of the German confederacy and the citadel was armed with a Prussian garrison. Luxembourg was still a strategic location that everybody sought to control. It was granted the title \"Grand Duchy\" in 1815 but lost some territories to France and Germany"
+    },
+    {
+      "id": "fact_03",
+      "topic": "Country context",
+      "fact": "During the course of the 19th century, developments in warfare and the appearance of artillery made Luxembourg obsolete as a stronghold, and it became little more than a rural territory of no strategic interest. The Germans relinquished their rights over it and moved out their garrison, its western half was granted to Belgium in 1839, and the Netherlands granted it complete independence in 1867."
+    },
+    {
+      "id": "fact_04",
+      "topic": "Country context",
+      "fact": "Overrun by Germany in both world wars , Luxembourg was one of the major battlefields of the Battle of the Bulge in the winter of 1944-1945, a story well documented in the museum at Diekirch . The state ended its neutrality in 1948 when it entered into the Benelux Customs Union and it joined NATO the following year. Cooperation among the Benelux countries had already existed after the First World"
+    },
+    {
+      "id": "fact_05",
+      "topic": "Country context",
+      "fact": "Luxembourg's official national motto is called Mir wëlle bleiwe wat mir sinn , meaning \"We want to remain what we are\". It refers to the nation's ownership by foreign powers and its wish to remain as an independent state today and in the future"
+    },
+    {
+      "id": "fact_06",
+      "topic": "Country context",
+      "fact": "In Jan 2020, it had an estimated population of 626,000"
+    },
+    {
+      "id": "fact_07",
+      "topic": "Country context",
+      "fact": "Luxembourg enjoys a temperate oceanic climate, with the hills of the Ardennes providing some extra protection against the influences of the Atlantic. The best, or at least the sunniest time to go is May to August, although with a bit of luck you'll enjoy mild weather in April and September too. The warm months of July-August are high-season in the country, with outdoor festivals all around, but"
+    },
+    {
+      "id": "fact_08",
+      "topic": "Country context",
+      "fact": "Despite the small size of the country, there are measurable differences in overall temperature, with the north being generally a few degrees colder and receiving serious packs of snow in winter. Although comparatively mild for this part of Europe, winters are on the cold side for travels, with average temperatures around +2 °C in January and occasional low points of -15 °C at night. July and"
+    }
+  ],
+  "hotels": [
+    {
+      "id": "base_luxembourg_city",
+      "name": "Suggested base area: Luxembourg City",
+      "neighborhood": "Luxembourg City",
+      "tier": "Area suggestion, not a hotel listing",
+      "price_night": "Rates and availability vary by property; check providers directly.",
+      "description": "Luxembourg City is one of the guide-listed cities to consider as a base. Compare location, transport and current reviews.",
+      "tips": "Verify current prices and availability with the property or booking provider."
+    },
+    {
+      "id": "base_clervaux",
+      "name": "Suggested base area: Clervaux",
+      "neighborhood": "Clervaux",
+      "tier": "Area suggestion, not a hotel listing",
+      "price_night": "Rates and availability vary by property; check providers directly.",
+      "description": "Clervaux is one of the guide-listed cities to consider as a base. Compare location, transport and current reviews.",
+      "tips": "Verify current prices and availability with the property or booking provider."
+    },
+    {
+      "id": "base_diekirch",
+      "name": "Suggested base area: Diekirch",
+      "neighborhood": "Diekirch",
+      "tier": "Area suggestion, not a hotel listing",
+      "price_night": "Rates and availability vary by property; check providers directly.",
+      "description": "Diekirch is one of the guide-listed cities to consider as a base. Compare location, transport and current reviews.",
+      "tips": "Verify current prices and availability with the property or booking provider."
+    }
+  ],
+  "airports": [],
+  "content_sources": [
+    {
+      "id": "wikivoyage_country",
+      "title": "Wikivoyage: Luxembourg country guide and revision history",
+      "publisher": "Wikivoyage contributors",
+      "url": "https://en.wikivoyage.org/wiki/Luxembourg",
+      "history_url": "https://en.wikivoyage.org/w/index.php?title=Luxembourg&action=history",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "changes_made": "Selected entries and descriptions were shortened and structured into an offline guide.",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "wikivoyage_phrasebook",
+      "title": "Wikivoyage phrasebook: Luxembourgish phrasebook",
+      "publisher": "Wikivoyage contributors",
+      "url": "https://en.wikivoyage.org/wiki/Luxembourgish_phrasebook",
+      "history_url": "https://en.wikivoyage.org/w/index.php?title=Luxembourgish_phrasebook&action=history",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "changes_made": "Selected phrasebook entries were shortened and structured for offline use.",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "image_luxembourg_city",
+      "title": "Wikimedia Commons image: City Hall of Luxembourg City 01.jpg",
+      "publisher": "Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:City_Hall_of_Luxembourg_City_01.jpg",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "image_judd_mat_gaardebounen",
+      "title": "Wikimedia Commons image: Judd mat Gaardebounen.jpg",
+      "publisher": "Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:Judd_mat_Gaardebounen.jpg",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "country_metadata_reference",
+      "title": "CountryInfo and pycountry reference data",
+      "publisher": "CountryInfo contributors; pycountry contributors",
+      "url": "https://github.com/porimol/countryinfo",
+      "history_url": "https://github.com/porimol/countryinfo/commits/main",
+      "license": "CountryInfo MIT; ISO reference values from pycountry",
+      "changes_made": "Country currency code, language code and timezone fields copied from packaged reference data; confirm before travel."
+    },
+    {
+      "id": "wikipedia_cuisine",
+      "title": "Wikipedia: Cuisine of Luxembourg",
+      "publisher": "Wikipedia contributors",
+      "url": "https://en.wikipedia.org/wiki/Cuisine_of_Luxembourg",
+      "history_url": "https://en.wikipedia.org/w/index.php?title=Cuisine_of_Luxembourg&action=history",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "changes_made": "Selected local dish names were structured for the offline guide.",
+      "checked_on": "2026-12-10"
+    }
+  ]
+}

@@ -6,11 +6,11 @@
     "country": "Georgia",
     "region": null,
     "coverage_scope": "country",
-    "version": 2,
+    "version": 3,
     "schema_version": "1.0.0",
     "created_at": "2026-12-10T00:00:00Z",
     "size_bytes": 135168,
-    "checksum_sha256": "25cb4444ac6f530feeba00cb0925077693f8a7ea3683fd88335aa3b6b03f62c2",
+    "checksum_sha256": "da360a635cd75da4db8f432f77503abe551c38623256064513bff90ea885d477",
     "checksum_file": "georgia_ge_v1.sqlite",
     "capabilities": {
       "offline_fts": true,
@@ -23,12 +23,12 @@
     "tagline": "Georgia: country-wide travel guide",
     "summary": "Georgia ( Georgian : საქართველო, Sakartvelo ) is a country in the Caucasus . Sandwiched between Russia in the north and Turkey in the south, it sits along the coast of the Black Sea around where Europe and Asia meet. It is a rather mountainous country and is home to some of Europe ’s highest mountain peaks. Despite its modest size, Georgia presents a large mix of other landscapes and micro-climates, ranging from dry wine-growing valleys in the east, to lush Black Sea resorts in the west",
     "currency": {
-      "name": "Check local currency information",
-      "code": "",
+      "name": "Lari",
+      "code": "GEL",
       "symbol": "—",
       "tipping_culture": "Tipping customs vary by service and region; check the bill and ask locally."
     },
-    "language": "See linked country guide",
+    "language": "Georgian",
     "timezone": "Check local time information",
     "emergency_numbers": {},
     "cultural_dos_and_donts": {
@@ -353,6 +353,15 @@
       "where_to_try": "Look for osuri at restaurants and markets in Georgia; individual listings change.",
       "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
       "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "mtsvadi",
+      "name": "Mtsvadi",
+      "category": "Local food",
+      "description": "Mtsvadi is listed as a local food in the cited cuisine reference. Recipes and ingredients vary by region and cook.",
+      "where_to_try": "Ask at local restaurants or markets; availability varies by region and season.",
+      "dietary_notes": "Ingredients and cross-contact vary by recipe and venue. Ask staff about allergens and preparation.",
+      "source_id": "wikipedia_cuisine"
     }
   ],
   "phrases": [
@@ -450,38 +459,6 @@
       "english": "Thank you for your help",
       "translated": "გმადლობთ დახმარებისთვის",
       "phonetic": "gmahd-lohbt dah-khmah-reh-bees-tvees",
-      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
-    },
-    {
-      "id": "phrase_you_re_welcome",
-      "category": "Basics",
-      "english": "You're welcome",
-      "translated": "არაფრის.",
-      "phonetic": "ah-rah-prees",
-      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
-    },
-    {
-      "id": "phrase_yes_formal",
-      "category": "Basics",
-      "english": "Yes (formal)",
-      "translated": "დიახ.",
-      "phonetic": "dee-akh",
-      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
-    },
-    {
-      "id": "phrase_yes_neutral",
-      "category": "Basics",
-      "english": "Yes (neutral)",
-      "translated": "კი",
-      "phonetic": "k'ee",
-      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
-    },
-    {
-      "id": "phrase_yes_informal",
-      "category": "Basics",
-      "english": "Yes (informal)",
-      "translated": "ჰო ( hoh ), ხო",
-      "phonetic": "hoh",
       "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
     }
   ],
@@ -714,6 +691,26 @@
       "title": "Wikimedia Commons image: تفلیس Tbilisi თბილისი 46.jpg",
       "publisher": "Wikimedia Commons",
       "url": "https://commons.wikimedia.org/wiki/File:%D8%AA%D9%81%D9%84%DB%8C%D8%B3_Tbilisi_%E1%83%97%E1%83%91%E1%83%98%E1%83%9A%E1%83%98%E1%83%A1%E1%83%98_46.jpg",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "country_metadata_reference",
+      "title": "CountryInfo and pycountry reference data",
+      "publisher": "CountryInfo contributors; pycountry contributors",
+      "url": "https://github.com/porimol/countryinfo",
+      "history_url": "https://github.com/porimol/countryinfo/commits/main",
+      "license": "CountryInfo MIT; ISO reference values from pycountry",
+      "changes_made": "Country currency code, language code and timezone fields copied from packaged reference data; confirm before travel."
+    },
+    {
+      "id": "wikipedia_cuisine",
+      "title": "Wikipedia: Georgian cuisine",
+      "publisher": "Wikipedia contributors",
+      "url": "https://en.wikipedia.org/wiki/Georgian_cuisine",
+      "history_url": "https://en.wikipedia.org/w/index.php?title=Georgian_cuisine&action=history",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "changes_made": "Selected local dish names were structured for the offline guide.",
       "checked_on": "2026-12-10"
     }
   ]

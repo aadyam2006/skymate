@@ -6,11 +6,11 @@
     "country": "Antigua and Barbuda",
     "region": null,
     "coverage_scope": "country",
-    "version": 2,
+    "version": 5,
     "schema_version": "1.0.0",
     "created_at": "2026-12-10T00:00:00Z",
-    "size_bytes": 122880,
-    "checksum_sha256": "ea093e049f8c0bcdad2ec059141bb3640a1626a3508d234b4e9f44525108983d",
+    "size_bytes": 126976,
+    "checksum_sha256": "ff39485f57368907eb4de45d784909798cd4f65d90c2cb5bbb42188cd6e2d4d4",
     "checksum_file": "antigua_and_barbuda_an_v1.sqlite",
     "capabilities": {
       "offline_fts": true,
@@ -23,13 +23,13 @@
     "tagline": "Antigua and Barbuda: country-wide travel guide",
     "summary": "Antigua and Barbuda are two Caribbean islands that form a country that lies between the Caribbean Sea and the North Atlantic Ocean, east-southeast of Puerto Rico",
     "currency": {
-      "name": "Check local currency information",
-      "code": "",
+      "name": "East Caribbean Dollar",
+      "code": "XCD",
       "symbol": "—",
       "tipping_culture": "Tipping customs vary by service and region; check the bill and ask locally."
     },
-    "language": "See linked country guide",
-    "timezone": "Check local time information",
+    "language": "English",
+    "timezone": "UTC−04:00",
     "emergency_numbers": {},
     "cultural_dos_and_donts": {
       "dos": [
@@ -144,51 +144,89 @@
         "travel"
       ],
       "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "nelson_s_dockyard",
+      "name": "Nelson's Dockyard",
+      "category": "Sight in the country guide",
+      "neighborhood": "Antigua and Barbuda",
+      "description": "in English Harbour , Antigua's only World Heritage Site since 2016",
+      "tips": [
+        "Check current local access, transport and opening details before setting out."
+      ],
+      "tags": [
+        "Antigua and Barbuda",
+        "sight",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "british_forts",
+      "name": "British forts",
+      "category": "Sight in the country guide",
+      "neighborhood": "Antigua and Barbuda",
+      "description": "The British forts and the views from Monk's Hill in Falmouth",
+      "tips": [
+        "Check current local access, transport and opening details before setting out."
+      ],
+      "tags": [
+        "Antigua and Barbuda",
+        "sight",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "boggy_peak",
+      "name": "Boggy Peak",
+      "category": "Sight in the country guide",
+      "neighborhood": "Antigua and Barbuda",
+      "description": "the nation's highest point and a national park, which was temporarily named Mount Obama, for U.S. President Barack Obama on his 48th birthday in 2009 until 2016",
+      "tips": [
+        "Check current local access, transport and opening details before setting out."
+      ],
+      "tags": [
+        "Antigua and Barbuda",
+        "sight",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "antigua",
+      "name": "Antigua",
+      "category": "Region in the country guide",
+      "neighborhood": "Antigua and Barbuda",
+      "description": "the main island and a major Caribbean resort destination",
+      "tips": [
+        "Check current local access, transport and opening details before setting out."
+      ],
+      "tags": [
+        "Antigua and Barbuda",
+        "region",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "redonda",
+      "name": "Redonda",
+      "category": "Region in the country guide",
+      "neighborhood": "Antigua and Barbuda",
+      "description": "tiny uninhabited island",
+      "tips": [
+        "Check current local access, transport and opening details before setting out."
+      ],
+      "tags": [
+        "Antigua and Barbuda",
+        "region",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country"
     }
   ],
   "foods": [
-    {
-      "id": "harmony_hall",
-      "name": "Harmony Hall",
-      "category": "Local food",
-      "description": "near Freetown. It closes for the summer on May 6. The best restaurant on the island",
-      "where_to_try": "Look for Harmony Hall at restaurants and markets in Antigua and Barbuda; individual listings change.",
-      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
-      "source_id": "wikivoyage_country",
-      "image_asset": "images/harmony_hall.webp",
-      "image_author": "JERRYE & ROY KLOTZ MD",
-      "image_license": "CC BY-SA 3.0",
-      "image_license_url": "https://creativecommons.org/licenses/by-sa/3.0",
-      "image_source_url": "https://commons.wikimedia.org/wiki/File:HARMONY_HALL.jpg",
-      "image_credit": "JERRYE & ROY KLOTZ MD, CC BY-SA 3.0; “HARMONY HALL.jpg” — https://commons.wikimedia.org/wiki/File:HARMONY_HALL.jpg; license: https://creativecommons.org/licenses/by-sa/3.0"
-    },
-    {
-      "id": "mama_lolly",
-      "name": "Mama Lolly",
-      "category": "Local food",
-      "description": "Redcliffe Quay, St. John's. Vegetarian and vegan-friendly home cooking",
-      "where_to_try": "Look for Mama Lolly at restaurants and markets in Antigua and Barbuda; individual listings change.",
-      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
-      "source_id": "wikivoyage_country"
-    },
-    {
-      "id": "calabash",
-      "name": "Calabash",
-      "category": "Local food",
-      "description": "Redcliffe Quay's \"Vendors Mall\", St. John's. Vegan cuisine. Owned by a raw chef who used to work in New York",
-      "where_to_try": "Look for Calabash at restaurants and markets in Antigua and Barbuda; individual listings change.",
-      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
-      "source_id": "wikivoyage_country"
-    },
-    {
-      "id": "the_roti_king",
-      "name": "The Roti King",
-      "category": "Local food",
-      "description": "corner of St Mary's Street and Corn Alley, St John's. Serves Roti, which is an East Indian dish of rolled Indian flat bread filled with hot and spicy curries and tamarind sauce",
-      "where_to_try": "Look for The Roti King at restaurants and markets in Antigua and Barbuda; individual listings change.",
-      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
-      "source_id": "wikivoyage_country"
-    },
     {
       "id": "foon_gee",
       "name": "foon-gee",
@@ -197,6 +235,69 @@
       "where_to_try": "Look for foon-gee at restaurants and markets in Antigua and Barbuda; individual listings change.",
       "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
       "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "fungi",
+      "name": "fungi",
+      "category": "Local food",
+      "description": "fungi is listed as a local food in the cited cuisine reference. Recipes and ingredients vary by region and cook.",
+      "where_to_try": "Ask at local restaurants or markets; availability varies by region and season.",
+      "dietary_notes": "Ingredients and cross-contact vary by recipe and venue. Ask staff about allergens and preparation.",
+      "source_id": "sky_mate_editorial"
+    },
+    {
+      "id": "pepperpot",
+      "name": "pepperpot",
+      "category": "Local food",
+      "description": "pepperpot is listed as a local food in the cited cuisine reference. Recipes and ingredients vary by region and cook.",
+      "where_to_try": "Ask at local restaurants or markets; availability varies by region and season.",
+      "dietary_notes": "Ingredients and cross-contact vary by recipe and venue. Ask staff about allergens and preparation.",
+      "source_id": "sky_mate_editorial"
+    },
+    {
+      "id": "ducana",
+      "name": "ducana",
+      "category": "Local food",
+      "description": "ducana is listed as a local food in the cited cuisine reference. Recipes and ingredients vary by region and cook.",
+      "where_to_try": "Ask at local restaurants or markets; availability varies by region and season.",
+      "dietary_notes": "Ingredients and cross-contact vary by recipe and venue. Ask staff about allergens and preparation.",
+      "source_id": "sky_mate_editorial"
+    },
+    {
+      "id": "goat_water",
+      "name": "goat water",
+      "category": "Local food",
+      "description": "goat water is listed as a local food in the cited cuisine reference. Recipes and ingredients vary by region and cook.",
+      "where_to_try": "Ask at local restaurants or markets; availability varies by region and season.",
+      "dietary_notes": "Ingredients and cross-contact vary by recipe and venue. Ask staff about allergens and preparation.",
+      "source_id": "sky_mate_editorial"
+    },
+    {
+      "id": "saltfish",
+      "name": "saltfish",
+      "category": "Local food",
+      "description": "saltfish is listed as a local food in the cited cuisine reference. Recipes and ingredients vary by region and cook.",
+      "where_to_try": "Ask at local restaurants or markets; availability varies by region and season.",
+      "dietary_notes": "Ingredients and cross-contact vary by recipe and venue. Ask staff about allergens and preparation.",
+      "source_id": "sky_mate_editorial"
+    },
+    {
+      "id": "conch_fritters",
+      "name": "conch fritters",
+      "category": "Local food",
+      "description": "conch fritters is listed as a local food in the cited cuisine reference. Recipes and ingredients vary by region and cook.",
+      "where_to_try": "Ask at local restaurants or markets; availability varies by region and season.",
+      "dietary_notes": "Ingredients and cross-contact vary by recipe and venue. Ask staff about allergens and preparation.",
+      "source_id": "sky_mate_editorial"
+    },
+    {
+      "id": "sugar_cake",
+      "name": "sugar cake",
+      "category": "Local food",
+      "description": "sugar cake is listed as a local food in the cited cuisine reference. Recipes and ingredients vary by region and cook.",
+      "where_to_try": "Ask at local restaurants or markets; availability varies by region and season.",
+      "dietary_notes": "Ingredients and cross-contact vary by recipe and venue. Ask staff about allergens and preparation.",
+      "source_id": "sky_mate_editorial"
     }
   ],
   "phrases": [
@@ -295,44 +396,12 @@
       "translated": "Perdí la cartera/billetera.",
       "phonetic": "pehr-DEE lah kahr-TEH-rah / bee-yeh-TEH-rah",
       "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
-    },
-    {
-      "id": "phrase_i_m_sick",
-      "category": "Problems",
-      "english": "I'm sick",
-      "translated": "Estoy enfermo/a.",
-      "phonetic": "ehs-TOY ehn-FEHR-moh/mah",
-      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
-    },
-    {
-      "id": "phrase_i_ve_been_injured",
-      "category": "Problems",
-      "english": "I've been injured",
-      "translated": "Estoy herido/a.",
-      "phonetic": "ehs-TOY heh-REE-doh/dah",
-      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
-    },
-    {
-      "id": "phrase_i_need_a_doctor",
-      "category": "Problems",
-      "english": "I need a doctor",
-      "translated": "Necesito un médico.",
-      "phonetic": "neh-seh-SEE-toh OON MEH-dee-coh",
-      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
-    },
-    {
-      "id": "phrase_can_i_use_your_phone",
-      "category": "Problems",
-      "english": "Can I use your phone?",
-      "translated": "¿Puedo usar su teléfono?",
-      "phonetic": "PWEH-doh oo-SAHR soo teh-LEH-foh-noh?",
-      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
     }
   ],
   "quizzes": [
     {
       "id": "antigua_and_barbuda_country_quiz_v1",
-      "title": "Antigua and Barbuda Places and Phrases Quiz",
+      "title": "Antigua and Barbuda Travel and Culture Quiz",
       "difficulty": "easy",
       "questions": [
         {
@@ -394,6 +463,42 @@
           ],
           "correct_index": 0,
           "explanation": "Barbuda: Frigate birds on Barbuda"
+        },
+        {
+          "id": "antigua_and_barbuda_an_v1_food_q01",
+          "question": "Which dish matches this description: near Freetown. It closes for the summer on May 6. The best restaurant on the island",
+          "options": [
+            "The Roti King",
+            "Calabash",
+            "Mama Lolly",
+            "Harmony Hall"
+          ],
+          "correct_index": 3,
+          "explanation": "Harmony Hall: near Freetown. It closes for the summer on May 6. The best restaurant on the island"
+        },
+        {
+          "id": "antigua_and_barbuda_an_v1_food_q02",
+          "question": "Which dish matches this description: Redcliffe Quay, St. John's. Vegetarian and vegan-friendly home cooking",
+          "options": [
+            "Calabash",
+            "The Roti King",
+            "Harmony Hall",
+            "Mama Lolly"
+          ],
+          "correct_index": 3,
+          "explanation": "Mama Lolly: Redcliffe Quay, St. John's. Vegetarian and vegan-friendly home cooking"
+        },
+        {
+          "id": "antigua_and_barbuda_an_v1_food_q03",
+          "question": "Which dish matches this description: Redcliffe Quay's \"Vendors Mall\", St. John's. Vegan cuisine. Owned by a raw chef who used to work in New York",
+          "options": [
+            "The Roti King",
+            "Mama Lolly",
+            "Harmony Hall",
+            "Calabash"
+          ],
+          "correct_index": 3,
+          "explanation": "Calabash: Redcliffe Quay's \"Vendors Mall\", St. John's. Vegan cuisine. Owned by a raw chef who used to work in New York"
         }
       ]
     }
@@ -505,6 +610,22 @@
       "title": "Wikimedia Commons image: HARMONY HALL.jpg",
       "publisher": "Wikimedia Commons",
       "url": "https://commons.wikimedia.org/wiki/File:HARMONY_HALL.jpg",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "country_metadata_reference",
+      "title": "CountryInfo and pycountry reference data",
+      "publisher": "CountryInfo contributors; pycountry contributors",
+      "url": "https://github.com/porimol/countryinfo",
+      "history_url": "https://github.com/porimol/countryinfo/commits/main",
+      "license": "CountryInfo MIT; ISO reference values from pycountry",
+      "changes_made": "Country currency code, language code and timezone fields copied from packaged reference data; confirm before travel."
+    },
+    {
+      "id": "sky_mate_editorial",
+      "title": "SkyMate editorial food entries",
+      "publisher": "SkyMate",
+      "changes_made": "Original short food guide entries; descriptions avoid venue, price and recipe claims.",
       "checked_on": "2026-12-10"
     }
   ]

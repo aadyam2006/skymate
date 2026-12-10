@@ -1,0 +1,712 @@
+{
+  "manifest": {
+    "package_id": "panama_pa_v1",
+    "destination_id": "panama",
+    "name": "Panama",
+    "country": "Panama",
+    "region": null,
+    "coverage_scope": "country",
+    "version": 3,
+    "schema_version": "1.0.0",
+    "created_at": "2026-12-10T00:00:00Z",
+    "size_bytes": 159744,
+    "checksum_sha256": "5d5906bfe41728a1b203cc21570e845734d1b525fc88b8a17667b2a1b6b60cd2",
+    "checksum_file": "panama_pa_v1.sqlite",
+    "capabilities": {
+      "offline_fts": true,
+      "offline_maps": true,
+      "audio_phrases": false
+    },
+    "content_license": "CC BY-SA 4.0 for reused Wikivoyage text; see content_sources for attribution and history links."
+  },
+  "overview": {
+    "tagline": "Panama: country-wide travel guide",
+    "summary": "Panama is a country at the southern end of Central America . The country is known as the \"Crossroads of the Americas\" due to its location between North and South America . Its name, given by Indigenous peoples, means \"abundance of fish,\" reflecting the country's status as a paradise for water sports lovers and eco-tourists",
+    "currency": {
+      "name": "Balboa",
+      "code": "PAB",
+      "symbol": "—",
+      "tipping_culture": "Tipping customs vary by service and region; check the bill and ask locally."
+    },
+    "language": "Spanish",
+    "timezone": "UTC−05:00",
+    "emergency_numbers": {},
+    "cultural_dos_and_donts": {
+      "dos": [
+        "Follow posted guidance at cultural, religious and protected sites.",
+        "Ask permission before photographing people or private places."
+      ],
+      "donts": [
+        "Do not enter sacred, protected or private areas without permission.",
+        "Check current local travel and safety guidance before setting out."
+      ]
+    }
+  },
+  "landmarks": [
+    {
+      "id": "coiba_national_marine_park",
+      "name": "Coiba National Marine Park",
+      "category": "Region in the country guide",
+      "neighborhood": "Panama",
+      "description": "frequently referred to as the Galapagos of Central America for its abundance of rare species in both the water and on land. Here you can scuba and snorkel and see some of the most rare pelagic species of marine life in the world",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Panama",
+        "region",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 7.48,
+        "lng": -81.79
+      },
+      "image_asset": "images/coiba_national_marine_park.webp",
+      "image_author": "Alex Proimos from Sydney, Australia",
+      "image_license": "CC BY 2.0",
+      "image_license_url": "https://creativecommons.org/licenses/by/2.0",
+      "image_source_url": "https://commons.wikimedia.org/wiki/File:Coiba_National_Park,_Panama_(View_from_Isla_Coiba)_(8371374375).jpg",
+      "image_credit": "Alex Proimos from Sydney, Australia, CC BY 2.0; “Coiba National Park, Panama (View from Isla Coiba) (8371374375).jpg” — https://commons.wikimedia.org/wiki/File:Coiba_National_Park,_Panama_(View_from_Isla_Coiba)_(8371374375).jpg; license: https://creativecommons.org/licenses/by/2.0"
+    },
+    {
+      "id": "la_amistad_international_park",
+      "name": "La Amistad International Park",
+      "category": "Region in the country guide",
+      "neighborhood": "Panama",
+      "description": "is Panama's second largest park, covering over 850 square miles (207,000 hectares). It is a bi-national park, as an additional 193,929 hectares stretch to the Costa Rica side. Amistad is the Spanish word for friendship and it was created to promote friendship between the two countries",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Panama",
+        "region",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 9.405,
+        "lng": -82.936111
+      }
+    },
+    {
+      "id": "gulf_of_chiriqui_national_marine_park",
+      "name": "Gulf of Chiriquí National Marine Park",
+      "category": "Region in the country guide",
+      "neighborhood": "Panama",
+      "description": "in the Gulf of Chiriqui, is dotted with dozens of small islands and islets, including Boca Brava , Isla Palenque , and Islas Secas . The area has some of the best sport fishing and whale watching in the region, and several resorts and boutique hotels have opened in the area since the mid-2000s",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Panama",
+        "region",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 8.113094,
+        "lng": -82.303591
+      }
+    },
+    {
+      "id": "el_valle",
+      "name": "El Valle",
+      "category": "Region in the country guide",
+      "neighborhood": "Panama",
+      "description": "charming little town nestled in the second biggest inhabited volcanic caldera in the world",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Panama",
+        "region",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 8.6008,
+        "lng": -80.1303
+      }
+    },
+    {
+      "id": "pearl_islands",
+      "name": "Pearl Islands",
+      "category": "Region in the country guide",
+      "neighborhood": "Panama",
+      "description": "Panamanian Pacific archipelago with crystal-clear waters and tranquil beaches",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Panama",
+        "region",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 8.333333,
+        "lng": -79.116667
+      }
+    },
+    {
+      "id": "san_blas_islands",
+      "name": "San Blas Islands",
+      "category": "Region in the country guide",
+      "neighborhood": "Panama",
+      "description": "An autonomous territory managed by the Guna people, with hundreds of islands that preserve their culture and pristine landscapes",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Panama",
+        "region",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 9.495833,
+        "lng": -78.648889
+      }
+    },
+    {
+      "id": "taboga",
+      "name": "Taboga",
+      "category": "Region in the country guide",
+      "neighborhood": "Panama",
+      "description": "Popular with those looking for a close getaway from Panama City, with beaches, history, and trails",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Panama",
+        "region",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 8.793474,
+        "lng": -79.554802
+      }
+    },
+    {
+      "id": "baru_volcano_national_park",
+      "name": "Baru Volcano National Park",
+      "category": "Region in the country guide",
+      "neighborhood": "Panama",
+      "description": "14,325 hectares (35,400 acres) in size, and Panama's highest peak at 3,475 m (11,401 ft) is here",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Panama",
+        "region",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 8.808,
+        "lng": -82.543
+      }
+    },
+    {
+      "id": "boca_brava",
+      "name": "Boca Brava",
+      "category": "Sight in the country guide",
+      "neighborhood": "Panama",
+      "description": "3 Gulf of Chiriquí National Marine Park — in the Gulf of Chiriqui, is dotted with dozens of small islands and islets, including Boca Brava , Isla Palenque , and Islas Secas . The area has some of the best sport fishing and whale watching in the region, and several resorts and boutique hotels have opened in the area since the mid-2000s",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Panama",
+        "sight",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "isla_palenque",
+      "name": "Isla Palenque",
+      "category": "Sight in the country guide",
+      "neighborhood": "Panama",
+      "description": "3 Gulf of Chiriquí National Marine Park — in the Gulf of Chiriqui, is dotted with dozens of small islands and islets, including Boca Brava , Isla Palenque , and Islas Secas . The area has some of the best sport fishing and whale watching in the region, and several resorts and boutique hotels have opened in the area since the mid-2000s",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Panama",
+        "sight",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "islas_secas",
+      "name": "Islas Secas",
+      "category": "Sight in the country guide",
+      "neighborhood": "Panama",
+      "description": "3 Gulf of Chiriquí National Marine Park — in the Gulf of Chiriqui, is dotted with dozens of small islands and islets, including Boca Brava , Isla Palenque , and Islas Secas . The area has some of the best sport fishing and whale watching in the region, and several resorts and boutique hotels have opened in the area since the mid-2000s",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Panama",
+        "sight",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "whale_watching",
+      "name": "whale watching",
+      "category": "Sight in the country guide",
+      "neighborhood": "Panama",
+      "description": "3 Gulf of Chiriquí National Marine Park — in the Gulf of Chiriqui, is dotted with dozens of small islands and islets, including Boca Brava , Isla Palenque , and Islas Secas . The area has some of the best sport fishing and whale watching in the region, and several resorts and boutique hotels have opened in the area since the mid-2000s",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Panama",
+        "sight",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country"
+    }
+  ],
+  "foods": [
+    {
+      "id": "gallo_pinto",
+      "name": "gallo pinto",
+      "category": "Local food",
+      "description": "Outside of the cities, the selection is largely Panamanian with bountiful seafood and beef due to the abundance of cattle farms and the fantastic fishing in the area. Panamanian cuisine is a mix of several cultures. Reminiscent of the country's Afro-Caribbean, French and Spanish influences, the dishes take on a complete character of their own. If you get tired of eating beans or in the rest of Central America, you",
+      "where_to_try": "Look for gallo pinto at restaurants and markets in Panama; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country",
+      "image_asset": "images/gallo_pinto.webp",
+      "image_author": "Gmasmcal",
+      "image_license": "CC BY 4.0",
+      "image_license_url": "https://creativecommons.org/licenses/by/4.0",
+      "image_source_url": "https://commons.wikimedia.org/wiki/File:Gallo_Pinto.jpg",
+      "image_credit": "Gmasmcal, CC BY 4.0; “Gallo Pinto.jpg” — https://commons.wikimedia.org/wiki/File:Gallo_Pinto.jpg; license: https://creativecommons.org/licenses/by/4.0"
+    },
+    {
+      "id": "culantro",
+      "name": "culantro",
+      "category": "Local food",
+      "description": "Outside of the cities, the selection is largely Panamanian with bountiful seafood and beef due to the abundance of cattle farms and the fantastic fishing in the area. Panamanian cuisine is a mix of several cultures. Reminiscent of the country's Afro-Caribbean, French and Spanish influences, the dishes take on a complete character of their own. If you get tired of eating beans or gallo pinto in the rest of Central",
+      "where_to_try": "Look for culantro at restaurants and markets in Panama; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "patacones",
+      "name": "patacones",
+      "category": "Local food",
+      "description": "A typical plate in a humble, family restaurant can range from $1.25 to $5.00, including your choice of meat: mondongo (beef stomach), fried or baked chicken, pork, beef and sometimes fried fish; rice, beans, salad: cabbage, carrot & mayonnaise; beet salad; green salad; potato or macaroni salad; and (fried green plantains). The Panamanians also enjoy their chichas (fruit, water & sugar), of which there is always a",
+      "where_to_try": "Look for patacones at restaurants and markets in Panama; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "chichas",
+      "name": "chichas",
+      "category": "Local food",
+      "description": "A typical plate in a humble, family restaurant can range from $1.25 to $5.00, including your choice of meat: mondongo (beef stomach), fried or baked chicken, pork, beef and sometimes fried fish; rice, beans, salad: cabbage, carrot & mayonnaise; beet salad; green salad; potato or macaroni salad; and patacones (fried green plantains). The Panamanians also enjoy their (fruit, water & sugar), of which there is always a",
+      "where_to_try": "Look for chichas at restaurants and markets in Panama; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "jugo_de_cana",
+      "name": "jugo de caña",
+      "category": "Local food",
+      "description": "A typical plate in a humble, family restaurant can range from $1.25 to $5.00, including your choice of meat: mondongo (beef stomach), fried or baked chicken, pork, beef and sometimes fried fish; rice, beans, salad: cabbage, carrot & mayonnaise; beet salad; green salad; potato or macaroni salad; and patacones (fried green plantains). The Panamanians also enjoy their chichas (fruit, water & sugar), of which there is",
+      "where_to_try": "Look for jugo de caña at restaurants and markets in Panama; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "agua_de_pipa",
+      "name": "agua de pipa",
+      "category": "Local food",
+      "description": "A typical plate in a humble, family restaurant can range from $1.25 to $5.00, including your choice of meat: mondongo (beef stomach), fried or baked chicken, pork, beef and sometimes fried fish; rice, beans, salad: cabbage, carrot & mayonnaise; beet salad; green salad; potato or macaroni salad; and patacones (fried green plantains). The Panamanians also enjoy their chichas (fruit, water & sugar), of which there is",
+      "where_to_try": "Look for agua de pipa at restaurants and markets in Panama; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "picante",
+      "name": "picante",
+      "category": "Local food",
+      "description": "A typical plate in a humble, family restaurant can range from $1.25 to $5.00, including your choice of meat: mondongo (beef stomach), fried or baked chicken, pork, beef and sometimes fried fish; rice, beans, salad: cabbage, carrot & mayonnaise; beet salad; green salad; potato or macaroni salad; and patacones (fried green plantains). The Panamanians also enjoy their chichas (fruit, water & sugar), of which there is",
+      "where_to_try": "Look for picante at restaurants and markets in Panama; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "fondas",
+      "name": "fondas",
+      "category": "Local food",
+      "description": "You can get excellent food really cheap if you look around. A quick and cheap lunch can be found at the so-called , which are small eateries located near schools, sports stadiums and in industrial areas where workers and students will have their afternoon meal. There are often several of these fondas clustered together so just look for the one with the longest line and you can count on it having the best food for",
+      "where_to_try": "Look for fondas at restaurants and markets in Panama; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "fonda",
+      "name": "fonda",
+      "category": "Local food",
+      "description": "You can get excellent food really cheap if you look around. A quick and cheap lunch can be found at the so-called s , which are small eateries located near schools, sports stadiums and in industrial areas where workers and students will have their afternoon meal. There are often several of these fondas clustered together so just look for the one with the longest line and you can count on it having the best food for",
+      "where_to_try": "Look for fonda at restaurants and markets in Panama; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country"
+    }
+  ],
+  "phrases": [
+    {
+      "id": "phrase_ai_ay",
+      "category": "Travel basics",
+      "english": "ai, ay",
+      "translated": "like 'eye': baile",
+      "phonetic": "baile",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_ei_ey",
+      "category": "Travel basics",
+      "english": "ei, ey",
+      "translated": "like 'ay' in \"say\": reina, rey.",
+      "phonetic": "reina, rey",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_don_t_smoke",
+      "category": "Basics",
+      "english": "DON'T SMOKE",
+      "translated": "No fumar/fume",
+      "phonetic": "noh foo-MAHR/FOO-meh",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_leave_me_alone",
+      "category": "Problems",
+      "english": "Leave me alone",
+      "translated": "Déjame en paz.",
+      "phonetic": "DEH-hah-meh ehn PAHS",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_don_t_touch_me",
+      "category": "Problems",
+      "english": "Don't touch me!",
+      "translated": "¡No me toques!",
+      "phonetic": "noh meh TOH-kehs!",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_i_ll_call_the_police",
+      "category": "Problems",
+      "english": "I'll call the police",
+      "translated": "Llamaré a la policía.",
+      "phonetic": "yah-mah-REH ah lah poh-lee-SEE-ah",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_stop_thief",
+      "category": "Problems",
+      "english": "Stop! Thief!",
+      "translated": "¡Alto, ladrón!",
+      "phonetic": "AHL-toh, lah-DROHN!",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_i_need_help",
+      "category": "Problems",
+      "english": "I need help",
+      "translated": "Necesito ayuda.",
+      "phonetic": "neh-seh-SEE-toh ah-YOO-dah",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_it_s_an_emergency",
+      "category": "Problems",
+      "english": "It's an emergency",
+      "translated": "Es una emergencia.",
+      "phonetic": "ehs OO-nah eh-mehr-HEHN-syah",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_i_m_lost",
+      "category": "Problems",
+      "english": "I'm lost",
+      "translated": "Estoy perdido/a",
+      "phonetic": "ehs-TOY pehr-DEE-doh/dah",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_i_lost_my_purse_handbag",
+      "category": "Problems",
+      "english": "I lost my purse/handbag",
+      "translated": "Perdí mi bolsa/bolso/cartera.",
+      "phonetic": "pehr-DEE mee BOHL-sah / BOHL-soh / kahr-TEH-rah",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_i_lost_my_wallet",
+      "category": "Problems",
+      "english": "I lost my wallet",
+      "translated": "Perdí la cartera/billetera.",
+      "phonetic": "pehr-DEE lah kahr-TEH-rah / bee-yeh-TEH-rah",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    }
+  ],
+  "quizzes": [
+    {
+      "id": "panama_country_quiz_v1",
+      "title": "Panama Places and Phrases Quiz",
+      "difficulty": "easy",
+      "questions": [
+        {
+          "id": "panama_q01",
+          "question": "Which destination is described this way: frequently referred to as the Galapagos of Central America for its abundance of rare species in both the water and on land. Here you can scuba and snorkel and see some of the most rare pelagic species of marine life in the world",
+          "options": [
+            "Coiba National Marine Park",
+            "La Amistad International Park",
+            "Gulf of Chiriquí National Marine Park",
+            "El Valle"
+          ],
+          "correct_index": 0,
+          "explanation": "Coiba National Marine Park: frequently referred to as the Galapagos of Central America for its abundance of rare species in both the water and on land. Here you can scuba and snorkel and see some of the most rare pelagic species of marine life in the world"
+        },
+        {
+          "id": "panama_q02",
+          "question": "Which destination is described this way: is Panama's second largest park, covering over 850 square miles (207,000 hectares). It is a bi-national park, as an additional 193,929 hectares stretch to the Costa Rica side. Amistad is the Spanish word for friendship and it was created to promote friendship between the two countries",
+          "options": [
+            "El Valle",
+            "La Amistad International Park",
+            "Pearl Islands",
+            "San Blas Islands"
+          ],
+          "correct_index": 1,
+          "explanation": "La Amistad International Park: is Panama's second largest park, covering over 850 square miles (207,000 hectares). It is a bi-national park, as an additional 193,929 hectares stretch to the Costa Rica side. Amistad is the Spanish word for friendship and it was created to promote friendship between the two countries"
+        },
+        {
+          "id": "panama_q03",
+          "question": "Which destination is described this way: in the Gulf of Chiriqui, is dotted with dozens of small islands and islets, including Boca Brava , Isla Palenque , and Islas Secas . The area has some of the best sport fishing and whale watching in the region, and several resorts and boutique hotels have opened in the area since the mid-2000s",
+          "options": [
+            "El Valle",
+            "San Blas Islands",
+            "Gulf of Chiriquí National Marine Park",
+            "Taboga"
+          ],
+          "correct_index": 2,
+          "explanation": "Gulf of Chiriquí National Marine Park: in the Gulf of Chiriqui, is dotted with dozens of small islands and islets, including Boca Brava , Isla Palenque , and Islas Secas . The area has some of the best sport fishing and whale watching in the region, and several resorts and boutique hotels have opened in the area since the mid-2000s"
+        },
+        {
+          "id": "panama_q04",
+          "question": "Which destination is described this way: charming little town nestled in the second biggest inhabited volcanic caldera in the world",
+          "options": [
+            "Pearl Islands",
+            "San Blas Islands",
+            "Baru Volcano National Park",
+            "El Valle"
+          ],
+          "correct_index": 3,
+          "explanation": "El Valle: charming little town nestled in the second biggest inhabited volcanic caldera in the world"
+        },
+        {
+          "id": "panama_q05",
+          "question": "Which destination is described this way: Panamanian Pacific archipelago with crystal-clear waters and tranquil beaches",
+          "options": [
+            "Pearl Islands",
+            "San Blas Islands",
+            "Taboga",
+            "Baru Volcano National Park"
+          ],
+          "correct_index": 0,
+          "explanation": "Pearl Islands: Panamanian Pacific archipelago with crystal-clear waters and tranquil beaches"
+        },
+        {
+          "id": "panama_q06",
+          "question": "Which destination is described this way: An autonomous territory managed by the Guna people, with hundreds of islands that preserve their culture and pristine landscapes",
+          "options": [
+            "Baru Volcano National Park",
+            "San Blas Islands",
+            "Boca Brava",
+            "Isla Palenque"
+          ],
+          "correct_index": 1,
+          "explanation": "San Blas Islands: An autonomous territory managed by the Guna people, with hundreds of islands that preserve their culture and pristine landscapes"
+        },
+        {
+          "id": "panama_q07",
+          "question": "Which destination is described this way: Popular with those looking for a close getaway from Panama City, with beaches, history, and trails",
+          "options": [
+            "Baru Volcano National Park",
+            "Isla Palenque",
+            "Taboga",
+            "Islas Secas"
+          ],
+          "correct_index": 2,
+          "explanation": "Taboga: Popular with those looking for a close getaway from Panama City, with beaches, history, and trails"
+        },
+        {
+          "id": "panama_q08",
+          "question": "Which destination is described this way: 14,325 hectares (35,400 acres) in size, and Panama's highest peak at 3,475 m (11,401 ft) is here",
+          "options": [
+            "Boca Brava",
+            "Isla Palenque",
+            "whale watching",
+            "Baru Volcano National Park"
+          ],
+          "correct_index": 3,
+          "explanation": "Baru Volcano National Park: 14,325 hectares (35,400 acres) in size, and Panama's highest peak at 3,475 m (11,401 ft) is here"
+        },
+        {
+          "id": "panama_q09",
+          "question": "Which destination is described this way: 3 Gulf of Chiriquí National Marine Park — in the Gulf of Chiriqui, is dotted with dozens of small islands and islets, including Boca Brava , Isla Palenque , and Islas Secas . The area has some of the best sport fishing and whale watching in the region, and several resorts and boutique hotels have opened in the area since the mid-2000s",
+          "options": [
+            "Boca Brava",
+            "Isla Palenque",
+            "Islas Secas",
+            "whale watching"
+          ],
+          "correct_index": 0,
+          "explanation": "Boca Brava: 3 Gulf of Chiriquí National Marine Park — in the Gulf of Chiriqui, is dotted with dozens of small islands and islets, including Boca Brava , Isla Palenque , and Islas Secas . The area has some of the best sport fishing and whale watching in the region, and several resorts and boutique hotels have opened in the area since the mid-2000s"
+        },
+        {
+          "id": "panama_q10",
+          "question": "Which destination is described this way: 3 Gulf of Chiriquí National Marine Park — in the Gulf of Chiriqui, is dotted with dozens of small islands and islets, including Boca Brava , Isla Palenque , and Islas Secas . The area has some of the best sport fishing and whale watching in the region, and several resorts and boutique hotels have opened in the area since the mid-2000s",
+          "options": [
+            "whale watching",
+            "Isla Palenque",
+            "Coiba National Marine Park",
+            "La Amistad International Park"
+          ],
+          "correct_index": 1,
+          "explanation": "Isla Palenque: 3 Gulf of Chiriquí National Marine Park — in the Gulf of Chiriqui, is dotted with dozens of small islands and islets, including Boca Brava , Isla Palenque , and Islas Secas . The area has some of the best sport fishing and whale watching in the region, and several resorts and boutique hotels have opened in the area since the mid-2000s"
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "id": "fact_01",
+      "topic": "Country context",
+      "fact": "The isthmus connects two major landmasses—South America with Central and North America—resulting in incredibly diverse flora and fauna. Panama is often cited as the country with the most bird species in the world, boasting close to 900. Several Indigenous tribes still thrive here, living much as their ancestors did, which contributes to the richness of the nation's cultural fabric"
+    },
+    {
+      "id": "fact_02",
+      "topic": "Country context",
+      "fact": "The Panamanian government maintains strong ties with the United States and is highly supportive of business, development, and tourism. The International Monetary Fund has praised Panama’s diversified economy and predicts it will have one of the strongest GDP growth rates in the coming years. The country is well-known for its highly developed international banking sector, with nearly 80 banks from"
+    },
+    {
+      "id": "fact_03",
+      "topic": "Country context",
+      "fact": "Panama is home to a large expatriate community; around 25,000 U.S. citizens live in the country. It's worthwhile to spend some time reading about Panama and connecting with locals, expats, and other travelers before arriving. Consider joining local forums, expat blogs, or the Central America Forum. Many local blogs can provide the most up-to-date information on issues like flooding, earthquakes,"
+    },
+    {
+      "id": "fact_04",
+      "topic": "Country context",
+      "fact": "Less than 9 degrees north of the equator, most of Panama enjoys temperatures that are fairly consistent year round, with daytime temperatures in the 30–33°C and nighttime around 21–23°C. Tropical maritime; hot, humid, cloudy; prolonged rainy season, called winter or invierno (May to November); short dry season, called summer or verano (December to April). The most popular time to travel to Panama"
+    },
+    {
+      "id": "fact_05",
+      "topic": "Country context",
+      "fact": "During most of the rainy season, mornings and early afternoons are usually sunny while late afternoons and evenings have intermittent rainfall"
+    },
+    {
+      "id": "fact_06",
+      "topic": "Country context",
+      "fact": "Most areas are quite warm, but a few places, such as Boquete , Cerro Punta and El Valle can get a little chilly at night. You definitely want a heavy rain-proof jacket if you're going to the top of Barú since you will be above 3000 m for a little while"
+    },
+    {
+      "id": "fact_07",
+      "topic": "Country context",
+      "fact": "Natural hazards : Occasional severe storms and forest fires in the remote Darien area. Hurricane-strong winds are only a very small possibility in Panama. Because of its geographic position, it is very unlikely that Panama could be in the path of any hurricane, unlike the other Central American countries"
+    },
+    {
+      "id": "fact_08",
+      "topic": "Country context",
+      "fact": "Panama has about 2,500 km of shoreline on both the Pacific and Atlantic oceans. Coastal areas include beaches, islands, and wetlands (including swamps, marshes, and river deltas). Interior mostly steep, rugged mountains and dissected, upland plains; coastal areas include largely plains and rolling hills Highest point : Volcan Barú in Chiriqui Province 3,475 m. On a clear day they say you can see"
+    }
+  ],
+  "hotels": [
+    {
+      "id": "base_coiba_national_marine_park",
+      "name": "Suggested base area: Coiba National Marine Park",
+      "neighborhood": "Coiba National Marine Park",
+      "tier": "Area suggestion, not a hotel listing",
+      "price_night": "Rates and availability vary by property; check providers directly.",
+      "description": "Coiba National Marine Park is one of the guide-listed cities to consider as a base. Compare location, transport and current reviews.",
+      "tips": "Verify current prices and availability with the property or booking provider."
+    },
+    {
+      "id": "base_la_amistad_international_park",
+      "name": "Suggested base area: La Amistad International Park",
+      "neighborhood": "La Amistad International Park",
+      "tier": "Area suggestion, not a hotel listing",
+      "price_night": "Rates and availability vary by property; check providers directly.",
+      "description": "La Amistad International Park is one of the guide-listed cities to consider as a base. Compare location, transport and current reviews.",
+      "tips": "Verify current prices and availability with the property or booking provider."
+    },
+    {
+      "id": "base_gulf_of_chiriqui_national_marine_park",
+      "name": "Suggested base area: Gulf of Chiriquí National Marine Park",
+      "neighborhood": "Gulf of Chiriquí National Marine Park",
+      "tier": "Area suggestion, not a hotel listing",
+      "price_night": "Rates and availability vary by property; check providers directly.",
+      "description": "Gulf of Chiriquí National Marine Park is one of the guide-listed cities to consider as a base. Compare location, transport and current reviews.",
+      "tips": "Verify current prices and availability with the property or booking provider."
+    }
+  ],
+  "airports": [],
+  "content_sources": [
+    {
+      "id": "wikivoyage_country",
+      "title": "Wikivoyage: Panama country guide and revision history",
+      "publisher": "Wikivoyage contributors",
+      "url": "https://en.wikivoyage.org/wiki/Panama",
+      "history_url": "https://en.wikivoyage.org/w/index.php?title=Panama&action=history",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "changes_made": "Selected entries and descriptions were shortened and structured into an offline guide.",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "wikivoyage_phrasebook",
+      "title": "Wikivoyage phrasebook: Spanish phrasebook",
+      "publisher": "Wikivoyage contributors",
+      "url": "https://en.wikivoyage.org/wiki/Spanish_phrasebook",
+      "history_url": "https://en.wikivoyage.org/w/index.php?title=Spanish_phrasebook&action=history",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "changes_made": "Selected phrasebook entries were shortened and structured for offline use.",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "image_coiba_national_marine_park",
+      "title": "Wikimedia Commons image: Coiba National Park, Panama (View from Isla Coiba) (8371374375).jpg",
+      "publisher": "Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:Coiba_National_Park,_Panama_(View_from_Isla_Coiba)_(8371374375).jpg",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "image_gallo_pinto",
+      "title": "Wikimedia Commons image: Gallo Pinto.jpg",
+      "publisher": "Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:Gallo_Pinto.jpg",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "country_metadata_reference",
+      "title": "CountryInfo and pycountry reference data",
+      "publisher": "CountryInfo contributors; pycountry contributors",
+      "url": "https://github.com/porimol/countryinfo",
+      "history_url": "https://github.com/porimol/countryinfo/commits/main",
+      "license": "CountryInfo MIT; ISO reference values from pycountry",
+      "changes_made": "Country currency code, language code and timezone fields copied from packaged reference data; confirm before travel."
+    }
+  ]
+}

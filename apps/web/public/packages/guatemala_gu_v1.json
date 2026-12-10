@@ -6,11 +6,11 @@
     "country": "Guatemala",
     "region": null,
     "coverage_scope": "country",
-    "version": 2,
+    "version": 3,
     "schema_version": "1.0.0",
     "created_at": "2026-12-10T00:00:00Z",
     "size_bytes": 131072,
-    "checksum_sha256": "d769b9f6c5a94c843572c93f5fec130dfcdf741b0763aaf50ad4e7789a412a45",
+    "checksum_sha256": "d85e79d5d21c498dbb9eb932237baed15177b39c116fb8a10b34bc410afcf8d2",
     "checksum_file": "guatemala_gu_v1.sqlite",
     "capabilities": {
       "offline_fts": true,
@@ -23,13 +23,13 @@
     "tagline": "Guatemala: country-wide travel guide",
     "summary": "Guatemala has a rich and distinctive culture from the extended mixing of Spanish settlers and the Maya people who are native to Central America . This diverse history and the natural beauty of the land have created a destination rich in interesting and scenic sites. Guatemala is very tough land—you can experience dense jungles, mountainous terrain with volcanic activity, other seismic activity ( earthquakes , mudslides), and hurricanes",
     "currency": {
-      "name": "Check local currency information",
-      "code": "",
+      "name": "Quetzal",
+      "code": "GTQ",
       "symbol": "—",
       "tipping_culture": "Tipping customs vary by service and region; check the bill and ask locally."
     },
-    "language": "See linked country guide",
-    "timezone": "Check local time information",
+    "language": "Spanish",
+    "timezone": "UTC−06:00",
     "emergency_numbers": {},
     "cultural_dos_and_donts": {
       "dos": [
@@ -298,7 +298,13 @@
       "description": "and tortillas de harina . Maize tortillas are served with most meals",
       "where_to_try": "Look for Tortillas at restaurants and markets in Guatemala; individual listings change.",
       "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
-      "source_id": "wikivoyage_country"
+      "source_id": "wikivoyage_country",
+      "image_asset": "images/tortillas.webp",
+      "image_author": "David Dennis from Pozuelo de Alarcón, Madrid, Spain",
+      "image_license": "CC BY-SA 2.0",
+      "image_license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+      "image_source_url": "https://commons.wikimedia.org/wiki/File:Mayan_tortillas.jpg",
+      "image_credit": "David Dennis from Pozuelo de Alarcón, Madrid, Spain, CC BY-SA 2.0; “Mayan tortillas.jpg” — https://commons.wikimedia.org/wiki/File:Mayan_tortillas.jpg; license: https://creativecommons.org/licenses/by-sa/2.0"
     },
     {
       "id": "frijoles_negros",
@@ -486,38 +492,6 @@
       "english": "I lost my wallet",
       "translated": "Perdí la cartera/billetera.",
       "phonetic": "pehr-DEE lah kahr-TEH-rah / bee-yeh-TEH-rah",
-      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
-    },
-    {
-      "id": "phrase_i_m_sick",
-      "category": "Problems",
-      "english": "I'm sick",
-      "translated": "Estoy enfermo/a.",
-      "phonetic": "ehs-TOY ehn-FEHR-moh/mah",
-      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
-    },
-    {
-      "id": "phrase_i_ve_been_injured",
-      "category": "Problems",
-      "english": "I've been injured",
-      "translated": "Estoy herido/a.",
-      "phonetic": "ehs-TOY heh-REE-doh/dah",
-      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
-    },
-    {
-      "id": "phrase_i_need_a_doctor",
-      "category": "Problems",
-      "english": "I need a doctor",
-      "translated": "Necesito un médico.",
-      "phonetic": "neh-seh-SEE-toh OON MEH-dee-coh",
-      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
-    },
-    {
-      "id": "phrase_can_i_use_your_phone",
-      "category": "Problems",
-      "english": "Can I use your phone?",
-      "translated": "¿Puedo usar su teléfono?",
-      "phonetic": "PWEH-doh oo-SAHR soo teh-LEH-foh-noh?",
       "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
     }
   ],
@@ -750,6 +724,22 @@
       "title": "Wikimedia Commons image: Guatemala City - Guatemala.jpg",
       "publisher": "Wikimedia Commons",
       "url": "https://commons.wikimedia.org/wiki/File:Guatemala_City_-_Guatemala.jpg",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "country_metadata_reference",
+      "title": "CountryInfo and pycountry reference data",
+      "publisher": "CountryInfo contributors; pycountry contributors",
+      "url": "https://github.com/porimol/countryinfo",
+      "history_url": "https://github.com/porimol/countryinfo/commits/main",
+      "license": "CountryInfo MIT; ISO reference values from pycountry",
+      "changes_made": "Country currency code, language code and timezone fields copied from packaged reference data; confirm before travel."
+    },
+    {
+      "id": "image_tortillas",
+      "title": "Wikimedia Commons image: Mayan tortillas.jpg",
+      "publisher": "Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:Mayan_tortillas.jpg",
       "checked_on": "2026-12-10"
     }
   ]

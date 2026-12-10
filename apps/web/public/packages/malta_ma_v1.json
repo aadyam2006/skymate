@@ -1,0 +1,742 @@
+{
+  "manifest": {
+    "package_id": "malta_ma_v1",
+    "destination_id": "malta",
+    "name": "Malta",
+    "country": "Malta",
+    "region": null,
+    "coverage_scope": "country",
+    "version": 3,
+    "schema_version": "1.0.0",
+    "created_at": "2026-12-10T00:00:00Z",
+    "size_bytes": 159744,
+    "checksum_sha256": "3f5925ac43b7cd84fb5ad69a7c07670ee3e94e3c2b4360b62a290c52249c41c2",
+    "checksum_file": "malta_ma_v1.sqlite",
+    "capabilities": {
+      "offline_fts": true,
+      "offline_maps": true,
+      "audio_phrases": false
+    },
+    "content_license": "CC BY-SA 4.0 for reused Wikivoyage text; see content_sources for attribution and history links."
+  },
+  "overview": {
+    "tagline": "Malta: country-wide travel guide",
+    "summary": "Malta is an island country in Europe , forming an archipelago in the middle of the Mediterranean Sea , between Sicily and North Africa",
+    "currency": {
+      "name": "Euro",
+      "code": "EUR",
+      "symbol": "€",
+      "tipping_culture": "Tipping customs vary by service and region; check the bill and ask locally."
+    },
+    "language": "Maltese, English",
+    "timezone": "UTC+01:00",
+    "emergency_numbers": {},
+    "cultural_dos_and_donts": {
+      "dos": [
+        "While a bit reserved, Maltese people are friendly, generous, and helpful in nature",
+        "Maltese people tend to speak more loudly than the mainlanders, so they may sound like they are shouting at you even if the volume is normal",
+        "Malta is a strictly Roman Catholic country; carousing by tourists, while tolerated to some extent, is not looked on very favourably, especially outside of St. Julian's and Paceville",
+        "Dress respectfully when visiting churches. As a guide, men must remove any hats and sunglasses. Make sure your knees and shoulders are covered. Some churches, especially those on popular package tours, provide shawls and/or skirts for any inappropriately"
+      ],
+      "donts": [
+        "You may be refused entry to a church if a Mass has already started, so make sure you arrive promptly if you wish to visit"
+      ]
+    }
+  },
+  "landmarks": [
+    {
+      "id": "agar_qim_and_mnajdra",
+      "name": "Ħaġar Qim and Mnajdra",
+      "category": "Region in the country guide",
+      "neighborhood": "Malta",
+      "description": "two Stone Age temples set on the cliffside of southwest Malta",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Malta",
+        "region",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 35.827778,
+        "lng": 14.442222
+      },
+      "image_asset": "images/agar_qim_and_mnajdra.webp",
+      "image_author": "Frank Vincentz",
+      "image_license": "CC BY-SA 3.0",
+      "image_license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "image_source_url": "https://commons.wikimedia.org/wiki/File:Malta_-_Qrendi_-_Hagar_Qim_and_Mnajdra_Archaeological_Park_40_ies.jpg",
+      "image_credit": "Frank Vincentz, CC BY-SA 3.0; “Malta - Qrendi - Hagar Qim and Mnajdra Archaeological Park 40 ies.jpg” — https://commons.wikimedia.org/wiki/File:Malta_-_Qrendi_-_Hagar_Qim_and_Mnajdra_Archaeological_Park_40_ies.jpg; license: https://creativecommons.org/licenses/by-sa/3.0"
+    },
+    {
+      "id": "ggantija",
+      "name": "Ġgantija",
+      "category": "Region in the country guide",
+      "neighborhood": "Malta",
+      "description": "another Neolithic heritage in the island of Gozo",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Malta",
+        "region",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 36.047222,
+        "lng": 14.269167
+      }
+    },
+    {
+      "id": "tarxien_temples",
+      "name": "Tarxien Temples",
+      "category": "Region in the country guide",
+      "neighborhood": "Malta",
+      "description": "a Neolithic temple in Tarxien",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Malta",
+        "region",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 35.869167,
+        "lng": 14.511944
+      }
+    },
+    {
+      "id": "melliea",
+      "name": "Mellieħa",
+      "category": "Region in the country guide",
+      "neighborhood": "Malta",
+      "description": "a locality in Malta surrounded by the largest and some of the most wonderful sandy beaches on the Islands",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Malta",
+        "region",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 35.956389,
+        "lng": 14.366389
+      }
+    },
+    {
+      "id": "golden_bay",
+      "name": "Golden Bay",
+      "category": "Region in the country guide",
+      "neighborhood": "Malta",
+      "description": "one of Malta's most beautiful sandy beaches, on the northwest coast of the island; the Radisson Hotel overlooking it damages the view somewhat unless you're looking at the view from inside the hotel",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Malta",
+        "region",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 35.932222,
+        "lng": 14.347222
+      }
+    },
+    {
+      "id": "gajn_tuffiea",
+      "name": "Għajn Tuffieħa",
+      "category": "Region in the country guide",
+      "neighborhood": "Malta",
+      "description": "\"Apple spring\", aka \"Long Steps Bay\", just behind Golden Bay. Just as beautiful or even more (unspoiled panorama), and even less crowded during the high season",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Malta",
+        "region",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 35.932222,
+        "lng": 14.347222
+      }
+    },
+    {
+      "id": "blue_grotto",
+      "name": "Blue Grotto",
+      "category": "Region in the country guide",
+      "neighborhood": "Malta",
+      "description": "( Taħt il-Ħnejja ) – a series of seven caves and inlets on the southern side of Malta famous for deep blue waters and spectacular natural rock formations. The Blue Grotto may be accessed by small traditional boats, skippered by cheerful Maltese guides, which leave from a well-signposted pier just off the main road along the south coast",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Malta",
+        "region",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 35.821389,
+        "lng": 14.456667
+      }
+    },
+    {
+      "id": "hypogeum_of_al_saflieni",
+      "name": "Hypogeum of Ħal-Saflieni",
+      "category": "Region in the country guide",
+      "neighborhood": "Malta",
+      "description": "a subterranean structure dating from 3000-2500 BC. Advanced booking is required",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Malta",
+        "region",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 35.869558,
+        "lng": 14.506883
+      }
+    },
+    {
+      "id": "gar_dalam",
+      "name": "Għar Dalam",
+      "category": "Region in the country guide",
+      "neighborhood": "Malta",
+      "description": "a prehistoric cave containing remains from the Pleistocene era",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Malta",
+        "region",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 35.836417,
+        "lng": 14.528028
+      }
+    },
+    {
+      "id": "clapham_junction",
+      "name": "Clapham Junction",
+      "category": "Region in the country guide",
+      "neighborhood": "Malta",
+      "description": "( Misraħ Għar il-Kbir ) – is an area of western central Malta (not far from Buskett woods) where deep ruts in the bedrock appear to have been formed in the remote past by wagons or carts. Some of these ruts cross rock-cut Punic tombs, proving that the ruts existed before the tombs. In the vicinity, there are large caves which used to be inhabited by troglodytes",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Malta",
+        "region",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 35.852244,
+        "lng": 14.396899
+      }
+    },
+    {
+      "id": "st_thomas_bay",
+      "name": "St. Thomas Bay",
+      "category": "Region in the country guide",
+      "neighborhood": "Malta",
+      "description": "a quaint inlet, 1 km beyond Marsaskala, with a sloping, built-up area on one side, and barren Munxar white cliffs on the other. There are 2 small sandy beaches ideal for swimming in summer. Beneath Munxar there is now a 'window' at the cliffside. Beyond Munxar Point there are amazing, very high, white cliffs, with 2 large and deep caves in them. Many amateur fishermen own boathouses in the vicinity and go fishing",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Malta",
+        "region",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 35.8525,
+        "lng": 14.565833
+      }
+    },
+    {
+      "id": "st_peter_s_pool",
+      "name": "St. Peter's Pool",
+      "category": "Region in the country guide",
+      "neighborhood": "Malta",
+      "description": "a natural inlet in the south of Malta, Delimara area. It looks like a natural swimming pool carved into the rocks",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Malta",
+        "region",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 35.8329,
+        "lng": 14.5625
+      }
+    }
+  ],
+  "foods": [
+    {
+      "id": "fenek",
+      "name": "fenek",
+      "category": "Local food",
+      "description": "Distinctly Maltese cuisine is hard to find but does exist. The food eaten draws its influences from Italian cuisine. Most restaurants in resort areas like Sliema cater largely to British tourists, offering pub grub like meat and three veg or bangers and mash, and you have to go a little out of the way to find 'real' Maltese food. One of the island's specialities is rabbit ( ), and small savoury pastries known as",
+      "where_to_try": "Look for fenek at restaurants and markets in Malta; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country",
+      "image_asset": "images/fenek.webp",
+      "image_author": "Boris1973 at Serbian Wikipedia",
+      "image_license": "CC BY-SA 3.0",
+      "image_license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "image_source_url": "https://commons.wikimedia.org/wiki/File:Fenek.jpg",
+      "image_credit": "Boris1973 at Serbian Wikipedia, CC BY-SA 3.0; “Fenek.jpg” — https://commons.wikimedia.org/wiki/File:Fenek.jpg; license: http://creativecommons.org/licenses/by-sa/3.0/"
+    },
+    {
+      "id": "pastizzi",
+      "name": "pastizzi",
+      "category": "Local food",
+      "description": "Distinctly Maltese cuisine is hard to find but does exist. The food eaten draws its influences from Italian cuisine. Most restaurants in resort areas like Sliema cater largely to British tourists, offering pub grub like meat and three veg or bangers and mash, and you have to go a little out of the way to find 'real' Maltese food. One of the island's specialities is rabbit ( fenek ), and small savoury pastries known",
+      "where_to_try": "Look for pastizzi at restaurants and markets in Malta; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "fenkata",
+      "name": "fenkata",
+      "category": "Local food",
+      "description": "The Maltese celebratory meal is , a feast of rabbit, marinated overnight in wine and bay leaves. The first course is usually spaghetti in rabbit sauce, followed by the rabbit meat stewed or fried (with or without gravy). Look out for specialist fenkata restaurants, such as Ta L'Ingliz in Mgarr",
+      "where_to_try": "Look for fenkata at restaurants and markets in Malta; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "soppa_ta_l_armla",
+      "name": "soppa ta' l-armla",
+      "category": "Local food",
+      "description": "True Maltese food is quite humble in nature, and rather fish and vegetable based – the kind of food that would have been available to a poor farmer, fisherman, or mason. Thus one would find staples like (widow's soup) which is basically a coarse mash of whatever vegetables are in season, cooked in a thick tomato stock. Then there's arjoli which is a julienne of vegetables, spiced up and oiled, and to which are added",
+      "where_to_try": "Look for soppa ta' l-armla at restaurants and markets in Malta; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "arjoli",
+      "name": "arjoli",
+      "category": "Local food",
+      "description": "True Maltese food is quite humble in nature, and rather fish and vegetable based – the kind of food that would have been available to a poor farmer, fisherman, or mason. Thus one would find staples like soppa ta' l-armla (widow's soup) which is basically a coarse mash of whatever vegetables are in season, cooked in a thick tomato stock. Then there's which is a julienne of vegetables, spiced up and oiled, and to",
+      "where_to_try": "Look for arjoli at restaurants and markets in Malta; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "bigilla",
+      "name": "bigilla",
+      "category": "Local food",
+      "description": "True Maltese food is quite humble in nature, and rather fish and vegetable based – the kind of food that would have been available to a poor farmer, fisherman, or mason. Thus one would find staples like soppa ta' l-armla (widow's soup) which is basically a coarse mash of whatever vegetables are in season, cooked in a thick tomato stock. Then there's arjoli which is a julienne of vegetables, spiced up and oiled, and",
+      "where_to_try": "Look for bigilla at restaurants and markets in Malta; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "gbejniet",
+      "name": "ġbejniet",
+      "category": "Local food",
+      "description": "True Maltese food is quite humble in nature, and rather fish and vegetable based – the kind of food that would have been available to a poor farmer, fisherman, or mason. Thus one would find staples like soppa ta' l-armla (widow's soup) which is basically a coarse mash of whatever vegetables are in season, cooked in a thick tomato stock. Then there's arjoli which is a julienne of vegetables, spiced up and oiled, and",
+      "where_to_try": "Look for ġbejniet at restaurants and markets in Malta; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "lampuki",
+      "name": "lampuki",
+      "category": "Local food",
+      "description": "Maltese sausage is incredibly versatile and delicious. It can be eaten raw (the pork is salted despite appearances), dried, or roasted. A good plan is to try it as part of a Maltese platter, increasingly available in tourist restaurants. Sun dried tomatoes and bigilla with water biscuits are also excellent. Towards the end of summer one can have one's fill of fried (dolphin fish) in tomato and caper sauce",
+      "where_to_try": "Look for lampuki at restaurants and markets in Malta; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "obz_biz_zejt",
+      "name": "ħobż biż-żejt",
+      "category": "Local food",
+      "description": "Try to have a bite of , which is leavened Maltese bread, cut into thick chunks, or else baked unleavened ftira , and served drenched in oil. The bread is then spread with a thick layer of strong tomato paste, and topped (or filled) with olives tuna, sun-dried tomatoes, capers, and the optional arjoli (which in its simpler form is called ġardiniera )",
+      "where_to_try": "Look for ħobż biż-żejt at restaurants and markets in Malta; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "ftira",
+      "name": "ftira",
+      "category": "Local food",
+      "description": "Try to have a bite of ħobż biż-żejt , which is leavened Maltese bread, cut into thick chunks, or else baked unleavened , and served drenched in oil. The bread is then spread with a thick layer of strong tomato paste, and topped (or filled) with olives tuna, sun-dried tomatoes, capers, and the optional arjoli (which in its simpler form is called ġardiniera )",
+      "where_to_try": "Look for ftira at restaurants and markets in Malta; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "gardiniera",
+      "name": "ġardiniera",
+      "category": "Local food",
+      "description": "Try to have a bite of ħobż biż-żejt , which is leavened Maltese bread, cut into thick chunks, or else baked unleavened ftira , and served drenched in oil. The bread is then spread with a thick layer of strong tomato paste, and topped (or filled) with olives tuna, sun-dried tomatoes, capers, and the optional arjoli (which in its simpler form is called )",
+      "where_to_try": "Look for ġardiniera at restaurants and markets in Malta; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country"
+    }
+  ],
+  "phrases": [
+    {
+      "id": "phrase_hello",
+      "category": "Basics",
+      "english": "Hello",
+      "translated": "Hello.",
+      "phonetic": "HEH-low",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_hello_informal",
+      "category": "Basics",
+      "english": "Hello ( informal )",
+      "translated": "Aw",
+      "phonetic": "AA-w",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_hello_good_morning",
+      "category": "Basics",
+      "english": "Hello. ( Good morning )",
+      "translated": "Bonġu.",
+      "phonetic": "BON-ju",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_how_are_you",
+      "category": "Basics",
+      "english": "How are you?",
+      "translated": "Kif inti?",
+      "phonetic": "kiyf int-EE?",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_fine_thank_you",
+      "category": "Basics",
+      "english": "Fine, thank you",
+      "translated": "Tajjeb. Grazzi.",
+      "phonetic": "TAI-yeb GRUTS-ee",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_what_is_your_name",
+      "category": "Basics",
+      "english": "What is your name?",
+      "translated": "X'jismek?",
+      "phonetic": "SHYI-smeck?",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_my_name_is",
+      "category": "Basics",
+      "english": "My name is ______",
+      "translated": "Jisimni ______.",
+      "phonetic": "yi-SIM-nee_____",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_nice_to_meet_you",
+      "category": "Basics",
+      "english": "Nice to meet you",
+      "translated": "Għandi pjaċir.",
+      "phonetic": "AAn-dee pya-CHEER",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_please",
+      "category": "Basics",
+      "english": "Please",
+      "translated": "Jekk jogħġbok.",
+      "phonetic": "yek YOH-jbok",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_thank_you",
+      "category": "Basics",
+      "english": "Thank you",
+      "translated": "Grazzi.",
+      "phonetic": "GRUTS-ee",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_you_re_welcome",
+      "category": "Basics",
+      "english": "You're welcome",
+      "translated": "Mhux problema.",
+      "phonetic": "moosh pro-bleh-MA",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_yes",
+      "category": "Basics",
+      "english": "Yes",
+      "translated": "Iva.",
+      "phonetic": "Eve-a",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    }
+  ],
+  "quizzes": [
+    {
+      "id": "malta_country_quiz_v1",
+      "title": "Malta Places and Phrases Quiz",
+      "difficulty": "easy",
+      "questions": [
+        {
+          "id": "malta_q01",
+          "question": "Which destination is described this way: two Stone Age temples set on the cliffside of southwest Malta",
+          "options": [
+            "Ħaġar Qim and Mnajdra",
+            "Ġgantija",
+            "Tarxien Temples",
+            "Mellieħa"
+          ],
+          "correct_index": 0,
+          "explanation": "Ħaġar Qim and Mnajdra: two Stone Age temples set on the cliffside of southwest Malta"
+        },
+        {
+          "id": "malta_q02",
+          "question": "Which destination is described this way: another Neolithic heritage in the island of Gozo",
+          "options": [
+            "Mellieħa",
+            "Ġgantija",
+            "Golden Bay",
+            "Għajn Tuffieħa"
+          ],
+          "correct_index": 1,
+          "explanation": "Ġgantija: another Neolithic heritage in the island of Gozo"
+        },
+        {
+          "id": "malta_q03",
+          "question": "Which destination is described this way: a Neolithic temple in Tarxien",
+          "options": [
+            "Mellieħa",
+            "Għajn Tuffieħa",
+            "Tarxien Temples",
+            "Blue Grotto"
+          ],
+          "correct_index": 2,
+          "explanation": "Tarxien Temples: a Neolithic temple in Tarxien"
+        },
+        {
+          "id": "malta_q04",
+          "question": "Which destination is described this way: a locality in Malta surrounded by the largest and some of the most wonderful sandy beaches on the Islands",
+          "options": [
+            "Golden Bay",
+            "Għajn Tuffieħa",
+            "Hypogeum of Ħal-Saflieni",
+            "Mellieħa"
+          ],
+          "correct_index": 3,
+          "explanation": "Mellieħa: a locality in Malta surrounded by the largest and some of the most wonderful sandy beaches on the Islands"
+        },
+        {
+          "id": "malta_q05",
+          "question": "Which destination is described this way: one of Malta's most beautiful sandy beaches, on the northwest coast of the island; the Radisson Hotel overlooking it damages the view somewhat unless you're looking at the view from inside the hotel",
+          "options": [
+            "Golden Bay",
+            "Għajn Tuffieħa",
+            "Blue Grotto",
+            "Hypogeum of Ħal-Saflieni"
+          ],
+          "correct_index": 0,
+          "explanation": "Golden Bay: one of Malta's most beautiful sandy beaches, on the northwest coast of the island; the Radisson Hotel overlooking it damages the view somewhat unless you're looking at the view from inside the hotel"
+        },
+        {
+          "id": "malta_q06",
+          "question": "Which destination is described this way: \"Apple spring\", aka \"Long Steps Bay\", just behind Golden Bay. Just as beautiful or even more (unspoiled panorama), and even less crowded during the high season",
+          "options": [
+            "Hypogeum of Ħal-Saflieni",
+            "Għajn Tuffieħa",
+            "Għar Dalam",
+            "Clapham Junction"
+          ],
+          "correct_index": 1,
+          "explanation": "Għajn Tuffieħa: \"Apple spring\", aka \"Long Steps Bay\", just behind Golden Bay. Just as beautiful or even more (unspoiled panorama), and even less crowded during the high season"
+        },
+        {
+          "id": "malta_q07",
+          "question": "Which destination is described this way: ( Taħt il-Ħnejja ) – a series of seven caves and inlets on the southern side of Malta famous for deep blue waters and spectacular natural rock formations. The Blue Grotto may be accessed by small traditional boats, skippered by cheerful Maltese guides, which leave from a well-signposted pier just off the main road along the south coast",
+          "options": [
+            "Hypogeum of Ħal-Saflieni",
+            "Clapham Junction",
+            "Blue Grotto",
+            "St. Thomas Bay"
+          ],
+          "correct_index": 2,
+          "explanation": "Blue Grotto: ( Taħt il-Ħnejja ) – a series of seven caves and inlets on the southern side of Malta famous for deep blue waters and spectacular natural rock formations. The Blue Grotto may be accessed by small traditional boats, skippered by cheerful Maltese guides, which leave from a well-signposted pier just off the main road along the south coast"
+        },
+        {
+          "id": "malta_q08",
+          "question": "Which destination is described this way: a subterranean structure dating from 3000-2500 BC. Advanced booking is required",
+          "options": [
+            "Għar Dalam",
+            "Clapham Junction",
+            "St. Peter's Pool",
+            "Hypogeum of Ħal-Saflieni"
+          ],
+          "correct_index": 3,
+          "explanation": "Hypogeum of Ħal-Saflieni: a subterranean structure dating from 3000-2500 BC. Advanced booking is required"
+        },
+        {
+          "id": "malta_q09",
+          "question": "Which destination is described this way: a prehistoric cave containing remains from the Pleistocene era",
+          "options": [
+            "Għar Dalam",
+            "Clapham Junction",
+            "St. Thomas Bay",
+            "St. Peter's Pool"
+          ],
+          "correct_index": 0,
+          "explanation": "Għar Dalam: a prehistoric cave containing remains from the Pleistocene era"
+        },
+        {
+          "id": "malta_q10",
+          "question": "Which destination is described this way: ( Misraħ Għar il-Kbir ) – is an area of western central Malta (not far from Buskett woods) where deep ruts in the bedrock appear to have been formed in the remote past by wagons or carts. Some of these ruts cross rock-cut Punic tombs, proving that the ruts existed before the tombs. In the vicinity, there are large caves which used to be inhabited by troglodytes",
+          "options": [
+            "St. Peter's Pool",
+            "Clapham Junction",
+            "Ħaġar Qim and Mnajdra",
+            "Ġgantija"
+          ],
+          "correct_index": 1,
+          "explanation": "Clapham Junction: ( Misraħ Għar il-Kbir ) – is an area of western central Malta (not far from Buskett woods) where deep ruts in the bedrock appear to have been formed in the remote past by wagons or carts. Some of these ruts cross rock-cut Punic tombs, proving that the ruts existed before the tombs. In the vicinity, there are large caves which used to be inhabited by troglodytes"
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "id": "fact_01",
+      "topic": "Country context",
+      "fact": "Malta is the smallest member of the European Union by population, with only half a million people, but also by area, making it the fourth-most densely populated country in the world while being the tenth-smallest. Despite its diminutive size, Malta is an important freight trans-shipment point, financial centre and tourist destination"
+    },
+    {
+      "id": "fact_02",
+      "topic": "Country context",
+      "fact": "Although small, Malta has a vast and rich history, with evidence for habitation going back to the Neolithic era (5th millennium BC). The country boasts the world's most ancient standing buildings (the Neolithic temples), and its strategic location and good harbours in the middle of the Mediterranean have attracted Phoenicians, Greeks, Romans, Arabs, Normans , Crusaders , the French and finally"
+    },
+    {
+      "id": "fact_03",
+      "topic": "Country context",
+      "fact": "The Knights of the Order of St. John of Jerusalem, also known as the Knights Hospitallers and Knights of Malta, took over sovereign control of Malta in 1530, and by 1533 the Order had built a hospital at Birgu (one of the Three Cities) to care for the sick. In 1565, Suleiman the Magnificent, Sultan of the Ottoman Empire , mounted a great siege of Malta with a fleet of 180 ships and a landing"
+    },
+    {
+      "id": "fact_04",
+      "topic": "Country context",
+      "fact": "In 1798, the French under Napoleon, en route to Egypt, took the island on 12 June, without resistance, when the Grand Master of the Order capitulated after deciding that the island could not be defended against the opposing French naval force. French rule ended with their surrender to the British Navy under Admiral Nelson, in September 1800"
+    },
+    {
+      "id": "fact_05",
+      "topic": "Country context",
+      "fact": "Great Britain annexed Malta as a colony in 1813. Malta became an important coaling station with the construction of the Suez canal but somewhat lost that role with the advent of ships with greater range. The island was awarded the George Cross for its heroic resistance during the Second World War, which is still displayed on their national flag. Malta was granted independence in 1964 and became a"
+    },
+    {
+      "id": "fact_06",
+      "topic": "Country context",
+      "fact": "Malta's climate is influenced by the Mediterranean Sea and is similar to other Mediterranean climates. Winters are wet and windy. Summers are virtually guaranteed to be dry and hot. Temperatures range from a low of approximately 15 °C (59 °F) in December, January, February and March to highs of approximately 29 °C (84 °F) in June, July, August and September"
+    },
+    {
+      "id": "fact_07",
+      "topic": "Country context",
+      "fact": "Mostly low, rocky, flat to dissected plains, with a coastline that has many coastal cliffs and numerous bays that provide good harbours. The highest point is Ta' Dmejrek (near Dingli) which has an elevation of 253 m (830 ft) above sea level"
+    }
+  ],
+  "hotels": [
+    {
+      "id": "base_agar_qim_and_mnajdra",
+      "name": "Suggested base area: Ħaġar Qim and Mnajdra",
+      "neighborhood": "Ħaġar Qim and Mnajdra",
+      "tier": "Area suggestion, not a hotel listing",
+      "price_night": "Rates and availability vary by property; check providers directly.",
+      "description": "Ħaġar Qim and Mnajdra is one of the guide-listed cities to consider as a base. Compare location, transport and current reviews.",
+      "tips": "Verify current prices and availability with the property or booking provider."
+    },
+    {
+      "id": "base_ggantija",
+      "name": "Suggested base area: Ġgantija",
+      "neighborhood": "Ġgantija",
+      "tier": "Area suggestion, not a hotel listing",
+      "price_night": "Rates and availability vary by property; check providers directly.",
+      "description": "Ġgantija is one of the guide-listed cities to consider as a base. Compare location, transport and current reviews.",
+      "tips": "Verify current prices and availability with the property or booking provider."
+    },
+    {
+      "id": "base_tarxien_temples",
+      "name": "Suggested base area: Tarxien Temples",
+      "neighborhood": "Tarxien Temples",
+      "tier": "Area suggestion, not a hotel listing",
+      "price_night": "Rates and availability vary by property; check providers directly.",
+      "description": "Tarxien Temples is one of the guide-listed cities to consider as a base. Compare location, transport and current reviews.",
+      "tips": "Verify current prices and availability with the property or booking provider."
+    }
+  ],
+  "airports": [],
+  "content_sources": [
+    {
+      "id": "wikivoyage_country",
+      "title": "Wikivoyage: Malta country guide and revision history",
+      "publisher": "Wikivoyage contributors",
+      "url": "https://en.wikivoyage.org/wiki/Malta",
+      "history_url": "https://en.wikivoyage.org/w/index.php?title=Malta&action=history",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "changes_made": "Selected entries and descriptions were shortened and structured into an offline guide.",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "wikivoyage_phrasebook",
+      "title": "Wikivoyage phrasebook: Maltese phrasebook",
+      "publisher": "Wikivoyage contributors",
+      "url": "https://en.wikivoyage.org/wiki/Maltese_phrasebook",
+      "history_url": "https://en.wikivoyage.org/w/index.php?title=Maltese_phrasebook&action=history",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "changes_made": "Selected phrasebook entries were shortened and structured for offline use.",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "image_agar_qim_and_mnajdra",
+      "title": "Wikimedia Commons image: Malta - Qrendi - Hagar Qim and Mnajdra Archaeological Park 40 ies.jpg",
+      "publisher": "Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:Malta_-_Qrendi_-_Hagar_Qim_and_Mnajdra_Archaeological_Park_40_ies.jpg",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "image_fenek",
+      "title": "Wikimedia Commons image: Fenek.jpg",
+      "publisher": "Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:Fenek.jpg",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "country_metadata_reference",
+      "title": "CountryInfo and pycountry reference data",
+      "publisher": "CountryInfo contributors; pycountry contributors",
+      "url": "https://github.com/porimol/countryinfo",
+      "history_url": "https://github.com/porimol/countryinfo/commits/main",
+      "license": "CountryInfo MIT; ISO reference values from pycountry",
+      "changes_made": "Country currency code, language code and timezone fields copied from packaged reference data; confirm before travel."
+    }
+  ]
+}

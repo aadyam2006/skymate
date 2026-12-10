@@ -1,0 +1,715 @@
+{
+  "manifest": {
+    "package_id": "peru_pe_v1",
+    "destination_id": "peru",
+    "name": "Peru",
+    "country": "Peru",
+    "region": null,
+    "coverage_scope": "country",
+    "version": 3,
+    "schema_version": "1.0.0",
+    "created_at": "2026-12-10T00:00:00Z",
+    "size_bytes": 147456,
+    "checksum_sha256": "ae7c995967fcba2cbfb945b841f1f75e7e98bf821284caa7afb2732b8e879c0b",
+    "checksum_file": "peru_pe_v1.sqlite",
+    "capabilities": {
+      "offline_fts": true,
+      "offline_maps": true,
+      "audio_phrases": false
+    },
+    "content_license": "CC BY-SA 4.0 for reused Wikivoyage text; see content_sources for attribution and history links."
+  },
+  "overview": {
+    "tagline": "Peru: country-wide travel guide",
+    "summary": "Peru (Spanish: Perú ) is without any doubt one of the most captivating countries in South America . Home of the epic lost Inca citadel of Machu Picchu and the mind-blowing Nazca Lines , this country's unique past awakens the adventurer in travellers of all sorts. Its awe-inspiring scenery varies from the wild Amazon jungles to vast coastal deserts and the icy peaks of the Andes. Peru hosts a biodiversity rarely seen within the limits of a single country, with a list of spectacular wildlife far beyond the well-known llamas and circling condors. On top of all that, Peru's friendly, multi-ethnic people are a cultural treasure on their own. The enchanting mix of dozens of distinct indigenous groups, mestizos and criollos , all with their own colourful traditions and food delicacies, is an encounter you won't easily forget",
+    "currency": {
+      "name": "Sol",
+      "code": "PEN",
+      "symbol": "—",
+      "tipping_culture": "Tipping customs vary by service and region; check the bill and ask locally."
+    },
+    "language": "Spanish, Quechua, Aymara",
+    "timezone": "UTC−05:00",
+    "emergency_numbers": {},
+    "cultural_dos_and_donts": {
+      "dos": [
+        "Follow posted guidance at cultural, religious and protected sites.",
+        "Ask permission before photographing people or private places."
+      ],
+      "donts": [
+        "Do not enter sacred, protected or private areas without permission.",
+        "Check current local travel and safety guidance before setting out."
+      ]
+    }
+  },
+  "landmarks": [
+    {
+      "id": "lima",
+      "name": "Lima",
+      "category": "City in the country guide",
+      "neighborhood": "Peru",
+      "description": "the capital and largest city of the country has a mix of modern and colonial architecture, and is the best place to enjoy Peruvian cuisine",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Peru",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": -12.06,
+        "lng": -77.0375
+      },
+      "image_asset": "images/lima.webp",
+      "image_author": "Diego Delso",
+      "image_license": "CC BY-SA 4.0",
+      "image_license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "image_source_url": "https://commons.wikimedia.org/wiki/File:Circuito_m%C3%A1gico_del_agua,_Parque_Reserva,_Lima,_Per%C3%BA,_2015-07-28,_DD_124.JPG",
+      "image_credit": "Diego Delso, CC BY-SA 4.0; “Circuito mágico del agua, Parque Reserva, Lima, Perú, 2015-07-28, DD 124.JPG” — https://commons.wikimedia.org/wiki/File:Circuito_m%C3%A1gico_del_agua,_Parque_Reserva,_Lima,_Per%C3%BA,_2015-07-28,_DD_124.JPG; license: https://creativecommons.org/licenses/by-sa/4.0"
+    },
+    {
+      "id": "arequipa",
+      "name": "Arequipa",
+      "category": "City in the country guide",
+      "neighborhood": "Peru",
+      "description": "a UNESCO World Heritage site that embodies a rich mix of the indigenous and Spanish colonial cultures",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Peru",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": -16.398889,
+        "lng": -71.536944
+      }
+    },
+    {
+      "id": "ayacucho",
+      "name": "Ayacucho",
+      "category": "City in the country guide",
+      "neighborhood": "Peru",
+      "description": "home of the Morocucho people, a group of the Quechua",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Peru",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": -13.163056,
+        "lng": -74.224444
+      }
+    },
+    {
+      "id": "cajamarca",
+      "name": "Cajamarca",
+      "category": "City in the country guide",
+      "neighborhood": "Peru",
+      "description": "well known for its fine cheeses, churches, and significance in the Spanish conquest of Peru",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Peru",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": -7.1575,
+        "lng": -78.5175
+      }
+    },
+    {
+      "id": "chiclayo",
+      "name": "Chiclayo",
+      "category": "City in the country guide",
+      "neighborhood": "Peru",
+      "description": "a lively city with several archaeological sites and museums",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Peru",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": -6.771667,
+        "lng": -79.838333
+      }
+    },
+    {
+      "id": "cuzco",
+      "name": "Cuzco",
+      "category": "City in the country guide",
+      "neighborhood": "Peru",
+      "description": "one of Peru's most visited cities as it is the largest and most comfortable city from which you can begin visits to Machu Picchu, the Sacred Valley, and other Inca sites in the region",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Peru",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": -13.516944,
+        "lng": -71.978611
+      }
+    },
+    {
+      "id": "iquitos",
+      "name": "Iquitos",
+      "category": "City in the country guide",
+      "neighborhood": "Peru",
+      "description": "gateway to some of the top national parks and reserves for ecological conservation and wildlife viewing, and for Amazon boat rides, and a destination for those who are interested in the ancient shamanic ways of plant healing",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Peru",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": -3.733333,
+        "lng": -73.25
+      }
+    },
+    {
+      "id": "puno",
+      "name": "Puno",
+      "category": "City in the country guide",
+      "neighborhood": "Peru",
+      "description": "a departure point for the famous floating islands on the Peruvian side of Lake Titicaca, close to the Bolivian border",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Peru",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": -15.843333,
+        "lng": -70.023611
+      }
+    },
+    {
+      "id": "trujillo",
+      "name": "Trujillo",
+      "category": "City in the country guide",
+      "neighborhood": "Peru",
+      "description": "close to archaeological sites of the Chimu civilization",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Peru",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": -8.111944,
+        "lng": -79.028889
+      }
+    },
+    {
+      "id": "chan_chan",
+      "name": "Chan Chan",
+      "category": "Region in the country guide",
+      "neighborhood": "Peru",
+      "description": "impressive set of ruins of an ancient Chimor mud city, and a UNESCO World Heritage site",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Peru",
+        "region",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": -8.110556,
+        "lng": -79.075
+      }
+    },
+    {
+      "id": "chavin_de_huantar",
+      "name": "Chavín de Huántar",
+      "category": "Region in the country guide",
+      "neighborhood": "Peru",
+      "description": "UNESCO World Heritage Site from the pre-Incan Chavin culture of around 900 BC",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Peru",
+        "region",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": -9.592775,
+        "lng": -77.178453
+      }
+    },
+    {
+      "id": "machu_picchu",
+      "name": "Machu Picchu",
+      "category": "Region in the country guide",
+      "neighborhood": "Peru",
+      "description": "this UNESCO World Heritage site is one of the most familiar symbols of the Incan Empire, and is one of the most famous and spectacular sets of ruins in the world",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Peru",
+        "region",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": -13.163333,
+        "lng": -72.545556
+      }
+    }
+  ],
+  "foods": [
+    {
+      "id": "platos_criollos",
+      "name": "platos criollos",
+      "category": "Local food",
+      "description": "Peruvian cuisine is among the most varied in the world. Not only does the country grow a variety of fruits and vegetables, but it does so throughout the year. Peruvian geography offers at least 8 different climates (desert along the coast, steep and high mountains, the Amazon basin). In Lima, due to its history as an important Spanish colonial port, the dishes are a mixture of amerindian, Spanish, African, Chinese,",
+      "where_to_try": "Look for platos criollos at restaurants and markets in Peru; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "pollo",
+      "name": "pollo",
+      "category": "Local food",
+      "description": "Peruvian cuisine is among the most varied in the world. Not only does the country grow a variety of fruits and vegetables, but it does so throughout the year. Peruvian geography offers at least 8 different climates (desert along the coast, steep and high mountains, the Amazon basin). In Lima, due to its history as an important Spanish colonial port, the dishes are a mixture of amerindian, Spanish, African, Chinese,",
+      "where_to_try": "Look for pollo at restaurants and markets in Peru; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "cuy",
+      "name": "cuy",
+      "category": "Local food",
+      "description": "Peruvian cuisine is among the most varied in the world. Not only does the country grow a variety of fruits and vegetables, but it does so throughout the year. Peruvian geography offers at least 8 different climates (desert along the coast, steep and high mountains, the Amazon basin). In Lima, due to its history as an important Spanish colonial port, the dishes are a mixture of amerindian, Spanish, African, Chinese,",
+      "where_to_try": "Look for cuy at restaurants and markets in Peru; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "anticuchos",
+      "name": "anticuchos",
+      "category": "Local food",
+      "description": "Peruvian cuisine is among the most varied in the world. Not only does the country grow a variety of fruits and vegetables, but it does so throughout the year. Peruvian geography offers at least 8 different climates (desert along the coast, steep and high mountains, the Amazon basin). In Lima, due to its history as an important Spanish colonial port, the dishes are a mixture of amerindian, Spanish, African, Chinese,",
+      "where_to_try": "Look for anticuchos at restaurants and markets in Peru; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "cau_cau",
+      "name": "cau-cau",
+      "category": "Local food",
+      "description": "Peruvian cuisine is among the most varied in the world. Not only does the country grow a variety of fruits and vegetables, but it does so throughout the year. Peruvian geography offers at least 8 different climates (desert along the coast, steep and high mountains, the Amazon basin). In Lima, due to its history as an important Spanish colonial port, the dishes are a mixture of amerindian, Spanish, African, Chinese,",
+      "where_to_try": "Look for cau-cau at restaurants and markets in Peru; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "selva_alta",
+      "name": "selva alta",
+      "category": "Local food",
+      "description": "Fish can be found along the coast (of course), but also in the jungle area since the rivers supply fresh fish (but beware of contamination in the area known as high jungle or ; chemical run-off from mining and cocaine production pollutes the rivers here). In the Sierra, trout ( truchas ) are bred in several places. A very common fish dish is ceviche, raw fish marinated in lime juice. Popular variations of the dish",
+      "where_to_try": "Look for selva alta at restaurants and markets in Peru; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "truchas",
+      "name": "truchas",
+      "category": "Local food",
+      "description": "Fish can be found along the coast (of course), but also in the jungle area since the rivers supply fresh fish (but beware of contamination in the area known as high jungle or selva alta ; chemical run-off from mining and cocaine production pollutes the rivers here). In the Sierra, trout ( ) are bred in several places. A very common fish dish is ceviche, raw fish marinated in lime juice. Popular variations of the",
+      "where_to_try": "Look for truchas at restaurants and markets in Peru; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "papas",
+      "name": "papas",
+      "category": "Local food",
+      "description": "Throughout Peru there is a wide variety of potato dishes ( as in Spain), the traditional Andean vegetable. Papa a la Huancaina is a tasty dish of potato slices and diced boiled egg topped with a thin, creamy yellow sauce, and usually includes a lettuce leaf and an olive or two. (A similar green sauce, called Ocopa, can be served over potatoes or yuca.) Papa rellena is mashed potato reformed into a potato-like shape,",
+      "where_to_try": "Look for papas at restaurants and markets in Peru; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "vegetarian_restaurants",
+      "name": "Vegetarian restaurants",
+      "category": "Local food",
+      "description": "Nowadays, the transport routes from the flat jungle areas are good enough to supply all the country with vegetables and fruits. Nevertheless, vegetables still have the status of a garnish for the meat. exist in all cities, but are relatively rare. In most areas, there is a rich offering of tropical fruits and fresh squeezed juices",
+      "where_to_try": "Look for Vegetarian restaurants at restaurants and markets in Peru; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country"
+    }
+  ],
+  "phrases": [
+    {
+      "id": "phrase_ai_ay",
+      "category": "Travel basics",
+      "english": "ai, ay",
+      "translated": "like 'eye': baile",
+      "phonetic": "baile",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_ei_ey",
+      "category": "Travel basics",
+      "english": "ei, ey",
+      "translated": "like 'ay' in \"say\": reina, rey.",
+      "phonetic": "reina, rey",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_don_t_smoke",
+      "category": "Basics",
+      "english": "DON'T SMOKE",
+      "translated": "No fumar/fume",
+      "phonetic": "noh foo-MAHR/FOO-meh",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_leave_me_alone",
+      "category": "Problems",
+      "english": "Leave me alone",
+      "translated": "Déjame en paz.",
+      "phonetic": "DEH-hah-meh ehn PAHS",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_don_t_touch_me",
+      "category": "Problems",
+      "english": "Don't touch me!",
+      "translated": "¡No me toques!",
+      "phonetic": "noh meh TOH-kehs!",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_i_ll_call_the_police",
+      "category": "Problems",
+      "english": "I'll call the police",
+      "translated": "Llamaré a la policía.",
+      "phonetic": "yah-mah-REH ah lah poh-lee-SEE-ah",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_stop_thief",
+      "category": "Problems",
+      "english": "Stop! Thief!",
+      "translated": "¡Alto, ladrón!",
+      "phonetic": "AHL-toh, lah-DROHN!",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_i_need_help",
+      "category": "Problems",
+      "english": "I need help",
+      "translated": "Necesito ayuda.",
+      "phonetic": "neh-seh-SEE-toh ah-YOO-dah",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_it_s_an_emergency",
+      "category": "Problems",
+      "english": "It's an emergency",
+      "translated": "Es una emergencia.",
+      "phonetic": "ehs OO-nah eh-mehr-HEHN-syah",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_i_m_lost",
+      "category": "Problems",
+      "english": "I'm lost",
+      "translated": "Estoy perdido/a",
+      "phonetic": "ehs-TOY pehr-DEE-doh/dah",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_i_lost_my_purse_handbag",
+      "category": "Problems",
+      "english": "I lost my purse/handbag",
+      "translated": "Perdí mi bolsa/bolso/cartera.",
+      "phonetic": "pehr-DEE mee BOHL-sah / BOHL-soh / kahr-TEH-rah",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_i_lost_my_wallet",
+      "category": "Problems",
+      "english": "I lost my wallet",
+      "translated": "Perdí la cartera/billetera.",
+      "phonetic": "pehr-DEE lah kahr-TEH-rah / bee-yeh-TEH-rah",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    }
+  ],
+  "quizzes": [
+    {
+      "id": "peru_country_quiz_v1",
+      "title": "Peru Places and Phrases Quiz",
+      "difficulty": "easy",
+      "questions": [
+        {
+          "id": "peru_q01",
+          "question": "Which destination is described this way: the capital and largest city of the country has a mix of modern and colonial architecture, and is the best place to enjoy Peruvian cuisine",
+          "options": [
+            "Lima",
+            "Arequipa",
+            "Ayacucho",
+            "Cajamarca"
+          ],
+          "correct_index": 0,
+          "explanation": "Lima: the capital and largest city of the country has a mix of modern and colonial architecture, and is the best place to enjoy Peruvian cuisine"
+        },
+        {
+          "id": "peru_q02",
+          "question": "Which destination is described this way: a UNESCO World Heritage site that embodies a rich mix of the indigenous and Spanish colonial cultures",
+          "options": [
+            "Cajamarca",
+            "Arequipa",
+            "Chiclayo",
+            "Cuzco"
+          ],
+          "correct_index": 1,
+          "explanation": "Arequipa: a UNESCO World Heritage site that embodies a rich mix of the indigenous and Spanish colonial cultures"
+        },
+        {
+          "id": "peru_q03",
+          "question": "Which destination is described this way: home of the Morocucho people, a group of the Quechua",
+          "options": [
+            "Cajamarca",
+            "Cuzco",
+            "Ayacucho",
+            "Iquitos"
+          ],
+          "correct_index": 2,
+          "explanation": "Ayacucho: home of the Morocucho people, a group of the Quechua"
+        },
+        {
+          "id": "peru_q04",
+          "question": "Which destination is described this way: well known for its fine cheeses, churches, and significance in the Spanish conquest of Peru",
+          "options": [
+            "Chiclayo",
+            "Cuzco",
+            "Puno",
+            "Cajamarca"
+          ],
+          "correct_index": 3,
+          "explanation": "Cajamarca: well known for its fine cheeses, churches, and significance in the Spanish conquest of Peru"
+        },
+        {
+          "id": "peru_q05",
+          "question": "Which destination is described this way: a lively city with several archaeological sites and museums",
+          "options": [
+            "Chiclayo",
+            "Cuzco",
+            "Iquitos",
+            "Puno"
+          ],
+          "correct_index": 0,
+          "explanation": "Chiclayo: a lively city with several archaeological sites and museums"
+        },
+        {
+          "id": "peru_q06",
+          "question": "Which destination is described this way: one of Peru's most visited cities as it is the largest and most comfortable city from which you can begin visits to Machu Picchu, the Sacred Valley, and other Inca sites in the region",
+          "options": [
+            "Puno",
+            "Cuzco",
+            "Trujillo",
+            "Chan Chan"
+          ],
+          "correct_index": 1,
+          "explanation": "Cuzco: one of Peru's most visited cities as it is the largest and most comfortable city from which you can begin visits to Machu Picchu, the Sacred Valley, and other Inca sites in the region"
+        },
+        {
+          "id": "peru_q07",
+          "question": "Which destination is described this way: gateway to some of the top national parks and reserves for ecological conservation and wildlife viewing, and for Amazon boat rides, and a destination for those who are interested in the ancient shamanic ways of plant healing",
+          "options": [
+            "Puno",
+            "Chan Chan",
+            "Iquitos",
+            "Chavín de Huántar"
+          ],
+          "correct_index": 2,
+          "explanation": "Iquitos: gateway to some of the top national parks and reserves for ecological conservation and wildlife viewing, and for Amazon boat rides, and a destination for those who are interested in the ancient shamanic ways of plant healing"
+        },
+        {
+          "id": "peru_q08",
+          "question": "Which destination is described this way: a departure point for the famous floating islands on the Peruvian side of Lake Titicaca, close to the Bolivian border",
+          "options": [
+            "Trujillo",
+            "Chan Chan",
+            "Machu Picchu",
+            "Puno"
+          ],
+          "correct_index": 3,
+          "explanation": "Puno: a departure point for the famous floating islands on the Peruvian side of Lake Titicaca, close to the Bolivian border"
+        },
+        {
+          "id": "peru_q09",
+          "question": "Which destination is described this way: close to archaeological sites of the Chimu civilization",
+          "options": [
+            "Trujillo",
+            "Chan Chan",
+            "Chavín de Huántar",
+            "Machu Picchu"
+          ],
+          "correct_index": 0,
+          "explanation": "Trujillo: close to archaeological sites of the Chimu civilization"
+        },
+        {
+          "id": "peru_q10",
+          "question": "Which destination is described this way: impressive set of ruins of an ancient Chimor mud city, and a UNESCO World Heritage site",
+          "options": [
+            "Machu Picchu",
+            "Chan Chan",
+            "Lima",
+            "Arequipa"
+          ],
+          "correct_index": 1,
+          "explanation": "Chan Chan: impressive set of ruins of an ancient Chimor mud city, and a UNESCO World Heritage site"
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "id": "fact_01",
+      "topic": "Country context",
+      "fact": "Despite a quarter of the population (2014; mostly Amerindians in rural areas) living under the poverty line, most Peruvians are nationalists and will talk with love and pride about their country. For many of them, government, police and political affairs may be distrusted and criticized, as corruption and scandals are all around. However, that is not what makes up their beloved state of Peru."
+    },
+    {
+      "id": "fact_02",
+      "topic": "Country context",
+      "fact": "You'll often encounter the term gringo , which used to refer to all white people who don't speak Spanish. Now, many people use it only for people from the U.S and those looking like being from there. It's typically not meant to offend. Peruvians will not hesitate to greet you with \" ¡Hola, gringo! \", especially if you're blond"
+    },
+    {
+      "id": "fact_03",
+      "topic": "Country context",
+      "fact": "As in many South American countries, efficiency or punctuality aren't among Peru's many qualities. Go with the flow and don't expect things to be exactly on time or precisely as planned. Take into account that outside of the main tourist spots people will often not speak English, and (trying to be helpful) might give wrong or inexact advice. For some general advice, have a look at our tips for"
+    },
+    {
+      "id": "fact_04",
+      "topic": "Country context",
+      "fact": "The territory of the present-day Republic of Peru was the core of the Tahuantinsuyo, the powerful Inca Empire, and after the Spanish conquest, it became the largest of the Spanish viceroyalties in the Americas, whose riches contributed to the creation of many legends"
+    },
+    {
+      "id": "fact_05",
+      "topic": "Country context",
+      "fact": "Inhabited for about 20,000 years, according to lithic industry remains found in the caves of Piquimachay ( Ayacucho ), by groups of hunters and gatherers (Chivateros, Lauricocha, Paiján, Toquepala), the Peruvian territory was home to several primitive cultures. The first social organizations appeared around 6000 BC on the coast (Chilca and Paracas) and in the highlands (Callejón de Huaylas)."
+    },
+    {
+      "id": "fact_06",
+      "topic": "Country context",
+      "fact": "The earliest and most advanced Andean civilizations, such as Chavín —considered by archaeologist Julio C. Tello as the \"mother culture of Peru\"—Paracas, Mochica, Nazca, Tiahuanaco, Wari, and Chimú, originated around the 13th century BC These peoples, in different and successive periods, and as a result of a sustained and complex cultural process, developed agricultural techniques, goldsmithing,"
+    },
+    {
+      "id": "fact_07",
+      "topic": "Country context",
+      "fact": "The Inca Empire, with its administrative, political, and military center in Cuzco , was the most extensive and powerful pre-Columbian civilization in the Americas. By the early 16th century, the Tahuantinsuyo reached its maximum extent, dominating a territory that stretched from north to south, from present-day Ecuador and part of Colombia to central Chile and northeastern Argentina , and from"
+    },
+    {
+      "id": "fact_08",
+      "topic": "Country context",
+      "fact": "The empire was organized as a centralized confederation of lordships, with a stratified society headed by the Inca and supported by an economy based on collective land ownership. This ambitious civilizing project was grounded in a worldview where harmony between humans, nature, and the gods was essential"
+    }
+  ],
+  "hotels": [
+    {
+      "id": "base_lima",
+      "name": "Suggested base area: Lima",
+      "neighborhood": "Lima",
+      "tier": "Area suggestion, not a hotel listing",
+      "price_night": "Rates and availability vary by property; check providers directly.",
+      "description": "Lima is one of the guide-listed cities to consider as a base. Compare location, transport and current reviews.",
+      "tips": "Verify current prices and availability with the property or booking provider."
+    },
+    {
+      "id": "base_arequipa",
+      "name": "Suggested base area: Arequipa",
+      "neighborhood": "Arequipa",
+      "tier": "Area suggestion, not a hotel listing",
+      "price_night": "Rates and availability vary by property; check providers directly.",
+      "description": "Arequipa is one of the guide-listed cities to consider as a base. Compare location, transport and current reviews.",
+      "tips": "Verify current prices and availability with the property or booking provider."
+    },
+    {
+      "id": "base_ayacucho",
+      "name": "Suggested base area: Ayacucho",
+      "neighborhood": "Ayacucho",
+      "tier": "Area suggestion, not a hotel listing",
+      "price_night": "Rates and availability vary by property; check providers directly.",
+      "description": "Ayacucho is one of the guide-listed cities to consider as a base. Compare location, transport and current reviews.",
+      "tips": "Verify current prices and availability with the property or booking provider."
+    }
+  ],
+  "airports": [],
+  "content_sources": [
+    {
+      "id": "wikivoyage_country",
+      "title": "Wikivoyage: Peru country guide and revision history",
+      "publisher": "Wikivoyage contributors",
+      "url": "https://en.wikivoyage.org/wiki/Peru",
+      "history_url": "https://en.wikivoyage.org/w/index.php?title=Peru&action=history",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "changes_made": "Selected entries and descriptions were shortened and structured into an offline guide.",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "wikivoyage_phrasebook",
+      "title": "Wikivoyage phrasebook: Spanish phrasebook",
+      "publisher": "Wikivoyage contributors",
+      "url": "https://en.wikivoyage.org/wiki/Spanish_phrasebook",
+      "history_url": "https://en.wikivoyage.org/w/index.php?title=Spanish_phrasebook&action=history",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "changes_made": "Selected phrasebook entries were shortened and structured for offline use.",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "image_lima",
+      "title": "Wikimedia Commons image: Circuito mágico del agua, Parque Reserva, Lima, Perú, 2015-07-28, DD 124.JPG",
+      "publisher": "Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:Circuito_m%C3%A1gico_del_agua,_Parque_Reserva,_Lima,_Per%C3%BA,_2015-07-28,_DD_124.JPG",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "country_metadata_reference",
+      "title": "CountryInfo and pycountry reference data",
+      "publisher": "CountryInfo contributors; pycountry contributors",
+      "url": "https://github.com/porimol/countryinfo",
+      "history_url": "https://github.com/porimol/countryinfo/commits/main",
+      "license": "CountryInfo MIT; ISO reference values from pycountry",
+      "changes_made": "Country currency code, language code and timezone fields copied from packaged reference data; confirm before travel."
+    }
+  ]
+}

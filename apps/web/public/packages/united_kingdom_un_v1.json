@@ -1,0 +1,744 @@
+{
+  "manifest": {
+    "package_id": "united_kingdom_un_v1",
+    "destination_id": "united_kingdom",
+    "name": "United Kingdom",
+    "country": "United Kingdom",
+    "region": null,
+    "coverage_scope": "country",
+    "version": 7,
+    "schema_version": "1.0.0",
+    "created_at": "2026-12-10T00:00:00Z",
+    "size_bytes": 143360,
+    "checksum_sha256": "6ab0645889a12a072df6ccb121eeccf254d678105671a50902cee594ca6a4983",
+    "checksum_file": "united_kingdom_un_v1.sqlite",
+    "capabilities": {
+      "offline_fts": true,
+      "offline_maps": true,
+      "audio_phrases": false
+    },
+    "content_license": "CC BY-SA 4.0 for reused Wikivoyage text; see content_sources for attribution and history links."
+  },
+  "overview": {
+    "tagline": "United Kingdom: country-wide travel guide",
+    "summary": "The United Kingdom of Great Britain and Northern Ireland (the United Kingdom or the UK ) is a constitutional monarchy comprising most of the British Isles . It is a union of four constituent countries: England , Northern Ireland , Scotland and Wales , each of which has something unique and exciting for visitors",
+    "currency": {
+      "name": "Pound Sterling",
+      "code": "GBP",
+      "symbol": "£",
+      "tipping_culture": "Tipping customs vary by service and region; check the bill and ask locally."
+    },
+    "language": "English, Cornish, Irish, Scots, Scottish Gaelic, Welsh",
+    "timezone": "UTC−08:00, UTC−05:00, UTC−04:00, UTC−03:00, UTC−02:00, UTC, UTC+01:00, UTC+02:00, UTC+06:00",
+    "emergency_numbers": {},
+    "cultural_dos_and_donts": {
+      "dos": [
+        "Follow posted guidance at cultural, religious and protected sites.",
+        "Ask permission before photographing people or private places."
+      ],
+      "donts": [
+        "Do not enter sacred, protected or private areas without permission.",
+        "Check current local travel and safety guidance before setting out."
+      ]
+    }
+  },
+  "landmarks": [
+    {
+      "id": "london",
+      "name": "London",
+      "category": "City in the country guide",
+      "neighborhood": "United Kingdom",
+      "description": "the capital and largest city of the United Kingdom is one of the most influential cities on Earth. Home to most of the UK's principal tourist attractions, London's landmarks are instantly recognisable the world over as symbols for Britain",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "United Kingdom",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 51.507222,
+        "lng": -0.1275
+      },
+      "image_asset": "images/london.webp",
+      "image_author": "Dronepicr",
+      "image_license": "CC BY 3.0",
+      "image_license_url": "https://creativecommons.org/licenses/by/3.0",
+      "image_source_url": "https://commons.wikimedia.org/wiki/File:London_Tower_Bridge_22.jpg",
+      "image_credit": "Dronepicr, CC BY 3.0; “London Tower Bridge 22.jpg” — https://commons.wikimedia.org/wiki/File:London_Tower_Bridge_22.jpg; license: https://creativecommons.org/licenses/by/3.0"
+    },
+    {
+      "id": "belfast",
+      "name": "Belfast",
+      "category": "City in the country guide",
+      "neighborhood": "United Kingdom",
+      "description": "the capital of Northern Ireland is in the midst of an urban renaissance, and is fast becoming a popular tourist destination due in part to its reputation as being somewhat undiscovered, but also as a testament to the unique character of this city and its inhabitants",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "United Kingdom",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 54.597,
+        "lng": -5.93
+      }
+    },
+    {
+      "id": "bristol",
+      "name": "Bristol",
+      "category": "City in the country guide",
+      "neighborhood": "United Kingdom",
+      "description": "an historical city famed for its colourful Georgian architecture, impressive Victorian engineering landmarks and nautical heritage. These days, Bristol is equally known for trip-hop music and a significant \"foodie\" culture",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "United Kingdom",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 51.45,
+        "lng": -2.583333
+      }
+    },
+    {
+      "id": "cardiff",
+      "name": "Cardiff",
+      "category": "City in the country guide",
+      "neighborhood": "United Kingdom",
+      "description": "the capital of Wales is equally proud of its coal-shipping past as of its rugby fandom. Come for Cymru's top museums, stay for Cardiff Bay's much-applauded regeneration",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "United Kingdom",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 51.483333,
+        "lng": -3.183333
+      }
+    },
+    {
+      "id": "edinburgh",
+      "name": "Edinburgh",
+      "category": "City in the country guide",
+      "neighborhood": "United Kingdom",
+      "description": "capital of Scotland and second most-visited city in the UK. In August, it hosts the largest arts festival in the world; all year round, visitors admire Edinburgh's illustrious history, stunning vistas and uniquely Scottish traditions",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "United Kingdom",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 55.953056,
+        "lng": -3.188889
+      }
+    },
+    {
+      "id": "glasgow",
+      "name": "Glasgow",
+      "category": "City in the country guide",
+      "neighborhood": "United Kingdom",
+      "description": "Scotland's largest city, with great shopping and better architecture. Glasgow's former status as European Capital of Culture hints at the strength of its creative arts scene and the beauty of its parks and gardens",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "United Kingdom",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 55.858,
+        "lng": -4.259
+      }
+    },
+    {
+      "id": "liverpool",
+      "name": "Liverpool",
+      "category": "City in the country guide",
+      "neighborhood": "United Kingdom",
+      "description": "historically an important port city, the Guinness World Records' global capital of pop, the \"Pool of Life\" is now where science and culture meet bohemian nightlife against a sporting and musical setting that needs no introduction",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "United Kingdom",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 53.4,
+        "lng": -3.0
+      }
+    },
+    {
+      "id": "manchester",
+      "name": "Manchester",
+      "category": "City in the country guide",
+      "neighborhood": "United Kingdom",
+      "description": "the archetypal \"northern city\" which has transformed itself from textile town to modern metropolis. Highlights include a thriving bohemian music scene, the Gay Village and the world's only new work arts festival",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "United Kingdom",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 53.466667,
+        "lng": -2.233333
+      }
+    },
+    {
+      "id": "york",
+      "name": "York",
+      "category": "City in the country guide",
+      "neighborhood": "United Kingdom",
+      "description": "the ancient historic capital of Yorkshire, with Roman, Viking and Medieval architecture",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "United Kingdom",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 53.958333,
+        "lng": -1.080278
+      }
+    },
+    {
+      "id": "giant_s_causeway",
+      "name": "Giant's Causeway",
+      "category": "Region in the country guide",
+      "neighborhood": "United Kingdom",
+      "description": "Snowdonia National Park in Wales 1 Giant's Causeway — 40,000 basalt columns rise spectacularly out of the sea at Northern Ireland's only UNESCO site",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "United Kingdom",
+        "region",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 55.240833,
+        "lng": -6.511667
+      }
+    },
+    {
+      "id": "gower_peninsula",
+      "name": "Gower Peninsula",
+      "category": "Region in the country guide",
+      "neighborhood": "United Kingdom",
+      "description": "located in Swansea , this picturesque peninsular was designated the UK's first Area of Outstanding Natural Beauty. Perfect for bracing cliff-top walks and relaxing on sandy beaches",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "United Kingdom",
+        "region",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 51.5915,
+        "lng": -4.216294
+      }
+    },
+    {
+      "id": "hadrian_s_wall",
+      "name": "Hadrian's Wall",
+      "category": "Region in the country guide",
+      "neighborhood": "United Kingdom",
+      "description": "Britain's own Great Wall once defended Rome from the Pictish hordes",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "United Kingdom",
+        "region",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 55.024167,
+        "lng": -2.2925
+      }
+    }
+  ],
+  "foods": [
+    {
+      "id": "fish_and_chips",
+      "name": "fish and chips",
+      "category": "Local food",
+      "description": "fish and chips is listed as a local food in the cited cuisine reference. Recipes and ingredients vary by region and cook.",
+      "where_to_try": "Ask at local restaurants or markets; availability varies by region and season.",
+      "dietary_notes": "Ingredients and cross-contact vary by recipe and venue. Ask staff about allergens and preparation.",
+      "source_id": "sky_mate_editorial",
+      "image_asset": "images/fish_and_chips.webp",
+      "image_author": "Andrew Dunn",
+      "image_license": "CC BY-SA 2.0",
+      "image_license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+      "image_source_url": "https://commons.wikimedia.org/wiki/File:Fish_and_chips.jpg",
+      "image_credit": "Andrew Dunn, CC BY-SA 2.0; “Fish and chips.jpg” — https://commons.wikimedia.org/wiki/File:Fish_and_chips.jpg; license: https://creativecommons.org/licenses/by-sa/2.0"
+    },
+    {
+      "id": "sunday_roast",
+      "name": "Sunday roast",
+      "category": "Local food",
+      "description": "Sunday roast is listed as a local food in the cited cuisine reference. Recipes and ingredients vary by region and cook.",
+      "where_to_try": "Ask at local restaurants or markets; availability varies by region and season.",
+      "dietary_notes": "Ingredients and cross-contact vary by recipe and venue. Ask staff about allergens and preparation.",
+      "source_id": "sky_mate_editorial"
+    },
+    {
+      "id": "bangers_and_mash",
+      "name": "bangers and mash",
+      "category": "Local food",
+      "description": "bangers and mash is listed as a local food in the cited cuisine reference. Recipes and ingredients vary by region and cook.",
+      "where_to_try": "Ask at local restaurants or markets; availability varies by region and season.",
+      "dietary_notes": "Ingredients and cross-contact vary by recipe and venue. Ask staff about allergens and preparation.",
+      "source_id": "sky_mate_editorial"
+    },
+    {
+      "id": "shepherd_s_pie",
+      "name": "shepherd's pie",
+      "category": "Local food",
+      "description": "shepherd's pie is listed as a local food in the cited cuisine reference. Recipes and ingredients vary by region and cook.",
+      "where_to_try": "Ask at local restaurants or markets; availability varies by region and season.",
+      "dietary_notes": "Ingredients and cross-contact vary by recipe and venue. Ask staff about allergens and preparation.",
+      "source_id": "sky_mate_editorial"
+    },
+    {
+      "id": "cornish_pasty",
+      "name": "Cornish pasty",
+      "category": "Local food",
+      "description": "Cornish pasty is listed as a local food in the cited cuisine reference. Recipes and ingredients vary by region and cook.",
+      "where_to_try": "Ask at local restaurants or markets; availability varies by region and season.",
+      "dietary_notes": "Ingredients and cross-contact vary by recipe and venue. Ask staff about allergens and preparation.",
+      "source_id": "sky_mate_editorial"
+    },
+    {
+      "id": "sticky_toffee_pudding",
+      "name": "sticky toffee pudding",
+      "category": "Local food",
+      "description": "sticky toffee pudding is listed as a local food in the cited cuisine reference. Recipes and ingredients vary by region and cook.",
+      "where_to_try": "Ask at local restaurants or markets; availability varies by region and season.",
+      "dietary_notes": "Ingredients and cross-contact vary by recipe and venue. Ask staff about allergens and preparation.",
+      "source_id": "sky_mate_editorial"
+    },
+    {
+      "id": "scones",
+      "name": "scones",
+      "category": "Local food",
+      "description": "scones is listed as a local food in the cited cuisine reference. Recipes and ingredients vary by region and cook.",
+      "where_to_try": "Ask at local restaurants or markets; availability varies by region and season.",
+      "dietary_notes": "Ingredients and cross-contact vary by recipe and venue. Ask staff about allergens and preparation.",
+      "source_id": "sky_mate_editorial"
+    },
+    {
+      "id": "full_english_breakfast",
+      "name": "full English breakfast",
+      "category": "Local food",
+      "description": "full English breakfast is listed as a local food in the cited cuisine reference. Recipes and ingredients vary by region and cook.",
+      "where_to_try": "Ask at local restaurants or markets; availability varies by region and season.",
+      "dietary_notes": "Ingredients and cross-contact vary by recipe and venue. Ask staff about allergens and preparation.",
+      "source_id": "sky_mate_editorial"
+    }
+  ],
+  "phrases": [
+    {
+      "id": "phrase_si_vowel_not_a_consonant_but_a_sound",
+      "category": "Travel basics",
+      "english": "si + vowel (not a consonant, but a sound)",
+      "translated": "like \"sh\" in \" sh ore\"",
+      "phonetic": "like \"sh\" in \" sh ore\"",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_ts_vowel_not_a_consonant_but_a_sound",
+      "category": "Travel basics",
+      "english": "ts + vowel (not a consonant, but a sound)",
+      "translated": "like \"ch\" in \" ch ocolate\"",
+      "phonetic": "like \"ch\" in \" ch ocolate\"",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_hello",
+      "category": "Basics",
+      "english": "Hello",
+      "translated": "Helo.",
+      "phonetic": "Hello",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_hello_informal",
+      "category": "Basics",
+      "english": "Hello. ( informal )",
+      "translated": "S'mae. ( s-my ) (north) / Shwmae ( shoo-my? ) (south))",
+      "phonetic": "s-my",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_how_are_you_formal",
+      "category": "Basics",
+      "english": "How are you? ( formal )",
+      "translated": "Sut ydych chi? (north) Shwd ych chi?",
+      "phonetic": "south",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_how_are_you_informal",
+      "category": "Basics",
+      "english": "How are you? ( informal )",
+      "translated": "Sut wyt ti? (north) Shwd wyt ti?",
+      "phonetic": "south",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_fine_thank_you",
+      "category": "Basics",
+      "english": "Fine, thank you",
+      "translated": "Iawn, diolch.",
+      "phonetic": "yown, DEE-ol'ch",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_what_is_your_name_formal",
+      "category": "Basics",
+      "english": "What is your name? ( formal )",
+      "translated": "Be' ydy'ch enw chi?",
+      "phonetic": "bay UHdi'ch ENoo ch'ee?",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_what_is_your_name_informal",
+      "category": "Basics",
+      "english": "What is your name? ( informal )",
+      "translated": "Be' ydy dy enw di?",
+      "phonetic": "bay UHdi duh ENoo dee?",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_my_name_is",
+      "category": "Basics",
+      "english": "My name is ______",
+      "translated": "______ ydy f'enw i. ( _____ you ven-oo ee. )(South) ______",
+      "phonetic": "_____ you ven-oo ee",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_nice_to_meet_you",
+      "category": "Basics",
+      "english": "Nice to meet you",
+      "translated": "Braf cwrdd â chi.",
+      "phonetic": "Brahv corth ah khi",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_please",
+      "category": "Basics",
+      "english": "Please",
+      "translated": "Os gwelwch chi'n dda.",
+      "phonetic": "Ahs guWELLuch in tha",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    }
+  ],
+  "quizzes": [
+    {
+      "id": "united_kingdom_country_quiz_v1",
+      "title": "United Kingdom Places and Phrases Quiz",
+      "difficulty": "easy",
+      "questions": [
+        {
+          "id": "united_kingdom_q01",
+          "question": "Which destination is described this way: the capital and largest city of the United Kingdom is one of the most influential cities on Earth. Home to most of the UK's principal tourist attractions, London's landmarks are instantly recognisable the world over as symbols for Britain",
+          "options": [
+            "London",
+            "Belfast",
+            "Bristol",
+            "Cardiff"
+          ],
+          "correct_index": 0,
+          "explanation": "London: the capital and largest city of the United Kingdom is one of the most influential cities on Earth. Home to most of the UK's principal tourist attractions, London's landmarks are instantly recognisable the world over as symbols for Britain"
+        },
+        {
+          "id": "united_kingdom_q02",
+          "question": "Which destination is described this way: the capital of Northern Ireland is in the midst of an urban renaissance, and is fast becoming a popular tourist destination due in part to its reputation as being somewhat undiscovered, but also as a testament to the unique character of this city and its inhabitants",
+          "options": [
+            "Cardiff",
+            "Belfast",
+            "Edinburgh",
+            "Glasgow"
+          ],
+          "correct_index": 1,
+          "explanation": "Belfast: the capital of Northern Ireland is in the midst of an urban renaissance, and is fast becoming a popular tourist destination due in part to its reputation as being somewhat undiscovered, but also as a testament to the unique character of this city and its inhabitants"
+        },
+        {
+          "id": "united_kingdom_q03",
+          "question": "Which destination is described this way: an historical city famed for its colourful Georgian architecture, impressive Victorian engineering landmarks and nautical heritage. These days, Bristol is equally known for trip-hop music and a significant \"foodie\" culture",
+          "options": [
+            "Cardiff",
+            "Glasgow",
+            "Bristol",
+            "Liverpool"
+          ],
+          "correct_index": 2,
+          "explanation": "Bristol: an historical city famed for its colourful Georgian architecture, impressive Victorian engineering landmarks and nautical heritage. These days, Bristol is equally known for trip-hop music and a significant \"foodie\" culture"
+        },
+        {
+          "id": "united_kingdom_q04",
+          "question": "Which destination is described this way: the capital of Wales is equally proud of its coal-shipping past as of its rugby fandom. Come for Cymru's top museums, stay for Cardiff Bay's much-applauded regeneration",
+          "options": [
+            "Edinburgh",
+            "Glasgow",
+            "Manchester",
+            "Cardiff"
+          ],
+          "correct_index": 3,
+          "explanation": "Cardiff: the capital of Wales is equally proud of its coal-shipping past as of its rugby fandom. Come for Cymru's top museums, stay for Cardiff Bay's much-applauded regeneration"
+        },
+        {
+          "id": "united_kingdom_q05",
+          "question": "Which destination is described this way: capital of Scotland and second most-visited city in the UK. In August, it hosts the largest arts festival in the world; all year round, visitors admire Edinburgh's illustrious history, stunning vistas and uniquely Scottish traditions",
+          "options": [
+            "Edinburgh",
+            "Glasgow",
+            "Liverpool",
+            "Manchester"
+          ],
+          "correct_index": 0,
+          "explanation": "Edinburgh: capital of Scotland and second most-visited city in the UK. In August, it hosts the largest arts festival in the world; all year round, visitors admire Edinburgh's illustrious history, stunning vistas and uniquely Scottish traditions"
+        },
+        {
+          "id": "united_kingdom_q06",
+          "question": "Which destination is described this way: Scotland's largest city, with great shopping and better architecture. Glasgow's former status as European Capital of Culture hints at the strength of its creative arts scene and the beauty of its parks and gardens",
+          "options": [
+            "Manchester",
+            "Glasgow",
+            "York",
+            "Giant's Causeway"
+          ],
+          "correct_index": 1,
+          "explanation": "Glasgow: Scotland's largest city, with great shopping and better architecture. Glasgow's former status as European Capital of Culture hints at the strength of its creative arts scene and the beauty of its parks and gardens"
+        },
+        {
+          "id": "united_kingdom_q07",
+          "question": "Which destination is described this way: historically an important port city, the Guinness World Records' global capital of pop, the \"Pool of Life\" is now where science and culture meet bohemian nightlife against a sporting and musical setting that needs no introduction",
+          "options": [
+            "Manchester",
+            "Giant's Causeway",
+            "Liverpool",
+            "Gower Peninsula"
+          ],
+          "correct_index": 2,
+          "explanation": "Liverpool: historically an important port city, the Guinness World Records' global capital of pop, the \"Pool of Life\" is now where science and culture meet bohemian nightlife against a sporting and musical setting that needs no introduction"
+        },
+        {
+          "id": "united_kingdom_q08",
+          "question": "Which destination is described this way: the archetypal \"northern city\" which has transformed itself from textile town to modern metropolis. Highlights include a thriving bohemian music scene, the Gay Village and the world's only new work arts festival",
+          "options": [
+            "York",
+            "Giant's Causeway",
+            "Hadrian's Wall",
+            "Manchester"
+          ],
+          "correct_index": 3,
+          "explanation": "Manchester: the archetypal \"northern city\" which has transformed itself from textile town to modern metropolis. Highlights include a thriving bohemian music scene, the Gay Village and the world's only new work arts festival"
+        },
+        {
+          "id": "united_kingdom_q09",
+          "question": "Which destination is described this way: the ancient historic capital of Yorkshire, with Roman, Viking and Medieval architecture",
+          "options": [
+            "York",
+            "Giant's Causeway",
+            "Gower Peninsula",
+            "Hadrian's Wall"
+          ],
+          "correct_index": 0,
+          "explanation": "York: the ancient historic capital of Yorkshire, with Roman, Viking and Medieval architecture"
+        },
+        {
+          "id": "united_kingdom_q10",
+          "question": "Which destination is described this way: Snowdonia National Park in Wales 1 Giant's Causeway — 40,000 basalt columns rise spectacularly out of the sea at Northern Ireland's only UNESCO site",
+          "options": [
+            "Hadrian's Wall",
+            "Giant's Causeway",
+            "London",
+            "Belfast"
+          ],
+          "correct_index": 1,
+          "explanation": "Giant's Causeway: Snowdonia National Park in Wales 1 Giant's Causeway — 40,000 basalt columns rise spectacularly out of the sea at Northern Ireland's only UNESCO site"
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "id": "fact_01",
+      "topic": "Country context",
+      "fact": "Made up of four home countries, the United Kingdom comprises an area of 243,610 km². As an island country, it offers a wide range of history, shared culture, pulse of vibrating cities, and miles of stunning countryside"
+    },
+    {
+      "id": "fact_02",
+      "topic": "Country context",
+      "fact": "The UK occupies all of the island of Great Britain, the north-eastern portion of the island of Ireland and most of the remaining British Isles. The other part of the British Isles is the Republic of Ireland , which gained its independence in 1922. The Isle of Man and the Channel Islands are crown dependencies , governing themselves by their own legislatures with Crown assent. These dependencies"
+    },
+    {
+      "id": "fact_03",
+      "topic": "Country context",
+      "fact": "The four constituent nations: England , Scotland , Wales , and Northern Ireland each has its own capital city: London , Edinburgh , Cardiff and Belfast"
+    },
+    {
+      "id": "fact_04",
+      "topic": "Country context",
+      "fact": "The \"Great\" in Great Britain is due to it being the largest of the British Isles, as well as to distinguish it from the other, smaller \"Britain\": Brittany in north-west France . This terminology has been in use since the time of Ptolemy. \"Britain\" is often used as another name for the United Kingdom"
+    },
+    {
+      "id": "fact_05",
+      "topic": "Country context",
+      "fact": "Great Britain and Ireland have been inhabited since at least the last Ice Age, more than 10,000 years ago. While little is known about the inhabitants of the Stone Age British Isles, the world famous monument of Stonehenge and dozens of other surviving stoneworks around the islands survive to this day as a testament to their legacy"
+    },
+    {
+      "id": "fact_06",
+      "topic": "Country context",
+      "fact": "The people of the British Isles were known as the Prettanoi by the Greeks, giving rise to the terms 'British' and 'Britain'. Some three thousand years ago, the people started to become influenced by the Celtic languages and culture from mainland Europe. The islands were, over time, to become almost completely Celtic-speaking"
+    },
+    {
+      "id": "fact_07",
+      "topic": "Country context",
+      "fact": "Written history of Britain is generally understood to have begun with the Roman occupation of much of England and Wales , as well as the southern part of Scotland as the province of Britannia . Following the fall of the Roman garrison in Britain, the island was subsequently settled by waves of Germanic peoples, collectively known as the Anglo-Saxons. The Anglo-Saxons made little impact"
+    },
+    {
+      "id": "fact_08",
+      "topic": "Country context",
+      "fact": "The British Isles came to be ruled by separate kingdoms, with the Kingdom of England in the south, the Kingdom of Ireland in the west, and the Kingdom of Scotland in the north. The Principality of Wales was absorbed into the Kingdom of England by two acts of the English parliament in 1535 and 1542 respectively. For many years, the Kingdom of England and Kingdom of Scotland fought wars for control"
+    }
+  ],
+  "hotels": [
+    {
+      "id": "base_london",
+      "name": "Suggested base area: London",
+      "neighborhood": "London",
+      "tier": "Area suggestion, not a hotel listing",
+      "price_night": "Rates and availability vary by property; check providers directly.",
+      "description": "London is one of the guide-listed cities to consider as a base. Compare location, transport and current reviews.",
+      "tips": "Verify current prices and availability with the property or booking provider."
+    },
+    {
+      "id": "base_belfast",
+      "name": "Suggested base area: Belfast",
+      "neighborhood": "Belfast",
+      "tier": "Area suggestion, not a hotel listing",
+      "price_night": "Rates and availability vary by property; check providers directly.",
+      "description": "Belfast is one of the guide-listed cities to consider as a base. Compare location, transport and current reviews.",
+      "tips": "Verify current prices and availability with the property or booking provider."
+    },
+    {
+      "id": "base_bristol",
+      "name": "Suggested base area: Bristol",
+      "neighborhood": "Bristol",
+      "tier": "Area suggestion, not a hotel listing",
+      "price_night": "Rates and availability vary by property; check providers directly.",
+      "description": "Bristol is one of the guide-listed cities to consider as a base. Compare location, transport and current reviews.",
+      "tips": "Verify current prices and availability with the property or booking provider."
+    }
+  ],
+  "airports": [],
+  "content_sources": [
+    {
+      "id": "wikivoyage_country",
+      "title": "Wikivoyage: United Kingdom country guide and revision history",
+      "publisher": "Wikivoyage contributors",
+      "url": "https://en.wikivoyage.org/wiki/United_Kingdom",
+      "history_url": "https://en.wikivoyage.org/w/index.php?title=United_Kingdom&action=history",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "changes_made": "Selected entries and descriptions were shortened and structured into an offline guide.",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "wikivoyage_phrasebook",
+      "title": "Wikivoyage phrasebook: Welsh phrasebook",
+      "publisher": "Wikivoyage contributors",
+      "url": "https://en.wikivoyage.org/wiki/Welsh_phrasebook",
+      "history_url": "https://en.wikivoyage.org/w/index.php?title=Welsh_phrasebook&action=history",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "changes_made": "Selected phrasebook entries were shortened and structured for offline use.",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "image_london",
+      "title": "Wikimedia Commons image: London Tower Bridge 22.jpg",
+      "publisher": "Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:London_Tower_Bridge_22.jpg",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "country_metadata_reference",
+      "title": "CountryInfo and pycountry reference data",
+      "publisher": "CountryInfo contributors; pycountry contributors",
+      "url": "https://github.com/porimol/countryinfo",
+      "history_url": "https://github.com/porimol/countryinfo/commits/main",
+      "license": "CountryInfo MIT; ISO reference values from pycountry",
+      "changes_made": "Country currency code, language code and timezone fields copied from packaged reference data; confirm before travel."
+    },
+    {
+      "id": "wikipedia_cuisine",
+      "title": "Wikipedia: British Chinese cuisine",
+      "publisher": "Wikipedia contributors",
+      "url": "https://en.wikipedia.org/wiki/British_Chinese_cuisine",
+      "history_url": "https://en.wikipedia.org/w/index.php?title=British_Chinese_cuisine&action=history",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "changes_made": "Selected local dish names were structured for the offline guide.",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "image_chinese_cuisine",
+      "title": "Wikimedia Commons image: Mala Chinese snacks sold in Tokyo -64292.jpeg",
+      "publisher": "Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:Mala_Chinese_snacks_sold_in_Tokyo_-64292.jpeg",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "image_fish_and_chips",
+      "title": "Wikimedia Commons image: Fish and chips.jpg",
+      "publisher": "Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:Fish_and_chips.jpg",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "sky_mate_editorial",
+      "title": "SkyMate editorial food entries",
+      "publisher": "SkyMate",
+      "changes_made": "Original short food guide entries; descriptions avoid venue, price and recipe claims.",
+      "checked_on": "2026-12-10"
+    }
+  ]
+}

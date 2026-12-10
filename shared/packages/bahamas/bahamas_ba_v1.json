@@ -6,11 +6,11 @@
     "country": "Bahamas",
     "region": null,
     "coverage_scope": "country",
-    "version": 2,
+    "version": 4,
     "schema_version": "1.0.0",
     "created_at": "2026-12-10T00:00:00Z",
-    "size_bytes": 126976,
-    "checksum_sha256": "d5cbd67b92067ad9b9a5107e64d8658ddd0cfe35597017253f29371e605528cd",
+    "size_bytes": 131072,
+    "checksum_sha256": "9522c6dd75728d6cbb4e0fbec3f0b6be0248cd8d04343d73b823a33b3a89d62c",
     "checksum_file": "bahamas_ba_v1.sqlite",
     "capabilities": {
       "offline_fts": true,
@@ -23,13 +23,13 @@
     "tagline": "Bahamas: country-wide travel guide",
     "summary": "The Bahamas is an archipelago nation in the Atlantic Ocean off the east coast of Florida . The country is made up of about 3,000 islands and cays, of which approximately 30 are populated. The capital city of Nassau, is on the island of New Providence and is home to about half of the country's population. The Bahamas is renowned for its natural beauty and unique culture, and is a popular tropical vacation destination",
     "currency": {
-      "name": "Check local currency information",
-      "code": "",
+      "name": "Bahamian Dollar",
+      "code": "BSD",
       "symbol": "—",
       "tipping_culture": "Tipping customs vary by service and region; check the bill and ask locally."
     },
-    "language": "See linked country guide",
-    "timezone": "Check local time information",
+    "language": "English",
+    "timezone": "UTC−05:00",
     "emergency_numbers": {},
     "cultural_dos_and_donts": {
       "dos": [
@@ -192,6 +192,38 @@
         "travel"
       ],
       "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "new_providence",
+      "name": "New Providence",
+      "category": "Region in the country guide",
+      "neighborhood": "Bahamas",
+      "description": "( Nassau , Paradise Island ) Dominated by the capital Nassau , and paired with smaller Paradise Island, home to the gigantic Atlantis casino resort",
+      "tips": [
+        "Check current local access, transport and opening details before setting out."
+      ],
+      "tags": [
+        "Bahamas",
+        "region",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "grand_bahama",
+      "name": "Grand Bahama",
+      "category": "Region in the country guide",
+      "neighborhood": "Bahamas",
+      "description": "An ecological playground featuring an underwater limestone cave system. The centre of eco-tourism, offering nature tours, national parks and botanical gardens",
+      "tips": [
+        "Check current local access, transport and opening details before setting out."
+      ],
+      "tags": [
+        "Bahamas",
+        "region",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country"
     }
   ],
   "foods": [
@@ -227,6 +259,51 @@
       "where_to_try": "Look for Fish Fry at restaurants and markets in Bahamas; individual listings change.",
       "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
       "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "conch_salad",
+      "name": "conch salad",
+      "category": "Local food",
+      "description": "conch salad is listed as a local food in the cited cuisine reference. Recipes and ingredients vary by region and cook.",
+      "where_to_try": "Ask at local restaurants or markets; availability varies by region and season.",
+      "dietary_notes": "Ingredients and cross-contact vary by recipe and venue. Ask staff about allergens and preparation.",
+      "source_id": "sky_mate_editorial"
+    },
+    {
+      "id": "cracked_conch",
+      "name": "cracked conch",
+      "category": "Local food",
+      "description": "cracked conch is listed as a local food in the cited cuisine reference. Recipes and ingredients vary by region and cook.",
+      "where_to_try": "Ask at local restaurants or markets; availability varies by region and season.",
+      "dietary_notes": "Ingredients and cross-contact vary by recipe and venue. Ask staff about allergens and preparation.",
+      "source_id": "sky_mate_editorial"
+    },
+    {
+      "id": "conch_fritters",
+      "name": "conch fritters",
+      "category": "Local food",
+      "description": "conch fritters is listed as a local food in the cited cuisine reference. Recipes and ingredients vary by region and cook.",
+      "where_to_try": "Ask at local restaurants or markets; availability varies by region and season.",
+      "dietary_notes": "Ingredients and cross-contact vary by recipe and venue. Ask staff about allergens and preparation.",
+      "source_id": "sky_mate_editorial"
+    },
+    {
+      "id": "bahamian_rock_lobster",
+      "name": "Bahamian rock lobster",
+      "category": "Local food",
+      "description": "Bahamian rock lobster is listed as a local food in the cited cuisine reference. Recipes and ingredients vary by region and cook.",
+      "where_to_try": "Ask at local restaurants or markets; availability varies by region and season.",
+      "dietary_notes": "Ingredients and cross-contact vary by recipe and venue. Ask staff about allergens and preparation.",
+      "source_id": "sky_mate_editorial"
+    },
+    {
+      "id": "johnny_cake",
+      "name": "Johnny cake",
+      "category": "Local food",
+      "description": "Johnny cake is listed as a local food in the cited cuisine reference. Recipes and ingredients vary by region and cook.",
+      "where_to_try": "Ask at local restaurants or markets; availability varies by region and season.",
+      "dietary_notes": "Ingredients and cross-contact vary by recipe and venue. Ask staff about allergens and preparation.",
+      "source_id": "sky_mate_editorial"
     }
   ],
   "phrases": [
@@ -324,38 +401,6 @@
       "english": "ay, éi",
       "translated": "é and i smooshed together",
       "phonetic": "é",
-      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
-    },
-    {
-      "id": "phrase_opening_hours",
-      "category": "Basics",
-      "english": "OPENING HOURS",
-      "translated": "Horaires d'ouverture",
-      "phonetic": "Oh-RAIR doo-VAIR-tuur",
-      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
-    },
-    {
-      "id": "phrase_emergency_exit",
-      "category": "Basics",
-      "english": "EMERGENCY EXIT",
-      "translated": "Sortie de secours",
-      "phonetic": "sor-TEE duh suh-COOR",
-      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
-    },
-    {
-      "id": "phrase_no_parking",
-      "category": "Basics",
-      "english": "NO PARKING",
-      "translated": "Stationnement interdit, Défense de stationner",
-      "phonetic": "STAH-syonn-mon an-tair-DEE, day-FAHNS duh STAH-syonn-ay",
-      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
-    },
-    {
-      "id": "phrase_yield_give_way",
-      "category": "Basics",
-      "english": "YIELD / GIVE WAY",
-      "translated": "Cédez le passage",
-      "phonetic": "SAY-day luh pah-SAHZH",
       "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
     }
   ],
@@ -571,6 +616,33 @@
       "title": "Wikimedia Commons image: Conch shell 2.jpg",
       "publisher": "Wikimedia Commons",
       "url": "https://commons.wikimedia.org/wiki/File:Conch_shell_2.jpg",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "country_metadata_reference",
+      "title": "CountryInfo and pycountry reference data",
+      "publisher": "CountryInfo contributors; pycountry contributors",
+      "url": "https://github.com/porimol/countryinfo",
+      "history_url": "https://github.com/porimol/countryinfo/commits/main",
+      "license": "CountryInfo MIT; ISO reference values from pycountry",
+      "changes_made": "Country currency code, language code and timezone fields copied from packaged reference data; confirm before travel."
+    },
+    {
+      "id": "wikipedia_cuisine",
+      "title": "Wikipedia: Bahamian cuisine",
+      "publisher": "Wikipedia contributors",
+      "url": "https://en.wikipedia.org/wiki/Bahamian_cuisine",
+      "history_url": "https://en.wikipedia.org/w/index.php?title=Bahamian_cuisine&action=history",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "changes_made": "Selected local dish names were structured for the offline guide.",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "sky_mate_editorial",
+      "title": "SkyMate editorial food entries",
+      "publisher": "SkyMate",
+      "changes_made": "Original short food guide entries; descriptions avoid venue, price and recipe claims.",
       "checked_on": "2026-12-10"
     }
   ]

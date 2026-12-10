@@ -1,0 +1,703 @@
+{
+  "manifest": {
+    "package_id": "moldova_mo_v1",
+    "destination_id": "moldova",
+    "name": "Moldova",
+    "country": "Moldova",
+    "region": null,
+    "coverage_scope": "country",
+    "version": 3,
+    "schema_version": "1.0.0",
+    "created_at": "2026-12-10T00:00:00Z",
+    "size_bytes": 131072,
+    "checksum_sha256": "664d37b13e689f7c4c5e42e3d0c3161fa70c26fb889e54ca2b3da7595c606278",
+    "checksum_file": "moldova_mo_v1.sqlite",
+    "capabilities": {
+      "offline_fts": true,
+      "offline_maps": true,
+      "audio_phrases": false
+    },
+    "content_license": "CC BY-SA 4.0 for reused Wikivoyage text; see content_sources for attribution and history links."
+  },
+  "overview": {
+    "tagline": "Moldova: country-wide travel guide",
+    "summary": "Moldova ( Bessarabian region ) is a small, landlocked country nestled between Romania and Ukraine . Moldova is one of the least visited countries in Europe, but adventurous travellers will find some rewarding experiences. Moldova is famous for its wines and its monasteries. You can get winery tours and monastery tours from Chișinău, the capital",
+    "currency": {
+      "name": "Moldovan Leu",
+      "code": "MDL",
+      "symbol": "—",
+      "tipping_culture": "Tipping customs vary by service and region; check the bill and ask locally."
+    },
+    "language": "Romanian",
+    "timezone": "UTC+02:00",
+    "emergency_numbers": {},
+    "cultural_dos_and_donts": {
+      "dos": [
+        "The possibility of Romania and Moldova unifying is a sensitive issue in certain circles, especially among pro-Russian Moldovans",
+        "Avoid bringing up the Transnistria conflict ; it can be a very sensitive topic of discussion and many Moldovans are opposed to Transnistrian independence",
+        "Moldova's relationship with Russia is a complex topic of conversation; while some in Gagauzia and Transnistria have favourable opinions of Russia, some pro-European Moldovans, especially supporters of the Sandu administration, do not have positive opinions of",
+        "The possibility of Moldova joining the European Union is a highly sensitive and polarising issue. Avoid bringing it up in front of people in Gagauzia and Transnistria where pro-Russian sentiment is popular"
+      ],
+      "donts": [
+        "Identity can be a highly sensitive issue in Moldova; most identify as \"Moldovan\", while some identify as \"Romanian\" (common among pro-European and unionist Moldovans). This also applies to language as well; even though Romanian is the official language of"
+      ]
+    }
+  },
+  "landmarks": [
+    {
+      "id": "chisinau",
+      "name": "Chișinău",
+      "category": "City in the country guide",
+      "neighborhood": "Moldova",
+      "description": "the capital is a nice city to go and visit for some days, and to walk around in",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Moldova",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 47.022778,
+        "lng": 28.835278
+      },
+      "image_asset": "images/chisinau.webp",
+      "image_author": "Brian Dell",
+      "image_license": "Public domain",
+      "image_license_url": "https://commons.wikimedia.org/wiki/File:Chisinau_train_station.JPG",
+      "image_source_url": "https://commons.wikimedia.org/wiki/File:Chisinau_train_station.JPG",
+      "image_credit": "Brian Dell, Public domain; “Chisinau train station.JPG” — https://commons.wikimedia.org/wiki/File:Chisinau_train_station.JPG; license: https://commons.wikimedia.org/wiki/File:Chisinau_train_station.JPG"
+    },
+    {
+      "id": "balti",
+      "name": "Bălţi",
+      "category": "City in the country guide",
+      "neighborhood": "Moldova",
+      "description": "the second largest city, features a pedestrian zone around the central square and a historic city centre",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Moldova",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 47.761667,
+        "lng": 27.928889
+      }
+    },
+    {
+      "id": "soroca",
+      "name": "Soroca",
+      "category": "City in the country guide",
+      "neighborhood": "Moldova",
+      "description": "known as the \"Romani (Gypsy) capital of Moldova\", also boasts the Soroca fort built by Stephen the Great in 1499",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Moldova",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 48.155833,
+        "lng": 28.2975
+      }
+    },
+    {
+      "id": "ungheni",
+      "name": "Ungheni",
+      "category": "City in the country guide",
+      "neighborhood": "Moldova",
+      "description": "a border town to Romania with a bridge over the Prut river designed by architect Gustave Eiffel",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Moldova",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 47.204167,
+        "lng": 27.795833
+      }
+    },
+    {
+      "id": "comrat",
+      "name": "Comrat",
+      "category": "City in the country guide",
+      "neighborhood": "Moldova",
+      "description": "the capital of the territory of Gagauzia, known for wine specific to the southern part of the country",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Moldova",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 46.300278,
+        "lng": 28.657222
+      }
+    },
+    {
+      "id": "cahul",
+      "name": "Cahul",
+      "category": "City in the country guide",
+      "neighborhood": "Moldova",
+      "description": "historically the site of many battles, now known for its spas",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Moldova",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 45.9075,
+        "lng": 28.194444
+      }
+    },
+    {
+      "id": "orhei",
+      "name": "Orhei",
+      "category": "City in the country guide",
+      "neighborhood": "Moldova",
+      "description": "fortified since the 6th century BC, also famous for its monastery",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Moldova",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 47.383056,
+        "lng": 28.823056
+      }
+    },
+    {
+      "id": "gagauzia",
+      "name": "Gagauzia",
+      "category": "Region in the country guide",
+      "neighborhood": "Moldova",
+      "description": "an autonomous region within Moldova",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Moldova",
+        "region",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 46.316389,
+        "lng": 28.666389
+      }
+    },
+    {
+      "id": "orhei_national_park",
+      "name": "Orhei National Park",
+      "category": "Region in the country guide",
+      "neighborhood": "Moldova",
+      "description": "Moldova's only national park",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Moldova",
+        "region",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 47.3,
+        "lng": 28.966667
+      }
+    },
+    {
+      "id": "transnistria",
+      "name": "Transnistria",
+      "category": "Region in the country guide",
+      "neighborhood": "Moldova",
+      "description": "is covered in a separate article. While the legitimacy of the Transnistrian government is not recognised by any UN member, for visitors that government has de facto control of the area (separate visas, laws, currency, etc.) This is not a political endorsement of claims by either side in the dispute",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Moldova",
+        "region",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "orheiul_vechi",
+      "name": "Orheiul Vechi",
+      "category": "Sight in the country guide",
+      "neighborhood": "Moldova",
+      "description": "3 Orheiul Vechi – Moldova's best known sight is a 13th-century Cave Monastery located about a half-hour drive from Chișinău. Just up the road is a tourist centre with a small museum, restaurant and hotel. Call ahead to make sure it's open at +373 235 34 242. The cost to enter the complex is 20 lei or 15 if you are a student, but none of the locals seem to bother to stop to pay. Six marshrutka services run between",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Moldova",
+        "sight",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country"
+    }
+  ],
+  "foods": [
+    {
+      "id": "meatballs",
+      "name": "Meatballs",
+      "category": "Local food",
+      "description": "Meatballs is listed as a local food in the cited cuisine reference. Recipes and ingredients vary by region and cook.",
+      "where_to_try": "Ask at local restaurants or markets; availability varies by region and season.",
+      "dietary_notes": "Ingredients and cross-contact vary by recipe and venue. Ask staff about allergens and preparation.",
+      "source_id": "wikipedia_cuisine",
+      "image_asset": "images/meatballs.webp",
+      "image_author": "روتانا",
+      "image_license": "CC BY 4.0",
+      "image_license_url": "https://creativecommons.org/licenses/by/4.0",
+      "image_source_url": "https://commons.wikimedia.org/wiki/File:Lamb_Meatballs_and_Rice.jpg",
+      "image_credit": "روتانا, CC BY 4.0; “Lamb Meatballs and Rice.jpg” — https://commons.wikimedia.org/wiki/File:Lamb_Meatballs_and_Rice.jpg; license: https://creativecommons.org/licenses/by/4.0"
+    },
+    {
+      "id": "m_m_lig",
+      "name": "mămăligă",
+      "category": "Local food",
+      "description": "mămăligă is listed as a local food in the cited cuisine reference. Recipes and ingredients vary by region and cook.",
+      "where_to_try": "Ask at local restaurants or markets; availability varies by region and season.",
+      "dietary_notes": "Ingredients and cross-contact vary by recipe and venue. Ask staff about allergens and preparation.",
+      "source_id": "wikipedia_cuisine"
+    },
+    {
+      "id": "br_nz",
+      "name": "brânză",
+      "category": "Local food",
+      "description": "brânză is listed as a local food in the cited cuisine reference. Recipes and ingredients vary by region and cook.",
+      "where_to_try": "Ask at local restaurants or markets; availability varies by region and season.",
+      "dietary_notes": "Ingredients and cross-contact vary by recipe and venue. Ask staff about allergens and preparation.",
+      "source_id": "wikipedia_cuisine"
+    },
+    {
+      "id": "friptur",
+      "name": "friptură",
+      "category": "Local food",
+      "description": "friptură is listed as a local food in the cited cuisine reference. Recipes and ingredients vary by region and cook.",
+      "where_to_try": "Ask at local restaurants or markets; availability varies by region and season.",
+      "dietary_notes": "Ingredients and cross-contact vary by recipe and venue. Ask staff about allergens and preparation.",
+      "source_id": "wikipedia_cuisine"
+    },
+    {
+      "id": "bor_ciorb",
+      "name": "borș ( ciorbă )",
+      "category": "Local food",
+      "description": "borș ( ciorbă ) is listed as a local food in the cited cuisine reference. Recipes and ingredients vary by region and cook.",
+      "where_to_try": "Ask at local restaurants or markets; availability varies by region and season.",
+      "dietary_notes": "Ingredients and cross-contact vary by recipe and venue. Ask staff about allergens and preparation.",
+      "source_id": "wikipedia_cuisine"
+    },
+    {
+      "id": "zeam",
+      "name": "zeamă",
+      "category": "Local food",
+      "description": "zeamă is listed as a local food in the cited cuisine reference. Recipes and ingredients vary by region and cook.",
+      "where_to_try": "Ask at local restaurants or markets; availability varies by region and season.",
+      "dietary_notes": "Ingredients and cross-contact vary by recipe and venue. Ask staff about allergens and preparation.",
+      "source_id": "wikipedia_cuisine"
+    },
+    {
+      "id": "p_rjoale",
+      "name": "pârjoale",
+      "category": "Local food",
+      "description": "pârjoale is listed as a local food in the cited cuisine reference. Recipes and ingredients vary by region and cook.",
+      "where_to_try": "Ask at local restaurants or markets; availability varies by region and season.",
+      "dietary_notes": "Ingredients and cross-contact vary by recipe and venue. Ask staff about allergens and preparation.",
+      "source_id": "wikipedia_cuisine"
+    },
+    {
+      "id": "chiftele",
+      "name": "chiftele",
+      "category": "Local food",
+      "description": "chiftele is listed as a local food in the cited cuisine reference. Recipes and ingredients vary by region and cook.",
+      "where_to_try": "Ask at local restaurants or markets; availability varies by region and season.",
+      "dietary_notes": "Ingredients and cross-contact vary by recipe and venue. Ask staff about allergens and preparation.",
+      "source_id": "wikipedia_cuisine"
+    }
+  ],
+  "phrases": [
+    {
+      "id": "phrase_a_i",
+      "category": "Travel basics",
+      "english": "â, î",
+      "translated": "somewhat like ros e s ( IPA : ɨ ). î is used at the beginning and at the end of words, â in all other cases",
+      "phonetic": " IPA : ɨ ",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_leave_me_alone",
+      "category": "Problems",
+      "english": "Leave me alone",
+      "translated": "\"Lasă-mă în pace.\"",
+      "phonetic": "LAH-suh muh oohn PAH-cheh",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_don_t_touch_me",
+      "category": "Problems",
+      "english": "Don't touch me!",
+      "translated": "\"Nu mă atinge!\"",
+      "phonetic": "NOO muh ah-TIN-jeh",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_i_ll_call_the_police",
+      "category": "Problems",
+      "english": "I'll call the police",
+      "translated": "\"Chem poliția.\"",
+      "phonetic": "kem poh-LEE-tzee-ah",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_stop_thief",
+      "category": "Problems",
+      "english": "Stop! Thief!",
+      "translated": "\"Stai! Opriți hoțul!\"",
+      "phonetic": "STAAY! Oh-preetz hoh-tzul!",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_i_need_your_help_formal_your",
+      "category": "Problems",
+      "english": "I need your help (formal \"your\")",
+      "translated": "\"Am nevoie de ajutorul dumneavoastra\"",
+      "phonetic": "AHM neh-VOY-eh deh ah-ZHOO-tohr-ool doom-nyah-VWAH-strah",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_i_need_your_help_informal_your",
+      "category": "Problems",
+      "english": "I need your help (informal \"your\")",
+      "translated": "\"Am nevoie de ajutorul tău\"",
+      "phonetic": "AHM neh-VOY-eh deh ah-ZHOO-tor-ool tuh-oo",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_it_s_an_emergency",
+      "category": "Problems",
+      "english": "It's an emergency",
+      "translated": "\"E o urgență\"",
+      "phonetic": "YEH oh oor-JEHN-tzuh",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_i_m_lost",
+      "category": "Problems",
+      "english": "I'm lost",
+      "translated": "\"M-am rătăcit\"",
+      "phonetic": "mahm ruh-tuh-CHEET",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_i_lost_my_bag",
+      "category": "Problems",
+      "english": "I lost my bag",
+      "translated": "\"Mi-am pierdut valiza\"",
+      "phonetic": "mee-AHM pee-ehr-DOOT vah-LEE-zah",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_i_lost_my_wallet",
+      "category": "Problems",
+      "english": "I lost my wallet",
+      "translated": "\"Mi-am pierdut portmoneul/portofelul.\"",
+      "phonetic": "mee-AHM pee-ehr-DOOT POHRT-mohn-eh-ool/POHRT-o-FEH-Loo",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_i_m_sick",
+      "category": "Problems",
+      "english": "I'm sick",
+      "translated": "\"Sunt bolnav.\"",
+      "phonetic": "SOONT bohl-NAHV",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    }
+  ],
+  "quizzes": [
+    {
+      "id": "moldova_country_quiz_v1",
+      "title": "Moldova Places and Phrases Quiz",
+      "difficulty": "easy",
+      "questions": [
+        {
+          "id": "moldova_q01",
+          "question": "Which destination is described this way: the capital is a nice city to go and visit for some days, and to walk around in",
+          "options": [
+            "Chișinău",
+            "Bălţi",
+            "Soroca",
+            "Ungheni"
+          ],
+          "correct_index": 0,
+          "explanation": "Chișinău: the capital is a nice city to go and visit for some days, and to walk around in"
+        },
+        {
+          "id": "moldova_q02",
+          "question": "Which destination is described this way: the second largest city, features a pedestrian zone around the central square and a historic city centre",
+          "options": [
+            "Ungheni",
+            "Bălţi",
+            "Comrat",
+            "Cahul"
+          ],
+          "correct_index": 1,
+          "explanation": "Bălţi: the second largest city, features a pedestrian zone around the central square and a historic city centre"
+        },
+        {
+          "id": "moldova_q03",
+          "question": "Which destination is described this way: known as the \"Romani (Gypsy) capital of Moldova\", also boasts the Soroca fort built by Stephen the Great in 1499",
+          "options": [
+            "Ungheni",
+            "Cahul",
+            "Soroca",
+            "Orhei"
+          ],
+          "correct_index": 2,
+          "explanation": "Soroca: known as the \"Romani (Gypsy) capital of Moldova\", also boasts the Soroca fort built by Stephen the Great in 1499"
+        },
+        {
+          "id": "moldova_q04",
+          "question": "Which destination is described this way: a border town to Romania with a bridge over the Prut river designed by architect Gustave Eiffel",
+          "options": [
+            "Comrat",
+            "Cahul",
+            "Gagauzia",
+            "Ungheni"
+          ],
+          "correct_index": 3,
+          "explanation": "Ungheni: a border town to Romania with a bridge over the Prut river designed by architect Gustave Eiffel"
+        },
+        {
+          "id": "moldova_q05",
+          "question": "Which destination is described this way: the capital of the territory of Gagauzia, known for wine specific to the southern part of the country",
+          "options": [
+            "Comrat",
+            "Cahul",
+            "Orhei",
+            "Gagauzia"
+          ],
+          "correct_index": 0,
+          "explanation": "Comrat: the capital of the territory of Gagauzia, known for wine specific to the southern part of the country"
+        },
+        {
+          "id": "moldova_q06",
+          "question": "Which destination is described this way: historically the site of many battles, now known for its spas",
+          "options": [
+            "Gagauzia",
+            "Cahul",
+            "Orhei National Park",
+            "Transnistria"
+          ],
+          "correct_index": 1,
+          "explanation": "Cahul: historically the site of many battles, now known for its spas"
+        },
+        {
+          "id": "moldova_q07",
+          "question": "Which destination is described this way: fortified since the 6th century BC, also famous for its monastery",
+          "options": [
+            "Gagauzia",
+            "Transnistria",
+            "Orhei",
+            "Orheiul Vechi"
+          ],
+          "correct_index": 2,
+          "explanation": "Orhei: fortified since the 6th century BC, also famous for its monastery"
+        },
+        {
+          "id": "moldova_q08",
+          "question": "Which destination is described this way: an autonomous region within Moldova",
+          "options": [
+            "Orhei National Park",
+            "Transnistria",
+            "Chișinău",
+            "Gagauzia"
+          ],
+          "correct_index": 3,
+          "explanation": "Gagauzia: an autonomous region within Moldova"
+        },
+        {
+          "id": "moldova_q09",
+          "question": "Which destination is described this way: Moldova's only national park",
+          "options": [
+            "Orhei National Park",
+            "Transnistria",
+            "Orheiul Vechi",
+            "Chișinău"
+          ],
+          "correct_index": 0,
+          "explanation": "Orhei National Park: Moldova's only national park"
+        },
+        {
+          "id": "moldova_q10",
+          "question": "Which destination is described this way: is covered in a separate article. While the legitimacy of the Transnistrian government is not recognised by any UN member, for visitors that government has de facto control of the area (separate visas, laws, currency, etc.) This is not a political endorsement of claims by either side in the dispute",
+          "options": [
+            "Chișinău",
+            "Transnistria",
+            "Bălţi",
+            "Soroca"
+          ],
+          "correct_index": 1,
+          "explanation": "Transnistria: is covered in a separate article. While the legitimacy of the Transnistrian government is not recognised by any UN member, for visitors that government has de facto control of the area (separate visas, laws, currency, etc.) This is not a political endorsement of claims by either side in the dispute"
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "id": "fact_01",
+      "topic": "Country context",
+      "fact": "One of the smallest states of the former USSR, Moldova has been part of two historical empires: the Ottoman Empire and the Russian Empire . For several centuries, the country was under Ottoman influence but that all changed during the 1800s when the Russians took control of it. In the years to follow, Moldova became a part of the Russian Empire and later on, the Soviet Union , before declaring"
+    },
+    {
+      "id": "fact_02",
+      "topic": "Country context",
+      "fact": "Moldova is one of the least visited countries on the planet. You are likely to attract intrigued looks from locals curious of what you are doing in the country"
+    },
+    {
+      "id": "fact_03",
+      "topic": "Country context",
+      "fact": "Since independence, Moldova has faced numerous difficulties, especially inter-ethnic conflict. Inter-ethnic tensions led to the creation of the proclaimed Transnistria Republic in eastern Moldova, which has its own government and currency but is not recognised by any UN member country. Economic links have been re-established between these two parts of Moldova despite the failure in political"
+    },
+    {
+      "id": "fact_04",
+      "topic": "Country context",
+      "fact": "Similar to Switzerland , Moldova is committed to neutrality, and has decent relations with virtually every country in the world"
+    },
+    {
+      "id": "fact_05",
+      "topic": "Country context",
+      "fact": "Despite Moldova's vast political and economic problems, Moldovans try to be happy and make the most of their situation"
+    },
+    {
+      "id": "fact_06",
+      "topic": "Country context",
+      "fact": "Despite its proximity to the Black Sea, Moldova experiences continental cold and snowy winters, mild springs and autumns, and warm to hot summers"
+    },
+    {
+      "id": "fact_07",
+      "topic": "Country context",
+      "fact": "Moldova, a landlocked country, mostly consists of rolling steppe, gradually sloping south towards the Black Sea. The country is only slightly hilly: its highest point is Bălănești Hill at 430 m"
+    },
+    {
+      "id": "fact_08",
+      "topic": "Country context",
+      "fact": "It was a principality under the suzerainty (protection) of the Ottoman Empire, then part of the Russian Empire after 1811, then part of Romania after World War I. Moldova was forcibly incorporated into the Soviet Union during World War II"
+    }
+  ],
+  "hotels": [
+    {
+      "id": "base_chisinau",
+      "name": "Suggested base area: Chișinău",
+      "neighborhood": "Chișinău",
+      "tier": "Area suggestion, not a hotel listing",
+      "price_night": "Rates and availability vary by property; check providers directly.",
+      "description": "Chișinău is one of the guide-listed cities to consider as a base. Compare location, transport and current reviews.",
+      "tips": "Verify current prices and availability with the property or booking provider."
+    },
+    {
+      "id": "base_balti",
+      "name": "Suggested base area: Bălţi",
+      "neighborhood": "Bălţi",
+      "tier": "Area suggestion, not a hotel listing",
+      "price_night": "Rates and availability vary by property; check providers directly.",
+      "description": "Bălţi is one of the guide-listed cities to consider as a base. Compare location, transport and current reviews.",
+      "tips": "Verify current prices and availability with the property or booking provider."
+    },
+    {
+      "id": "base_soroca",
+      "name": "Suggested base area: Soroca",
+      "neighborhood": "Soroca",
+      "tier": "Area suggestion, not a hotel listing",
+      "price_night": "Rates and availability vary by property; check providers directly.",
+      "description": "Soroca is one of the guide-listed cities to consider as a base. Compare location, transport and current reviews.",
+      "tips": "Verify current prices and availability with the property or booking provider."
+    }
+  ],
+  "airports": [],
+  "content_sources": [
+    {
+      "id": "wikivoyage_country",
+      "title": "Wikivoyage: Moldova country guide and revision history",
+      "publisher": "Wikivoyage contributors",
+      "url": "https://en.wikivoyage.org/wiki/Moldova",
+      "history_url": "https://en.wikivoyage.org/w/index.php?title=Moldova&action=history",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "changes_made": "Selected entries and descriptions were shortened and structured into an offline guide.",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "wikivoyage_phrasebook",
+      "title": "Wikivoyage phrasebook: Romanian phrasebook",
+      "publisher": "Wikivoyage contributors",
+      "url": "https://en.wikivoyage.org/wiki/Romanian_phrasebook",
+      "history_url": "https://en.wikivoyage.org/w/index.php?title=Romanian_phrasebook&action=history",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "changes_made": "Selected phrasebook entries were shortened and structured for offline use.",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "image_chisinau",
+      "title": "Wikimedia Commons image: Chisinau train station.JPG",
+      "publisher": "Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:Chisinau_train_station.JPG",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "country_metadata_reference",
+      "title": "CountryInfo and pycountry reference data",
+      "publisher": "CountryInfo contributors; pycountry contributors",
+      "url": "https://github.com/porimol/countryinfo",
+      "history_url": "https://github.com/porimol/countryinfo/commits/main",
+      "license": "CountryInfo MIT; ISO reference values from pycountry",
+      "changes_made": "Country currency code, language code and timezone fields copied from packaged reference data; confirm before travel."
+    },
+    {
+      "id": "wikipedia_cuisine",
+      "title": "Wikipedia: Moldovan cuisine",
+      "publisher": "Wikipedia contributors",
+      "url": "https://en.wikipedia.org/wiki/Moldovan_cuisine",
+      "history_url": "https://en.wikipedia.org/w/index.php?title=Moldovan_cuisine&action=history",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "changes_made": "Selected local dish names were structured for the offline guide.",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "image_meatballs",
+      "title": "Wikimedia Commons image: Lamb Meatballs and Rice.jpg",
+      "publisher": "Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:Lamb_Meatballs_and_Rice.jpg",
+      "checked_on": "2026-12-10"
+    }
+  ]
+}

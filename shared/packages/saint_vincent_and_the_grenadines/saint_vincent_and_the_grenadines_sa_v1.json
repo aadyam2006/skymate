@@ -1,0 +1,601 @@
+{
+  "manifest": {
+    "package_id": "saint_vincent_and_the_grenadines_sa_v1",
+    "destination_id": "saint_vincent_and_the_grenadines",
+    "name": "Saint Vincent and the Grenadines",
+    "country": "Saint Vincent and the Grenadines",
+    "region": null,
+    "coverage_scope": "country",
+    "version": 4,
+    "schema_version": "1.0.0",
+    "created_at": "2026-12-10T00:00:00Z",
+    "size_bytes": 131072,
+    "checksum_sha256": "754963b198fcbe4118411e562b1215fd2cc32c8e630b053a30402edd493f06e8",
+    "checksum_file": "saint_vincent_and_the_grenadines_sa_v1.sqlite",
+    "capabilities": {
+      "offline_fts": true,
+      "offline_maps": true,
+      "audio_phrases": false
+    },
+    "content_license": "CC BY-SA 4.0 for reused Wikivoyage text; see content_sources for attribution and history links."
+  },
+  "overview": {
+    "tagline": "Saint Vincent and the Grenadines: country-wide travel guide",
+    "summary": "Saint Vincent and the Grenadines is an island nation in the Caribbean , north of Trinidad and Tobago",
+    "currency": {
+      "name": "East Caribbean Dollar",
+      "code": "XCD",
+      "symbol": "—",
+      "tipping_culture": "Tipping customs vary by service and region; check the bill and ask locally."
+    },
+    "language": "English",
+    "timezone": "UTC−04:00",
+    "emergency_numbers": {},
+    "cultural_dos_and_donts": {
+      "dos": [
+        "Follow posted guidance at cultural, religious and protected sites.",
+        "Ask permission before photographing people or private places."
+      ],
+      "donts": [
+        "Do not enter sacred, protected or private areas without permission.",
+        "Check current local travel and safety guidance before setting out."
+      ]
+    }
+  },
+  "landmarks": [
+    {
+      "id": "kingstown",
+      "name": "Kingstown",
+      "category": "City in the country guide",
+      "neighborhood": "Saint Vincent and the Grenadines",
+      "description": "the capital",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Saint Vincent and the Grenadines",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 13.15527,
+        "lng": -61.22742
+      },
+      "image_asset": "images/kingstown.webp",
+      "image_author": "Unknown author",
+      "image_license": "Public domain",
+      "image_license_url": "https://commons.wikimedia.org/wiki/File:St._Vincent_-_Kingstown.jpg",
+      "image_source_url": "https://commons.wikimedia.org/wiki/File:St._Vincent_-_Kingstown.jpg",
+      "image_credit": "Unknown author, Public domain; “St. Vincent - Kingstown.jpg” — https://commons.wikimedia.org/wiki/File:St._Vincent_-_Kingstown.jpg; license: https://commons.wikimedia.org/wiki/File:St._Vincent_-_Kingstown.jpg"
+    },
+    {
+      "id": "barrouallie",
+      "name": "Barrouallie",
+      "category": "City in the country guide",
+      "neighborhood": "Saint Vincent and the Grenadines",
+      "description": "Barrouallie is listed as a destination in the country guide. Check current local visitor information before traveling.",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Saint Vincent and the Grenadines",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 13.235833,
+        "lng": -61.271944
+      }
+    },
+    {
+      "id": "chateaubelair",
+      "name": "Chateaubelair",
+      "category": "City in the country guide",
+      "neighborhood": "Saint Vincent and the Grenadines",
+      "description": "Chateaubelair is listed as a destination in the country guide. Check current local visitor information before traveling.",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Saint Vincent and the Grenadines",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 13.288333,
+        "lng": -61.240278
+      }
+    },
+    {
+      "id": "georgetown",
+      "name": "Georgetown",
+      "category": "City in the country guide",
+      "neighborhood": "Saint Vincent and the Grenadines",
+      "description": "Georgetown is listed as a destination in the country guide. Check current local visitor information before traveling.",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Saint Vincent and the Grenadines",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 13.286111,
+        "lng": -61.122778
+      }
+    },
+    {
+      "id": "tobago_cays",
+      "name": "Tobago Cays",
+      "category": "Sight in the country guide",
+      "neighborhood": "Saint Vincent and the Grenadines",
+      "description": "Marine Park in the Grenadines",
+      "tips": [
+        "Check current local access, transport and opening details before setting out."
+      ],
+      "tags": [
+        "Saint Vincent and the Grenadines",
+        "sight",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "saint_vincent",
+      "name": "Saint Vincent",
+      "category": "Region in the country guide",
+      "neighborhood": "Saint Vincent and the Grenadines",
+      "description": "Saint Vincent is listed in the country guide. Check local visitor information for current access and transport details",
+      "tips": [
+        "Check current local access, transport and opening details before setting out."
+      ],
+      "tags": [
+        "Saint Vincent and the Grenadines",
+        "region",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "grenadines",
+      "name": "Grenadines",
+      "category": "Region in the country guide",
+      "neighborhood": "Saint Vincent and the Grenadines",
+      "description": "Grenadines is listed in the country guide. Check local visitor information for current access and transport details",
+      "tips": [
+        "Check current local access, transport and opening details before setting out."
+      ],
+      "tags": [
+        "Saint Vincent and the Grenadines",
+        "region",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "sight_fort_charlotte",
+      "name": "Fort Charlotte",
+      "category": "Place and local sightseeing",
+      "neighborhood": "Saint Vincent",
+      "description": "A historic hilltop fort above Kingstown with views over the town and coast.",
+      "tips": [
+        "Check local access and opening arrangements before visiting."
+      ],
+      "tags": [
+        "Saint Vincent and the Grenadines",
+        "Saint Vincent",
+        "travel"
+      ],
+      "source_id": "wikivoyage_sight_saint_vincent_and_the_grenadines"
+    },
+    {
+      "id": "sight_montreal_gardens",
+      "name": "Montreal Gardens",
+      "category": "Place and local sightseeing",
+      "neighborhood": "Saint Vincent",
+      "description": "A landscaped garden attraction in the island’s interior, listed in the country travel guide.",
+      "tips": [
+        "Confirm current access and transport locally."
+      ],
+      "tags": [
+        "Saint Vincent and the Grenadines",
+        "Saint Vincent",
+        "travel"
+      ],
+      "source_id": "wikivoyage_sight_saint_vincent_and_the_grenadines"
+    },
+    {
+      "id": "sight_la_soufrière_volcano",
+      "name": "La Soufrière Volcano",
+      "category": "Place and local sightseeing",
+      "neighborhood": "Saint Vincent",
+      "description": "A volcanic summit and hiking destination on northern Saint Vincent.",
+      "tips": [
+        "Check official alerts, trail access and guide requirements before attempting the hike."
+      ],
+      "tags": [
+        "Saint Vincent and the Grenadines",
+        "Saint Vincent",
+        "travel"
+      ],
+      "source_id": "wikivoyage_sight_saint_vincent_and_the_grenadines"
+    }
+  ],
+  "foods": [
+    {
+      "id": "roast_breadfruit_and_jackfish",
+      "name": "roast breadfruit and jackfish",
+      "category": "Local food",
+      "description": "roast breadfruit and jackfish is listed as a local food in the cited cuisine reference. Recipes and ingredients vary by region and cook.",
+      "where_to_try": "Ask at local restaurants or markets; availability varies by region and season.",
+      "dietary_notes": "Ingredients and cross-contact vary by recipe and venue. Ask staff about allergens and preparation.",
+      "source_id": "sky_mate_editorial"
+    },
+    {
+      "id": "madongo_dumplings",
+      "name": "madongo dumplings",
+      "category": "Local food",
+      "description": "madongo dumplings is listed as a local food in the cited cuisine reference. Recipes and ingredients vary by region and cook.",
+      "where_to_try": "Ask at local restaurants or markets; availability varies by region and season.",
+      "dietary_notes": "Ingredients and cross-contact vary by recipe and venue. Ask staff about allergens and preparation.",
+      "source_id": "sky_mate_editorial"
+    },
+    {
+      "id": "callaloo_soup",
+      "name": "callaloo soup",
+      "category": "Local food",
+      "description": "callaloo soup is listed as a local food in the cited cuisine reference. Recipes and ingredients vary by region and cook.",
+      "where_to_try": "Ask at local restaurants or markets; availability varies by region and season.",
+      "dietary_notes": "Ingredients and cross-contact vary by recipe and venue. Ask staff about allergens and preparation.",
+      "source_id": "sky_mate_editorial"
+    },
+    {
+      "id": "saltfish",
+      "name": "saltfish",
+      "category": "Local food",
+      "description": "saltfish is listed as a local food in the cited cuisine reference. Recipes and ingredients vary by region and cook.",
+      "where_to_try": "Ask at local restaurants or markets; availability varies by region and season.",
+      "dietary_notes": "Ingredients and cross-contact vary by recipe and venue. Ask staff about allergens and preparation.",
+      "source_id": "sky_mate_editorial"
+    },
+    {
+      "id": "bakes",
+      "name": "bakes",
+      "category": "Local food",
+      "description": "bakes is listed as a local food in the cited cuisine reference. Recipes and ingredients vary by region and cook.",
+      "where_to_try": "Ask at local restaurants or markets; availability varies by region and season.",
+      "dietary_notes": "Ingredients and cross-contact vary by recipe and venue. Ask staff about allergens and preparation.",
+      "source_id": "sky_mate_editorial"
+    },
+    {
+      "id": "turn_cornmeal",
+      "name": "turn cornmeal",
+      "category": "Local food",
+      "description": "turn cornmeal is listed as a local food in the cited cuisine reference. Recipes and ingredients vary by region and cook.",
+      "where_to_try": "Ask at local restaurants or markets; availability varies by region and season.",
+      "dietary_notes": "Ingredients and cross-contact vary by recipe and venue. Ask staff about allergens and preparation.",
+      "source_id": "sky_mate_editorial"
+    },
+    {
+      "id": "arrowroot_cakes",
+      "name": "arrowroot cakes",
+      "category": "Local food",
+      "description": "arrowroot cakes is listed as a local food in the cited cuisine reference. Recipes and ingredients vary by region and cook.",
+      "where_to_try": "Ask at local restaurants or markets; availability varies by region and season.",
+      "dietary_notes": "Ingredients and cross-contact vary by recipe and venue. Ask staff about allergens and preparation.",
+      "source_id": "sky_mate_editorial"
+    },
+    {
+      "id": "breadfruit_cake",
+      "name": "breadfruit cake",
+      "category": "Local food",
+      "description": "breadfruit cake is listed as a local food in the cited cuisine reference. Recipes and ingredients vary by region and cook.",
+      "where_to_try": "Ask at local restaurants or markets; availability varies by region and season.",
+      "dietary_notes": "Ingredients and cross-contact vary by recipe and venue. Ask staff about allergens and preparation.",
+      "source_id": "sky_mate_editorial"
+    }
+  ],
+  "phrases": [
+    {
+      "id": "english_01",
+      "category": "English travel phrases",
+      "english": "Hello",
+      "translated": "Hello",
+      "phonetic": "",
+      "context_tip": "Use this polite opener when approaching a shop, hotel desk or resident."
+    },
+    {
+      "id": "english_02",
+      "category": "English travel phrases",
+      "english": "Could you help me, please?",
+      "translated": "Could you help me, please?",
+      "phonetic": "",
+      "context_tip": "A clear, courteous request for assistance."
+    },
+    {
+      "id": "english_03",
+      "category": "English travel phrases",
+      "english": "Thank you.",
+      "translated": "Thank you.",
+      "phonetic": "",
+      "context_tip": "A simple way to show appreciation after help or service."
+    },
+    {
+      "id": "english_04",
+      "category": "English travel phrases",
+      "english": "Excuse me.",
+      "translated": "Excuse me.",
+      "phonetic": "",
+      "context_tip": "Use before asking a question or politely getting someone’s attention."
+    },
+    {
+      "id": "english_05",
+      "category": "English travel phrases",
+      "english": "Where is the nearest restroom?",
+      "translated": "Where is the nearest restroom?",
+      "phonetic": "",
+      "context_tip": "Useful in public places; “toilet” is also widely understood."
+    },
+    {
+      "id": "english_06",
+      "category": "English travel phrases",
+      "english": "How much does this cost?",
+      "translated": "How much does this cost?",
+      "phonetic": "",
+      "context_tip": "Ask before buying; confirm whether the price is in local currency."
+    },
+    {
+      "id": "english_07",
+      "category": "English travel phrases",
+      "english": "Could I see the menu, please?",
+      "translated": "Could I see the menu, please?",
+      "phonetic": "",
+      "context_tip": "Useful when ordering at a restaurant or café."
+    },
+    {
+      "id": "english_08",
+      "category": "English travel phrases",
+      "english": "Is there a bus or ferry to ___?",
+      "translated": "Is there a bus or ferry to ___?",
+      "phonetic": "",
+      "context_tip": "Ask about the route and next departure; verify the schedule locally."
+    },
+    {
+      "id": "english_09",
+      "category": "English travel phrases",
+      "english": "Could you write the address down, please?",
+      "translated": "Could you write the address down, please?",
+      "phonetic": "",
+      "context_tip": "A written destination can help when arranging transport."
+    },
+    {
+      "id": "english_10",
+      "category": "English travel phrases",
+      "english": "I need a doctor. Where is the nearest clinic?",
+      "translated": "I need a doctor. Where is the nearest clinic?",
+      "phonetic": "",
+      "context_tip": "Use to ask for medical help; ask hotel or local staff to direct you."
+    }
+  ],
+  "quizzes": [
+    {
+      "id": "saint_vincent_and_the_grenadines_country_quiz_v1",
+      "title": "Saint Vincent and the Grenadines Travel and Culture Quiz",
+      "difficulty": "easy",
+      "questions": [
+        {
+          "id": "saint_vincent_and_the_grenadines_q01",
+          "question": "Which destination is described this way: the capital",
+          "options": [
+            "Kingstown",
+            "Barrouallie",
+            "Chateaubelair",
+            "Georgetown"
+          ],
+          "correct_index": 0,
+          "explanation": "Kingstown: the capital"
+        },
+        {
+          "id": "saint_vincent_and_the_grenadines_q02",
+          "question": "Which destination is described this way: Barrouallie is listed as a destination in the country guide. Check current local visitor information before traveling.",
+          "options": [
+            "Georgetown",
+            "Barrouallie",
+            "Kingstown"
+          ],
+          "correct_index": 1,
+          "explanation": "Barrouallie: Barrouallie is listed as a destination in the country guide. Check current local visitor information before traveling."
+        },
+        {
+          "id": "saint_vincent_and_the_grenadines_q03",
+          "question": "Which destination is described this way: Chateaubelair is listed as a destination in the country guide. Check current local visitor information before traveling.",
+          "options": [
+            "Georgetown",
+            "Barrouallie",
+            "Chateaubelair"
+          ],
+          "correct_index": 2,
+          "explanation": "Chateaubelair: Chateaubelair is listed as a destination in the country guide. Check current local visitor information before traveling."
+        },
+        {
+          "id": "saint_vincent_and_the_grenadines_q04",
+          "question": "Which destination is described this way: Georgetown is listed as a destination in the country guide. Check current local visitor information before traveling.",
+          "options": [
+            "Kingstown",
+            "Barrouallie",
+            "Georgetown"
+          ],
+          "correct_index": 3,
+          "explanation": "Georgetown: Georgetown is listed as a destination in the country guide. Check current local visitor information before traveling."
+        },
+        {
+          "id": "saint_vincent_and_the_grenadines_sa_v1_fact_q01",
+          "question": "Which statement is included in this country guide?",
+          "options": [
+            "While the English were the first to lay claim to St. Vincent in 1627, the French would be the first European settlers on the island when they established their first colony at Barrouallie on the Leeward side of St. Vincent shortly before 1700. Carib Indians aggressively prevented European settlement on St. Vincent until the 18th century. African slaves, whether shipwrecked or escaped from St.",
+            "Natural disasters have plagued the country throughout the 20th century. In 1902, Soufrière volcano erupted, killing 2,000 people. Much farmland was damaged, and the economy deteriorated. In April 1979, La Soufriere erupted again. Although no one was killed, thousands had to be evacuated, and there was extensive agricultural damage. In 1980 and 1987, hurricanes devastated banana and coconut",
+            "Bananas and other agricultural products remain the staple of this lower-middle income country's economy. Although tourism and other services have been growing moderately, the government has been ineffective at introducing new industries. Unemployment remains high, and economic growth hinges upon seasonal variations in the agricultural and tourism sectors",
+            "Slavery was abolished in 1834; the resulting labour shortages on the plantations attracted Portuguese immigrants in the 1840s and east Indians in the 1860s. From 1763 until independence, St. Vincent passed through various stages of colonial status under the British and it was granted associate statehood status on October 27, 1969, giving it complete control over its internal affairs. Following a"
+          ],
+          "correct_index": 2,
+          "explanation": "Bananas and other agricultural products remain the staple of this lower-middle income country's economy. Although tourism and other services have been growing moderately, the government has been ineffective at introducing new industries. Unemployment remains high, and economic growth hinges upon seasonal variations in the agricultural and tourism sectors"
+        },
+        {
+          "id": "saint_vincent_and_the_grenadines_sa_v1_fact_q02",
+          "question": "Which statement is included in this country guide?",
+          "options": [
+            "Bananas and other agricultural products remain the staple of this lower-middle income country's economy. Although tourism and other services have been growing moderately, the government has been ineffective at introducing new industries. Unemployment remains high, and economic growth hinges upon seasonal variations in the agricultural and tourism sectors",
+            "While the English were the first to lay claim to St. Vincent in 1627, the French would be the first European settlers on the island when they established their first colony at Barrouallie on the Leeward side of St. Vincent shortly before 1700. Carib Indians aggressively prevented European settlement on St. Vincent until the 18th century. African slaves, whether shipwrecked or escaped from St.",
+            "Slavery was abolished in 1834; the resulting labour shortages on the plantations attracted Portuguese immigrants in the 1840s and east Indians in the 1860s. From 1763 until independence, St. Vincent passed through various stages of colonial status under the British and it was granted associate statehood status on October 27, 1969, giving it complete control over its internal affairs. Following a",
+            "Natural disasters have plagued the country throughout the 20th century. In 1902, Soufrière volcano erupted, killing 2,000 people. Much farmland was damaged, and the economy deteriorated. In April 1979, La Soufriere erupted again. Although no one was killed, thousands had to be evacuated, and there was extensive agricultural damage. In 1980 and 1987, hurricanes devastated banana and coconut"
+          ],
+          "correct_index": 1,
+          "explanation": "While the English were the first to lay claim to St. Vincent in 1627, the French would be the first European settlers on the island when they established their first colony at Barrouallie on the Leeward side of St. Vincent shortly before 1700. Carib Indians aggressively prevented European settlement on St. Vincent until the 18th century. African slaves, whether shipwrecked or escaped from St."
+        },
+        {
+          "id": "saint_vincent_and_the_grenadines_sa_v1_fact_q03",
+          "question": "Which statement is included in this country guide?",
+          "options": [
+            "Natural disasters have plagued the country throughout the 20th century. In 1902, Soufrière volcano erupted, killing 2,000 people. Much farmland was damaged, and the economy deteriorated. In April 1979, La Soufriere erupted again. Although no one was killed, thousands had to be evacuated, and there was extensive agricultural damage. In 1980 and 1987, hurricanes devastated banana and coconut",
+            "Bananas and other agricultural products remain the staple of this lower-middle income country's economy. Although tourism and other services have been growing moderately, the government has been ineffective at introducing new industries. Unemployment remains high, and economic growth hinges upon seasonal variations in the agricultural and tourism sectors",
+            "Slavery was abolished in 1834; the resulting labour shortages on the plantations attracted Portuguese immigrants in the 1840s and east Indians in the 1860s. From 1763 until independence, St. Vincent passed through various stages of colonial status under the British and it was granted associate statehood status on October 27, 1969, giving it complete control over its internal affairs. Following a",
+            "While the English were the first to lay claim to St. Vincent in 1627, the French would be the first European settlers on the island when they established their first colony at Barrouallie on the Leeward side of St. Vincent shortly before 1700. Carib Indians aggressively prevented European settlement on St. Vincent until the 18th century. African slaves, whether shipwrecked or escaped from St."
+          ],
+          "correct_index": 2,
+          "explanation": "Slavery was abolished in 1834; the resulting labour shortages on the plantations attracted Portuguese immigrants in the 1840s and east Indians in the 1860s. From 1763 until independence, St. Vincent passed through various stages of colonial status under the British and it was granted associate statehood status on October 27, 1969, giving it complete control over its internal affairs. Following a"
+        },
+        {
+          "id": "saint_vincent_and_the_grenadines_sa_v1_fact_q04",
+          "question": "Which statement is included in this country guide?",
+          "options": [
+            "Natural disasters have plagued the country throughout the 20th century. In 1902, Soufrière volcano erupted, killing 2,000 people. Much farmland was damaged, and the economy deteriorated. In April 1979, La Soufriere erupted again. Although no one was killed, thousands had to be evacuated, and there was extensive agricultural damage. In 1980 and 1987, hurricanes devastated banana and coconut",
+            "While the English were the first to lay claim to St. Vincent in 1627, the French would be the first European settlers on the island when they established their first colony at Barrouallie on the Leeward side of St. Vincent shortly before 1700. Carib Indians aggressively prevented European settlement on St. Vincent until the 18th century. African slaves, whether shipwrecked or escaped from St.",
+            "Slavery was abolished in 1834; the resulting labour shortages on the plantations attracted Portuguese immigrants in the 1840s and east Indians in the 1860s. From 1763 until independence, St. Vincent passed through various stages of colonial status under the British and it was granted associate statehood status on October 27, 1969, giving it complete control over its internal affairs. Following a",
+            "Bananas and other agricultural products remain the staple of this lower-middle income country's economy. Although tourism and other services have been growing moderately, the government has been ineffective at introducing new industries. Unemployment remains high, and economic growth hinges upon seasonal variations in the agricultural and tourism sectors"
+          ],
+          "correct_index": 0,
+          "explanation": "Natural disasters have plagued the country throughout the 20th century. In 1902, Soufrière volcano erupted, killing 2,000 people. Much farmland was damaged, and the economy deteriorated. In April 1979, La Soufriere erupted again. Although no one was killed, thousands had to be evacuated, and there was extensive agricultural damage. In 1980 and 1987, hurricanes devastated banana and coconut"
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "id": "fact_01",
+      "topic": "Country context",
+      "fact": "Bananas and other agricultural products remain the staple of this lower-middle income country's economy. Although tourism and other services have been growing moderately, the government has been ineffective at introducing new industries. Unemployment remains high, and economic growth hinges upon seasonal variations in the agricultural and tourism sectors"
+    },
+    {
+      "id": "fact_02",
+      "topic": "Country context",
+      "fact": "While the English were the first to lay claim to St. Vincent in 1627, the French would be the first European settlers on the island when they established their first colony at Barrouallie on the Leeward side of St. Vincent shortly before 1700. Carib Indians aggressively prevented European settlement on St. Vincent until the 18th century. African slaves, whether shipwrecked or escaped from St."
+    },
+    {
+      "id": "fact_03",
+      "topic": "Country context",
+      "fact": "Slavery was abolished in 1834; the resulting labour shortages on the plantations attracted Portuguese immigrants in the 1840s and east Indians in the 1860s. From 1763 until independence, St. Vincent passed through various stages of colonial status under the British and it was granted associate statehood status on October 27, 1969, giving it complete control over its internal affairs. Following a"
+    },
+    {
+      "id": "fact_04",
+      "topic": "Country context",
+      "fact": "Natural disasters have plagued the country throughout the 20th century. In 1902, Soufrière volcano erupted, killing 2,000 people. Much farmland was damaged, and the economy deteriorated. In April 1979, La Soufriere erupted again. Although no one was killed, thousands had to be evacuated, and there was extensive agricultural damage. In 1980 and 1987, hurricanes devastated banana and coconut"
+    },
+    {
+      "id": "fact_05",
+      "topic": "Country context",
+      "fact": "Tropical; little seasonal temperature variation; rainy season (May to November). Hurricanes threaten the islands from July to October"
+    },
+    {
+      "id": "fact_06",
+      "topic": "Country context",
+      "fact": "Volcanic, mountainous. Highest point: Soufriere volcano (St Vincent) 1,234 m"
+    }
+  ],
+  "hotels": [
+    {
+      "id": "base_kingstown",
+      "name": "Suggested base area: Kingstown",
+      "neighborhood": "Kingstown",
+      "tier": "Area suggestion, not a hotel listing",
+      "price_night": "Rates and availability vary by property; check providers directly.",
+      "description": "Kingstown is one of the guide-listed cities to consider as a base. Compare location, transport and current reviews.",
+      "tips": "Verify current prices and availability with the property or booking provider."
+    },
+    {
+      "id": "base_barrouallie",
+      "name": "Suggested base area: Barrouallie",
+      "neighborhood": "Barrouallie",
+      "tier": "Area suggestion, not a hotel listing",
+      "price_night": "Rates and availability vary by property; check providers directly.",
+      "description": "Barrouallie is one of the guide-listed cities to consider as a base. Compare location, transport and current reviews.",
+      "tips": "Verify current prices and availability with the property or booking provider."
+    },
+    {
+      "id": "base_chateaubelair",
+      "name": "Suggested base area: Chateaubelair",
+      "neighborhood": "Chateaubelair",
+      "tier": "Area suggestion, not a hotel listing",
+      "price_night": "Rates and availability vary by property; check providers directly.",
+      "description": "Chateaubelair is one of the guide-listed cities to consider as a base. Compare location, transport and current reviews.",
+      "tips": "Verify current prices and availability with the property or booking provider."
+    }
+  ],
+  "airports": [],
+  "content_sources": [
+    {
+      "id": "wikivoyage_country",
+      "title": "Wikivoyage: Saint Vincent and the Grenadines country guide and revision history",
+      "publisher": "Wikivoyage contributors",
+      "url": "https://en.wikivoyage.org/wiki/Saint_Vincent_and_the_Grenadines",
+      "history_url": "https://en.wikivoyage.org/w/index.php?title=Saint_Vincent_and_the_Grenadines&action=history",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "changes_made": "Selected entries and descriptions were shortened and structured into an offline guide.",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "image_kingstown",
+      "title": "Wikimedia Commons image: St. Vincent - Kingstown.jpg",
+      "publisher": "Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:St._Vincent_-_Kingstown.jpg",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "country_metadata_reference",
+      "title": "CountryInfo and pycountry reference data",
+      "publisher": "CountryInfo contributors; pycountry contributors",
+      "url": "https://github.com/porimol/countryinfo",
+      "history_url": "https://github.com/porimol/countryinfo/commits/main",
+      "license": "CountryInfo MIT; ISO reference values from pycountry",
+      "changes_made": "Country currency code, language code and timezone fields copied from packaged reference data; confirm before travel."
+    },
+    {
+      "id": "skymate_english_travel_phrases",
+      "title": "SkyMate original English travel phrases",
+      "publisher": "SkyMate",
+      "changes_made": "Original practical English prompts for destinations where this offline dataset lists English as an official or commonly used language."
+    },
+    {
+      "id": "wikivoyage_sight_saint_vincent_and_the_grenadines",
+      "title": "Wikivoyage: Saint Vincent and the Grenadines",
+      "publisher": "Wikivoyage contributors",
+      "url": "https://en.wikivoyage.org/wiki/Saint_Vincent_and_the_Grenadines",
+      "history_url": "https://en.wikivoyage.org/w/index.php?title=Saint_Vincent_and_the_Grenadines&action=history",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "changes_made": "Selected place names and concise visitor descriptions were structured for the offline guide."
+    },
+    {
+      "id": "sky_mate_editorial",
+      "title": "SkyMate editorial food entries",
+      "publisher": "SkyMate",
+      "changes_made": "Original short food guide entries; descriptions avoid venue, price and recipe claims.",
+      "checked_on": "2026-12-10"
+    }
+  ]
+}

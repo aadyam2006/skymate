@@ -1,0 +1,737 @@
+{
+  "manifest": {
+    "package_id": "zambia_za_v1",
+    "destination_id": "zambia",
+    "name": "Zambia",
+    "country": "Zambia",
+    "region": null,
+    "coverage_scope": "country",
+    "version": 3,
+    "schema_version": "1.0.0",
+    "created_at": "2026-12-10T00:00:00Z",
+    "size_bytes": 139264,
+    "checksum_sha256": "e7a5a646fabb8f186213ed8c35299dbc297d0c4006ac8fe2629d43082729fd76",
+    "checksum_file": "zambia_za_v1.sqlite",
+    "capabilities": {
+      "offline_fts": true,
+      "offline_maps": true,
+      "audio_phrases": false
+    },
+    "content_license": "CC BY-SA 4.0 for reused Wikivoyage text; see content_sources for attribution and history links."
+  },
+  "overview": {
+    "tagline": "Zambia: country-wide travel guide",
+    "summary": "Zambia offers travelers some of the world's best safari opportunities, a glimpse into \"real Africa\", and Victoria Falls , one of the World's Seven Natural Wonders and a UNESCO World Heritage Site",
+    "currency": {
+      "name": "ZMK",
+      "code": "ZMK",
+      "symbol": "—",
+      "tipping_culture": "Tipping customs vary by service and region; check the bill and ask locally."
+    },
+    "language": "English",
+    "timezone": "UTC+02:00",
+    "emergency_numbers": {},
+    "cultural_dos_and_donts": {
+      "dos": [
+        "Follow posted guidance at cultural, religious and protected sites.",
+        "Ask permission before photographing people or private places."
+      ],
+      "donts": [
+        "Do not enter sacred, protected or private areas without permission.",
+        "Check current local travel and safety guidance before setting out."
+      ]
+    }
+  },
+  "landmarks": [
+    {
+      "id": "lusaka",
+      "name": "Lusaka",
+      "category": "City in the country guide",
+      "neighborhood": "Zambia",
+      "description": "the capital and largest city of the country",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Zambia",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": -15.416667,
+        "lng": 28.283333
+      },
+      "image_asset": "images/lusaka.webp",
+      "image_author": "Dr. Ferdinand Groeger",
+      "image_license": "CC BY-SA 3.0",
+      "image_license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "image_source_url": "https://commons.wikimedia.org/wiki/File:Lusaka.jpg",
+      "image_credit": "Dr. Ferdinand Groeger, CC BY-SA 3.0; “Lusaka.jpg” — https://commons.wikimedia.org/wiki/File:Lusaka.jpg; license: http://creativecommons.org/licenses/by-sa/3.0/"
+    },
+    {
+      "id": "chingola",
+      "name": "Chingola",
+      "category": "City in the country guide",
+      "neighborhood": "Zambia",
+      "description": "in the industrial Copperbelt region",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Zambia",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": -12.544722,
+        "lng": 27.870833
+      }
+    },
+    {
+      "id": "chipata",
+      "name": "Chipata",
+      "category": "City in the country guide",
+      "neighborhood": "Zambia",
+      "description": "provincial capital of Eastern Province",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Zambia",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": -13.638611,
+        "lng": 32.645278
+      }
+    },
+    {
+      "id": "kabwe",
+      "name": "Kabwe",
+      "category": "City in the country guide",
+      "neighborhood": "Zambia",
+      "description": "large town midway between Lusaka and Ndola",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Zambia",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": -14.433333,
+        "lng": 28.45
+      }
+    },
+    {
+      "id": "kasama",
+      "name": "Kasama",
+      "category": "City in the country guide",
+      "neighborhood": "Zambia",
+      "description": "capital city of the Northern Province",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Zambia",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": -10.211667,
+        "lng": 31.178333
+      }
+    },
+    {
+      "id": "kitwe",
+      "name": "Kitwe",
+      "category": "City in the country guide",
+      "neighborhood": "Zambia",
+      "description": "mining city in the Copperbelt and Zambia's second largest",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Zambia",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": -12.820833,
+        "lng": 28.211944
+      }
+    },
+    {
+      "id": "livingstone",
+      "name": "Livingstone",
+      "category": "City in the country guide",
+      "neighborhood": "Zambia",
+      "description": "gateway to the Victoria Falls",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Zambia",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": -17.85,
+        "lng": 25.866667
+      }
+    },
+    {
+      "id": "ndola",
+      "name": "Ndola",
+      "category": "City in the country guide",
+      "neighborhood": "Zambia",
+      "description": "administrative capital of the Copperbelt",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Zambia",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": -12.968889,
+        "lng": 28.6325
+      }
+    },
+    {
+      "id": "mongu",
+      "name": "Mongu",
+      "category": "City in the country guide",
+      "neighborhood": "Zambia",
+      "description": "biggest town in Zambezi Basin",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Zambia",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": -15.416667,
+        "lng": 23.283333
+      }
+    },
+    {
+      "id": "blue_lagoon_national_park",
+      "name": "Blue Lagoon National Park",
+      "category": "Region in the country guide",
+      "neighborhood": "Zambia",
+      "description": "very accessible, with lechwe, zebra and buffalo",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Zambia",
+        "region",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": -15.666667,
+        "lng": 27.25
+      }
+    },
+    {
+      "id": "kafue_national_park",
+      "name": "Kafue National Park",
+      "category": "Region in the country guide",
+      "neighborhood": "Zambia",
+      "description": "largest national park of the country",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Zambia",
+        "region",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": -15.28,
+        "lng": 25.7
+      }
+    },
+    {
+      "id": "lochinvar_national_park",
+      "name": "Lochinvar National Park",
+      "category": "Region in the country guide",
+      "neighborhood": "Zambia",
+      "description": "excellent for bird watching",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Zambia",
+        "region",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": -15.666667,
+        "lng": 27.25
+      }
+    }
+  ],
+  "foods": [
+    {
+      "id": "nsima",
+      "name": "Nsima",
+      "category": "Local food",
+      "description": "with three relishes: rape and peanut (top left), cabbage (bottom left) and kapenta (bottom right)",
+      "where_to_try": "Look for Nsima at restaurants and markets in Zambia; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country",
+      "image_asset": "images/nsima.webp",
+      "image_author": "Jpatokal",
+      "image_license": "CC BY-SA 2.5",
+      "image_license_url": "https://creativecommons.org/licenses/by-sa/2.5",
+      "image_source_url": "https://commons.wikimedia.org/wiki/File:Nsima_Relishes.JPG",
+      "image_credit": "Jpatokal, CC BY-SA 2.5; “Nsima Relishes.JPG” — https://commons.wikimedia.org/wiki/File:Nsima_Relishes.JPG; license: https://creativecommons.org/licenses/by-sa/2.5"
+    },
+    {
+      "id": "kapenta",
+      "name": "kapenta",
+      "category": "Local food",
+      "description": "Nsima with three relishes: rape and peanut (top left), cabbage (bottom left) and (bottom right)",
+      "where_to_try": "Look for kapenta at restaurants and markets in Zambia; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "relishes",
+      "name": "relishes",
+      "category": "Local food",
+      "description": "Traditional Zambian food revolves around one staple, maize , served in one form, nsima (n'SHEE-ma). Nsima is basically a type of thick porridge, rolled into balls with your right hand and dipped into a variety of stews known as ( ndiwo , umunani ). Those who can afford them eat relishes of beef, chicken or fish, but the many who can't make do with beans, tiny dried fish ( kapenta ), peanuts, pumpkin leaves (",
+      "where_to_try": "Look for relishes at restaurants and markets in Zambia; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "ndiwo",
+      "name": "ndiwo",
+      "category": "Local food",
+      "description": "Traditional Zambian food revolves around one staple, maize , served in one form, nsima (n'SHEE-ma). Nsima is basically a type of thick porridge, rolled into balls with your right hand and dipped into a variety of stews known as relishes ( , umunani ). Those who can afford them eat relishes of beef, chicken or fish, but the many who can't make do with beans, tiny dried fish ( kapenta ), peanuts, pumpkin leaves (",
+      "where_to_try": "Look for ndiwo at restaurants and markets in Zambia; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "umunani",
+      "name": "umunani",
+      "category": "Local food",
+      "description": "Traditional Zambian food revolves around one staple, maize , served in one form, nsima (n'SHEE-ma). Nsima is basically a type of thick porridge, rolled into balls with your right hand and dipped into a variety of stews known as relishes ( ndiwo , ). Those who can afford them eat relishes of beef, chicken or fish, but the many who can't make do with beans, tiny dried fish ( kapenta ), peanuts, pumpkin leaves (",
+      "where_to_try": "Look for umunani at restaurants and markets in Zambia; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "chibwabwa",
+      "name": "chibwabwa",
+      "category": "Local food",
+      "description": "Traditional Zambian food revolves around one staple, maize , served in one form, nsima (n'SHEE-ma). Nsima is basically a type of thick porridge, rolled into balls with your right hand and dipped into a variety of stews known as relishes ( ndiwo , umunani ). Those who can afford them eat relishes of beef, chicken or fish, but the many who can't make do with beans, tiny dried fish ( kapenta ), peanuts, pumpkin leaves",
+      "where_to_try": "Look for chibwabwa at restaurants and markets in Zambia; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "ndelele",
+      "name": "ndelele",
+      "category": "Local food",
+      "description": "Traditional Zambian food revolves around one staple, maize , served in one form, nsima (n'SHEE-ma). Nsima is basically a type of thick porridge, rolled into balls with your right hand and dipped into a variety of stews known as relishes ( ndiwo , umunani ). Those who can afford them eat relishes of beef, chicken or fish, but the many who can't make do with beans, tiny dried fish ( kapenta ), peanuts, pumpkin leaves",
+      "where_to_try": "Look for ndelele at restaurants and markets in Zambia; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "the_intercontinental",
+      "name": "The Intercontinental",
+      "category": "Local food",
+      "description": "For sit-down meals, ethnic eateries are popular. In Lusaka, especially noteworthy is the Sunday brunch at ; and if you like Indian food, be sure to hit The Dil. Of course, game parks often cater to wealthy – usually foreign – visitors; therefore, high-quality Western meals can be found easily. Along the major roadways, you will find \"tuck shops\" featuring packaged cookies or take-away meals – meat pies or sausage",
+      "where_to_try": "Look for The Intercontinental at restaurants and markets in Zambia; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "the_dil",
+      "name": "The Dil",
+      "category": "Local food",
+      "description": "For sit-down meals, ethnic eateries are popular. In Lusaka, especially noteworthy is the Sunday brunch at The Intercontinental ; and if you like Indian food, be sure to hit . Of course, game parks often cater to wealthy – usually foreign – visitors; therefore, high-quality Western meals can be found easily. Along the major roadways, you will find \"tuck shops\" featuring packaged cookies or take-away meals – meat pies",
+      "where_to_try": "Look for The Dil at restaurants and markets in Zambia; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "hygiene",
+      "name": "hygiene",
+      "category": "Local food",
+      "description": "Finally, in terms of outside the major cities, you are unlikely to find a proper washroom with running water. You will probably be given a bowl of water, a piece of soap, and a (damp) towel. Therefore, some travellers bring small bottles of anti-bacterial hand soap with them",
+      "where_to_try": "Look for hygiene at restaurants and markets in Zambia; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country"
+    }
+  ],
+  "phrases": [
+    {
+      "id": "phrase_c_ch",
+      "category": "Travel basics",
+      "english": "c, ch",
+      "translated": "like 'ch' in \"chip\"",
+      "phonetic": "without aspiration",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_hello",
+      "category": "Basics",
+      "english": "Hello",
+      "translated": "Moni",
+      "phonetic": "Moni",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_sir_or_mister",
+      "category": "Basics",
+      "english": "Sir (or) Mister",
+      "translated": "Abambo",
+      "phonetic": "Abambo",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_how_are_you",
+      "category": "Basics",
+      "english": "How are you?",
+      "translated": "Muli bwanji?",
+      "phonetic": "Muli bwanji?",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_fine_thank_you_and_you",
+      "category": "Basics",
+      "english": "Fine, thank you. (And you?)",
+      "translated": "Ndili bwino.",
+      "phonetic": "Kaya inu? [or] Kaya anzathu?",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_what_is_your_name",
+      "category": "Basics",
+      "english": "What is your name?",
+      "translated": "Dzina lanu ndani?/Dzina lanu ndi yani?",
+      "phonetic": "Dzina lanu ndani?/Dzina lanu ndi yani?",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_my_name_is",
+      "category": "Basics",
+      "english": "My name is ______",
+      "translated": "Dzina langa ndi ______",
+      "phonetic": "Dzina langa ndi ______",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_please",
+      "category": "Basics",
+      "english": "Please",
+      "translated": "Chonde",
+      "phonetic": "Chonde",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_thank_you",
+      "category": "Basics",
+      "english": "Thank you",
+      "translated": "Zikomo.",
+      "phonetic": "very common - ends most conversations",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_yes",
+      "category": "Basics",
+      "english": "Yes",
+      "translated": "Ee / Eya / Inde",
+      "phonetic": "can also mean \"indeed\"",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_truly_or_really",
+      "category": "Basics",
+      "english": "Truly (or) Really",
+      "translated": "Ndithu",
+      "phonetic": "Ndithu",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_thanks",
+      "category": "Basics",
+      "english": "Thanks",
+      "translated": "Zikomo",
+      "phonetic": "Zikomo",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    }
+  ],
+  "quizzes": [
+    {
+      "id": "zambia_country_quiz_v1",
+      "title": "Zambia Places and Phrases Quiz",
+      "difficulty": "easy",
+      "questions": [
+        {
+          "id": "zambia_q01",
+          "question": "Which destination is described this way: the capital and largest city of the country",
+          "options": [
+            "Lusaka",
+            "Chingola",
+            "Chipata",
+            "Kabwe"
+          ],
+          "correct_index": 0,
+          "explanation": "Lusaka: the capital and largest city of the country"
+        },
+        {
+          "id": "zambia_q02",
+          "question": "Which destination is described this way: in the industrial Copperbelt region",
+          "options": [
+            "Kabwe",
+            "Chingola",
+            "Kasama",
+            "Kitwe"
+          ],
+          "correct_index": 1,
+          "explanation": "Chingola: in the industrial Copperbelt region"
+        },
+        {
+          "id": "zambia_q03",
+          "question": "Which destination is described this way: provincial capital of Eastern Province",
+          "options": [
+            "Kabwe",
+            "Kitwe",
+            "Chipata",
+            "Livingstone"
+          ],
+          "correct_index": 2,
+          "explanation": "Chipata: provincial capital of Eastern Province"
+        },
+        {
+          "id": "zambia_q04",
+          "question": "Which destination is described this way: large town midway between Lusaka and Ndola",
+          "options": [
+            "Kasama",
+            "Kitwe",
+            "Ndola",
+            "Kabwe"
+          ],
+          "correct_index": 3,
+          "explanation": "Kabwe: large town midway between Lusaka and Ndola"
+        },
+        {
+          "id": "zambia_q05",
+          "question": "Which destination is described this way: capital city of the Northern Province",
+          "options": [
+            "Kasama",
+            "Kitwe",
+            "Livingstone",
+            "Ndola"
+          ],
+          "correct_index": 0,
+          "explanation": "Kasama: capital city of the Northern Province"
+        },
+        {
+          "id": "zambia_q06",
+          "question": "Which destination is described this way: mining city in the Copperbelt and Zambia's second largest",
+          "options": [
+            "Ndola",
+            "Kitwe",
+            "Mongu",
+            "Blue Lagoon National Park"
+          ],
+          "correct_index": 1,
+          "explanation": "Kitwe: mining city in the Copperbelt and Zambia's second largest"
+        },
+        {
+          "id": "zambia_q07",
+          "question": "Which destination is described this way: gateway to the Victoria Falls",
+          "options": [
+            "Ndola",
+            "Blue Lagoon National Park",
+            "Livingstone",
+            "Kafue National Park"
+          ],
+          "correct_index": 2,
+          "explanation": "Livingstone: gateway to the Victoria Falls"
+        },
+        {
+          "id": "zambia_q08",
+          "question": "Which destination is described this way: administrative capital of the Copperbelt",
+          "options": [
+            "Mongu",
+            "Blue Lagoon National Park",
+            "Lochinvar National Park",
+            "Ndola"
+          ],
+          "correct_index": 3,
+          "explanation": "Ndola: administrative capital of the Copperbelt"
+        },
+        {
+          "id": "zambia_q09",
+          "question": "Which destination is described this way: biggest town in Zambezi Basin",
+          "options": [
+            "Mongu",
+            "Blue Lagoon National Park",
+            "Kafue National Park",
+            "Lochinvar National Park"
+          ],
+          "correct_index": 0,
+          "explanation": "Mongu: biggest town in Zambezi Basin"
+        },
+        {
+          "id": "zambia_q10",
+          "question": "Which destination is described this way: very accessible, with lechwe, zebra and buffalo",
+          "options": [
+            "Lochinvar National Park",
+            "Blue Lagoon National Park",
+            "Lusaka",
+            "Chingola"
+          ],
+          "correct_index": 1,
+          "explanation": "Blue Lagoon National Park: very accessible, with lechwe, zebra and buffalo"
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "id": "fact_01",
+      "topic": "Country context",
+      "fact": "The territory of Northern Rhodesia was administered by the South Africa Company from 1891 until it was taken over by the UK in 1923. During the 1920s and 1930s, advances in mining spurred development and immigration. The name was changed to Zambia upon independence in 1964. In the 1970s, 1980s and 1990s, declining copper prices, one party democracy and a prolonged drought hurt the economy."
+    },
+    {
+      "id": "fact_02",
+      "topic": "Country context",
+      "fact": "Much of Zambia remains desperately poor , with GDP per capita on the order of US$600/year, and the bulk of Zambia's population lives on subsistence agriculture. The economy continues to revolve around copper , but after decades of mismanagement the industry is now doing better thanks to higher commodity prices and investments made after privatisation. The country's tourism sector has benefitted"
+    },
+    {
+      "id": "fact_03",
+      "topic": "Country context",
+      "fact": "As can be seen even from the bizarre squashed-peanut shape of the country, Zambia is one of the stranger legacies of colonialism, agglomerating a large number of different ethnic groups (73, according to the official count) and languages (20, plus dialects). Fortunately, with a long history of coexistence, significant migration around the country and similar Bantu-family languages, they all seem"
+    },
+    {
+      "id": "fact_04",
+      "topic": "Country context",
+      "fact": "The Bemba are the largest ethnic group in Zambia, but they still form only about 20% of the population. The Bemba came from the Congo in the 16th century, and while their homelands are in the north and centre of the country, many have immigrated to Lusaka and the Copperbelt"
+    },
+    {
+      "id": "fact_05",
+      "topic": "Country context",
+      "fact": "The Chewa , Ngoni and Nsenga tribes, all found in the east of the country, share the Nyanja language and form Zambia's second largest grouping with about 15%"
+    },
+    {
+      "id": "fact_06",
+      "topic": "Country context",
+      "fact": "The Tonga , Ila and Lenje , known together as the Bantu Botatwe (Three Peoples), are a close runner-up with 15% of the population, concentrated in the west of the country in the Zambezi Valley and the plateaus to the north"
+    },
+    {
+      "id": "fact_07",
+      "topic": "Country context",
+      "fact": "The Lozi in the far west (6%) are known for their craftwork, particularly basketry, and for a low-key (non-violent) secessionist movement calling for an independent Barotseland"
+    },
+    {
+      "id": "fact_08",
+      "topic": "Country context",
+      "fact": "Other tribes in Zambia's patchwork include the Lala and Bisa (5%), the Kaonde (3%), the Mambwe and Lungu (3%), the Lunda (3%), the Lamba (2.5%) and the Luvale (2%), and 57 more. Despair not: the differences are not crucial for travelers, and locals will be happy to explain their traditions when needed, notably at festivals"
+    }
+  ],
+  "hotels": [
+    {
+      "id": "base_lusaka",
+      "name": "Suggested base area: Lusaka",
+      "neighborhood": "Lusaka",
+      "tier": "Area suggestion, not a hotel listing",
+      "price_night": "Rates and availability vary by property; check providers directly.",
+      "description": "Lusaka is one of the guide-listed cities to consider as a base. Compare location, transport and current reviews.",
+      "tips": "Verify current prices and availability with the property or booking provider."
+    },
+    {
+      "id": "base_chingola",
+      "name": "Suggested base area: Chingola",
+      "neighborhood": "Chingola",
+      "tier": "Area suggestion, not a hotel listing",
+      "price_night": "Rates and availability vary by property; check providers directly.",
+      "description": "Chingola is one of the guide-listed cities to consider as a base. Compare location, transport and current reviews.",
+      "tips": "Verify current prices and availability with the property or booking provider."
+    },
+    {
+      "id": "base_chipata",
+      "name": "Suggested base area: Chipata",
+      "neighborhood": "Chipata",
+      "tier": "Area suggestion, not a hotel listing",
+      "price_night": "Rates and availability vary by property; check providers directly.",
+      "description": "Chipata is one of the guide-listed cities to consider as a base. Compare location, transport and current reviews.",
+      "tips": "Verify current prices and availability with the property or booking provider."
+    }
+  ],
+  "airports": [],
+  "content_sources": [
+    {
+      "id": "wikivoyage_country",
+      "title": "Wikivoyage: Zambia country guide and revision history",
+      "publisher": "Wikivoyage contributors",
+      "url": "https://en.wikivoyage.org/wiki/Zambia",
+      "history_url": "https://en.wikivoyage.org/w/index.php?title=Zambia&action=history",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "changes_made": "Selected entries and descriptions were shortened and structured into an offline guide.",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "wikivoyage_phrasebook",
+      "title": "Wikivoyage phrasebook: Nyanja phrasebook",
+      "publisher": "Wikivoyage contributors",
+      "url": "https://en.wikivoyage.org/wiki/Nyanja_phrasebook",
+      "history_url": "https://en.wikivoyage.org/w/index.php?title=Nyanja_phrasebook&action=history",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "changes_made": "Selected phrasebook entries were shortened and structured for offline use.",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "image_lusaka",
+      "title": "Wikimedia Commons image: Lusaka.jpg",
+      "publisher": "Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:Lusaka.jpg",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "country_metadata_reference",
+      "title": "CountryInfo and pycountry reference data",
+      "publisher": "CountryInfo contributors; pycountry contributors",
+      "url": "https://github.com/porimol/countryinfo",
+      "history_url": "https://github.com/porimol/countryinfo/commits/main",
+      "license": "CountryInfo MIT; ISO reference values from pycountry",
+      "changes_made": "Country currency code, language code and timezone fields copied from packaged reference data; confirm before travel."
+    },
+    {
+      "id": "image_nsima",
+      "title": "Wikimedia Commons image: Nsima Relishes.JPG",
+      "publisher": "Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:Nsima_Relishes.JPG",
+      "checked_on": "2026-12-10"
+    }
+  ]
+}

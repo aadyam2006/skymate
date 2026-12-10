@@ -1,0 +1,727 @@
+{
+  "manifest": {
+    "package_id": "togo_to_v1",
+    "destination_id": "togo",
+    "name": "Togo",
+    "country": "Togo",
+    "region": null,
+    "coverage_scope": "country",
+    "version": 3,
+    "schema_version": "1.0.0",
+    "created_at": "2026-12-10T00:00:00Z",
+    "size_bytes": 126976,
+    "checksum_sha256": "a44e14af3ccdff9794d6b60c6d215186d8ee3db967e25b4fdc79061a52a105a3",
+    "checksum_file": "togo_to_v1.sqlite",
+    "capabilities": {
+      "offline_fts": true,
+      "offline_maps": true,
+      "audio_phrases": false
+    },
+    "content_license": "CC BY-SA 4.0 for reused Wikivoyage text; see content_sources for attribution and history links."
+  },
+  "overview": {
+    "tagline": "Togo: country-wide travel guide",
+    "summary": "Togo is a narrow country in West Africa , sandwiched between Ghana on the west and Benin on the east. It is a charming country, mostly due to its charming people as there are not many tourist attractions. Wedged in its skinny size, Togo boasts a deep spiritual heritage and striking sun-drenched landscapes",
+    "currency": {
+      "name": "CFA Franc BCEAO",
+      "code": "XOF",
+      "symbol": "—",
+      "tipping_culture": "Tipping customs vary by service and region; check the bill and ask locally."
+    },
+    "language": "French",
+    "timezone": "UTC",
+    "emergency_numbers": {},
+    "cultural_dos_and_donts": {
+      "dos": [
+        "18 February – 19 March 2026 ( 1447 AH )",
+        "8 February – 8 March 2027 ( 1448 AH )",
+        "28 January – 25 February 2028 ( 1449 AH )",
+        "16 January – 12 February 2029 ( 1450 AH )"
+      ],
+      "donts": [
+        "Do not enter sacred, protected or private areas without permission.",
+        "Check current local travel and safety guidance before setting out."
+      ]
+    }
+  },
+  "landmarks": [
+    {
+      "id": "lome",
+      "name": "Lomé",
+      "category": "City in the country guide",
+      "neighborhood": "Togo",
+      "description": "capital and largest city in the country",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Togo",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 6.13,
+        "lng": 1.215833
+      },
+      "image_asset": "images/lome.webp",
+      "image_author": "Akouete",
+      "image_license": "CC BY-SA 4.0",
+      "image_license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "image_source_url": "https://commons.wikimedia.org/wiki/File:Tribunal_de_grande_instance_de_Lom%C3%A9_au_Togo_4.jpg",
+      "image_credit": "Akouete, CC BY-SA 4.0; “Tribunal de grande instance de Lomé au Togo 4.jpg” — https://commons.wikimedia.org/wiki/File:Tribunal_de_grande_instance_de_Lom%C3%A9_au_Togo_4.jpg; license: https://creativecommons.org/licenses/by-sa/4.0"
+    },
+    {
+      "id": "aneho",
+      "name": "Aneho",
+      "category": "City in the country guide",
+      "neighborhood": "Togo",
+      "description": "previously known as Anecho, it is a town in southeastern Togo, lying on the Gulf of Guinea near the border of Benin",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Togo",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 6.228889,
+        "lng": 1.593056
+      }
+    },
+    {
+      "id": "atakpame",
+      "name": "Atakpamé",
+      "category": "City in the country guide",
+      "neighborhood": "Togo",
+      "description": "the capital of Togo Plateaux region",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Togo",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 7.526944,
+        "lng": 1.126667
+      }
+    },
+    {
+      "id": "badou",
+      "name": "Badou",
+      "category": "City in the country guide",
+      "neighborhood": "Togo",
+      "description": "a town in western Togo near the Ghanaian border, in Plateaux Region",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Togo",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 7.584327,
+        "lng": 0.606651
+      }
+    },
+    {
+      "id": "dapaong",
+      "name": "Dapaong",
+      "category": "City in the country guide",
+      "neighborhood": "Togo",
+      "description": "a city in northern Togo and prefecture seat of Tône in the Savanes Region",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Togo",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 10.866667,
+        "lng": 0.2
+      }
+    },
+    {
+      "id": "kara",
+      "name": "Kara",
+      "category": "City in the country guide",
+      "neighborhood": "Togo",
+      "description": "a city in northern Togo, in Kara Region, 413 km north of Lomé",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Togo",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 9.548889,
+        "lng": 1.190556
+      }
+    },
+    {
+      "id": "kpalime",
+      "name": "Kpalimé",
+      "category": "City in the country guide",
+      "neighborhood": "Togo",
+      "description": "a base point for Mont Agou, the highest mountain in the country",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Togo",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 6.91,
+        "lng": 0.628056
+      }
+    },
+    {
+      "id": "sokode",
+      "name": "Sokodé",
+      "category": "City in the country guide",
+      "neighborhood": "Togo",
+      "description": "the second largest city in Togo",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Togo",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 8.983333,
+        "lng": 1.133333
+      }
+    },
+    {
+      "id": "koutammakou",
+      "name": "Koutammakou",
+      "category": "Region in the country guide",
+      "neighborhood": "Togo",
+      "description": "a UNESCO world heritage site where the traditional Batammariba people live in mud tower-houses",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Togo",
+        "region",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 10.1,
+        "lng": 1.066667
+      }
+    },
+    {
+      "id": "fazao_mafakassa_national_park",
+      "name": "Fazao Mafakassa National Park",
+      "category": "Region in the country guide",
+      "neighborhood": "Togo",
+      "description": "the largest of three national parks, in Central Togo, near the border with Ghana",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Togo",
+        "region",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 9.0,
+        "lng": 1.0
+      }
+    },
+    {
+      "id": "keran_national_park",
+      "name": "Kéran National Park",
+      "category": "Region in the country guide",
+      "neighborhood": "Togo",
+      "description": "a little-visited park in Northern Togo, with little tourist infrastructure",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Togo",
+        "region",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 10.200105,
+        "lng": 0.627978
+      }
+    },
+    {
+      "id": "fosse_aux_lions_national_park",
+      "name": "Fosse aux Lions National Park",
+      "category": "Region in the country guide",
+      "neighborhood": "Togo",
+      "description": "is a national park in the Savanes Region of Northern Togo. The park is approximately 16.5 km² in size",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Togo",
+        "region",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 10.7524,
+        "lng": 0.159073
+      }
+    }
+  ],
+  "foods": [
+    {
+      "id": "akpan",
+      "name": "Akpan",
+      "category": "Local food",
+      "description": "Akpan is listed as a local food in the cited cuisine reference. Recipes and ingredients vary by region and cook.",
+      "where_to_try": "Ask at local restaurants or markets; availability varies by region and season.",
+      "dietary_notes": "Ingredients and cross-contact vary by recipe and venue. Ask staff about allergens and preparation.",
+      "source_id": "wikipedia_cuisine",
+      "image_asset": "images/akpan.webp",
+      "image_author": "Akpan paul",
+      "image_license": "CC BY-SA 4.0",
+      "image_license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "image_source_url": "https://commons.wikimedia.org/wiki/File:Paul_akpan.jpg",
+      "image_credit": "Akpan paul, CC BY-SA 4.0; “Paul akpan.jpg” — https://commons.wikimedia.org/wiki/File:Paul_akpan.jpg; license: https://creativecommons.org/licenses/by-sa/4.0"
+    },
+    {
+      "id": "baguette",
+      "name": "Baguette",
+      "category": "Local food",
+      "description": "Baguette is listed as a local food in the cited cuisine reference. Recipes and ingredients vary by region and cook.",
+      "where_to_try": "Ask at local restaurants or markets; availability varies by region and season.",
+      "dietary_notes": "Ingredients and cross-contact vary by recipe and venue. Ask staff about allergens and preparation.",
+      "source_id": "wikipedia_cuisine"
+    },
+    {
+      "id": "chili_peppers",
+      "name": "Chili peppers",
+      "category": "Local food",
+      "description": "Chili peppers is listed as a local food in the cited cuisine reference. Recipes and ingredients vary by region and cook.",
+      "where_to_try": "Ask at local restaurants or markets; availability varies by region and season.",
+      "dietary_notes": "Ingredients and cross-contact vary by recipe and venue. Ask staff about allergens and preparation.",
+      "source_id": "wikipedia_cuisine"
+    },
+    {
+      "id": "fufu",
+      "name": "Fufu",
+      "category": "Local food",
+      "description": "Fufu is listed as a local food in the cited cuisine reference. Recipes and ingredients vary by region and cook.",
+      "where_to_try": "Ask at local restaurants or markets; availability varies by region and season.",
+      "dietary_notes": "Ingredients and cross-contact vary by recipe and venue. Ask staff about allergens and preparation.",
+      "source_id": "wikipedia_cuisine"
+    },
+    {
+      "id": "goat_meat",
+      "name": "Goat meat",
+      "category": "Local food",
+      "description": "Goat meat is listed as a local food in the cited cuisine reference. Recipes and ingredients vary by region and cook.",
+      "where_to_try": "Ask at local restaurants or markets; availability varies by region and season.",
+      "dietary_notes": "Ingredients and cross-contact vary by recipe and venue. Ask staff about allergens and preparation.",
+      "source_id": "wikipedia_cuisine"
+    },
+    {
+      "id": "cornmeal",
+      "name": "cornmeal",
+      "category": "Local food",
+      "description": "cornmeal is listed as a local food in the cited cuisine reference. Recipes and ingredients vary by region and cook.",
+      "where_to_try": "Ask at local restaurants or markets; availability varies by region and season.",
+      "dietary_notes": "Ingredients and cross-contact vary by recipe and venue. Ask staff about allergens and preparation.",
+      "source_id": "wikipedia_cuisine"
+    },
+    {
+      "id": "ablo",
+      "name": "Ablo",
+      "category": "Local food",
+      "description": "Ablo is listed as a local food in the cited cuisine reference. Recipes and ingredients vary by region and cook.",
+      "where_to_try": "Ask at local restaurants or markets; availability varies by region and season.",
+      "dietary_notes": "Ingredients and cross-contact vary by recipe and venue. Ask staff about allergens and preparation.",
+      "source_id": "wikipedia_cuisine"
+    },
+    {
+      "id": "p_t",
+      "name": "pâté",
+      "category": "Local food",
+      "description": "pâté is listed as a local food in the cited cuisine reference. Recipes and ingredients vary by region and cook.",
+      "where_to_try": "Ask at local restaurants or markets; availability varies by region and season.",
+      "dietary_notes": "Ingredients and cross-contact vary by recipe and venue. Ask staff about allergens and preparation.",
+      "source_id": "wikipedia_cuisine"
+    }
+  ],
+  "phrases": [
+    {
+      "id": "phrase_a_a_a",
+      "category": "Travel basics",
+      "english": "a, à, â",
+      "translated": "like f a ther (U.S. English) or c a t (UK English); ( IPA : a ). In Quebec French, sometimes more like \"aw\" as in the standard UK pronunciation of n o t",
+      "phonetic": " IPA : ɔ ",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_e_ai_er_es_ez_et",
+      "category": "Travel basics",
+      "english": "é, ai, -er, -es, -ez, -et",
+      "translated": "similar to d ay but shorter",
+      "phonetic": " IPA : e ",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_e_e",
+      "category": "Travel basics",
+      "english": "è, ê",
+      "translated": "more open, like s e t ( IPA : ɛ ). Sometimes diphthongised in Quebec French",
+      "phonetic": " IPA : ɛɪ̯ ",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_i_i",
+      "category": "Travel basics",
+      "english": "i, î",
+      "translated": "like s ee , but shorter and tenser",
+      "phonetic": " IPA : i ",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_o_o_au_eau",
+      "category": "Travel basics",
+      "english": "o, ô, au, eau",
+      "translated": "generally like b oa t",
+      "phonetic": " IPA : o ",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_l_ll",
+      "category": "Travel basics",
+      "english": "l, ll",
+      "translated": "light L (higher-pitched, non-dental), like British l ight ( IPA : l ); some exceptions for \"ll\" in the combination \"ille\" (sometimes pronounced ee-yuh, IPA : j ), or in \"guillotine\"",
+      "phonetic": "sometimes pronounced ee-yuh, IPA : j ",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_q_u",
+      "category": "Travel basics",
+      "english": "q(u)",
+      "translated": "most of the time k, like qu ick only in loanwords",
+      "phonetic": "most of the time k, like qu ick only in loanwords",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_t_th",
+      "category": "Travel basics",
+      "english": "t, th",
+      "translated": "like s t ill but pronounced with the tongue touching the teeth ( IPA : t̪ ); in Quebec, like ca ts ( IPA : t͡s ) when before \"i\" or \"y\"; like the second pronunciation of c in tion",
+      "phonetic": "tion",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_an_en_em",
+      "category": "Travel basics",
+      "english": "an, en, em",
+      "translated": "nasal a ( IPA : ɑ̃ ). Not always pronounced as a nasal, especially if the n or m is doubled: Emmanuel is pronounced as a normal \"emm\" sound",
+      "phonetic": "Emmanuel",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_in_ain",
+      "category": "Travel basics",
+      "english": "in, ain",
+      "translated": "nasal è",
+      "phonetic": " IPA : ɛ̃ ",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_ai_ail",
+      "category": "Travel basics",
+      "english": "aï, ail",
+      "translated": "like the English pronoun I",
+      "phonetic": " IPA : aj ",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_ay_ei",
+      "category": "Travel basics",
+      "english": "ay, éi",
+      "translated": "é and i smooshed together",
+      "phonetic": "é",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    }
+  ],
+  "quizzes": [
+    {
+      "id": "togo_country_quiz_v1",
+      "title": "Togo Places and Phrases Quiz",
+      "difficulty": "easy",
+      "questions": [
+        {
+          "id": "togo_q01",
+          "question": "Which destination is described this way: capital and largest city in the country",
+          "options": [
+            "Lomé",
+            "Aneho",
+            "Atakpamé",
+            "Badou"
+          ],
+          "correct_index": 0,
+          "explanation": "Lomé: capital and largest city in the country"
+        },
+        {
+          "id": "togo_q02",
+          "question": "Which destination is described this way: previously known as Anecho, it is a town in southeastern Togo, lying on the Gulf of Guinea near the border of Benin",
+          "options": [
+            "Badou",
+            "Aneho",
+            "Dapaong",
+            "Kara"
+          ],
+          "correct_index": 1,
+          "explanation": "Aneho: previously known as Anecho, it is a town in southeastern Togo, lying on the Gulf of Guinea near the border of Benin"
+        },
+        {
+          "id": "togo_q03",
+          "question": "Which destination is described this way: the capital of Togo Plateaux region",
+          "options": [
+            "Badou",
+            "Kara",
+            "Atakpamé",
+            "Kpalimé"
+          ],
+          "correct_index": 2,
+          "explanation": "Atakpamé: the capital of Togo Plateaux region"
+        },
+        {
+          "id": "togo_q04",
+          "question": "Which destination is described this way: a town in western Togo near the Ghanaian border, in Plateaux Region",
+          "options": [
+            "Dapaong",
+            "Kara",
+            "Sokodé",
+            "Badou"
+          ],
+          "correct_index": 3,
+          "explanation": "Badou: a town in western Togo near the Ghanaian border, in Plateaux Region"
+        },
+        {
+          "id": "togo_q05",
+          "question": "Which destination is described this way: a city in northern Togo and prefecture seat of Tône in the Savanes Region",
+          "options": [
+            "Dapaong",
+            "Kara",
+            "Kpalimé",
+            "Sokodé"
+          ],
+          "correct_index": 0,
+          "explanation": "Dapaong: a city in northern Togo and prefecture seat of Tône in the Savanes Region"
+        },
+        {
+          "id": "togo_q06",
+          "question": "Which destination is described this way: a city in northern Togo, in Kara Region, 413 km north of Lomé",
+          "options": [
+            "Sokodé",
+            "Kara",
+            "Koutammakou",
+            "Fazao Mafakassa National Park"
+          ],
+          "correct_index": 1,
+          "explanation": "Kara: a city in northern Togo, in Kara Region, 413 km north of Lomé"
+        },
+        {
+          "id": "togo_q07",
+          "question": "Which destination is described this way: a base point for Mont Agou, the highest mountain in the country",
+          "options": [
+            "Sokodé",
+            "Fazao Mafakassa National Park",
+            "Kpalimé",
+            "Kéran National Park"
+          ],
+          "correct_index": 2,
+          "explanation": "Kpalimé: a base point for Mont Agou, the highest mountain in the country"
+        },
+        {
+          "id": "togo_q08",
+          "question": "Which destination is described this way: the second largest city in Togo",
+          "options": [
+            "Koutammakou",
+            "Fazao Mafakassa National Park",
+            "Fosse aux Lions National Park",
+            "Sokodé"
+          ],
+          "correct_index": 3,
+          "explanation": "Sokodé: the second largest city in Togo"
+        },
+        {
+          "id": "togo_q09",
+          "question": "Which destination is described this way: a UNESCO world heritage site where the traditional Batammariba people live in mud tower-houses",
+          "options": [
+            "Koutammakou",
+            "Fazao Mafakassa National Park",
+            "Kéran National Park",
+            "Fosse aux Lions National Park"
+          ],
+          "correct_index": 0,
+          "explanation": "Koutammakou: a UNESCO world heritage site where the traditional Batammariba people live in mud tower-houses"
+        },
+        {
+          "id": "togo_q10",
+          "question": "Which destination is described this way: the largest of three national parks, in Central Togo, near the border with Ghana",
+          "options": [
+            "Fosse aux Lions National Park",
+            "Fazao Mafakassa National Park",
+            "Lomé",
+            "Aneho"
+          ],
+          "correct_index": 1,
+          "explanation": "Fazao Mafakassa National Park: the largest of three national parks, in Central Togo, near the border with Ghana"
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "id": "fact_01",
+      "topic": "Country context",
+      "fact": "In an 1884 treaty signed at Togoville, Germany declared a protectorate over a stretch of territory along the coast and gradually extended its control inland. This became the German colony of Togoland in 1905. After the German defeat during World War I in August 1914 at the hands of British troops (coming from the Gold Coast) and the French troops (coming from Dahomey), Togoland became two League"
+    },
+    {
+      "id": "fact_02",
+      "topic": "Country context",
+      "fact": "Togo's size is just less than 57,000 km² (22,000 sq mi). It has a population of more than 6,600,000 people, which is dependent mainly on agriculture. The mild weather makes for good growing seasons. Togo is a tropical, sub-Saharan nation"
+    },
+    {
+      "id": "fact_03",
+      "topic": "Country context",
+      "fact": "Togo gained its independence from France in 1960. In 1967, Gnassingbé Eyadéma, the former leader of the country, led a successful military coup, after which he became President. Eyadéma was the longest-serving leader in African history (after being president for 38 years) at the time of his death in 2005. In 2005, his son Faure Gnassingbé was elected president. About a third of the population"
+    },
+    {
+      "id": "fact_04",
+      "topic": "Country context",
+      "fact": "In Togo, there are about 40 different ethnic groups, the most numerous of which are the Ewe in the south (46%, although along the south coastline they account for 21% of the population), Kotokoli and Tchamba in the center, and Kabyé in the north (22%). Another classification lists the Uaci or Ouatchis (14%) as a separate ethnic group from the Ewe, which brings the proportion of Ewe down to 32%."
+    },
+    {
+      "id": "fact_05",
+      "topic": "Country context",
+      "fact": "The climate is generally tropical with average temperatures ranging from 27°C on the coast to about 30°C in the northernmost regions, with a dry climate and characteristics of a tropical savanna. To the south there are two seasons of rain (the first between April and July and the second between October and November)"
+    },
+    {
+      "id": "fact_06",
+      "topic": "Country context",
+      "fact": "Highly variable stretching from north to south. Gently rolling savanna in north; central hills; southern plateau; low coastal plain with extensive lagoons and marshes. Highest peak is Mount Agou at 3,235 ft"
+    },
+    {
+      "id": "fact_07",
+      "topic": "Country context",
+      "fact": "Indigenous beliefs 51%, Christianity 29%, Islam 20%"
+    }
+  ],
+  "hotels": [
+    {
+      "id": "base_lome",
+      "name": "Suggested base area: Lomé",
+      "neighborhood": "Lomé",
+      "tier": "Area suggestion, not a hotel listing",
+      "price_night": "Rates and availability vary by property; check providers directly.",
+      "description": "Lomé is one of the guide-listed cities to consider as a base. Compare location, transport and current reviews.",
+      "tips": "Verify current prices and availability with the property or booking provider."
+    },
+    {
+      "id": "base_aneho",
+      "name": "Suggested base area: Aneho",
+      "neighborhood": "Aneho",
+      "tier": "Area suggestion, not a hotel listing",
+      "price_night": "Rates and availability vary by property; check providers directly.",
+      "description": "Aneho is one of the guide-listed cities to consider as a base. Compare location, transport and current reviews.",
+      "tips": "Verify current prices and availability with the property or booking provider."
+    },
+    {
+      "id": "base_atakpame",
+      "name": "Suggested base area: Atakpamé",
+      "neighborhood": "Atakpamé",
+      "tier": "Area suggestion, not a hotel listing",
+      "price_night": "Rates and availability vary by property; check providers directly.",
+      "description": "Atakpamé is one of the guide-listed cities to consider as a base. Compare location, transport and current reviews.",
+      "tips": "Verify current prices and availability with the property or booking provider."
+    }
+  ],
+  "airports": [],
+  "content_sources": [
+    {
+      "id": "wikivoyage_country",
+      "title": "Wikivoyage: Togo country guide and revision history",
+      "publisher": "Wikivoyage contributors",
+      "url": "https://en.wikivoyage.org/wiki/Togo",
+      "history_url": "https://en.wikivoyage.org/w/index.php?title=Togo&action=history",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "changes_made": "Selected entries and descriptions were shortened and structured into an offline guide.",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "wikivoyage_phrasebook",
+      "title": "Wikivoyage phrasebook: French phrasebook",
+      "publisher": "Wikivoyage contributors",
+      "url": "https://en.wikivoyage.org/wiki/French_phrasebook",
+      "history_url": "https://en.wikivoyage.org/w/index.php?title=French_phrasebook&action=history",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "changes_made": "Selected phrasebook entries were shortened and structured for offline use.",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "image_lome",
+      "title": "Wikimedia Commons image: Tribunal de grande instance de Lomé au Togo 4.jpg",
+      "publisher": "Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:Tribunal_de_grande_instance_de_Lom%C3%A9_au_Togo_4.jpg",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "country_metadata_reference",
+      "title": "CountryInfo and pycountry reference data",
+      "publisher": "CountryInfo contributors; pycountry contributors",
+      "url": "https://github.com/porimol/countryinfo",
+      "history_url": "https://github.com/porimol/countryinfo/commits/main",
+      "license": "CountryInfo MIT; ISO reference values from pycountry",
+      "changes_made": "Country currency code, language code and timezone fields copied from packaged reference data; confirm before travel."
+    },
+    {
+      "id": "wikipedia_cuisine",
+      "title": "Wikipedia: Togolese cuisine",
+      "publisher": "Wikipedia contributors",
+      "url": "https://en.wikipedia.org/wiki/Togolese_cuisine",
+      "history_url": "https://en.wikipedia.org/w/index.php?title=Togolese_cuisine&action=history",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "changes_made": "Selected local dish names were structured for the offline guide.",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "image_akpan",
+      "title": "Wikimedia Commons image: Paul akpan.jpg",
+      "publisher": "Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:Paul_akpan.jpg",
+      "checked_on": "2026-12-10"
+    }
+  ]
+}

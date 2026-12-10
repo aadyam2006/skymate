@@ -1,0 +1,715 @@
+{
+  "manifest": {
+    "package_id": "turkmenistan_tu_v1",
+    "destination_id": "turkmenistan",
+    "name": "Turkmenistan",
+    "country": "Turkmenistan",
+    "region": null,
+    "coverage_scope": "country",
+    "version": 3,
+    "schema_version": "1.0.0",
+    "created_at": "2026-12-10T00:00:00Z",
+    "size_bytes": 135168,
+    "checksum_sha256": "cc3c36bad6b8a9a4a39c9e0e5fc5d5fd1d5aeb665c86c74c7b55b0e7c9a56723",
+    "checksum_file": "turkmenistan_tu_v1.sqlite",
+    "capabilities": {
+      "offline_fts": true,
+      "offline_maps": true,
+      "audio_phrases": false
+    },
+    "content_license": "CC BY-SA 4.0 for reused Wikivoyage text; see content_sources for attribution and history links."
+  },
+  "overview": {
+    "tagline": "Turkmenistan: country-wide travel guide",
+    "summary": "Turkmenistan ( Turkmen : Türkmenistan) is one of the most isolated countries in the world and is dubbed as the \"motherland of neutrality\". Formerly a part of the Soviet Union , it is situated in Central Asia and is surrounded by Kazakhstan , Uzbekistan , Afghanistan , and Iran . The country has been a thoroughfare for several empires and cultures; many of Turkmenistan's cities were main points of trade on the Silk Road , linking Eastern and Western civilizations. Three of its cities are UNESCO World Heritage Sites",
+    "currency": {
+      "name": "Turkmenistan New Manat",
+      "code": "TMT",
+      "symbol": "—",
+      "tipping_culture": "Tipping customs vary by service and region; check the bill and ask locally."
+    },
+    "language": "Turkmen, Russian",
+    "timezone": "UTC+05:00",
+    "emergency_numbers": {},
+    "cultural_dos_and_donts": {
+      "dos": [
+        "When entering someone's home, always take off your shoes . Not doing so is considered impolite",
+        "Never show up to someone's home empty handed . A small gift would suffice. Very expensive gifts will be viewed with suspicion",
+        "When visiting someone's house you will usually be offered bread . Be sure to use both of your hands to eat it. Refusing this would reflect poorly on your hosts",
+        "Turkmens (especially women) are incredibly superstitious. Whistling is unacceptable in every Turkmen house. It is commonly believed that whistling will make the owner of the house poor. Turkmens on certain days do not wash, do not cut their nails, do not"
+      ],
+      "donts": [
+        "Do not enter sacred, protected or private areas without permission.",
+        "Check current local travel and safety guidance before setting out."
+      ]
+    }
+  },
+  "landmarks": [
+    {
+      "id": "ashgabat",
+      "name": "Ashgabat",
+      "category": "City in the country guide",
+      "neighborhood": "Turkmenistan",
+      "description": "(Aşgabat) — the capital and largest city in Turkmenistan, with a million inhabitants as of 2022. Known for its dazzling, impressive white marble buildings, the city was completely razed to the ground by a massive earthquake in 1948. It sits about 15 miles north of the Iran-Turkmenistan border",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Turkmenistan",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 37.95,
+        "lng": 58.383333
+      },
+      "image_asset": "images/ashgabat.webp",
+      "image_author": "Bayram A",
+      "image_license": "CC BY-SA 4.0",
+      "image_license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "image_source_url": "https://commons.wikimedia.org/wiki/File:Southern_part_of_Ashgabat.jpg",
+      "image_credit": "Bayram A, CC BY-SA 4.0; “Southern part of Ashgabat.jpg” — https://commons.wikimedia.org/wiki/File:Southern_part_of_Ashgabat.jpg; license: https://creativecommons.org/licenses/by-sa/4.0"
+    },
+    {
+      "id": "balkanabat",
+      "name": "Balkanabat",
+      "category": "City in the country guide",
+      "neighborhood": "Turkmenistan",
+      "description": "(formerly Nebit-Dag) (2004: 140,000 inhabitants)",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Turkmenistan",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 39.511944,
+        "lng": 54.365
+      }
+    },
+    {
+      "id": "dasoguz",
+      "name": "Daşoguz",
+      "category": "City in the country guide",
+      "neighborhood": "Turkmenistan",
+      "description": "(formerly Tashauz) (2004: 210,000 inhabitants)",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Turkmenistan",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 41.816667,
+        "lng": 59.983056
+      }
+    },
+    {
+      "id": "mary",
+      "name": "Mary",
+      "category": "City in the country guide",
+      "neighborhood": "Turkmenistan",
+      "description": "(2004: 160,000 inhabitants)",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Turkmenistan",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 37.6,
+        "lng": 61.833333
+      }
+    },
+    {
+      "id": "turkmenabat",
+      "name": "Türkmenabat",
+      "category": "City in the country guide",
+      "neighborhood": "Turkmenistan",
+      "description": "(2004: 256,000 inhabitants)",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Turkmenistan",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 39.1,
+        "lng": 63.566667
+      }
+    },
+    {
+      "id": "turkmenbashi",
+      "name": "Turkmenbashi",
+      "category": "City in the country guide",
+      "neighborhood": "Turkmenistan",
+      "description": "(Türkmenbaşy) — a beautiful coastal city on the Caspian Sea. It serves as Turkmenistan's main access to the sea and has much of the country's oil refineries",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Turkmenistan",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 40.005539,
+        "lng": 52.993283
+      }
+    },
+    {
+      "id": "darvaza",
+      "name": "Darvaza",
+      "category": "Region in the country guide",
+      "neighborhood": "Turkmenistan",
+      "description": "Probably Turkmenistan's single most famous site, at this spot near the former town of Darvaza, an oil rig accidentally struck a large pocket of natural gas in 1971. The rig collapsed into the cavern, resulting in a large crater filled with fire. It was decided to let the fire burn rather than let the poisonous gas escape into the nearby town. The fire burns to this day and it is popular for its Dantesque atmosphere",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Turkmenistan",
+        "region",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 39.0,
+        "lng": 60.0
+      }
+    },
+    {
+      "id": "altin_depe",
+      "name": "Altin Depe",
+      "category": "Region in the country guide",
+      "neighborhood": "Turkmenistan",
+      "description": "Altin Depe is listed as a destination in the country guide. Check current local visitor information before traveling.",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Turkmenistan",
+        "region",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 36.857917,
+        "lng": 60.432375
+      }
+    },
+    {
+      "id": "anau",
+      "name": "Anau",
+      "category": "Region in the country guide",
+      "neighborhood": "Turkmenistan",
+      "description": "(Anew)",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Turkmenistan",
+        "region",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 37.9,
+        "lng": 58.5
+      }
+    },
+    {
+      "id": "gonur_depe",
+      "name": "Gonur Depe",
+      "category": "Region in the country guide",
+      "neighborhood": "Turkmenistan",
+      "description": "Gonur Depe is listed as a destination in the country guide. Check current local visitor information before traveling.",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Turkmenistan",
+        "region",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 38.213333,
+        "lng": 62.0375
+      }
+    },
+    {
+      "id": "jeitun",
+      "name": "Jeitun",
+      "category": "Region in the country guide",
+      "neighborhood": "Turkmenistan",
+      "description": "Mesolithic settlement on a sand dune in the Kara Kum desert, 30 km north of Ashgabat",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Turkmenistan",
+        "region",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "merv",
+      "name": "Merv",
+      "category": "Region in the country guide",
+      "neighborhood": "Turkmenistan",
+      "description": "with Erk Kala, Giaur Kala, Kyz Kala and Sultan Kala",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Turkmenistan",
+        "region",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 37.662778,
+        "lng": 62.1925
+      }
+    }
+  ],
+  "foods": [
+    {
+      "id": "plov",
+      "name": "plov",
+      "category": "Local food",
+      "description": "Expect distinctly average Russian cuisine in restaurants. As in Uzbekistan , and more central Asian-type fare can be found in markets. If you can find it, try sturgeon from the Caspian Sea, sometimes prepared in a tempura style",
+      "where_to_try": "Look for plov at restaurants and markets in Turkmenistan; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "chorba",
+      "name": "chorba",
+      "category": "Local food",
+      "description": "Meals often start with a soup, as , a meat and vegetable soup. Another national dish is plov , rice with mutton, onions, carrots, spices, raisins, peas or quinces. Manty are steamed dumplings filled with lamb. Ku'urma is lamb, cooked in its own fat. Ichlekli is a meat and onion pie and gutap is a pie filled with meat, potatoes, spinach and pumpkin",
+      "where_to_try": "Look for chorba at restaurants and markets in Turkmenistan; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "manty",
+      "name": "Manty",
+      "category": "Local food",
+      "description": "Meals often start with a soup, as chorba , a meat and vegetable soup. Another national dish is plov , rice with mutton, onions, carrots, spices, raisins, peas or quinces. are steamed dumplings filled with lamb. Ku'urma is lamb, cooked in its own fat. Ichlekli is a meat and onion pie and gutap is a pie filled with meat, potatoes, spinach and pumpkin",
+      "where_to_try": "Look for Manty at restaurants and markets in Turkmenistan; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "ku_urma",
+      "name": "Ku'urma",
+      "category": "Local food",
+      "description": "Meals often start with a soup, as chorba , a meat and vegetable soup. Another national dish is plov , rice with mutton, onions, carrots, spices, raisins, peas or quinces. Manty are steamed dumplings filled with lamb. is lamb, cooked in its own fat. Ichlekli is a meat and onion pie and gutap is a pie filled with meat, potatoes, spinach and pumpkin",
+      "where_to_try": "Look for Ku'urma at restaurants and markets in Turkmenistan; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "ichlekli",
+      "name": "Ichlekli",
+      "category": "Local food",
+      "description": "Meals often start with a soup, as chorba , a meat and vegetable soup. Another national dish is plov , rice with mutton, onions, carrots, spices, raisins, peas or quinces. Manty are steamed dumplings filled with lamb. Ku'urma is lamb, cooked in its own fat. is a meat and onion pie and gutap is a pie filled with meat, potatoes, spinach and pumpkin",
+      "where_to_try": "Look for Ichlekli at restaurants and markets in Turkmenistan; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "gutap",
+      "name": "gutap",
+      "category": "Local food",
+      "description": "Meals often start with a soup, as chorba , a meat and vegetable soup. Another national dish is plov , rice with mutton, onions, carrots, spices, raisins, peas or quinces. Manty are steamed dumplings filled with lamb. Ku'urma is lamb, cooked in its own fat. Ichlekli is a meat and onion pie and is a pie filled with meat, potatoes, spinach and pumpkin",
+      "where_to_try": "Look for gutap at restaurants and markets in Turkmenistan; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "i_lik",
+      "name": "çişlik",
+      "category": "Local food",
+      "description": "çişlik is listed as a local food in the cited cuisine reference. Recipes and ingredients vary by region and cook.",
+      "where_to_try": "Ask at local restaurants or markets; availability varies by region and season.",
+      "dietary_notes": "Ingredients and cross-contact vary by recipe and venue. Ask staff about allergens and preparation.",
+      "source_id": "wikipedia_cuisine"
+    },
+    {
+      "id": "kakmach",
+      "name": "Kakmach",
+      "category": "Local food",
+      "description": "Kakmach is listed as a local food in the cited cuisine reference. Recipes and ingredients vary by region and cook.",
+      "where_to_try": "Ask at local restaurants or markets; availability varies by region and season.",
+      "dietary_notes": "Ingredients and cross-contact vary by recipe and venue. Ask staff about allergens and preparation.",
+      "source_id": "wikipedia_cuisine"
+    }
+  ],
+  "phrases": [
+    {
+      "id": "phrase_a_a",
+      "category": "Travel basics",
+      "english": "A a",
+      "translated": "like f a ther",
+      "phonetic": " IPA : a ",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_e_e",
+      "category": "Travel basics",
+      "english": "E e",
+      "translated": "like b e d",
+      "phonetic": " IPA : ɛ ",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_i_i",
+      "category": "Travel basics",
+      "english": "I i",
+      "translated": "like s i ck",
+      "phonetic": " IPA : ɪ ",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_o_o",
+      "category": "Travel basics",
+      "english": "O o",
+      "translated": "like t oe",
+      "phonetic": " IPA : o ",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_u_u",
+      "category": "Travel basics",
+      "english": "U u",
+      "translated": "like w oo d",
+      "phonetic": " IPA : ʊ ",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_y_y",
+      "category": "Travel basics",
+      "english": "Y y",
+      "translated": "like ros e s",
+      "phonetic": " IPA : ɯ ",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_b_b",
+      "category": "Travel basics",
+      "english": "B b",
+      "translated": "like b oat",
+      "phonetic": "like b oat",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_d_d",
+      "category": "Travel basics",
+      "english": "D d",
+      "translated": "like d og",
+      "phonetic": "like d og",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_j_j",
+      "category": "Travel basics",
+      "english": "J j",
+      "translated": "like j olt",
+      "phonetic": "like j olt",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_z_z",
+      "category": "Travel basics",
+      "english": "Z z",
+      "translated": "like th en",
+      "phonetic": "like th en",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_f_f",
+      "category": "Travel basics",
+      "english": "F f",
+      "translated": "like f ollow",
+      "phonetic": "like f ollow",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_g_g",
+      "category": "Travel basics",
+      "english": "G g",
+      "translated": "like a g o",
+      "phonetic": "like a g o",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    }
+  ],
+  "quizzes": [
+    {
+      "id": "turkmenistan_country_quiz_v1",
+      "title": "Turkmenistan Places and Phrases Quiz",
+      "difficulty": "easy",
+      "questions": [
+        {
+          "id": "turkmenistan_q01",
+          "question": "Which destination is described this way: (Aşgabat) — the capital and largest city in Turkmenistan, with a million inhabitants as of 2022. Known for its dazzling, impressive white marble buildings, the city was completely razed to the ground by a massive earthquake in 1948. It sits about 15 miles north of the Iran-Turkmenistan border",
+          "options": [
+            "Ashgabat",
+            "Balkanabat",
+            "Daşoguz",
+            "Mary"
+          ],
+          "correct_index": 0,
+          "explanation": "Ashgabat: (Aşgabat) — the capital and largest city in Turkmenistan, with a million inhabitants as of 2022. Known for its dazzling, impressive white marble buildings, the city was completely razed to the ground by a massive earthquake in 1948. It sits about 15 miles north of the Iran-Turkmenistan border"
+        },
+        {
+          "id": "turkmenistan_q02",
+          "question": "Which destination is described this way: (formerly Nebit-Dag) (2004: 140,000 inhabitants)",
+          "options": [
+            "Mary",
+            "Balkanabat",
+            "Türkmenabat",
+            "Turkmenbashi"
+          ],
+          "correct_index": 1,
+          "explanation": "Balkanabat: (formerly Nebit-Dag) (2004: 140,000 inhabitants)"
+        },
+        {
+          "id": "turkmenistan_q03",
+          "question": "Which destination is described this way: (formerly Tashauz) (2004: 210,000 inhabitants)",
+          "options": [
+            "Mary",
+            "Turkmenbashi",
+            "Daşoguz",
+            "Darvaza"
+          ],
+          "correct_index": 2,
+          "explanation": "Daşoguz: (formerly Tashauz) (2004: 210,000 inhabitants)"
+        },
+        {
+          "id": "turkmenistan_q04",
+          "question": "Which destination is described this way: (2004: 160,000 inhabitants)",
+          "options": [
+            "Türkmenabat",
+            "Turkmenbashi",
+            "Altin Depe",
+            "Mary"
+          ],
+          "correct_index": 3,
+          "explanation": "Mary: (2004: 160,000 inhabitants)"
+        },
+        {
+          "id": "turkmenistan_q05",
+          "question": "Which destination is described this way: (2004: 256,000 inhabitants)",
+          "options": [
+            "Türkmenabat",
+            "Turkmenbashi",
+            "Darvaza",
+            "Altin Depe"
+          ],
+          "correct_index": 0,
+          "explanation": "Türkmenabat: (2004: 256,000 inhabitants)"
+        },
+        {
+          "id": "turkmenistan_q06",
+          "question": "Which destination is described this way: (Türkmenbaşy) — a beautiful coastal city on the Caspian Sea. It serves as Turkmenistan's main access to the sea and has much of the country's oil refineries",
+          "options": [
+            "Altin Depe",
+            "Turkmenbashi",
+            "Anau",
+            "Gonur Depe"
+          ],
+          "correct_index": 1,
+          "explanation": "Turkmenbashi: (Türkmenbaşy) — a beautiful coastal city on the Caspian Sea. It serves as Turkmenistan's main access to the sea and has much of the country's oil refineries"
+        },
+        {
+          "id": "turkmenistan_q07",
+          "question": "Which destination is described this way: Probably Turkmenistan's single most famous site, at this spot near the former town of Darvaza, an oil rig accidentally struck a large pocket of natural gas in 1971. The rig collapsed into the cavern, resulting in a large crater filled with fire. It was decided to let the fire burn rather than let the poisonous gas escape into the nearby town. The fire burns to this day and it is popular for its Dantesque atmosphere",
+          "options": [
+            "Altin Depe",
+            "Gonur Depe",
+            "Darvaza",
+            "Jeitun"
+          ],
+          "correct_index": 2,
+          "explanation": "Darvaza: Probably Turkmenistan's single most famous site, at this spot near the former town of Darvaza, an oil rig accidentally struck a large pocket of natural gas in 1971. The rig collapsed into the cavern, resulting in a large crater filled with fire. It was decided to let the fire burn rather than let the poisonous gas escape into the nearby town. The fire burns to this day and it is popular for its Dantesque atmosphere"
+        },
+        {
+          "id": "turkmenistan_q08",
+          "question": "Which destination is described this way: Altin Depe is listed as a destination in the country guide. Check current local visitor information before traveling.",
+          "options": [
+            "Anau",
+            "Gonur Depe",
+            "Merv",
+            "Altin Depe"
+          ],
+          "correct_index": 3,
+          "explanation": "Altin Depe: Altin Depe is listed as a destination in the country guide. Check current local visitor information before traveling."
+        },
+        {
+          "id": "turkmenistan_q09",
+          "question": "Which destination is described this way: (Anew)",
+          "options": [
+            "Anau",
+            "Gonur Depe",
+            "Jeitun",
+            "Merv"
+          ],
+          "correct_index": 0,
+          "explanation": "Anau: (Anew)"
+        },
+        {
+          "id": "turkmenistan_q10",
+          "question": "Which destination is described this way: Gonur Depe is listed as a destination in the country guide. Check current local visitor information before traveling.",
+          "options": [
+            "Merv",
+            "Gonur Depe",
+            "Ashgabat",
+            "Balkanabat"
+          ],
+          "correct_index": 1,
+          "explanation": "Gonur Depe: Gonur Depe is listed as a destination in the country guide. Check current local visitor information before traveling."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "id": "fact_01",
+      "topic": "Country context",
+      "fact": "North Korea may get all the press, but even the Kim Family's cult of personality fades when compared to the surreal totalitarian state set up by Turkmenistan's former president, Saparmurat Niyazov"
+    },
+    {
+      "id": "fact_02",
+      "topic": "Country context",
+      "fact": "Turkmenistan is known for its extravagant prices, over-the-top bureaucracy, and hard-to-get visas. Tourism is not a priority for the government, and you are likely to be closely observed by the authorities curious as to what you're doing in the country"
+    },
+    {
+      "id": "fact_03",
+      "topic": "Country context",
+      "fact": "The Turkmens, the natives of Turkmenistan, have their roots to the Oghuz Turks, a nomadic clan from the Altai region. Having previously been under Persian rule , Turkmenistan was annexed by the Russian Empire in 1881 and became an indigenized Soviet republic during the 20th century"
+    },
+    {
+      "id": "fact_04",
+      "topic": "Country context",
+      "fact": "Turkmenistan became an independent nation on 27 October 1991 after the dissolution of the Soviet Union . The former head of Turkmenistan's Communist Party at the time of independence, Saparmurat Niyazov , was elected president of the newly independent nation"
+    },
+    {
+      "id": "fact_05",
+      "topic": "Country context",
+      "fact": "Niyazov was widely regarded as one of the world's most eccentric and repressive dictators of his time. He adopted the title Turkmenbashi (\"Father of All Turkmen\"), renamed the city of Krasnovodsk to Turkmenbashi , built a 15-meter tall golden statue that rotates to face the sun in the capital city, and renamed the months and the days of the week. One of the most glaring and controversial aspects"
+    },
+    {
+      "id": "fact_06",
+      "topic": "Country context",
+      "fact": "In addition, Niyazov issued decrees that banned lip-syncing, ballet, long hair, video games, and golden tooth caps, closed libraries and hospitals outside the capital city, among other things. Despite all these grandiose gestures, Niyazov pretended to remain modest and once said, \"I'm personally against seeing my pictures and statues in the streets, but it's what the people want.\""
+    },
+    {
+      "id": "fact_07",
+      "topic": "Country context",
+      "fact": "On December 21, 2006, Niyazov abruptly died of a heart attack, the only president in the country's history to die in office"
+    },
+    {
+      "id": "fact_08",
+      "topic": "Country context",
+      "fact": "Gurbanguly Berdimuhamedow, a dentist by profession and a high ranking official in Niyazov's government, became the country's second president after Niyazov's death"
+    }
+  ],
+  "hotels": [
+    {
+      "id": "base_ashgabat",
+      "name": "Suggested base area: Ashgabat",
+      "neighborhood": "Ashgabat",
+      "tier": "Area suggestion, not a hotel listing",
+      "price_night": "Rates and availability vary by property; check providers directly.",
+      "description": "Ashgabat is one of the guide-listed cities to consider as a base. Compare location, transport and current reviews.",
+      "tips": "Verify current prices and availability with the property or booking provider."
+    },
+    {
+      "id": "base_balkanabat",
+      "name": "Suggested base area: Balkanabat",
+      "neighborhood": "Balkanabat",
+      "tier": "Area suggestion, not a hotel listing",
+      "price_night": "Rates and availability vary by property; check providers directly.",
+      "description": "Balkanabat is one of the guide-listed cities to consider as a base. Compare location, transport and current reviews.",
+      "tips": "Verify current prices and availability with the property or booking provider."
+    },
+    {
+      "id": "base_dasoguz",
+      "name": "Suggested base area: Daşoguz",
+      "neighborhood": "Daşoguz",
+      "tier": "Area suggestion, not a hotel listing",
+      "price_night": "Rates and availability vary by property; check providers directly.",
+      "description": "Daşoguz is one of the guide-listed cities to consider as a base. Compare location, transport and current reviews.",
+      "tips": "Verify current prices and availability with the property or booking provider."
+    }
+  ],
+  "airports": [],
+  "content_sources": [
+    {
+      "id": "wikivoyage_country",
+      "title": "Wikivoyage: Turkmenistan country guide and revision history",
+      "publisher": "Wikivoyage contributors",
+      "url": "https://en.wikivoyage.org/wiki/Turkmenistan",
+      "history_url": "https://en.wikivoyage.org/w/index.php?title=Turkmenistan&action=history",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "changes_made": "Selected entries and descriptions were shortened and structured into an offline guide.",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "wikivoyage_phrasebook",
+      "title": "Wikivoyage phrasebook: Turkmen phrasebook",
+      "publisher": "Wikivoyage contributors",
+      "url": "https://en.wikivoyage.org/wiki/Turkmen_phrasebook",
+      "history_url": "https://en.wikivoyage.org/w/index.php?title=Turkmen_phrasebook&action=history",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "changes_made": "Selected phrasebook entries were shortened and structured for offline use.",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "image_ashgabat",
+      "title": "Wikimedia Commons image: Southern part of Ashgabat.jpg",
+      "publisher": "Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:Southern_part_of_Ashgabat.jpg",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "country_metadata_reference",
+      "title": "CountryInfo and pycountry reference data",
+      "publisher": "CountryInfo contributors; pycountry contributors",
+      "url": "https://github.com/porimol/countryinfo",
+      "history_url": "https://github.com/porimol/countryinfo/commits/main",
+      "license": "CountryInfo MIT; ISO reference values from pycountry",
+      "changes_made": "Country currency code, language code and timezone fields copied from packaged reference data; confirm before travel."
+    },
+    {
+      "id": "wikipedia_cuisine",
+      "title": "Wikipedia: Turkmen cuisine",
+      "publisher": "Wikipedia contributors",
+      "url": "https://en.wikipedia.org/wiki/Turkmen_cuisine",
+      "history_url": "https://en.wikipedia.org/w/index.php?title=Turkmen_cuisine&action=history",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "changes_made": "Selected local dish names were structured for the offline guide.",
+      "checked_on": "2026-12-10"
+    }
+  ]
+}

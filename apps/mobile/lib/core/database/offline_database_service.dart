@@ -225,6 +225,18 @@ class OfflineDatabaseService {
         normalizedQuery.contains('street food');
     if (asksForFood) {
       final foods = await db.query('foods', limit: limit);
+      if (foods.isEmpty) {
+        return [
+          {
+            'entity_type': 'guide_note',
+            'entity_id': 'food_not_verified',
+            'title': 'Food details are not in this offline pack yet',
+            'body':
+                'This guide does not have verified local dishes for ${destinationName}. Check a local tourism source or ask a restaurant about regional specialties and ingredients.',
+            'tags': 'food cuisine offline guide note',
+          }
+        ];
+      }
       return foods
           .map((row) => <String, dynamic>{
                 'entity_type': 'food',
@@ -293,6 +305,16 @@ class OfflineDatabaseService {
                 })
             .toList();
       }
+      return [
+        {
+          'entity_type': 'guide_note',
+          'entity_id': 'phrases_not_available',
+          'title': 'Phrases are not available in this offline pack yet',
+          'body':
+              'I do not have a verified translation for ${destinationName} in this guide. Ask a local speaker or use a trusted translation resource when you have a connection.',
+          'tags': 'phrase translation language offline guide note',
+        }
+      ];
     }
 
     // Route common travel questions to the full records in the bundled guide.
@@ -322,6 +344,18 @@ class OfflineDatabaseService {
       'airport transfer'
     ])) {
       final airports = await db.query('airports', limit: limit);
+      if (airports.isEmpty) {
+        return [
+          {
+            'entity_type': 'guide_note',
+            'entity_id': 'airport_not_verified',
+            'title': 'Airport details are not verified in this offline pack',
+            'body':
+                'I do not have verified terminal, transport or fare details for ${destinationName}. Check the airport’s official website or information desk before travelling.',
+            'tags': 'airport flight terminal transfer offline guide note',
+          }
+        ];
+      }
       return airports
           .map((row) => <String, dynamic>{
                 'entity_type': 'airport',
@@ -366,8 +400,11 @@ class OfflineDatabaseService {
             'entity_type': 'emergency',
             'entity_id': 'emergency_contacts',
             'title': 'Emergency contacts',
-            'body':
-                contacts.entries.map((e) => '${e.key}: ${e.value}').join(' • '),
+            'body': contacts.isEmpty
+                ? 'Emergency numbers are not verified in this offline pack for ${destinationName}. Ask hotel or airport staff, or check an official local government source.'
+                : contacts.entries
+                    .map((e) => '${e.key}: ${e.value}')
+                    .join(' • '),
             'tags': 'emergency police ambulance safety',
           });
         }

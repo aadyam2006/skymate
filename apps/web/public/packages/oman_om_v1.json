@@ -1,0 +1,726 @@
+{
+  "manifest": {
+    "package_id": "oman_om_v1",
+    "destination_id": "oman",
+    "name": "Oman",
+    "country": "Oman",
+    "region": null,
+    "coverage_scope": "country",
+    "version": 4,
+    "schema_version": "1.0.0",
+    "created_at": "2026-12-10T00:00:00Z",
+    "size_bytes": 126976,
+    "checksum_sha256": "515ce99b4c3bf3005a757495b47cfd67fd9bb93c087bb5dd90409911f56d6d1f",
+    "checksum_file": "oman_om_v1.sqlite",
+    "capabilities": {
+      "offline_fts": true,
+      "offline_maps": true,
+      "audio_phrases": false
+    },
+    "content_license": "CC BY-SA 4.0 for reused Wikivoyage text; see content_sources for attribution and history links."
+  },
+  "overview": {
+    "tagline": "Oman: country-wide travel guide",
+    "summary": "The Sultanate of Oman ( Arabic : سلطنة عُمان ) is on the eastern side of the Arabian Peninsula . Under the radar of most visitors to the Gulf, Oman is peaceful and prosperous, with amazing natural sights and hospitable people",
+    "currency": {
+      "name": "Rial Omani",
+      "code": "OMR",
+      "symbol": "—",
+      "tipping_culture": "Tipping customs vary by service and region; check the bill and ask locally."
+    },
+    "language": "Arabic",
+    "timezone": "UTC+04:00",
+    "emergency_numbers": {},
+    "cultural_dos_and_donts": {
+      "dos": [
+        "Follow posted guidance at cultural, religious and protected sites.",
+        "Ask permission before photographing people or private places."
+      ],
+      "donts": [
+        "Do not enter sacred, protected or private areas without permission.",
+        "Check current local travel and safety guidance before setting out."
+      ]
+    }
+  },
+  "landmarks": [
+    {
+      "id": "muscat",
+      "name": "Muscat",
+      "category": "City in the country guide",
+      "neighborhood": "Oman",
+      "description": "the historic capital and largest city",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Oman",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 23.613889,
+        "lng": 58.592222
+      },
+      "image_asset": "images/muscat.webp",
+      "image_author": "Dr. Ondřej Havelka (cestovatel)",
+      "image_license": "CC BY 4.0",
+      "image_license_url": "https://creativecommons.org/licenses/by/4.0",
+      "image_source_url": "https://commons.wikimedia.org/wiki/File:Al_Alam_Palace,_Muscat.jpg",
+      "image_credit": "Dr. Ondřej Havelka (cestovatel), CC BY 4.0; “Al Alam Palace, Muscat.jpg” — https://commons.wikimedia.org/wiki/File:Al_Alam_Palace,_Muscat.jpg; license: https://creativecommons.org/licenses/by/4.0"
+    },
+    {
+      "id": "bahla",
+      "name": "Bahla",
+      "category": "City in the country guide",
+      "neighborhood": "Oman",
+      "description": "oasis town which is home to a UNESCO World Heritage Site",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Oman",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 22.966667,
+        "lng": 57.3
+      }
+    },
+    {
+      "id": "buraimi",
+      "name": "Buraimi",
+      "category": "City in the country guide",
+      "neighborhood": "Oman",
+      "description": "border crossing town adjacent to Al Ain in the United Arab Emirates",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Oman",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 24.25,
+        "lng": 55.783333
+      }
+    },
+    {
+      "id": "ibra",
+      "name": "Ibra",
+      "category": "City in the country guide",
+      "neighborhood": "Oman",
+      "description": "gateway to the Wahiba Sands",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Oman",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 22.683333,
+        "lng": 58.55
+      }
+    },
+    {
+      "id": "matrah",
+      "name": "Matrah",
+      "category": "City in the country guide",
+      "neighborhood": "Oman",
+      "description": "adjoining the capital city and just as historic",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Oman",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "nizwa",
+      "name": "Nizwa",
+      "category": "City in the country guide",
+      "neighborhood": "Oman",
+      "description": "contains one of the best-known forts in Oman",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Oman",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 22.933333,
+        "lng": 57.533333
+      }
+    },
+    {
+      "id": "salalah",
+      "name": "Salalah",
+      "category": "City in the country guide",
+      "neighborhood": "Oman",
+      "description": "the south, which is almost tropical at the time of the Kareef",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Oman",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 17.019722,
+        "lng": 54.089722
+      }
+    },
+    {
+      "id": "sohar",
+      "name": "Sohar",
+      "category": "City in the country guide",
+      "neighborhood": "Oman",
+      "description": "one of the legendary homes of Sindbad",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Oman",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 24.342,
+        "lng": 56.729889
+      }
+    },
+    {
+      "id": "sur",
+      "name": "Sur",
+      "category": "City in the country guide",
+      "neighborhood": "Oman",
+      "description": "where dhows are still made by hand",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Oman",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 22.566667,
+        "lng": 59.528889
+      }
+    },
+    {
+      "id": "hajar_mountains",
+      "name": "Hajar Mountains",
+      "category": "Region in the country guide",
+      "neighborhood": "Oman",
+      "description": "a majestic range, the highest in the Arabian Peninsula, which stretches into the United Arab Emirates",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Oman",
+        "region",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 23.214861,
+        "lng": 57.275189
+      }
+    },
+    {
+      "id": "madha",
+      "name": "Madha",
+      "category": "Region in the country guide",
+      "neighborhood": "Oman",
+      "description": "tiny exclave of Oman completely surrounded by the United Arab Emirates",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Oman",
+        "region",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 25.284444,
+        "lng": 56.333056
+      }
+    },
+    {
+      "id": "masirah_island",
+      "name": "Masirah Island",
+      "category": "Region in the country guide",
+      "neighborhood": "Oman",
+      "description": "a real desert island experience awaits on this haven for turtles and other wildlife",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Oman",
+        "region",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 20.471111,
+        "lng": 58.815278
+      }
+    }
+  ],
+  "foods": [
+    {
+      "id": "harees",
+      "name": "Harees",
+      "category": "Local food",
+      "description": "Harees is listed as a local food in the cited cuisine reference. Recipes and ingredients vary by region and cook.",
+      "where_to_try": "Ask at local restaurants or markets; availability varies by region and season.",
+      "dietary_notes": "Ingredients and cross-contact vary by recipe and venue. Ask staff about allergens and preparation.",
+      "source_id": "wikipedia_cuisine",
+      "image_asset": "images/harees.webp",
+      "image_author": "Prime Minister's Office",
+      "image_license": "GODL-India",
+      "image_license_url": "https://data.gov.in/sites/default/files/Gazette_Notification_OGDL.pdf",
+      "image_source_url": "https://commons.wikimedia.org/wiki/File:H._M._M._Harees.jpg",
+      "image_credit": "Prime Minister's Office, GODL-India; “H. M. M. Harees.jpg” — https://commons.wikimedia.org/wiki/File:H._M._M._Harees.jpg; license: https://data.gov.in/sites/default/files/Gazette_Notification_OGDL.pdf"
+    },
+    {
+      "id": "kahwa",
+      "name": "Kahwa",
+      "category": "Local food",
+      "description": "Kahwa is listed as a local food in the cited cuisine reference. Recipes and ingredients vary by region and cook.",
+      "where_to_try": "Ask at local restaurants or markets; availability varies by region and season.",
+      "dietary_notes": "Ingredients and cross-contact vary by recipe and venue. Ask staff about allergens and preparation.",
+      "source_id": "wikipedia_cuisine"
+    },
+    {
+      "id": "kebab",
+      "name": "Kebab",
+      "category": "Local food",
+      "description": "Kebab is listed as a local food in the cited cuisine reference. Recipes and ingredients vary by region and cook.",
+      "where_to_try": "Ask at local restaurants or markets; availability varies by region and season.",
+      "dietary_notes": "Ingredients and cross-contact vary by recipe and venue. Ask staff about allergens and preparation.",
+      "source_id": "wikipedia_cuisine"
+    },
+    {
+      "id": "kingfish",
+      "name": "kingfish",
+      "category": "Local food",
+      "description": "kingfish is listed as a local food in the cited cuisine reference. Recipes and ingredients vary by region and cook.",
+      "where_to_try": "Ask at local restaurants or markets; availability varies by region and season.",
+      "dietary_notes": "Ingredients and cross-contact vary by recipe and venue. Ask staff about allergens and preparation.",
+      "source_id": "wikipedia_cuisine"
+    },
+    {
+      "id": "machboos",
+      "name": "Machboos",
+      "category": "Local food",
+      "description": "Machboos is listed as a local food in the cited cuisine reference. Recipes and ingredients vary by region and cook.",
+      "where_to_try": "Ask at local restaurants or markets; availability varies by region and season.",
+      "dietary_notes": "Ingredients and cross-contact vary by recipe and venue. Ask staff about allergens and preparation.",
+      "source_id": "wikipedia_cuisine"
+    },
+    {
+      "id": "tripe",
+      "name": "tripe",
+      "category": "Local food",
+      "description": "tripe is listed as a local food in the cited cuisine reference. Recipes and ingredients vary by region and cook.",
+      "where_to_try": "Ask at local restaurants or markets; availability varies by region and season.",
+      "dietary_notes": "Ingredients and cross-contact vary by recipe and venue. Ask staff about allergens and preparation.",
+      "source_id": "wikipedia_cuisine"
+    },
+    {
+      "id": "eggplant",
+      "name": "eggplant",
+      "category": "Local food",
+      "description": "eggplant is listed as a local food in the cited cuisine reference. Recipes and ingredients vary by region and cook.",
+      "where_to_try": "Ask at local restaurants or markets; availability varies by region and season.",
+      "dietary_notes": "Ingredients and cross-contact vary by recipe and venue. Ask staff about allergens and preparation.",
+      "source_id": "wikipedia_cuisine"
+    },
+    {
+      "id": "halwa",
+      "name": "halwa",
+      "category": "Local food",
+      "description": "halwa is listed as a local food in the cited cuisine reference. Recipes and ingredients vary by region and cook.",
+      "where_to_try": "Ask at local restaurants or markets; availability varies by region and season.",
+      "dietary_notes": "Ingredients and cross-contact vary by recipe and venue. Ask staff about allergens and preparation.",
+      "source_id": "wikipedia_cuisine"
+    }
+  ],
+  "phrases": [
+    {
+      "id": "phrase_hello_informal",
+      "category": "Basics",
+      "english": "Hello (informal)",
+      "translated": "سَلاَم ( salām ) , مَرْحَبًا",
+      "phonetic": "( salām )",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_peace_be_with_you_formal",
+      "category": "Basics",
+      "english": "Peace be with you. (formal)",
+      "translated": "السَّلَامُ عَلَيْكُمْ",
+      "phonetic": "( 'as-salaamu 'alaikum )",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_how_are_you",
+      "category": "Basics",
+      "english": "How are you?",
+      "translated": "كيف حالك؟ kayfa haalak? (male singular) kayfa haalik? (female singular) kayfa haalukum?",
+      "phonetic": "kayfa haalak? (male singular)",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_leave_me_alone",
+      "category": "Problems",
+      "english": "Leave me alone",
+      "translated": "اتركني / اتركيني utrukni (to a male) / utrukiini",
+      "phonetic": "utrukni",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_turn_left",
+      "category": "Transportation",
+      "english": "Turn left",
+      "translated": "لف يسار lif yassar",
+      "phonetic": "لف يسار lif yassar",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_turn_right",
+      "category": "Transportation",
+      "english": "Turn right",
+      "translated": "لف يمين lif yameen",
+      "phonetic": "لف يمين lif yameen",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_straight_ahead",
+      "category": "Transportation",
+      "english": "straight ahead",
+      "translated": "على طول Ala Tool (Egyptian) or illal amaama الى الامام; dughri (Jordan); quduman",
+      "phonetic": "general",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_wait_or_stay",
+      "category": "Transportation",
+      "english": "Wait or Stay",
+      "translated": "انتظر",
+      "phonetic": "intadhir",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_show_me",
+      "category": "Transportation",
+      "english": "Show me",
+      "translated": "ارني",
+      "phonetic": "areni",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_to_or_at_a_place",
+      "category": "Transportation",
+      "english": "to or at ( a place )",
+      "translated": "الى ilah",
+      "phonetic": "الى ilah",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_wait_one_minute",
+      "category": "Transportation",
+      "english": "Wait one minute",
+      "translated": "إنتظر دقيقه واحده intadhir daqeeqa waaheda",
+      "phonetic": "إنتظر دقيقه واحده intadhir daqeeqa waaheda",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_just_a_moment",
+      "category": "Transportation",
+      "english": "Just a moment",
+      "translated": "لحظة /laH-dha",
+      "phonetic": "لحظة /laH-dha",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    }
+  ],
+  "quizzes": [
+    {
+      "id": "oman_country_quiz_v1",
+      "title": "Oman Places and Phrases Quiz",
+      "difficulty": "easy",
+      "questions": [
+        {
+          "id": "oman_q01",
+          "question": "Which destination is described this way: the historic capital and largest city",
+          "options": [
+            "Muscat",
+            "Bahla",
+            "Buraimi",
+            "Ibra"
+          ],
+          "correct_index": 0,
+          "explanation": "Muscat: the historic capital and largest city"
+        },
+        {
+          "id": "oman_q02",
+          "question": "Which destination is described this way: oasis town which is home to a UNESCO World Heritage Site",
+          "options": [
+            "Ibra",
+            "Bahla",
+            "Matrah",
+            "Nizwa"
+          ],
+          "correct_index": 1,
+          "explanation": "Bahla: oasis town which is home to a UNESCO World Heritage Site"
+        },
+        {
+          "id": "oman_q03",
+          "question": "Which destination is described this way: border crossing town adjacent to Al Ain in the United Arab Emirates",
+          "options": [
+            "Ibra",
+            "Nizwa",
+            "Buraimi",
+            "Salalah"
+          ],
+          "correct_index": 2,
+          "explanation": "Buraimi: border crossing town adjacent to Al Ain in the United Arab Emirates"
+        },
+        {
+          "id": "oman_q04",
+          "question": "Which destination is described this way: gateway to the Wahiba Sands",
+          "options": [
+            "Matrah",
+            "Nizwa",
+            "Sohar",
+            "Ibra"
+          ],
+          "correct_index": 3,
+          "explanation": "Ibra: gateway to the Wahiba Sands"
+        },
+        {
+          "id": "oman_q05",
+          "question": "Which destination is described this way: adjoining the capital city and just as historic",
+          "options": [
+            "Matrah",
+            "Nizwa",
+            "Salalah",
+            "Sohar"
+          ],
+          "correct_index": 0,
+          "explanation": "Matrah: adjoining the capital city and just as historic"
+        },
+        {
+          "id": "oman_q06",
+          "question": "Which destination is described this way: contains one of the best-known forts in Oman",
+          "options": [
+            "Sohar",
+            "Nizwa",
+            "Sur",
+            "Hajar Mountains"
+          ],
+          "correct_index": 1,
+          "explanation": "Nizwa: contains one of the best-known forts in Oman"
+        },
+        {
+          "id": "oman_q07",
+          "question": "Which destination is described this way: the south, which is almost tropical at the time of the Kareef",
+          "options": [
+            "Sohar",
+            "Hajar Mountains",
+            "Salalah",
+            "Madha"
+          ],
+          "correct_index": 2,
+          "explanation": "Salalah: the south, which is almost tropical at the time of the Kareef"
+        },
+        {
+          "id": "oman_q08",
+          "question": "Which destination is described this way: one of the legendary homes of Sindbad",
+          "options": [
+            "Sur",
+            "Hajar Mountains",
+            "Masirah Island",
+            "Sohar"
+          ],
+          "correct_index": 3,
+          "explanation": "Sohar: one of the legendary homes of Sindbad"
+        },
+        {
+          "id": "oman_q09",
+          "question": "Which destination is described this way: where dhows are still made by hand",
+          "options": [
+            "Sur",
+            "Hajar Mountains",
+            "Madha",
+            "Masirah Island"
+          ],
+          "correct_index": 0,
+          "explanation": "Sur: where dhows are still made by hand"
+        },
+        {
+          "id": "oman_q10",
+          "question": "Which destination is described this way: a majestic range, the highest in the Arabian Peninsula, which stretches into the United Arab Emirates",
+          "options": [
+            "Masirah Island",
+            "Hajar Mountains",
+            "Muscat",
+            "Bahla"
+          ],
+          "correct_index": 1,
+          "explanation": "Hajar Mountains: a majestic range, the highest in the Arabian Peninsula, which stretches into the United Arab Emirates"
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "id": "fact_01",
+      "topic": "Country context",
+      "fact": "Until Sultan Qaboos bin Said exiled his father, the previous Sultan, in 1970, Oman was an under-developed nation, almost completely closed to visitors and badly manipulated by the British, although never annexed. After the accession of Qaboos, education, public works and tourism took off throughout Oman"
+    },
+    {
+      "id": "fact_02",
+      "topic": "Country context",
+      "fact": "Omanis are friendly people and very helpful to visitors. In turn, tourists should respect the ways and traditions of the Omani people"
+    },
+    {
+      "id": "fact_03",
+      "topic": "Country context",
+      "fact": "Omanis are proud of their country's rapid progress and of their heritage as one of the great seafaring nations. Excellent schools and hospitals, good governance, and on-going infrastructure improvements are all important characteristics of this once introverted and closed nation"
+    },
+    {
+      "id": "fact_04",
+      "topic": "Country context",
+      "fact": "The oldest known human settlement in Oman dates to the Stone Age"
+    },
+    {
+      "id": "fact_05",
+      "topic": "Country context",
+      "fact": "Sumerian tablets refer to a country called Magan, a name thought to refer to Oman's ancient copper mines. The present-day name of the country is believed to originate from the Arab tribes who migrated to its territory from the Uman region of Yemen . Many tribes settled in Oman making a living by fishing, herding or stock breeding and some present day Omani families are able to trace their"
+    },
+    {
+      "id": "fact_06",
+      "topic": "Country context",
+      "fact": "From the 6th century BCE to the arrival of Islam in the 7th century CE, Oman was controlled or influenced by three Persian dynasties: the Achaemenids, Parthians and Sassanids. By about 250 BCE the Parthian dynasty brought the Persian Gulf under their control and extended their influence as far as Oman and established garrisons in Oman. In the third century CE the Sassanids succeeded the Parthians"
+    },
+    {
+      "id": "fact_07",
+      "topic": "Country context",
+      "fact": "Centuries after the rise of Islam, Oman became a sultanate under a maritime empire and maintained links with the Portuguese and British Empires . In the 19th century, the Omani Empire reached its height under Sayyid Said bin Sultan, extending to places corresponding to the modern United Arab Emirates , Southern Iran and Zanzibar . The Empire however, soon fell into internal strife after he died,"
+    },
+    {
+      "id": "fact_08",
+      "topic": "Country context",
+      "fact": "In 1962, Oman was recognized as a sovereign country by the United Kingdom. In 1970, Sultan Qaboos ibn Said overthrew his despotic and increasingly paranoid father Said bin Taimur with the aid of the United Kingdom. Utilizing oil resources and Western diplomatic support, Qaboos under his modernizing but authoritarian administration, managed to increase Oman's GDP, standard of living, literacy rate"
+    }
+  ],
+  "hotels": [
+    {
+      "id": "base_muscat",
+      "name": "Suggested base area: Muscat",
+      "neighborhood": "Muscat",
+      "tier": "Area suggestion, not a hotel listing",
+      "price_night": "Rates and availability vary by property; check providers directly.",
+      "description": "Muscat is one of the guide-listed cities to consider as a base. Compare location, transport and current reviews.",
+      "tips": "Verify current prices and availability with the property or booking provider."
+    },
+    {
+      "id": "base_bahla",
+      "name": "Suggested base area: Bahla",
+      "neighborhood": "Bahla",
+      "tier": "Area suggestion, not a hotel listing",
+      "price_night": "Rates and availability vary by property; check providers directly.",
+      "description": "Bahla is one of the guide-listed cities to consider as a base. Compare location, transport and current reviews.",
+      "tips": "Verify current prices and availability with the property or booking provider."
+    },
+    {
+      "id": "base_buraimi",
+      "name": "Suggested base area: Buraimi",
+      "neighborhood": "Buraimi",
+      "tier": "Area suggestion, not a hotel listing",
+      "price_night": "Rates and availability vary by property; check providers directly.",
+      "description": "Buraimi is one of the guide-listed cities to consider as a base. Compare location, transport and current reviews.",
+      "tips": "Verify current prices and availability with the property or booking provider."
+    }
+  ],
+  "airports": [],
+  "content_sources": [
+    {
+      "id": "wikivoyage_country",
+      "title": "Wikivoyage: Oman country guide and revision history",
+      "publisher": "Wikivoyage contributors",
+      "url": "https://en.wikivoyage.org/wiki/Oman",
+      "history_url": "https://en.wikivoyage.org/w/index.php?title=Oman&action=history",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "changes_made": "Selected entries and descriptions were shortened and structured into an offline guide.",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "wikivoyage_phrasebook",
+      "title": "Wikivoyage phrasebook: Arabic phrasebook",
+      "publisher": "Wikivoyage contributors",
+      "url": "https://en.wikivoyage.org/wiki/Arabic_phrasebook",
+      "history_url": "https://en.wikivoyage.org/w/index.php?title=Arabic_phrasebook&action=history",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "changes_made": "Selected phrasebook entries were shortened and structured for offline use.",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "image_muscat",
+      "title": "Wikimedia Commons image: Al Alam Palace, Muscat.jpg",
+      "publisher": "Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:Al_Alam_Palace,_Muscat.jpg",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "country_metadata_reference",
+      "title": "CountryInfo and pycountry reference data",
+      "publisher": "CountryInfo contributors; pycountry contributors",
+      "url": "https://github.com/porimol/countryinfo",
+      "history_url": "https://github.com/porimol/countryinfo/commits/main",
+      "license": "CountryInfo MIT; ISO reference values from pycountry",
+      "changes_made": "Country currency code, language code and timezone fields copied from packaged reference data; confirm before travel."
+    },
+    {
+      "id": "wikipedia_cuisine",
+      "title": "Wikipedia: Omani cuisine",
+      "publisher": "Wikipedia contributors",
+      "url": "https://en.wikipedia.org/wiki/Omani_cuisine",
+      "history_url": "https://en.wikipedia.org/w/index.php?title=Omani_cuisine&action=history",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "changes_made": "Selected local dish names were structured for the offline guide.",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "image_harees",
+      "title": "Wikimedia Commons image: H. M. M. Harees.jpg",
+      "publisher": "Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:H._M._M._Harees.jpg",
+      "checked_on": "2026-12-10"
+    }
+  ]
+}

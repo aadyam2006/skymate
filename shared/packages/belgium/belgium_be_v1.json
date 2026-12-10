@@ -6,11 +6,11 @@
     "country": "Belgium",
     "region": null,
     "coverage_scope": "country",
-    "version": 2,
+    "version": 3,
     "schema_version": "1.0.0",
     "created_at": "2026-12-10T00:00:00Z",
     "size_bytes": 147456,
-    "checksum_sha256": "6a4afaca8e7a43913464b58002244b90423ce1d1fde00e7d1be8b5eede4e97b5",
+    "checksum_sha256": "c966d6e2bf642ab922d86c6137411750e9278a81c4685320358ebf6aaa0ddf80",
     "checksum_file": "belgium_be_v1.sqlite",
     "capabilities": {
       "offline_fts": true,
@@ -23,13 +23,13 @@
     "tagline": "Belgium: country-wide travel guide",
     "summary": "A low-lying country in the Benelux , Belgium ( Dutch : België , French : Belgique , German : Belgien ) sits at the crossroads of Western Europe. It marries the historical landmarks for which the continent is famous with spectacular modern architecture and rural idylls. Its capital, Brussels , is home to the headquarters of the European Union",
     "currency": {
-      "name": "Check local currency information",
-      "code": "",
-      "symbol": "—",
+      "name": "Euro",
+      "code": "EUR",
+      "symbol": "€",
       "tipping_culture": "Tipping customs vary by service and region; check the bill and ask locally."
     },
-    "language": "See linked country guide",
-    "timezone": "Check local time information",
+    "language": "Dutch, French, German",
+    "timezone": "UTC+01:00",
     "emergency_numbers": {},
     "cultural_dos_and_donts": {
       "dos": [
@@ -298,7 +298,13 @@
       "description": "Quality has its price: since the introduction of the euro, the price for eating out in Belgium nearly doubled. Expensive food like lobster or turbot will always cost a lot of money at any restaurant. But you can also find some local and simple dishes, rather cheap and still very tasty (such as sausages, potatoes and spinach). Normally a dinner (3 dishes) will be around €30-50 depending on your choices of food and",
       "where_to_try": "Look for frituur at restaurants and markets in Belgium; individual listings change.",
       "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
-      "source_id": "wikivoyage_country"
+      "source_id": "wikivoyage_country",
+      "image_asset": "images/frituur.webp",
+      "image_author": "Jon Åslund",
+      "image_license": "CC BY 2.0",
+      "image_license_url": "https://creativecommons.org/licenses/by/2.0",
+      "image_source_url": "https://commons.wikimedia.org/wiki/File:Frituur_fries_frikandel_mayo_curry_ketchup.jpg",
+      "image_credit": "Jon Åslund, CC BY 2.0; “Frituur fries frikandel mayo curry ketchup.jpg” — https://commons.wikimedia.org/wiki/File:Frituur_fries_frikandel_mayo_curry_ketchup.jpg; license: https://creativecommons.org/licenses/by/2.0"
     },
     {
       "id": "gaufres_de_bruxelles",
@@ -495,38 +501,6 @@
       "english": "ei, ij 'KHOR-tuh ay' (\"short ei\"), 'LANG-uh ay' (\"long ij\")",
       "translated": "/ɛɪ/ : doesn't exist in English, but somewhat resembles the 'y' in \"my\"",
       "phonetic": "/ɛɪ/ : doesn't exist in English, but somewhat resembles the 'y' in \"my\"",
-      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
-    },
-    {
-      "id": "phrase_b_bay",
-      "category": "Travel basics",
-      "english": "b 'bay'",
-      "translated": "/b/ : like 'b' in \"bed\"",
-      "phonetic": "/b/ : like 'b' in \"bed\"",
-      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
-    },
-    {
-      "id": "phrase_c_say",
-      "category": "Travel basics",
-      "english": "c 'say'",
-      "translated": "/k/s/ : like 'c' in \"can\" (k) or the 'c' in \"certain\"",
-      "phonetic": "s",
-      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
-    },
-    {
-      "id": "phrase_d_day",
-      "category": "Travel basics",
-      "english": "d 'day'",
-      "translated": "/d/ : like 'd' in \"do\"",
-      "phonetic": "/d/ : like 'd' in \"do\"",
-      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
-    },
-    {
-      "id": "phrase_f_eff",
-      "category": "Travel basics",
-      "english": "f 'eff'",
-      "translated": "/f/ : like 'f' in \"feel\"",
-      "phonetic": "/f/ : like 'f' in \"feel\"",
       "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
     }
   ],
@@ -759,6 +733,22 @@
       "title": "Wikimedia Commons image: Royal Palace in Brussels.JPG",
       "publisher": "Wikimedia Commons",
       "url": "https://commons.wikimedia.org/wiki/File:Royal_Palace_in_Brussels.JPG",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "country_metadata_reference",
+      "title": "CountryInfo and pycountry reference data",
+      "publisher": "CountryInfo contributors; pycountry contributors",
+      "url": "https://github.com/porimol/countryinfo",
+      "history_url": "https://github.com/porimol/countryinfo/commits/main",
+      "license": "CountryInfo MIT; ISO reference values from pycountry",
+      "changes_made": "Country currency code, language code and timezone fields copied from packaged reference data; confirm before travel."
+    },
+    {
+      "id": "image_frituur",
+      "title": "Wikimedia Commons image: Frituur fries frikandel mayo curry ketchup.jpg",
+      "publisher": "Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:Frituur_fries_frikandel_mayo_curry_ketchup.jpg",
       "checked_on": "2026-12-10"
     }
   ]

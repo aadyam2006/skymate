@@ -1,0 +1,728 @@
+{
+  "manifest": {
+    "package_id": "philippines_ph_v1",
+    "destination_id": "philippines",
+    "name": "Philippines",
+    "country": "Philippines",
+    "region": null,
+    "coverage_scope": "country",
+    "version": 4,
+    "schema_version": "1.0.0",
+    "created_at": "2026-12-10T00:00:00Z",
+    "size_bytes": 163840,
+    "checksum_sha256": "6768a617890b3b295440278c1d388a1a1b366b662000f0ec80f7ab7245e8870a",
+    "checksum_file": "philippines_ph_v1.sqlite",
+    "capabilities": {
+      "offline_fts": true,
+      "offline_maps": true,
+      "audio_phrases": false
+    },
+    "content_license": "CC BY-SA 4.0 for reused Wikivoyage text; see content_sources for attribution and history links."
+  },
+  "overview": {
+    "tagline": "Philippines: country-wide travel guide",
+    "summary": "The Philippines ( Filipino : Pilipinas ), officially the Republic of the Philippines ( Republika ng Pilipinas ), is an archipelago of more than 7,100 islands in Southeast Asia",
+    "currency": {
+      "name": "Philippine Peso",
+      "code": "PHP",
+      "symbol": "₱",
+      "tipping_culture": "Tipping customs vary by service and region; check the bill and ask locally."
+    },
+    "language": "English, Filipino",
+    "timezone": "UTC+08:00",
+    "emergency_numbers": {},
+    "cultural_dos_and_donts": {
+      "dos": [
+        "Most Filipinos names generally observe Western first-middle-last naming order, but middle names refer to the mother's surname or a maiden name rather than a secondary first name, a relic of the Spanish naming customs Filipinos have adopted. If filling forms,",
+        "Muslim Filipinos (Moros) follow the same naming order as most Filipinos, but their surnames will either be the name of their father or the name of their clan. Moros outside of nobility and their patrons generally had no heritable surname until the modern era",
+        "Nicknames are variable and can change by context. They can be just be pet forms or initials, or have no relation to the person's actual name at all (such as with the common male nickname Jun/Junjun , from English Junior as well as the Visayan Toto for males",
+        "Terms of address : You must address anyone older you don't know well with tito (uncle) or tita (auntie) in Filipino, or sir or ma'am in English. If addressing someone of the same age or status, use kuya (older brother) or ate (older sister). In formal"
+      ],
+      "donts": [
+        "Occupations are often used as formal titles (e.g. Architect, Engineer, Professor, Doctor, Attorney). This may strike unusual to most other English speakers, yet, \"Professor\" and \"Doctor\" are more common in overseas usage",
+        "Address people by their first name or nickname only if you know them well or are older or higher in position. Calling someone you don't know well with their first name is considered rude for Filipinos. This applies to those who have a non-Asian parent and",
+        "Filipinos are in general indirect communicators, mostly motivated by hiya (hee-YUH', \"shame\") and delicadeza (propriety), but they tend to be more assertive and upfront than those in neighboring countries. In general, saving face is important in Filipino",
+        "Filipinos have a relaxed view of time, like Hispanics. Approach \" Filipino time \" with patience; being \"fashionably late\" is also not uncommon especially in social events. Buses and ferries often do not observe timetables. This does not extend to business or"
+      ]
+    }
+  },
+  "landmarks": [
+    {
+      "id": "metro_manila",
+      "name": "Metro Manila",
+      "category": "City in the country guide",
+      "neighborhood": "Philippines",
+      "description": "the National Capital Region is one of the largest cities in the world and a place of huge contrasts, from ultra-modern buildings and affluent districts, the smiling, stoical and resourceful people, and the staggering variety of culture and entertainment, are its saving grace",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Philippines",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 14.583333,
+        "lng": 121.0
+      },
+      "image_asset": "images/metro_manila.webp",
+      "image_author": "KumustaAkoSiJohnCalebAmbasing",
+      "image_license": "CC0",
+      "image_license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "image_source_url": "https://commons.wikimedia.org/wiki/File:Political_Map_of_Metro_Manila.png",
+      "image_credit": "KumustaAkoSiJohnCalebAmbasing, CC0; “Political Map of Metro Manila.png” — https://commons.wikimedia.org/wiki/File:Political_Map_of_Metro_Manila.png; license: http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+    },
+    {
+      "id": "bacolod",
+      "name": "Bacolod",
+      "category": "City in the country guide",
+      "neighborhood": "Philippines",
+      "description": "known as the \"City of Smiles\" because of the MassKara Festival (Máscara in Spanish) held annually on October 19, it is one of the gateways to Negros Island and the home of the famous Bacolod Chicken Inasal",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Philippines",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 10.669444,
+        "lng": 122.946389
+      }
+    },
+    {
+      "id": "baguio",
+      "name": "Baguio",
+      "category": "City in the country guide",
+      "neighborhood": "Philippines",
+      "description": "Luzon 's summer capital because of its cool weather, it boasts well-maintained parks and scenic areas, and is the home of the \"Igorot\", the indigenous peoples of the Cordilleras",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Philippines",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 16.411944,
+        "lng": 120.593333
+      }
+    },
+    {
+      "id": "cagayan_de_oro",
+      "name": "Cagayan de Oro",
+      "category": "City in the country guide",
+      "neighborhood": "Philippines",
+      "description": "known as the \"City of Golden Friendship\", it is popular for white water rafting and is the gateway to Northern Mindanao",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Philippines",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 8.483333,
+        "lng": 124.65
+      }
+    },
+    {
+      "id": "cebu_city",
+      "name": "Cebu City",
+      "category": "City in the country guide",
+      "neighborhood": "Philippines",
+      "description": "the \"Queen City of the South\" was the first Spanish base in the Philippines and is a major center for commerce, industry, culture and tourism; Metro Cebu is the country's second largest urban area, after Metro Manila",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Philippines",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 10.293,
+        "lng": 123.902
+      }
+    },
+    {
+      "id": "davao",
+      "name": "Davao",
+      "category": "City in the country guide",
+      "neighborhood": "Philippines",
+      "description": "the largest city in the Philippines in terms of land area, is known for its durian fruit and for being the home of Mount Apo , the Philippines' tallest mountain",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Philippines",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 7.066233,
+        "lng": 125.609442
+      }
+    },
+    {
+      "id": "tagbilaran",
+      "name": "Tagbilaran",
+      "category": "City in the country guide",
+      "neighborhood": "Philippines",
+      "description": "capital of Bohol , a major tourist area",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Philippines",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 9.65,
+        "lng": 123.85
+      }
+    },
+    {
+      "id": "vigan",
+      "name": "Vigan",
+      "category": "City in the country guide",
+      "neighborhood": "Philippines",
+      "description": "the capital of Ilocos Sur and a UNESCO World Heritage Site ; its city center is the finest example of Spanish colonial architecture in the Philippines with well-preserved, cobbled streets",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Philippines",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 17.57472,
+        "lng": 120.38694
+      }
+    },
+    {
+      "id": "zamboanga",
+      "name": "Zamboanga",
+      "category": "City in the country guide",
+      "neighborhood": "Philippines",
+      "description": "known as \"La Ciudad Latina de Asia\" (Asia's Latin City), it is the melting pot between the Philippines' Christian and Muslim cultures, boasting old mosques, grand churches and historic colonial structures",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Philippines",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 6.904167,
+        "lng": 122.076111
+      }
+    },
+    {
+      "id": "banaue",
+      "name": "Banaue",
+      "category": "Region in the country guide",
+      "neighborhood": "Philippines",
+      "description": "has 2,000-year-old rice terraces and called by Filipinos the eighth wonder of the world , it is a UNESCO World Heritage Site . People are fascinated at the immense work of the Igorots (mountain tribes of northern Luzon) in making this",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Philippines",
+        "region",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 16.911944,
+        "lng": 121.061389
+      }
+    },
+    {
+      "id": "boracay",
+      "name": "Boracay",
+      "category": "Region in the country guide",
+      "neighborhood": "Philippines",
+      "description": "is a 10-km-long island featuring white sands, one of the country's best-known resort areas",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Philippines",
+        "region",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 11.975,
+        "lng": 121.9225
+      }
+    },
+    {
+      "id": "donsol",
+      "name": "Donsol",
+      "category": "Region in the country guide",
+      "neighborhood": "Philippines",
+      "description": "is the Whale Shark Capital of the world, dive and see whale sharks",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Philippines",
+        "region",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 12.908333,
+        "lng": 123.598056
+      }
+    }
+  ],
+  "foods": [
+    {
+      "id": "turo_turo",
+      "name": "turo-turo",
+      "category": "Local food",
+      "description": "To experience how the Filipinos eat in a budget way, carinderias (eateries) and (literally \"point-point\", buffet-style restaurants where you choose the food to be served to you) are some of the options. Mains cost less than ₱50 . Carinderias serve food cooked earlier and it may not always be the safest of options. As of 2025 however, this reputation has somewhat lessened and several carinderias especially around",
+      "where_to_try": "Look for turo-turo at restaurants and markets in Philippines; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "jollibee",
+      "name": "Jollibee",
+      "category": "Local food",
+      "description": "You'll be hard pressed to find a mall without the requisite American fast food chains, which have their menus adapted to local tastes, but national chains such as (hamburgers, fried chicken and spaghetti), Greenwich (pizza), and Mang Inasal (chicken barbecue) also capture the Filipino taste buds and are competitive. If you want even cheaper fast food, go to roadside burger shacks or the numerous food kiosks or",
+      "where_to_try": "Look for Jollibee at restaurants and markets in Philippines; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "greenwich",
+      "name": "Greenwich",
+      "category": "Local food",
+      "description": "You'll be hard pressed to find a mall without the requisite American fast food chains, which have their menus adapted to local tastes, but national chains such as Jollibee (hamburgers, fried chicken and spaghetti), (pizza), and Mang Inasal (chicken barbecue) also capture the Filipino taste buds and are competitive. If you want even cheaper fast food, go to roadside burger shacks or the numerous food kiosks or stands",
+      "where_to_try": "Look for Greenwich at restaurants and markets in Philippines; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "mang_inasal",
+      "name": "Mang Inasal",
+      "category": "Local food",
+      "description": "You'll be hard pressed to find a mall without the requisite American fast food chains, which have their menus adapted to local tastes, but national chains such as Jollibee (hamburgers, fried chicken and spaghetti), Greenwich (pizza), and (chicken barbecue) also capture the Filipino taste buds and are competitive. If you want even cheaper fast food, go to roadside burger shacks or the numerous food kiosks or stands",
+      "where_to_try": "Look for Mang Inasal at restaurants and markets in Philippines; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "takoyaki",
+      "name": "takoyaki",
+      "category": "Local food",
+      "description": "Other foreign cuisines that are popular in the Philippines include Chinese, Japanese (ramen, and sushi), Indian and Middle Eastern (curry and shawarma), and Korean ( samgyeopsal buffets are a communal affair, so are kimchi , tteokboki and kimbap ). Nearly every town in the provinces has a food stall or restaurant serving one of these foods, although the end product may not necessarily be the same as home",
+      "where_to_try": "Look for takoyaki at restaurants and markets in Philippines; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "samgyeopsal",
+      "name": "samgyeopsal",
+      "category": "Local food",
+      "description": "Other foreign cuisines that are popular in the Philippines include Chinese, Japanese (ramen, takoyaki and sushi), Indian and Middle Eastern (curry and shawarma), and Korean ( buffets are a communal affair, so are kimchi , tteokboki and kimbap ). Nearly every town in the provinces has a food stall or restaurant serving one of these foods, although the end product may not necessarily be the same as home",
+      "where_to_try": "Look for samgyeopsal at restaurants and markets in Philippines; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "kimchi",
+      "name": "kimchi",
+      "category": "Local food",
+      "description": "Other foreign cuisines that are popular in the Philippines include Chinese, Japanese (ramen, takoyaki and sushi), Indian and Middle Eastern (curry and shawarma), and Korean ( samgyeopsal buffets are a communal affair, so are , tteokboki and kimbap ). Nearly every town in the provinces has a food stall or restaurant serving one of these foods, although the end product may not necessarily be the same as home",
+      "where_to_try": "Look for kimchi at restaurants and markets in Philippines; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "tteokboki",
+      "name": "tteokboki",
+      "category": "Local food",
+      "description": "Other foreign cuisines that are popular in the Philippines include Chinese, Japanese (ramen, takoyaki and sushi), Indian and Middle Eastern (curry and shawarma), and Korean ( samgyeopsal buffets are a communal affair, so are kimchi , and kimbap ). Nearly every town in the provinces has a food stall or restaurant serving one of these foods, although the end product may not necessarily be the same as home",
+      "where_to_try": "Look for tteokboki at restaurants and markets in Philippines; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "kimbap",
+      "name": "kimbap",
+      "category": "Local food",
+      "description": "Other foreign cuisines that are popular in the Philippines include Chinese, Japanese (ramen, takoyaki and sushi), Indian and Middle Eastern (curry and shawarma), and Korean ( samgyeopsal buffets are a communal affair, so are kimchi , tteokboki and ). Nearly every town in the provinces has a food stall or restaurant serving one of these foods, although the end product may not necessarily be the same as home",
+      "where_to_try": "Look for kimbap at restaurants and markets in Philippines; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "isaw",
+      "name": "Isaw",
+      "category": "Local food",
+      "description": "(chicken intestine) and kwek-kwek (deep-fried, boiled duck egg battered in flour), popular street foods for many Filipinos",
+      "where_to_try": "Look for Isaw at restaurants and markets in Philippines; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country"
+    }
+  ],
+  "phrases": [
+    {
+      "id": "phrase_use_ay_or_ay_mga",
+      "category": "Travel basics",
+      "english": "Use \"ay\" or \"ay mga\"",
+      "translated": "This may or may not be a verb depending on each person, but means \"is equal to\" but some Filipinos may consider this as a linking verb. Use \"ay\" for before singular nouns and use \"ay mga\" to indicate noun plurality",
+      "phonetic": "\"ay\"",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_use_may_or_may_mga",
+      "category": "Travel basics",
+      "english": "Use \"may\" or \"may mga\"",
+      "translated": "This is a verb which can mean \"there is/are\" or \"has/have\" (beginning of sentence only). Use \"may\" for before singular nouns and use \"may mga\" to indicate noun plurality",
+      "phonetic": "\"may\"",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_skip_it",
+      "category": "Travel basics",
+      "english": "Skip it",
+      "translated": "Where not absolutely needed for meaning, it can be omitted — even though this sounds awful in English. Sino siya? literally who he?",
+      "phonetic": "Sino siya?",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_yes",
+      "category": "Travel basics",
+      "english": "Yes",
+      "translated": "Oo.",
+      "phonetic": "OH-'oh",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_oo_opo",
+      "category": "Travel basics",
+      "english": "oo (opo)",
+      "translated": "Yes, I'm married",
+      "phonetic": "Yes, I'm married",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_hindi_po",
+      "category": "Travel basics",
+      "english": "hindi (po)",
+      "translated": "No, I'm not married",
+      "phonetic": "No, I'm not married",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_mayroon_po",
+      "category": "Travel basics",
+      "english": "mayroon (po)",
+      "translated": "Yes, I have children",
+      "phonetic": "Yes, I have children",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_wala_po",
+      "category": "Travel basics",
+      "english": "wala (po)",
+      "translated": "No, I don't have children",
+      "phonetic": "No, I don't have children",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_dy_diy",
+      "category": "Travel basics",
+      "english": "dy/diy",
+      "translated": "as the 'j' in \"jeep\"",
+      "phonetic": "as the 'j' in \"jeep\"",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_ly_liy",
+      "category": "Travel basics",
+      "english": "ly/liy",
+      "translated": "as the 'lli' in \"million\"",
+      "phonetic": "as the 'lli' in \"million\"",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_ny_niy",
+      "category": "Travel basics",
+      "english": "ny/niy",
+      "translated": "as the 'ny' in \"canyon\". Corresponds to the letter 'ñ'. However, in certain words, such as tanyag (well-known), this is pronounced as two separate letters",
+      "phonetic": "tanyag",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_sy_siy",
+      "category": "Travel basics",
+      "english": "sy/siy",
+      "translated": "as the 'sh' in \"ship\"",
+      "phonetic": "as the 'sh' in \"ship\"",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    }
+  ],
+  "quizzes": [
+    {
+      "id": "philippines_country_quiz_v1",
+      "title": "Philippines Places and Phrases Quiz",
+      "difficulty": "easy",
+      "questions": [
+        {
+          "id": "philippines_q01",
+          "question": "Which destination is described this way: the National Capital Region is one of the largest cities in the world and a place of huge contrasts, from ultra-modern buildings and affluent districts, the smiling, stoical and resourceful people, and the staggering variety of culture and entertainment, are its saving grace",
+          "options": [
+            "Metro Manila",
+            "Bacolod",
+            "Baguio",
+            "Cagayan de Oro"
+          ],
+          "correct_index": 0,
+          "explanation": "Metro Manila: the National Capital Region is one of the largest cities in the world and a place of huge contrasts, from ultra-modern buildings and affluent districts, the smiling, stoical and resourceful people, and the staggering variety of culture and entertainment, are its saving grace"
+        },
+        {
+          "id": "philippines_q02",
+          "question": "Which destination is described this way: known as the \"City of Smiles\" because of the MassKara Festival (Máscara in Spanish) held annually on October 19, it is one of the gateways to Negros Island and the home of the famous Bacolod Chicken Inasal",
+          "options": [
+            "Cagayan de Oro",
+            "Bacolod",
+            "Cebu City",
+            "Davao"
+          ],
+          "correct_index": 1,
+          "explanation": "Bacolod: known as the \"City of Smiles\" because of the MassKara Festival (Máscara in Spanish) held annually on October 19, it is one of the gateways to Negros Island and the home of the famous Bacolod Chicken Inasal"
+        },
+        {
+          "id": "philippines_q03",
+          "question": "Which destination is described this way: Luzon 's summer capital because of its cool weather, it boasts well-maintained parks and scenic areas, and is the home of the \"Igorot\", the indigenous peoples of the Cordilleras",
+          "options": [
+            "Cagayan de Oro",
+            "Davao",
+            "Baguio",
+            "Tagbilaran"
+          ],
+          "correct_index": 2,
+          "explanation": "Baguio: Luzon 's summer capital because of its cool weather, it boasts well-maintained parks and scenic areas, and is the home of the \"Igorot\", the indigenous peoples of the Cordilleras"
+        },
+        {
+          "id": "philippines_q04",
+          "question": "Which destination is described this way: known as the \"City of Golden Friendship\", it is popular for white water rafting and is the gateway to Northern Mindanao",
+          "options": [
+            "Cebu City",
+            "Davao",
+            "Vigan",
+            "Cagayan de Oro"
+          ],
+          "correct_index": 3,
+          "explanation": "Cagayan de Oro: known as the \"City of Golden Friendship\", it is popular for white water rafting and is the gateway to Northern Mindanao"
+        },
+        {
+          "id": "philippines_q05",
+          "question": "Which destination is described this way: the \"Queen City of the South\" was the first Spanish base in the Philippines and is a major center for commerce, industry, culture and tourism; Metro Cebu is the country's second largest urban area, after Metro Manila",
+          "options": [
+            "Cebu City",
+            "Davao",
+            "Tagbilaran",
+            "Vigan"
+          ],
+          "correct_index": 0,
+          "explanation": "Cebu City: the \"Queen City of the South\" was the first Spanish base in the Philippines and is a major center for commerce, industry, culture and tourism; Metro Cebu is the country's second largest urban area, after Metro Manila"
+        },
+        {
+          "id": "philippines_q06",
+          "question": "Which destination is described this way: the largest city in the Philippines in terms of land area, is known for its durian fruit and for being the home of Mount Apo , the Philippines' tallest mountain",
+          "options": [
+            "Vigan",
+            "Davao",
+            "Zamboanga",
+            "Banaue"
+          ],
+          "correct_index": 1,
+          "explanation": "Davao: the largest city in the Philippines in terms of land area, is known for its durian fruit and for being the home of Mount Apo , the Philippines' tallest mountain"
+        },
+        {
+          "id": "philippines_q07",
+          "question": "Which destination is described this way: capital of Bohol , a major tourist area",
+          "options": [
+            "Vigan",
+            "Banaue",
+            "Tagbilaran",
+            "Boracay"
+          ],
+          "correct_index": 2,
+          "explanation": "Tagbilaran: capital of Bohol , a major tourist area"
+        },
+        {
+          "id": "philippines_q08",
+          "question": "Which destination is described this way: the capital of Ilocos Sur and a UNESCO World Heritage Site ; its city center is the finest example of Spanish colonial architecture in the Philippines with well-preserved, cobbled streets",
+          "options": [
+            "Zamboanga",
+            "Banaue",
+            "Donsol",
+            "Vigan"
+          ],
+          "correct_index": 3,
+          "explanation": "Vigan: the capital of Ilocos Sur and a UNESCO World Heritage Site ; its city center is the finest example of Spanish colonial architecture in the Philippines with well-preserved, cobbled streets"
+        },
+        {
+          "id": "philippines_q09",
+          "question": "Which destination is described this way: known as \"La Ciudad Latina de Asia\" (Asia's Latin City), it is the melting pot between the Philippines' Christian and Muslim cultures, boasting old mosques, grand churches and historic colonial structures",
+          "options": [
+            "Zamboanga",
+            "Banaue",
+            "Boracay",
+            "Donsol"
+          ],
+          "correct_index": 0,
+          "explanation": "Zamboanga: known as \"La Ciudad Latina de Asia\" (Asia's Latin City), it is the melting pot between the Philippines' Christian and Muslim cultures, boasting old mosques, grand churches and historic colonial structures"
+        },
+        {
+          "id": "philippines_q10",
+          "question": "Which destination is described this way: has 2,000-year-old rice terraces and called by Filipinos the eighth wonder of the world , it is a UNESCO World Heritage Site . People are fascinated at the immense work of the Igorots (mountain tribes of northern Luzon) in making this",
+          "options": [
+            "Donsol",
+            "Banaue",
+            "Metro Manila",
+            "Bacolod"
+          ],
+          "correct_index": 1,
+          "explanation": "Banaue: has 2,000-year-old rice terraces and called by Filipinos the eighth wonder of the world , it is a UNESCO World Heritage Site . People are fascinated at the immense work of the Igorots (mountain tribes of northern Luzon) in making this"
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "id": "fact_01",
+      "topic": "Country context",
+      "fact": "With over 7,100 islands and 300,000 km 2 (120,000 sq mi) of territory between the Philippine Sea and the South China Sea (called the \"West Philippine Sea\" in the Philippines), the Philippines is the world's second largest archipelago country, after nearby Indonesia ( Northern Canada has the largest archipelago). The islands are mostly volcanic in origin, covered with tropical rainforest and"
+    },
+    {
+      "id": "fact_02",
+      "topic": "Country context",
+      "fact": "The country has problems like crime, corruption, poverty, and internal conflicts. There is ongoing conflict between the Philippine government and Islamic separatists in Mindanao , and with Communist rebels (New People's Army) elsewhere. Spillovers of hostilities into large cities have occurred. The red tape, bribery, and excessive patronage associated with Philippines' bureaucracy has been"
+    },
+    {
+      "id": "fact_03",
+      "topic": "Country context",
+      "fact": "Despite the first impressions of the Philippines as relatively economically developed, it remains a developing country struggling with income inequality and poverty. Typical monthly income for someone in a low-end job – farmer, fisherman, store or office clerk, laborer, security guard, etc. – is in the ₱5000-10,000 range, about US$90–180 at early 2026 exchange rates. Even a job requiring"
+    },
+    {
+      "id": "fact_04",
+      "topic": "Country context",
+      "fact": "One consequence of this is that many Filipinos go abroad seeking better paid work. Another is that foreign men, who are nearly all rich by local standards, often find themselves more in demand among Filipinas than they would be with women back home"
+    },
+    {
+      "id": "fact_05",
+      "topic": "Country context",
+      "fact": "The capital, Metro Manila , is notorious for traffic jams, and slums can be found in many places, sometimes in stark contrast to skyscrapers in its business districts like Makati . Other cities have similar problems, though generally less severe. Economic and political centralization, often called \"Imperial Manila\" by critics, remains the cause of the economic plight in many provinces and"
+    },
+    {
+      "id": "fact_06",
+      "topic": "Country context",
+      "fact": "The lowest administrative level in the Philippine system is the barangay , a rural district or an urban neighborhood. Each has a barangay captain and an elected council and their own neighbourhood security force called tanod . All of them have a barangay hall, often with other facilities like a health clinic, daycare center or recreation center either in the same building or nearby. Barangays may"
+    },
+    {
+      "id": "fact_07",
+      "topic": "Country context",
+      "fact": "Addresses or directions in the Philippines include the barangay name. Be sure to know it if you will have to direct a taxi or tricycle driver"
+    },
+    {
+      "id": "fact_08",
+      "topic": "Country context",
+      "fact": "Barangay offices issue a variety of permits: criminal record checks, government issued identification, and so on. Filipinos need a barangay clearance form as a character reference for most job applications. Barangays also administer programs like free flu shots for seniors (foreigners included), though COVID shots are more often arranged by city or regional governments"
+    }
+  ],
+  "hotels": [
+    {
+      "id": "base_metro_manila",
+      "name": "Suggested base area: Metro Manila",
+      "neighborhood": "Metro Manila",
+      "tier": "Area suggestion, not a hotel listing",
+      "price_night": "Rates and availability vary by property; check providers directly.",
+      "description": "Metro Manila is one of the guide-listed cities to consider as a base. Compare location, transport and current reviews.",
+      "tips": "Verify current prices and availability with the property or booking provider."
+    },
+    {
+      "id": "base_bacolod",
+      "name": "Suggested base area: Bacolod",
+      "neighborhood": "Bacolod",
+      "tier": "Area suggestion, not a hotel listing",
+      "price_night": "Rates and availability vary by property; check providers directly.",
+      "description": "Bacolod is one of the guide-listed cities to consider as a base. Compare location, transport and current reviews.",
+      "tips": "Verify current prices and availability with the property or booking provider."
+    },
+    {
+      "id": "base_baguio",
+      "name": "Suggested base area: Baguio",
+      "neighborhood": "Baguio",
+      "tier": "Area suggestion, not a hotel listing",
+      "price_night": "Rates and availability vary by property; check providers directly.",
+      "description": "Baguio is one of the guide-listed cities to consider as a base. Compare location, transport and current reviews.",
+      "tips": "Verify current prices and availability with the property or booking provider."
+    }
+  ],
+  "airports": [],
+  "content_sources": [
+    {
+      "id": "wikivoyage_country",
+      "title": "Wikivoyage: Philippines country guide and revision history",
+      "publisher": "Wikivoyage contributors",
+      "url": "https://en.wikivoyage.org/wiki/Philippines",
+      "history_url": "https://en.wikivoyage.org/w/index.php?title=Philippines&action=history",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "changes_made": "Selected entries and descriptions were shortened and structured into an offline guide.",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "wikivoyage_phrasebook",
+      "title": "Wikivoyage phrasebook: Tagalog phrasebook",
+      "publisher": "Wikivoyage contributors",
+      "url": "https://en.wikivoyage.org/wiki/Tagalog_phrasebook",
+      "history_url": "https://en.wikivoyage.org/w/index.php?title=Tagalog_phrasebook&action=history",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "changes_made": "Selected phrasebook entries were shortened and structured for offline use.",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "image_metro_manila",
+      "title": "Wikimedia Commons image: Political Map of Metro Manila.png",
+      "publisher": "Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:Political_Map_of_Metro_Manila.png",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "country_metadata_reference",
+      "title": "CountryInfo and pycountry reference data",
+      "publisher": "CountryInfo contributors; pycountry contributors",
+      "url": "https://github.com/porimol/countryinfo",
+      "history_url": "https://github.com/porimol/countryinfo/commits/main",
+      "license": "CountryInfo MIT; ISO reference values from pycountry",
+      "changes_made": "Country currency code, language code and timezone fields copied from packaged reference data; confirm before travel."
+    }
+  ]
+}

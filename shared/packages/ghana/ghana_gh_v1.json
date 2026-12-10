@@ -6,11 +6,11 @@
     "country": "Ghana",
     "region": null,
     "coverage_scope": "country",
-    "version": 2,
+    "version": 4,
     "schema_version": "1.0.0",
     "created_at": "2026-12-10T00:00:00Z",
-    "size_bytes": 122880,
-    "checksum_sha256": "078a07b3db5f50aaee1b20c02b4ab905099ea491b0cd1191ce39d304a03150cc",
+    "size_bytes": 126976,
+    "checksum_sha256": "314e492563d1725a3f69ab7545af6451da0504640a370da9adf28b38d5e34881",
     "checksum_file": "ghana_gh_v1.sqlite",
     "capabilities": {
       "offline_fts": true,
@@ -23,13 +23,13 @@
     "tagline": "Ghana: country-wide travel guide",
     "summary": "Ghana is a country in West Africa . It's a gratifying destination for first-time visitors to West Africa (it's sometimes called \"Africa for beginners\"), owing to its good infrastructure, political stability and widespread use of English. The people are generally very helpful and welcoming. While their laid-back attitude and a lack of organised tourist sights or trips can be a little annoying, you'll quickly realise that it is one of the delights of this country",
     "currency": {
-      "name": "Check local currency information",
-      "code": "",
+      "name": "Ghana Cedi",
+      "code": "GHS",
       "symbol": "—",
       "tipping_culture": "Tipping customs vary by service and region; check the bill and ask locally."
     },
-    "language": "See linked country guide",
-    "timezone": "Check local time information",
+    "language": "English",
+    "timezone": "UTC",
     "emergency_numbers": {},
     "cultural_dos_and_donts": {
       "dos": [
@@ -292,7 +292,80 @@
       }
     }
   ],
-  "foods": [],
+  "foods": [
+    {
+      "id": "akple",
+      "name": "Akple",
+      "category": "Local food",
+      "description": "Akple is listed as a local food in the cited cuisine reference. Recipes and ingredients vary by region and cook.",
+      "where_to_try": "Ask at local restaurants or markets; availability varies by region and season.",
+      "dietary_notes": "Ingredients and cross-contact vary by recipe and venue. Ask staff about allergens and preparation.",
+      "source_id": "wikipedia_cuisine"
+    },
+    {
+      "id": "ba_mi_ku_or_banku",
+      "name": "Ba mi ku or banku",
+      "category": "Local food",
+      "description": "Ba mi ku or banku is listed as a local food in the cited cuisine reference. Recipes and ingredients vary by region and cook.",
+      "where_to_try": "Ask at local restaurants or markets; availability varies by region and season.",
+      "dietary_notes": "Ingredients and cross-contact vary by recipe and venue. Ask staff about allergens and preparation.",
+      "source_id": "wikipedia_cuisine"
+    },
+    {
+      "id": "kenkey",
+      "name": "Kenkey",
+      "category": "Local food",
+      "description": "Kenkey is listed as a local food in the cited cuisine reference. Recipes and ingredients vary by region and cook.",
+      "where_to_try": "Ask at local restaurants or markets; availability varies by region and season.",
+      "dietary_notes": "Ingredients and cross-contact vary by recipe and venue. Ask staff about allergens and preparation.",
+      "source_id": "wikipedia_cuisine"
+    },
+    {
+      "id": "tuozaafi",
+      "name": "Tuozaafi",
+      "category": "Local food",
+      "description": "Tuozaafi is listed as a local food in the cited cuisine reference. Recipes and ingredients vary by region and cook.",
+      "where_to_try": "Ask at local restaurants or markets; availability varies by region and season.",
+      "dietary_notes": "Ingredients and cross-contact vary by recipe and venue. Ask staff about allergens and preparation.",
+      "source_id": "wikipedia_cuisine"
+    },
+    {
+      "id": "angwa_moo",
+      "name": "Angwa moo",
+      "category": "Local food",
+      "description": "Angwa moo is listed as a local food in the cited cuisine reference. Recipes and ingredients vary by region and cook.",
+      "where_to_try": "Ask at local restaurants or markets; availability varies by region and season.",
+      "dietary_notes": "Ingredients and cross-contact vary by recipe and venue. Ask staff about allergens and preparation.",
+      "source_id": "wikipedia_cuisine"
+    },
+    {
+      "id": "jollof_rice",
+      "name": "Jollof rice",
+      "category": "Local food",
+      "description": "Jollof rice is listed as a local food in the cited cuisine reference. Recipes and ingredients vary by region and cook.",
+      "where_to_try": "Ask at local restaurants or markets; availability varies by region and season.",
+      "dietary_notes": "Ingredients and cross-contact vary by recipe and venue. Ask staff about allergens and preparation.",
+      "source_id": "wikipedia_cuisine"
+    },
+    {
+      "id": "omo_tuo",
+      "name": "Omo tuo",
+      "category": "Local food",
+      "description": "Omo tuo is listed as a local food in the cited cuisine reference. Recipes and ingredients vary by region and cook.",
+      "where_to_try": "Ask at local restaurants or markets; availability varies by region and season.",
+      "dietary_notes": "Ingredients and cross-contact vary by recipe and venue. Ask staff about allergens and preparation.",
+      "source_id": "wikipedia_cuisine"
+    },
+    {
+      "id": "fried_rice",
+      "name": "Fried rice",
+      "category": "Local food",
+      "description": "Fried rice is listed as a local food in the cited cuisine reference. Recipes and ingredients vary by region and cook.",
+      "where_to_try": "Ask at local restaurants or markets; availability varies by region and season.",
+      "dietary_notes": "Ingredients and cross-contact vary by recipe and venue. Ask staff about allergens and preparation.",
+      "source_id": "wikipedia_cuisine"
+    }
+  ],
   "phrases": [
     {
       "id": "phrase_leave_me_alone",
@@ -388,38 +461,6 @@
       "english": "Can I use your phone/mobile phone?",
       "translated": "Mebetumi a yuso wo fon?",
       "phonetic": "Mebetumi a yuso wo fon?",
-      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
-    },
-    {
-      "id": "phrase_1_000_one_thousand",
-      "category": "Problems",
-      "english": "1,000 (one thousand)",
-      "translated": "apem",
-      "phonetic": "apem",
-      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
-    },
-    {
-      "id": "phrase_2_000",
-      "category": "Problems",
-      "english": "2,000",
-      "translated": "mpem mmienu/mpenu",
-      "phonetic": "mpem mmienu/mpenu",
-      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
-    },
-    {
-      "id": "phrase_10_000_ten_thousand",
-      "category": "Problems",
-      "english": "10,000 (ten thousand)",
-      "translated": "mpem du",
-      "phonetic": "mpem du",
-      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
-    },
-    {
-      "id": "phrase_100_000_one_hundred_thousand",
-      "category": "Problems",
-      "english": "100,000 (one hundred thousand)",
-      "translated": "mpem ɔha",
-      "phonetic": "mpem ɔha",
       "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
     }
   ],
@@ -652,6 +693,33 @@
       "title": "Wikimedia Commons image: Central accra-2.jpg",
       "publisher": "Wikimedia Commons",
       "url": "https://commons.wikimedia.org/wiki/File:Central_accra-2.jpg",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "country_metadata_reference",
+      "title": "CountryInfo and pycountry reference data",
+      "publisher": "CountryInfo contributors; pycountry contributors",
+      "url": "https://github.com/porimol/countryinfo",
+      "history_url": "https://github.com/porimol/countryinfo/commits/main",
+      "license": "CountryInfo MIT; ISO reference values from pycountry",
+      "changes_made": "Country currency code, language code and timezone fields copied from packaged reference data; confirm before travel."
+    },
+    {
+      "id": "wikipedia_cuisine",
+      "title": "Wikipedia: Ghanaian cuisine",
+      "publisher": "Wikipedia contributors",
+      "url": "https://en.wikipedia.org/wiki/Ghanaian_cuisine",
+      "history_url": "https://en.wikipedia.org/w/index.php?title=Ghanaian_cuisine&action=history",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "changes_made": "Selected local dish names were structured for the offline guide.",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "image_ewe",
+      "title": "Wikimedia Commons image: EWE-wikimedians-logo.png",
+      "publisher": "Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:EWE-wikimedians-logo.png",
       "checked_on": "2026-12-10"
     }
   ]

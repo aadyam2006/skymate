@@ -6,11 +6,11 @@
     "country": "Bahrain",
     "region": null,
     "coverage_scope": "country",
-    "version": 2,
+    "version": 3,
     "schema_version": "1.0.0",
     "created_at": "2026-12-10T00:00:00Z",
     "size_bytes": 155648,
-    "checksum_sha256": "6623eba0f320ca2555a4c110c578f5f641d0812a4538ae22974f114ed6fccc2d",
+    "checksum_sha256": "e77c35f36c6b6d5587782a2d67033ac744283662dbd9dbd6f212be1141e367e4",
     "checksum_file": "bahrain_ba_v1.sqlite",
     "capabilities": {
       "offline_fts": true,
@@ -23,13 +23,13 @@
     "tagline": "Bahrain: country-wide travel guide",
     "summary": "The Kingdom of Bahrain ( Arabic : البحرين‎ , al-Baḥrayn ) is a Middle Eastern archipelago in the Persian Gulf, tucked into a pocket of the sea flanked by Saudi Arabia and Qatar . The kingdom combines modern Arab culture and the archaeological legacy of 5,000 years of civilisation",
     "currency": {
-      "name": "Check local currency information",
-      "code": "",
+      "name": "Bahraini Dinar",
+      "code": "BHD",
       "symbol": "—",
       "tipping_culture": "Tipping customs vary by service and region; check the bill and ask locally."
     },
-    "language": "See linked country guide",
-    "timezone": "Check local time information",
+    "language": "Arabic",
+    "timezone": "UTC+03:00",
     "emergency_numbers": {},
     "cultural_dos_and_donts": {
       "dos": [
@@ -335,15 +335,6 @@
       "source_id": "wikivoyage_country"
     },
     {
-      "id": "signature_dishes",
-      "name": "Signature dishes",
-      "category": "Local food",
-      "description": "Signature dishes is listed among foods in this country travel guide. Ask about ingredients and preparation locally",
-      "where_to_try": "Look for Signature dishes at restaurants and markets in Bahrain; individual listings change.",
-      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
-      "source_id": "wikivoyage_country"
-    },
-    {
       "id": "snacks_and_bread",
       "name": "Snacks and bread",
       "category": "Local food",
@@ -367,15 +358,6 @@
       "category": "Local food",
       "description": "The most popular traditional dessert is Halwa Showaiter , also known as . It is a jelly-like halwa made with corn starch, saffron and various nuts",
       "where_to_try": "Look for Halwa Bahraini at restaurants and markets in Bahrain; individual listings change.",
-      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
-      "source_id": "wikivoyage_country"
-    },
-    {
-      "id": "not",
-      "name": "not",
-      "category": "Local food",
-      "description": "Home delivery (that is, having food delivered to your place of residence) is offered by the restaurants in some cases. With the pandemic, the popularity of third-party delivery services (the most popular being Talabat ) exploded and the majority of restaurants support home delivery today, if by the establishment themselves. Talabat, PizzaHut, KFC, etc. require either Bahrain phone number or GCC number to register.",
-      "where_to_try": "Look for not at restaurants and markets in Bahrain; individual listings change.",
       "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
       "source_id": "wikivoyage_country"
     },
@@ -493,38 +475,6 @@
       "english": "Just a moment",
       "translated": "لحظة /laH-dha",
       "phonetic": "لحظة /laH-dha",
-      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
-    },
-    {
-      "id": "phrase_you_m",
-      "category": "Transportation",
-      "english": "you (m)",
-      "translated": "انتَ anta",
-      "phonetic": "انتَ anta",
-      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
-    },
-    {
-      "id": "phrase_you_f",
-      "category": "Transportation",
-      "english": "you (f)",
-      "translated": "انتِ anti",
-      "phonetic": "انتِ anti",
-      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
-    },
-    {
-      "id": "phrase_you_two_people",
-      "category": "Transportation",
-      "english": "you (two people)",
-      "translated": "انتما antuma",
-      "phonetic": "انتما antuma",
-      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
-    },
-    {
-      "id": "phrase_you_m_mixed",
-      "category": "Transportation",
-      "english": "you (m/mixed)",
-      "translated": "انتم antum",
-      "phonetic": "انتم antum",
       "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
     }
   ],
@@ -758,6 +708,15 @@
       "publisher": "Wikimedia Commons",
       "url": "https://commons.wikimedia.org/wiki/File:Manama.jpg",
       "checked_on": "2026-12-10"
+    },
+    {
+      "id": "country_metadata_reference",
+      "title": "CountryInfo and pycountry reference data",
+      "publisher": "CountryInfo contributors; pycountry contributors",
+      "url": "https://github.com/porimol/countryinfo",
+      "history_url": "https://github.com/porimol/countryinfo/commits/main",
+      "license": "CountryInfo MIT; ISO reference values from pycountry",
+      "changes_made": "Country currency code, language code and timezone fields copied from packaged reference data; confirm before travel."
     }
   ]
 }

@@ -6,11 +6,11 @@
     "country": "Costa Rica",
     "region": null,
     "coverage_scope": "country",
-    "version": 2,
+    "version": 3,
     "schema_version": "1.0.0",
     "created_at": "2026-12-10T00:00:00Z",
-    "size_bytes": 143360,
-    "checksum_sha256": "bbcab42e01026ab5c9204904fa74296b5a42cd05ba221b5519fd43db633836a6",
+    "size_bytes": 135168,
+    "checksum_sha256": "bf0da2c46db3a7dfb309617479622a74a322f9f3f2526323a4abf5c49ca02e99",
     "checksum_file": "costa_rica_co_v1.sqlite",
     "capabilities": {
       "offline_fts": true,
@@ -23,13 +23,13 @@
     "tagline": "Costa Rica: country-wide travel guide",
     "summary": "Costa Rica has bewilderingly diverse culture, climates, flora, and fauna, and landscapes range from rainforests, to dry tropical and temperate forests, to volcanoes, to Caribbean and Pacific beaches, to high mountains, and marshy lowlands. Costa Rica is an exceptionally stable and peaceful country compared to the volatile region it's in, and is one of the world's top destinations for nature and ecotourism . Owing in part to its comparative wealth, it can be a bit more expensive than its northern neighbors in Central America",
     "currency": {
-      "name": "Check local currency information",
-      "code": "",
+      "name": "Costa Rican Colon",
+      "code": "CRC",
       "symbol": "—",
       "tipping_culture": "Tipping customs vary by service and region; check the bill and ask locally."
     },
-    "language": "See linked country guide",
-    "timezone": "Check local time information",
+    "language": "Spanish",
+    "timezone": "UTC−06:00",
     "emergency_numbers": {},
     "cultural_dos_and_donts": {
       "dos": [
@@ -361,15 +361,6 @@
       "source_id": "wikivoyage_country"
     },
     {
-      "id": "fruit",
-      "name": "fruit",
-      "category": "Local food",
-      "description": "Good, fresh is abundant in variety and low cost. Mercados (markets) provide an excellent place to sample fruit and other Costa Rican fare, with many including sit-down snack bars. You are encouraged to experiment because some of the local fruits do not travel well as they are bruised easily and or have a short shelf life. The mangoes found in stores in North America are much more fibrous and less sweet than the",
-      "where_to_try": "Look for fruit at restaurants and markets in Costa Rica; individual listings change.",
-      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
-      "source_id": "wikivoyage_country"
-    },
-    {
       "id": "mercados",
       "name": "Mercados",
       "category": "Local food",
@@ -492,38 +483,6 @@
       "english": "I lost my wallet",
       "translated": "Perdí la cartera/billetera.",
       "phonetic": "pehr-DEE lah kahr-TEH-rah / bee-yeh-TEH-rah",
-      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
-    },
-    {
-      "id": "phrase_i_m_sick",
-      "category": "Problems",
-      "english": "I'm sick",
-      "translated": "Estoy enfermo/a.",
-      "phonetic": "ehs-TOY ehn-FEHR-moh/mah",
-      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
-    },
-    {
-      "id": "phrase_i_ve_been_injured",
-      "category": "Problems",
-      "english": "I've been injured",
-      "translated": "Estoy herido/a.",
-      "phonetic": "ehs-TOY heh-REE-doh/dah",
-      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
-    },
-    {
-      "id": "phrase_i_need_a_doctor",
-      "category": "Problems",
-      "english": "I need a doctor",
-      "translated": "Necesito un médico.",
-      "phonetic": "neh-seh-SEE-toh OON MEH-dee-coh",
-      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
-    },
-    {
-      "id": "phrase_can_i_use_your_phone",
-      "category": "Problems",
-      "english": "Can I use your phone?",
-      "translated": "¿Puedo usar su teléfono?",
-      "phonetic": "PWEH-doh oo-SAHR soo teh-LEH-foh-noh?",
       "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
     }
   ],
@@ -764,6 +723,15 @@
       "publisher": "Wikimedia Commons",
       "url": "https://commons.wikimedia.org/wiki/File:Gallo_Pinto.jpg",
       "checked_on": "2026-12-10"
+    },
+    {
+      "id": "country_metadata_reference",
+      "title": "CountryInfo and pycountry reference data",
+      "publisher": "CountryInfo contributors; pycountry contributors",
+      "url": "https://github.com/porimol/countryinfo",
+      "history_url": "https://github.com/porimol/countryinfo/commits/main",
+      "license": "CountryInfo MIT; ISO reference values from pycountry",
+      "changes_made": "Country currency code, language code and timezone fields copied from packaged reference data; confirm before travel."
     }
   ]
 }

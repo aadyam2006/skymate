@@ -6,11 +6,11 @@
     "country": "Albania",
     "region": null,
     "coverage_scope": "country",
-    "version": 2,
+    "version": 3,
     "schema_version": "1.0.0",
     "created_at": "2026-12-10T00:00:00Z",
     "size_bytes": 159744,
-    "checksum_sha256": "7dab3a04072dc9b151186b3e1557b8dc4684d6428607bdce6b023992b368b332",
+    "checksum_sha256": "a4efe8735c2fefa96ccf9c6b7fb625884763dd130b41907dc1380a3847559d14",
     "checksum_file": "albania_al_v1.sqlite",
     "capabilities": {
       "offline_fts": true,
@@ -23,13 +23,13 @@
     "tagline": "Albania: country-wide travel guide",
     "summary": "Albania ( Albanian : Shqipëria ) is a country in the Balkan region of Europe with unspoiled beaches, mountainous landscapes, traditional cuisine, archaeological artefacts, unique traditions, low prices and the wild atmosphere of the countryside. It is one of the sunniest countries in Europe. The country has an extensive archaeological heritage; it was part of Ancient Greece , the Roman Empire and the Ottoman Empire until its first declaration of independence in 1912, becoming a kingdom and then a communist dictatorship before becoming a democratic republic. Albania is one of just a few Muslim majority nations in Europe",
     "currency": {
-      "name": "Check local currency information",
-      "code": "",
+      "name": "Lek",
+      "code": "ALL",
       "symbol": "—",
       "tipping_culture": "Tipping customs vary by service and region; check the bill and ask locally."
     },
-    "language": "See linked country guide",
-    "timezone": "Check local time information",
+    "language": "Albanian",
+    "timezone": "UTC+01:00",
     "emergency_numbers": {},
     "cultural_dos_and_donts": {
       "dos": [
@@ -502,38 +502,6 @@
       "translated": "Unë jam i sëmurë.",
       "phonetic": "oon yahm ee suh-MOOR",
       "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
-    },
-    {
-      "id": "phrase_i_ve_been_injured",
-      "category": "Problems",
-      "english": "I've been injured",
-      "translated": "Unë jam plagosur.",
-      "phonetic": "oon yahm plah-GOH-soor",
-      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
-    },
-    {
-      "id": "phrase_i_need_a_doctor",
-      "category": "Problems",
-      "english": "I need a doctor",
-      "translated": "Unë kam nevojë për një doktor.",
-      "phonetic": "oon kahm neh-VOY puhr nyuh dohk-TOHR",
-      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
-    },
-    {
-      "id": "phrase_can_i_use_your_phone",
-      "category": "Problems",
-      "english": "Can I use your phone?",
-      "translated": "Mund të përdor telefonin tuaj?",
-      "phonetic": "moond teh puhr-DOHR teh-leh-FOH-nee TOO-eye?",
-      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
-    },
-    {
-      "id": "phrase_one_million",
-      "category": "Problems",
-      "english": "one million",
-      "translated": "një milion",
-      "phonetic": "nyeh mee-LYOHN",
-      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
     }
   ],
   "quizzes": [
@@ -773,6 +741,15 @@
       "publisher": "Wikimedia Commons",
       "url": "https://commons.wikimedia.org/wiki/File:Tasqebap.jpg",
       "checked_on": "2026-12-10"
+    },
+    {
+      "id": "country_metadata_reference",
+      "title": "CountryInfo and pycountry reference data",
+      "publisher": "CountryInfo contributors; pycountry contributors",
+      "url": "https://github.com/porimol/countryinfo",
+      "history_url": "https://github.com/porimol/countryinfo/commits/main",
+      "license": "CountryInfo MIT; ISO reference values from pycountry",
+      "changes_made": "Country currency code, language code and timezone fields copied from packaged reference data; confirm before travel."
     }
   ]
 }

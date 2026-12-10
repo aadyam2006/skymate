@@ -6,11 +6,11 @@
     "country": "Cuba",
     "region": null,
     "coverage_scope": "country",
-    "version": 2,
+    "version": 3,
     "schema_version": "1.0.0",
     "created_at": "2026-12-10T00:00:00Z",
-    "size_bytes": 147456,
-    "checksum_sha256": "1e6963d173df6791dc90ab4bad935e5b13cb5efc832acb2f32d7ea05a58f030a",
+    "size_bytes": 143360,
+    "checksum_sha256": "e0b1eb66e6232ae8d4bc128f509e7c850518676f869c4966708284c59433dc08",
     "checksum_file": "cuba_cu_v1.sqlite",
     "capabilities": {
       "offline_fts": true,
@@ -23,13 +23,13 @@
     "tagline": "Cuba: country-wide travel guide",
     "summary": "Cuba is the largest Caribbean island . The country has nine World Heritage Sites , as well as beaches, colonial architecture and distinct cultural history. It has had a communist government since the Cuban Revolution in 1959 and has been under a US embargo ever since",
     "currency": {
-      "name": "Check local currency information",
-      "code": "",
+      "name": "CUC",
+      "code": "CUC",
       "symbol": "—",
       "tipping_culture": "Tipping customs vary by service and region; check the bill and ask locally."
     },
-    "language": "See linked country guide",
-    "timezone": "Check local time information",
+    "language": "Spanish",
+    "timezone": "UTC−05:00",
     "emergency_numbers": {},
     "cultural_dos_and_donts": {
       "dos": [
@@ -325,15 +325,6 @@
       "source_id": "wikivoyage_country"
     },
     {
-      "id": "rice_and_beans",
-      "name": "rice and beans",
-      "category": "Local food",
-      "description": "Cuban cuisine has a partly deserved reputation for being bland , particularly compared with some neighbors like Jamaica. The national dish in Cuba is ( moros y cristianos ), and the local spice repertoire rarely extends beyond salt and garlic. While the state-run restaurants many tourists ended up eating at had little incentive to improve flavor, the dining scene has improved considerably and the best food will",
-      "where_to_try": "Look for rice and beans at restaurants and markets in Cuba; individual listings change.",
-      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
-      "source_id": "wikivoyage_country"
-    },
-    {
       "id": "moros_y_cristianos",
       "name": "moros y cristianos",
       "category": "Local food",
@@ -366,15 +357,6 @@
       "category": "Local food",
       "description": "There are private restaurants that cater for Cubans and are only allowed to take CUP. You will recognise them by a board that states the daily offers and prices. A tasty serving of rice, vegetables, plantains, and pork or beef will cost around CUP30-50. Some places even sell it to you in a [\"little box\" in English]",
       "where_to_try": "Look for cajita at restaurants and markets in Cuba; individual listings change.",
-      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
-      "source_id": "wikivoyage_country"
-    },
-    {
-      "id": "restaurants",
-      "name": "Restaurants",
-      "category": "Local food",
-      "description": "are owned by the government and run by employees, and the food ranges from bland to spicy. Eating in state owned hotels and restaurants is significantly more expensive and compares with prices in many first world countries. An average supper with soup, dessert and a glass or two of wine could easily cost ~US$20-30 per person. In these establishments, the vast majority of the employees' income comes from tips (their",
-      "where_to_try": "Look for Restaurants at restaurants and markets in Cuba; individual listings change.",
       "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
       "source_id": "wikivoyage_country"
     },
@@ -492,38 +474,6 @@
       "english": "I lost my wallet",
       "translated": "Perdí la cartera/billetera.",
       "phonetic": "pehr-DEE lah kahr-TEH-rah / bee-yeh-TEH-rah",
-      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
-    },
-    {
-      "id": "phrase_i_m_sick",
-      "category": "Problems",
-      "english": "I'm sick",
-      "translated": "Estoy enfermo/a.",
-      "phonetic": "ehs-TOY ehn-FEHR-moh/mah",
-      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
-    },
-    {
-      "id": "phrase_i_ve_been_injured",
-      "category": "Problems",
-      "english": "I've been injured",
-      "translated": "Estoy herido/a.",
-      "phonetic": "ehs-TOY heh-REE-doh/dah",
-      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
-    },
-    {
-      "id": "phrase_i_need_a_doctor",
-      "category": "Problems",
-      "english": "I need a doctor",
-      "translated": "Necesito un médico.",
-      "phonetic": "neh-seh-SEE-toh OON MEH-dee-coh",
-      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
-    },
-    {
-      "id": "phrase_can_i_use_your_phone",
-      "category": "Problems",
-      "english": "Can I use your phone?",
-      "translated": "¿Puedo usar su teléfono?",
-      "phonetic": "PWEH-doh oo-SAHR soo teh-LEH-foh-noh?",
       "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
     }
   ],
@@ -764,6 +714,15 @@
       "publisher": "Wikimedia Commons",
       "url": "https://commons.wikimedia.org/wiki/File:Fruit_Platter-_Seasonal_Fruits.jpg",
       "checked_on": "2026-12-10"
+    },
+    {
+      "id": "country_metadata_reference",
+      "title": "CountryInfo and pycountry reference data",
+      "publisher": "CountryInfo contributors; pycountry contributors",
+      "url": "https://github.com/porimol/countryinfo",
+      "history_url": "https://github.com/porimol/countryinfo/commits/main",
+      "license": "CountryInfo MIT; ISO reference values from pycountry",
+      "changes_made": "Country currency code, language code and timezone fields copied from packaged reference data; confirm before travel."
     }
   ]
 }

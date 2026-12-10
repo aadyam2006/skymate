@@ -1,0 +1,743 @@
+{
+  "manifest": {
+    "package_id": "tunisia_tu_v1",
+    "destination_id": "tunisia",
+    "name": "Tunisia",
+    "country": "Tunisia",
+    "region": null,
+    "coverage_scope": "country",
+    "version": 4,
+    "schema_version": "1.0.0",
+    "created_at": "2026-12-10T00:00:00Z",
+    "size_bytes": 131072,
+    "checksum_sha256": "facac71da69cb93ef1147310f5e24ea72a1cc7b290594e5bc422c56cebcdffaf",
+    "checksum_file": "tunisia_tu_v1.sqlite",
+    "capabilities": {
+      "offline_fts": true,
+      "offline_maps": true,
+      "audio_phrases": false
+    },
+    "content_license": "CC BY-SA 4.0 for reused Wikivoyage text; see content_sources for attribution and history links."
+  },
+  "overview": {
+    "tagline": "Tunisia: country-wide travel guide",
+    "summary": "The Republic of Tunisia ( Arabic : تونس‎ Tūnis ), is a country in North Africa bordering the Mediterranean Sea. Tourist infrastructure is well developed, and there are several ways to enjoy the loveliness of Tunisia, including spending time on the gorgeous Mediterranean beaches, viewing its ancient ruins, living its thriving desert culture, or sampling its delicious cuisine",
+    "currency": {
+      "name": "Tunisian Dinar",
+      "code": "TND",
+      "symbol": "—",
+      "tipping_culture": "Tipping customs vary by service and region; check the bill and ask locally."
+    },
+    "language": "Arabic",
+    "timezone": "UTC+01:00",
+    "emergency_numbers": {},
+    "cultural_dos_and_donts": {
+      "dos": [
+        "18 February – 19 March 2026 ( 1447 AH )",
+        "8 February – 8 March 2027 ( 1448 AH )",
+        "28 January – 25 February 2028 ( 1449 AH )",
+        "16 January – 12 February 2029 ( 1450 AH )"
+      ],
+      "donts": [
+        "Do not enter sacred, protected or private areas without permission.",
+        "Check current local travel and safety guidance before setting out."
+      ]
+    }
+  },
+  "landmarks": [
+    {
+      "id": "tunis",
+      "name": "Tunis",
+      "category": "City in the country guide",
+      "neighborhood": "Tunisia",
+      "description": "the laid-back capital of Tunisia with easy access to Carthage and a very authentic souk",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Tunisia",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 36.800833,
+        "lng": 10.18
+      },
+      "image_asset": "images/tunis.webp",
+      "image_author": "IssamBarhoumi",
+      "image_license": "CC BY-SA 3.0",
+      "image_license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "image_source_url": "https://commons.wikimedia.org/wiki/File:Medina_old_Town_of_Tunis.jpeg",
+      "image_credit": "IssamBarhoumi, CC BY-SA 3.0; “Medina old Town of Tunis.jpeg” — https://commons.wikimedia.org/wiki/File:Medina_old_Town_of_Tunis.jpeg; license: https://creativecommons.org/licenses/by-sa/3.0"
+    },
+    {
+      "id": "gabes",
+      "name": "Gabes",
+      "category": "City in the country guide",
+      "neighborhood": "Tunisia",
+      "description": "large town on the east coast, mostly a rail and bus transit point",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Tunisia",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 33.881389,
+        "lng": 10.098333
+      }
+    },
+    {
+      "id": "kairouan",
+      "name": "Kairouan",
+      "category": "City in the country guide",
+      "neighborhood": "Tunisia",
+      "description": "a major site for Islamic pilgrimage",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Tunisia",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 35.683333,
+        "lng": 10.1
+      }
+    },
+    {
+      "id": "el_kef",
+      "name": "El Kef",
+      "category": "City in the country guide",
+      "neighborhood": "Tunisia",
+      "description": "Byzantine and Ottoman architecture in this small town in the northwest",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Tunisia",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 36.166667,
+        "lng": 8.7
+      }
+    },
+    {
+      "id": "mahdia",
+      "name": "Mahdia",
+      "category": "City in the country guide",
+      "neighborhood": "Tunisia",
+      "description": "being former capital, mahdia is a Tunisian coastal city with 76,513 inhabitants, south of Monastir and southeast of Sousse",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Tunisia",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 35.504722,
+        "lng": 11.062222
+      }
+    },
+    {
+      "id": "monastir",
+      "name": "Monastir",
+      "category": "City in the country guide",
+      "neighborhood": "Tunisia",
+      "description": "ancient city with a history back to Phoenician times; these days it is home of the main charter flight airport in the country",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Tunisia",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 35.77799,
+        "lng": 10.82617
+      }
+    },
+    {
+      "id": "sfax",
+      "name": "Sfax",
+      "category": "City in the country guide",
+      "neighborhood": "Tunisia",
+      "description": "historic town with a great old kasbah; also access to the Kerkennah Islands",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Tunisia",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 34.74,
+        "lng": 10.76
+      }
+    },
+    {
+      "id": "sousse",
+      "name": "Sousse",
+      "category": "City in the country guide",
+      "neighborhood": "Tunisia",
+      "description": "a UNESCO World Heritage Site for its architecture and a popular beach resort",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Tunisia",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 35.833333,
+        "lng": 10.633333
+      }
+    },
+    {
+      "id": "douz",
+      "name": "Douz",
+      "category": "City in the country guide",
+      "neighborhood": "Tunisia",
+      "description": "the \"Gate of the Desert\", a Saharan city known for its date tree plantation and Saharan tourism",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Tunisia",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 33.457222,
+        "lng": 9.025
+      }
+    },
+    {
+      "id": "carthage",
+      "name": "Carthage",
+      "category": "Region in the country guide",
+      "neighborhood": "Tunisia",
+      "description": "Phoenician colony, biggest trade metropolis of the antique world; famously razed by the Romans; remnants now encased in a museum; site easily reached by train from Tunis",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Tunisia",
+        "region",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 36.852558,
+        "lng": 10.323461
+      }
+    },
+    {
+      "id": "djerba",
+      "name": "Djerba",
+      "category": "Region in the country guide",
+      "neighborhood": "Tunisia",
+      "description": "a Mediterranean island in the south which is popular with sun-seekers, and home to a historic synagogue that is one of the last remaining active ones in the Arab world",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Tunisia",
+        "region",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 33.7837,
+        "lng": 10.8833
+      }
+    },
+    {
+      "id": "dougga",
+      "name": "Dougga",
+      "category": "Region in the country guide",
+      "neighborhood": "Tunisia",
+      "description": "impressive ruins of a remote Roman city",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Tunisia",
+        "region",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 36.423333,
+        "lng": 9.220278
+      }
+    }
+  ],
+  "foods": [
+    {
+      "id": "harissa",
+      "name": "Harissa",
+      "category": "Local food",
+      "description": "very hot spicy chili paste (sometimes made more mild with carrots or yogurt), served with bread and olive oil as a starter at almost any meal",
+      "where_to_try": "Look for Harissa at restaurants and markets in Tunisia; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country",
+      "image_asset": "images/harissa.webp",
+      "image_author": "Miansari66",
+      "image_license": "CC0",
+      "image_license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "image_source_url": "https://commons.wikimedia.org/wiki/File:Harissa_Sauce.JPG",
+      "image_credit": "Miansari66, CC0; “Harissa Sauce.JPG” — https://commons.wikimedia.org/wiki/File:Harissa_Sauce.JPG; license: http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+    },
+    {
+      "id": "coucha",
+      "name": "Coucha",
+      "category": "Local food",
+      "description": "shoulder of lamb cooked with turmeric and cayenne pepper",
+      "where_to_try": "Look for Coucha at restaurants and markets in Tunisia; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "khobz_tabouna",
+      "name": "Khobz Tabouna",
+      "category": "Local food",
+      "description": "pronounce Khobz Taboona",
+      "where_to_try": "Look for Khobz Tabouna at restaurants and markets in Tunisia; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "brik",
+      "name": "Brik",
+      "category": "Local food",
+      "description": "pronounce Breek",
+      "where_to_try": "Look for Brik at restaurants and markets in Tunisia; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "berber_lamb",
+      "name": "Berber Lamb",
+      "category": "Local food",
+      "description": "Lamb cooked with potatoes, carrots in a clay pot",
+      "where_to_try": "Look for Berber Lamb at restaurants and markets in Tunisia; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "merguez",
+      "name": "Merguez",
+      "category": "Local food",
+      "description": "small spicy sausages",
+      "where_to_try": "Look for Merguez at restaurants and markets in Tunisia; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "salade_tunisienne",
+      "name": "Salade tunisienne",
+      "category": "Local food",
+      "description": "lettuce, green pepper, tomato, onions, olives, radishes mixed with tuna",
+      "where_to_try": "Look for Salade tunisienne at restaurants and markets in Tunisia; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "salade_mechouia",
+      "name": "Salade méchouia",
+      "category": "Local food",
+      "description": "puréed grilled vegetable salad seasoned (often with harissa ) and served with olive oil and sometimes tuna",
+      "where_to_try": "Look for Salade méchouia at restaurants and markets in Tunisia; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "fricasse",
+      "name": "Fricassé",
+      "category": "Local food",
+      "description": "small fried sandwich with tuna, harissa, olives and olive oil",
+      "where_to_try": "Look for Fricassé at restaurants and markets in Tunisia; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "tunisian_cakes",
+      "name": "Tunisian cakes",
+      "category": "Local food",
+      "description": "sweets related to Baklava",
+      "where_to_try": "Look for Tunisian cakes at restaurants and markets in Tunisia; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "bambaloni",
+      "name": "Bambaloni",
+      "category": "Local food",
+      "description": "fried sweet donut-like cake served with sugar",
+      "where_to_try": "Look for Bambaloni at restaurants and markets in Tunisia; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country"
+    }
+  ],
+  "phrases": [
+    {
+      "id": "phrase_hello_informal",
+      "category": "Basics",
+      "english": "Hello (informal)",
+      "translated": "سَلاَم ( salām ) , مَرْحَبًا",
+      "phonetic": "( salām )",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_peace_be_with_you_formal",
+      "category": "Basics",
+      "english": "Peace be with you. (formal)",
+      "translated": "السَّلَامُ عَلَيْكُمْ",
+      "phonetic": "( 'as-salaamu 'alaikum )",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_how_are_you",
+      "category": "Basics",
+      "english": "How are you?",
+      "translated": "كيف حالك؟ kayfa haalak? (male singular) kayfa haalik? (female singular) kayfa haalukum?",
+      "phonetic": "kayfa haalak? (male singular)",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_leave_me_alone",
+      "category": "Problems",
+      "english": "Leave me alone",
+      "translated": "اتركني / اتركيني utrukni (to a male) / utrukiini",
+      "phonetic": "utrukni",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_turn_left",
+      "category": "Transportation",
+      "english": "Turn left",
+      "translated": "لف يسار lif yassar",
+      "phonetic": "لف يسار lif yassar",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_turn_right",
+      "category": "Transportation",
+      "english": "Turn right",
+      "translated": "لف يمين lif yameen",
+      "phonetic": "لف يمين lif yameen",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_straight_ahead",
+      "category": "Transportation",
+      "english": "straight ahead",
+      "translated": "على طول Ala Tool (Egyptian) or illal amaama الى الامام; dughri (Jordan); quduman",
+      "phonetic": "general",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_wait_or_stay",
+      "category": "Transportation",
+      "english": "Wait or Stay",
+      "translated": "انتظر",
+      "phonetic": "intadhir",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_show_me",
+      "category": "Transportation",
+      "english": "Show me",
+      "translated": "ارني",
+      "phonetic": "areni",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_to_or_at_a_place",
+      "category": "Transportation",
+      "english": "to or at ( a place )",
+      "translated": "الى ilah",
+      "phonetic": "الى ilah",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_wait_one_minute",
+      "category": "Transportation",
+      "english": "Wait one minute",
+      "translated": "إنتظر دقيقه واحده intadhir daqeeqa waaheda",
+      "phonetic": "إنتظر دقيقه واحده intadhir daqeeqa waaheda",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_just_a_moment",
+      "category": "Transportation",
+      "english": "Just a moment",
+      "translated": "لحظة /laH-dha",
+      "phonetic": "لحظة /laH-dha",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    }
+  ],
+  "quizzes": [
+    {
+      "id": "tunisia_country_quiz_v1",
+      "title": "Tunisia Places and Phrases Quiz",
+      "difficulty": "easy",
+      "questions": [
+        {
+          "id": "tunisia_q01",
+          "question": "Which destination is described this way: the laid-back capital of Tunisia with easy access to Carthage and a very authentic souk",
+          "options": [
+            "Tunis",
+            "Gabes",
+            "Kairouan",
+            "El Kef"
+          ],
+          "correct_index": 0,
+          "explanation": "Tunis: the laid-back capital of Tunisia with easy access to Carthage and a very authentic souk"
+        },
+        {
+          "id": "tunisia_q02",
+          "question": "Which destination is described this way: large town on the east coast, mostly a rail and bus transit point",
+          "options": [
+            "El Kef",
+            "Gabes",
+            "Mahdia",
+            "Monastir"
+          ],
+          "correct_index": 1,
+          "explanation": "Gabes: large town on the east coast, mostly a rail and bus transit point"
+        },
+        {
+          "id": "tunisia_q03",
+          "question": "Which destination is described this way: a major site for Islamic pilgrimage",
+          "options": [
+            "El Kef",
+            "Monastir",
+            "Kairouan",
+            "Sfax"
+          ],
+          "correct_index": 2,
+          "explanation": "Kairouan: a major site for Islamic pilgrimage"
+        },
+        {
+          "id": "tunisia_q04",
+          "question": "Which destination is described this way: Byzantine and Ottoman architecture in this small town in the northwest",
+          "options": [
+            "Mahdia",
+            "Monastir",
+            "Sousse",
+            "El Kef"
+          ],
+          "correct_index": 3,
+          "explanation": "El Kef: Byzantine and Ottoman architecture in this small town in the northwest"
+        },
+        {
+          "id": "tunisia_q05",
+          "question": "Which destination is described this way: being former capital, mahdia is a Tunisian coastal city with 76,513 inhabitants, south of Monastir and southeast of Sousse",
+          "options": [
+            "Mahdia",
+            "Monastir",
+            "Sfax",
+            "Sousse"
+          ],
+          "correct_index": 0,
+          "explanation": "Mahdia: being former capital, mahdia is a Tunisian coastal city with 76,513 inhabitants, south of Monastir and southeast of Sousse"
+        },
+        {
+          "id": "tunisia_q06",
+          "question": "Which destination is described this way: ancient city with a history back to Phoenician times; these days it is home of the main charter flight airport in the country",
+          "options": [
+            "Sousse",
+            "Monastir",
+            "Douz",
+            "Carthage"
+          ],
+          "correct_index": 1,
+          "explanation": "Monastir: ancient city with a history back to Phoenician times; these days it is home of the main charter flight airport in the country"
+        },
+        {
+          "id": "tunisia_q07",
+          "question": "Which destination is described this way: historic town with a great old kasbah; also access to the Kerkennah Islands",
+          "options": [
+            "Sousse",
+            "Carthage",
+            "Sfax",
+            "Djerba"
+          ],
+          "correct_index": 2,
+          "explanation": "Sfax: historic town with a great old kasbah; also access to the Kerkennah Islands"
+        },
+        {
+          "id": "tunisia_q08",
+          "question": "Which destination is described this way: a UNESCO World Heritage Site for its architecture and a popular beach resort",
+          "options": [
+            "Douz",
+            "Carthage",
+            "Dougga",
+            "Sousse"
+          ],
+          "correct_index": 3,
+          "explanation": "Sousse: a UNESCO World Heritage Site for its architecture and a popular beach resort"
+        },
+        {
+          "id": "tunisia_q09",
+          "question": "Which destination is described this way: the \"Gate of the Desert\", a Saharan city known for its date tree plantation and Saharan tourism",
+          "options": [
+            "Douz",
+            "Carthage",
+            "Djerba",
+            "Dougga"
+          ],
+          "correct_index": 0,
+          "explanation": "Douz: the \"Gate of the Desert\", a Saharan city known for its date tree plantation and Saharan tourism"
+        },
+        {
+          "id": "tunisia_q10",
+          "question": "Which destination is described this way: Phoenician colony, biggest trade metropolis of the antique world; famously razed by the Romans; remnants now encased in a museum; site easily reached by train from Tunis",
+          "options": [
+            "Dougga",
+            "Carthage",
+            "Tunis",
+            "Gabes"
+          ],
+          "correct_index": 1,
+          "explanation": "Carthage: Phoenician colony, biggest trade metropolis of the antique world; famously razed by the Romans; remnants now encased in a museum; site easily reached by train from Tunis"
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "id": "fact_01",
+      "topic": "Country context",
+      "fact": "Tunisia has a rich cultural history, ever since antiquity. The Carthaginian Empire, Rome's archenemy, was centred in Tunisia. Its capital, Carthage, is now a suburb of Tunis. Founded by Phoenician settlers from Tyre and Sidon (modern day Lebanon), Carthage was an ancient Mediterranean powerhouse. Three wars between Rome and Carthage (known as the Punic wars) were waged in the first few centuries"
+    },
+    {
+      "id": "fact_02",
+      "topic": "Country context",
+      "fact": "Between the destruction of ancient Carthage and the Arabic conquests of the 7th century, many cultures have made Tunisia their home. Carthage enjoyed a new period of prosperity under the Roman Empire until its collapse in the 5th century. Roman rule was replaced briefly by the Vandals, who made Carthage the capital of their kingdom. Carthage was then absorbed temporarily by the Byzantine Empire,"
+    },
+    {
+      "id": "fact_03",
+      "topic": "Country context",
+      "fact": "After the dissipation of the Arabic Caliphates, the Ottoman Empire's Turkish Pashas ruled Tunisia. With the fall of the Ottoman Empire, Tunisia eventually fell under the sway of European Imperialism, as a French Protectorate, along with neighbouring Algeria"
+    },
+    {
+      "id": "fact_04",
+      "topic": "Country context",
+      "fact": "Following independence from France 20 March 1956, President Habib Bourguiba established a strict one-party state. He dominated the country for 31 years, repressing Islamic fundamentalism and establishing rights for women unmatched by any other Arab nation. Bourghiba was quietly replaced in 1987 by Zine El Abidine Ben Ali. His forced resignation was carried out under the pretext that he was unfit"
+    },
+    {
+      "id": "fact_05",
+      "topic": "Country context",
+      "fact": "However, this changed in late 2010. Mohamed Bouazizi, a street vendor set himself on fire in protest of the confiscation of his wares and police harassment. This became the catalyst for the Tunisian Revolution, as well as the Arab Spring . After massive street protests, Ben Ali was forced out of power in January 2011. For several years after the revolution, Tunisia has taken the path towards"
+    },
+    {
+      "id": "fact_06",
+      "topic": "Country context",
+      "fact": "Temperate in north with mild, rainy winters and hot, dry summers; desert in south"
+    },
+    {
+      "id": "fact_07",
+      "topic": "Country context",
+      "fact": "Mountains in north; hot, dry central plain; semiarid south merges into the Sahara desert"
+    }
+  ],
+  "hotels": [
+    {
+      "id": "base_tunis",
+      "name": "Suggested base area: Tunis",
+      "neighborhood": "Tunis",
+      "tier": "Area suggestion, not a hotel listing",
+      "price_night": "Rates and availability vary by property; check providers directly.",
+      "description": "Tunis is one of the guide-listed cities to consider as a base. Compare location, transport and current reviews.",
+      "tips": "Verify current prices and availability with the property or booking provider."
+    },
+    {
+      "id": "base_gabes",
+      "name": "Suggested base area: Gabes",
+      "neighborhood": "Gabes",
+      "tier": "Area suggestion, not a hotel listing",
+      "price_night": "Rates and availability vary by property; check providers directly.",
+      "description": "Gabes is one of the guide-listed cities to consider as a base. Compare location, transport and current reviews.",
+      "tips": "Verify current prices and availability with the property or booking provider."
+    },
+    {
+      "id": "base_kairouan",
+      "name": "Suggested base area: Kairouan",
+      "neighborhood": "Kairouan",
+      "tier": "Area suggestion, not a hotel listing",
+      "price_night": "Rates and availability vary by property; check providers directly.",
+      "description": "Kairouan is one of the guide-listed cities to consider as a base. Compare location, transport and current reviews.",
+      "tips": "Verify current prices and availability with the property or booking provider."
+    }
+  ],
+  "airports": [],
+  "content_sources": [
+    {
+      "id": "wikivoyage_country",
+      "title": "Wikivoyage: Tunisia country guide and revision history",
+      "publisher": "Wikivoyage contributors",
+      "url": "https://en.wikivoyage.org/wiki/Tunisia",
+      "history_url": "https://en.wikivoyage.org/w/index.php?title=Tunisia&action=history",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "changes_made": "Selected entries and descriptions were shortened and structured into an offline guide.",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "wikivoyage_phrasebook",
+      "title": "Wikivoyage phrasebook: Arabic phrasebook",
+      "publisher": "Wikivoyage contributors",
+      "url": "https://en.wikivoyage.org/wiki/Arabic_phrasebook",
+      "history_url": "https://en.wikivoyage.org/w/index.php?title=Arabic_phrasebook&action=history",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "changes_made": "Selected phrasebook entries were shortened and structured for offline use.",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "image_tunis",
+      "title": "Wikimedia Commons image: Medina old Town of Tunis.jpeg",
+      "publisher": "Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:Medina_old_Town_of_Tunis.jpeg",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "image_harissa",
+      "title": "Wikimedia Commons image: Harissa Sauce.JPG",
+      "publisher": "Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:Harissa_Sauce.JPG",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "country_metadata_reference",
+      "title": "CountryInfo and pycountry reference data",
+      "publisher": "CountryInfo contributors; pycountry contributors",
+      "url": "https://github.com/porimol/countryinfo",
+      "history_url": "https://github.com/porimol/countryinfo/commits/main",
+      "license": "CountryInfo MIT; ISO reference values from pycountry",
+      "changes_made": "Country currency code, language code and timezone fields copied from packaged reference data; confirm before travel."
+    }
+  ]
+}

@@ -6,11 +6,11 @@
     "country": "Afghanistan",
     "region": null,
     "coverage_scope": "country",
-    "version": 2,
+    "version": 3,
     "schema_version": "1.0.0",
     "created_at": "2026-12-10T00:00:00Z",
-    "size_bytes": 147456,
-    "checksum_sha256": "147195e31c809842a833cd9b3590a7a945da35b58a098afca49bbd5425c4e1de",
+    "size_bytes": 143360,
+    "checksum_sha256": "0b181a3e06d12b80f37ce685271cd1a866a4b09e2d39dd2a2a9e511fcc4d450e",
     "checksum_file": "afghanistan_af_v1.sqlite",
     "capabilities": {
       "offline_fts": true,
@@ -23,13 +23,13 @@
     "tagline": "Afghanistan: country-wide travel guide",
     "summary": "Afghanistan is a landlocked country at the crossroads of Central and South Asia. The country shares borders with Uzbekistan , Turkmenistan , Tajikistan , Iran , Pakistan , China , and the disputed Kashmir territory",
     "currency": {
-      "name": "Check local currency information",
-      "code": "",
+      "name": "Afghani",
+      "code": "AFN",
       "symbol": "—",
       "tipping_culture": "Tipping customs vary by service and region; check the bill and ask locally."
     },
-    "language": "See linked country guide",
-    "timezone": "Check local time information",
+    "language": "Pushto, Uzbek, Turkmen, Persian",
+    "timezone": "UTC+04:30",
     "emergency_numbers": {},
     "cultural_dos_and_donts": {
       "dos": [
@@ -506,38 +506,6 @@
       "translated": "Ma dorost dari yad nadaraom ..",
       "phonetic": "[من درست درى ياد ندارم ]",
       "context_tip": "Use a polite tone; see the linked phrasebook for context."
-    },
-    {
-      "id": "phrase_do_you_speak_english",
-      "category": "Travel basics",
-      "english": "Do you speak English?",
-      "translated": "Aaya Shuma Englisi Yaad Daren?",
-      "phonetic": "?آيا شما انگريسي ياد دارن",
-      "context_tip": "Use a polite tone; see the linked phrasebook for context."
-    },
-    {
-      "id": "phrase_is_there_someone_here_who_speaks_english",
-      "category": "Travel basics",
-      "english": "Is there someone here who speaks English?",
-      "translated": "Aaya da inja kase hast ke englisi yaad dashta basha ?",
-      "phonetic": "?آيا انجا کس است کە انگليسي ياد داشتە باشه",
-      "context_tip": "Use a polite tone; see the linked phrasebook for context."
-    },
-    {
-      "id": "phrase_look_out",
-      "category": "Travel basics",
-      "english": "Look out!",
-      "translated": "Sayhel ko!",
-      "phonetic": "!سيل کن",
-      "context_tip": "Use a polite tone; see the linked phrasebook for context."
-    },
-    {
-      "id": "phrase_good_morning",
-      "category": "Travel basics",
-      "english": "Good morning",
-      "translated": "Sob bakhir.",
-      "phonetic": "صبح بخير",
-      "context_tip": "Use a polite tone; see the linked phrasebook for context."
     }
   ],
   "quizzes": [
@@ -777,6 +745,15 @@
       "publisher": "Wikimedia Commons",
       "url": "https://commons.wikimedia.org/wiki/File:Naan_shiva.jpg",
       "checked_on": "2026-12-10"
+    },
+    {
+      "id": "country_metadata_reference",
+      "title": "CountryInfo and pycountry reference data",
+      "publisher": "CountryInfo contributors; pycountry contributors",
+      "url": "https://github.com/porimol/countryinfo",
+      "history_url": "https://github.com/porimol/countryinfo/commits/main",
+      "license": "CountryInfo MIT; ISO reference values from pycountry",
+      "changes_made": "Country currency code, language code and timezone fields copied from packaged reference data; confirm before travel."
     }
   ]
 }

@@ -1,0 +1,717 @@
+{
+  "manifest": {
+    "package_id": "mauritius_ma_v1",
+    "destination_id": "mauritius",
+    "name": "Mauritius",
+    "country": "Mauritius",
+    "region": null,
+    "coverage_scope": "country",
+    "version": 3,
+    "schema_version": "1.0.0",
+    "created_at": "2026-12-10T00:00:00Z",
+    "size_bytes": 131072,
+    "checksum_sha256": "e49d7222ce2666019975f99e3afa156a2f50e08a1c2736b78e5bb6252c937ce0",
+    "checksum_file": "mauritius_ma_v1.sqlite",
+    "capabilities": {
+      "offline_fts": true,
+      "offline_maps": true,
+      "audio_phrases": false
+    },
+    "content_license": "CC BY-SA 4.0 for reused Wikivoyage text; see content_sources for attribution and history links."
+  },
+  "overview": {
+    "tagline": "Mauritius: country-wide travel guide",
+    "summary": "Mauritius ( French : Maurice , Mauritian Creole: Moris ) is an island nation in the Indian Ocean about 2,300 km (1,400 mi) from the African continent. Mauritius is mostly appreciated by visitors for its natural beauty and man-made attractions, multi-ethnic and cultural diversity, tropical climate, beautiful beaches and water sports",
+    "currency": {
+      "name": "Mauritius Rupee",
+      "code": "MUR",
+      "symbol": "—",
+      "tipping_culture": "Tipping customs vary by service and region; check the bill and ask locally."
+    },
+    "language": "English",
+    "timezone": "UTC+04:00",
+    "emergency_numbers": {},
+    "cultural_dos_and_donts": {
+      "dos": [
+        "Follow posted guidance at cultural, religious and protected sites.",
+        "Ask permission before photographing people or private places."
+      ],
+      "donts": [
+        "Do not enter sacred, protected or private areas without permission.",
+        "Check current local travel and safety guidance before setting out."
+      ]
+    }
+  },
+  "landmarks": [
+    {
+      "id": "port_louis",
+      "name": "Port Louis",
+      "category": "City in the country guide",
+      "neighborhood": "Mauritius",
+      "description": "capital of Mauritius",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Mauritius",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": -20.1667,
+        "lng": 57.5
+      },
+      "image_asset": "images/port_louis.webp",
+      "image_author": "KoS",
+      "image_license": "CC BY-SA 3.0",
+      "image_license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "image_source_url": "https://commons.wikimedia.org/wiki/File:Rue_Port_Louis.JPG",
+      "image_credit": "KoS, CC BY-SA 3.0; “Rue Port Louis.JPG” — https://commons.wikimedia.org/wiki/File:Rue_Port_Louis.JPG; license: https://creativecommons.org/licenses/by-sa/3.0"
+    },
+    {
+      "id": "beau_bassin_rose_hill",
+      "name": "Beau Bassin-Rose Hill",
+      "category": "City in the country guide",
+      "neighborhood": "Mauritius",
+      "description": "the country's second biggest settlement",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Mauritius",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": -20.239806,
+        "lng": 57.471694
+      }
+    },
+    {
+      "id": "curepipe",
+      "name": "Curepipe",
+      "category": "City in the country guide",
+      "neighborhood": "Mauritius",
+      "description": "is the largest highland city in Mauritius",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Mauritius",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": -20.318775,
+        "lng": 57.526294
+      }
+    },
+    {
+      "id": "quatre_bornes",
+      "name": "Quatre Bornes",
+      "category": "City in the country guide",
+      "neighborhood": "Mauritius",
+      "description": "Quatre Bornes is listed as a destination in the country guide. Check current local visitor information before traveling.",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Mauritius",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": -20.265,
+        "lng": 57.479
+      }
+    },
+    {
+      "id": "vacoas_phoenix",
+      "name": "Vacoas-Phoenix",
+      "category": "City in the country guide",
+      "neighborhood": "Mauritius",
+      "description": "Vacoas-Phoenix is listed as a destination in the country guide. Check current local visitor information before traveling.",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Mauritius",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": -20.300047,
+        "lng": 57.474508
+      }
+    },
+    {
+      "id": "blue_bay",
+      "name": "Blue Bay",
+      "category": "City in the country guide",
+      "neighborhood": "Mauritius",
+      "description": "bluest water and most amazing white sand beaches you will ever see",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Mauritius",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": -20.441,
+        "lng": 57.7191
+      }
+    },
+    {
+      "id": "centre_de_flacq",
+      "name": "Centre de Flacq",
+      "category": "City in the country guide",
+      "neighborhood": "Mauritius",
+      "description": "one of the most important villages in Mauritius. This meeting point for inhabitants of the East boasts the country's largest open-air market. This extremely colourful market attracts a lot of people",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Mauritius",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": -20.2002,
+        "lng": 57.717658
+      }
+    },
+    {
+      "id": "chamarel",
+      "name": "Chamarel",
+      "category": "City in the country guide",
+      "neighborhood": "Mauritius",
+      "description": "Chamarel is listed as a destination in the country guide. Check current local visitor information before traveling.",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Mauritius",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": -20.42463,
+        "lng": 57.3885
+      }
+    },
+    {
+      "id": "grand_bay",
+      "name": "Grand Bay",
+      "category": "City in the country guide",
+      "neighborhood": "Mauritius",
+      "description": "Grand-Baie , a shopping and leisure paradise. With adjoining Pereybère beach resort",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Mauritius",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": -20.018394,
+        "lng": 57.580172
+      }
+    },
+    {
+      "id": "flic_en_flac",
+      "name": "Flic en Flac",
+      "category": "City in the country guide",
+      "neighborhood": "Mauritius",
+      "description": "a local fishing village that has expanded to become a popular destination for tourists and expats",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Mauritius",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": -20.282,
+        "lng": 57.37
+      }
+    },
+    {
+      "id": "mahebourg",
+      "name": "Mahébourg",
+      "category": "City in the country guide",
+      "neighborhood": "Mauritius",
+      "description": "is one of the main fishing villages on the island",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Mauritius",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": -20.4,
+        "lng": 57.7
+      }
+    },
+    {
+      "id": "pamplemousses",
+      "name": "Pamplemousses",
+      "category": "City in the country guide",
+      "neighborhood": "Mauritius",
+      "description": "village in the district of the same name",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Mauritius",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": -20.109,
+        "lng": 57.576
+      }
+    }
+  ],
+  "foods": [
+    {
+      "id": "rooh_guy",
+      "name": "rooh-guy",
+      "category": "Local food",
+      "description": "You can buy many snacks on the street, including the famous gateaux piments (a variant of the Indian vadai; literally, chilly cakes), and vegetable or meat samosas (puffs), along with octopus curry in bread. The tomato- and onion-based dish called Rougaille (pronounced ) is a variation of the French ragoût. The dish usually consists of meat or seafood (corned beef and salted snoek fish rougaille are very popular",
+      "where_to_try": "Look for rooh-guy at restaurants and markets in Mauritius; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "lalo",
+      "name": "lalo",
+      "category": "Local food",
+      "description": "lalo is listed as a local food in the cited cuisine reference. Recipes and ingredients vary by region and cook.",
+      "where_to_try": "Ask at local restaurants or markets; availability varies by region and season.",
+      "dietary_notes": "Ingredients and cross-contact vary by recipe and venue. Ask staff about allergens and preparation.",
+      "source_id": "wikipedia_cuisine"
+    },
+    {
+      "id": "brinjal",
+      "name": "brinjal",
+      "category": "Local food",
+      "description": "brinjal is listed as a local food in the cited cuisine reference. Recipes and ingredients vary by region and cook.",
+      "where_to_try": "Ask at local restaurants or markets; availability varies by region and season.",
+      "dietary_notes": "Ingredients and cross-contact vary by recipe and venue. Ask staff about allergens and preparation.",
+      "source_id": "wikipedia_cuisine"
+    },
+    {
+      "id": "chou_chou",
+      "name": "chou chou",
+      "category": "Local food",
+      "description": "chou chou is listed as a local food in the cited cuisine reference. Recipes and ingredients vary by region and cook.",
+      "where_to_try": "Ask at local restaurants or markets; availability varies by region and season.",
+      "dietary_notes": "Ingredients and cross-contact vary by recipe and venue. Ask staff about allergens and preparation.",
+      "source_id": "wikipedia_cuisine"
+    },
+    {
+      "id": "lay",
+      "name": "lay",
+      "category": "Local food",
+      "description": "lay is listed as a local food in the cited cuisine reference. Recipes and ingredients vary by region and cook.",
+      "where_to_try": "Ask at local restaurants or markets; availability varies by region and season.",
+      "dietary_notes": "Ingredients and cross-contact vary by recipe and venue. Ask staff about allergens and preparation.",
+      "source_id": "wikipedia_cuisine"
+    },
+    {
+      "id": "pima",
+      "name": "pima",
+      "category": "Local food",
+      "description": "pima is listed as a local food in the cited cuisine reference. Recipes and ingredients vary by region and cook.",
+      "where_to_try": "Ask at local restaurants or markets; availability varies by region and season.",
+      "dietary_notes": "Ingredients and cross-contact vary by recipe and venue. Ask staff about allergens and preparation.",
+      "source_id": "wikipedia_cuisine"
+    },
+    {
+      "id": "camaron",
+      "name": "camaron",
+      "category": "Local food",
+      "description": "camaron is listed as a local food in the cited cuisine reference. Recipes and ingredients vary by region and cook.",
+      "where_to_try": "Ask at local restaurants or markets; availability varies by region and season.",
+      "dietary_notes": "Ingredients and cross-contact vary by recipe and venue. Ask staff about allergens and preparation.",
+      "source_id": "wikipedia_cuisine"
+    },
+    {
+      "id": "diri_frir",
+      "name": "diri frir",
+      "category": "Local food",
+      "description": "diri frir is listed as a local food in the cited cuisine reference. Recipes and ingredients vary by region and cook.",
+      "where_to_try": "Ask at local restaurants or markets; availability varies by region and season.",
+      "dietary_notes": "Ingredients and cross-contact vary by recipe and venue. Ask staff about allergens and preparation.",
+      "source_id": "wikipedia_cuisine"
+    }
+  ],
+  "phrases": [
+    {
+      "id": "phrase_a_a_a",
+      "category": "Travel basics",
+      "english": "a, à, â",
+      "translated": "like f a ther (U.S. English) or c a t (UK English); ( IPA : a ). In Quebec French, sometimes more like \"aw\" as in the standard UK pronunciation of n o t",
+      "phonetic": " IPA : ɔ ",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_e_ai_er_es_ez_et",
+      "category": "Travel basics",
+      "english": "é, ai, -er, -es, -ez, -et",
+      "translated": "similar to d ay but shorter",
+      "phonetic": " IPA : e ",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_e_e",
+      "category": "Travel basics",
+      "english": "è, ê",
+      "translated": "more open, like s e t ( IPA : ɛ ). Sometimes diphthongised in Quebec French",
+      "phonetic": " IPA : ɛɪ̯ ",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_i_i",
+      "category": "Travel basics",
+      "english": "i, î",
+      "translated": "like s ee , but shorter and tenser",
+      "phonetic": " IPA : i ",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_o_o_au_eau",
+      "category": "Travel basics",
+      "english": "o, ô, au, eau",
+      "translated": "generally like b oa t",
+      "phonetic": " IPA : o ",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_l_ll",
+      "category": "Travel basics",
+      "english": "l, ll",
+      "translated": "light L (higher-pitched, non-dental), like British l ight ( IPA : l ); some exceptions for \"ll\" in the combination \"ille\" (sometimes pronounced ee-yuh, IPA : j ), or in \"guillotine\"",
+      "phonetic": "sometimes pronounced ee-yuh, IPA : j ",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_q_u",
+      "category": "Travel basics",
+      "english": "q(u)",
+      "translated": "most of the time k, like qu ick only in loanwords",
+      "phonetic": "most of the time k, like qu ick only in loanwords",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_t_th",
+      "category": "Travel basics",
+      "english": "t, th",
+      "translated": "like s t ill but pronounced with the tongue touching the teeth ( IPA : t̪ ); in Quebec, like ca ts ( IPA : t͡s ) when before \"i\" or \"y\"; like the second pronunciation of c in tion",
+      "phonetic": "tion",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_an_en_em",
+      "category": "Travel basics",
+      "english": "an, en, em",
+      "translated": "nasal a ( IPA : ɑ̃ ). Not always pronounced as a nasal, especially if the n or m is doubled: Emmanuel is pronounced as a normal \"emm\" sound",
+      "phonetic": "Emmanuel",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_in_ain",
+      "category": "Travel basics",
+      "english": "in, ain",
+      "translated": "nasal è",
+      "phonetic": " IPA : ɛ̃ ",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_ai_ail",
+      "category": "Travel basics",
+      "english": "aï, ail",
+      "translated": "like the English pronoun I",
+      "phonetic": " IPA : aj ",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_ay_ei",
+      "category": "Travel basics",
+      "english": "ay, éi",
+      "translated": "é and i smooshed together",
+      "phonetic": "é",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    }
+  ],
+  "quizzes": [
+    {
+      "id": "mauritius_country_quiz_v1",
+      "title": "Mauritius Places and Phrases Quiz",
+      "difficulty": "easy",
+      "questions": [
+        {
+          "id": "mauritius_q01",
+          "question": "Which destination is described this way: capital of Mauritius",
+          "options": [
+            "Port Louis",
+            "Beau Bassin-Rose Hill",
+            "Curepipe",
+            "Quatre Bornes"
+          ],
+          "correct_index": 0,
+          "explanation": "Port Louis: capital of Mauritius"
+        },
+        {
+          "id": "mauritius_q02",
+          "question": "Which destination is described this way: the country's second biggest settlement",
+          "options": [
+            "Quatre Bornes",
+            "Beau Bassin-Rose Hill",
+            "Vacoas-Phoenix",
+            "Blue Bay"
+          ],
+          "correct_index": 1,
+          "explanation": "Beau Bassin-Rose Hill: the country's second biggest settlement"
+        },
+        {
+          "id": "mauritius_q03",
+          "question": "Which destination is described this way: is the largest highland city in Mauritius",
+          "options": [
+            "Quatre Bornes",
+            "Blue Bay",
+            "Curepipe",
+            "Centre de Flacq"
+          ],
+          "correct_index": 2,
+          "explanation": "Curepipe: is the largest highland city in Mauritius"
+        },
+        {
+          "id": "mauritius_q04",
+          "question": "Which destination is described this way: Quatre Bornes is listed as a destination in the country guide. Check current local visitor information before traveling.",
+          "options": [
+            "Vacoas-Phoenix",
+            "Blue Bay",
+            "Chamarel",
+            "Quatre Bornes"
+          ],
+          "correct_index": 3,
+          "explanation": "Quatre Bornes: Quatre Bornes is listed as a destination in the country guide. Check current local visitor information before traveling."
+        },
+        {
+          "id": "mauritius_q05",
+          "question": "Which destination is described this way: Vacoas-Phoenix is listed as a destination in the country guide. Check current local visitor information before traveling.",
+          "options": [
+            "Vacoas-Phoenix",
+            "Blue Bay",
+            "Centre de Flacq",
+            "Chamarel"
+          ],
+          "correct_index": 0,
+          "explanation": "Vacoas-Phoenix: Vacoas-Phoenix is listed as a destination in the country guide. Check current local visitor information before traveling."
+        },
+        {
+          "id": "mauritius_q06",
+          "question": "Which destination is described this way: bluest water and most amazing white sand beaches you will ever see",
+          "options": [
+            "Chamarel",
+            "Blue Bay",
+            "Grand Bay",
+            "Flic en Flac"
+          ],
+          "correct_index": 1,
+          "explanation": "Blue Bay: bluest water and most amazing white sand beaches you will ever see"
+        },
+        {
+          "id": "mauritius_q07",
+          "question": "Which destination is described this way: one of the most important villages in Mauritius. This meeting point for inhabitants of the East boasts the country's largest open-air market. This extremely colourful market attracts a lot of people",
+          "options": [
+            "Chamarel",
+            "Flic en Flac",
+            "Centre de Flacq",
+            "Mahébourg"
+          ],
+          "correct_index": 2,
+          "explanation": "Centre de Flacq: one of the most important villages in Mauritius. This meeting point for inhabitants of the East boasts the country's largest open-air market. This extremely colourful market attracts a lot of people"
+        },
+        {
+          "id": "mauritius_q08",
+          "question": "Which destination is described this way: Chamarel is listed as a destination in the country guide. Check current local visitor information before traveling.",
+          "options": [
+            "Grand Bay",
+            "Flic en Flac",
+            "Pamplemousses",
+            "Chamarel"
+          ],
+          "correct_index": 3,
+          "explanation": "Chamarel: Chamarel is listed as a destination in the country guide. Check current local visitor information before traveling."
+        },
+        {
+          "id": "mauritius_q09",
+          "question": "Which destination is described this way: Grand-Baie , a shopping and leisure paradise. With adjoining Pereybère beach resort",
+          "options": [
+            "Grand Bay",
+            "Flic en Flac",
+            "Mahébourg",
+            "Pamplemousses"
+          ],
+          "correct_index": 0,
+          "explanation": "Grand Bay: Grand-Baie , a shopping and leisure paradise. With adjoining Pereybère beach resort"
+        },
+        {
+          "id": "mauritius_q10",
+          "question": "Which destination is described this way: a local fishing village that has expanded to become a popular destination for tourists and expats",
+          "options": [
+            "Pamplemousses",
+            "Flic en Flac",
+            "Port Louis",
+            "Beau Bassin-Rose Hill"
+          ],
+          "correct_index": 1,
+          "explanation": "Flic en Flac: a local fishing village that has expanded to become a popular destination for tourists and expats"
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "id": "fact_01",
+      "topic": "Country context",
+      "fact": "The country consists of the main island of Mauritius and the smaller islands of Rodrigues , the Agalegas and the Cargados Carajos shoals. The British Indian Ocean Territory is claimed by Mauritius and recognised as part of Mauritius by the United Nations, but remains under de facto British control, so we do not cover it here"
+    },
+    {
+      "id": "fact_02",
+      "topic": "Country context",
+      "fact": "The island of Mauritius was first discovered by Arab sailors in the 9th century, though the exact date is unknown. At that time the island was uninhabited and covered in a dense forest. The Arab sailors were not interested in settling on the island which they named Dina Arobi or Dinarobin . Fernandez Pereira, a Portuguese sailor saw the island in 1505 and decided to give it the name of Cerne ."
+    },
+    {
+      "id": "fact_03",
+      "topic": "Country context",
+      "fact": "The first to colonise the island were the Dutch, who took possession of the island in 1598. The Dutch settlers landed on a bay in the southeastern part of the island which was named Warwyck Haven after the commander Van Warwijck; the bay is now known as Grand Port. Mauritius also got its modern name during this period; the island was named after the Stadtholder of Holland, Maurits van Nassau"
+    },
+    {
+      "id": "fact_04",
+      "topic": "Country context",
+      "fact": "In 1710, the Dutch abandoned the island, leaving behind macaques, the Java deer, sugarcane, fugitive slaves and, also, irreversible damage to the endemic and indigenous flora and fauna of the island. The dodo was, by then, extinct due to extensive hunting, the bird being very easy to capture, while the once abundant black ebony tree population was almost completely depleted due to its timber"
+    },
+    {
+      "id": "fact_05",
+      "topic": "Country context",
+      "fact": "The French settled on the island in 1712, also landing at the bay in the southeast. They renamed the bay Port Bourbon and renamed the island Ile de France . They settled and established their main harbour on the northwestern side of the island, which was to become Port Louis, the present day capital of the country. The French colonial period led to the economic development of Mauritius. Mahé de"
+    },
+    {
+      "id": "fact_06",
+      "topic": "Country context",
+      "fact": "In August 1810, the British tried to take over the island but lost after a fierce battle against the French in the famous Battle of Grand Port – the only naval victory of the French over the British during the Napoleonic period. However, the British came back in December 1810 and defeated the French. From then on, the island was renamed Mauritius and remained under British rule until it attained"
+    },
+    {
+      "id": "fact_07",
+      "topic": "Country context",
+      "fact": "In 1835, slavery was officially abolished and, as most of the African slaves chose to abandon the agricultural fields and move to small coastal villages, indentured labourers (\"coolies\") were brought in from India to work in the growing sugarcane industry. To this day, ethnic Indians form the majority in Mauritius, and Mauritius is the only country outside South Asia to have a Hindu majority"
+    },
+    {
+      "id": "fact_08",
+      "topic": "Country context",
+      "fact": "On 12 March 1968 Mauritius became an independent nation within the Commonwealth. Three years before though, the British separated the administration of the Chagos Archipelago from the rest of Mauritius and formed the British Indian Ocean Territory . The government of Mauritius has claimed these islands now used as a joint American and British military base ever since, making the archipelago a"
+    }
+  ],
+  "hotels": [
+    {
+      "id": "base_port_louis",
+      "name": "Suggested base area: Port Louis",
+      "neighborhood": "Port Louis",
+      "tier": "Area suggestion, not a hotel listing",
+      "price_night": "Rates and availability vary by property; check providers directly.",
+      "description": "Port Louis is one of the guide-listed cities to consider as a base. Compare location, transport and current reviews.",
+      "tips": "Verify current prices and availability with the property or booking provider."
+    },
+    {
+      "id": "base_beau_bassin_rose_hill",
+      "name": "Suggested base area: Beau Bassin-Rose Hill",
+      "neighborhood": "Beau Bassin-Rose Hill",
+      "tier": "Area suggestion, not a hotel listing",
+      "price_night": "Rates and availability vary by property; check providers directly.",
+      "description": "Beau Bassin-Rose Hill is one of the guide-listed cities to consider as a base. Compare location, transport and current reviews.",
+      "tips": "Verify current prices and availability with the property or booking provider."
+    },
+    {
+      "id": "base_curepipe",
+      "name": "Suggested base area: Curepipe",
+      "neighborhood": "Curepipe",
+      "tier": "Area suggestion, not a hotel listing",
+      "price_night": "Rates and availability vary by property; check providers directly.",
+      "description": "Curepipe is one of the guide-listed cities to consider as a base. Compare location, transport and current reviews.",
+      "tips": "Verify current prices and availability with the property or booking provider."
+    }
+  ],
+  "airports": [],
+  "content_sources": [
+    {
+      "id": "wikivoyage_country",
+      "title": "Wikivoyage: Mauritius country guide and revision history",
+      "publisher": "Wikivoyage contributors",
+      "url": "https://en.wikivoyage.org/wiki/Mauritius",
+      "history_url": "https://en.wikivoyage.org/w/index.php?title=Mauritius&action=history",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "changes_made": "Selected entries and descriptions were shortened and structured into an offline guide.",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "wikivoyage_phrasebook",
+      "title": "Wikivoyage phrasebook: French phrasebook",
+      "publisher": "Wikivoyage contributors",
+      "url": "https://en.wikivoyage.org/wiki/French_phrasebook",
+      "history_url": "https://en.wikivoyage.org/w/index.php?title=French_phrasebook&action=history",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "changes_made": "Selected phrasebook entries were shortened and structured for offline use.",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "image_port_louis",
+      "title": "Wikimedia Commons image: Rue Port Louis.JPG",
+      "publisher": "Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:Rue_Port_Louis.JPG",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "country_metadata_reference",
+      "title": "CountryInfo and pycountry reference data",
+      "publisher": "CountryInfo contributors; pycountry contributors",
+      "url": "https://github.com/porimol/countryinfo",
+      "history_url": "https://github.com/porimol/countryinfo/commits/main",
+      "license": "CountryInfo MIT; ISO reference values from pycountry",
+      "changes_made": "Country currency code, language code and timezone fields copied from packaged reference data; confirm before travel."
+    },
+    {
+      "id": "wikipedia_cuisine",
+      "title": "Wikipedia: Mauritian cuisine",
+      "publisher": "Wikipedia contributors",
+      "url": "https://en.wikipedia.org/wiki/Mauritian_cuisine",
+      "history_url": "https://en.wikipedia.org/w/index.php?title=Mauritian_cuisine&action=history",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "changes_made": "Selected local dish names were structured for the offline guide.",
+      "checked_on": "2026-12-10"
+    }
+  ]
+}

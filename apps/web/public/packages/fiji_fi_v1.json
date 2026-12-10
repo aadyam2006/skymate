@@ -6,11 +6,11 @@
     "country": "Fiji",
     "region": null,
     "coverage_scope": "country",
-    "version": 2,
+    "version": 3,
     "schema_version": "1.0.0",
     "created_at": "2026-12-10T00:00:00Z",
     "size_bytes": 151552,
-    "checksum_sha256": "35d0759527ce7b0c2d0fa38a9def69f8b49826fe8390882b0f038c6fd4ffe418",
+    "checksum_sha256": "08b2b0d9b98872dcee8d8ccf7fdfec330ad0dc4f9b94b3a71afbe53402bd6b98",
     "checksum_file": "fiji_fi_v1.sqlite",
     "capabilities": {
       "offline_fts": true,
@@ -23,13 +23,13 @@
     "tagline": "Fiji: country-wide travel guide",
     "summary": "Fiji (Fijian: Viti , Hindi: फ़िजी) (sometimes called the Fiji Islands ) is an archipelago nation in Melanesia in the Pacific Ocean. It lies 2000 km north of New Zealand and consists of 332 islands, Viti Levu and Vanua Levu being the largest ones. Set within miles of open ocean, Fiji offers a spiritual heritage and natural beauty in the tropical setting of its atmosphere",
     "currency": {
-      "name": "Check local currency information",
-      "code": "",
+      "name": "Fiji Dollar",
+      "code": "FJD",
       "symbol": "—",
       "tipping_culture": "Tipping customs vary by service and region; check the bill and ask locally."
     },
-    "language": "See linked country guide",
-    "timezone": "Check local time information",
+    "language": "English, Fijian, Hindi, Urdu",
+    "timezone": "UTC+12:00",
     "emergency_numbers": {},
     "cultural_dos_and_donts": {
       "dos": [
@@ -691,6 +691,15 @@
       "publisher": "Wikimedia Commons",
       "url": "https://commons.wikimedia.org/wiki/File:Suva,_Fiji_52.jpg",
       "checked_on": "2026-12-10"
+    },
+    {
+      "id": "country_metadata_reference",
+      "title": "CountryInfo and pycountry reference data",
+      "publisher": "CountryInfo contributors; pycountry contributors",
+      "url": "https://github.com/porimol/countryinfo",
+      "history_url": "https://github.com/porimol/countryinfo/commits/main",
+      "license": "CountryInfo MIT; ISO reference values from pycountry",
+      "changes_made": "Country currency code, language code and timezone fields copied from packaged reference data; confirm before travel."
     }
   ]
 }

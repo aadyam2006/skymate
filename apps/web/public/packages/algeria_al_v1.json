@@ -6,11 +6,11 @@
     "country": "Algeria",
     "region": null,
     "coverage_scope": "country",
-    "version": 2,
+    "version": 3,
     "schema_version": "1.0.0",
     "created_at": "2026-12-10T00:00:00Z",
-    "size_bytes": 135168,
-    "checksum_sha256": "be4995d23c6cc8616a49ac75677aa7563f06315f90cbd87352f4062f37ee293d",
+    "size_bytes": 131072,
+    "checksum_sha256": "0d66d21bb71edc3af1fa1a705c8c2c629c5a848fd50b1ef1b9258e39f3e957bc",
     "checksum_file": "algeria_al_v1.sqlite",
     "capabilities": {
       "offline_fts": true,
@@ -23,13 +23,13 @@
     "tagline": "Algeria: country-wide travel guide",
     "summary": "Algeria ( Arabic : الجزائر, al-Jazāʾir ; Algerian Arabic: الدزاير, al-dzayir ; Berber : ⴷⵣⴰⵢⴻⵔ, dzayer ; French : Algérie ) is the largest country in Africa . Overlooked by many travellers, the country is bursting with beauty waiting to be discovered. From the bustling markets of Algiers to the pristine beaches of its Mediterranean coast, from the jaw-droppingly beautiful mountains of the north to the mesmerising deep reaches of the Sahara desert to the south, there is something for almost everyone to explore. Enjoy traditional cuisine, explore the ancient ruins, take in the breathtaking views, and then breathe in a world where few travellers tread. Algeria, and in particular Algerian hospitality, will leave a lasting impression on your heart and mind",
     "currency": {
-      "name": "Check local currency information",
-      "code": "",
+      "name": "Algerian Dinar",
+      "code": "DZD",
       "symbol": "—",
       "tipping_culture": "Tipping customs vary by service and region; check the bill and ask locally."
     },
-    "language": "See linked country guide",
-    "timezone": "Check local time information",
+    "language": "Arabic",
+    "timezone": "UTC+01:00",
     "emergency_numbers": {},
     "cultural_dos_and_donts": {
       "dos": [
@@ -499,38 +499,6 @@
       "translated": "لحظة /laH-dha",
       "phonetic": "لحظة /laH-dha",
       "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
-    },
-    {
-      "id": "phrase_you_m",
-      "category": "Transportation",
-      "english": "you (m)",
-      "translated": "انتَ anta",
-      "phonetic": "انتَ anta",
-      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
-    },
-    {
-      "id": "phrase_you_f",
-      "category": "Transportation",
-      "english": "you (f)",
-      "translated": "انتِ anti",
-      "phonetic": "انتِ anti",
-      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
-    },
-    {
-      "id": "phrase_you_two_people",
-      "category": "Transportation",
-      "english": "you (two people)",
-      "translated": "انتما antuma",
-      "phonetic": "انتما antuma",
-      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
-    },
-    {
-      "id": "phrase_you_m_mixed",
-      "category": "Transportation",
-      "english": "you (m/mixed)",
-      "translated": "انتم antum",
-      "phonetic": "انتم antum",
-      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
     }
   ],
   "quizzes": [
@@ -763,6 +731,15 @@
       "publisher": "Wikimedia Commons",
       "url": "https://commons.wikimedia.org/wiki/File:Algiers_Montage.png",
       "checked_on": "2026-12-10"
+    },
+    {
+      "id": "country_metadata_reference",
+      "title": "CountryInfo and pycountry reference data",
+      "publisher": "CountryInfo contributors; pycountry contributors",
+      "url": "https://github.com/porimol/countryinfo",
+      "history_url": "https://github.com/porimol/countryinfo/commits/main",
+      "license": "CountryInfo MIT; ISO reference values from pycountry",
+      "changes_made": "Country currency code, language code and timezone fields copied from packaged reference data; confirm before travel."
     }
   ]
 }

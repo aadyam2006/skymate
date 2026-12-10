@@ -685,7 +685,7 @@ class _ExploreScreenState extends State<ExploreScreen> {
                                       color: Color(0xFF83D7A2)),
                                   onPressed: () {
                                     Navigator.of(dialogContext).pop();
-                                    _downloadGuide(package!);
+                                    _downloadGuide(package);
                                   },
                                 )
                               : null,
@@ -1640,6 +1640,10 @@ class _PhrasesScreenState extends State<PhrasesScreen> {
           itemBuilder: (context, idx) {
             final p = phrases[idx];
             final translated = p['translated'] ?? p['phrase'] ?? '';
+            final english = p['english'] ?? 'Phrase';
+            final hasSeparateTranslation = translated.toString().trim().isNotEmpty &&
+                translated.toString().trim().toLowerCase() !=
+                    english.toString().trim().toLowerCase();
             final phonetic = p['phonetic'] ?? p['pronunciation'] ?? '';
             final tip = p['context_tip'] ?? p['tip'] ?? p['category'] ?? '';
             final category = p['category']?.toString() ?? '';
@@ -1667,17 +1671,19 @@ class _PhrasesScreenState extends State<PhrasesScreen> {
                       ),
                       const SizedBox(height: 8),
                     ],
-                    Text('${p['english'] ?? 'Phrase'}',
+                    Text('$english',
                         style: const TextStyle(
                             fontSize: 12,
                             color: Color(0xFF83D7A2),
                             fontWeight: FontWeight.w600)),
-                    const SizedBox(height: 4),
-                    Text('$translated',
-                        style: const TextStyle(
-                            fontSize: 20,
-                            fontWeight: FontWeight.bold,
-                            color: Colors.white)),
+                    if (hasSeparateTranslation) ...[
+                      const SizedBox(height: 4),
+                      Text('$translated',
+                          style: const TextStyle(
+                              fontSize: 20,
+                              fontWeight: FontWeight.bold,
+                              color: Colors.white)),
+                    ],
                     if ('$phonetic'.isNotEmpty)
                       Text('$phonetic',
                           style: const TextStyle(

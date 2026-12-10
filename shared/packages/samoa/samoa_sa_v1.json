@@ -1,0 +1,621 @@
+{
+  "manifest": {
+    "package_id": "samoa_sa_v1",
+    "destination_id": "samoa",
+    "name": "Samoa",
+    "country": "Samoa",
+    "region": null,
+    "coverage_scope": "country",
+    "version": 4,
+    "schema_version": "1.0.0",
+    "created_at": "2026-12-10T00:00:00Z",
+    "size_bytes": 131072,
+    "checksum_sha256": "cb223d6598259fab7be6e0d1f97168b9f86171486d34179fbd725b564397aec5",
+    "checksum_file": "samoa_sa_v1.sqlite",
+    "capabilities": {
+      "offline_fts": true,
+      "offline_maps": true,
+      "audio_phrases": false
+    },
+    "content_license": "CC BY-SA 4.0 for reused Wikivoyage text; see content_sources for attribution and history links."
+  },
+  "overview": {
+    "tagline": "Samoa: country-wide travel guide",
+    "summary": "Samoa is an island nation in the South Pacific Ocean , part of Polynesia . It is an archipelago of 10 islands with ancient cultures, dramatic landscapes, and a variety of activities to do, such as snorkelling in Samoa's vibrant coral gardens. With a total of 400 kms along its shoreline, it boasts stunning palm-fringed, white-sand beaches and crystal-clear turquoise lagoons",
+    "currency": {
+      "name": "Tala",
+      "code": "WST",
+      "symbol": "—",
+      "tipping_culture": "Tipping customs vary by service and region; check the bill and ask locally."
+    },
+    "language": "Samoan, English",
+    "timezone": "UTC+13:00",
+    "emergency_numbers": {},
+    "cultural_dos_and_donts": {
+      "dos": [
+        "Follow posted guidance at cultural, religious and protected sites.",
+        "Ask permission before photographing people or private places."
+      ],
+      "donts": [
+        "Do not enter sacred, protected or private areas without permission.",
+        "Check current local travel and safety guidance before setting out."
+      ]
+    }
+  },
+  "landmarks": [
+    {
+      "id": "apia",
+      "name": "Apia",
+      "category": "City in the country guide",
+      "neighborhood": "Samoa",
+      "description": "Slightly run down, laid-back town with some good hotels. Good shopping, restaurants, bars and a public market",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Samoa",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": -13.833333,
+        "lng": -171.833333
+      },
+      "image_asset": "images/apia.webp",
+      "image_author": "Anonymous, post of a German colony",
+      "image_license": "Public domain",
+      "image_license_url": "https://commons.wikimedia.org/wiki/File:1906_2M_Samoa_Apia_Mi17.jpg",
+      "image_source_url": "https://commons.wikimedia.org/wiki/File:1906_2M_Samoa_Apia_Mi17.jpg",
+      "image_credit": "Anonymous, post of a German colony, Public domain; “1906 2M Samoa Apia Mi17.jpg” — https://commons.wikimedia.org/wiki/File:1906_2M_Samoa_Apia_Mi17.jpg; license: https://commons.wikimedia.org/wiki/File:1906_2M_Samoa_Apia_Mi17.jpg"
+    },
+    {
+      "id": "savaii",
+      "name": "Savaii",
+      "category": "Sight in the country guide",
+      "neighborhood": "Samoa",
+      "description": "This is just a summary of what to see. Consult Apia , Savaii and Upolu for more detailed information",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Samoa",
+        "sight",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "upolu",
+      "name": "Upolu",
+      "category": "Sight in the country guide",
+      "neighborhood": "Samoa",
+      "description": "This is just a summary of what to see. Consult Apia , Savaii and Upolu for more detailed information",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Samoa",
+        "sight",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "waterfalls",
+      "name": "Waterfalls",
+      "category": "Sight in the country guide",
+      "neighborhood": "Samoa",
+      "description": "The inland areas of Savaii and Upolu have some spectacular waterfalls, some with 100m drops. Those on Upolu are a bit more accessible. Papase'ea Sliding Rocks on Upolu have only a slight drop but the vegetation on the falls permits an interesting slide into the pool below",
+      "tips": [
+        "Check current local access, transport and opening details before setting out."
+      ],
+      "tags": [
+        "Samoa",
+        "sight",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "blowholes",
+      "name": "Blowholes",
+      "category": "Sight in the country guide",
+      "neighborhood": "Samoa",
+      "description": "Savaii has some spectacular blowholes caused by the sea forcing water up through tubes in volcanic rocks",
+      "tips": [
+        "Check current local access, transport and opening details before setting out."
+      ],
+      "tags": [
+        "Samoa",
+        "sight",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "caves",
+      "name": "Caves",
+      "category": "Sight in the country guide",
+      "neighborhood": "Samoa",
+      "description": "There are interesting caves on both islands",
+      "tips": [
+        "Check current local access, transport and opening details before setting out."
+      ],
+      "tags": [
+        "Samoa",
+        "sight",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "lava_fields",
+      "name": "Lava Fields",
+      "category": "Sight in the country guide",
+      "neighborhood": "Samoa",
+      "description": "Parts of Savaii are covered by lava rock, following various eruptions by Mt. Matavanu. There is a large lava field at the end of the O le Pupu Pue National Park Coastal Lava Cliff walk and also some interesting cave like formations at the To Sua Ocean Trench",
+      "tips": [
+        "Check current local access, transport and opening details before setting out."
+      ],
+      "tags": [
+        "Samoa",
+        "sight",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "villages",
+      "name": "Villages",
+      "category": "Sight in the country guide",
+      "neighborhood": "Samoa",
+      "description": "Although Western-style buildings are gaining in popularity, traditional Samoan fales are still found everywhere. These are of an oval or circular shape with wooden posts holding up a domed roof. There are no walls, although blinds can be lowered to give privacy. The village is very important to Samoan culture and there are strict rules governing the way village societies function",
+      "tips": [
+        "Check current local access, transport and opening details before setting out."
+      ],
+      "tags": [
+        "Samoa",
+        "sight",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "beaches",
+      "name": "Beaches",
+      "category": "Sight in the country guide",
+      "neighborhood": "Samoa",
+      "description": "Samoa has miles and miles of beautiful and empty beaches. There is a range of accommodation, from simple beach fales to luxurious resorts. Beaches invariably belong to the nearest village and the villages often request a small fee for their use",
+      "tips": [
+        "Check current local access, transport and opening details before setting out."
+      ],
+      "tags": [
+        "Samoa",
+        "sight",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "museums",
+      "name": "Museums",
+      "category": "Sight in the country guide",
+      "neighborhood": "Samoa",
+      "description": "Samoa was home to the Scottish author Robert Louis Stevenson for the last five years of his life. His home, just outside Apia, is now a museum. The Museum of Samoa in Apia is also well worth a visit",
+      "tips": [
+        "Check current local access, transport and opening details before setting out."
+      ],
+      "tags": [
+        "Samoa",
+        "sight",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country"
+    }
+  ],
+  "foods": [
+    {
+      "id": "umu",
+      "name": "Umu",
+      "category": "Local food",
+      "description": "The umu is the traditional method used for cooking. A fire is built and stones placed on it. When the fire is down to the embers the ingredients, such as green bananas, breadfruit, taro, fish, palusami and pork are placed on the stones. It is then covered with banana leaves and left to cook",
+      "where_to_try": "Look for Umu at restaurants and markets in Samoa; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country",
+      "image_asset": "images/umu.webp",
+      "image_author": "Wikimedia Commons contributor",
+      "image_license": "CC BY 2.5",
+      "image_license_url": "https://creativecommons.org/licenses/by/2.5",
+      "image_source_url": "https://commons.wikimedia.org/wiki/File:Samoa_umu.JPG",
+      "image_credit": "Wikimedia Commons contributor, CC BY 2.5; “Samoa umu.JPG” — https://commons.wikimedia.org/wiki/File:Samoa_umu.JPG; license: https://creativecommons.org/licenses/by/2.5"
+    },
+    {
+      "id": "oka",
+      "name": "Oka",
+      "category": "Local food",
+      "description": "is the way Samoans prepare raw fish. It consists of small bits of fish that are marinated in a mixture of lemon juice, coconut cream, salt and finely chopped onions",
+      "where_to_try": "Look for Oka at restaurants and markets in Samoa; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "palusami",
+      "name": "Palusami",
+      "category": "Local food",
+      "description": "is made from taro leaves and coconut cream. The coconut cream, onions and some taro are wrapped in whole taro leaves and cooked in an umu. Well cooked, this can be unforgettable and you should not leave Samoa without trying it",
+      "where_to_try": "Look for Palusami at restaurants and markets in Samoa; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "corned_beef",
+      "name": "Corned beef",
+      "category": "Local food",
+      "description": "Samoa rapidly adopted this import and it is widely used as an accompaniment to Umus and other dishes",
+      "where_to_try": "Look for Corned beef at restaurants and markets in Samoa; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "upolu",
+      "name": "Upolu",
+      "category": "Local food",
+      "description": "Most restaurants are casual and not too expensive. Places to eat are listed in the pages for , Apia and Savaii . Outside of Apia, most of the best places are associated with hotels or resorts",
+      "where_to_try": "Look for Upolu at restaurants and markets in Samoa; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "apia",
+      "name": "Apia",
+      "category": "Local food",
+      "description": "Most restaurants are casual and not too expensive. Places to eat are listed in the pages for Upolu , and Savaii . Outside of Apia, most of the best places are associated with hotels or resorts",
+      "where_to_try": "Look for Apia at restaurants and markets in Samoa; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "savaii",
+      "name": "Savaii",
+      "category": "Local food",
+      "description": "Most restaurants are casual and not too expensive. Places to eat are listed in the pages for Upolu , Apia and . Outside of Apia, most of the best places are associated with hotels or resorts",
+      "where_to_try": "Look for Savaii at restaurants and markets in Samoa; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "fa_apapa",
+      "name": "fa'apapa",
+      "category": "Local food",
+      "description": "fa'apapa is listed as a local food in the cited cuisine reference. Recipes and ingredients vary by region and cook.",
+      "where_to_try": "Ask at local restaurants or markets; availability varies by region and season.",
+      "dietary_notes": "Ingredients and cross-contact vary by recipe and venue. Ask staff about allergens and preparation.",
+      "source_id": "sky_mate_editorial"
+    }
+  ],
+  "phrases": [
+    {
+      "id": "phrase_hello",
+      "category": "Basics",
+      "english": "Hello",
+      "translated": "Talofa.",
+      "phonetic": "\"Greetings\" is a closer translation.",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_hello_informal",
+      "category": "Basics",
+      "english": "Hello. ( Informal )",
+      "translated": "Malo",
+      "phonetic": "Malo",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_how_are_you",
+      "category": "Basics",
+      "english": "How are you?",
+      "translated": "'O a mai oe?",
+      "phonetic": "'O a mai oe?",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_fine_thank_you",
+      "category": "Basics",
+      "english": "Fine, thank you",
+      "translated": "Manuia, fa'afetai",
+      "phonetic": "Manuia, fa'afetai",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_what_is_your_name",
+      "category": "Basics",
+      "english": "What is your name?",
+      "translated": "( Formal: ) O ai lou suafa? ( Informal: ) O ai lou igoa?",
+      "phonetic": "Formal",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_my_name_is",
+      "category": "Basics",
+      "english": "My name is ______",
+      "translated": "O lo'u igoa o ______",
+      "phonetic": "O lo'u igoa o ______",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_please",
+      "category": "Basics",
+      "english": "Please",
+      "translated": "Fa'amolemole.",
+      "phonetic": " ",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_thank_you",
+      "category": "Basics",
+      "english": "Thank you",
+      "translated": "Fa'afetai.",
+      "phonetic": " ",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_you_re_welcome",
+      "category": "Basics",
+      "english": "You're welcome",
+      "translated": "Fa'afetai fo'i",
+      "phonetic": "Fa'afetai fo'i",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_yes",
+      "category": "Basics",
+      "english": "Yes",
+      "translated": "Ioe",
+      "phonetic": "Ioe",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_excuse_me_getting_attention",
+      "category": "Basics",
+      "english": "Excuse me. ( getting attention )",
+      "translated": "Fa'amolemole",
+      "phonetic": "Fa'amolemole",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_excuse_me_begging_pardon",
+      "category": "Basics",
+      "english": "Excuse me. ( begging pardon )",
+      "translated": "Tulou",
+      "phonetic": "Tulou",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    }
+  ],
+  "quizzes": [
+    {
+      "id": "samoa_country_quiz_v1",
+      "title": "Samoa Travel and Culture Quiz",
+      "difficulty": "easy",
+      "questions": [
+        {
+          "id": "samoa_q01",
+          "question": "Which destination is described this way: Slightly run down, laid-back town with some good hotels. Good shopping, restaurants, bars and a public market",
+          "options": [
+            "Apia",
+            "Savaii",
+            "Upolu"
+          ],
+          "correct_index": 0,
+          "explanation": "Apia: Slightly run down, laid-back town with some good hotels. Good shopping, restaurants, bars and a public market"
+        },
+        {
+          "id": "samoa_q02",
+          "question": "Which destination is described this way: This is just a summary of what to see. Consult Apia , Savaii and Upolu for more detailed information",
+          "options": [
+            "Apia",
+            "Savaii"
+          ],
+          "correct_index": 1,
+          "explanation": "Savaii: This is just a summary of what to see. Consult Apia , Savaii and Upolu for more detailed information"
+        },
+        {
+          "id": "samoa_q03",
+          "question": "Which destination is described this way: This is just a summary of what to see. Consult Apia , Savaii and Upolu for more detailed information",
+          "options": [
+            "Apia",
+            "Upolu"
+          ],
+          "correct_index": 2,
+          "explanation": "Upolu: This is just a summary of what to see. Consult Apia , Savaii and Upolu for more detailed information"
+        },
+        {
+          "id": "samoa_sa_v1_food_q01",
+          "question": "Which dish matches this description: The umu is the traditional method used for cooking. A fire is built and stones placed on it. When the fire is down to the embers the ingredients, such as green bananas, breadfruit, taro, fish, palusami and pork are placed on the s",
+          "options": [
+            "Oka",
+            "Palusami",
+            "Umu",
+            "Corned beef"
+          ],
+          "correct_index": 2,
+          "explanation": "Umu: The umu is the traditional method used for cooking. A fire is built and stones placed on it. When the fire is down to the embers the ingredients, such as green bananas, breadfruit, taro, fish, palusami and pork are placed on the stones. It is then covered with banana leaves and left to cook"
+        },
+        {
+          "id": "samoa_sa_v1_food_q02",
+          "question": "Which dish matches this description: is the way Samoans prepare raw fish. It consists of small bits of fish that are marinated in a mixture of lemon juice, coconut cream, salt and finely chopped onions",
+          "options": [
+            "Oka",
+            "Umu",
+            "Palusami",
+            "Corned beef"
+          ],
+          "correct_index": 0,
+          "explanation": "Oka: is the way Samoans prepare raw fish. It consists of small bits of fish that are marinated in a mixture of lemon juice, coconut cream, salt and finely chopped onions"
+        },
+        {
+          "id": "samoa_sa_v1_food_q03",
+          "question": "Which dish matches this description: is made from taro leaves and coconut cream. The coconut cream, onions and some taro are wrapped in whole taro leaves and cooked in an umu. Well cooked, this can be unforgettable and you should not leave Samoa without trying it",
+          "options": [
+            "Corned beef",
+            "Oka",
+            "Umu",
+            "Palusami"
+          ],
+          "correct_index": 3,
+          "explanation": "Palusami: is made from taro leaves and coconut cream. The coconut cream, onions and some taro are wrapped in whole taro leaves and cooked in an umu. Well cooked, this can be unforgettable and you should not leave Samoa without trying it"
+        },
+        {
+          "id": "samoa_sa_v1_food_q04",
+          "question": "Which dish matches this description: Samoa rapidly adopted this import and it is widely used as an accompaniment to Umus and other dishes",
+          "options": [
+            "Oka",
+            "Palusami",
+            "Corned beef",
+            "Umu"
+          ],
+          "correct_index": 2,
+          "explanation": "Corned beef: Samoa rapidly adopted this import and it is widely used as an accompaniment to Umus and other dishes"
+        },
+        {
+          "id": "samoa_sa_v1_food_q05",
+          "question": "Which dish matches this description: Most restaurants are casual and not too expensive. Places to eat are listed in the pages for , Apia and Savaii . Outside of Apia, most of the best places are associated with hotels or resorts",
+          "options": [
+            "Umu",
+            "Palusami",
+            "Upolu",
+            "Oka"
+          ],
+          "correct_index": 2,
+          "explanation": "Upolu: Most restaurants are casual and not too expensive. Places to eat are listed in the pages for , Apia and Savaii . Outside of Apia, most of the best places are associated with hotels or resorts"
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "id": "fact_01",
+      "topic": "Country context",
+      "fact": "The main islands are the result of countless volcanic eruptions, leaving easily visible volcanic cones all over both islands. None of the volcanoes are active, but small earthquakes often rock the island, reminding people of the volcanoes' presence. In September 2009 the south coast of Upolu Island was hit by a devastating tsunami, with much loss of life"
+    },
+    {
+      "id": "fact_02",
+      "topic": "Country context",
+      "fact": "The last volcanic eruption was in 1911, on Savaii. The eerie, lifeless lava fields that remain from this event can be visited easily, since the only sealed road on Savai'i goes right through the middle"
+    },
+    {
+      "id": "fact_03",
+      "topic": "Country context",
+      "fact": "Both islands are almost entirely covered by lush vegetation, although almost none of it is the original rainforest that covered the island before humans arrived. Most of the land area is given over to farms or semi-cultivated forest, providing food and cash crops for the locals. Since Samoa has been inhabited for over three thousand years, the cultivated lands around villages can often seem like"
+    },
+    {
+      "id": "fact_04",
+      "topic": "Country context",
+      "fact": "The population is around 205,000 in 2021, but many more Samoans live outside the country, particularly in New Zealand, Australia and the United States"
+    },
+    {
+      "id": "fact_05",
+      "topic": "Country context",
+      "fact": "The climate is tropical with a rainy (and tropical cyclone) season from October to March and a dry season from May to October. The country has an average annual temperature of 26.5°C. This makes Samoa an ideal winter holiday destination for tourists living in the southern hemisphere"
+    },
+    {
+      "id": "fact_06",
+      "topic": "Country context",
+      "fact": "Samoans arrived from Southeast Asia around 1500-1000 BC. The oldest known site of human occupation dates back to that time and is at Mulifanua on Upolu island"
+    },
+    {
+      "id": "fact_07",
+      "topic": "Country context",
+      "fact": "In 1830 missionaries from the London Missionary Society, notably John Williams, arrived and Samoa rapidly embraced Christianity. The Church of Jesus Christ of Latter-day Saints (sometimes referred to as Mormons) has constructed several sizeable churches"
+    },
+    {
+      "id": "fact_08",
+      "topic": "Country context",
+      "fact": "By the end of the 19th century Samoans had developed a reputation for being warlike, as fights had taken place between them and the British, Germans and Americans, who wanted to use Samoa as a refuelling station for coal-fired shipping and whaling and for commodities. On the island of 'Upolu German firms monopolised copra and cocoa bean production, while the United States formed alliances with"
+    }
+  ],
+  "hotels": [
+    {
+      "id": "base_apia",
+      "name": "Suggested base area: Apia",
+      "neighborhood": "Apia",
+      "tier": "Area suggestion, not a hotel listing",
+      "price_night": "Rates and availability vary by property; check providers directly.",
+      "description": "Apia is one of the guide-listed cities to consider as a base. Compare location, transport and current reviews.",
+      "tips": "Verify current prices and availability with the property or booking provider."
+    },
+    {
+      "id": "base_savaii",
+      "name": "Suggested base area: Savaii",
+      "neighborhood": "Savaii",
+      "tier": "Area suggestion, not a hotel listing",
+      "price_night": "Rates and availability vary by property; check providers directly.",
+      "description": "Savaii is one of the guide-listed cities to consider as a base. Compare location, transport and current reviews.",
+      "tips": "Verify current prices and availability with the property or booking provider."
+    },
+    {
+      "id": "base_upolu",
+      "name": "Suggested base area: Upolu",
+      "neighborhood": "Upolu",
+      "tier": "Area suggestion, not a hotel listing",
+      "price_night": "Rates and availability vary by property; check providers directly.",
+      "description": "Upolu is one of the guide-listed cities to consider as a base. Compare location, transport and current reviews.",
+      "tips": "Verify current prices and availability with the property or booking provider."
+    }
+  ],
+  "airports": [],
+  "content_sources": [
+    {
+      "id": "wikivoyage_country",
+      "title": "Wikivoyage: Samoa country guide and revision history",
+      "publisher": "Wikivoyage contributors",
+      "url": "https://en.wikivoyage.org/wiki/Samoa",
+      "history_url": "https://en.wikivoyage.org/w/index.php?title=Samoa&action=history",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "changes_made": "Selected entries and descriptions were shortened and structured into an offline guide.",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "wikivoyage_phrasebook",
+      "title": "Wikivoyage phrasebook: Samoan phrasebook",
+      "publisher": "Wikivoyage contributors",
+      "url": "https://en.wikivoyage.org/wiki/Samoan_phrasebook",
+      "history_url": "https://en.wikivoyage.org/w/index.php?title=Samoan_phrasebook&action=history",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "changes_made": "Selected phrasebook entries were shortened and structured for offline use.",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "image_apia",
+      "title": "Wikimedia Commons image: 1906 2M Samoa Apia Mi17.jpg",
+      "publisher": "Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:1906_2M_Samoa_Apia_Mi17.jpg",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "country_metadata_reference",
+      "title": "CountryInfo and pycountry reference data",
+      "publisher": "CountryInfo contributors; pycountry contributors",
+      "url": "https://github.com/porimol/countryinfo",
+      "history_url": "https://github.com/porimol/countryinfo/commits/main",
+      "license": "CountryInfo MIT; ISO reference values from pycountry",
+      "changes_made": "Country currency code, language code and timezone fields copied from packaged reference data; confirm before travel."
+    },
+    {
+      "id": "image_umu",
+      "title": "Wikimedia Commons image: Samoa umu.JPG",
+      "publisher": "Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:Samoa_umu.JPG",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "sky_mate_editorial",
+      "title": "SkyMate editorial food entries",
+      "publisher": "SkyMate",
+      "changes_made": "Original short food guide entries; descriptions avoid venue, price and recipe claims.",
+      "checked_on": "2026-12-10"
+    }
+  ]
+}

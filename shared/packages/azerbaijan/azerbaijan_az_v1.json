@@ -6,11 +6,11 @@
     "country": "Azerbaijan",
     "region": null,
     "coverage_scope": "country",
-    "version": 2,
+    "version": 4,
     "schema_version": "1.0.0",
     "created_at": "2026-12-10T00:00:00Z",
-    "size_bytes": 155648,
-    "checksum_sha256": "c71917af39436f3224ffd852bb3a04a4911172c33cfdf908ffc2b8cbaae03368",
+    "size_bytes": 151552,
+    "checksum_sha256": "4e93ff6cf4f4be3da5ad172fbc985ef9f59586baf12690ffd3d903900321e911",
     "checksum_file": "azerbaijan_az_v1.sqlite",
     "capabilities": {
       "offline_fts": true,
@@ -23,13 +23,13 @@
     "tagline": "Azerbaijan: country-wide travel guide",
     "summary": "Azerbaijan ( Azerbaijani : Azərbaycan ) is a former Soviet republic in the Caucasus and is variously considered part of Europe or Asia",
     "currency": {
-      "name": "Check local currency information",
-      "code": "",
+      "name": "Azerbaijan Manat",
+      "code": "AZN",
       "symbol": "—",
       "tipping_culture": "Tipping customs vary by service and region; check the bill and ask locally."
     },
-    "language": "See linked country guide",
-    "timezone": "Check local time information",
+    "language": "Azerbaijani, Armenian",
+    "timezone": "UTC+04:00",
     "emergency_numbers": {},
     "cultural_dos_and_donts": {
       "dos": [
@@ -292,22 +292,19 @@
   ],
   "foods": [
     {
-      "id": "azrbaycan_mtbxi",
-      "name": "azərbaycan mətbəxi",
-      "category": "Local food",
-      "description": "Azeri cuisine ( ) might not seem diverse to Western Europeans, but it is worth trying. Most of the dishes contain a lot of meat (including fat) and vegetables. Bread is a staple, and is quite revered by the people of Azerbaijan",
-      "where_to_try": "Look for azərbaycan mətbəxi at restaurants and markets in Azerbaijan; individual listings change.",
-      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
-      "source_id": "wikivoyage_country"
-    },
-    {
       "id": "piti",
       "name": "Piti",
       "category": "Local food",
       "description": "is a national dish. It is made with mutton and vegetables (tomatoes, potatoes, chickpeas), infused with saffron water to add flavour and colour, all covered by a lump of fat, and cooked in a sealed crock. Worth trying Şəki version of this dish (boiled chestnuts are used instead of potato), if you are there",
       "where_to_try": "Look for Piti at restaurants and markets in Azerbaijan; individual listings change.",
       "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
-      "source_id": "wikivoyage_country"
+      "source_id": "wikivoyage_country",
+      "image_asset": "images/piti.webp",
+      "image_author": "Shahrux",
+      "image_license": "CC BY-SA 4.0",
+      "image_license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "image_source_url": "https://commons.wikimedia.org/wiki/File:Azerbaijani_dish_piti.JPG",
+      "image_credit": "Shahrux, CC BY-SA 4.0; “Azerbaijani dish piti.JPG” — https://commons.wikimedia.org/wiki/File:Azerbaijani_dish_piti.JPG; license: https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "kelem_yarpaq_badimjan_dolmasi",
@@ -495,38 +492,6 @@
       "english": "I am lost",
       "translated": "Mən azmışam",
       "phonetic": "Mən azmışam",
-      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
-    },
-    {
-      "id": "phrase_where_is",
-      "category": "Problems",
-      "english": "Where is _____?",
-      "translated": "______ haradadır?",
-      "phonetic": "______ haradadır?",
-      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
-    },
-    {
-      "id": "phrase_how_can_i_find_hotel",
-      "category": "Problems",
-      "english": "How can I find hotel _____?",
-      "translated": "Mən _____ otelini necə tapa bilərəm?",
-      "phonetic": "Mən _____ otelini necə tapa bilərəm?",
-      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
-    },
-    {
-      "id": "phrase_are_there_any_vacancies_tonight",
-      "category": "Problems",
-      "english": "Are there any vacancies tonight?",
-      "translated": "Bu gün üçün boş otaq varmı?",
-      "phonetic": "Bu gün üçün boş otaq varmı?",
-      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
-    },
-    {
-      "id": "phrase_where_is_the_toilet_bathroom",
-      "category": "Problems",
-      "english": "Where is the toilet (bathroom)?",
-      "translated": "Tualet (ayaq yolu) haradadır?",
-      "phonetic": "ayaq yolu",
       "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
     }
   ],
@@ -759,6 +724,22 @@
       "title": "Wikimedia Commons image: Vista de Baku, Azerbaiyán, 2016-09-26, DD 138.jpg",
       "publisher": "Wikimedia Commons",
       "url": "https://commons.wikimedia.org/wiki/File:Vista_de_Baku,_Azerbaiy%C3%A1n,_2016-09-26,_DD_138.jpg",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "country_metadata_reference",
+      "title": "CountryInfo and pycountry reference data",
+      "publisher": "CountryInfo contributors; pycountry contributors",
+      "url": "https://github.com/porimol/countryinfo",
+      "history_url": "https://github.com/porimol/countryinfo/commits/main",
+      "license": "CountryInfo MIT; ISO reference values from pycountry",
+      "changes_made": "Country currency code, language code and timezone fields copied from packaged reference data; confirm before travel."
+    },
+    {
+      "id": "image_piti",
+      "title": "Wikimedia Commons image: Azerbaijani dish piti.JPG",
+      "publisher": "Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:Azerbaijani_dish_piti.JPG",
       "checked_on": "2026-12-10"
     }
   ]

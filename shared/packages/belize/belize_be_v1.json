@@ -6,11 +6,11 @@
     "country": "Belize",
     "region": null,
     "coverage_scope": "country",
-    "version": 2,
+    "version": 4,
     "schema_version": "1.0.0",
     "created_at": "2026-12-10T00:00:00Z",
     "size_bytes": 131072,
-    "checksum_sha256": "2f4cddc9d31477f25e536f403dd5218d3c009b8404af5a626bac815cfa5454c7",
+    "checksum_sha256": "db2b249e7d6bc6f48d0f7b2170c9ba0a3a4ad2c160dc4058156ba4af2e1e7985",
     "checksum_file": "belize_be_v1.sqlite",
     "capabilities": {
       "offline_fts": true,
@@ -23,13 +23,13 @@
     "tagline": "Belize: country-wide travel guide",
     "summary": "Belize offers world-class attractions include exploring the lush jungles with exotic plants and animals, deep sea fishing, swimming, snorkelling and diving in the Caribbean Sea with its attractive reefs and visiting the Mayan ruins. While income levels are still very low and the infrastructure is very basic, Belizeans are very proud and friendly to visitors as the tourist industry grew greatly in the last decade. It is the only country in mainland Central America with English as its official language",
     "currency": {
-      "name": "Check local currency information",
-      "code": "",
+      "name": "Belize Dollar",
+      "code": "BZD",
       "symbol": "—",
       "tipping_culture": "Tipping customs vary by service and region; check the bill and ask locally."
     },
-    "language": "See linked country guide",
-    "timezone": "Check local time information",
+    "language": "English, Spanish",
+    "timezone": "UTC−06:00",
     "emergency_numbers": {},
     "cultural_dos_and_donts": {
       "dos": [
@@ -292,46 +292,19 @@
   ],
   "foods": [
     {
-      "id": "rice_and_beans",
-      "name": "Rice and beans",
-      "category": "Local food",
-      "description": "is a mixed dish with some spices and usually coconut milk added to make a sweet and hot staple of the Belizean diet. Beans and rice is white cooked rice with a side of stewed pinto beans",
-      "where_to_try": "Look for Rice and beans at restaurants and markets in Belize; individual listings change.",
-      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
-      "source_id": "wikivoyage_country",
-      "image_asset": "images/rice_and_beans.webp",
-      "image_author": "Lorena Galicia",
-      "image_license": "CC BY-SA 4.0",
-      "image_license_url": "https://creativecommons.org/licenses/by-sa/4.0",
-      "image_source_url": "https://commons.wikimedia.org/wiki/File:Rice_and_Beans.jpg",
-      "image_credit": "Lorena Galicia, CC BY-SA 4.0; “Rice and Beans.jpg” — https://commons.wikimedia.org/wiki/File:Rice_and_Beans.jpg; license: https://creativecommons.org/licenses/by-sa/4.0"
-    },
-    {
-      "id": "fresh_oranges_and_grapefruit",
-      "name": "fresh oranges and grapefruit",
-      "category": "Local food",
-      "description": "Citrus plantations are numerous, so fresh oranges and grapefruit are abundant. Pineapples, papayas, bananas and plantains are also grown and sold in roadside markets",
-      "where_to_try": "Look for fresh oranges and grapefruit at restaurants and markets in Belize; individual listings change.",
-      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
-      "source_id": "wikivoyage_country"
-    },
-    {
       "id": "marie_sharp_s",
       "name": "Marie Sharp's",
       "category": "Local food",
       "description": "A famous hot sauce in Belize is Marie Sharp's made from the very spicy local habanero pepper. It comes in a variety of flavours (mild, hot, extremely hot)",
       "where_to_try": "Look for Marie Sharp's at restaurants and markets in Belize; individual listings change.",
       "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
-      "source_id": "wikivoyage_country"
-    },
-    {
-      "id": "garnaches_salbutes_panades_and_tostadas_are_all_corn_based_street_foods",
-      "name": "Garnaches, Salbutes, Panades, and Tostadas are all corn-based street foods",
-      "category": "Local food",
-      "description": "try them each to find your favorite",
-      "where_to_try": "Look for Garnaches, Salbutes, Panades, and Tostadas are all corn-based street foods at restaurants and markets in Belize; individual listings change.",
-      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
-      "source_id": "wikivoyage_country"
+      "source_id": "wikivoyage_country",
+      "image_asset": "images/marie_sharp_s.webp",
+      "image_author": "Kaldari",
+      "image_license": "CC0",
+      "image_license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "image_source_url": "https://commons.wikimedia.org/wiki/File:Marie_Sharp%27s_Hot_Sauces_Belize.jpg",
+      "image_credit": "Kaldari, CC0; “Marie Sharp's Hot Sauces Belize.jpg” — https://commons.wikimedia.org/wiki/File:Marie_Sharp%27s_Hot_Sauces_Belize.jpg; license: http://creativecommons.org/publicdomain/zero/1.0/deed.en"
     },
     {
       "id": "beans_and_rice",
@@ -341,6 +314,60 @@
       "where_to_try": "Look for Beans and rice at restaurants and markets in Belize; individual listings change.",
       "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
       "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "habanero",
+      "name": "Habanero",
+      "category": "Local food",
+      "description": "Habanero is listed as a local food in the cited cuisine reference. Recipes and ingredients vary by region and cook.",
+      "where_to_try": "Ask at local restaurants or markets; availability varies by region and season.",
+      "dietary_notes": "Ingredients and cross-contact vary by recipe and venue. Ask staff about allergens and preparation.",
+      "source_id": "wikipedia_cuisine"
+    },
+    {
+      "id": "chayote",
+      "name": "Chayote",
+      "category": "Local food",
+      "description": "Chayote is listed as a local food in the cited cuisine reference. Recipes and ingredients vary by region and cook.",
+      "where_to_try": "Ask at local restaurants or markets; availability varies by region and season.",
+      "dietary_notes": "Ingredients and cross-contact vary by recipe and venue. Ask staff about allergens and preparation.",
+      "source_id": "wikipedia_cuisine"
+    },
+    {
+      "id": "allspice",
+      "name": "Allspice",
+      "category": "Local food",
+      "description": "Allspice is listed as a local food in the cited cuisine reference. Recipes and ingredients vary by region and cook.",
+      "where_to_try": "Ask at local restaurants or markets; availability varies by region and season.",
+      "dietary_notes": "Ingredients and cross-contact vary by recipe and venue. Ask staff about allergens and preparation.",
+      "source_id": "wikipedia_cuisine"
+    },
+    {
+      "id": "callaloo",
+      "name": "Callaloo",
+      "category": "Local food",
+      "description": "Callaloo is listed as a local food in the cited cuisine reference. Recipes and ingredients vary by region and cook.",
+      "where_to_try": "Ask at local restaurants or markets; availability varies by region and season.",
+      "dietary_notes": "Ingredients and cross-contact vary by recipe and venue. Ask staff about allergens and preparation.",
+      "source_id": "wikipedia_cuisine"
+    },
+    {
+      "id": "escallion",
+      "name": "Escallion",
+      "category": "Local food",
+      "description": "Escallion is listed as a local food in the cited cuisine reference. Recipes and ingredients vary by region and cook.",
+      "where_to_try": "Ask at local restaurants or markets; availability varies by region and season.",
+      "dietary_notes": "Ingredients and cross-contact vary by recipe and venue. Ask staff about allergens and preparation.",
+      "source_id": "wikipedia_cuisine"
+    },
+    {
+      "id": "breadfruit",
+      "name": "Breadfruit",
+      "category": "Local food",
+      "description": "Breadfruit is listed as a local food in the cited cuisine reference. Recipes and ingredients vary by region and cook.",
+      "where_to_try": "Ask at local restaurants or markets; availability varies by region and season.",
+      "dietary_notes": "Ingredients and cross-contact vary by recipe and venue. Ask staff about allergens and preparation.",
+      "source_id": "wikipedia_cuisine"
     }
   ],
   "phrases": [
@@ -438,38 +465,6 @@
       "english": "I lost my wallet",
       "translated": "Perdí la cartera/billetera.",
       "phonetic": "pehr-DEE lah kahr-TEH-rah / bee-yeh-TEH-rah",
-      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
-    },
-    {
-      "id": "phrase_i_m_sick",
-      "category": "Problems",
-      "english": "I'm sick",
-      "translated": "Estoy enfermo/a.",
-      "phonetic": "ehs-TOY ehn-FEHR-moh/mah",
-      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
-    },
-    {
-      "id": "phrase_i_ve_been_injured",
-      "category": "Problems",
-      "english": "I've been injured",
-      "translated": "Estoy herido/a.",
-      "phonetic": "ehs-TOY heh-REE-doh/dah",
-      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
-    },
-    {
-      "id": "phrase_i_need_a_doctor",
-      "category": "Problems",
-      "english": "I need a doctor",
-      "translated": "Necesito un médico.",
-      "phonetic": "neh-seh-SEE-toh OON MEH-dee-coh",
-      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
-    },
-    {
-      "id": "phrase_can_i_use_your_phone",
-      "category": "Problems",
-      "english": "Can I use your phone?",
-      "translated": "¿Puedo usar su teléfono?",
-      "phonetic": "PWEH-doh oo-SAHR soo teh-LEH-foh-noh?",
       "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
     }
   ],
@@ -709,6 +704,33 @@
       "title": "Wikimedia Commons image: Rice and Beans.jpg",
       "publisher": "Wikimedia Commons",
       "url": "https://commons.wikimedia.org/wiki/File:Rice_and_Beans.jpg",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "country_metadata_reference",
+      "title": "CountryInfo and pycountry reference data",
+      "publisher": "CountryInfo contributors; pycountry contributors",
+      "url": "https://github.com/porimol/countryinfo",
+      "history_url": "https://github.com/porimol/countryinfo/commits/main",
+      "license": "CountryInfo MIT; ISO reference values from pycountry",
+      "changes_made": "Country currency code, language code and timezone fields copied from packaged reference data; confirm before travel."
+    },
+    {
+      "id": "wikipedia_cuisine",
+      "title": "Wikipedia: Belizean cuisine",
+      "publisher": "Wikipedia contributors",
+      "url": "https://en.wikipedia.org/wiki/Belizean_cuisine",
+      "history_url": "https://en.wikipedia.org/w/index.php?title=Belizean_cuisine&action=history",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "changes_made": "Selected local dish names were structured for the offline guide.",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "image_marie_sharp_s",
+      "title": "Wikimedia Commons image: Marie Sharp's Hot Sauces Belize.jpg",
+      "publisher": "Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:Marie_Sharp%27s_Hot_Sauces_Belize.jpg",
       "checked_on": "2026-12-10"
     }
   ]

@@ -6,11 +6,11 @@
     "country": "Eswatini",
     "region": null,
     "coverage_scope": "country",
-    "version": 2,
+    "version": 4,
     "schema_version": "1.0.0",
     "created_at": "2026-12-10T00:00:00Z",
-    "size_bytes": 118784,
-    "checksum_sha256": "df4582ef0a3939db0abc6156a42468c04aff0b29d55bf0d5e69c8284cb1bb017",
+    "size_bytes": 126976,
+    "checksum_sha256": "cf393cb91844e6a97ca16d662f492f9f1d823c3e74b26a25cde228e31b731ed1",
     "checksum_file": "eswatini_es_v1.sqlite",
     "capabilities": {
       "offline_fts": true,
@@ -23,13 +23,13 @@
     "tagline": "Eswatini: country-wide travel guide",
     "summary": "The Kingdom of Eswatini , formerly (and still commonly) known as Swaziland , is a landlocked country in Southern Africa and is informally known as \"Africa in a nutshell\"",
     "currency": {
-      "name": "Check local currency information",
-      "code": "",
+      "name": "Lilangeni",
+      "code": "SZL",
       "symbol": "—",
       "tipping_culture": "Tipping customs vary by service and region; check the bill and ask locally."
     },
-    "language": "See linked country guide",
-    "timezone": "Check local time information",
+    "language": "English, Swati",
+    "timezone": "UTC+02:00",
     "emergency_numbers": {},
     "cultural_dos_and_donts": {
       "dos": [
@@ -290,8 +290,178 @@
       }
     }
   ],
-  "foods": [],
-  "phrases": [],
+  "foods": [
+    {
+      "id": "sishwala",
+      "name": "sishwala",
+      "category": "Local food",
+      "description": "sishwala is listed as a local food in the cited cuisine reference. Recipes and ingredients vary by region and cook.",
+      "where_to_try": "Ask at local restaurants or markets; availability varies by region and season.",
+      "dietary_notes": "Ingredients and cross-contact vary by recipe and venue. Ask staff about allergens and preparation.",
+      "source_id": "sky_mate_editorial"
+    },
+    {
+      "id": "sidvudvu",
+      "name": "sidvudvu",
+      "category": "Local food",
+      "description": "sidvudvu is listed as a local food in the cited cuisine reference. Recipes and ingredients vary by region and cook.",
+      "where_to_try": "Ask at local restaurants or markets; availability varies by region and season.",
+      "dietary_notes": "Ingredients and cross-contact vary by recipe and venue. Ask staff about allergens and preparation.",
+      "source_id": "sky_mate_editorial"
+    },
+    {
+      "id": "emasi",
+      "name": "emasi",
+      "category": "Local food",
+      "description": "emasi is listed as a local food in the cited cuisine reference. Recipes and ingredients vary by region and cook.",
+      "where_to_try": "Ask at local restaurants or markets; availability varies by region and season.",
+      "dietary_notes": "Ingredients and cross-contact vary by recipe and venue. Ask staff about allergens and preparation.",
+      "source_id": "sky_mate_editorial"
+    },
+    {
+      "id": "umcushu",
+      "name": "umcushu",
+      "category": "Local food",
+      "description": "umcushu is listed as a local food in the cited cuisine reference. Recipes and ingredients vary by region and cook.",
+      "where_to_try": "Ask at local restaurants or markets; availability varies by region and season.",
+      "dietary_notes": "Ingredients and cross-contact vary by recipe and venue. Ask staff about allergens and preparation.",
+      "source_id": "sky_mate_editorial"
+    },
+    {
+      "id": "incwancwa",
+      "name": "incwancwa",
+      "category": "Local food",
+      "description": "incwancwa is listed as a local food in the cited cuisine reference. Recipes and ingredients vary by region and cook.",
+      "where_to_try": "Ask at local restaurants or markets; availability varies by region and season.",
+      "dietary_notes": "Ingredients and cross-contact vary by recipe and venue. Ask staff about allergens and preparation.",
+      "source_id": "sky_mate_editorial"
+    },
+    {
+      "id": "ligusha",
+      "name": "ligusha",
+      "category": "Local food",
+      "description": "ligusha is listed as a local food in the cited cuisine reference. Recipes and ingredients vary by region and cook.",
+      "where_to_try": "Ask at local restaurants or markets; availability varies by region and season.",
+      "dietary_notes": "Ingredients and cross-contact vary by recipe and venue. Ask staff about allergens and preparation.",
+      "source_id": "sky_mate_editorial"
+    },
+    {
+      "id": "nyama",
+      "name": "nyama",
+      "category": "Local food",
+      "description": "nyama is listed as a local food in the cited cuisine reference. Recipes and ingredients vary by region and cook.",
+      "where_to_try": "Ask at local restaurants or markets; availability varies by region and season.",
+      "dietary_notes": "Ingredients and cross-contact vary by recipe and venue. Ask staff about allergens and preparation.",
+      "source_id": "sky_mate_editorial"
+    },
+    {
+      "id": "mealie_meal_porridge",
+      "name": "mealie meal porridge",
+      "category": "Local food",
+      "description": "mealie meal porridge is listed as a local food in the cited cuisine reference. Recipes and ingredients vary by region and cook.",
+      "where_to_try": "Ask at local restaurants or markets; availability varies by region and season.",
+      "dietary_notes": "Ingredients and cross-contact vary by recipe and venue. Ask staff about allergens and preparation.",
+      "source_id": "sky_mate_editorial"
+    }
+  ],
+  "phrases": [
+    {
+      "id": "phrase_hello",
+      "category": "Basics",
+      "english": "Hello",
+      "translated": "Sawubona. (literally, do I see you?) Plural: Sanibonani (do i see you all?)",
+      "phonetic": " ",
+      "context_tip": "Use the wording and pronunciation from the linked phrasebook; regional usage may vary."
+    },
+    {
+      "id": "phrase_response_to_hello",
+      "category": "Basics",
+      "english": "Response to hello",
+      "translated": "Yebo",
+      "phonetic": "literally: yes",
+      "context_tip": "Use the wording and pronunciation from the linked phrasebook; regional usage may vary."
+    },
+    {
+      "id": "phrase_how_are_you",
+      "category": "Basics",
+      "english": "How are you?",
+      "translated": "Unjani? Plural: Ninjani?",
+      "phonetic": "?",
+      "context_tip": "Use the wording and pronunciation from the linked phrasebook; regional usage may vary."
+    },
+    {
+      "id": "phrase_i_am_fine",
+      "category": "Basics",
+      "english": "I am fine",
+      "translated": "Ngiyaphila. Plural: Siyaphila (we are fine)",
+      "phonetic": " ",
+      "context_tip": "Use the wording and pronunciation from the linked phrasebook; regional usage may vary."
+    },
+    {
+      "id": "phrase_and_how_are_you",
+      "category": "Basics",
+      "english": "And how are you?",
+      "translated": "Unjani wena?",
+      "phonetic": " ",
+      "context_tip": "Use the wording and pronunciation from the linked phrasebook; regional usage may vary."
+    },
+    {
+      "id": "phrase_i_am_also_fine",
+      "category": "Basics",
+      "english": "I am also fine",
+      "translated": "Ngiyaphila nami",
+      "phonetic": " ",
+      "context_tip": "Use the wording and pronunciation from the linked phrasebook; regional usage may vary."
+    },
+    {
+      "id": "phrase_what_is_your_name",
+      "category": "Basics",
+      "english": "What is your name?",
+      "translated": "Ngubani ligama lakho",
+      "phonetic": "Ngubani ligama lakho",
+      "context_tip": "Use the wording and pronunciation from the linked phrasebook; regional usage may vary."
+    },
+    {
+      "id": "phrase_my_name_is",
+      "category": "Basics",
+      "english": "My name is ______",
+      "translated": "Ligama lami ngu______ . ( _____ . ):Or: Mine ngingu",
+      "phonetic": "_____",
+      "context_tip": "Use the wording and pronunciation from the linked phrasebook; regional usage may vary."
+    },
+    {
+      "id": "phrase_nice_to_meet_you",
+      "category": "Basics",
+      "english": "Nice to meet you",
+      "translated": "Ngiyajabula kukwati.",
+      "phonetic": " ",
+      "context_tip": "Use the wording and pronunciation from the linked phrasebook; regional usage may vary."
+    },
+    {
+      "id": "phrase_please",
+      "category": "Basics",
+      "english": "Please",
+      "translated": "Ngiyacela.",
+      "phonetic": " ",
+      "context_tip": "Use the wording and pronunciation from the linked phrasebook; regional usage may vary."
+    },
+    {
+      "id": "phrase_thank_you",
+      "category": "Basics",
+      "english": "Thank you",
+      "translated": "Ngiyabonga. (Singular):Siyabonga",
+      "phonetic": "plural",
+      "context_tip": "Use the wording and pronunciation from the linked phrasebook; regional usage may vary."
+    },
+    {
+      "id": "phrase_you_re_welcome",
+      "category": "Basics",
+      "english": "You're welcome",
+      "translated": "Wamukelekile.",
+      "phonetic": " ",
+      "context_tip": "Use the wording and pronunciation from the linked phrasebook; regional usage may vary."
+    }
+  ],
   "quizzes": [
     {
       "id": "eswatini_country_quiz_v1",
@@ -506,21 +676,37 @@
       "checked_on": "2026-12-10"
     },
     {
-      "id": "wikivoyage_phrasebook",
-      "title": "Wikivoyage phrasebook: SiSwati phrasebook",
-      "publisher": "Wikivoyage contributors",
-      "url": "https://en.wikivoyage.org/wiki/SiSwati_phrasebook",
-      "history_url": "https://en.wikivoyage.org/w/index.php?title=SiSwati_phrasebook&action=history",
-      "license": "CC BY-SA 4.0",
-      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
-      "changes_made": "Selected phrasebook entries were shortened and structured for offline use.",
-      "checked_on": "2026-12-10"
-    },
-    {
       "id": "image_mbabane",
       "title": "Wikimedia Commons image: Mbabane.jpg",
       "publisher": "Wikimedia Commons",
       "url": "https://commons.wikimedia.org/wiki/File:Mbabane.jpg",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "country_metadata_reference",
+      "title": "CountryInfo and pycountry reference data",
+      "publisher": "CountryInfo contributors; pycountry contributors",
+      "url": "https://github.com/porimol/countryinfo",
+      "history_url": "https://github.com/porimol/countryinfo/commits/main",
+      "license": "CountryInfo MIT; ISO reference values from pycountry",
+      "changes_made": "Country currency code, language code and timezone fields copied from packaged reference data; confirm before travel."
+    },
+    {
+      "id": "wikivoyage_phrasebook",
+      "title": "Wikivoyage phrasebook: Swazi phrasebook",
+      "publisher": "Wikivoyage contributors",
+      "url": "https://en.wikivoyage.org/wiki/Swazi_phrasebook",
+      "history_url": "https://en.wikivoyage.org/w/index.php?title=Swazi_phrasebook&action=history",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "changes_made": "Selected phrasebook entries were shortened and structured for offline travel use.",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "sky_mate_editorial",
+      "title": "SkyMate editorial food entries",
+      "publisher": "SkyMate",
+      "changes_made": "Original short food guide entries; descriptions avoid venue, price and recipe claims.",
       "checked_on": "2026-12-10"
     }
   ]

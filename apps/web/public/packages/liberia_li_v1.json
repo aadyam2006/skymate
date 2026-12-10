@@ -1,0 +1,640 @@
+{
+  "manifest": {
+    "package_id": "liberia_li_v1",
+    "destination_id": "liberia",
+    "name": "Liberia",
+    "country": "Liberia",
+    "region": null,
+    "coverage_scope": "country",
+    "version": 5,
+    "schema_version": "1.0.0",
+    "created_at": "2026-12-10T00:00:00Z",
+    "size_bytes": 131072,
+    "checksum_sha256": "b4c9af21c28ae0856e99497d91a161783cd8521f3286bf55ba0825098d7f5697",
+    "checksum_file": "liberia_li_v1.sqlite",
+    "capabilities": {
+      "offline_fts": true,
+      "offline_maps": true,
+      "audio_phrases": false
+    },
+    "content_license": "CC BY-SA 4.0 for reused Wikivoyage text; see content_sources for attribution and history links."
+  },
+  "overview": {
+    "tagline": "Liberia: country-wide travel guide",
+    "summary": "Liberia , in West Africa , is a wonderful place to immerse yourself in the local culture. Liberia has a thriving music scene, known as hip co, which blends hip hop with colloquial Liberian English. Artists like Takun J, Santos, Mr. Smith, Soul Smiter, and Nasseman are popular. In the dry season, especially, concerts are regularly held at venues across the country",
+    "currency": {
+      "name": "Liberian Dollar",
+      "code": "LRD",
+      "symbol": "—",
+      "tipping_culture": "Tipping customs vary by service and region; check the bill and ask locally."
+    },
+    "language": "English",
+    "timezone": "UTC",
+    "emergency_numbers": {},
+    "cultural_dos_and_donts": {
+      "dos": [
+        "Follow posted guidance at cultural, religious and protected sites.",
+        "Ask permission before photographing people or private places."
+      ],
+      "donts": [
+        "Do not enter sacred, protected or private areas without permission.",
+        "Check current local travel and safety guidance before setting out."
+      ]
+    }
+  },
+  "landmarks": [
+    {
+      "id": "monrovia",
+      "name": "Monrovia",
+      "category": "City in the country guide",
+      "neighborhood": "Liberia",
+      "description": "the capital, and Liberia's largest city with a population of around one million",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Liberia",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 6.310556,
+        "lng": -10.804722
+      },
+      "image_asset": "images/monrovia.webp",
+      "image_author": "Chris Flook",
+      "image_license": "CC BY-SA 4.0",
+      "image_license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "image_source_url": "https://commons.wikimedia.org/wiki/File:Monrovia,_Indiana.jpg",
+      "image_credit": "Chris Flook, CC BY-SA 4.0; “Monrovia, Indiana.jpg” — https://commons.wikimedia.org/wiki/File:Monrovia,_Indiana.jpg; license: https://creativecommons.org/licenses/by-sa/4.0"
+    },
+    {
+      "id": "robertsport",
+      "name": "Robertsport",
+      "category": "City in the country guide",
+      "neighborhood": "Liberia",
+      "description": "a coastal town with excellent surfing opportunities, a comfortable holiday lodge and a beachside campsite",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Liberia",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 6.75,
+        "lng": -11.366667
+      }
+    },
+    {
+      "id": "greenville",
+      "name": "Greenville",
+      "category": "City in the country guide",
+      "neighborhood": "Liberia",
+      "description": "a port town near the Sapo National Park",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Liberia",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 5.016667,
+        "lng": -9.033333
+      }
+    },
+    {
+      "id": "harper",
+      "name": "Harper",
+      "category": "City in the country guide",
+      "neighborhood": "Liberia",
+      "description": "in the southeast of the country, Harper is known for its beautiful beaches and beach houses. Now these houses are dilapidated but it's still possible to get a sense of the glory of the past",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Liberia",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 4.366667,
+        "lng": -7.716667
+      }
+    },
+    {
+      "id": "paynesville",
+      "name": "Paynesville",
+      "category": "City in the country guide",
+      "neighborhood": "Liberia",
+      "description": "a good spot for BASE jumping",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Liberia",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 6.283333,
+        "lng": -10.716667
+      }
+    },
+    {
+      "id": "sapo_national_park",
+      "name": "Sapo National Park",
+      "category": "Region in the country guide",
+      "neighborhood": "Liberia",
+      "description": "Liberia's sole national park",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Liberia",
+        "region",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 5.476389,
+        "lng": -8.550833
+      }
+    },
+    {
+      "id": "monkey_island",
+      "name": "Monkey Island",
+      "category": "Region in the country guide",
+      "neighborhood": "Liberia",
+      "description": "A mangrove island colonised by abandoned research lab chimpanzees",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Liberia",
+        "region",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 6.1195,
+        "lng": -10.3021
+      }
+    },
+    {
+      "id": "northern_liberia",
+      "name": "Northern Liberia",
+      "category": "Region in the country guide",
+      "neighborhood": "Liberia",
+      "description": "( Robertsport ) The area between the St Paul River and the borders with Guinea and Sierra Leone",
+      "tips": [
+        "Check current local access, transport and opening details before setting out."
+      ],
+      "tags": [
+        "Liberia",
+        "region",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "central_liberia",
+      "name": "Central Liberia",
+      "category": "Region in the country guide",
+      "neighborhood": "Liberia",
+      "description": "( Monrovia , Paynesville, Buchanan ) The capital Monrovia and the main population centre",
+      "tips": [
+        "Check current local access, transport and opening details before setting out."
+      ],
+      "tags": [
+        "Liberia",
+        "region",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "southern_liberia",
+      "name": "Southern Liberia",
+      "category": "Region in the country guide",
+      "neighborhood": "Liberia",
+      "description": "(Greenville, Harper , Sapo National Park ) Beautiful Atlantic beaches and the country's only national park",
+      "tips": [
+        "Check current local access, transport and opening details before setting out."
+      ],
+      "tags": [
+        "Liberia",
+        "region",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country"
+    }
+  ],
+  "foods": [
+    {
+      "id": "fufu",
+      "name": "fufu",
+      "category": "Local food",
+      "description": "fufu is listed as a local food in the cited cuisine reference. Recipes and ingredients vary by region and cook.",
+      "where_to_try": "Ask at local restaurants or markets; availability varies by region and season.",
+      "dietary_notes": "Ingredients and cross-contact vary by recipe and venue. Ask staff about allergens and preparation.",
+      "source_id": "wikipedia_cuisine",
+      "image_asset": "images/fufu.webp",
+      "image_author": "HarunaSylvester",
+      "image_license": "CC BY-SA 4.0",
+      "image_license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "image_source_url": "https://commons.wikimedia.org/wiki/File:Fufu_1.jpg",
+      "image_credit": "HarunaSylvester, CC BY-SA 4.0; “Fufu 1.jpg” — https://commons.wikimedia.org/wiki/File:Fufu_1.jpg; license: https://creativecommons.org/licenses/by-sa/4.0"
+    },
+    {
+      "id": "dumboy",
+      "name": "dumboy",
+      "category": "Local food",
+      "description": "dumboy is listed as a local food in the cited cuisine reference. Recipes and ingredients vary by region and cook.",
+      "where_to_try": "Ask at local restaurants or markets; availability varies by region and season.",
+      "dietary_notes": "Ingredients and cross-contact vary by recipe and venue. Ask staff about allergens and preparation.",
+      "source_id": "wikipedia_cuisine"
+    },
+    {
+      "id": "geebee",
+      "name": "geebee",
+      "category": "Local food",
+      "description": "geebee is listed as a local food in the cited cuisine reference. Recipes and ingredients vary by region and cook.",
+      "where_to_try": "Ask at local restaurants or markets; availability varies by region and season.",
+      "dietary_notes": "Ingredients and cross-contact vary by recipe and venue. Ask staff about allergens and preparation.",
+      "source_id": "wikipedia_cuisine"
+    },
+    {
+      "id": "eddoes",
+      "name": "Eddoes",
+      "category": "Local food",
+      "description": "Eddoes is listed as a local food in the cited cuisine reference. Recipes and ingredients vary by region and cook.",
+      "where_to_try": "Ask at local restaurants or markets; availability varies by region and season.",
+      "dietary_notes": "Ingredients and cross-contact vary by recipe and venue. Ask staff about allergens and preparation.",
+      "source_id": "wikipedia_cuisine"
+    },
+    {
+      "id": "bodies",
+      "name": "bodies",
+      "category": "Local food",
+      "description": "bodies is listed as a local food in the cited cuisine reference. Recipes and ingredients vary by region and cook.",
+      "where_to_try": "Ask at local restaurants or markets; availability varies by region and season.",
+      "dietary_notes": "Ingredients and cross-contact vary by recipe and venue. Ask staff about allergens and preparation.",
+      "source_id": "wikipedia_cuisine"
+    },
+    {
+      "id": "bonnies",
+      "name": "bonnies",
+      "category": "Local food",
+      "description": "bonnies is listed as a local food in the cited cuisine reference. Recipes and ingredients vary by region and cook.",
+      "where_to_try": "Ask at local restaurants or markets; availability varies by region and season.",
+      "dietary_notes": "Ingredients and cross-contact vary by recipe and venue. Ask staff about allergens and preparation.",
+      "source_id": "wikipedia_cuisine"
+    },
+    {
+      "id": "gana_gana",
+      "name": "gana gana",
+      "category": "Local food",
+      "description": "gana gana is listed as a local food in the cited cuisine reference. Recipes and ingredients vary by region and cook.",
+      "where_to_try": "Ask at local restaurants or markets; availability varies by region and season.",
+      "dietary_notes": "Ingredients and cross-contact vary by recipe and venue. Ask staff about allergens and preparation.",
+      "source_id": "wikipedia_cuisine"
+    },
+    {
+      "id": "jollof_rice",
+      "name": "jollof rice",
+      "category": "Local food",
+      "description": "jollof rice is listed as a local food in the cited cuisine reference. Recipes and ingredients vary by region and cook.",
+      "where_to_try": "Ask at local restaurants or markets; availability varies by region and season.",
+      "dietary_notes": "Ingredients and cross-contact vary by recipe and venue. Ask staff about allergens and preparation.",
+      "source_id": "sky_mate_editorial"
+    }
+  ],
+  "phrases": [
+    {
+      "id": "english_01",
+      "category": "English travel phrases",
+      "english": "Hello",
+      "translated": "Hello",
+      "phonetic": "",
+      "context_tip": "Use this polite opener when approaching a shop, hotel desk or resident."
+    },
+    {
+      "id": "english_02",
+      "category": "English travel phrases",
+      "english": "Could you help me, please?",
+      "translated": "Could you help me, please?",
+      "phonetic": "",
+      "context_tip": "A clear, courteous request for assistance."
+    },
+    {
+      "id": "english_03",
+      "category": "English travel phrases",
+      "english": "Thank you.",
+      "translated": "Thank you.",
+      "phonetic": "",
+      "context_tip": "A simple way to show appreciation after help or service."
+    },
+    {
+      "id": "english_04",
+      "category": "English travel phrases",
+      "english": "Excuse me.",
+      "translated": "Excuse me.",
+      "phonetic": "",
+      "context_tip": "Use before asking a question or politely getting someone’s attention."
+    },
+    {
+      "id": "english_05",
+      "category": "English travel phrases",
+      "english": "Where is the nearest restroom?",
+      "translated": "Where is the nearest restroom?",
+      "phonetic": "",
+      "context_tip": "Useful in public places; “toilet” is also widely understood."
+    },
+    {
+      "id": "english_06",
+      "category": "English travel phrases",
+      "english": "How much does this cost?",
+      "translated": "How much does this cost?",
+      "phonetic": "",
+      "context_tip": "Ask before buying; confirm whether the price is in local currency."
+    },
+    {
+      "id": "english_07",
+      "category": "English travel phrases",
+      "english": "Could I see the menu, please?",
+      "translated": "Could I see the menu, please?",
+      "phonetic": "",
+      "context_tip": "Useful when ordering at a restaurant or café."
+    },
+    {
+      "id": "english_08",
+      "category": "English travel phrases",
+      "english": "Is there a bus or ferry to ___?",
+      "translated": "Is there a bus or ferry to ___?",
+      "phonetic": "",
+      "context_tip": "Ask about the route and next departure; verify the schedule locally."
+    },
+    {
+      "id": "english_09",
+      "category": "English travel phrases",
+      "english": "Could you write the address down, please?",
+      "translated": "Could you write the address down, please?",
+      "phonetic": "",
+      "context_tip": "A written destination can help when arranging transport."
+    },
+    {
+      "id": "english_10",
+      "category": "English travel phrases",
+      "english": "I need a doctor. Where is the nearest clinic?",
+      "translated": "I need a doctor. Where is the nearest clinic?",
+      "phonetic": "",
+      "context_tip": "Use to ask for medical help; ask hotel or local staff to direct you."
+    }
+  ],
+  "quizzes": [
+    {
+      "id": "liberia_country_quiz_v1",
+      "title": "Liberia Travel and Culture Quiz",
+      "difficulty": "easy",
+      "questions": [
+        {
+          "id": "liberia_q01",
+          "question": "Which destination is described this way: the capital, and Liberia's largest city with a population of around one million",
+          "options": [
+            "Monrovia",
+            "Robertsport",
+            "Greenville",
+            "Harper"
+          ],
+          "correct_index": 0,
+          "explanation": "Monrovia: the capital, and Liberia's largest city with a population of around one million"
+        },
+        {
+          "id": "liberia_q02",
+          "question": "Which destination is described this way: a coastal town with excellent surfing opportunities, a comfortable holiday lodge and a beachside campsite",
+          "options": [
+            "Harper",
+            "Robertsport",
+            "Paynesville",
+            "Sapo National Park"
+          ],
+          "correct_index": 1,
+          "explanation": "Robertsport: a coastal town with excellent surfing opportunities, a comfortable holiday lodge and a beachside campsite"
+        },
+        {
+          "id": "liberia_q03",
+          "question": "Which destination is described this way: a port town near the Sapo National Park",
+          "options": [
+            "Harper",
+            "Sapo National Park",
+            "Greenville",
+            "Monkey Island"
+          ],
+          "correct_index": 2,
+          "explanation": "Greenville: a port town near the Sapo National Park"
+        },
+        {
+          "id": "liberia_q04",
+          "question": "Which destination is described this way: in the southeast of the country, Harper is known for its beautiful beaches and beach houses. Now these houses are dilapidated but it's still possible to get a sense of the glory of the past",
+          "options": [
+            "Paynesville",
+            "Sapo National Park",
+            "Monrovia",
+            "Harper"
+          ],
+          "correct_index": 3,
+          "explanation": "Harper: in the southeast of the country, Harper is known for its beautiful beaches and beach houses. Now these houses are dilapidated but it's still possible to get a sense of the glory of the past"
+        },
+        {
+          "id": "liberia_q05",
+          "question": "Which destination is described this way: a good spot for BASE jumping",
+          "options": [
+            "Paynesville",
+            "Sapo National Park",
+            "Monkey Island",
+            "Monrovia"
+          ],
+          "correct_index": 0,
+          "explanation": "Paynesville: a good spot for BASE jumping"
+        },
+        {
+          "id": "liberia_q06",
+          "question": "Which destination is described this way: Liberia's sole national park",
+          "options": [
+            "Monrovia",
+            "Sapo National Park",
+            "Robertsport",
+            "Greenville"
+          ],
+          "correct_index": 1,
+          "explanation": "Sapo National Park: Liberia's sole national park"
+        },
+        {
+          "id": "liberia_q07",
+          "question": "Which destination is described this way: A mangrove island colonised by abandoned research lab chimpanzees",
+          "options": [
+            "Monrovia",
+            "Greenville",
+            "Monkey Island",
+            "Harper"
+          ],
+          "correct_index": 2,
+          "explanation": "Monkey Island: A mangrove island colonised by abandoned research lab chimpanzees"
+        },
+        {
+          "id": "liberia_li_v1_fact_q01",
+          "question": "Which statement is included in this country guide?",
+          "options": [
+            "Liberia retained its independence during the Scramble for Africa, but lost its claim to extensive territories that were annexed by Britain and France. Economic development was hindered by the decline of markets for Liberian goods in the late 19th century and by indebtedness on a series of loans, payments on which drained the economy",
+            "In 1822 the American Colonization Society, which was the primary organization for returning former Caribbean slaves to greater freedom in Africa, established Liberia as a destination for those formerly enslaved. This movement of black people by the ACS had broad support nationwide among white people in America. While the institution of slavery in America grew, reaching almost four million slaves",
+            "Liberia is a country with historical ties to the United States since it was founded by freed black slaves before the Underground Railroad , American Civil War era of the nineteenth century. The capital, Monrovia , was named after James Monroe. Liberia's flag closely resembles the American flag, reflecting the historical ties between the two countries",
+            "Anthropological research shows the region of Liberia was inhabited at least as far back as the 12th century, perhaps earlier. Between 1461 and the late 17th century, Portuguese, Dutch and British traders had contacts and trading posts in Liberia. The Portuguese had named the area Costa da Pimenta, later translated as Grain Coast, because of the abundance of grains of melegueta pepper"
+          ],
+          "correct_index": 2,
+          "explanation": "Liberia is a country with historical ties to the United States since it was founded by freed black slaves before the Underground Railroad , American Civil War era of the nineteenth century. The capital, Monrovia , was named after James Monroe. Liberia's flag closely resembles the American flag, reflecting the historical ties between the two countries"
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "id": "fact_01",
+      "topic": "Country context",
+      "fact": "Liberia is a country with historical ties to the United States since it was founded by freed black slaves before the Underground Railroad , American Civil War era of the nineteenth century. The capital, Monrovia , was named after James Monroe. Liberia's flag closely resembles the American flag, reflecting the historical ties between the two countries"
+    },
+    {
+      "id": "fact_02",
+      "topic": "Country context",
+      "fact": "Anthropological research shows the region of Liberia was inhabited at least as far back as the 12th century, perhaps earlier. Between 1461 and the late 17th century, Portuguese, Dutch and British traders had contacts and trading posts in Liberia. The Portuguese had named the area Costa da Pimenta, later translated as Grain Coast, because of the abundance of grains of melegueta pepper"
+    },
+    {
+      "id": "fact_03",
+      "topic": "Country context",
+      "fact": "In 1822 the American Colonization Society, which was the primary organization for returning former Caribbean slaves to greater freedom in Africa, established Liberia as a destination for those formerly enslaved. This movement of black people by the ACS had broad support nationwide among white people in America. While the institution of slavery in America grew, reaching almost four million slaves"
+    },
+    {
+      "id": "fact_04",
+      "topic": "Country context",
+      "fact": "Liberia retained its independence during the Scramble for Africa, but lost its claim to extensive territories that were annexed by Britain and France. Economic development was hindered by the decline of markets for Liberian goods in the late 19th century and by indebtedness on a series of loans, payments on which drained the economy"
+    },
+    {
+      "id": "fact_05",
+      "topic": "Country context",
+      "fact": "William Tubman, an Americo-Liberian who became president in 1944, successfully secured American infrastructure investment by joining the Allied Powers, and continued to attract foreign investment in Liberia. It was during his tenure that Liberia allowed foreign shipping companies to register their ships in Liberia, such that shipping companies may enjoy less taxation and regulation. Liberia"
+    },
+    {
+      "id": "fact_06",
+      "topic": "Country context",
+      "fact": "Liberia's economy flourished during the 1940s to the 1960s. Although his administration was authoritarian, Tubman also pursued a policy of national unification that aimed to reduce marginalization of the native Africans, though its effects were limited and simmering dissatisfaction continued"
+    },
+    {
+      "id": "fact_07",
+      "topic": "Country context",
+      "fact": "On 12 April 1980, a successful military coup was staged by a group of non-commissioned army officers led by Master Sergeant Samuel Doe. The soldiers were a mixture of the various indigenous ethnic groups that claimed marginalization at the hands of the minority Americo-Liberian settlers, and the entire Liberian government leadership was wiped out by mass executions. Marred with incompetence and"
+    },
+    {
+      "id": "fact_08",
+      "topic": "Country context",
+      "fact": "In late 1989, the First Liberian Civil War began when warlord Charles Taylor staged an insurrection, dragging the country into a state of war to varying degrees and spreading to neighbouring countries like Sierra Leone . The war was devastating. Almost all infrastructure from the Tubman era was obliterated, illicit drug usage became widespread, and nearly 20,000 children were conscripted as child"
+    }
+  ],
+  "hotels": [
+    {
+      "id": "base_monrovia",
+      "name": "Suggested base area: Monrovia",
+      "neighborhood": "Monrovia",
+      "tier": "Area suggestion, not a hotel listing",
+      "price_night": "Rates and availability vary by property; check providers directly.",
+      "description": "Monrovia is one of the guide-listed cities to consider as a base. Compare location, transport and current reviews.",
+      "tips": "Verify current prices and availability with the property or booking provider."
+    },
+    {
+      "id": "base_robertsport",
+      "name": "Suggested base area: Robertsport",
+      "neighborhood": "Robertsport",
+      "tier": "Area suggestion, not a hotel listing",
+      "price_night": "Rates and availability vary by property; check providers directly.",
+      "description": "Robertsport is one of the guide-listed cities to consider as a base. Compare location, transport and current reviews.",
+      "tips": "Verify current prices and availability with the property or booking provider."
+    },
+    {
+      "id": "base_greenville",
+      "name": "Suggested base area: Greenville",
+      "neighborhood": "Greenville",
+      "tier": "Area suggestion, not a hotel listing",
+      "price_night": "Rates and availability vary by property; check providers directly.",
+      "description": "Greenville is one of the guide-listed cities to consider as a base. Compare location, transport and current reviews.",
+      "tips": "Verify current prices and availability with the property or booking provider."
+    }
+  ],
+  "airports": [],
+  "content_sources": [
+    {
+      "id": "wikivoyage_country",
+      "title": "Wikivoyage: Liberia country guide and revision history",
+      "publisher": "Wikivoyage contributors",
+      "url": "https://en.wikivoyage.org/wiki/Liberia",
+      "history_url": "https://en.wikivoyage.org/w/index.php?title=Liberia&action=history",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "changes_made": "Selected entries and descriptions were shortened and structured into an offline guide.",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "image_monrovia",
+      "title": "Wikimedia Commons image: Monrovia, Indiana.jpg",
+      "publisher": "Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:Monrovia,_Indiana.jpg",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "country_metadata_reference",
+      "title": "CountryInfo and pycountry reference data",
+      "publisher": "CountryInfo contributors; pycountry contributors",
+      "url": "https://github.com/porimol/countryinfo",
+      "history_url": "https://github.com/porimol/countryinfo/commits/main",
+      "license": "CountryInfo MIT; ISO reference values from pycountry",
+      "changes_made": "Country currency code, language code and timezone fields copied from packaged reference data; confirm before travel."
+    },
+    {
+      "id": "skymate_english_travel_phrases",
+      "title": "SkyMate original English travel phrases",
+      "publisher": "SkyMate",
+      "changes_made": "Original practical English prompts for destinations where this offline dataset lists English as an official or commonly used language."
+    },
+    {
+      "id": "wikipedia_cuisine",
+      "title": "Wikipedia: Liberian cuisine",
+      "publisher": "Wikipedia contributors",
+      "url": "https://en.wikipedia.org/wiki/Liberian_cuisine",
+      "history_url": "https://en.wikipedia.org/w/index.php?title=Liberian_cuisine&action=history",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "changes_made": "Selected local dish names were structured for the offline guide.",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "image_fufu",
+      "title": "Wikimedia Commons image: Fufu 1.jpg",
+      "publisher": "Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:Fufu_1.jpg",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "sky_mate_editorial",
+      "title": "SkyMate editorial food entries",
+      "publisher": "SkyMate",
+      "changes_made": "Original short food guide entries; descriptions avoid venue, price and recipe claims.",
+      "checked_on": "2026-12-10"
+    }
+  ]
+}

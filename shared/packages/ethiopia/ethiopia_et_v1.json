@@ -6,11 +6,11 @@
     "country": "Ethiopia",
     "region": null,
     "coverage_scope": "country",
-    "version": 2,
+    "version": 3,
     "schema_version": "1.0.0",
     "created_at": "2026-12-10T00:00:00Z",
-    "size_bytes": 131072,
-    "checksum_sha256": "10053e968f6b60c89987a981a3608f3f31f6650af4d8595a391e4704696c393e",
+    "size_bytes": 126976,
+    "checksum_sha256": "94b407217474c86d6fa7e8eb6d51bf7b64d28ea34a2873ce9e6ad797c54b9791",
     "checksum_file": "ethiopia_et_v1.sqlite",
     "capabilities": {
       "offline_fts": true,
@@ -23,13 +23,13 @@
     "tagline": "Ethiopia: country-wide travel guide",
     "summary": "Travelers to Ethiopia ( Amharic : ኢትዮጵያ ʾĪtyōpyā ) experience a country divided into two: in the north and east the focus is on cultural heritage, while in the south there are several national parks and lakes in the area of the East African Rift with their flora and fauna as well as the habitat of several indigenous peoples",
     "currency": {
-      "name": "Check local currency information",
-      "code": "",
+      "name": "Ethiopian Birr",
+      "code": "ETB",
       "symbol": "—",
       "tipping_culture": "Tipping customs vary by service and region; check the bill and ask locally."
     },
-    "language": "See linked country guide",
-    "timezone": "Check local time information",
+    "language": "Amharic, Afar, Oromo, Somali, Tigrinya",
+    "timezone": "UTC+03:00",
     "emergency_numbers": {},
     "cultural_dos_and_donts": {
       "dos": [
@@ -294,64 +294,82 @@
   ],
   "foods": [
     {
-      "id": "birr",
-      "name": "birr",
-      "category": "Local food",
-      "description": "6 birr - Cup of coffee",
-      "where_to_try": "Look for birr at restaurants and markets in Ethiopia; individual listings change.",
-      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
-      "source_id": "wikivoyage_country",
-      "image_asset": "images/birr.webp",
-      "image_author": "Brian Shaw",
-      "image_license": "CC BY-SA 2.0",
-      "image_license_url": "https://creativecommons.org/licenses/by-sa/2.0",
-      "image_source_url": "https://commons.wikimedia.org/wiki/File:St_Brendan%27s,_Birr_-_geograph.org.uk_-_167188.jpg",
-      "image_credit": "Brian Shaw, CC BY-SA 2.0; “St Brendan's, Birr - geograph.org.uk - 167188.jpg” — https://commons.wikimedia.org/wiki/File:St_Brendan%27s,_Birr_-_geograph.org.uk_-_167188.jpg; license: https://creativecommons.org/licenses/by-sa/2.0"
-    },
-    {
-      "id": "8_12_birr",
-      "name": "8-12 birr",
-      "category": "Local food",
-      "description": "Soft drinks: Coca Cola, Fanta, Sprite, 7 Up, Mirinda or Pepsi",
-      "where_to_try": "Look for 8-12 birr at restaurants and markets in Ethiopia; individual listings change.",
-      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
-      "source_id": "wikivoyage_country"
-    },
-    {
-      "id": "15_20_birr",
-      "name": "15-20 birr",
-      "category": "Local food",
-      "description": "Dessert pastries",
-      "where_to_try": "Look for 15-20 birr at restaurants and markets in Ethiopia; individual listings change.",
-      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
-      "source_id": "wikivoyage_country"
-    },
-    {
       "id": "wat",
       "name": "wat",
       "category": "Local food",
       "description": "40-60 birr - Injera with all kinds of wat (garnishings)",
       "where_to_try": "Look for wat at restaurants and markets in Ethiopia; individual listings change.",
       "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
-      "source_id": "wikivoyage_country"
+      "source_id": "wikivoyage_country",
+      "image_asset": "images/wat.webp",
+      "image_author": "Marcin Konsek",
+      "image_license": "CC BY-SA 4.0",
+      "image_license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "image_source_url": "https://commons.wikimedia.org/wiki/File:2016_Phnom_Penh,_Wat_Langka_(39).jpg",
+      "image_credit": "Marcin Konsek, CC BY-SA 4.0; “2016 Phnom Penh, Wat Langka (39).jpg” — https://commons.wikimedia.org/wiki/File:2016_Phnom_Penh,_Wat_Langka_(39).jpg; license: https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
-      "id": "100_150_birr",
-      "name": "100-150 birr",
+      "id": "ajwain",
+      "name": "Ajwain",
       "category": "Local food",
-      "description": "Asian or African restaurant",
-      "where_to_try": "Look for 100-150 birr at restaurants and markets in Ethiopia; individual listings change.",
-      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
-      "source_id": "wikivoyage_country"
+      "description": "Ajwain is listed as a local food in the cited cuisine reference. Recipes and ingredients vary by region and cook.",
+      "where_to_try": "Ask at local restaurants or markets; availability varies by region and season.",
+      "dietary_notes": "Ingredients and cross-contact vary by recipe and venue. Ask staff about allergens and preparation.",
+      "source_id": "wikipedia_cuisine"
     },
     {
-      "id": "birr_plus",
-      "name": "birr plus",
+      "id": "radhuni",
+      "name": "radhuni",
       "category": "Local food",
-      "description": "250 birr plus - Luxury restaurants, hotels, restaurants catering to expats",
-      "where_to_try": "Look for birr plus at restaurants and markets in Ethiopia; individual listings change.",
-      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
-      "source_id": "wikivoyage_country"
+      "description": "radhuni is listed as a local food in the cited cuisine reference. Recipes and ingredients vary by region and cook.",
+      "where_to_try": "Ask at local restaurants or markets; availability varies by region and season.",
+      "dietary_notes": "Ingredients and cross-contact vary by recipe and venue. Ask staff about allergens and preparation.",
+      "source_id": "wikipedia_cuisine"
+    },
+    {
+      "id": "korarima",
+      "name": "korarima",
+      "category": "Local food",
+      "description": "korarima is listed as a local food in the cited cuisine reference. Recipes and ingredients vary by region and cook.",
+      "where_to_try": "Ask at local restaurants or markets; availability varies by region and season.",
+      "dietary_notes": "Ingredients and cross-contact vary by recipe and venue. Ask staff about allergens and preparation.",
+      "source_id": "wikipedia_cuisine"
+    },
+    {
+      "id": "nigella",
+      "name": "nigella",
+      "category": "Local food",
+      "description": "nigella is listed as a local food in the cited cuisine reference. Recipes and ingredients vary by region and cook.",
+      "where_to_try": "Ask at local restaurants or markets; availability varies by region and season.",
+      "dietary_notes": "Ingredients and cross-contact vary by recipe and venue. Ask staff about allergens and preparation.",
+      "source_id": "wikipedia_cuisine"
+    },
+    {
+      "id": "berbere_amharic",
+      "name": "berbere ( Amharic : በርበሬ )",
+      "category": "Local food",
+      "description": "berbere ( Amharic : በርበሬ ) is listed as a local food in the cited cuisine reference. Recipes and ingredients vary by region and cook.",
+      "where_to_try": "Ask at local restaurants or markets; availability varies by region and season.",
+      "dietary_notes": "Ingredients and cross-contact vary by recipe and venue. Ask staff about allergens and preparation.",
+      "source_id": "wikipedia_cuisine"
+    },
+    {
+      "id": "berbere",
+      "name": "Berbere",
+      "category": "Local food",
+      "description": "Berbere is listed as a local food in the cited cuisine reference. Recipes and ingredients vary by region and cook.",
+      "where_to_try": "Ask at local restaurants or markets; availability varies by region and season.",
+      "dietary_notes": "Ingredients and cross-contact vary by recipe and venue. Ask staff about allergens and preparation.",
+      "source_id": "wikipedia_cuisine"
+    },
+    {
+      "id": "niter_kibbeh",
+      "name": "niter kibbeh",
+      "category": "Local food",
+      "description": "niter kibbeh is listed as a local food in the cited cuisine reference. Recipes and ingredients vary by region and cook.",
+      "where_to_try": "Ask at local restaurants or markets; availability varies by region and season.",
+      "dietary_notes": "Ingredients and cross-contact vary by recipe and venue. Ask staff about allergens and preparation.",
+      "source_id": "wikipedia_cuisine"
     }
   ],
   "phrases": [
@@ -449,38 +467,6 @@
       "english": "Please",
       "translated": "Ebakih. ( to a man )",
       "phonetic": "to a man",
-      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
-    },
-    {
-      "id": "phrase_thank_you_very_much",
-      "category": "Basics",
-      "english": "Thank you (very much)",
-      "translated": "(Betam) ahmesugenalew. ( (በጣም) አመሰግናለሁ )",
-      "phonetic": "(በጣም) አመሰግናለሁ",
-      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
-    },
-    {
-      "id": "phrase_you_re_welcome",
-      "category": "Basics",
-      "english": "You're welcome",
-      "translated": "Minem Aydelem.",
-      "phonetic": "meaning 'no problem' 'ምንም አይደለም",
-      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
-    },
-    {
-      "id": "phrase_yes",
-      "category": "Basics",
-      "english": "Yes",
-      "translated": "awo.",
-      "phonetic": "አዎ",
-      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
-    },
-    {
-      "id": "phrase_excuse_me_getting_attention",
-      "category": "Basics",
-      "english": "Excuse me. ( getting attention )",
-      "translated": "Yiqirta.",
-      "phonetic": "ይቅርታ",
       "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
     }
   ],
@@ -720,6 +706,33 @@
       "title": "Wikimedia Commons image: St Brendan's, Birr - geograph.org.uk - 167188.jpg",
       "publisher": "Wikimedia Commons",
       "url": "https://commons.wikimedia.org/wiki/File:St_Brendan%27s,_Birr_-_geograph.org.uk_-_167188.jpg",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "country_metadata_reference",
+      "title": "CountryInfo and pycountry reference data",
+      "publisher": "CountryInfo contributors; pycountry contributors",
+      "url": "https://github.com/porimol/countryinfo",
+      "history_url": "https://github.com/porimol/countryinfo/commits/main",
+      "license": "CountryInfo MIT; ISO reference values from pycountry",
+      "changes_made": "Country currency code, language code and timezone fields copied from packaged reference data; confirm before travel."
+    },
+    {
+      "id": "wikipedia_cuisine",
+      "title": "Wikipedia: Ethiopian cuisine",
+      "publisher": "Wikipedia contributors",
+      "url": "https://en.wikipedia.org/wiki/Ethiopian_cuisine",
+      "history_url": "https://en.wikipedia.org/w/index.php?title=Ethiopian_cuisine&action=history",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "changes_made": "Selected local dish names were structured for the offline guide.",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "image_wat",
+      "title": "Wikimedia Commons image: 2016 Phnom Penh, Wat Langka (39).jpg",
+      "publisher": "Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:2016_Phnom_Penh,_Wat_Langka_(39).jpg",
       "checked_on": "2026-12-10"
     }
   ]

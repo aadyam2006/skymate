@@ -1,0 +1,753 @@
+{
+  "manifest": {
+    "package_id": "slovakia_sl_v1",
+    "destination_id": "slovakia",
+    "name": "Slovakia",
+    "country": "Slovakia",
+    "region": null,
+    "coverage_scope": "country",
+    "version": 3,
+    "schema_version": "1.0.0",
+    "created_at": "2026-12-10T00:00:00Z",
+    "size_bytes": 147456,
+    "checksum_sha256": "dea5dc110399563e663c12e2465b00f1849439ce519f1aafc963ce746239e5db",
+    "checksum_file": "slovakia_sl_v1.sqlite",
+    "capabilities": {
+      "offline_fts": true,
+      "offline_maps": true,
+      "audio_phrases": false
+    },
+    "content_license": "CC BY-SA 4.0 for reused Wikivoyage text; see content_sources for attribution and history links."
+  },
+  "overview": {
+    "tagline": "Slovakia: country-wide travel guide",
+    "summary": "Slovakia ( Slovak : Slovensko ) or the Slovak Republic ( Slovenská republika ) is a country in Central Europe . The main reasons to visit Slovakia are its natural beauty, vivid history and great opportunities for relaxation (and due to the small size of the country, it is quite easy to combine all three)",
+    "currency": {
+      "name": "Euro",
+      "code": "EUR",
+      "symbol": "€",
+      "tipping_culture": "Tipping customs vary by service and region; check the bill and ask locally."
+    },
+    "language": "Slovak",
+    "timezone": "UTC+01:00",
+    "emergency_numbers": {},
+    "cultural_dos_and_donts": {
+      "dos": [
+        "Follow posted guidance at cultural, religious and protected sites.",
+        "Ask permission before photographing people or private places."
+      ],
+      "donts": [
+        "Do not enter sacred, protected or private areas without permission.",
+        "Check current local travel and safety guidance before setting out."
+      ]
+    }
+  },
+  "landmarks": [
+    {
+      "id": "bratislava",
+      "name": "Bratislava",
+      "category": "City in the country guide",
+      "neighborhood": "Slovakia",
+      "description": "capital and the largest city of Slovakia with a beautifully restored historical centre full of Gothic, Baroque and Renaissance churches, houses and palaces, cobblestone streets, fountains, pleasant cafes and lively and cosmopolitan atmosphere",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Slovakia",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 48.151699,
+        "lng": 17.109306
+      },
+      "image_asset": "images/bratislava.webp",
+      "image_author": "Lukáš Perný",
+      "image_license": "CC BY-SA 4.0",
+      "image_license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "image_source_url": "https://commons.wikimedia.org/wiki/File:Bratislava,_tajomn%C3%BD_oblak.jpg",
+      "image_credit": "Lukáš Perný, CC BY-SA 4.0; “Bratislava, tajomný oblak.jpg” — https://commons.wikimedia.org/wiki/File:Bratislava,_tajomn%C3%BD_oblak.jpg; license: https://creativecommons.org/licenses/by-sa/4.0"
+    },
+    {
+      "id": "banska_bystrica",
+      "name": "Banská Bystrica",
+      "category": "City in the country guide",
+      "neighborhood": "Slovakia",
+      "description": "was one of the most important mining towns of Hungarian part of Austro-Hungarian Empire; beautiful restored square, many churches, castles and museums and memorial of the Slovak National Uprising",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Slovakia",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 48.735278,
+        "lng": 19.145278
+      }
+    },
+    {
+      "id": "kosice",
+      "name": "Košice",
+      "category": "City in the country guide",
+      "neighborhood": "Slovakia",
+      "description": "metropolis of the east, second biggest city of the country with the easternmost situated Gothic Cathedral in the World, the oldest European coat of arms, a great historical city centre with the Cathedral Complex, numerous churches, palaces and interesting museums",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Slovakia",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 48.716667,
+        "lng": 21.25
+      }
+    },
+    {
+      "id": "nitra",
+      "name": "Nitra",
+      "category": "City in the country guide",
+      "neighborhood": "Slovakia",
+      "description": "the oldest Slovak town, with beautiful castle and number of fairs",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Slovakia",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 48.314722,
+        "lng": 18.0875
+      }
+    },
+    {
+      "id": "poprad",
+      "name": "Poprad",
+      "category": "City in the country guide",
+      "neighborhood": "Slovakia",
+      "description": "the entryway into High Tatras",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Slovakia",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 49.05,
+        "lng": 20.3
+      }
+    },
+    {
+      "id": "rajecke_teplice",
+      "name": "Rajecké Teplice",
+      "category": "City in the country guide",
+      "neighborhood": "Slovakia",
+      "description": "very peaceful spa town surrounded by magnificent Mala Fatra National Park",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Slovakia",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 49.133333,
+        "lng": 18.683333
+      }
+    },
+    {
+      "id": "trencin",
+      "name": "Trenčín",
+      "category": "City in the country guide",
+      "neighborhood": "Slovakia",
+      "description": "one of the most beautiful Slovak towns with a castle lying above the city overlooking the historical centre and the river Váh",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Slovakia",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 48.894167,
+        "lng": 18.040556
+      }
+    },
+    {
+      "id": "trnava",
+      "name": "Trnava",
+      "category": "City in the country guide",
+      "neighborhood": "Slovakia",
+      "description": "old Slovak town with the highest number of churches (12) and well preserved baroque architecture",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Slovakia",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 48.37775,
+        "lng": 17.586211
+      }
+    },
+    {
+      "id": "zilina",
+      "name": "Žilina",
+      "category": "City in the country guide",
+      "neighborhood": "Slovakia",
+      "description": "Fourth biggest city with a well preserved historical city centre influenced by German architecture and unique museum of the tinker´s culture located at the Budatín castle",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Slovakia",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 49.216667,
+        "lng": 18.733333
+      }
+    },
+    {
+      "id": "slovak_paradise_national_park",
+      "name": "Slovak Paradise National Park",
+      "category": "Region in the country guide",
+      "neighborhood": "Slovakia",
+      "description": "Slovenský Raj consists of deep ravines and canyons created by the water cascading in waterfalls through the limestone",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Slovakia",
+        "region",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 48.908333,
+        "lng": 20.4
+      }
+    },
+    {
+      "id": "high_tatras",
+      "name": "High Tatras",
+      "category": "Region in the country guide",
+      "neighborhood": "Slovakia",
+      "description": "Vysoké Tatry is the biggest national park in Slovakia and a centre of winter sports and hiking",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Slovakia",
+        "region",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 49.166667,
+        "lng": 20.133333
+      }
+    },
+    {
+      "id": "vlkolinec",
+      "name": "Vlkolínec",
+      "category": "Region in the country guide",
+      "neighborhood": "Slovakia",
+      "description": "UNESCO heritage list village, preserving the character of a traditional Carpathian village",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Slovakia",
+        "region",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 49.0397,
+        "lng": 19.2784
+      }
+    }
+  ],
+  "foods": [
+    {
+      "id": "no_dress_code",
+      "name": "no dress code",
+      "category": "Local food",
+      "description": "Again with the possible exception of the most exclusive establishments, there is mostly enforced in restaurants and informal clothing is fine. Hauling yourself into a restaurant for a well-deserved meal after a day of hiking/skiing in your sporty clothes might attract a few frowns, but you certainly won't be turned away. Generally, anything you would wear for a stroll in town is perfectly fine. You don't need a",
+      "where_to_try": "Look for no dress code at restaurants and markets in Slovakia; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country",
+      "image_asset": "images/no_dress_code.webp",
+      "image_author": "Philip Halling",
+      "image_license": "CC BY-SA 2.0",
+      "image_license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+      "image_source_url": "https://commons.wikimedia.org/wiki/File:No_dress_code_required..._-_geograph.org.uk_-_4699438.jpg",
+      "image_credit": "Philip Halling, CC BY-SA 2.0; “No dress code required... - geograph.org.uk - 4699438.jpg” — https://commons.wikimedia.org/wiki/File:No_dress_code_required..._-_geograph.org.uk_-_4699438.jpg; license: https://creativecommons.org/licenses/by-sa/2.0"
+    },
+    {
+      "id": "bryndzove_halusky",
+      "name": "Bryndzové halušky",
+      "category": "Local food",
+      "description": "is a Slovak national dish made out of potato dumplings and a special kind of unpasteurized fermented sheep cheese called 'bryndza'. This meal is unique to Slovakia and quite appetising (and surprisingly filling), and you should not leave Slovakia without trying it. Please note that while this dish will usually be listed in the vegetarian section of the menu, it is served with pieces of fried meaty bacon on top, so",
+      "where_to_try": "Look for Bryndzové halušky at restaurants and markets in Slovakia; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "strapacky",
+      "name": "strapačky",
+      "category": "Local food",
+      "description": "Bryndzové halušky is a Slovak national dish made out of potato dumplings and a special kind of unpasteurized fermented sheep cheese called 'bryndza'. This meal is unique to Slovakia and quite appetising (and surprisingly filling), and you should not leave Slovakia without trying it. Please note that while this dish will usually be listed in the vegetarian section of the menu, it is served with pieces of fried meaty",
+      "where_to_try": "Look for strapačky at restaurants and markets in Slovakia; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "salas",
+      "name": "salaš",
+      "category": "Local food",
+      "description": "A will usually serve also other typical Slovak dishes, and many will offer several varieties of sheep cheese to buy as well. They are all locally produced, delicious, and well worth buying if you are a cheese fan. Verieties include bryndza (primarily used to make 'Bryndzové halušky', but it is a soft spreadable cheese which is very healthy and often used as a spread), blocks of sheep cheese (soft and malleable,",
+      "where_to_try": "Look for salaš at restaurants and markets in Slovakia; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "bryndza",
+      "name": "bryndza",
+      "category": "Local food",
+      "description": "A salaš will usually serve also other typical Slovak dishes, and many will offer several varieties of sheep cheese to buy as well. They are all locally produced, delicious, and well worth buying if you are a cheese fan. Verieties include (primarily used to make 'Bryndzové halušky', but it is a soft spreadable cheese which is very healthy and often used as a spread), blocks of sheep cheese (soft and malleable,",
+      "where_to_try": "Look for bryndza at restaurants and markets in Slovakia; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "parenica",
+      "name": "parenica",
+      "category": "Local food",
+      "description": "A salaš will usually serve also other typical Slovak dishes, and many will offer several varieties of sheep cheese to buy as well. They are all locally produced, delicious, and well worth buying if you are a cheese fan. Verieties include bryndza (primarily used to make 'Bryndzové halušky', but it is a soft spreadable cheese which is very healthy and often used as a spread), blocks of sheep cheese (soft and",
+      "where_to_try": "Look for parenica at restaurants and markets in Slovakia; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "korbaciky",
+      "name": "korbáčiky",
+      "category": "Local food",
+      "description": "A salaš will usually serve also other typical Slovak dishes, and many will offer several varieties of sheep cheese to buy as well. They are all locally produced, delicious, and well worth buying if you are a cheese fan. Verieties include bryndza (primarily used to make 'Bryndzové halušky', but it is a soft spreadable cheese which is very healthy and often used as a spread), blocks of sheep cheese (soft and",
+      "where_to_try": "Look for korbáčiky at restaurants and markets in Slovakia; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "kapustnica",
+      "name": "Kapustnica",
+      "category": "Local food",
+      "description": "Kapustnica is listed among foods in this country travel guide. Ask about ingredients and preparation locally",
+      "where_to_try": "Look for Kapustnica at restaurants and markets in Slovakia; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "pirohy",
+      "name": "pirohy",
+      "category": "Local food",
+      "description": "Various large dumplings called can be found and depending on the filling can be salty or sweet. Fillings include sauerkraut, various types of cheese or meat or simply fruits or jam. They closely resemble Polish pierogi",
+      "where_to_try": "Look for pirohy at restaurants and markets in Slovakia; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "pierogi",
+      "name": "pierogi",
+      "category": "Local food",
+      "description": "Various large dumplings called pirohy can be found and depending on the filling can be salty or sweet. Fillings include sauerkraut, various types of cheese or meat or simply fruits or jam. They closely resemble Polish",
+      "where_to_try": "Look for pierogi at restaurants and markets in Slovakia; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "goulash",
+      "name": "Goulash",
+      "category": "Local food",
+      "description": "is a regional dish made with cuts of beef, onions, vegetables and squashed potatoes with spices, which is very hearty and filling. Depending on the thickness it can be served as a soup (with bread) or as a stew (served with dumplings). Goulash can be sometimes found outdoors during BBQs or at festival markets, where it is prepared in a big cauldron, sometimes with game instead of beef - this is the most authentic. A",
+      "where_to_try": "Look for Goulash at restaurants and markets in Slovakia; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country"
+    }
+  ],
+  "phrases": [
+    {
+      "id": "phrase_go_away",
+      "category": "Problems",
+      "english": "Go away!",
+      "translated": "Choď preč!",
+      "phonetic": "KHOD PRECH",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_i_ll_call_the_police",
+      "category": "Problems",
+      "english": "I'll call the police",
+      "translated": "Zavolám políciu.",
+      "phonetic": "ZAH-voh-laam POH-leeet-syiuh",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_call_the_police",
+      "category": "Problems",
+      "english": "Call the police",
+      "translated": "Zavolajte políciu.",
+      "phonetic": "zah-VOH-lahj-teh POH-leeet-syiuh",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_it_s_an_emergency",
+      "category": "Problems",
+      "english": "It's an emergency",
+      "translated": "Treba pomoc.",
+      "phonetic": "TREH-bah POH-mohts",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_can_you_help_me_please",
+      "category": "Problems",
+      "english": "Can you help me, please?",
+      "translated": "Môžete mi prosím pomôct?",
+      "phonetic": "mwoh-ZHEH-teh mi PROH-seeem POH-mwohtst",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_i_m_lost",
+      "category": "Problems",
+      "english": "I'm lost",
+      "translated": "Nevyznám sa tu.",
+      "phonetic": "neh-VIZ-naam sah too",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_could_i_please_use_the_telephone",
+      "category": "Problems",
+      "english": "Could I please use the telephone?",
+      "translated": "Môžem prosím použiť telefón?",
+      "phonetic": "MWOH-zhem PROH-seeem PWOH-zhee-tuh teh-LEH-fawn",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_10_000",
+      "category": "Problems",
+      "english": "10,000",
+      "translated": "desaťtisíc",
+      "phonetic": "DYEH-satch-tih-seetz",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_1_000_000",
+      "category": "Problems",
+      "english": "1,000,000",
+      "translated": "milión",
+      "phonetic": "MIH-lih-ohhn",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_in_the_morning",
+      "category": "Problems",
+      "english": "In the morning",
+      "translated": "ráno/doobeda",
+      "phonetic": "RAA-noh/DOH-oh-beh-dah",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_in_the_afternoon",
+      "category": "Problems",
+      "english": "In the afternoon",
+      "translated": "Poobede.",
+      "phonetic": "POH-oh-beh-dye",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_in_the_evening",
+      "category": "Problems",
+      "english": "In the evening",
+      "translated": "Večer.",
+      "phonetic": "VEH-chehr",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    }
+  ],
+  "quizzes": [
+    {
+      "id": "slovakia_country_quiz_v1",
+      "title": "Slovakia Places and Phrases Quiz",
+      "difficulty": "easy",
+      "questions": [
+        {
+          "id": "slovakia_q01",
+          "question": "Which destination is described this way: capital and the largest city of Slovakia with a beautifully restored historical centre full of Gothic, Baroque and Renaissance churches, houses and palaces, cobblestone streets, fountains, pleasant cafes and lively and cosmopolitan atmosphere",
+          "options": [
+            "Bratislava",
+            "Banská Bystrica",
+            "Košice",
+            "Nitra"
+          ],
+          "correct_index": 0,
+          "explanation": "Bratislava: capital and the largest city of Slovakia with a beautifully restored historical centre full of Gothic, Baroque and Renaissance churches, houses and palaces, cobblestone streets, fountains, pleasant cafes and lively and cosmopolitan atmosphere"
+        },
+        {
+          "id": "slovakia_q02",
+          "question": "Which destination is described this way: was one of the most important mining towns of Hungarian part of Austro-Hungarian Empire; beautiful restored square, many churches, castles and museums and memorial of the Slovak National Uprising",
+          "options": [
+            "Nitra",
+            "Banská Bystrica",
+            "Poprad",
+            "Rajecké Teplice"
+          ],
+          "correct_index": 1,
+          "explanation": "Banská Bystrica: was one of the most important mining towns of Hungarian part of Austro-Hungarian Empire; beautiful restored square, many churches, castles and museums and memorial of the Slovak National Uprising"
+        },
+        {
+          "id": "slovakia_q03",
+          "question": "Which destination is described this way: metropolis of the east, second biggest city of the country with the easternmost situated Gothic Cathedral in the World, the oldest European coat of arms, a great historical city centre with the Cathedral Complex, numerous churches, palaces and interesting museums",
+          "options": [
+            "Nitra",
+            "Rajecké Teplice",
+            "Košice",
+            "Trenčín"
+          ],
+          "correct_index": 2,
+          "explanation": "Košice: metropolis of the east, second biggest city of the country with the easternmost situated Gothic Cathedral in the World, the oldest European coat of arms, a great historical city centre with the Cathedral Complex, numerous churches, palaces and interesting museums"
+        },
+        {
+          "id": "slovakia_q04",
+          "question": "Which destination is described this way: the oldest Slovak town, with beautiful castle and number of fairs",
+          "options": [
+            "Poprad",
+            "Rajecké Teplice",
+            "Trnava",
+            "Nitra"
+          ],
+          "correct_index": 3,
+          "explanation": "Nitra: the oldest Slovak town, with beautiful castle and number of fairs"
+        },
+        {
+          "id": "slovakia_q05",
+          "question": "Which destination is described this way: the entryway into High Tatras",
+          "options": [
+            "Poprad",
+            "Rajecké Teplice",
+            "Trenčín",
+            "Trnava"
+          ],
+          "correct_index": 0,
+          "explanation": "Poprad: the entryway into High Tatras"
+        },
+        {
+          "id": "slovakia_q06",
+          "question": "Which destination is described this way: very peaceful spa town surrounded by magnificent Mala Fatra National Park",
+          "options": [
+            "Trnava",
+            "Rajecké Teplice",
+            "Žilina",
+            "Slovak Paradise National Park"
+          ],
+          "correct_index": 1,
+          "explanation": "Rajecké Teplice: very peaceful spa town surrounded by magnificent Mala Fatra National Park"
+        },
+        {
+          "id": "slovakia_q07",
+          "question": "Which destination is described this way: one of the most beautiful Slovak towns with a castle lying above the city overlooking the historical centre and the river Váh",
+          "options": [
+            "Trnava",
+            "Slovak Paradise National Park",
+            "Trenčín",
+            "High Tatras"
+          ],
+          "correct_index": 2,
+          "explanation": "Trenčín: one of the most beautiful Slovak towns with a castle lying above the city overlooking the historical centre and the river Váh"
+        },
+        {
+          "id": "slovakia_q08",
+          "question": "Which destination is described this way: old Slovak town with the highest number of churches (12) and well preserved baroque architecture",
+          "options": [
+            "Žilina",
+            "Slovak Paradise National Park",
+            "Vlkolínec",
+            "Trnava"
+          ],
+          "correct_index": 3,
+          "explanation": "Trnava: old Slovak town with the highest number of churches (12) and well preserved baroque architecture"
+        },
+        {
+          "id": "slovakia_q09",
+          "question": "Which destination is described this way: Fourth biggest city with a well preserved historical city centre influenced by German architecture and unique museum of the tinker´s culture located at the Budatín castle",
+          "options": [
+            "Žilina",
+            "Slovak Paradise National Park",
+            "High Tatras",
+            "Vlkolínec"
+          ],
+          "correct_index": 0,
+          "explanation": "Žilina: Fourth biggest city with a well preserved historical city centre influenced by German architecture and unique museum of the tinker´s culture located at the Budatín castle"
+        },
+        {
+          "id": "slovakia_q10",
+          "question": "Which destination is described this way: Slovenský Raj consists of deep ravines and canyons created by the water cascading in waterfalls through the limestone",
+          "options": [
+            "Vlkolínec",
+            "Slovak Paradise National Park",
+            "Bratislava",
+            "Banská Bystrica"
+          ],
+          "correct_index": 1,
+          "explanation": "Slovak Paradise National Park: Slovenský Raj consists of deep ravines and canyons created by the water cascading in waterfalls through the limestone"
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "id": "fact_01",
+      "topic": "Country context",
+      "fact": "Slovakia is a modern democratic country and is a member of the European Union as well as NATO"
+    },
+    {
+      "id": "fact_02",
+      "topic": "Country context",
+      "fact": "Much of the central and northern part of Slovakia is rugged and mountainous. Gerlachovský štít at 2,655 m (8,711 ft) in the High Tatras is the highest peak. The Tatra Mountains in the north, shared with Poland, are interspersed with many scenic lakes and valleys. These areas experience lower temperatures and traditionally people here lived off sheep grazing"
+    },
+    {
+      "id": "fact_03",
+      "topic": "Country context",
+      "fact": "The lowlands are in the south with the lowest point of the Bodrog River being 94 m (308 ft) above sea level. The soil here is much more fertile, especially the area between Small Danube and Danube, and was more agricultural. The weather is gentler and especially summers can get surprisingly warm"
+    },
+    {
+      "id": "fact_04",
+      "topic": "Country context",
+      "fact": "The area that is present-day Slovakia has been settled since the early Paleolithic era. Before the inward migration of Slavs and Huns, the most important cultures were the Celts and Romans. To this day, artefacts and evidence of the presence of these cultures can be found"
+    },
+    {
+      "id": "fact_05",
+      "topic": "Country context",
+      "fact": "The Slavic tribes that invaded the area in the 5th century created a succession of influential kingdoms here. During this era, lasting until the 10th century when the Great Moravian Empire disintegrated, Slavs adopted Christianity and many medieval fort castles were built, ruins of some of which remain to this day"
+    },
+    {
+      "id": "fact_06",
+      "topic": "Country context",
+      "fact": "In the 10th century, Slovakia became a part of the Kingdom of Hungary, which, after 1867, formed a union with the Austrian Empire and became the Austro-Hungarian Monarchy . This union, lasting until 1918, was a great influence on the shaping of the entire region. It was a multinational state with many cultures living together, and forms a common cultural history shared by many Central European"
+    },
+    {
+      "id": "fact_07",
+      "topic": "Country context",
+      "fact": "In 1918 the Slovaks joined the closely related Czechs to form the republic of Czechoslovakia. Interbellum Czechoslovakia was also a very diverse state with big ethnic minorities including Hungarians, Jews and German-speakers. There were even more native speakers of German in this country than there were ethnic Slovaks. During World War II, Czechoslovakia briefly split, with the Czech regions"
+    },
+    {
+      "id": "fact_08",
+      "topic": "Country context",
+      "fact": "For many years overshadowed by their north-western Czech neighbors, political representatives of Czechs and Slovaks decided to strike out on their own. The Slovaks and the Czechs agreed to separate peacefully on 1 January 1993 and Slovakia became a country in its own right. This is known as the Velvet Divorce . Both countries remain close culturally and there is a high level of political and"
+    }
+  ],
+  "hotels": [
+    {
+      "id": "base_bratislava",
+      "name": "Suggested base area: Bratislava",
+      "neighborhood": "Bratislava",
+      "tier": "Area suggestion, not a hotel listing",
+      "price_night": "Rates and availability vary by property; check providers directly.",
+      "description": "Bratislava is one of the guide-listed cities to consider as a base. Compare location, transport and current reviews.",
+      "tips": "Verify current prices and availability with the property or booking provider."
+    },
+    {
+      "id": "base_banska_bystrica",
+      "name": "Suggested base area: Banská Bystrica",
+      "neighborhood": "Banská Bystrica",
+      "tier": "Area suggestion, not a hotel listing",
+      "price_night": "Rates and availability vary by property; check providers directly.",
+      "description": "Banská Bystrica is one of the guide-listed cities to consider as a base. Compare location, transport and current reviews.",
+      "tips": "Verify current prices and availability with the property or booking provider."
+    },
+    {
+      "id": "base_kosice",
+      "name": "Suggested base area: Košice",
+      "neighborhood": "Košice",
+      "tier": "Area suggestion, not a hotel listing",
+      "price_night": "Rates and availability vary by property; check providers directly.",
+      "description": "Košice is one of the guide-listed cities to consider as a base. Compare location, transport and current reviews.",
+      "tips": "Verify current prices and availability with the property or booking provider."
+    }
+  ],
+  "airports": [],
+  "content_sources": [
+    {
+      "id": "wikivoyage_country",
+      "title": "Wikivoyage: Slovakia country guide and revision history",
+      "publisher": "Wikivoyage contributors",
+      "url": "https://en.wikivoyage.org/wiki/Slovakia",
+      "history_url": "https://en.wikivoyage.org/w/index.php?title=Slovakia&action=history",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "changes_made": "Selected entries and descriptions were shortened and structured into an offline guide.",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "wikivoyage_phrasebook",
+      "title": "Wikivoyage phrasebook: Slovak phrasebook",
+      "publisher": "Wikivoyage contributors",
+      "url": "https://en.wikivoyage.org/wiki/Slovak_phrasebook",
+      "history_url": "https://en.wikivoyage.org/w/index.php?title=Slovak_phrasebook&action=history",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "changes_made": "Selected phrasebook entries were shortened and structured for offline use.",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "image_bratislava",
+      "title": "Wikimedia Commons image: Bratislava, tajomný oblak.jpg",
+      "publisher": "Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:Bratislava,_tajomn%C3%BD_oblak.jpg",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "image_vegetarian",
+      "title": "Wikimedia Commons image: Participants in the 1st World Vegetarian Congress.jpg",
+      "publisher": "Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:Participants_in_the_1st_World_Vegetarian_Congress.jpg",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "country_metadata_reference",
+      "title": "CountryInfo and pycountry reference data",
+      "publisher": "CountryInfo contributors; pycountry contributors",
+      "url": "https://github.com/porimol/countryinfo",
+      "history_url": "https://github.com/porimol/countryinfo/commits/main",
+      "license": "CountryInfo MIT; ISO reference values from pycountry",
+      "changes_made": "Country currency code, language code and timezone fields copied from packaged reference data; confirm before travel."
+    },
+    {
+      "id": "image_no_dress_code",
+      "title": "Wikimedia Commons image: No dress code required... - geograph.org.uk - 4699438.jpg",
+      "publisher": "Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:No_dress_code_required..._-_geograph.org.uk_-_4699438.jpg",
+      "checked_on": "2026-12-10"
+    }
+  ]
+}

@@ -1,0 +1,737 @@
+{
+  "manifest": {
+    "package_id": "jamaica_ja_v1",
+    "destination_id": "jamaica",
+    "name": "Jamaica",
+    "country": "Jamaica",
+    "region": null,
+    "coverage_scope": "country",
+    "version": 3,
+    "schema_version": "1.0.0",
+    "created_at": "2026-12-10T00:00:00Z",
+    "size_bytes": 147456,
+    "checksum_sha256": "af3f5d106493e49a2e15010445701f0d6831ac8f358319222e665905c4fbec1f",
+    "checksum_file": "jamaica_ja_v1.sqlite",
+    "capabilities": {
+      "offline_fts": true,
+      "offline_maps": true,
+      "audio_phrases": false
+    },
+    "content_license": "CC BY-SA 4.0 for reused Wikivoyage text; see content_sources for attribution and history links."
+  },
+  "overview": {
+    "tagline": "Jamaica: country-wide travel guide",
+    "summary": "Jamaica is an island nation in the Caribbean that attracts sunseekers for its laid-back beach culture, and music fans on the trail of Jamaica's most famous son, reggae legend Bob Marley. Tourists flock to the island's northern coast, including the communities of Montego Bay , Ocho Rios , and Port Antonio , and in Negril on the island's western tip. Dynamic in its African heritage, Jamaica offers a lively atmosphere in its tropical feel",
+    "currency": {
+      "name": "Jamaican Dollar",
+      "code": "JMD",
+      "symbol": "—",
+      "tipping_culture": "Tipping customs vary by service and region; check the bill and ask locally."
+    },
+    "language": "English",
+    "timezone": "UTC−05:00",
+    "emergency_numbers": {},
+    "cultural_dos_and_donts": {
+      "dos": [
+        "Follow posted guidance at cultural, religious and protected sites.",
+        "Ask permission before photographing people or private places."
+      ],
+      "donts": [
+        "Do not enter sacred, protected or private areas without permission.",
+        "Check current local travel and safety guidance before setting out."
+      ]
+    }
+  },
+  "landmarks": [
+    {
+      "id": "kingston",
+      "name": "Kingston",
+      "category": "City in the country guide",
+      "neighborhood": "Jamaica",
+      "description": "the capital and largest city in Jamaica",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Jamaica",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 17.971389,
+        "lng": -76.793056
+      },
+      "image_asset": "images/kingston.webp",
+      "image_author": "Unknown author",
+      "image_license": "Public domain",
+      "image_license_url": "https://commons.wikimedia.org/wiki/File:Kingston_-_Mineral_Baths,_St._Thomas.jpg",
+      "image_source_url": "https://commons.wikimedia.org/wiki/File:Kingston_-_Mineral_Baths,_St._Thomas.jpg",
+      "image_credit": "Unknown author, Public domain; “Kingston - Mineral Baths, St. Thomas.jpg” — https://commons.wikimedia.org/wiki/File:Kingston_-_Mineral_Baths,_St._Thomas.jpg; license: https://commons.wikimedia.org/wiki/File:Kingston_-_Mineral_Baths,_St._Thomas.jpg"
+    },
+    {
+      "id": "montego_bay",
+      "name": "Montego Bay",
+      "category": "City in the country guide",
+      "neighborhood": "Jamaica",
+      "description": "filled with historical sites and monuments, Montego Bay is the second city of Jamaica",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Jamaica",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 18.466667,
+        "lng": -77.916667
+      }
+    },
+    {
+      "id": "negril",
+      "name": "Negril",
+      "category": "City in the country guide",
+      "neighborhood": "Jamaica",
+      "description": "white sandy beaches, countless resorts; Negril is near the western tip of the island",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Jamaica",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 18.273056,
+        "lng": -78.345833
+      }
+    },
+    {
+      "id": "portmore",
+      "name": "Portmore",
+      "category": "City in the country guide",
+      "neighborhood": "Jamaica",
+      "description": "Portmore is listed as a destination in the country guide. Check current local visitor information before traveling.",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Jamaica",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 17.966667,
+        "lng": -76.866667
+      }
+    },
+    {
+      "id": "ocho_rios",
+      "name": "Ocho Rios",
+      "category": "City in the country guide",
+      "neighborhood": "Jamaica",
+      "description": "Ocho Rios is listed as a destination in the country guide. Check current local visitor information before traveling.",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Jamaica",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 18.399444,
+        "lng": -77.103056
+      }
+    },
+    {
+      "id": "port_antonio",
+      "name": "Port Antonio",
+      "category": "City in the country guide",
+      "neighborhood": "Jamaica",
+      "description": "Port Antonio is listed as a destination in the country guide. Check current local visitor information before traveling.",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Jamaica",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 18.17625,
+        "lng": -76.448306
+      }
+    },
+    {
+      "id": "morant_bay",
+      "name": "Morant Bay",
+      "category": "City in the country guide",
+      "neighborhood": "Jamaica",
+      "description": "Morant Bay is listed as a destination in the country guide. Check current local visitor information before traveling.",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Jamaica",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 17.881389,
+        "lng": -76.409167
+      }
+    },
+    {
+      "id": "falmouth",
+      "name": "Falmouth",
+      "category": "City in the country guide",
+      "neighborhood": "Jamaica",
+      "description": "Falmouth is listed as a destination in the country guide. Check current local visitor information before traveling.",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Jamaica",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 18.493611,
+        "lng": -77.655833
+      }
+    },
+    {
+      "id": "mandeville",
+      "name": "Mandeville",
+      "category": "City in the country guide",
+      "neighborhood": "Jamaica",
+      "description": "Mandeville is listed as a destination in the country guide. Check current local visitor information before traveling.",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Jamaica",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 18.033333,
+        "lng": -77.5
+      }
+    },
+    {
+      "id": "black_river",
+      "name": "Black River",
+      "category": "Region in the country guide",
+      "neighborhood": "Jamaica",
+      "description": "Black River is listed as a destination in the country guide. Check current local visitor information before traveling.",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Jamaica",
+        "region",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 18.021667,
+        "lng": -77.846944
+      }
+    },
+    {
+      "id": "blue_mountains",
+      "name": "Blue Mountains",
+      "category": "Region in the country guide",
+      "neighborhood": "Jamaica",
+      "description": "Blue Mountains is listed as a destination in the country guide. Check current local visitor information before traveling.",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Jamaica",
+        "region",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 18.1,
+        "lng": -76.666667
+      }
+    },
+    {
+      "id": "cave_valley",
+      "name": "Cave Valley",
+      "category": "Region in the country guide",
+      "neighborhood": "Jamaica",
+      "description": "Cave Valley is listed as a destination in the country guide. Check current local visitor information before traveling.",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Jamaica",
+        "region",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 18.224,
+        "lng": -77.365
+      }
+    }
+  ],
+  "foods": [
+    {
+      "id": "rice_and_peas",
+      "name": "rice and peas",
+      "category": "Local food",
+      "description": "Jamaican food is a mixture of Caribbean dishes with local dishes. Although Jamaican food gets a reputation for being spicy, local trends lean towards more versatile food variety. Some of the Caribbean dishes that you'll see in other countries around the region are (which is cooked with coconut milk) and patties (which are called empanadas in Spanish speaking countries). The national dish is Ackee and saltfish , and",
+      "where_to_try": "Look for rice and peas at restaurants and markets in Jamaica; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country",
+      "image_asset": "images/rice_and_peas.webp",
+      "image_author": "Xaymacan",
+      "image_license": "CC BY-SA 4.0",
+      "image_license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "image_source_url": "https://commons.wikimedia.org/wiki/File:Jamaican_rice_and_peas_1.jpg",
+      "image_credit": "Xaymacan, CC BY-SA 4.0; “Jamaican rice and peas 1.jpg” — https://commons.wikimedia.org/wiki/File:Jamaican_rice_and_peas_1.jpg; license: https://creativecommons.org/licenses/by-sa/4.0"
+    },
+    {
+      "id": "ackee_and_saltfish",
+      "name": "Ackee and saltfish",
+      "category": "Local food",
+      "description": "Jamaican food is a mixture of Caribbean dishes with local dishes. Although Jamaican food gets a reputation for being spicy, local trends lean towards more versatile food variety. Some of the Caribbean dishes that you'll see in other countries around the region are rice and peas (which is cooked with coconut milk) and patties (which are called empanadas in Spanish speaking countries). The national dish is , and must",
+      "where_to_try": "Look for Ackee and saltfish at restaurants and markets in Jamaica; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "must",
+      "name": "must",
+      "category": "Local food",
+      "description": "Jamaican food is a mixture of Caribbean dishes with local dishes. Although Jamaican food gets a reputation for being spicy, local trends lean towards more versatile food variety. Some of the Caribbean dishes that you'll see in other countries around the region are rice and peas (which is cooked with coconut milk) and patties (which are called empanadas in Spanish speaking countries). The national dish is Ackee and",
+      "where_to_try": "Look for must at restaurants and markets in Jamaica; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "bammy",
+      "name": "bammy",
+      "category": "Local food",
+      "description": "Another local food is called , which was actually invented by the Arawak (Taino) Indigenous peoples. It is a flat floury cassava pancake normally eaten during breakfast hours that kind of tastes like corn bread. There is also hard-dough bread (locally called hard dough bread), which comes in both sliced and unsliced varieties. Try toasting it, for when it is toasted, it tastes better than most bread you'll ever eat.",
+      "where_to_try": "Look for bammy at restaurants and markets in Jamaica; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "jerk_chicken",
+      "name": "jerk chicken",
+      "category": "Local food",
+      "description": "Another local food is called bammy , which was actually invented by the Arawak (Taino) Indigenous peoples. It is a flat floury cassava pancake normally eaten during breakfast hours that kind of tastes like corn bread. There is also hard-dough bread (locally called hard dough bread), which comes in both sliced and unsliced varieties. Try toasting it, for when it is toasted, it tastes better than most bread you'll",
+      "where_to_try": "Look for jerk chicken at restaurants and markets in Jamaica; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "jerk_seasoning",
+      "name": "jerk seasoning",
+      "category": "Local food",
+      "description": "Another local food is called bammy , which was actually invented by the Arawak (Taino) Indigenous peoples. It is a flat floury cassava pancake normally eaten during breakfast hours that kind of tastes like corn bread. There is also hard-dough bread (locally called hard dough bread), which comes in both sliced and unsliced varieties. Try toasting it, for when it is toasted, it tastes better than most bread you'll",
+      "where_to_try": "Look for jerk seasoning at restaurants and markets in Jamaica; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "curries",
+      "name": "curries",
+      "category": "Local food",
+      "description": "Another local food is called bammy , which was actually invented by the Arawak (Taino) Indigenous peoples. It is a flat floury cassava pancake normally eaten during breakfast hours that kind of tastes like corn bread. There is also hard-dough bread (locally called hard dough bread), which comes in both sliced and unsliced varieties. Try toasting it, for when it is toasted, it tastes better than most bread you'll",
+      "where_to_try": "Look for curries at restaurants and markets in Jamaica; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "meat_patty",
+      "name": "meat patty",
+      "category": "Local food",
+      "description": "The well-known is typically filled with seasoned ground beef or other kinds of meat wrapped in a crusty pastry shell",
+      "where_to_try": "Look for meat patty at restaurants and markets in Jamaica; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "sugar_cane",
+      "name": "sugar cane",
+      "category": "Local food",
+      "description": "You may even want to pick up a piece of , slice off some pieces and suck on them",
+      "where_to_try": "Look for sugar cane at restaurants and markets in Jamaica; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "ital_food",
+      "name": "\"ital\" food",
+      "category": "Local food",
+      "description": "Finally, there is the category of (pronounced and sometimes spelled \"I-tal\"), the domain of practising Rastafarians, who abide by strict dietary principles. Ital food is vegetarian and prepared from ingredients that are as natural as possible: no additives, preservatives, pesticides, etc. At its strictest, no preserved food is used and even rock salt is avoided (sea salt is OK), but it can still be tasty due to the",
+      "where_to_try": "Look for \"ital\" food at restaurants and markets in Jamaica; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country"
+    }
+  ],
+  "phrases": [
+    {
+      "id": "phrase_hello",
+      "category": "Basics",
+      "english": "Hello",
+      "translated": "Hello",
+      "phonetic": "Hello",
+      "context_tip": "Use the wording and pronunciation from the linked phrasebook; regional usage may vary."
+    },
+    {
+      "id": "phrase_hello_informal",
+      "category": "Basics",
+      "english": "Hello. ( informal )",
+      "translated": "Waapm ( WAH- 'm )",
+      "phonetic": "WAH- 'm",
+      "context_tip": "Use the wording and pronunciation from the linked phrasebook; regional usage may vary."
+    },
+    {
+      "id": "phrase_how_are_you",
+      "category": "Basics",
+      "english": "How are you?",
+      "translated": "How yuh do? ( How yoh DOO? )/ Howd'y ( HOW-di? )/Wapm?",
+      "phonetic": "How yoh DOO?",
+      "context_tip": "Use the wording and pronunciation from the linked phrasebook; regional usage may vary."
+    },
+    {
+      "id": "phrase_fine_thank_you",
+      "category": "Basics",
+      "english": "Fine, thank you",
+      "translated": "Fine, tank yuh (Fyn tank YUH).",
+      "phonetic": "Fyn tank YUH",
+      "context_tip": "Use the wording and pronunciation from the linked phrasebook; regional usage may vary."
+    },
+    {
+      "id": "phrase_what_is_your_name",
+      "category": "Basics",
+      "english": "What is your name?",
+      "translated": "Wha' yuh (sing.)/oonu (pl.) name? ( wah yoh/unu NYEM? )",
+      "phonetic": "wah yoh/unu NYEM?",
+      "context_tip": "Use the wording and pronunciation from the linked phrasebook; regional usage may vary."
+    },
+    {
+      "id": "phrase_my_name_is",
+      "category": "Basics",
+      "english": "My name is ______",
+      "translated": "Mi niem ______ .",
+      "phonetic": "mi 'NYEM _____",
+      "context_tip": "Use the wording and pronunciation from the linked phrasebook; regional usage may vary."
+    },
+    {
+      "id": "phrase_please",
+      "category": "Basics",
+      "english": "Please",
+      "translated": "As is ( PLIIZ ). Or, duh ( DOO ) is used to intensify the atmosphere of the word.",
+      "phonetic": "PLIIZ",
+      "context_tip": "Use the wording and pronunciation from the linked phrasebook; regional usage may vary."
+    },
+    {
+      "id": "phrase_thank_you",
+      "category": "Basics",
+      "english": "Thank you",
+      "translated": "Tank yuh. Or simply' tanks' (With the 'a' having the sound of that in 'art').",
+      "phonetic": "With the 'a' having the sound of that in 'art'",
+      "context_tip": "Use the wording and pronunciation from the linked phrasebook; regional usage may vary."
+    },
+    {
+      "id": "phrase_you_re_welcome",
+      "category": "Basics",
+      "english": "You're welcome",
+      "translated": "Yu welkom; long welkom",
+      "phonetic": "Yu welkom; long welkom",
+      "context_tip": "Use the wording and pronunciation from the linked phrasebook; regional usage may vary."
+    },
+    {
+      "id": "phrase_yes",
+      "category": "Basics",
+      "english": "Yes",
+      "translated": "Yah ( Yah (like German \"ja\" ) or Ye",
+      "phonetic": "Yah (like German \"ja\"",
+      "context_tip": "Use the wording and pronunciation from the linked phrasebook; regional usage may vary."
+    },
+    {
+      "id": "phrase_excuse_me_getting_attention",
+      "category": "Basics",
+      "english": "Excuse me. ( getting attention )",
+      "translated": "Ekscyooz mi; \"Oi!\" is sometimes used, but is considered vulgar and disrespectful.",
+      "phonetic": "Ekscyooz mi; \"Oi!\" is sometimes used, but is considered vulgar and disrespectful.",
+      "context_tip": "Use the wording and pronunciation from the linked phrasebook; regional usage may vary."
+    },
+    {
+      "id": "phrase_i_m_sorry",
+      "category": "Basics",
+      "english": "I'm sorry",
+      "translated": "Sarry. (Think of the Indian dress).",
+      "phonetic": "Think of the Indian dress",
+      "context_tip": "Use the wording and pronunciation from the linked phrasebook; regional usage may vary."
+    }
+  ],
+  "quizzes": [
+    {
+      "id": "jamaica_country_quiz_v1",
+      "title": "Jamaica Places and Phrases Quiz",
+      "difficulty": "easy",
+      "questions": [
+        {
+          "id": "jamaica_q01",
+          "question": "Which destination is described this way: the capital and largest city in Jamaica",
+          "options": [
+            "Kingston",
+            "Montego Bay",
+            "Negril",
+            "Portmore"
+          ],
+          "correct_index": 0,
+          "explanation": "Kingston: the capital and largest city in Jamaica"
+        },
+        {
+          "id": "jamaica_q02",
+          "question": "Which destination is described this way: filled with historical sites and monuments, Montego Bay is the second city of Jamaica",
+          "options": [
+            "Portmore",
+            "Montego Bay",
+            "Ocho Rios",
+            "Port Antonio"
+          ],
+          "correct_index": 1,
+          "explanation": "Montego Bay: filled with historical sites and monuments, Montego Bay is the second city of Jamaica"
+        },
+        {
+          "id": "jamaica_q03",
+          "question": "Which destination is described this way: white sandy beaches, countless resorts; Negril is near the western tip of the island",
+          "options": [
+            "Portmore",
+            "Port Antonio",
+            "Negril",
+            "Morant Bay"
+          ],
+          "correct_index": 2,
+          "explanation": "Negril: white sandy beaches, countless resorts; Negril is near the western tip of the island"
+        },
+        {
+          "id": "jamaica_q04",
+          "question": "Which destination is described this way: Portmore is listed as a destination in the country guide. Check current local visitor information before traveling.",
+          "options": [
+            "Ocho Rios",
+            "Port Antonio",
+            "Falmouth",
+            "Portmore"
+          ],
+          "correct_index": 3,
+          "explanation": "Portmore: Portmore is listed as a destination in the country guide. Check current local visitor information before traveling."
+        },
+        {
+          "id": "jamaica_q05",
+          "question": "Which destination is described this way: Ocho Rios is listed as a destination in the country guide. Check current local visitor information before traveling.",
+          "options": [
+            "Ocho Rios",
+            "Port Antonio",
+            "Morant Bay",
+            "Falmouth"
+          ],
+          "correct_index": 0,
+          "explanation": "Ocho Rios: Ocho Rios is listed as a destination in the country guide. Check current local visitor information before traveling."
+        },
+        {
+          "id": "jamaica_q06",
+          "question": "Which destination is described this way: Port Antonio is listed as a destination in the country guide. Check current local visitor information before traveling.",
+          "options": [
+            "Falmouth",
+            "Port Antonio",
+            "Mandeville",
+            "Black River"
+          ],
+          "correct_index": 1,
+          "explanation": "Port Antonio: Port Antonio is listed as a destination in the country guide. Check current local visitor information before traveling."
+        },
+        {
+          "id": "jamaica_q07",
+          "question": "Which destination is described this way: Morant Bay is listed as a destination in the country guide. Check current local visitor information before traveling.",
+          "options": [
+            "Falmouth",
+            "Black River",
+            "Morant Bay",
+            "Blue Mountains"
+          ],
+          "correct_index": 2,
+          "explanation": "Morant Bay: Morant Bay is listed as a destination in the country guide. Check current local visitor information before traveling."
+        },
+        {
+          "id": "jamaica_q08",
+          "question": "Which destination is described this way: Falmouth is listed as a destination in the country guide. Check current local visitor information before traveling.",
+          "options": [
+            "Mandeville",
+            "Black River",
+            "Cave Valley",
+            "Falmouth"
+          ],
+          "correct_index": 3,
+          "explanation": "Falmouth: Falmouth is listed as a destination in the country guide. Check current local visitor information before traveling."
+        },
+        {
+          "id": "jamaica_q09",
+          "question": "Which destination is described this way: Mandeville is listed as a destination in the country guide. Check current local visitor information before traveling.",
+          "options": [
+            "Mandeville",
+            "Black River",
+            "Blue Mountains",
+            "Cave Valley"
+          ],
+          "correct_index": 0,
+          "explanation": "Mandeville: Mandeville is listed as a destination in the country guide. Check current local visitor information before traveling."
+        },
+        {
+          "id": "jamaica_q10",
+          "question": "Which destination is described this way: Black River is listed as a destination in the country guide. Check current local visitor information before traveling.",
+          "options": [
+            "Cave Valley",
+            "Black River",
+            "Kingston",
+            "Montego Bay"
+          ],
+          "correct_index": 1,
+          "explanation": "Black River: Black River is listed as a destination in the country guide. Check current local visitor information before traveling."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "id": "fact_01",
+      "topic": "Country context",
+      "fact": "With 2.8 million people, Jamaica is the third most populous Anglophone country in the Americas, after the United States and Canada. Like Canada , New Zealand and Australia , Jamaica is a Commonwealth realm (the British monarch is the head of state), but it is an independent sovereign nation"
+    },
+    {
+      "id": "fact_02",
+      "topic": "Country context",
+      "fact": "Jamaica exports coffee, papaya, bauxite, gypsum, limestone and sugar cane"
+    },
+    {
+      "id": "fact_03",
+      "topic": "Country context",
+      "fact": "Its motto and nickname for the country is \"Out of Many, One People\""
+    },
+    {
+      "id": "fact_04",
+      "topic": "Country context",
+      "fact": "The Arawak and Taino indigenous people originating from South America settled on the island between 4000 and 1000 BC"
+    },
+    {
+      "id": "fact_05",
+      "topic": "Country context",
+      "fact": "Christopher Columbus claimed Jamaica for Spain after landing there in 1494. Columbus' probable landing point was Dry Harbour, now called Discovery Bay. St. Ann's Bay was the \"Saint Gloria\" of Columbus who first sighted Jamaica at this point. The Spanish were forcibly evicted by the British at Ocho Rios in St. Ann and in 1655 the British took over the last Spanish fort in Jamaica. The Spanish"
+    },
+    {
+      "id": "fact_06",
+      "topic": "Country context",
+      "fact": "During its first 200 years of British rule, Jamaica became one of the world's leading sugar-exporting, slave-dependent nations. After the abolition of the slave trade in 1807, the British imported Indian and Chinese workers as indentured servants to supplement the labour pool. Descendants of indentured servants of Indian and Chinese origin continue to reside in Jamaica"
+    },
+    {
+      "id": "fact_07",
+      "topic": "Country context",
+      "fact": "By the beginning of the 19th century, Jamaica's heavy reliance on slavery resulted in black people outnumbering white people by a ratio of almost 20 to 1. Even though the United Kingdom had outlawed the importation of slaves, some were still smuggled into the colonies"
+    },
+    {
+      "id": "fact_08",
+      "topic": "Country context",
+      "fact": "In the 1800s, the British established a number of botanical gardens. These included the Castleton Garden, set up in 1862 to replace the Bath Garden (created in 1779) which was subject to flooding. Bath Garden was the site for planting breadfruit brought to Jamaica from the Pacific by Captain William Bligh. Other gardens were the Cinchona Plantation founded in 1868 and the Hope Garden founded in"
+    }
+  ],
+  "hotels": [
+    {
+      "id": "base_kingston",
+      "name": "Suggested base area: Kingston",
+      "neighborhood": "Kingston",
+      "tier": "Area suggestion, not a hotel listing",
+      "price_night": "Rates and availability vary by property; check providers directly.",
+      "description": "Kingston is one of the guide-listed cities to consider as a base. Compare location, transport and current reviews.",
+      "tips": "Verify current prices and availability with the property or booking provider."
+    },
+    {
+      "id": "base_montego_bay",
+      "name": "Suggested base area: Montego Bay",
+      "neighborhood": "Montego Bay",
+      "tier": "Area suggestion, not a hotel listing",
+      "price_night": "Rates and availability vary by property; check providers directly.",
+      "description": "Montego Bay is one of the guide-listed cities to consider as a base. Compare location, transport and current reviews.",
+      "tips": "Verify current prices and availability with the property or booking provider."
+    },
+    {
+      "id": "base_negril",
+      "name": "Suggested base area: Negril",
+      "neighborhood": "Negril",
+      "tier": "Area suggestion, not a hotel listing",
+      "price_night": "Rates and availability vary by property; check providers directly.",
+      "description": "Negril is one of the guide-listed cities to consider as a base. Compare location, transport and current reviews.",
+      "tips": "Verify current prices and availability with the property or booking provider."
+    }
+  ],
+  "airports": [],
+  "content_sources": [
+    {
+      "id": "wikivoyage_country",
+      "title": "Wikivoyage: Jamaica country guide and revision history",
+      "publisher": "Wikivoyage contributors",
+      "url": "https://en.wikivoyage.org/wiki/Jamaica",
+      "history_url": "https://en.wikivoyage.org/w/index.php?title=Jamaica&action=history",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "changes_made": "Selected entries and descriptions were shortened and structured into an offline guide.",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "image_kingston",
+      "title": "Wikimedia Commons image: Kingston - Mineral Baths, St. Thomas.jpg",
+      "publisher": "Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:Kingston_-_Mineral_Baths,_St._Thomas.jpg",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "image_rice_and_peas",
+      "title": "Wikimedia Commons image: Jamaican rice and peas 1.jpg",
+      "publisher": "Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:Jamaican_rice_and_peas_1.jpg",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "country_metadata_reference",
+      "title": "CountryInfo and pycountry reference data",
+      "publisher": "CountryInfo contributors; pycountry contributors",
+      "url": "https://github.com/porimol/countryinfo",
+      "history_url": "https://github.com/porimol/countryinfo/commits/main",
+      "license": "CountryInfo MIT; ISO reference values from pycountry",
+      "changes_made": "Country currency code, language code and timezone fields copied from packaged reference data; confirm before travel."
+    },
+    {
+      "id": "wikivoyage_phrasebook",
+      "title": "Wikivoyage phrasebook: Jamaican Patois phrasebook",
+      "publisher": "Wikivoyage contributors",
+      "url": "https://en.wikivoyage.org/wiki/Jamaican_Patois_phrasebook",
+      "history_url": "https://en.wikivoyage.org/w/index.php?title=Jamaican_Patois_phrasebook&action=history",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "changes_made": "Selected phrasebook entries were shortened and structured for offline travel use.",
+      "checked_on": "2026-12-10"
+    }
+  ]
+}

@@ -6,11 +6,11 @@
     "country": "Côte d’Ivoire",
     "region": null,
     "coverage_scope": "country",
-    "version": 2,
+    "version": 4,
     "schema_version": "1.0.0",
     "created_at": "2026-12-10T00:00:00Z",
-    "size_bytes": 122880,
-    "checksum_sha256": "f280cb0baeb02c607b96f79e867834394332fd6f3aafc228308dd5cab206b167",
+    "size_bytes": 126976,
+    "checksum_sha256": "96e43e6d2408aab9b494cafac37ce7678cf80ed251bdd818f7bab652770d2a27",
     "checksum_file": "cote_divoire_co_v1.sqlite",
     "capabilities": {
       "offline_fts": true,
@@ -292,7 +292,86 @@
       }
     }
   ],
-  "foods": [],
+  "foods": [
+    {
+      "id": "atti_k",
+      "name": "attiéké",
+      "category": "Local food",
+      "description": "attiéké is listed as a local food in the cited cuisine reference. Recipes and ingredients vary by region and cook.",
+      "where_to_try": "Ask at local restaurants or markets; availability varies by region and season.",
+      "dietary_notes": "Ingredients and cross-contact vary by recipe and venue. Ask staff about allergens and preparation.",
+      "source_id": "sky_mate_editorial",
+      "image_asset": "images/atti_k.webp",
+      "image_author": "Blessingedi76",
+      "image_license": "CC BY-SA 4.0",
+      "image_license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "image_source_url": "https://commons.wikimedia.org/wiki/File:Atti%C3%A9k%C3%A9.jpg",
+      "image_credit": "Blessingedi76, CC BY-SA 4.0; “Attiéké.jpg” — https://commons.wikimedia.org/wiki/File:Atti%C3%A9k%C3%A9.jpg; license: https://creativecommons.org/licenses/by-sa/4.0"
+    },
+    {
+      "id": "garba",
+      "name": "garba",
+      "category": "Local food",
+      "description": "garba is listed as a local food in the cited cuisine reference. Recipes and ingredients vary by region and cook.",
+      "where_to_try": "Ask at local restaurants or markets; availability varies by region and season.",
+      "dietary_notes": "Ingredients and cross-contact vary by recipe and venue. Ask staff about allergens and preparation.",
+      "source_id": "sky_mate_editorial"
+    },
+    {
+      "id": "alloco",
+      "name": "alloco",
+      "category": "Local food",
+      "description": "alloco is listed as a local food in the cited cuisine reference. Recipes and ingredients vary by region and cook.",
+      "where_to_try": "Ask at local restaurants or markets; availability varies by region and season.",
+      "dietary_notes": "Ingredients and cross-contact vary by recipe and venue. Ask staff about allergens and preparation.",
+      "source_id": "sky_mate_editorial"
+    },
+    {
+      "id": "foutou",
+      "name": "foutou",
+      "category": "Local food",
+      "description": "foutou is listed as a local food in the cited cuisine reference. Recipes and ingredients vary by region and cook.",
+      "where_to_try": "Ask at local restaurants or markets; availability varies by region and season.",
+      "dietary_notes": "Ingredients and cross-contact vary by recipe and venue. Ask staff about allergens and preparation.",
+      "source_id": "sky_mate_editorial"
+    },
+    {
+      "id": "kedjenou",
+      "name": "kedjenou",
+      "category": "Local food",
+      "description": "kedjenou is listed as a local food in the cited cuisine reference. Recipes and ingredients vary by region and cook.",
+      "where_to_try": "Ask at local restaurants or markets; availability varies by region and season.",
+      "dietary_notes": "Ingredients and cross-contact vary by recipe and venue. Ask staff about allergens and preparation.",
+      "source_id": "sky_mate_editorial"
+    },
+    {
+      "id": "placali",
+      "name": "placali",
+      "category": "Local food",
+      "description": "placali is listed as a local food in the cited cuisine reference. Recipes and ingredients vary by region and cook.",
+      "where_to_try": "Ask at local restaurants or markets; availability varies by region and season.",
+      "dietary_notes": "Ingredients and cross-contact vary by recipe and venue. Ask staff about allergens and preparation.",
+      "source_id": "sky_mate_editorial"
+    },
+    {
+      "id": "sauce_graine",
+      "name": "sauce graine",
+      "category": "Local food",
+      "description": "sauce graine is listed as a local food in the cited cuisine reference. Recipes and ingredients vary by region and cook.",
+      "where_to_try": "Ask at local restaurants or markets; availability varies by region and season.",
+      "dietary_notes": "Ingredients and cross-contact vary by recipe and venue. Ask staff about allergens and preparation.",
+      "source_id": "sky_mate_editorial"
+    },
+    {
+      "id": "foutou_banane",
+      "name": "foutou banane",
+      "category": "Local food",
+      "description": "foutou banane is listed as a local food in the cited cuisine reference. Recipes and ingredients vary by region and cook.",
+      "where_to_try": "Ask at local restaurants or markets; availability varies by region and season.",
+      "dietary_notes": "Ingredients and cross-contact vary by recipe and venue. Ask staff about allergens and preparation.",
+      "source_id": "sky_mate_editorial"
+    }
+  ],
   "phrases": [
     {
       "id": "phrase_leave_me_alone",
@@ -388,38 +467,6 @@
       "english": "Can I use your phone/mobile phone?",
       "translated": "Mebetumi a yuso wo fon?",
       "phonetic": "Mebetumi a yuso wo fon?",
-      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
-    },
-    {
-      "id": "phrase_1_000_one_thousand",
-      "category": "Problems",
-      "english": "1,000 (one thousand)",
-      "translated": "apem",
-      "phonetic": "apem",
-      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
-    },
-    {
-      "id": "phrase_2_000",
-      "category": "Problems",
-      "english": "2,000",
-      "translated": "mpem mmienu/mpenu",
-      "phonetic": "mpem mmienu/mpenu",
-      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
-    },
-    {
-      "id": "phrase_10_000_ten_thousand",
-      "category": "Problems",
-      "english": "10,000 (ten thousand)",
-      "translated": "mpem du",
-      "phonetic": "mpem du",
-      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
-    },
-    {
-      "id": "phrase_100_000_one_hundred_thousand",
-      "category": "Problems",
-      "english": "100,000 (one hundred thousand)",
-      "translated": "mpem ɔha",
-      "phonetic": "mpem ɔha",
       "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
     }
   ],
@@ -647,6 +694,20 @@
       "title": "Wikimedia Commons image: Abidjan Collage.jpg",
       "publisher": "Wikimedia Commons",
       "url": "https://commons.wikimedia.org/wiki/File:Abidjan_Collage.jpg",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "image_atti_k",
+      "title": "Wikimedia Commons image: Attiéké.jpg",
+      "publisher": "Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:Atti%C3%A9k%C3%A9.jpg",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "sky_mate_editorial",
+      "title": "SkyMate editorial food entries",
+      "publisher": "SkyMate",
+      "changes_made": "Original short food guide entries; descriptions avoid venue, price and recipe claims.",
       "checked_on": "2026-12-10"
     }
   ]

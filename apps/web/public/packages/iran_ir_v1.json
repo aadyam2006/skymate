@@ -6,11 +6,11 @@
     "country": "Iran",
     "region": null,
     "coverage_scope": "country",
-    "version": 2,
+    "version": 3,
     "schema_version": "1.0.0",
     "created_at": "2026-12-10T00:00:00Z",
-    "size_bytes": 155648,
-    "checksum_sha256": "05950088a681a53461453ba6be96f2dbc1c061376faa26f15065973e4092c8fe",
+    "size_bytes": 147456,
+    "checksum_sha256": "77c06931bf4e7807e089dad9356af02e58544647bd5a75fcc523c97954201c4d",
     "checksum_file": "iran_ir_v1.sqlite",
     "capabilities": {
       "offline_fts": true,
@@ -23,13 +23,13 @@
     "tagline": "Iran: country-wide travel guide",
     "summary": "Iran ( Persian : ایران ), formerly Persia , can be considered part of the Middle East or Central Asia ; indeed the Persian Empire was the dominant Central Asian power for many centuries. The wellspring of one of the world's great civilizations, Iran is a country of striking natural beauty and gorgeous tiled mosques. Once the centre of a pro-Western monarchy, it became an Islamic Republic in 1979, a modern Islamic theocracy whose laws are based on Ja'fari Shia Islam, and since then, its history has been tumultuous",
     "currency": {
-      "name": "Check local currency information",
-      "code": "",
+      "name": "Iranian Rial",
+      "code": "IRR",
       "symbol": "—",
       "tipping_culture": "Tipping customs vary by service and region; check the bill and ask locally."
     },
-    "language": "See linked country guide",
-    "timezone": "Check local time information",
+    "language": "Persian",
+    "timezone": "UTC+03:30",
     "emergency_numbers": {},
     "cultural_dos_and_donts": {
       "dos": [
@@ -314,29 +314,11 @@
       "source_id": "wikivoyage_country"
     },
     {
-      "id": "pork",
-      "name": "pork",
-      "category": "Local food",
-      "description": "As in most Muslim-majority countries, and pig meat products are illegal, though shops serving the Christian community are allowed to sell pork",
-      "where_to_try": "Look for pork at restaurants and markets in Iran; individual listings change.",
-      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
-      "source_id": "wikivoyage_country"
-    },
-    {
       "id": "small_gift",
       "name": "small gift",
       "category": "Local food",
       "description": "The good news for travellers is that Iranian cuisine is superb. A wide range of influences from Central Asia, the Caucasus, Russia, Europe and the Middle East have created a diverse, relatively healthy range of dishes that focus on fresh produce and aromatic herbs. The bad news, however, is that Iranians prefer to eat at home, rather than in restaurants, so decent eateries are scarce and stick to a repetitive",
       "where_to_try": "Look for small gift at restaurants and markets in Iran; individual listings change.",
-      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
-      "source_id": "wikivoyage_country"
-    },
-    {
-      "id": "rice",
-      "name": "rice",
-      "category": "Local food",
-      "description": "Fragrant (برنج, berenj ) is the staple of Iranian food. Boiled and then steamed, it is often coloured with saffron or flavoured with a variety of spices. When served plain as an accompaniment it is known as chelo (چلو). The two most common meat and chelo combinations are kebab variations ( chelo kabāb , چلو کباب) or rotisserie chicken ( chelo morgh , چلو مرغ). Flavoured rice, known as polo , is often served as a",
-      "where_to_try": "Look for rice at restaurants and markets in Iran; individual listings change.",
       "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
       "source_id": "wikivoyage_country"
     },
@@ -499,38 +481,6 @@
       "english": "Excuse me ( getting attention or begging pardon )",
       "translated": "bebaxšid (ببخشید), maøzerat mixâham",
       "phonetic": "معذرت می‌خواهم",
-      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
-    },
-    {
-      "id": "phrase_i_m_sorry",
-      "category": "Basics",
-      "english": "I'm sorry",
-      "translated": "bebaxšid (بِبَخشید), maøzerat mixâham",
-      "phonetic": "معذرت می‌خواهم",
-      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
-    },
-    {
-      "id": "phrase_goodbye",
-      "category": "Basics",
-      "english": "Goodbye",
-      "translated": "xodâhâfez",
-      "phonetic": "خداحافظ",
-      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
-    },
-    {
-      "id": "phrase_see_you",
-      "category": "Basics",
-      "english": "See you",
-      "translated": "formal : mibinametân (می‌بینمتان), informal : mibinamet",
-      "phonetic": "formal",
-      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
-    },
-    {
-      "id": "phrase_i_can_t_speak_persian_well",
-      "category": "Basics",
-      "english": "I can't speak Persian [well]",
-      "translated": "nemitavânam [xub] Fârsi harf bezanam",
-      "phonetic": "نمی‌توانم [خوب] فارسی حرف بزنم",
       "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
     }
   ],
@@ -764,6 +714,15 @@
       "publisher": "Wikimedia Commons",
       "url": "https://commons.wikimedia.org/wiki/File:North_of_tehran.jpg",
       "checked_on": "2026-12-10"
+    },
+    {
+      "id": "country_metadata_reference",
+      "title": "CountryInfo and pycountry reference data",
+      "publisher": "CountryInfo contributors; pycountry contributors",
+      "url": "https://github.com/porimol/countryinfo",
+      "history_url": "https://github.com/porimol/countryinfo/commits/main",
+      "license": "CountryInfo MIT; ISO reference values from pycountry",
+      "changes_made": "Country currency code, language code and timezone fields copied from packaged reference data; confirm before travel."
     }
   ]
 }

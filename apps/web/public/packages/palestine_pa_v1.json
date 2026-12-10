@@ -1,0 +1,714 @@
+{
+  "manifest": {
+    "package_id": "palestine_pa_v1",
+    "destination_id": "palestine",
+    "name": "Palestine",
+    "country": "Palestine",
+    "region": null,
+    "coverage_scope": "country",
+    "version": 3,
+    "schema_version": "1.0.0",
+    "created_at": "2026-12-10T00:00:00Z",
+    "size_bytes": 131072,
+    "checksum_sha256": "e3d099f37fdec68e6de93fc14f6776f28cb2ea71e7cdb6aad5b66c8a6c1acdb6",
+    "checksum_file": "palestine_pa_v1.sqlite",
+    "capabilities": {
+      "offline_fts": true,
+      "offline_maps": true,
+      "audio_phrases": false
+    },
+    "content_license": "CC BY-SA 4.0 for reused Wikivoyage text; see content_sources for attribution and history links."
+  },
+  "overview": {
+    "tagline": "Palestine: country-wide travel guide",
+    "summary": "The Palestinian territories , also known as Palestine or the State of Palestine , consists of two physically separate entities, the West Bank and the Gaza Strip , in the Middle East . Their political status is controversial, and they have been under varying degrees of Israeli occupation since 1967. The Palestinian National Authority (PNA), controlled by Fatah, administers parts of the West Bank, while Hamas does so in the Gaza Strip. While parts of the territories aren't safe for ordinary travelers, other areas, especially ancient Holy Land cities, are popular destinations and pilgrimage sites",
+    "currency": {
+      "name": "New Israeli Sheqel",
+      "code": "ILS",
+      "symbol": "₪",
+      "tipping_culture": "Tipping customs vary by service and region; check the bill and ask locally."
+    },
+    "language": "Arabic",
+    "timezone": "UTC+02:00",
+    "emergency_numbers": {},
+    "cultural_dos_and_donts": {
+      "dos": [
+        "Follow posted guidance at cultural, religious and protected sites.",
+        "Ask permission before photographing people or private places."
+      ],
+      "donts": [
+        "Do not enter sacred, protected or private areas without permission.",
+        "Check current local travel and safety guidance before setting out."
+      ]
+    }
+  },
+  "landmarks": [
+    {
+      "id": "bethlehem",
+      "name": "Bethlehem",
+      "category": "City in the country guide",
+      "neighborhood": "Palestine",
+      "description": "an ancient city much like many others in the West Bank, Bethlehem is also the site of Christian holy places such as the Church of the Nativity; it is a UNESCO World Heritage Site",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Palestine",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 31.704444,
+        "lng": 35.206111
+      },
+      "image_asset": "images/bethlehem.webp",
+      "image_author": "Aurelio de Sandoval",
+      "image_license": "CC BY-SA 3.0",
+      "image_license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "image_source_url": "https://commons.wikimedia.org/wiki/File:Bethlehem_collage.jpg",
+      "image_credit": "Aurelio de Sandoval, CC BY-SA 3.0; “Bethlehem collage.jpg” — https://commons.wikimedia.org/wiki/File:Bethlehem_collage.jpg; license: https://creativecommons.org/licenses/by-sa/3.0"
+    },
+    {
+      "id": "hebron",
+      "name": "Hebron",
+      "category": "City in the country guide",
+      "neighborhood": "Palestine",
+      "description": "highlights include a stunning old city and glass and pottery factories; divided into Palestinian-controlled H1 and Israeli-controlled H2. Its old town is a UNESCO World Heritage Site",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Palestine",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 31.535,
+        "lng": 35.098611
+      }
+    },
+    {
+      "id": "jenin",
+      "name": "Jenin",
+      "category": "City in the country guide",
+      "neighborhood": "Palestine",
+      "description": "the West Bank's northernmost city, only 26km from Nazareth. Its name means \"the spring of gardens\"",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Palestine",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 32.461111,
+        "lng": 35.3
+      }
+    },
+    {
+      "id": "jericho",
+      "name": "Jericho",
+      "category": "City in the country guide",
+      "neighborhood": "Palestine",
+      "description": "the \"Oldest City in the World\" and around 400m below sea level",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Palestine",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 31.856111,
+        "lng": 35.463056
+      }
+    },
+    {
+      "id": "nablus",
+      "name": "Nablus",
+      "category": "City in the country guide",
+      "neighborhood": "Palestine",
+      "description": "considered the commercial capital of the West Bank, it is known for its old city, its furniture trade and the delicious kunafa/kenafeh",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Palestine",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 32.220833,
+        "lng": 35.262778
+      }
+    },
+    {
+      "id": "ramallah",
+      "name": "Ramallah",
+      "category": "City in the country guide",
+      "neighborhood": "Palestine",
+      "description": "the administrative capital of the West Bank and temporary host to the PNA, Ramallah is a magnet for Palestinians seeking work as well as foreign activists",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Palestine",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 31.896944,
+        "lng": 35.201667
+      }
+    },
+    {
+      "id": "dead_sea",
+      "name": "Dead Sea",
+      "category": "Region in the country guide",
+      "neighborhood": "Palestine",
+      "description": "Notable for being so salty it is un-survivable for most lifeforms",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Palestine",
+        "region",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 31.561,
+        "lng": 35.4435
+      }
+    },
+    {
+      "id": "judaean_desert",
+      "name": "Judaean Desert",
+      "category": "Region in the country guide",
+      "neighborhood": "Palestine",
+      "description": "The vast desert in the south of Israel with great hiking trails and immense (inactive) volcanic craters",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Palestine",
+        "region",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 31.7,
+        "lng": 35.3
+      }
+    },
+    {
+      "id": "west_bank",
+      "name": "West Bank",
+      "category": "Region in the country guide",
+      "neighborhood": "Palestine",
+      "description": "West Bank is listed in the country guide. Check local visitor information for current access and transport details.",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Palestine",
+        "region",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "gaza_strip",
+      "name": "Gaza Strip",
+      "category": "Region in the country guide",
+      "neighborhood": "Palestine",
+      "description": "Gaza Strip is listed in the country guide. Check local visitor information for current access and transport details.",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Palestine",
+        "region",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "egypt",
+      "name": "Egypt",
+      "category": "Region in the country guide",
+      "neighborhood": "Palestine",
+      "description": "Gaza Strip The Gaza Strip borders the south-western coast of Israel and Egypt to the south-west. It is de facto under control of Hamas , a rival of the Fatah-controlled PNA. The only foreigners permitted to enter are journalists and aid workers",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Palestine",
+        "region",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "hamas",
+      "name": "Hamas",
+      "category": "Region in the country guide",
+      "neighborhood": "Palestine",
+      "description": "Gaza Strip The Gaza Strip borders the south-western coast of Israel and Egypt to the south-west. It is de facto under control of Hamas , a rival of the Fatah-controlled PNA. The only foreigners permitted to enter are journalists and aid workers",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Palestine",
+        "region",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country"
+    }
+  ],
+  "foods": [
+    {
+      "id": "mansaf",
+      "name": "mansaf",
+      "category": "Local food",
+      "description": "Palestinian cuisine is generally similar to that of neighbouring Jordan . As in Jordan, is a popular dish of rice with meat, usually lamb. Knafeh is a popular dessert made of cheese, soaked in a sweet sugar-based syrup and topped with shredded filo pastry. Nablus is famous for their variety of knafeh Nabulsiyeh",
+      "where_to_try": "Look for mansaf at restaurants and markets in Palestine; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country",
+      "image_asset": "images/mansaf.webp",
+      "image_author": "Abdulla aljammal",
+      "image_license": "CC BY-SA 4.0",
+      "image_license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "image_source_url": "https://commons.wikimedia.org/wiki/File:Mansaf_1.jpg",
+      "image_credit": "Abdulla aljammal, CC BY-SA 4.0; “Mansaf 1.jpg” — https://commons.wikimedia.org/wiki/File:Mansaf_1.jpg; license: https://creativecommons.org/licenses/by-sa/4.0"
+    },
+    {
+      "id": "knafeh",
+      "name": "Knafeh",
+      "category": "Local food",
+      "description": "Palestinian cuisine is generally similar to that of neighbouring Jordan . As in Jordan, mansaf is a popular dish of rice with meat, usually lamb. is a popular dessert made of cheese, soaked in a sweet sugar-based syrup and topped with shredded filo pastry. Nablus is famous for their variety of knafeh Nabulsiyeh",
+      "where_to_try": "Look for Knafeh at restaurants and markets in Palestine; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "knafeh_nabulsiyeh",
+      "name": "knafeh Nabulsiyeh",
+      "category": "Local food",
+      "description": "Palestinian cuisine is generally similar to that of neighbouring Jordan . As in Jordan, mansaf is a popular dish of rice with meat, usually lamb. Knafeh is a popular dessert made of cheese, soaked in a sweet sugar-based syrup and topped with shredded filo pastry. Nablus is famous for their variety of",
+      "where_to_try": "Look for knafeh Nabulsiyeh at restaurants and markets in Palestine; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "kibbee",
+      "name": "kibbee",
+      "category": "Local food",
+      "description": "kibbee is listed as a local food in the cited cuisine reference. Recipes and ingredients vary by region and cook.",
+      "where_to_try": "Ask at local restaurants or markets; availability varies by region and season.",
+      "dietary_notes": "Ingredients and cross-contact vary by recipe and venue. Ask staff about allergens and preparation.",
+      "source_id": "wikipedia_cuisine"
+    },
+    {
+      "id": "kibbee_bi_siniyyeh_kibbee_bi_siniyee",
+      "name": "Kibbee bi-siniyyeh|Kibbee bi-siniyee",
+      "category": "Local food",
+      "description": "Kibbee bi-siniyyeh|Kibbee bi-siniyee is listed as a local food in the cited cuisine reference. Recipes and ingredients vary by region and cook.",
+      "where_to_try": "Ask at local restaurants or markets; availability varies by region and season.",
+      "dietary_notes": "Ingredients and cross-contact vary by recipe and venue. Ask staff about allergens and preparation.",
+      "source_id": "wikipedia_cuisine"
+    },
+    {
+      "id": "kibee_bi_siniyee",
+      "name": "Kibee bi-siniyee",
+      "category": "Local food",
+      "description": "Kibee bi-siniyee is listed as a local food in the cited cuisine reference. Recipes and ingredients vary by region and cook.",
+      "where_to_try": "Ask at local restaurants or markets; availability varies by region and season.",
+      "dietary_notes": "Ingredients and cross-contact vary by recipe and venue. Ask staff about allergens and preparation.",
+      "source_id": "wikipedia_cuisine"
+    },
+    {
+      "id": "kibbee_neyee",
+      "name": "Kibbee neyee",
+      "category": "Local food",
+      "description": "Kibbee neyee is listed as a local food in the cited cuisine reference. Recipes and ingredients vary by region and cook.",
+      "where_to_try": "Ask at local restaurants or markets; availability varies by region and season.",
+      "dietary_notes": "Ingredients and cross-contact vary by recipe and venue. Ask staff about allergens and preparation.",
+      "source_id": "wikipedia_cuisine"
+    },
+    {
+      "id": "kibee",
+      "name": "kibee",
+      "category": "Local food",
+      "description": "kibee is listed as a local food in the cited cuisine reference. Recipes and ingredients vary by region and cook.",
+      "where_to_try": "Ask at local restaurants or markets; availability varies by region and season.",
+      "dietary_notes": "Ingredients and cross-contact vary by recipe and venue. Ask staff about allergens and preparation.",
+      "source_id": "wikipedia_cuisine"
+    }
+  ],
+  "phrases": [
+    {
+      "id": "phrase_hello_informal",
+      "category": "Basics",
+      "english": "Hello (informal)",
+      "translated": "سَلاَم ( salām ) , مَرْحَبًا",
+      "phonetic": "( salām )",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_peace_be_with_you_formal",
+      "category": "Basics",
+      "english": "Peace be with you. (formal)",
+      "translated": "السَّلَامُ عَلَيْكُمْ",
+      "phonetic": "( 'as-salaamu 'alaikum )",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_how_are_you",
+      "category": "Basics",
+      "english": "How are you?",
+      "translated": "كيف حالك؟ kayfa haalak? (male singular) kayfa haalik? (female singular) kayfa haalukum?",
+      "phonetic": "kayfa haalak? (male singular)",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_leave_me_alone",
+      "category": "Problems",
+      "english": "Leave me alone",
+      "translated": "اتركني / اتركيني utrukni (to a male) / utrukiini",
+      "phonetic": "utrukni",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_turn_left",
+      "category": "Transportation",
+      "english": "Turn left",
+      "translated": "لف يسار lif yassar",
+      "phonetic": "لف يسار lif yassar",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_turn_right",
+      "category": "Transportation",
+      "english": "Turn right",
+      "translated": "لف يمين lif yameen",
+      "phonetic": "لف يمين lif yameen",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_straight_ahead",
+      "category": "Transportation",
+      "english": "straight ahead",
+      "translated": "على طول Ala Tool (Egyptian) or illal amaama الى الامام; dughri (Jordan); quduman",
+      "phonetic": "general",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_wait_or_stay",
+      "category": "Transportation",
+      "english": "Wait or Stay",
+      "translated": "انتظر",
+      "phonetic": "intadhir",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_show_me",
+      "category": "Transportation",
+      "english": "Show me",
+      "translated": "ارني",
+      "phonetic": "areni",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_to_or_at_a_place",
+      "category": "Transportation",
+      "english": "to or at ( a place )",
+      "translated": "الى ilah",
+      "phonetic": "الى ilah",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_wait_one_minute",
+      "category": "Transportation",
+      "english": "Wait one minute",
+      "translated": "إنتظر دقيقه واحده intadhir daqeeqa waaheda",
+      "phonetic": "إنتظر دقيقه واحده intadhir daqeeqa waaheda",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_just_a_moment",
+      "category": "Transportation",
+      "english": "Just a moment",
+      "translated": "لحظة /laH-dha",
+      "phonetic": "لحظة /laH-dha",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    }
+  ],
+  "quizzes": [
+    {
+      "id": "palestine_country_quiz_v1",
+      "title": "Palestine Places and Phrases Quiz",
+      "difficulty": "easy",
+      "questions": [
+        {
+          "id": "palestine_q01",
+          "question": "Which destination is described this way: an ancient city much like many others in the West Bank, Bethlehem is also the site of Christian holy places such as the Church of the Nativity; it is a UNESCO World Heritage Site",
+          "options": [
+            "Bethlehem",
+            "Hebron",
+            "Jenin",
+            "Jericho"
+          ],
+          "correct_index": 0,
+          "explanation": "Bethlehem: an ancient city much like many others in the West Bank, Bethlehem is also the site of Christian holy places such as the Church of the Nativity; it is a UNESCO World Heritage Site"
+        },
+        {
+          "id": "palestine_q02",
+          "question": "Which destination is described this way: highlights include a stunning old city and glass and pottery factories; divided into Palestinian-controlled H1 and Israeli-controlled H2. Its old town is a UNESCO World Heritage Site",
+          "options": [
+            "Jericho",
+            "Hebron",
+            "Nablus",
+            "Ramallah"
+          ],
+          "correct_index": 1,
+          "explanation": "Hebron: highlights include a stunning old city and glass and pottery factories; divided into Palestinian-controlled H1 and Israeli-controlled H2. Its old town is a UNESCO World Heritage Site"
+        },
+        {
+          "id": "palestine_q03",
+          "question": "Which destination is described this way: the West Bank's northernmost city, only 26km from Nazareth. Its name means \"the spring of gardens\"",
+          "options": [
+            "Jericho",
+            "Ramallah",
+            "Jenin",
+            "Dead Sea"
+          ],
+          "correct_index": 2,
+          "explanation": "Jenin: the West Bank's northernmost city, only 26km from Nazareth. Its name means \"the spring of gardens\""
+        },
+        {
+          "id": "palestine_q04",
+          "question": "Which destination is described this way: the \"Oldest City in the World\" and around 400m below sea level",
+          "options": [
+            "Nablus",
+            "Ramallah",
+            "Judaean Desert",
+            "Jericho"
+          ],
+          "correct_index": 3,
+          "explanation": "Jericho: the \"Oldest City in the World\" and around 400m below sea level"
+        },
+        {
+          "id": "palestine_q05",
+          "question": "Which destination is described this way: considered the commercial capital of the West Bank, it is known for its old city, its furniture trade and the delicious kunafa/kenafeh",
+          "options": [
+            "Nablus",
+            "Ramallah",
+            "Dead Sea",
+            "Judaean Desert"
+          ],
+          "correct_index": 0,
+          "explanation": "Nablus: considered the commercial capital of the West Bank, it is known for its old city, its furniture trade and the delicious kunafa/kenafeh"
+        },
+        {
+          "id": "palestine_q06",
+          "question": "Which destination is described this way: the administrative capital of the West Bank and temporary host to the PNA, Ramallah is a magnet for Palestinians seeking work as well as foreign activists",
+          "options": [
+            "Judaean Desert",
+            "Ramallah",
+            "West Bank",
+            "Gaza Strip"
+          ],
+          "correct_index": 1,
+          "explanation": "Ramallah: the administrative capital of the West Bank and temporary host to the PNA, Ramallah is a magnet for Palestinians seeking work as well as foreign activists"
+        },
+        {
+          "id": "palestine_q07",
+          "question": "Which destination is described this way: Notable for being so salty it is un-survivable for most lifeforms",
+          "options": [
+            "Judaean Desert",
+            "Gaza Strip",
+            "Dead Sea",
+            "Egypt"
+          ],
+          "correct_index": 2,
+          "explanation": "Dead Sea: Notable for being so salty it is un-survivable for most lifeforms"
+        },
+        {
+          "id": "palestine_q08",
+          "question": "Which destination is described this way: The vast desert in the south of Israel with great hiking trails and immense (inactive) volcanic craters",
+          "options": [
+            "West Bank",
+            "Gaza Strip",
+            "Hamas",
+            "Judaean Desert"
+          ],
+          "correct_index": 3,
+          "explanation": "Judaean Desert: The vast desert in the south of Israel with great hiking trails and immense (inactive) volcanic craters"
+        },
+        {
+          "id": "palestine_q09",
+          "question": "Which destination is described this way: West Bank is listed in the country guide. Check local visitor information for current access and transport details.",
+          "options": [
+            "West Bank",
+            "Gaza Strip",
+            "Egypt",
+            "Hamas"
+          ],
+          "correct_index": 0,
+          "explanation": "West Bank: West Bank is listed in the country guide. Check local visitor information for current access and transport details."
+        },
+        {
+          "id": "palestine_q10",
+          "question": "Which destination is described this way: Gaza Strip is listed in the country guide. Check local visitor information for current access and transport details.",
+          "options": [
+            "Hamas",
+            "Gaza Strip",
+            "Bethlehem",
+            "Hebron"
+          ],
+          "correct_index": 1,
+          "explanation": "Gaza Strip: Gaza Strip is listed in the country guide. Check local visitor information for current access and transport details."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "id": "fact_01",
+      "topic": "Country context",
+      "fact": "Much of the Palestinian territories are governed by the Palestinian National Authority (PNA or PA), a semi-autonomous state institution created in agreement with Israel and the United Nations. However, certain areas remain under official or de facto control by Israel or Hamas, and travelers should keep their passports and documents with them at all times and be aware of borders or checkpoints"
+    },
+    {
+      "id": "fact_02",
+      "topic": "Country context",
+      "fact": "The Palestinian territories , together with Israel and Jordan, are considered the Holy Land for many of the world's major religions, including Judaism , Christianity , Islam , and the Baha'i Faith . The Holy Land has attracted tourists and religious visitors for centuries, and this industry remains important for the region. Many sites of religious and archaeological significance are to be found"
+    },
+    {
+      "id": "fact_03",
+      "topic": "Country context",
+      "fact": "The Palestinian Territories are a sub-division of pre-1948, British Mandate Palestine. United Nations-projected Arab-held areas of the former Mandate were greatly reduced after the 1948-1949 Israel War of Independence, when the newly-created state of Israel was first attacked by its Arab neighbors, then successfully defeated their armies, leading to a re-drawing of the internationally-recognized"
+    },
+    {
+      "id": "fact_04",
+      "topic": "Country context",
+      "fact": "Bethlehem: an ancient city much like many others in the West Bank, Bethlehem is also the site of Christian holy places such as the Church of the Nativity; it is a UNESCO World Heritage Site"
+    },
+    {
+      "id": "fact_05",
+      "topic": "Country context",
+      "fact": "Hebron: highlights include a stunning old city and glass and pottery factories; divided into Palestinian-controlled H1 and Israeli-controlled H2. Its old town is a UNESCO World Heritage Site"
+    },
+    {
+      "id": "fact_06",
+      "topic": "Country context",
+      "fact": "Jenin: the West Bank's northernmost city, only 26km from Nazareth. Its name means \"the spring of gardens\""
+    },
+    {
+      "id": "fact_07",
+      "topic": "Country context",
+      "fact": "Jericho: the \"Oldest City in the World\" and around 400m below sea level"
+    },
+    {
+      "id": "fact_08",
+      "topic": "Country context",
+      "fact": "Nablus: considered the commercial capital of the West Bank, it is known for its old city, its furniture trade and the delicious kunafa/kenafeh"
+    }
+  ],
+  "hotels": [
+    {
+      "id": "base_bethlehem",
+      "name": "Suggested base area: Bethlehem",
+      "neighborhood": "Bethlehem",
+      "tier": "Area suggestion, not a hotel listing",
+      "price_night": "Rates and availability vary by property; check providers directly.",
+      "description": "Bethlehem is one of the guide-listed cities to consider as a base. Compare location, transport and current reviews.",
+      "tips": "Verify current prices and availability with the property or booking provider."
+    },
+    {
+      "id": "base_hebron",
+      "name": "Suggested base area: Hebron",
+      "neighborhood": "Hebron",
+      "tier": "Area suggestion, not a hotel listing",
+      "price_night": "Rates and availability vary by property; check providers directly.",
+      "description": "Hebron is one of the guide-listed cities to consider as a base. Compare location, transport and current reviews.",
+      "tips": "Verify current prices and availability with the property or booking provider."
+    },
+    {
+      "id": "base_jenin",
+      "name": "Suggested base area: Jenin",
+      "neighborhood": "Jenin",
+      "tier": "Area suggestion, not a hotel listing",
+      "price_night": "Rates and availability vary by property; check providers directly.",
+      "description": "Jenin is one of the guide-listed cities to consider as a base. Compare location, transport and current reviews.",
+      "tips": "Verify current prices and availability with the property or booking provider."
+    }
+  ],
+  "airports": [],
+  "content_sources": [
+    {
+      "id": "wikivoyage_country",
+      "title": "Wikivoyage: Palestinian territories country guide and revision history",
+      "publisher": "Wikivoyage contributors",
+      "url": "https://en.wikivoyage.org/wiki/Palestinian_territories",
+      "history_url": "https://en.wikivoyage.org/w/index.php?title=Palestinian_territories&action=history",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "changes_made": "Selected entries and descriptions were shortened and structured into an offline guide.",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "wikivoyage_phrasebook",
+      "title": "Wikivoyage phrasebook: Arabic phrasebook",
+      "publisher": "Wikivoyage contributors",
+      "url": "https://en.wikivoyage.org/wiki/Arabic_phrasebook",
+      "history_url": "https://en.wikivoyage.org/w/index.php?title=Arabic_phrasebook&action=history",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "changes_made": "Selected phrasebook entries were shortened and structured for offline use.",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "image_bethlehem",
+      "title": "Wikimedia Commons image: Bethlehem collage.jpg",
+      "publisher": "Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:Bethlehem_collage.jpg",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "image_mansaf",
+      "title": "Wikimedia Commons image: Mansaf 1.jpg",
+      "publisher": "Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:Mansaf_1.jpg",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "country_metadata_reference",
+      "title": "CountryInfo and pycountry reference data",
+      "publisher": "CountryInfo contributors; pycountry contributors",
+      "url": "https://github.com/porimol/countryinfo",
+      "history_url": "https://github.com/porimol/countryinfo/commits/main",
+      "license": "CountryInfo MIT; ISO reference values from pycountry",
+      "changes_made": "Country currency code, language code and timezone fields copied from packaged reference data; confirm before travel."
+    },
+    {
+      "id": "wikipedia_cuisine",
+      "title": "Wikipedia: Palestinian cuisine",
+      "publisher": "Wikipedia contributors",
+      "url": "https://en.wikipedia.org/wiki/Palestinian_cuisine",
+      "history_url": "https://en.wikipedia.org/w/index.php?title=Palestinian_cuisine&action=history",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "changes_made": "Selected local dish names were structured for the offline guide.",
+      "checked_on": "2026-12-10"
+    }
+  ]
+}

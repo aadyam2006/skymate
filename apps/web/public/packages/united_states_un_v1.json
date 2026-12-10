@@ -1,0 +1,759 @@
+{
+  "manifest": {
+    "package_id": "united_states_un_v1",
+    "destination_id": "united_states",
+    "name": "United States",
+    "country": "United States",
+    "region": null,
+    "coverage_scope": "country",
+    "version": 3,
+    "schema_version": "1.0.0",
+    "created_at": "2026-12-10T00:00:00Z",
+    "size_bytes": 155648,
+    "checksum_sha256": "ec1c0a4ea3d995f6ebe0d7f50bf051af07fb7c4f16f01d9915dfa73999cd7334",
+    "checksum_file": "united_states_un_v1.sqlite",
+    "capabilities": {
+      "offline_fts": true,
+      "offline_maps": true,
+      "audio_phrases": false
+    },
+    "content_license": "CC BY-SA 4.0 for reused Wikivoyage text; see content_sources for attribution and history links."
+  },
+  "overview": {
+    "tagline": "United States: country-wide travel guide",
+    "summary": "The United States of America spans a continent and numerous islands: its diverse geography comprises vast uninhabited areas of natural beauty punctuated by cities ringed by sprawling suburbs. Its wide array of tourist destinations includes the skyscrapers of Manhattan and Chicago , the natural wonders of Yellowstone , the canyonlands of the Southwest , the warm, sunny beaches of Florida , Hawaii , Southern California , and the towering volcanoes, expansive glaciers, and rugged coastlines of the Pacific Northwest and Alaska",
+    "currency": {
+      "name": "US Dollar",
+      "code": "USD",
+      "symbol": "$",
+      "tipping_culture": "Tipping customs vary by service and region; check the bill and ask locally."
+    },
+    "language": "English",
+    "timezone": "UTC−12:00, UTC−11:00, UTC−10:00, UTC−09:00, UTC−08:00, UTC−07:00, UTC−06:00, UTC−05:00, UTC−04:00, UTC+10:00, UTC+12:00",
+    "emergency_numbers": {},
+    "cultural_dos_and_donts": {
+      "dos": [
+        "City Hall and Civil War Memorial, Claremont, New Hampshire It is polite to firmly shake hands when meeting someone or being introduced, and when concluding a business meeting, though handshaking is often skipped in less formal situations. In casual",
+        "Americans often identify with the countries of their ancestry , even if several generations of ancestors were born in the U.S. This self-labeling is understood and considered correct in the American context",
+        "As an adult, once you're introduced to someone, you can usually call them by their first name . Calling someone by their last name is more formal, and with rare exceptions is always done with \"Mr./Mrs./Ms./Miss\", or with a professional title with the last",
+        "Punctuality is valued: being five minutes late for a meeting is not usually a problem, but if you will be any later, try to call or text beforehand"
+      ],
+      "donts": [
+        "Americans often draw a strong distinction between their work and personal life . It is generally inappropriate to inquire about someone's personal life in a professional context",
+        "As a result of the country's history of racial discrimination, race and ethnicity can be sensitive, touchy subjects. If you have to reference race, Black or African American , Asian , Latino or Hispanic , Native American or American Indian , Pacific Islander",
+        "When Americans use the term \"Asian\" to refer to people, they are often specifically referring to East and Southeast Asians and not to people from South Asia or the Middle East. \"Oriental\" is now considered to be a racist slur",
+        "It's best to avoid jokes about race or ethnicity; they are very likely to cause offense"
+      ]
+    }
+  },
+  "landmarks": [
+    {
+      "id": "washington_d_c",
+      "name": "Washington, D.C",
+      "category": "City in the country guide",
+      "neighborhood": "United States",
+      "description": "Boston is widely considered one of the most historic cities in America. 1 Washington, D.C. – the nation's capital, filled with major museums and monuments",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "United States",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 38.904,
+        "lng": -77.016
+      },
+      "image_asset": "images/washington_d_c.webp",
+      "image_author": "Carol M. Highsmith",
+      "image_license": "Public domain",
+      "image_license_url": "https://commons.wikimedia.org/wiki/File:Aerial_view_of_White_House_and_downtown,_Washington,_D.C_LCCN2010630891.jpg",
+      "image_source_url": "https://commons.wikimedia.org/wiki/File:Aerial_view_of_White_House_and_downtown,_Washington,_D.C_LCCN2010630891.jpg",
+      "image_credit": "Carol M. Highsmith, Public domain; “Aerial view of White House and downtown, Washington, D.C LCCN2010630891.jpg” — https://commons.wikimedia.org/wiki/File:Aerial_view_of_White_House_and_downtown,_Washington,_D.C_LCCN2010630891.jpg; license: https://commons.wikimedia.org/wiki/File:Aerial_view_of_White_House_and_downtown,_Washington,_D.C_LCCN2010630891.jpg"
+    },
+    {
+      "id": "boston",
+      "name": "Boston",
+      "category": "City in the country guide",
+      "neighborhood": "United States",
+      "description": "best known for its colonial history, its passion for sports, and its universities",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "United States",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 42.358,
+        "lng": -71.063
+      }
+    },
+    {
+      "id": "chicago",
+      "name": "Chicago",
+      "category": "City in the country guide",
+      "neighborhood": "United States",
+      "description": "\"the heart of the Midwest\", and transportation hub of the nation, with massive skyscrapers and other architectural gems",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "United States",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 41.836,
+        "lng": -87.684
+      }
+    },
+    {
+      "id": "los_angeles",
+      "name": "Los Angeles",
+      "category": "City in the country guide",
+      "neighborhood": "United States",
+      "description": "home of the film industry, musical artists and surfers, with beautiful mild weather, and great natural beauty from mountains to beaches",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "United States",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 34.05,
+        "lng": -118.25
+      }
+    },
+    {
+      "id": "miami",
+      "name": "Miami",
+      "category": "City in the country guide",
+      "neighborhood": "United States",
+      "description": "this city with a vibrant Latin-influenced Caribbean culture attracts sun-seeking northerners",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "United States",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 25.775,
+        "lng": -80.208
+      }
+    },
+    {
+      "id": "new_orleans",
+      "name": "New Orleans",
+      "category": "City in the country guide",
+      "neighborhood": "United States",
+      "description": "\"the Big Easy\", the birthplace of jazz, is known for its quaint French Quarter, distinctive cuisine and annual Mardi Gras celebration",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "United States",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 29.95,
+        "lng": -90.066
+      }
+    },
+    {
+      "id": "new_york_city",
+      "name": "New York City",
+      "category": "City in the country guide",
+      "neighborhood": "United States",
+      "description": "\"The Big Apple\" is the country's most populous city, home to world-class cuisine, arts, architecture, and shopping",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "United States",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 40.712,
+        "lng": -74.005
+      }
+    },
+    {
+      "id": "san_francisco",
+      "name": "San Francisco",
+      "category": "City in the country guide",
+      "neighborhood": "United States",
+      "description": "\"the City by the Bay\", featuring the Golden Gate Bridge, vibrant urban neighborhoods, and dramatic fog",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "United States",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 37.783,
+        "lng": -122.416
+      }
+    },
+    {
+      "id": "seattle",
+      "name": "Seattle",
+      "category": "City in the country guide",
+      "neighborhood": "United States",
+      "description": "rich museums, monuments, seafood, recreation and the Space Needle",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "United States",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 47.609,
+        "lng": -122.333
+      }
+    },
+    {
+      "id": "denali_national_park",
+      "name": "Denali National Park",
+      "category": "Region in the country guide",
+      "neighborhood": "United States",
+      "description": "The Grand Canyon in Arizona 1 Denali National Park – a remote national park featuring North America's highest peak, Denali aka Mount McKinley",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "United States",
+        "region",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 63.069,
+        "lng": -151.007
+      }
+    },
+    {
+      "id": "grand_canyon",
+      "name": "Grand Canyon",
+      "category": "Region in the country guide",
+      "neighborhood": "United States",
+      "description": "one of the world's longest and most visited canyons",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "United States",
+        "region",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 36.3,
+        "lng": -112.6
+      }
+    },
+    {
+      "id": "great_smoky_mountains_national_park",
+      "name": "Great Smoky Mountains National Park",
+      "category": "Region in the country guide",
+      "neighborhood": "United States",
+      "description": "national park in the southern Appalachians",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "United States",
+        "region",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 35.562,
+        "lng": -83.498
+      }
+    }
+  ],
+  "foods": [
+    {
+      "id": "creole",
+      "name": "Creole",
+      "category": "Local food",
+      "description": "You will want to experience the foods of the region you are visiting: seafood in the Pacific Northwest and New England , steak and Tex-Mex in Texas , Cal-Mex in California , and Cajun in Louisiana , barbecue ( BBQ ) and fried chicken throughout the South and Texas with each region having its unique sauces and preparations. New Mexico has its own cuisine typified by salsa verde (green chili sauce), and other states",
+      "where_to_try": "Look for Creole at restaurants and markets in United States; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country",
+      "image_asset": "images/creole.webp",
+      "image_author": "Pierre5018",
+      "image_license": "CC BY-SA 4.0",
+      "image_license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "image_source_url": "https://commons.wikimedia.org/wiki/File:Timoun_Sy%C3%A8j_(Creole).jpg",
+      "image_credit": "Pierre5018, CC BY-SA 4.0; “Timoun Syèj (Creole).jpg” — https://commons.wikimedia.org/wiki/File:Timoun_Sy%C3%A8j_(Creole).jpg; license: https://creativecommons.org/licenses/by-sa/4.0"
+    },
+    {
+      "id": "cajun",
+      "name": "Cajun",
+      "category": "Local food",
+      "description": "You will want to experience the foods of the region you are visiting: seafood in the Pacific Northwest and New England , steak and Tex-Mex in Texas , Cal-Mex in California , Creole and in Louisiana , barbecue ( BBQ ) and fried chicken throughout the South and Texas with each region having its unique sauces and preparations. New Mexico has its own cuisine typified by salsa verde (green chili sauce), and other states",
+      "where_to_try": "Look for Cajun at restaurants and markets in United States; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "barbecue",
+      "name": "barbecue",
+      "category": "Local food",
+      "description": "You will want to experience the foods of the region you are visiting: seafood in the Pacific Northwest and New England , steak and Tex-Mex in Texas , Cal-Mex in California , Creole and Cajun in Louisiana , ( BBQ ) and fried chicken throughout the South and Texas with each region having its unique sauces and preparations. New Mexico has its own cuisine typified by salsa verde (green chili sauce), and other states in",
+      "where_to_try": "Look for barbecue at restaurants and markets in United States; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "bbq",
+      "name": "BBQ",
+      "category": "Local food",
+      "description": "You will want to experience the foods of the region you are visiting: seafood in the Pacific Northwest and New England , steak and Tex-Mex in Texas , Cal-Mex in California , Creole and Cajun in Louisiana , barbecue ( ) and fried chicken throughout the South and Texas with each region having its unique sauces and preparations. New Mexico has its own cuisine typified by salsa verde (green chili sauce), and other",
+      "where_to_try": "Look for BBQ at restaurants and markets in United States; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "fried_chicken",
+      "name": "fried chicken",
+      "category": "Local food",
+      "description": "You will want to experience the foods of the region you are visiting: seafood in the Pacific Northwest and New England , steak and Tex-Mex in Texas , Cal-Mex in California , Creole and Cajun in Louisiana , barbecue ( BBQ ) and throughout the South and Texas with each region having its unique sauces and preparations. New Mexico has its own cuisine typified by salsa verde (green chili sauce), and other states in the",
+      "where_to_try": "Look for fried chicken at restaurants and markets in United States; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "potluck",
+      "name": "potluck",
+      "category": "Local food",
+      "description": "In much of America, home-cooked food is as good as or substantially better than typical restaurant fare. This is particularly true in rural areas and small towns. Potluck suppers are held throughout the Midwest and South (you may find a few on the coasts if you are lucky). If you have the opportunity to attend a or carry-in dinner , this is a chance not to be missed. You'll enjoy everything from Jello salad to",
+      "where_to_try": "Look for potluck at restaurants and markets in United States; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "carry_in_dinner",
+      "name": "carry-in dinner",
+      "category": "Local food",
+      "description": "In much of America, home-cooked food is as good as or substantially better than typical restaurant fare. This is particularly true in rural areas and small towns. Potluck suppers are held throughout the Midwest and South (you may find a few on the coasts if you are lucky). If you have the opportunity to attend a potluck or , this is a chance not to be missed. You'll enjoy everything from Jello salad to venison",
+      "where_to_try": "Look for carry-in dinner at restaurants and markets in United States; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "full_service",
+      "name": "full-service",
+      "category": "Local food",
+      "description": "Large cities host many examples of every type of restaurant imaginable from inexpensive neighborhood eateries to extravagant restaurants with extensive wine lists and prices to match. Most medium-sized cities and suburbs will also field a decent selection. In the most upscale restaurants, rules for men to wear jackets and ties have become more relaxed. Check with the restaurant if in doubt",
+      "where_to_try": "Look for full-service at restaurants and markets in United States; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "takeout",
+      "name": "Takeout",
+      "category": "Local food",
+      "description": "food is common in larger cities. Place an order by phone or online and then go to the restaurant to pick it up. Many places also offer delivery ; in some cities, it is easier to have pizza or Chinese food delivered than to find a sit-down restaurant. Food delivery is sometimes operated by the restaurant itself (as with many pizzerias and Chinese takeouts) but most other restaurants make their food available in",
+      "where_to_try": "Look for Takeout at restaurants and markets in United States; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "delivery",
+      "name": "delivery",
+      "category": "Local food",
+      "description": "Takeout food is common in larger cities. Place an order by phone or online and then go to the restaurant to pick it up. Many places also offer ; in some cities, it is easier to have pizza or Chinese food delivered than to find a sit-down restaurant. Food delivery is sometimes operated by the restaurant itself (as with many pizzerias and Chinese takeouts) but most other restaurants make their food available in",
+      "where_to_try": "Look for delivery at restaurants and markets in United States; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "fast_casual",
+      "name": "Fast-casual",
+      "category": "Local food",
+      "description": "restaurants offer a fast-food dining style (i.e. usually no table service), but the meals tend to be fresher and healthier. The food takes a bit longer to prepare – and costs a few dollars more – than at fast food joints, but it's generally worth it. Some fast-casual places even serve alcohol",
+      "where_to_try": "Look for Fast-casual at restaurants and markets in United States; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "diners",
+      "name": "Diners",
+      "category": "Local food",
+      "description": "are quintessentially American and have remained popular since their heyday in the 1940s and 1950s. They are usually individually run, open 24 hours and found on major roads, in large cities or in suburbs. They offer a wide variety of huge meals that often include soup or salad, bread, beverage and dessert",
+      "where_to_try": "Look for Diners at restaurants and markets in United States; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country"
+    }
+  ],
+  "phrases": [
+    {
+      "id": "phrase_ai_ay",
+      "category": "Travel basics",
+      "english": "ai, ay",
+      "translated": "like 'eye': baile",
+      "phonetic": "baile",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_ei_ey",
+      "category": "Travel basics",
+      "english": "ei, ey",
+      "translated": "like 'ay' in \"say\": reina, rey.",
+      "phonetic": "reina, rey",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_don_t_smoke",
+      "category": "Basics",
+      "english": "DON'T SMOKE",
+      "translated": "No fumar/fume",
+      "phonetic": "noh foo-MAHR/FOO-meh",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_leave_me_alone",
+      "category": "Problems",
+      "english": "Leave me alone",
+      "translated": "Déjame en paz.",
+      "phonetic": "DEH-hah-meh ehn PAHS",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_don_t_touch_me",
+      "category": "Problems",
+      "english": "Don't touch me!",
+      "translated": "¡No me toques!",
+      "phonetic": "noh meh TOH-kehs!",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_i_ll_call_the_police",
+      "category": "Problems",
+      "english": "I'll call the police",
+      "translated": "Llamaré a la policía.",
+      "phonetic": "yah-mah-REH ah lah poh-lee-SEE-ah",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_stop_thief",
+      "category": "Problems",
+      "english": "Stop! Thief!",
+      "translated": "¡Alto, ladrón!",
+      "phonetic": "AHL-toh, lah-DROHN!",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_i_need_help",
+      "category": "Problems",
+      "english": "I need help",
+      "translated": "Necesito ayuda.",
+      "phonetic": "neh-seh-SEE-toh ah-YOO-dah",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_it_s_an_emergency",
+      "category": "Problems",
+      "english": "It's an emergency",
+      "translated": "Es una emergencia.",
+      "phonetic": "ehs OO-nah eh-mehr-HEHN-syah",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_i_m_lost",
+      "category": "Problems",
+      "english": "I'm lost",
+      "translated": "Estoy perdido/a",
+      "phonetic": "ehs-TOY pehr-DEE-doh/dah",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_i_lost_my_purse_handbag",
+      "category": "Problems",
+      "english": "I lost my purse/handbag",
+      "translated": "Perdí mi bolsa/bolso/cartera.",
+      "phonetic": "pehr-DEE mee BOHL-sah / BOHL-soh / kahr-TEH-rah",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_i_lost_my_wallet",
+      "category": "Problems",
+      "english": "I lost my wallet",
+      "translated": "Perdí la cartera/billetera.",
+      "phonetic": "pehr-DEE lah kahr-TEH-rah / bee-yeh-TEH-rah",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    }
+  ],
+  "quizzes": [
+    {
+      "id": "united_states_country_quiz_v1",
+      "title": "United States Places and Phrases Quiz",
+      "difficulty": "easy",
+      "questions": [
+        {
+          "id": "united_states_q01",
+          "question": "Which destination is described this way: Boston is widely considered one of the most historic cities in America. 1 Washington, D.C. – the nation's capital, filled with major museums and monuments",
+          "options": [
+            "Washington, D.C",
+            "Boston",
+            "Chicago",
+            "Los Angeles"
+          ],
+          "correct_index": 0,
+          "explanation": "Washington, D.C: Boston is widely considered one of the most historic cities in America. 1 Washington, D.C. – the nation's capital, filled with major museums and monuments"
+        },
+        {
+          "id": "united_states_q02",
+          "question": "Which destination is described this way: best known for its colonial history, its passion for sports, and its universities",
+          "options": [
+            "Los Angeles",
+            "Boston",
+            "Miami",
+            "New Orleans"
+          ],
+          "correct_index": 1,
+          "explanation": "Boston: best known for its colonial history, its passion for sports, and its universities"
+        },
+        {
+          "id": "united_states_q03",
+          "question": "Which destination is described this way: \"the heart of the Midwest\", and transportation hub of the nation, with massive skyscrapers and other architectural gems",
+          "options": [
+            "Los Angeles",
+            "New Orleans",
+            "Chicago",
+            "New York City"
+          ],
+          "correct_index": 2,
+          "explanation": "Chicago: \"the heart of the Midwest\", and transportation hub of the nation, with massive skyscrapers and other architectural gems"
+        },
+        {
+          "id": "united_states_q04",
+          "question": "Which destination is described this way: home of the film industry, musical artists and surfers, with beautiful mild weather, and great natural beauty from mountains to beaches",
+          "options": [
+            "Miami",
+            "New Orleans",
+            "San Francisco",
+            "Los Angeles"
+          ],
+          "correct_index": 3,
+          "explanation": "Los Angeles: home of the film industry, musical artists and surfers, with beautiful mild weather, and great natural beauty from mountains to beaches"
+        },
+        {
+          "id": "united_states_q05",
+          "question": "Which destination is described this way: this city with a vibrant Latin-influenced Caribbean culture attracts sun-seeking northerners",
+          "options": [
+            "Miami",
+            "New Orleans",
+            "New York City",
+            "San Francisco"
+          ],
+          "correct_index": 0,
+          "explanation": "Miami: this city with a vibrant Latin-influenced Caribbean culture attracts sun-seeking northerners"
+        },
+        {
+          "id": "united_states_q06",
+          "question": "Which destination is described this way: \"the Big Easy\", the birthplace of jazz, is known for its quaint French Quarter, distinctive cuisine and annual Mardi Gras celebration",
+          "options": [
+            "San Francisco",
+            "New Orleans",
+            "Seattle",
+            "Denali National Park"
+          ],
+          "correct_index": 1,
+          "explanation": "New Orleans: \"the Big Easy\", the birthplace of jazz, is known for its quaint French Quarter, distinctive cuisine and annual Mardi Gras celebration"
+        },
+        {
+          "id": "united_states_q07",
+          "question": "Which destination is described this way: \"The Big Apple\" is the country's most populous city, home to world-class cuisine, arts, architecture, and shopping",
+          "options": [
+            "San Francisco",
+            "Denali National Park",
+            "New York City",
+            "Grand Canyon"
+          ],
+          "correct_index": 2,
+          "explanation": "New York City: \"The Big Apple\" is the country's most populous city, home to world-class cuisine, arts, architecture, and shopping"
+        },
+        {
+          "id": "united_states_q08",
+          "question": "Which destination is described this way: \"the City by the Bay\", featuring the Golden Gate Bridge, vibrant urban neighborhoods, and dramatic fog",
+          "options": [
+            "Seattle",
+            "Denali National Park",
+            "Great Smoky Mountains National Park",
+            "San Francisco"
+          ],
+          "correct_index": 3,
+          "explanation": "San Francisco: \"the City by the Bay\", featuring the Golden Gate Bridge, vibrant urban neighborhoods, and dramatic fog"
+        },
+        {
+          "id": "united_states_q09",
+          "question": "Which destination is described this way: rich museums, monuments, seafood, recreation and the Space Needle",
+          "options": [
+            "Seattle",
+            "Denali National Park",
+            "Grand Canyon",
+            "Great Smoky Mountains National Park"
+          ],
+          "correct_index": 0,
+          "explanation": "Seattle: rich museums, monuments, seafood, recreation and the Space Needle"
+        },
+        {
+          "id": "united_states_q10",
+          "question": "Which destination is described this way: The Grand Canyon in Arizona 1 Denali National Park – a remote national park featuring North America's highest peak, Denali aka Mount McKinley",
+          "options": [
+            "Great Smoky Mountains National Park",
+            "Denali National Park",
+            "Washington, D.C",
+            "Boston"
+          ],
+          "correct_index": 1,
+          "explanation": "Denali National Park: The Grand Canyon in Arizona 1 Denali National Park – a remote national park featuring North America's highest peak, Denali aka Mount McKinley"
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "id": "fact_01",
+      "topic": "Country context",
+      "fact": "The U.S. is large, complex, and diverse, with over 340 million people (2024) and distinct cultural and regional identities. Traveling the long distances between destinations can be time-consuming and expensive"
+    },
+    {
+      "id": "fact_02",
+      "topic": "Country context",
+      "fact": "The contiguous United States , also called the \"Lower 48\", refers to the territory excluding Alaska and Hawaii. Much of the population lives on the Atlantic, Pacific or Gulf of Mexico coasts or along the Great Lakes. Its only land borders, both quite long, are shared with Canada to the north and Mexico to the south. The continental United States comprises the 48 contiguous states, D.C. and"
+    },
+    {
+      "id": "fact_03",
+      "topic": "Country context",
+      "fact": "The country has three major mountain ranges. The Appalachians extend from Canada to Alabama , a few hundred miles west of the Atlantic Ocean. They are the oldest of the three ranges and offer spectacular sightseeing and excellent camping spots. The Rockies are, on average, the highest in North America, extending from Alaska to New Mexico , with many areas designated as national parks that offer"
+    },
+    {
+      "id": "fact_04",
+      "topic": "Country context",
+      "fact": "In the center of the country is the Great Plains , which includes the entirety of Oklahoma , Kansas , Nebraska , South Dakota , North Dakota , and portions of the surrounding states. This region is characterized by long stretches of flat land, and areas of gently rolling hills. It consists largely of farmland and prairie"
+    },
+    {
+      "id": "fact_05",
+      "topic": "Country context",
+      "fact": "The Gulf of Mexico is to the southeast of Texas , to the south of Louisiana , Mississippi , Alabama and Florida 's Panhandle, and constitutes the west coast of Florida"
+    },
+    {
+      "id": "fact_06",
+      "topic": "Country context",
+      "fact": "The Great Lakes , on the border with Canada, are more freshwater inland seas than lakes. The five lakes span hundreds of miles, bordering the states of Minnesota , Wisconsin , Illinois , Indiana , Michigan , Ohio , Pennsylvania , and New York , and their shores vary from pristine wilderness areas to industrial Rust Belt cities"
+    },
+    {
+      "id": "fact_07",
+      "topic": "Country context",
+      "fact": "In short, much of the contiguous U.S. has climates ranging between subtropical in the south, and continental temperate in the north. The full amount of variation one can experience within the country ranges from Arctic tundra in Alaska to the tropical weather in Hawaii and South Florida . The Great Plains are dry, flat and grassy, turning into desert in the Far West and Mediterranean along the"
+    },
+    {
+      "id": "fact_08",
+      "topic": "Country context",
+      "fact": "In the winter , major cities in the North and Midwest can see as much as 2 ft (60 cm) of snowfall in one day, with cold temperatures. Summers are humid, but warm to hot. Temperatures over 100 °F (38 °C) sometimes invade the Midwest and Great Plains, with all-time records as high as 115 °F (46 °C). Some areas in the northern plains can experience cold temperatures of −20 °F (−29 °C) during the"
+    }
+  ],
+  "hotels": [
+    {
+      "id": "base_washington_d_c",
+      "name": "Suggested base area: Washington, D.C",
+      "neighborhood": "Washington, D.C",
+      "tier": "Area suggestion, not a hotel listing",
+      "price_night": "Rates and availability vary by property; check providers directly.",
+      "description": "Washington, D.C is one of the guide-listed cities to consider as a base. Compare location, transport and current reviews.",
+      "tips": "Verify current prices and availability with the property or booking provider."
+    },
+    {
+      "id": "base_boston",
+      "name": "Suggested base area: Boston",
+      "neighborhood": "Boston",
+      "tier": "Area suggestion, not a hotel listing",
+      "price_night": "Rates and availability vary by property; check providers directly.",
+      "description": "Boston is one of the guide-listed cities to consider as a base. Compare location, transport and current reviews.",
+      "tips": "Verify current prices and availability with the property or booking provider."
+    },
+    {
+      "id": "base_chicago",
+      "name": "Suggested base area: Chicago",
+      "neighborhood": "Chicago",
+      "tier": "Area suggestion, not a hotel listing",
+      "price_night": "Rates and availability vary by property; check providers directly.",
+      "description": "Chicago is one of the guide-listed cities to consider as a base. Compare location, transport and current reviews.",
+      "tips": "Verify current prices and availability with the property or booking provider."
+    }
+  ],
+  "airports": [],
+  "content_sources": [
+    {
+      "id": "wikivoyage_country",
+      "title": "Wikivoyage: United States country guide and revision history",
+      "publisher": "Wikivoyage contributors",
+      "url": "https://en.wikivoyage.org/wiki/United_States",
+      "history_url": "https://en.wikivoyage.org/w/index.php?title=United_States&action=history",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "changes_made": "Selected entries and descriptions were shortened and structured into an offline guide.",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "wikivoyage_phrasebook",
+      "title": "Wikivoyage phrasebook: Spanish phrasebook",
+      "publisher": "Wikivoyage contributors",
+      "url": "https://en.wikivoyage.org/wiki/Spanish_phrasebook",
+      "history_url": "https://en.wikivoyage.org/w/index.php?title=Spanish_phrasebook&action=history",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "changes_made": "Selected phrasebook entries were shortened and structured for offline use.",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "image_washington_d_c",
+      "title": "Wikimedia Commons image: Aerial view of White House and downtown, Washington, D.C LCCN2010630891.jpg",
+      "publisher": "Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:Aerial_view_of_White_House_and_downtown,_Washington,_D.C_LCCN2010630891.jpg",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "image_creole",
+      "title": "Wikimedia Commons image: Timoun Syèj (Creole).jpg",
+      "publisher": "Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:Timoun_Sy%C3%A8j_(Creole).jpg",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "country_metadata_reference",
+      "title": "CountryInfo and pycountry reference data",
+      "publisher": "CountryInfo contributors; pycountry contributors",
+      "url": "https://github.com/porimol/countryinfo",
+      "history_url": "https://github.com/porimol/countryinfo/commits/main",
+      "license": "CountryInfo MIT; ISO reference values from pycountry",
+      "changes_made": "Country currency code, language code and timezone fields copied from packaged reference data; confirm before travel."
+    }
+  ]
+}

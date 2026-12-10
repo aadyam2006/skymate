@@ -1,0 +1,718 @@
+{
+  "manifest": {
+    "package_id": "senegal_se_v1",
+    "destination_id": "senegal",
+    "name": "Senegal",
+    "country": "Senegal",
+    "region": null,
+    "coverage_scope": "country",
+    "version": 4,
+    "schema_version": "1.0.0",
+    "created_at": "2026-12-10T00:00:00Z",
+    "size_bytes": 143360,
+    "checksum_sha256": "8be66aed712403679f5d848e7d22920e4d76f8136d19a6f98c0aeea34b10afa8",
+    "checksum_file": "senegal_se_v1.sqlite",
+    "capabilities": {
+      "offline_fts": true,
+      "offline_maps": true,
+      "audio_phrases": false
+    },
+    "content_license": "CC BY-SA 4.0 for reused Wikivoyage text; see content_sources for attribution and history links."
+  },
+  "overview": {
+    "tagline": "Senegal: country-wide travel guide",
+    "summary": "Senegal is a country in West Africa . Formerly a French colony, it is the westernmost country in the Old World",
+    "currency": {
+      "name": "CFA Franc BCEAO",
+      "code": "XOF",
+      "symbol": "—",
+      "tipping_culture": "Tipping customs vary by service and region; check the bill and ask locally."
+    },
+    "language": "French",
+    "timezone": "UTC",
+    "emergency_numbers": {},
+    "cultural_dos_and_donts": {
+      "dos": [
+        "18 February – 19 March 2026 ( 1447 AH )",
+        "8 February – 8 March 2027 ( 1448 AH )",
+        "28 January – 25 February 2028 ( 1449 AH )",
+        "16 January – 12 February 2029 ( 1450 AH )"
+      ],
+      "donts": [
+        "As this is a Muslim-majority country, the standard greeting is \"Salaam Aleikum\" as opposed to \"Bonjour\"",
+        "As is the case in much of West Africa , always greet people wherever you go . Not doing so is considered extremely rude . As a foreigner, you might get some leeway, but still, greet and acknowledge people to not stand out like a sore thumb",
+        "Never beckon a Sengalese person directly , even if they have done something wrong in your opinion. The Senegalese are quite sensitive to being beckoned directly, and it is considered very rude. As a tourist, your words might have an even greater impact",
+        "Although Islam is the dominant religion, Senegal is a secular state and the form of Islam practiced by most Senegalese is liberal. Senegal is one of the few rare examples of religious tolerance and diversity. Interfaith marriages are common and there are no"
+      ]
+    }
+  },
+  "landmarks": [
+    {
+      "id": "dakar",
+      "name": "Dakar",
+      "category": "City in the country guide",
+      "neighborhood": "Senegal",
+      "description": "capital city",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Senegal",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 14.672556,
+        "lng": -17.432
+      },
+      "image_asset": "images/dakar.webp",
+      "image_author": "Issiaga_Photography",
+      "image_license": "CC BY-SA 4.0",
+      "image_license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "image_source_url": "https://commons.wikimedia.org/wiki/File:Pollution_Dakar.jpg",
+      "image_credit": "Issiaga_Photography, CC BY-SA 4.0; “Pollution Dakar.jpg” — https://commons.wikimedia.org/wiki/File:Pollution_Dakar.jpg; license: https://creativecommons.org/licenses/by-sa/4.0"
+    },
+    {
+      "id": "saint_louis",
+      "name": "Saint-Louis",
+      "category": "City in the country guide",
+      "neighborhood": "Senegal",
+      "description": "former capital of Senegal and French West Africa",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Senegal",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 16.033333,
+        "lng": -16.5
+      }
+    },
+    {
+      "id": "thies",
+      "name": "Thiès",
+      "category": "City in the country guide",
+      "neighborhood": "Senegal",
+      "description": "Thiès is listed as a destination in the country guide. Check current local visitor information before traveling.",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Senegal",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 14.791639,
+        "lng": -16.924944
+      }
+    },
+    {
+      "id": "kaolack",
+      "name": "Kaolack",
+      "category": "City in the country guide",
+      "neighborhood": "Senegal",
+      "description": "Kaolack is listed as a destination in the country guide. Check current local visitor information before traveling.",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Senegal",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 14.138889,
+        "lng": -16.076389
+      }
+    },
+    {
+      "id": "ziguinchor",
+      "name": "Ziguinchor",
+      "category": "City in the country guide",
+      "neighborhood": "Senegal",
+      "description": "Ziguinchor is listed as a destination in the country guide. Check current local visitor information before traveling.",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Senegal",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 12.586111,
+        "lng": -16.27075
+      }
+    },
+    {
+      "id": "tambacounda",
+      "name": "Tambacounda",
+      "category": "City in the country guide",
+      "neighborhood": "Senegal",
+      "description": "Tambacounda is listed as a destination in the country guide. Check current local visitor information before traveling.",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Senegal",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 13.768889,
+        "lng": -13.667222
+      }
+    },
+    {
+      "id": "touba",
+      "name": "Touba",
+      "category": "City in the country guide",
+      "neighborhood": "Senegal",
+      "description": "center of Mouride religious brotherhood",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Senegal",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 14.866541,
+        "lng": -15.899427
+      }
+    },
+    {
+      "id": "kafountine",
+      "name": "Kafountine",
+      "category": "City in the country guide",
+      "neighborhood": "Senegal",
+      "description": "Kafountine is listed as a destination in the country guide. Check current local visitor information before traveling.",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Senegal",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 12.927387,
+        "lng": -16.736023
+      }
+    },
+    {
+      "id": "kedougou",
+      "name": "Kédougou",
+      "category": "City in the country guide",
+      "neighborhood": "Senegal",
+      "description": "Kédougou is listed as a destination in the country guide. Check current local visitor information before traveling.",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Senegal",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 12.555583,
+        "lng": -12.18075
+      }
+    },
+    {
+      "id": "podor",
+      "name": "Podor",
+      "category": "Sight in the country guide",
+      "neighborhood": "Senegal",
+      "description": "Ports and harbours : Matam, Podor , Richard Toll, Dakar, Palmarin",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Senegal",
+        "sight",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "palmarin",
+      "name": "Palmarin",
+      "category": "Sight in the country guide",
+      "neighborhood": "Senegal",
+      "description": "Ports and harbours : Matam, Podor , Richard Toll, Dakar, Palmarin",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Senegal",
+        "sight",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "niokolo_koba",
+      "name": "Niokolo-Koba",
+      "category": "Sight in the country guide",
+      "neighborhood": "Senegal",
+      "description": "Nature reserves : Niokolo-Koba , Delta du Saloum, Parc National des oiseaux du Djoudj, Reserve de Palmarin",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Senegal",
+        "sight",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country"
+    }
+  ],
+  "foods": [
+    {
+      "id": "ceebu_jen",
+      "name": "ceebu jen",
+      "category": "Local food",
+      "description": "The official dish of Senegal is (or thebou diene ), which is rice and fish. It comes in two varieties (red and white, named after the respective sauces). The Senegalese love ceebu jen and will often ask if you've ever tried it, and it is definitely part of the experience. Even better if you get the chance to eat with your hands around the bowl with a Senegalese family. Keep your eyes out for the delicious, but",
+      "where_to_try": "Look for ceebu jen at restaurants and markets in Senegal; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country",
+      "image_asset": "images/ceebu_jen.webp",
+      "image_author": "Alweaver2",
+      "image_license": "CC BY-SA 4.0",
+      "image_license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "image_source_url": "https://commons.wikimedia.org/wiki/File:Ceebu_jen,_Senegalese_cuisine.JPG",
+      "image_credit": "Alweaver2, CC BY-SA 4.0; “Ceebu jen, Senegalese cuisine.JPG” — https://commons.wikimedia.org/wiki/File:Ceebu_jen,_Senegalese_cuisine.JPG; license: https://creativecommons.org/licenses/by-sa/4.0"
+    },
+    {
+      "id": "thebou_diene",
+      "name": "thebou diene",
+      "category": "Local food",
+      "description": "The official dish of Senegal is ceebu jen (or ), which is rice and fish. It comes in two varieties (red and white, named after the respective sauces). The Senegalese love ceebu jen and will often ask if you've ever tried it, and it is definitely part of the experience. Even better if you get the chance to eat with your hands around the bowl with a Senegalese family. Keep your eyes out for the delicious, but elusive",
+      "where_to_try": "Look for thebou diene at restaurants and markets in Senegal; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "ceebu_jen_diagga",
+      "name": "ceebu jen \"diagga\"",
+      "category": "Local food",
+      "description": "The official dish of Senegal is ceebu jen (or thebou diene ), which is rice and fish. It comes in two varieties (red and white, named after the respective sauces). The Senegalese love ceebu jen and will often ask if you've ever tried it, and it is definitely part of the experience. Even better if you get the chance to eat with your hands around the bowl with a Senegalese family. Keep your eyes out for the delicious,",
+      "where_to_try": "Look for ceebu jen \"diagga\" at restaurants and markets in Senegal; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "maafe",
+      "name": "maafe",
+      "category": "Local food",
+      "description": "Other common dishes are , which is a rich, oily peanut-based sauce with meat that is served over white rice. Yassa is a delicious onion sauce that is often served over rice and chicken, yassa poulet or with deep fried fish yassa jen",
+      "where_to_try": "Look for maafe at restaurants and markets in Senegal; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "yassa",
+      "name": "Yassa",
+      "category": "Local food",
+      "description": "Other common dishes are maafe , which is a rich, oily peanut-based sauce with meat that is served over white rice. is a delicious onion sauce that is often served over rice and chicken, yassa poulet or with deep fried fish yassa jen",
+      "where_to_try": "Look for Yassa at restaurants and markets in Senegal; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "yassa_poulet",
+      "name": "yassa poulet",
+      "category": "Local food",
+      "description": "Other common dishes are maafe , which is a rich, oily peanut-based sauce with meat that is served over white rice. Yassa is a delicious onion sauce that is often served over rice and chicken, or with deep fried fish yassa jen",
+      "where_to_try": "Look for yassa poulet at restaurants and markets in Senegal; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "yassa_jen",
+      "name": "yassa jen",
+      "category": "Local food",
+      "description": "Other common dishes are maafe , which is a rich, oily peanut-based sauce with meat that is served over white rice. Yassa is a delicious onion sauce that is often served over rice and chicken, yassa poulet or with deep fried fish",
+      "where_to_try": "Look for yassa jen at restaurants and markets in Senegal; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "thieboudienne",
+      "name": "thieboudienne",
+      "category": "Local food",
+      "description": "thieboudienne is listed as a local food in the cited cuisine reference. Recipes and ingredients vary by region and cook.",
+      "where_to_try": "Ask at local restaurants or markets; availability varies by region and season.",
+      "dietary_notes": "Ingredients and cross-contact vary by recipe and venue. Ask staff about allergens and preparation.",
+      "source_id": "sky_mate_editorial"
+    }
+  ],
+  "phrases": [
+    {
+      "id": "phrase_hello",
+      "category": "Basics",
+      "english": "Hello",
+      "translated": "Salamalekum (This is Arabic) / Response: Malekum Salaam",
+      "phonetic": "Salamalekum",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_hello_informal",
+      "category": "Basics",
+      "english": "Hello. ( informal )",
+      "translated": "( Ça va )French",
+      "phonetic": "Ça va",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_how_are_you",
+      "category": "Basics",
+      "english": "How are you?",
+      "translated": "Na'nga def?",
+      "phonetic": "?",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_fine_thank_you",
+      "category": "Basics",
+      "english": "Fine, thank you",
+      "translated": "Mangi fi rekk.",
+      "phonetic": "jama rek",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_what_is_your_name",
+      "category": "Basics",
+      "english": "What is your name?",
+      "translated": "Nanga tudd?",
+      "phonetic": "Nanga tudd?",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_my_name_is",
+      "category": "Basics",
+      "english": "My name is",
+      "translated": "Mangi tudd",
+      "phonetic": "Mangi tudd",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_thank_you",
+      "category": "Basics",
+      "english": "Thank you",
+      "translated": "Jere jef.",
+      "phonetic": " ",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_you_re_welcome",
+      "category": "Basics",
+      "english": "You're welcome",
+      "translated": "ñoku boku.",
+      "phonetic": " ",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_goodbye",
+      "category": "Basics",
+      "english": "Goodbye",
+      "translated": "Be benen yoon.",
+      "phonetic": "Means see you next time, or a la prochaine in French",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_see_you_very_soon",
+      "category": "Basics",
+      "english": "See you very soon",
+      "translated": "Leegi leegi",
+      "phonetic": "Leegi leegi",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_see_you_later",
+      "category": "Basics",
+      "english": "See you later",
+      "translated": "Ba ci kanam",
+      "phonetic": "Ba ci kanam",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_i_can_t_speak_wolof_well",
+      "category": "Basics",
+      "english": "I can't speak Wolof [well]",
+      "translated": "[ ].",
+      "phonetic": "[Man degguma ?????? ]",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    }
+  ],
+  "quizzes": [
+    {
+      "id": "senegal_country_quiz_v1",
+      "title": "Senegal Places and Phrases Quiz",
+      "difficulty": "easy",
+      "questions": [
+        {
+          "id": "senegal_q01",
+          "question": "Which destination is described this way: capital city",
+          "options": [
+            "Dakar",
+            "Saint-Louis",
+            "Thiès",
+            "Kaolack"
+          ],
+          "correct_index": 0,
+          "explanation": "Dakar: capital city"
+        },
+        {
+          "id": "senegal_q02",
+          "question": "Which destination is described this way: former capital of Senegal and French West Africa",
+          "options": [
+            "Kaolack",
+            "Saint-Louis",
+            "Ziguinchor",
+            "Tambacounda"
+          ],
+          "correct_index": 1,
+          "explanation": "Saint-Louis: former capital of Senegal and French West Africa"
+        },
+        {
+          "id": "senegal_q03",
+          "question": "Which destination is described this way: Thiès is listed as a destination in the country guide. Check current local visitor information before traveling.",
+          "options": [
+            "Kaolack",
+            "Tambacounda",
+            "Thiès",
+            "Touba"
+          ],
+          "correct_index": 2,
+          "explanation": "Thiès: Thiès is listed as a destination in the country guide. Check current local visitor information before traveling."
+        },
+        {
+          "id": "senegal_q04",
+          "question": "Which destination is described this way: Kaolack is listed as a destination in the country guide. Check current local visitor information before traveling.",
+          "options": [
+            "Ziguinchor",
+            "Tambacounda",
+            "Kafountine",
+            "Kaolack"
+          ],
+          "correct_index": 3,
+          "explanation": "Kaolack: Kaolack is listed as a destination in the country guide. Check current local visitor information before traveling."
+        },
+        {
+          "id": "senegal_q05",
+          "question": "Which destination is described this way: Ziguinchor is listed as a destination in the country guide. Check current local visitor information before traveling.",
+          "options": [
+            "Ziguinchor",
+            "Tambacounda",
+            "Touba",
+            "Kafountine"
+          ],
+          "correct_index": 0,
+          "explanation": "Ziguinchor: Ziguinchor is listed as a destination in the country guide. Check current local visitor information before traveling."
+        },
+        {
+          "id": "senegal_q06",
+          "question": "Which destination is described this way: Tambacounda is listed as a destination in the country guide. Check current local visitor information before traveling.",
+          "options": [
+            "Kafountine",
+            "Tambacounda",
+            "Kédougou",
+            "Podor"
+          ],
+          "correct_index": 1,
+          "explanation": "Tambacounda: Tambacounda is listed as a destination in the country guide. Check current local visitor information before traveling."
+        },
+        {
+          "id": "senegal_q07",
+          "question": "Which destination is described this way: center of Mouride religious brotherhood",
+          "options": [
+            "Kafountine",
+            "Podor",
+            "Touba",
+            "Palmarin"
+          ],
+          "correct_index": 2,
+          "explanation": "Touba: center of Mouride religious brotherhood"
+        },
+        {
+          "id": "senegal_q08",
+          "question": "Which destination is described this way: Kafountine is listed as a destination in the country guide. Check current local visitor information before traveling.",
+          "options": [
+            "Kédougou",
+            "Podor",
+            "Niokolo-Koba",
+            "Kafountine"
+          ],
+          "correct_index": 3,
+          "explanation": "Kafountine: Kafountine is listed as a destination in the country guide. Check current local visitor information before traveling."
+        },
+        {
+          "id": "senegal_q09",
+          "question": "Which destination is described this way: Kédougou is listed as a destination in the country guide. Check current local visitor information before traveling.",
+          "options": [
+            "Kédougou",
+            "Podor",
+            "Palmarin",
+            "Niokolo-Koba"
+          ],
+          "correct_index": 0,
+          "explanation": "Kédougou: Kédougou is listed as a destination in the country guide. Check current local visitor information before traveling."
+        },
+        {
+          "id": "senegal_q10",
+          "question": "Which destination is described this way: Ports and harbours : Matam, Podor , Richard Toll, Dakar, Palmarin",
+          "options": [
+            "Niokolo-Koba",
+            "Podor",
+            "Dakar",
+            "Saint-Louis"
+          ],
+          "correct_index": 1,
+          "explanation": "Podor: Ports and harbours : Matam, Podor , Richard Toll, Dakar, Palmarin"
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "id": "fact_01",
+      "topic": "Country context",
+      "fact": "Senegal has a tropical climate that is both hot and humid for much of the year. The rainy season, from May to November, has strong southeast winds while the dry season from December to April is dominated by the hot, but dry, harmattan wind. Lowlands are seasonally flooded and there are periodic droughts"
+    },
+    {
+      "id": "fact_02",
+      "topic": "Country context",
+      "fact": "Generally low, rolling, plains rising to foothills in the southeast with the highest point only 581 m near Nepen Diakha"
+    },
+    {
+      "id": "fact_03",
+      "topic": "Country context",
+      "fact": "The earliest known human settlement in Senegal existed over 350,000 years ago. The Stone Circles of Senegambia (now World Heritage Sites) may date back as far as the 3rd century BC. Not a lot is known about the earliest civilizations, but there were many paleolithic and neolithic civilizations around the Senegal River"
+    },
+    {
+      "id": "fact_04",
+      "topic": "Country context",
+      "fact": "The Tekrur Kingdom (Tekrour), formed around the Senegal River in Futa Toro (Fouta Toro), is one of the earliest recorded Sub-Saharan kingdoms. Although the exact formation date is unknown, historians believe it began in the early 9th century, around the same time as the Ghana Empire formed in the east. Parts of eastern Senegal were ruled by the Ghana Empire as it expanded but Tekrur was more"
+    },
+    {
+      "id": "fact_05",
+      "topic": "Country context",
+      "fact": "The Wolof Empire (Djolof) was formed in the 13th century from many smaller states to the south of Tekrur as a tributary state of the Mali Empire. Unlike their northern neighbors, they were not converted to Islam; they were animists. The Tekrur Kingdom was weak by this time, so the rising Wolof and Mali Empires exercised heavy influence over them (the Mali Empire also considered Tekrur to be a"
+    },
+    {
+      "id": "fact_06",
+      "topic": "Country context",
+      "fact": "The Portuguese were the first Europeans to arrive in Senegal at Goree Island in 1444. They were searching for a new spice route to India but soon established ports in Goree and on the Cap-Vert Peninsula (present-day Dakar ). The Wolof and Portuguese established trade relations, providing wealth to the empire. Europeans paid well for war captives, who they sent off as slaves, and the natives were"
+    },
+    {
+      "id": "fact_07",
+      "topic": "Country context",
+      "fact": "While profits were great in the beginning, the Atlantic slave trade soon crippled the empire as the Cayor Kingdom separated from the Wolof in 1549 and the Sine Kingdom became independent in 1550, cutting the Wolof off from the coast and from trade and business with the Portuguese. Along with internal problems, the Wolof were also plagued by outside problems. As a former tributary state of the"
+    },
+    {
+      "id": "fact_08",
+      "topic": "Country context",
+      "fact": "The location and success of trade in Senegal made it a hot commodity among Europeans. The Portuguese, British, French and Dutch all wanted the territory, particularly Goree Island. In 1588 the Dutch were able to overtake the Portuguese and expanded trade. France established its first post in Saint-Louis . The Dutch and French were both keen to take control of the other's territory, and fears of"
+    }
+  ],
+  "hotels": [
+    {
+      "id": "base_dakar",
+      "name": "Suggested base area: Dakar",
+      "neighborhood": "Dakar",
+      "tier": "Area suggestion, not a hotel listing",
+      "price_night": "Rates and availability vary by property; check providers directly.",
+      "description": "Dakar is one of the guide-listed cities to consider as a base. Compare location, transport and current reviews.",
+      "tips": "Verify current prices and availability with the property or booking provider."
+    },
+    {
+      "id": "base_saint_louis",
+      "name": "Suggested base area: Saint-Louis",
+      "neighborhood": "Saint-Louis",
+      "tier": "Area suggestion, not a hotel listing",
+      "price_night": "Rates and availability vary by property; check providers directly.",
+      "description": "Saint-Louis is one of the guide-listed cities to consider as a base. Compare location, transport and current reviews.",
+      "tips": "Verify current prices and availability with the property or booking provider."
+    },
+    {
+      "id": "base_thies",
+      "name": "Suggested base area: Thiès",
+      "neighborhood": "Thiès",
+      "tier": "Area suggestion, not a hotel listing",
+      "price_night": "Rates and availability vary by property; check providers directly.",
+      "description": "Thiès is one of the guide-listed cities to consider as a base. Compare location, transport and current reviews.",
+      "tips": "Verify current prices and availability with the property or booking provider."
+    }
+  ],
+  "airports": [],
+  "content_sources": [
+    {
+      "id": "wikivoyage_country",
+      "title": "Wikivoyage: Senegal country guide and revision history",
+      "publisher": "Wikivoyage contributors",
+      "url": "https://en.wikivoyage.org/wiki/Senegal",
+      "history_url": "https://en.wikivoyage.org/w/index.php?title=Senegal&action=history",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "changes_made": "Selected entries and descriptions were shortened and structured into an offline guide.",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "wikivoyage_phrasebook",
+      "title": "Wikivoyage phrasebook: Wolof phrasebook",
+      "publisher": "Wikivoyage contributors",
+      "url": "https://en.wikivoyage.org/wiki/Wolof_phrasebook",
+      "history_url": "https://en.wikivoyage.org/w/index.php?title=Wolof_phrasebook&action=history",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "changes_made": "Selected phrasebook entries were shortened and structured for offline use.",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "image_dakar",
+      "title": "Wikimedia Commons image: Pollution Dakar.jpg",
+      "publisher": "Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:Pollution_Dakar.jpg",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "country_metadata_reference",
+      "title": "CountryInfo and pycountry reference data",
+      "publisher": "CountryInfo contributors; pycountry contributors",
+      "url": "https://github.com/porimol/countryinfo",
+      "history_url": "https://github.com/porimol/countryinfo/commits/main",
+      "license": "CountryInfo MIT; ISO reference values from pycountry",
+      "changes_made": "Country currency code, language code and timezone fields copied from packaged reference data; confirm before travel."
+    },
+    {
+      "id": "image_ceebu_jen",
+      "title": "Wikimedia Commons image: Ceebu jen, Senegalese cuisine.JPG",
+      "publisher": "Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:Ceebu_jen,_Senegalese_cuisine.JPG",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "sky_mate_editorial",
+      "title": "SkyMate editorial food entries",
+      "publisher": "SkyMate",
+      "changes_made": "Original short food guide entries; descriptions avoid venue, price and recipe claims.",
+      "checked_on": "2026-12-10"
+    }
+  ]
+}
