@@ -3,15 +3,15 @@
 [![Architecture: Offline-First](https://img.shields.io/badge/Architecture-Offline--First-sky)](https://github.com)
 [![Platform](https://img.shields.io/badge/Platform-Web%20PWA%20%7C%20Flutter%20source-indigo)](https://github.com)
 [![AI Engine](https://img.shields.io/badge/AI-SQLite%20FTS5%20%2B%20BM25-emerald)](https://github.com)
-[![Coverage](https://img.shields.io/badge/Offline%20guides-8%20curated-amber)](https://github.com)
+[![Coverage](https://img.shields.io/badge/Offline%20country%20guides-195-amber)](https://github.com)
 
-> **SkyMate** is an offline-first travel-guide project with a web PWA and Flutter mobile source. Eight curated destination guides, planning tools, phrases, and quizzes are bundled for offline use. Photos and server sync may require a connection. Android and iOS release builds still need platform setup and device testing.
+> **SkyMate** is an offline-first travel-guide project with a web PWA and Flutter mobile app. The Android app bundles 195 country guides plus 10 city and regional guides, including their SQLite search data and available photos. Search and open a destination without downloading its guide first; Copilot answers from the selected offline guide. Network access is needed only for sync or optional updates.
 
 ---
 
 ## 🎯 The Core Philosophy: "The 35,000 FT Airplane Test"
 Unlike standard travel apps that freeze or display blank cached screens without connectivity:
-1. **Modular On-Demand Packages (`.skypack`):** Travelers pre-cache lightweight (~150 KB) SQLite bundles before departure rather than burdening device storage with 50+ GB of worldwide data.
+1. **Bundled Offline Guides:** Country and city guides, SQLite search databases, and available photos ship inside the Android app so travellers can open destinations without downloading packs separately.
 2. **True In-Flight Autonomy:** Sub-10ms lexical BM25 retrieval over SQLite FTS5 virtual tables delivers instant contextual Q&A, localized etiquette rules, phrase phonetics, and interactive trivia with **0 ms network latency**.
 3. **Local-First Idempotency:** An append-only event queue captures user interactions (saved wishlist places, quiz streaks, itinerary changes) and reconciles them with the server upon landing with UUID deduplication.
 4. **Custom Trip Drafts:** Travelers can create a personal workspace for another destination, but it does not automatically create verified local facts or a curated offline guide.
@@ -20,7 +20,7 @@ Unlike standard travel apps that freeze or display blank cached screens without 
 
 ## 🌍 Supported Global Destinations
 
-SkyMate currently comes with eight curated city guides across eight countries. Other destinations can be saved as personal trip drafts; curated guides for additional countries and cities need to be researched, authored, and added as packs before SkyMate can claim offline coverage there.
+The Flutter app includes offline packages for **195 countries** and **10 city or regional destinations**. The eight featured city guides below remain available as quick picks; use **Search all countries and Indian states** to open any bundled country guide. The package index and mobile assets are generated from `shared/packages`.
 
 | Flag & Destination | Country / State | Pre-Compiled Package ID | Flight Route | Offline Features Included |
 | :--- | :--- | :--- | :--- | :--- |
@@ -33,7 +33,7 @@ SkyMate currently comes with eight curated city guides across eight countries. O
 | 🇮🇳 **Goa** | Goa State, India | `goa_in_v1.sqlite` | `6E-621 (DEL → GOI)` | Basilica Bom Jesus, Beach Shacks, Goan Fish Curry, Susegad lifestyle |
 | 🇬🇧 **London** | United Kingdom | `london_uk_v1.sqlite` | `BA-178 (JFK → LHR)` | Big Ben, Tower of London, Fish & Chips, Tube escalator etiquette |
 
-The long-term catalog can expand toward the 195 countries commonly counted as 193 UN members plus two UN observer states. Internal states, provinces, and territories do not have one global total; they should be treated as regional destinations where travelers need them. New guides should be released in reviewed, downloadable packs rather than presented as covered before their content is ready.
+The country guide catalog covers 195 destinations. Subnational regions are separate packages where content is available; state and province counts vary by country and do not have one global total.
 
 ---
 
@@ -78,9 +78,10 @@ skymate/
 │   ├── web/                              # In-flight Web Cockpit (Tailwind + JS)
 │   │   ├── index.html                    # Dark glassmorphic cockpit UI
 │   │   └── app.js                        # Multi-destination engine & offline cache
-│   └── mobile/                           # Native Flutter Mobile Application
-│       ├── lib/main.dart                 # Cross-platform mobile shell
-│       └── lib/core/database/            # Drift / sqflite offline storage
+ │   └── mobile/                           # Native Flutter Mobile Application
+ │       ├── lib/main.dart                 # Cross-platform mobile shell
+ │       ├── assets/packages/guides/       # Bundled manifests, databases, and photos
+ │       └── scripts/bundle-guides.js      # Rebuild mobile assets from shared packages
 ├── backend/
 │   ├── app/
 │   │   ├── schemas/sync.py               # Pydantic models for sync events
@@ -94,15 +95,9 @@ skymate/
 │   └── test_api.py                       # Backend API test suite
 └── shared/
     ├── content-schemas/                  # JSON Schema draft-07 contract
-    └── packages/                         # Pre-compiled .skypack SQLite bundles
-        ├── tokyo/                        # tokyo_jp_v1.sqlite
-        ├── paris/                        # paris_fr_v1.sqlite
-        ├── nyc/                          # nyc_us_v1.sqlite
-        ├── bali/                         # bali_id_v1.sqlite
-        ├── rome/                         # rome_it_v1.sqlite
-        ├── dubai/                        # dubai_ae_v1.sqlite
-        ├── goa/                          # goa_in_v1.sqlite
-        └── london/                       # london_uk_v1.sqlite
+    └── packages/                         # Published destination guide packages
+        ├── index.json                    # Searchable guide catalog
+        └── ...                           # Country, city, and regional guides
 ```
 
 ---

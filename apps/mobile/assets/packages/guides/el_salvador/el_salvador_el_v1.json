@@ -1,0 +1,730 @@
+{
+  "manifest": {
+    "package_id": "el_salvador_el_v1",
+    "destination_id": "el_salvador",
+    "name": "El Salvador",
+    "country": "El Salvador",
+    "region": null,
+    "coverage_scope": "country",
+    "version": 3,
+    "schema_version": "1.0.0",
+    "created_at": "2026-12-10T00:00:00Z",
+    "size_bytes": 135168,
+    "checksum_sha256": "bc486dcde6b7a70ca329d61589ee6d27dd95c86a887684574a22929331030878",
+    "checksum_file": "el_salvador_el_v1.sqlite",
+    "capabilities": {
+      "offline_fts": true,
+      "offline_maps": true,
+      "audio_phrases": false
+    },
+    "content_license": "CC BY-SA 4.0 for reused Wikivoyage text; see content_sources for attribution and history links."
+  },
+  "overview": {
+    "tagline": "El Salvador: country-wide travel guide",
+    "summary": "El Salvador has many natural riches, such as beautiful and secluded beaches on the Pacific coast of Central America , majestic forests in the mountains and striking volcanoes. The countryside of El Salvador is breathtaking, with volcanoes and mountains offering \"green\" adventurers exactly what they are looking for. Many environmentally-oriented community-based organizations promote eco-tourism",
+    "currency": {
+      "name": "El Salvador Colon",
+      "code": "SVC",
+      "symbol": "—",
+      "tipping_culture": "Tipping customs vary by service and region; check the bill and ask locally."
+    },
+    "language": "Spanish",
+    "timezone": "UTC−06:00",
+    "emergency_numbers": {},
+    "cultural_dos_and_donts": {
+      "dos": [
+        "Follow posted guidance at cultural, religious and protected sites.",
+        "Ask permission before photographing people or private places."
+      ],
+      "donts": [
+        "Do not enter sacred, protected or private areas without permission.",
+        "Check current local travel and safety guidance before setting out."
+      ]
+    }
+  },
+  "landmarks": [
+    {
+      "id": "san_salvador",
+      "name": "San Salvador",
+      "category": "City in the country guide",
+      "neighborhood": "El Salvador",
+      "description": "is the capital and largest city of El Salvador, approximately in the center of the country in a valley near the base of the San Salvador volcano. The city has a long history, with origins dating back to the Spanish conquest of the Pipil tribes",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "El Salvador",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 13.697597,
+        "lng": -89.191156
+      },
+      "image_asset": "assets/packages/guides/el_salvador/images/san_salvador.webp",
+      "image_author": "ByCrcg1",
+      "image_license": "CC BY-SA 4.0",
+      "image_license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "image_source_url": "https://commons.wikimedia.org/wiki/File:San_Salvador_2023.jpg",
+      "image_credit": "ByCrcg1, CC BY-SA 4.0; “San Salvador 2023.jpg” — https://commons.wikimedia.org/wiki/File:San_Salvador_2023.jpg; license: https://creativecommons.org/licenses/by-sa/4.0"
+    },
+    {
+      "id": "la_libertad",
+      "name": "La Libertad",
+      "category": "City in the country guide",
+      "neighborhood": "El Salvador",
+      "description": "is El Salvador's surfing beach",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "El Salvador",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 13.488806,
+        "lng": -89.319142
+      }
+    },
+    {
+      "id": "santa_ana",
+      "name": "Santa Ana",
+      "category": "City in the country guide",
+      "neighborhood": "El Salvador",
+      "description": "is the second largest city of El Salvador and a very important one in terms of agriculture and coffee production (coffee plantations, called fincas, cover much of the surrounding land outside of town and up the hills)",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "El Salvador",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 13.994744,
+        "lng": -89.556608
+      }
+    },
+    {
+      "id": "san_miguel",
+      "name": "San Miguel",
+      "category": "City in the country guide",
+      "neighborhood": "El Salvador",
+      "description": "is the third largest city in El Salvador and a center of agriculture and production. It is less cosmopolitan than the capital San Salvador in the West but the surrounding areas of San Miguel are very beautiful with many beaches around the city",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "El Salvador",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 13.480358,
+        "lng": -88.177222
+      }
+    },
+    {
+      "id": "acajutla",
+      "name": "Acajutla",
+      "category": "City in the country guide",
+      "neighborhood": "El Salvador",
+      "description": "is a popular seaside city in the western part of the country. Popular among tourists for bodysurfing",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "El Salvador",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 13.589767,
+        "lng": -89.829764
+      }
+    },
+    {
+      "id": "ahuachapan",
+      "name": "Ahuachapán",
+      "category": "City in the country guide",
+      "neighborhood": "El Salvador",
+      "description": "is a relatively small city situated near the Guatemalan border",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "El Salvador",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 13.923389,
+        "lng": -89.846294
+      }
+    },
+    {
+      "id": "santa_tecla",
+      "name": "Santa Tecla",
+      "category": "City in the country guide",
+      "neighborhood": "El Salvador",
+      "description": "claims to be the country's second largest city, though it's really just a rather ordinary suburb of San Salvador",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "El Salvador",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 13.673722,
+        "lng": -89.288597
+      }
+    },
+    {
+      "id": "suchitoto",
+      "name": "Suchitoto",
+      "category": "City in the country guide",
+      "neighborhood": "El Salvador",
+      "description": "is an important tourist destination partly due to its well-conserved colonial architecture and cobblestone roads that provide a sense of Spanish colonial living",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "El Salvador",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 13.936692,
+        "lng": -89.025936
+      }
+    },
+    {
+      "id": "san_francisco_gotera",
+      "name": "San Francisco Gotera",
+      "category": "City in the country guide",
+      "neighborhood": "El Salvador",
+      "description": "is a small city in Eastern El Salvador",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "El Salvador",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 13.695183,
+        "lng": -88.106075
+      }
+    },
+    {
+      "id": "el_pital",
+      "name": "El Pital",
+      "category": "Region in the country guide",
+      "neighborhood": "El Salvador",
+      "description": "(highest mountain in El Salvador) and its rural life",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "El Salvador",
+        "region",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 14.383333,
+        "lng": -89.116667
+      }
+    },
+    {
+      "id": "los_volcanes_national_park",
+      "name": "Los Volcanes National Park",
+      "category": "Region in the country guide",
+      "neighborhood": "El Salvador",
+      "description": "(also known as Cerro Verde )",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "El Salvador",
+        "region",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 13.8272,
+        "lng": -89.6233
+      }
+    },
+    {
+      "id": "el_imposible_national_park",
+      "name": "El Imposible National Park",
+      "category": "Region in the country guide",
+      "neighborhood": "El Salvador",
+      "description": "El Imposible National Park is listed as a destination in the country guide. Check current local visitor information before traveling.",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "El Salvador",
+        "region",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 13.841667,
+        "lng": -89.9575
+      }
+    }
+  ],
+  "foods": [
+    {
+      "id": "pupusa",
+      "name": "Pupusa",
+      "category": "Local food",
+      "description": "The typical Salvadoran diet includes lots of rice and beans, seafood (particularly among those who live on the coast), and the most common Salvadoran dish, the famous , a round corn tortilla filled with cheese and other elements, usually chicharon (shredded pork meat). It's widely agreed that the best pupusas in the country can be bought in Olocuilta, which you can get to along the highway on the way to the Comalapa",
+      "where_to_try": "Look for Pupusa at restaurants and markets in El Salvador; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country",
+      "image_asset": "assets/packages/guides/el_salvador/images/pupusa.webp",
+      "image_author": "JMRAFFi",
+      "image_license": "CC BY-SA 4.0",
+      "image_license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "image_source_url": "https://commons.wikimedia.org/wiki/File:La_pupusa_mas_grande_El_Salvador.jpg",
+      "image_credit": "JMRAFFi, CC BY-SA 4.0; “La pupusa mas grande El Salvador.jpg” — https://commons.wikimedia.org/wiki/File:La_pupusa_mas_grande_El_Salvador.jpg; license: https://creativecommons.org/licenses/by-sa/4.0"
+    },
+    {
+      "id": "sopa_de_pata",
+      "name": "Sopa de pata",
+      "category": "Local food",
+      "description": "Sopa de pata is listed as a local food in the cited cuisine reference. Recipes and ingredients vary by region and cook.",
+      "where_to_try": "Ask at local restaurants or markets; availability varies by region and season.",
+      "dietary_notes": "Ingredients and cross-contact vary by recipe and venue. Ask staff about allergens and preparation.",
+      "source_id": "wikipedia_cuisine"
+    },
+    {
+      "id": "sopa_de_res",
+      "name": "Sopa de res",
+      "category": "Local food",
+      "description": "Sopa de res is listed as a local food in the cited cuisine reference. Recipes and ingredients vary by region and cook.",
+      "where_to_try": "Ask at local restaurants or markets; availability varies by region and season.",
+      "dietary_notes": "Ingredients and cross-contact vary by recipe and venue. Ask staff about allergens and preparation.",
+      "source_id": "wikipedia_cuisine"
+    },
+    {
+      "id": "gallo_en_chicha",
+      "name": "Gallo en chicha",
+      "category": "Local food",
+      "description": "Gallo en chicha is listed as a local food in the cited cuisine reference. Recipes and ingredients vary by region and cook.",
+      "where_to_try": "Ask at local restaurants or markets; availability varies by region and season.",
+      "dietary_notes": "Ingredients and cross-contact vary by recipe and venue. Ask staff about allergens and preparation.",
+      "source_id": "wikipedia_cuisine"
+    },
+    {
+      "id": "dulce_de_tapa",
+      "name": "dulce de tapa",
+      "category": "Local food",
+      "description": "dulce de tapa is listed as a local food in the cited cuisine reference. Recipes and ingredients vary by region and cook.",
+      "where_to_try": "Ask at local restaurants or markets; availability varies by region and season.",
+      "dietary_notes": "Ingredients and cross-contact vary by recipe and venue. Ask staff about allergens and preparation.",
+      "source_id": "wikipedia_cuisine"
+    },
+    {
+      "id": "sopa_de_pescado",
+      "name": "Sopa de pescado",
+      "category": "Local food",
+      "description": "Sopa de pescado is listed as a local food in the cited cuisine reference. Recipes and ingredients vary by region and cook.",
+      "where_to_try": "Ask at local restaurants or markets; availability varies by region and season.",
+      "dietary_notes": "Ingredients and cross-contact vary by recipe and venue. Ask staff about allergens and preparation.",
+      "source_id": "wikipedia_cuisine"
+    },
+    {
+      "id": "sopa_de_pollo",
+      "name": "Sopa de pollo",
+      "category": "Local food",
+      "description": "Sopa de pollo is listed as a local food in the cited cuisine reference. Recipes and ingredients vary by region and cook.",
+      "where_to_try": "Ask at local restaurants or markets; availability varies by region and season.",
+      "dietary_notes": "Ingredients and cross-contact vary by recipe and venue. Ask staff about allergens and preparation.",
+      "source_id": "wikipedia_cuisine"
+    },
+    {
+      "id": "consomm",
+      "name": "consommé",
+      "category": "Local food",
+      "description": "consommé is listed as a local food in the cited cuisine reference. Recipes and ingredients vary by region and cook.",
+      "where_to_try": "Ask at local restaurants or markets; availability varies by region and season.",
+      "dietary_notes": "Ingredients and cross-contact vary by recipe and venue. Ask staff about allergens and preparation.",
+      "source_id": "wikipedia_cuisine"
+    }
+  ],
+  "phrases": [
+    {
+      "id": "phrase_ai_ay",
+      "category": "Travel basics",
+      "english": "ai, ay",
+      "translated": "like 'eye': baile",
+      "phonetic": "baile",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_ei_ey",
+      "category": "Travel basics",
+      "english": "ei, ey",
+      "translated": "like 'ay' in \"say\": reina, rey.",
+      "phonetic": "reina, rey",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_don_t_smoke",
+      "category": "Basics",
+      "english": "DON'T SMOKE",
+      "translated": "No fumar/fume",
+      "phonetic": "noh foo-MAHR/FOO-meh",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_leave_me_alone",
+      "category": "Problems",
+      "english": "Leave me alone",
+      "translated": "Déjame en paz.",
+      "phonetic": "DEH-hah-meh ehn PAHS",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_don_t_touch_me",
+      "category": "Problems",
+      "english": "Don't touch me!",
+      "translated": "¡No me toques!",
+      "phonetic": "noh meh TOH-kehs!",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_i_ll_call_the_police",
+      "category": "Problems",
+      "english": "I'll call the police",
+      "translated": "Llamaré a la policía.",
+      "phonetic": "yah-mah-REH ah lah poh-lee-SEE-ah",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_stop_thief",
+      "category": "Problems",
+      "english": "Stop! Thief!",
+      "translated": "¡Alto, ladrón!",
+      "phonetic": "AHL-toh, lah-DROHN!",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_i_need_help",
+      "category": "Problems",
+      "english": "I need help",
+      "translated": "Necesito ayuda.",
+      "phonetic": "neh-seh-SEE-toh ah-YOO-dah",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_it_s_an_emergency",
+      "category": "Problems",
+      "english": "It's an emergency",
+      "translated": "Es una emergencia.",
+      "phonetic": "ehs OO-nah eh-mehr-HEHN-syah",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_i_m_lost",
+      "category": "Problems",
+      "english": "I'm lost",
+      "translated": "Estoy perdido/a",
+      "phonetic": "ehs-TOY pehr-DEE-doh/dah",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_i_lost_my_purse_handbag",
+      "category": "Problems",
+      "english": "I lost my purse/handbag",
+      "translated": "Perdí mi bolsa/bolso/cartera.",
+      "phonetic": "pehr-DEE mee BOHL-sah / BOHL-soh / kahr-TEH-rah",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_i_lost_my_wallet",
+      "category": "Problems",
+      "english": "I lost my wallet",
+      "translated": "Perdí la cartera/billetera.",
+      "phonetic": "pehr-DEE lah kahr-TEH-rah / bee-yeh-TEH-rah",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    }
+  ],
+  "quizzes": [
+    {
+      "id": "el_salvador_country_quiz_v1",
+      "title": "El Salvador Places and Phrases Quiz",
+      "difficulty": "easy",
+      "questions": [
+        {
+          "id": "el_salvador_q01",
+          "question": "Which destination is described this way: is the capital and largest city of El Salvador, approximately in the center of the country in a valley near the base of the San Salvador volcano. The city has a long history, with origins dating back to the Spanish conquest of the Pipil tribes",
+          "options": [
+            "San Salvador",
+            "La Libertad",
+            "Santa Ana",
+            "San Miguel"
+          ],
+          "correct_index": 0,
+          "explanation": "San Salvador: is the capital and largest city of El Salvador, approximately in the center of the country in a valley near the base of the San Salvador volcano. The city has a long history, with origins dating back to the Spanish conquest of the Pipil tribes"
+        },
+        {
+          "id": "el_salvador_q02",
+          "question": "Which destination is described this way: is El Salvador's surfing beach",
+          "options": [
+            "San Miguel",
+            "La Libertad",
+            "Acajutla",
+            "Ahuachapán"
+          ],
+          "correct_index": 1,
+          "explanation": "La Libertad: is El Salvador's surfing beach"
+        },
+        {
+          "id": "el_salvador_q03",
+          "question": "Which destination is described this way: is the second largest city of El Salvador and a very important one in terms of agriculture and coffee production (coffee plantations, called fincas, cover much of the surrounding land outside of town and up the hills)",
+          "options": [
+            "San Miguel",
+            "Ahuachapán",
+            "Santa Ana",
+            "Santa Tecla"
+          ],
+          "correct_index": 2,
+          "explanation": "Santa Ana: is the second largest city of El Salvador and a very important one in terms of agriculture and coffee production (coffee plantations, called fincas, cover much of the surrounding land outside of town and up the hills)"
+        },
+        {
+          "id": "el_salvador_q04",
+          "question": "Which destination is described this way: is the third largest city in El Salvador and a center of agriculture and production. It is less cosmopolitan than the capital San Salvador in the West but the surrounding areas of San Miguel are very beautiful with many beaches around the city",
+          "options": [
+            "Acajutla",
+            "Ahuachapán",
+            "Suchitoto",
+            "San Miguel"
+          ],
+          "correct_index": 3,
+          "explanation": "San Miguel: is the third largest city in El Salvador and a center of agriculture and production. It is less cosmopolitan than the capital San Salvador in the West but the surrounding areas of San Miguel are very beautiful with many beaches around the city"
+        },
+        {
+          "id": "el_salvador_q05",
+          "question": "Which destination is described this way: is a popular seaside city in the western part of the country. Popular among tourists for bodysurfing",
+          "options": [
+            "Acajutla",
+            "Ahuachapán",
+            "Santa Tecla",
+            "Suchitoto"
+          ],
+          "correct_index": 0,
+          "explanation": "Acajutla: is a popular seaside city in the western part of the country. Popular among tourists for bodysurfing"
+        },
+        {
+          "id": "el_salvador_q06",
+          "question": "Which destination is described this way: is a relatively small city situated near the Guatemalan border",
+          "options": [
+            "Suchitoto",
+            "Ahuachapán",
+            "San Francisco Gotera",
+            "El Pital"
+          ],
+          "correct_index": 1,
+          "explanation": "Ahuachapán: is a relatively small city situated near the Guatemalan border"
+        },
+        {
+          "id": "el_salvador_q07",
+          "question": "Which destination is described this way: claims to be the country's second largest city, though it's really just a rather ordinary suburb of San Salvador",
+          "options": [
+            "Suchitoto",
+            "El Pital",
+            "Santa Tecla",
+            "Los Volcanes National Park"
+          ],
+          "correct_index": 2,
+          "explanation": "Santa Tecla: claims to be the country's second largest city, though it's really just a rather ordinary suburb of San Salvador"
+        },
+        {
+          "id": "el_salvador_q08",
+          "question": "Which destination is described this way: is an important tourist destination partly due to its well-conserved colonial architecture and cobblestone roads that provide a sense of Spanish colonial living",
+          "options": [
+            "San Francisco Gotera",
+            "El Pital",
+            "El Imposible National Park",
+            "Suchitoto"
+          ],
+          "correct_index": 3,
+          "explanation": "Suchitoto: is an important tourist destination partly due to its well-conserved colonial architecture and cobblestone roads that provide a sense of Spanish colonial living"
+        },
+        {
+          "id": "el_salvador_q09",
+          "question": "Which destination is described this way: is a small city in Eastern El Salvador",
+          "options": [
+            "San Francisco Gotera",
+            "El Pital",
+            "Los Volcanes National Park",
+            "El Imposible National Park"
+          ],
+          "correct_index": 0,
+          "explanation": "San Francisco Gotera: is a small city in Eastern El Salvador"
+        },
+        {
+          "id": "el_salvador_q10",
+          "question": "Which destination is described this way: (highest mountain in El Salvador) and its rural life",
+          "options": [
+            "El Imposible National Park",
+            "El Pital",
+            "San Salvador",
+            "La Libertad"
+          ],
+          "correct_index": 1,
+          "explanation": "El Pital: (highest mountain in El Salvador) and its rural life"
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "id": "fact_01",
+      "topic": "Country context",
+      "fact": "The country sits between Guatemala , to the northwest, and Honduras , to the northeast"
+    },
+    {
+      "id": "fact_02",
+      "topic": "Country context",
+      "fact": "Although El Salvador only covers an area of about 21,040 km 2 (the smallest country in Central America), it is the most densely populated. El Salvador is home to more than 6,500,000 people. It is divided into 14 sections called departamentos . It has 25 volcanoes, 14 lakes, and four large cities and is divided in to East, Central and West with the capital San Salvador in the central region, Santa"
+    },
+    {
+      "id": "fact_03",
+      "topic": "Country context",
+      "fact": "The civilization of El Salvador dates from the pre-Columbian time, around 1500 B.C., according to evidence provided by the ancient structures of Tazumal in Chalchuapa"
+    },
+    {
+      "id": "fact_04",
+      "topic": "Country context",
+      "fact": "The Spanish Admiral Andrés Niño led an expedition to Central America and disembarked on the Island Meanguera, located in the Gulf of Fonseca, on May 31st, 1522. This was the first Salvadoran territory visited by the Spaniards. In June 1524, Spanish Captain Pedro de Alvarado began a predatory war against the native tribes of Cuzcatlán. During 17 days of bloody battles many natives and Spaniards"
+    },
+    {
+      "id": "fact_05",
+      "topic": "Country context",
+      "fact": "Towards the end of 1810, the criollos (European descendant people born in the Spanish colonies) who had long been excluded from most real power in the colonies, wanted to overthrow the tiny elite of peninsulares (people born in mainland Spain) and the colonial administration. The moment to fight for independence from Spain arrived at dawn on November 5th, 1811, when the Salvadoran priest, Jose"
+    },
+    {
+      "id": "fact_06",
+      "topic": "Country context",
+      "fact": "While independence brought more political participation (at least in theory) to the (white) land-holding elites and urban middle class, the indigenous population didn't benefit at all and in fact continued to be disenfranchised and dispossessed even more. By 1900 over 90% of the land was in the hand of just 0.01% of the population, a situation that would prove to threaten the country's political"
+    },
+    {
+      "id": "fact_07",
+      "topic": "Country context",
+      "fact": "The fraudulent elections of January 1932 were the detonating factor of the social outbreak. Several voting sites were suspended in populations in which the Communist Party had a strong presence. A new insurrection began. After two frustrated assaults on the Cuartel de Caballería (Cavalry Quarters) were conducted by the rebel forces, the government ordered martial law. Strict censorship of the"
+    },
+    {
+      "id": "fact_08",
+      "topic": "Country context",
+      "fact": "Over the next decades, many coups d'états followed, including the one that overthrew General Maximiliano Hernández Martínez"
+    }
+  ],
+  "hotels": [
+    {
+      "id": "base_san_salvador",
+      "name": "Suggested base area: San Salvador",
+      "neighborhood": "San Salvador",
+      "tier": "Area suggestion, not a hotel listing",
+      "price_night": "Rates and availability vary by property; check providers directly.",
+      "description": "San Salvador is one of the guide-listed cities to consider as a base. Compare location, transport and current reviews.",
+      "tips": "Verify current prices and availability with the property or booking provider."
+    },
+    {
+      "id": "base_la_libertad",
+      "name": "Suggested base area: La Libertad",
+      "neighborhood": "La Libertad",
+      "tier": "Area suggestion, not a hotel listing",
+      "price_night": "Rates and availability vary by property; check providers directly.",
+      "description": "La Libertad is one of the guide-listed cities to consider as a base. Compare location, transport and current reviews.",
+      "tips": "Verify current prices and availability with the property or booking provider."
+    },
+    {
+      "id": "base_santa_ana",
+      "name": "Suggested base area: Santa Ana",
+      "neighborhood": "Santa Ana",
+      "tier": "Area suggestion, not a hotel listing",
+      "price_night": "Rates and availability vary by property; check providers directly.",
+      "description": "Santa Ana is one of the guide-listed cities to consider as a base. Compare location, transport and current reviews.",
+      "tips": "Verify current prices and availability with the property or booking provider."
+    }
+  ],
+  "airports": [],
+  "content_sources": [
+    {
+      "id": "wikivoyage_country",
+      "title": "Wikivoyage: El Salvador country guide and revision history",
+      "publisher": "Wikivoyage contributors",
+      "url": "https://en.wikivoyage.org/wiki/El_Salvador",
+      "history_url": "https://en.wikivoyage.org/w/index.php?title=El_Salvador&action=history",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "changes_made": "Selected entries and descriptions were shortened and structured into an offline guide.",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "wikivoyage_phrasebook",
+      "title": "Wikivoyage phrasebook: Spanish phrasebook",
+      "publisher": "Wikivoyage contributors",
+      "url": "https://en.wikivoyage.org/wiki/Spanish_phrasebook",
+      "history_url": "https://en.wikivoyage.org/w/index.php?title=Spanish_phrasebook&action=history",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "changes_made": "Selected phrasebook entries were shortened and structured for offline use.",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "image_san_salvador",
+      "title": "Wikimedia Commons image: San Salvador 2023.jpg",
+      "publisher": "Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:San_Salvador_2023.jpg",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "country_metadata_reference",
+      "title": "CountryInfo and pycountry reference data",
+      "publisher": "CountryInfo contributors; pycountry contributors",
+      "url": "https://github.com/porimol/countryinfo",
+      "history_url": "https://github.com/porimol/countryinfo/commits/main",
+      "license": "CountryInfo MIT; ISO reference values from pycountry",
+      "changes_made": "Country currency code, language code and timezone fields copied from packaged reference data; confirm before travel."
+    },
+    {
+      "id": "wikipedia_cuisine",
+      "title": "Wikipedia: Salvadoran cuisine",
+      "publisher": "Wikipedia contributors",
+      "url": "https://en.wikipedia.org/wiki/Salvadoran_cuisine",
+      "history_url": "https://en.wikipedia.org/w/index.php?title=Salvadoran_cuisine&action=history",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "changes_made": "Selected local dish names were structured for the offline guide.",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "image_pupusa",
+      "title": "Wikimedia Commons image: La pupusa mas grande El Salvador.jpg",
+      "publisher": "Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:La_pupusa_mas_grande_El_Salvador.jpg",
+      "checked_on": "2026-12-10"
+    }
+  ]
+}

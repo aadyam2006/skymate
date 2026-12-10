@@ -1,0 +1,734 @@
+{
+  "manifest": {
+    "package_id": "syria_sy_v1",
+    "destination_id": "syria",
+    "name": "Syria",
+    "country": "Syria",
+    "region": null,
+    "coverage_scope": "country",
+    "version": 3,
+    "schema_version": "1.0.0",
+    "created_at": "2026-12-10T00:00:00Z",
+    "size_bytes": 131072,
+    "checksum_sha256": "7aa6d586409c519d37e92fd189a85603a9db9a02978badfc2d13c1b0874ca1af",
+    "checksum_file": "syria_sy_v1.sqlite",
+    "capabilities": {
+      "offline_fts": true,
+      "offline_maps": true,
+      "audio_phrases": false
+    },
+    "content_license": "CC BY-SA 4.0 for reused Wikivoyage text; see content_sources for attribution and history links."
+  },
+  "overview": {
+    "tagline": "Syria: country-wide travel guide",
+    "summary": "Syria ( Arabic : الجمهوريّة العربيّة السّوريّة al-Jumhūriyyah al-ʿArabiyyah as-Sūriyyah , the Syrian Arab Republic) is a country in the Middle East . Rich in history, the capital, Damascus , is the world's oldest continuously inhabited city, and the country has been the site of numerous empires",
+    "currency": {
+      "name": "Syrian Pound",
+      "code": "SYP",
+      "symbol": "—",
+      "tipping_culture": "Tipping customs vary by service and region; check the bill and ask locally."
+    },
+    "language": "Arabic",
+    "timezone": "UTC+02:00",
+    "emergency_numbers": {},
+    "cultural_dos_and_donts": {
+      "dos": [
+        "Syrians are indirect communicators . They are tempered by the need to save face and they will avoid saying anything that could be construed as critical, judgmental, or offensive",
+        "Syrians often ask people personal questions . Some of the questions they may ask may be too personal in other parts of the world. Try not to be fazed or bothered by this because Syrians aren't trying to interrogate or corner you; this is how people get to",
+        "Syrians tend to be affectionate to children . In Syria, it's perfectly normal for both men and women to interact with a stranger's child",
+        "Syrians tend to speak loudly in groups . They also use aggressive body language and raise their voices in conversations; to most visitors, this implies that Syrians are an argumentative bunch, but Syrians tend to use emotions to convey interest in a"
+      ],
+      "donts": [
+        "Never beckon a Syrian person directly , even if they have done something wrong in your opinion. Syrians are quite sensitive to being beckoned directly, and it is considered very rude manners",
+        "Don't comment people's English skills . Many Syrians can speak English, usually as a second language. Making condescending statements such as \"You speak very good English\" is extremely rude",
+        "Do not swear or use obscenities in the presence of women",
+        "Do not tell dirty jokes . As is the case throughout the Arab world, such humor is not appreciated in Syria"
+      ]
+    }
+  },
+  "landmarks": [
+    {
+      "id": "damascus",
+      "name": "Damascus",
+      "category": "City in the country guide",
+      "neighborhood": "Syria",
+      "description": "the capital claimed to be the oldest continuously inhabited city in the world",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Syria",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 33.513056,
+        "lng": 36.291944
+      },
+      "image_asset": "assets/packages/guides/syria/images/damascus.webp",
+      "image_author": "See above.",
+      "image_license": "CC BY-SA 3.0",
+      "image_license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "image_source_url": "https://commons.wikimedia.org/wiki/File:Damascus_coll.jpg",
+      "image_credit": "See above., CC BY-SA 3.0; “Damascus coll.jpg” — https://commons.wikimedia.org/wiki/File:Damascus_coll.jpg; license: https://creativecommons.org/licenses/by-sa/3.0"
+    },
+    {
+      "id": "aleppo",
+      "name": "Aleppo",
+      "category": "City in the country guide",
+      "neighborhood": "Syria",
+      "description": "a once-great ancient citadel with great views, much of Aleppo has been destroyed by fighting in the Syrian civil war. Once the heart of Syria's Armenian community, but it is unknown how many remain after the war",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Syria",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 36.2,
+        "lng": 37.16
+      }
+    },
+    {
+      "id": "deir_ez_zor",
+      "name": "Deir ez-Zor",
+      "category": "City in the country guide",
+      "neighborhood": "Syria",
+      "description": "a desert town on the Euphrates River bank",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Syria",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 35.333333,
+        "lng": 40.15
+      }
+    },
+    {
+      "id": "hama",
+      "name": "Hama",
+      "category": "City in the country guide",
+      "neighborhood": "Syria",
+      "description": "known for its famous waterwheels",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Syria",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 35.135,
+        "lng": 36.75
+      }
+    },
+    {
+      "id": "homs",
+      "name": "Homs",
+      "category": "City in the country guide",
+      "neighborhood": "Syria",
+      "description": "an ancient city by the Orontes river, amazing green mountains in Spring",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Syria",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 34.733333,
+        "lng": 36.716667
+      }
+    },
+    {
+      "id": "latakia",
+      "name": "Latakia",
+      "category": "City in the country guide",
+      "neighborhood": "Syria",
+      "description": "a major port city, Saladin's Castle, Fronloq Forests and Al Samra Beach near Kasab",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Syria",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 35.52,
+        "lng": 35.778056
+      }
+    },
+    {
+      "id": "tartous",
+      "name": "Tartous",
+      "category": "City in the country guide",
+      "neighborhood": "Syria",
+      "description": "a historical port city and historical small island called Arwad",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Syria",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 34.883333,
+        "lng": 35.883333
+      }
+    },
+    {
+      "id": "raqqa",
+      "name": "Raqqa",
+      "category": "City in the country guide",
+      "neighborhood": "Syria",
+      "description": "former capital of ISIS's self-proclaimed caliphate",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Syria",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 35.95,
+        "lng": 39.01
+      }
+    },
+    {
+      "id": "qamishli",
+      "name": "Qamishli",
+      "category": "City in the country guide",
+      "neighborhood": "Syria",
+      "description": "a major northeastern border transit point featuring a diverse Kurdish, Assyrian, and Arab population",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Syria",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 37.05,
+        "lng": 41.216667
+      }
+    },
+    {
+      "id": "al_hasakah",
+      "name": "Al-Hasakah",
+      "category": "City in the country guide",
+      "neighborhood": "Syria",
+      "description": "a multi-ethnic town just south of Qamishli",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Syria",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 36.511667,
+        "lng": 40.742222
+      }
+    },
+    {
+      "id": "apamea",
+      "name": "Apamea",
+      "category": "Region in the country guide",
+      "neighborhood": "Syria",
+      "description": "a former Roman city that once housed about half a million people. Apamea was hit by an earthquake in the 12th century and much of it was destroyed but it still boasts a long street lined with columns, some of which have twisted fluting",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Syria",
+        "region",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 35.416667,
+        "lng": 36.4
+      }
+    },
+    {
+      "id": "bosra",
+      "name": "Bosra",
+      "category": "Region in the country guide",
+      "neighborhood": "Syria",
+      "description": "a Roman city in southern Syria close to the Jordan border noted for the use of black basalt stones and its well preserved theatre",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Syria",
+        "region",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 32.516667,
+        "lng": 36.483333
+      }
+    }
+  ],
+  "foods": [
+    {
+      "id": "falafel",
+      "name": "Falafel",
+      "category": "Local food",
+      "description": "deep-fried chickpea patties, are available. Another popular vegetarian meal is Foul. Don't let the name put you off. It's pronounced \"fool,\" and this fava bean paste – topped with cumin, paprika, and olive oil and served with flatbread, fresh mint, and onion – is tasty, satisfying, and filling",
+      "where_to_try": "Look for Falafel at restaurants and markets in Syria; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country",
+      "image_asset": "assets/packages/guides/syria/images/falafel.webp",
+      "image_author": "The original uploader was Jerem at French Wikipedia .",
+      "image_license": "CC BY-SA 3.0",
+      "image_license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "image_source_url": "https://commons.wikimedia.org/wiki/File:Falafel.JPG",
+      "image_credit": "The original uploader was Jerem at French Wikipedia ., CC BY-SA 3.0; “Falafel.JPG” — https://commons.wikimedia.org/wiki/File:Falafel.JPG; license: http://creativecommons.org/licenses/by-sa/3.0/"
+    },
+    {
+      "id": "kebab_hindi",
+      "name": "Kebab hindi",
+      "category": "Local food",
+      "description": "Kebab hindi is listed as a local food in the cited cuisine reference. Recipes and ingredients vary by region and cook.",
+      "where_to_try": "Ask at local restaurants or markets; availability varies by region and season.",
+      "dietary_notes": "Ingredients and cross-contact vary by recipe and venue. Ask staff about allergens and preparation.",
+      "source_id": "wikipedia_cuisine"
+    },
+    {
+      "id": "kebab_kamayeh",
+      "name": "Kebab kamayeh",
+      "category": "Local food",
+      "description": "Kebab kamayeh is listed as a local food in the cited cuisine reference. Recipes and ingredients vary by region and cook.",
+      "where_to_try": "Ask at local restaurants or markets; availability varies by region and season.",
+      "dietary_notes": "Ingredients and cross-contact vary by recipe and venue. Ask staff about allergens and preparation.",
+      "source_id": "wikipedia_cuisine"
+    },
+    {
+      "id": "kebab_karaz",
+      "name": "Kebab karaz",
+      "category": "Local food",
+      "description": "Kebab karaz is listed as a local food in the cited cuisine reference. Recipes and ingredients vary by region and cook.",
+      "where_to_try": "Ask at local restaurants or markets; availability varies by region and season.",
+      "dietary_notes": "Ingredients and cross-contact vary by recipe and venue. Ask staff about allergens and preparation.",
+      "source_id": "wikipedia_cuisine"
+    },
+    {
+      "id": "kebab_khashkhash",
+      "name": "Kebab khashkhash",
+      "category": "Local food",
+      "description": "Kebab khashkhash is listed as a local food in the cited cuisine reference. Recipes and ingredients vary by region and cook.",
+      "where_to_try": "Ask at local restaurants or markets; availability varies by region and season.",
+      "dietary_notes": "Ingredients and cross-contact vary by recipe and venue. Ask staff about allergens and preparation.",
+      "source_id": "wikipedia_cuisine"
+    },
+    {
+      "id": "siniyyet_kebab",
+      "name": "Siniyyet kebab",
+      "category": "Local food",
+      "description": "Siniyyet kebab is listed as a local food in the cited cuisine reference. Recipes and ingredients vary by region and cook.",
+      "where_to_try": "Ask at local restaurants or markets; availability varies by region and season.",
+      "dietary_notes": "Ingredients and cross-contact vary by recipe and venue. Ask staff about allergens and preparation.",
+      "source_id": "wikipedia_cuisine"
+    },
+    {
+      "id": "meze",
+      "name": "Meze",
+      "category": "Local food",
+      "description": "Meze is listed as a local food in the cited cuisine reference. Recipes and ingredients vary by region and cook.",
+      "where_to_try": "Ask at local restaurants or markets; availability varies by region and season.",
+      "dietary_notes": "Ingredients and cross-contact vary by recipe and venue. Ask staff about allergens and preparation.",
+      "source_id": "wikipedia_cuisine"
+    },
+    {
+      "id": "baba_ghanoush_mtabbal",
+      "name": "Baba ghanoush / mtabbal",
+      "category": "Local food",
+      "description": "Baba ghanoush / mtabbal is listed as a local food in the cited cuisine reference. Recipes and ingredients vary by region and cook.",
+      "where_to_try": "Ask at local restaurants or markets; availability varies by region and season.",
+      "dietary_notes": "Ingredients and cross-contact vary by recipe and venue. Ask staff about allergens and preparation.",
+      "source_id": "wikipedia_cuisine"
+    }
+  ],
+  "phrases": [
+    {
+      "id": "phrase_a_a_a",
+      "category": "Travel basics",
+      "english": "a, à, â",
+      "translated": "like f a ther (U.S. English) or c a t (UK English); ( IPA : a ). In Quebec French, sometimes more like \"aw\" as in the standard UK pronunciation of n o t",
+      "phonetic": " IPA : ɔ ",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_e_ai_er_es_ez_et",
+      "category": "Travel basics",
+      "english": "é, ai, -er, -es, -ez, -et",
+      "translated": "similar to d ay but shorter",
+      "phonetic": " IPA : e ",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_e_e",
+      "category": "Travel basics",
+      "english": "è, ê",
+      "translated": "more open, like s e t ( IPA : ɛ ). Sometimes diphthongised in Quebec French",
+      "phonetic": " IPA : ɛɪ̯ ",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_i_i",
+      "category": "Travel basics",
+      "english": "i, î",
+      "translated": "like s ee , but shorter and tenser",
+      "phonetic": " IPA : i ",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_o_o_au_eau",
+      "category": "Travel basics",
+      "english": "o, ô, au, eau",
+      "translated": "generally like b oa t",
+      "phonetic": " IPA : o ",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_l_ll",
+      "category": "Travel basics",
+      "english": "l, ll",
+      "translated": "light L (higher-pitched, non-dental), like British l ight ( IPA : l ); some exceptions for \"ll\" in the combination \"ille\" (sometimes pronounced ee-yuh, IPA : j ), or in \"guillotine\"",
+      "phonetic": "sometimes pronounced ee-yuh, IPA : j ",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_q_u",
+      "category": "Travel basics",
+      "english": "q(u)",
+      "translated": "most of the time k, like qu ick only in loanwords",
+      "phonetic": "most of the time k, like qu ick only in loanwords",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_t_th",
+      "category": "Travel basics",
+      "english": "t, th",
+      "translated": "like s t ill but pronounced with the tongue touching the teeth ( IPA : t̪ ); in Quebec, like ca ts ( IPA : t͡s ) when before \"i\" or \"y\"; like the second pronunciation of c in tion",
+      "phonetic": "tion",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_an_en_em",
+      "category": "Travel basics",
+      "english": "an, en, em",
+      "translated": "nasal a ( IPA : ɑ̃ ). Not always pronounced as a nasal, especially if the n or m is doubled: Emmanuel is pronounced as a normal \"emm\" sound",
+      "phonetic": "Emmanuel",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_in_ain",
+      "category": "Travel basics",
+      "english": "in, ain",
+      "translated": "nasal è",
+      "phonetic": " IPA : ɛ̃ ",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_ai_ail",
+      "category": "Travel basics",
+      "english": "aï, ail",
+      "translated": "like the English pronoun I",
+      "phonetic": " IPA : aj ",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_ay_ei",
+      "category": "Travel basics",
+      "english": "ay, éi",
+      "translated": "é and i smooshed together",
+      "phonetic": "é",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    }
+  ],
+  "quizzes": [
+    {
+      "id": "syria_country_quiz_v1",
+      "title": "Syria Places and Phrases Quiz",
+      "difficulty": "easy",
+      "questions": [
+        {
+          "id": "syria_q01",
+          "question": "Which destination is described this way: the capital claimed to be the oldest continuously inhabited city in the world",
+          "options": [
+            "Damascus",
+            "Aleppo",
+            "Deir ez-Zor",
+            "Hama"
+          ],
+          "correct_index": 0,
+          "explanation": "Damascus: the capital claimed to be the oldest continuously inhabited city in the world"
+        },
+        {
+          "id": "syria_q02",
+          "question": "Which destination is described this way: a once-great ancient citadel with great views, much of Aleppo has been destroyed by fighting in the Syrian civil war. Once the heart of Syria's Armenian community, but it is unknown how many remain after the war",
+          "options": [
+            "Hama",
+            "Aleppo",
+            "Homs",
+            "Latakia"
+          ],
+          "correct_index": 1,
+          "explanation": "Aleppo: a once-great ancient citadel with great views, much of Aleppo has been destroyed by fighting in the Syrian civil war. Once the heart of Syria's Armenian community, but it is unknown how many remain after the war"
+        },
+        {
+          "id": "syria_q03",
+          "question": "Which destination is described this way: a desert town on the Euphrates River bank",
+          "options": [
+            "Hama",
+            "Latakia",
+            "Deir ez-Zor",
+            "Tartous"
+          ],
+          "correct_index": 2,
+          "explanation": "Deir ez-Zor: a desert town on the Euphrates River bank"
+        },
+        {
+          "id": "syria_q04",
+          "question": "Which destination is described this way: known for its famous waterwheels",
+          "options": [
+            "Homs",
+            "Latakia",
+            "Raqqa",
+            "Hama"
+          ],
+          "correct_index": 3,
+          "explanation": "Hama: known for its famous waterwheels"
+        },
+        {
+          "id": "syria_q05",
+          "question": "Which destination is described this way: an ancient city by the Orontes river, amazing green mountains in Spring",
+          "options": [
+            "Homs",
+            "Latakia",
+            "Tartous",
+            "Raqqa"
+          ],
+          "correct_index": 0,
+          "explanation": "Homs: an ancient city by the Orontes river, amazing green mountains in Spring"
+        },
+        {
+          "id": "syria_q06",
+          "question": "Which destination is described this way: a major port city, Saladin's Castle, Fronloq Forests and Al Samra Beach near Kasab",
+          "options": [
+            "Raqqa",
+            "Latakia",
+            "Qamishli",
+            "Al-Hasakah"
+          ],
+          "correct_index": 1,
+          "explanation": "Latakia: a major port city, Saladin's Castle, Fronloq Forests and Al Samra Beach near Kasab"
+        },
+        {
+          "id": "syria_q07",
+          "question": "Which destination is described this way: a historical port city and historical small island called Arwad",
+          "options": [
+            "Raqqa",
+            "Al-Hasakah",
+            "Tartous",
+            "Apamea"
+          ],
+          "correct_index": 2,
+          "explanation": "Tartous: a historical port city and historical small island called Arwad"
+        },
+        {
+          "id": "syria_q08",
+          "question": "Which destination is described this way: former capital of ISIS's self-proclaimed caliphate",
+          "options": [
+            "Qamishli",
+            "Al-Hasakah",
+            "Bosra",
+            "Raqqa"
+          ],
+          "correct_index": 3,
+          "explanation": "Raqqa: former capital of ISIS's self-proclaimed caliphate"
+        },
+        {
+          "id": "syria_q09",
+          "question": "Which destination is described this way: a major northeastern border transit point featuring a diverse Kurdish, Assyrian, and Arab population",
+          "options": [
+            "Qamishli",
+            "Al-Hasakah",
+            "Apamea",
+            "Bosra"
+          ],
+          "correct_index": 0,
+          "explanation": "Qamishli: a major northeastern border transit point featuring a diverse Kurdish, Assyrian, and Arab population"
+        },
+        {
+          "id": "syria_q10",
+          "question": "Which destination is described this way: a multi-ethnic town just south of Qamishli",
+          "options": [
+            "Bosra",
+            "Al-Hasakah",
+            "Damascus",
+            "Aleppo"
+          ],
+          "correct_index": 1,
+          "explanation": "Al-Hasakah: a multi-ethnic town just south of Qamishli"
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "id": "fact_01",
+      "topic": "Country context",
+      "fact": "A moderately large country (185,180 km 2 or 72,150 sq miles), Syria is centrally situated within the Middle East and has land borders with Turkey in the north, with Israel and Lebanon in the south, and with Iraq and Jordan in the east and south-east"
+    },
+    {
+      "id": "fact_02",
+      "topic": "Country context",
+      "fact": "Syria was known as Aram in ancient times, and was one of the great civilizations of the Fertile Crescent . Some of the oldest still-inhabited cities in the world are in Syria, like Aleppo and Damascus. Later, Damascus was the capital of the Umayyad Caliphate during the early days of the Islamic Golden Age , and Aleppo was one of the most important cities for the Silk Route in the Ottoman Empire ."
+    },
+    {
+      "id": "fact_03",
+      "topic": "Country context",
+      "fact": "The President of Syria between 2000 and 2024 was Bashar al-Assad, who replaced his father, Hafez al-Assad, soon after his death. Having studied to become an ophthalmologist (eye doctor) in Damascus and London, Bashar was groomed for the presidency after the 1994 car accident of his elder brother Basil. Consequently, he joined the army and became a colonel in 1999. Bashar's modernizing credentials"
+    },
+    {
+      "id": "fact_04",
+      "topic": "Country context",
+      "fact": "Assad's regime and the Ba'ath Party owned or controlled most of Syria's media. Criticism of the president and his family was not permitted, and the press (both foreign and domestic) was heavily censored for material deemed threatening or embarrassing to the government. A brief period of relative press freedom arose after Bashar became president in 2000 and saw the licensing of the first private"
+    },
+    {
+      "id": "fact_05",
+      "topic": "Country context",
+      "fact": "Syria was in a state of civil war from 2011-2024. The revolt against Bashar al-Assad began as a peaceful movement which was part of the Arab Spring that attempted to topple authoritarian leaders across the Arab world and transform the Arab countries into liberal democracies, but he brutally put it down. Numerous armed rebel groups backed by the United States and its allies (especially Turkey and"
+    },
+    {
+      "id": "fact_06",
+      "topic": "Country context",
+      "fact": "In November 2024, a coalition of Syrian opposition groups, supported by allied Turkish-backed groups, launched a major offensive against the government. The Syrian military, crippled by a collapsing economy, low morale, and withdrawing foreign support, was quickly defeated. After capturing several major cities, including Aleppo, Hama, and Homs, on December 8, Hay'at Tahrir al-Shams (HTS), a"
+    },
+    {
+      "id": "fact_07",
+      "topic": "Country context",
+      "fact": "Syria's population fell from 21.9 million people in 2009 to 18.3 million in 2017. About 4½ million are concentrated in the Damascus governate"
+    },
+    {
+      "id": "fact_08",
+      "topic": "Country context",
+      "fact": "The population of Syria is predominantly Arab (90%), with significant minorities of other ethnic groups: Kurds, Armenians, Circassians, and Turks. The official language is Arabic, but other tongues that are occasionally understood include Kurdish, Armenian, Turkish, French, and English. The Syrian Republic is officially secular. Nonetheless, it is greatly influenced by the majority religion of"
+    }
+  ],
+  "hotels": [
+    {
+      "id": "base_damascus",
+      "name": "Suggested base area: Damascus",
+      "neighborhood": "Damascus",
+      "tier": "Area suggestion, not a hotel listing",
+      "price_night": "Rates and availability vary by property; check providers directly.",
+      "description": "Damascus is one of the guide-listed cities to consider as a base. Compare location, transport and current reviews.",
+      "tips": "Verify current prices and availability with the property or booking provider."
+    },
+    {
+      "id": "base_aleppo",
+      "name": "Suggested base area: Aleppo",
+      "neighborhood": "Aleppo",
+      "tier": "Area suggestion, not a hotel listing",
+      "price_night": "Rates and availability vary by property; check providers directly.",
+      "description": "Aleppo is one of the guide-listed cities to consider as a base. Compare location, transport and current reviews.",
+      "tips": "Verify current prices and availability with the property or booking provider."
+    },
+    {
+      "id": "base_deir_ez_zor",
+      "name": "Suggested base area: Deir ez-Zor",
+      "neighborhood": "Deir ez-Zor",
+      "tier": "Area suggestion, not a hotel listing",
+      "price_night": "Rates and availability vary by property; check providers directly.",
+      "description": "Deir ez-Zor is one of the guide-listed cities to consider as a base. Compare location, transport and current reviews.",
+      "tips": "Verify current prices and availability with the property or booking provider."
+    }
+  ],
+  "airports": [],
+  "content_sources": [
+    {
+      "id": "wikivoyage_country",
+      "title": "Wikivoyage: Syria country guide and revision history",
+      "publisher": "Wikivoyage contributors",
+      "url": "https://en.wikivoyage.org/wiki/Syria",
+      "history_url": "https://en.wikivoyage.org/w/index.php?title=Syria&action=history",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "changes_made": "Selected entries and descriptions were shortened and structured into an offline guide.",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "wikivoyage_phrasebook",
+      "title": "Wikivoyage phrasebook: French phrasebook",
+      "publisher": "Wikivoyage contributors",
+      "url": "https://en.wikivoyage.org/wiki/French_phrasebook",
+      "history_url": "https://en.wikivoyage.org/w/index.php?title=French_phrasebook&action=history",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "changes_made": "Selected phrasebook entries were shortened and structured for offline use.",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "image_damascus",
+      "title": "Wikimedia Commons image: Damascus coll.jpg",
+      "publisher": "Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:Damascus_coll.jpg",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "image_falafel",
+      "title": "Wikimedia Commons image: Falafel.JPG",
+      "publisher": "Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:Falafel.JPG",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "country_metadata_reference",
+      "title": "CountryInfo and pycountry reference data",
+      "publisher": "CountryInfo contributors; pycountry contributors",
+      "url": "https://github.com/porimol/countryinfo",
+      "history_url": "https://github.com/porimol/countryinfo/commits/main",
+      "license": "CountryInfo MIT; ISO reference values from pycountry",
+      "changes_made": "Country currency code, language code and timezone fields copied from packaged reference data; confirm before travel."
+    },
+    {
+      "id": "wikipedia_cuisine",
+      "title": "Wikipedia: Syrian cuisine",
+      "publisher": "Wikipedia contributors",
+      "url": "https://en.wikipedia.org/wiki/Syrian_cuisine",
+      "history_url": "https://en.wikipedia.org/w/index.php?title=Syrian_cuisine&action=history",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "changes_made": "Selected local dish names were structured for the offline guide.",
+      "checked_on": "2026-12-10"
+    }
+  ]
+}

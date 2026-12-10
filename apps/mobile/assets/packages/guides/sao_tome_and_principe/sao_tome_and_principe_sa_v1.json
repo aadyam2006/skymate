@@ -1,0 +1,641 @@
+{
+  "manifest": {
+    "package_id": "sao_tome_and_principe_sa_v1",
+    "destination_id": "sao_tome_and_principe",
+    "name": "Sao Tome and Principe",
+    "country": "Sao Tome and Principe",
+    "region": null,
+    "coverage_scope": "country",
+    "version": 3,
+    "schema_version": "1.0.0",
+    "created_at": "2026-12-10T00:00:00Z",
+    "size_bytes": 143360,
+    "checksum_sha256": "1d7d40303b774d3e175f40f9f4c157d955bdde4bfad9d92ba4177297df4d2e4b",
+    "checksum_file": "sao_tome_and_principe_sa_v1.sqlite",
+    "capabilities": {
+      "offline_fts": true,
+      "offline_maps": true,
+      "audio_phrases": false
+    },
+    "content_license": "CC BY-SA 4.0 for reused Wikivoyage text; see content_sources for attribution and history links."
+  },
+  "overview": {
+    "tagline": "Sao Tome and Principe: country-wide travel guide",
+    "summary": "São Tomé and Príncipe (STP for short) consists of two main islands straddling the Equator off the Atlantic coast of Central Africa",
+    "currency": {
+      "name": "STD",
+      "code": "STD",
+      "symbol": "—",
+      "tipping_culture": "Tipping customs vary by service and region; check the bill and ask locally."
+    },
+    "language": "Portuguese",
+    "timezone": "UTC",
+    "emergency_numbers": {},
+    "cultural_dos_and_donts": {
+      "dos": [
+        "Follow posted guidance at cultural, religious and protected sites.",
+        "Ask permission before photographing people or private places."
+      ],
+      "donts": [
+        "Do not enter sacred, protected or private areas without permission.",
+        "Check current local travel and safety guidance before setting out."
+      ]
+    }
+  },
+  "landmarks": [
+    {
+      "id": "sao_tome",
+      "name": "São Tomé",
+      "category": "City in the country guide",
+      "neighborhood": "Sao Tome and Principe",
+      "description": "( Saint Thomas ) – the capital city and largest city in the country, home to a 15th-century cathedral, the national museum, and the Presidential Palace",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Sao Tome and Principe",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 0.336111,
+        "lng": 6.681389
+      },
+      "image_asset": "assets/packages/guides/sao_tome_and_principe/images/sao_tome.webp",
+      "image_author": "Ji-Elle",
+      "image_license": "CC BY-SA 4.0",
+      "image_license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "image_source_url": "https://commons.wikimedia.org/wiki/File:Allophylus_africanus_%C3%A0_S%C3%A3o_Tom%C3%A9_(cropped).jpg",
+      "image_credit": "Ji-Elle, CC BY-SA 4.0; “Allophylus africanus à São Tomé (cropped).jpg” — https://commons.wikimedia.org/wiki/File:Allophylus_africanus_%C3%A0_S%C3%A3o_Tom%C3%A9_(cropped).jpg; license: https://creativecommons.org/licenses/by-sa/4.0"
+    },
+    {
+      "id": "santo_antonio",
+      "name": "Santo António",
+      "category": "City in the country guide",
+      "neighborhood": "Sao Tome and Principe",
+      "description": "( Saint Anthony ) – the main city of Príncipe Island, it is known for its colonial architecture and for its churches",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Sao Tome and Principe",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 1.636667,
+        "lng": 7.417778
+      }
+    },
+    {
+      "id": "unesco_world_heritage_site",
+      "name": "UNESCO World Heritage Site",
+      "category": "Sight in the country guide",
+      "neighborhood": "Sao Tome and Principe",
+      "description": "In 2026 six colonial plantations were listed as a UNESCO World Heritage Site , named The Roças of Sao Tome and Principe: Colonial Agricultural System and Forced Migration . These are 1 Monte Café , 2 Agua Izé , 3 Diogo Vaz and 4 Sao Joao on São Tomé and 5 Sundy and 6 Belo Monte on Príncipe",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Sao Tome and Principe",
+        "sight",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "eddington_s_plaque",
+      "name": "Eddington's Plaque",
+      "category": "Sight in the country guide",
+      "neighborhood": "Sao Tome and Principe",
+      "description": "In 1919, Arthur Eddington and his team visited Príncipe to test Einstein's Theory of Relativity. During a solar eclipse on 29 May, he took pictures of stars whose line of sight from the Earth happened to be near the Sun's location. During the eclipse, the sky was dark enough to see these stars which are normally obscured by the Sun's brightness. According to Einstein, stars with light rays that passed near the Sun",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Sao Tome and Principe",
+        "sight",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "claudio_corallo_chocolate",
+      "name": "Claudio Corallo Chocolate",
+      "category": "Experience in the country guide",
+      "neighborhood": "Sao Tome and Principe",
+      "description": "Tours of his chocolate factory are give on request. He or one of his sons will gleefully describes the shocking inferior stuff that passes for chocolate around the world. Claudio maintains complete control of the chocolate making process, from growing the pods on his own plantation on Principe through to packaging the chocolate in his own vacuum-sealed clean rooms. He gives copious free samples during the",
+      "tips": [
+        "Check current local access, transport and opening details before setting out."
+      ],
+      "tags": [
+        "Sao Tome and Principe",
+        "experience",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "bird_watching",
+      "name": "Bird watching",
+      "category": "Experience in the country guide",
+      "neighborhood": "Sao Tome and Principe",
+      "description": "There are over 135 species in 40 families on the islands. The widest variety is found in the southern part of São Time, but Principe also hosts many species, including parrots roaming free in the jungle, Dohrn’s Flycatcher, Black-capped and Principe speirops, Giant Weaver, Sao Tome Sunbird, a paradiseflycatcher, scops-owl, prinia, swift, white-eye, seedeater, oriole, thrush, starling, and four pigeons. Three species",
+      "tips": [
+        "Check current local access, transport and opening details before setting out."
+      ],
+      "tags": [
+        "Sao Tome and Principe",
+        "experience",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "sao_tome_island_ilha_de_sao_tome",
+      "name": "São Tomé Island ( Ilha de São Tomé )",
+      "category": "Region in the country guide",
+      "neighborhood": "Sao Tome and Principe",
+      "description": "The larger island (and surrounding islets)",
+      "tips": [
+        "Check current local access, transport and opening details before setting out."
+      ],
+      "tags": [
+        "Sao Tome and Principe",
+        "region",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "principe_island_ilha_do_principe",
+      "name": "Príncipe Island ( Ilha do Príncipe )",
+      "category": "Region in the country guide",
+      "neighborhood": "Sao Tome and Principe",
+      "description": "The smaller island (and surrounding islets)",
+      "tips": [
+        "Check current local access, transport and opening details before setting out."
+      ],
+      "tags": [
+        "Sao Tome and Principe",
+        "region",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "sight_pico_cão_grande",
+      "name": "Pico Cão Grande",
+      "category": "Place and local sightseeing",
+      "neighborhood": "São Tomé Island",
+      "description": "A distinctive volcanic plug rising above the rainforest in southern São Tomé.",
+      "tips": [
+        "Viewpoints and trails can be remote; arrange local transport and confirm conditions before setting out."
+      ],
+      "tags": [
+        "Sao Tome and Principe",
+        "São Tomé Island",
+        "travel"
+      ],
+      "source_id": "wikivoyage_sight_sao_tome_and_principe"
+    },
+    {
+      "id": "sight_ilhéu_das_rolas",
+      "name": "Ilhéu das Rolas",
+      "category": "Place and local sightseeing",
+      "neighborhood": "São Tomé Island",
+      "description": "A small island south of São Tomé, known for its equatorial marker and coastal scenery.",
+      "tips": [
+        "Arrange boat transfers locally and confirm weather and return service."
+      ],
+      "tags": [
+        "Sao Tome and Principe",
+        "São Tomé Island",
+        "travel"
+      ],
+      "source_id": "wikivoyage_sight_sao_tome_and_principe"
+    }
+  ],
+  "foods": [
+    {
+      "id": "roca_sao_joao_dos_angolares",
+      "name": "Roça São João dos Angolares",
+      "category": "Local food",
+      "description": "in the village of Angolares 42 km SE of São Tomé city on EN No. 2. Make reservations as far in advance as possible (+239 9906900), but it is worth it. Gourmet meals served as a multiple course prix fixe are worth the extra workout you will need. Also offers rooms from €60 (Dec 2017)",
+      "where_to_try": "Look for Roça São João dos Angolares at restaurants and markets in Sao Tome and Principe; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country",
+      "image_asset": "assets/packages/guides/sao_tome_and_principe/images/roca_sao_joao_dos_angolares.webp",
+      "image_author": "Ji-Elle",
+      "image_license": "CC BY-SA 4.0",
+      "image_license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "image_source_url": "https://commons.wikimedia.org/wiki/File:Parc_de_la_ro%C3%A7a_S%C3%A3o_Jo%C3%A3o_dos_Angolares_(S%C3%A3o_Tom%C3%A9)_(1).jpg",
+      "image_credit": "Ji-Elle, CC BY-SA 4.0; “Parc de la roça São João dos Angolares (São Tomé) (1).jpg” — https://commons.wikimedia.org/wiki/File:Parc_de_la_ro%C3%A7a_S%C3%A3o_Jo%C3%A3o_dos_Angolares_(S%C3%A3o_Tom%C3%A9)_(1).jpg; license: https://creativecommons.org/licenses/by-sa/4.0"
+    },
+    {
+      "id": "sum_secreto",
+      "name": "Sum Secreto",
+      "category": "Local food",
+      "description": "Standard grill fare, but they can handle large groups without a reservation. Service is generally very good, and the meat and fish are excellent. Nothing fancy, but the place is popular because it has that secret something",
+      "where_to_try": "Look for Sum Secreto at restaurants and markets in Sao Tome and Principe; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "rice_pudding",
+      "name": "rice pudding",
+      "category": "Local food",
+      "description": "rice pudding is listed as a local food in the cited cuisine reference. Recipes and ingredients vary by region and cook.",
+      "where_to_try": "Ask at local restaurants or markets; availability varies by region and season.",
+      "dietary_notes": "Ingredients and cross-contact vary by recipe and venue. Ask staff about allergens and preparation.",
+      "source_id": "wikipedia_cuisine"
+    },
+    {
+      "id": "pap",
+      "name": "pap",
+      "category": "Local food",
+      "description": "pap is listed as a local food in the cited cuisine reference. Recipes and ingredients vary by region and cook.",
+      "where_to_try": "Ask at local restaurants or markets; availability varies by region and season.",
+      "dietary_notes": "Ingredients and cross-contact vary by recipe and venue. Ask staff about allergens and preparation.",
+      "source_id": "wikipedia_cuisine"
+    },
+    {
+      "id": "manioc",
+      "name": "manioc",
+      "category": "Local food",
+      "description": "manioc is listed as a local food in the cited cuisine reference. Recipes and ingredients vary by region and cook.",
+      "where_to_try": "Ask at local restaurants or markets; availability varies by region and season.",
+      "dietary_notes": "Ingredients and cross-contact vary by recipe and venue. Ask staff about allergens and preparation.",
+      "source_id": "wikipedia_cuisine"
+    },
+    {
+      "id": "broa",
+      "name": "Broa",
+      "category": "Local food",
+      "description": "Broa is listed as a local food in the cited cuisine reference. Recipes and ingredients vary by region and cook.",
+      "where_to_try": "Ask at local restaurants or markets; availability varies by region and season.",
+      "dietary_notes": "Ingredients and cross-contact vary by recipe and venue. Ask staff about allergens and preparation.",
+      "source_id": "wikipedia_cuisine"
+    },
+    {
+      "id": "cachupa",
+      "name": "Cachupa",
+      "category": "Local food",
+      "description": "Cachupa is listed as a local food in the cited cuisine reference. Recipes and ingredients vary by region and cook.",
+      "where_to_try": "Ask at local restaurants or markets; availability varies by region and season.",
+      "dietary_notes": "Ingredients and cross-contact vary by recipe and venue. Ask staff about allergens and preparation.",
+      "source_id": "wikipedia_cuisine"
+    },
+    {
+      "id": "grouper",
+      "name": "grouper",
+      "category": "Local food",
+      "description": "grouper is listed as a local food in the cited cuisine reference. Recipes and ingredients vary by region and cook.",
+      "where_to_try": "Ask at local restaurants or markets; availability varies by region and season.",
+      "dietary_notes": "Ingredients and cross-contact vary by recipe and venue. Ask staff about allergens and preparation.",
+      "source_id": "wikipedia_cuisine"
+    }
+  ],
+  "phrases": [
+    {
+      "id": "phrase_a_a_a",
+      "category": "Travel basics",
+      "english": "a, à, â",
+      "translated": "like f a ther (U.S. English) or c a t (UK English); ( IPA : a ). In Quebec French, sometimes more like \"aw\" as in the standard UK pronunciation of n o t",
+      "phonetic": " IPA : ɔ ",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_e_ai_er_es_ez_et",
+      "category": "Travel basics",
+      "english": "é, ai, -er, -es, -ez, -et",
+      "translated": "similar to d ay but shorter",
+      "phonetic": " IPA : e ",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_e_e",
+      "category": "Travel basics",
+      "english": "è, ê",
+      "translated": "more open, like s e t ( IPA : ɛ ). Sometimes diphthongised in Quebec French",
+      "phonetic": " IPA : ɛɪ̯ ",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_i_i",
+      "category": "Travel basics",
+      "english": "i, î",
+      "translated": "like s ee , but shorter and tenser",
+      "phonetic": " IPA : i ",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_o_o_au_eau",
+      "category": "Travel basics",
+      "english": "o, ô, au, eau",
+      "translated": "generally like b oa t",
+      "phonetic": " IPA : o ",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_l_ll",
+      "category": "Travel basics",
+      "english": "l, ll",
+      "translated": "light L (higher-pitched, non-dental), like British l ight ( IPA : l ); some exceptions for \"ll\" in the combination \"ille\" (sometimes pronounced ee-yuh, IPA : j ), or in \"guillotine\"",
+      "phonetic": "sometimes pronounced ee-yuh, IPA : j ",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_q_u",
+      "category": "Travel basics",
+      "english": "q(u)",
+      "translated": "most of the time k, like qu ick only in loanwords",
+      "phonetic": "most of the time k, like qu ick only in loanwords",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_t_th",
+      "category": "Travel basics",
+      "english": "t, th",
+      "translated": "like s t ill but pronounced with the tongue touching the teeth ( IPA : t̪ ); in Quebec, like ca ts ( IPA : t͡s ) when before \"i\" or \"y\"; like the second pronunciation of c in tion",
+      "phonetic": "tion",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_an_en_em",
+      "category": "Travel basics",
+      "english": "an, en, em",
+      "translated": "nasal a ( IPA : ɑ̃ ). Not always pronounced as a nasal, especially if the n or m is doubled: Emmanuel is pronounced as a normal \"emm\" sound",
+      "phonetic": "Emmanuel",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_in_ain",
+      "category": "Travel basics",
+      "english": "in, ain",
+      "translated": "nasal è",
+      "phonetic": " IPA : ɛ̃ ",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_ai_ail",
+      "category": "Travel basics",
+      "english": "aï, ail",
+      "translated": "like the English pronoun I",
+      "phonetic": " IPA : aj ",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_ay_ei",
+      "category": "Travel basics",
+      "english": "ay, éi",
+      "translated": "é and i smooshed together",
+      "phonetic": "é",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    }
+  ],
+  "quizzes": [
+    {
+      "id": "sao_tome_and_principe_country_quiz_v1",
+      "title": "Sao Tome and Principe Travel and Culture Quiz",
+      "difficulty": "easy",
+      "questions": [
+        {
+          "id": "sao_tome_and_principe_q01",
+          "question": "Which destination is described this way: ( Saint Thomas ) – the capital city and largest city in the country, home to a 15th-century cathedral, the national museum, and the Presidential Palace",
+          "options": [
+            "São Tomé",
+            "Santo António",
+            "UNESCO World Heritage Site",
+            "Eddington's Plaque"
+          ],
+          "correct_index": 0,
+          "explanation": "São Tomé: ( Saint Thomas ) – the capital city and largest city in the country, home to a 15th-century cathedral, the national museum, and the Presidential Palace"
+        },
+        {
+          "id": "sao_tome_and_principe_q02",
+          "question": "Which destination is described this way: ( Saint Anthony ) – the main city of Príncipe Island, it is known for its colonial architecture and for its churches",
+          "options": [
+            "Eddington's Plaque",
+            "Santo António",
+            "São Tomé"
+          ],
+          "correct_index": 1,
+          "explanation": "Santo António: ( Saint Anthony ) – the main city of Príncipe Island, it is known for its colonial architecture and for its churches"
+        },
+        {
+          "id": "sao_tome_and_principe_q03",
+          "question": "Which destination is described this way: In 2026 six colonial plantations were listed as a UNESCO World Heritage Site , named The Roças of Sao Tome and Principe: Colonial Agricultural System and Forced Migration . These are 1 Monte Café , 2 Agua Izé , 3 Diogo Vaz and 4 Sao Joao on São Tomé and 5 Sundy and 6 Belo Monte on Príncipe",
+          "options": [
+            "Eddington's Plaque",
+            "Santo António",
+            "UNESCO World Heritage Site"
+          ],
+          "correct_index": 2,
+          "explanation": "UNESCO World Heritage Site: In 2026 six colonial plantations were listed as a UNESCO World Heritage Site , named The Roças of Sao Tome and Principe: Colonial Agricultural System and Forced Migration . These are 1 Monte Café , 2 Agua Izé , 3 Diogo Vaz and 4 Sao Joao on São Tomé and 5 Sundy and 6 Belo Monte on Príncipe"
+        },
+        {
+          "id": "sao_tome_and_principe_q04",
+          "question": "Which destination is described this way: In 1919, Arthur Eddington and his team visited Príncipe to test Einstein's Theory of Relativity. During a solar eclipse on 29 May, he took pictures of stars whose line of sight from the Earth happened to be near the Sun's location. During the eclipse, the sky was dark enough to see these stars which are normally obscured by the Sun's brightness. According to Einstein, stars with light rays that passed near the Sun",
+          "options": [
+            "São Tomé",
+            "Santo António",
+            "Eddington's Plaque"
+          ],
+          "correct_index": 3,
+          "explanation": "Eddington's Plaque: In 1919, Arthur Eddington and his team visited Príncipe to test Einstein's Theory of Relativity. During a solar eclipse on 29 May, he took pictures of stars whose line of sight from the Earth happened to be near the Sun's location. During the eclipse, the sky was dark enough to see these stars which are normally obscured by the Sun's brightness. According to Einstein, stars with light rays that passed near the Sun"
+        },
+        {
+          "id": "sao_tome_and_principe_sa_v1_food_q01",
+          "question": "Which dish matches this description: in the village of Angolares 42 km SE of São Tomé city on EN No. 2. Make reservations as far in advance as possible (+239 9906900), but it is worth it. Gourmet meals served as a multiple course prix fixe are worth the extra workout",
+          "options": [
+            "São Tomé",
+            "Sum Secreto",
+            "Santo António",
+            "Roça São João dos Angolares"
+          ],
+          "correct_index": 3,
+          "explanation": "Roça São João dos Angolares: in the village of Angolares 42 km SE of São Tomé city on EN No. 2. Make reservations as far in advance as possible (+239 9906900), but it is worth it. Gourmet meals served as a multiple course prix fixe are worth the extra workout you will need. Also offers rooms from €60 (Dec 2017)"
+        },
+        {
+          "id": "sao_tome_and_principe_sa_v1_food_q02",
+          "question": "Which dish matches this description: Standard grill fare, but they can handle large groups without a reservation. Service is generally very good, and the meat and fish are excellent. Nothing fancy, but the place is popular because it has that secret something",
+          "options": [
+            "São Tomé",
+            "Santo António",
+            "Sum Secreto",
+            "Roça São João dos Angolares"
+          ],
+          "correct_index": 2,
+          "explanation": "Sum Secreto: Standard grill fare, but they can handle large groups without a reservation. Service is generally very good, and the meat and fish are excellent. Nothing fancy, but the place is popular because it has that secret something"
+        },
+        {
+          "id": "sao_tome_and_principe_sa_v1_phrase_q03",
+          "question": "How do you say “a, à, â” in the local language?",
+          "options": [
+            "more open, like s e t ( IPA : ɛ ). Sometimes diphthongised in Quebec French",
+            "like f a ther (U.S. English) or c a t (UK English); ( IPA : a ). In Quebec French, sometimes more like \"aw\" as in the standard UK pronunciation of n o t",
+            "similar to d ay but shorter",
+            "like s ee , but shorter and tenser"
+          ],
+          "correct_index": 1,
+          "explanation": "a, à, â: like f a ther (U.S. English) or c a t (UK English); ( IPA : a ). In Quebec French, sometimes more like \"aw\" as in the standard UK pronunciation of n o t"
+        },
+        {
+          "id": "sao_tome_and_principe_sa_v1_phrase_q04",
+          "question": "How do you say “é, ai, -er, -es, -ez, -et” in the local language?",
+          "options": [
+            "like s ee , but shorter and tenser",
+            "similar to d ay but shorter",
+            "more open, like s e t ( IPA : ɛ ). Sometimes diphthongised in Quebec French",
+            "like f a ther (U.S. English) or c a t (UK English); ( IPA : a ). In Quebec French, sometimes more like \"aw\" as in the standard UK pronunciation of n o t"
+          ],
+          "correct_index": 1,
+          "explanation": "é, ai, -er, -es, -ez, -et: similar to d ay but shorter"
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "id": "fact_01",
+      "topic": "Country context",
+      "fact": "The country is often mistakenly called \"São Tomé\", but São Tomé is the name of one of its two main islands"
+    },
+    {
+      "id": "fact_02",
+      "topic": "Country context",
+      "fact": "Trees cover almost 90% of the islands. The main crop on São Tomé is cocoa, representing about 95% of agricultural exports. Other export crops include copra, palm kernels, and coffee. Other than agriculture, the main economic activities are fishing and a small industrial sector engaged in processing local agricultural products and producing a few basic consumer goods. The scenic islands have"
+    },
+    {
+      "id": "fact_03",
+      "topic": "Country context",
+      "fact": "São Toméan culture is a mixture of African and Portuguese influences. São Toméans are known for ússua and socopé rhythms, while Príncipe is home to the dêxa beat. Portuguese ballroom may have played an integral part in the development of these rhythms and their associated dances. Tchiloli is a musical dance performance that tells a dramatic story. The danço-Congo is similarly a combination of"
+    },
+    {
+      "id": "fact_04",
+      "topic": "Country context",
+      "fact": "Football is the most popular sport in São Tomé and Principe"
+    },
+    {
+      "id": "fact_05",
+      "topic": "Country context",
+      "fact": "São Tomé and Príncipe is a nation of a little over 230,000 people as of 2023. The two main islands are about 259 km apart and straddle the Equator in the Gulf of Guinea, west of Gabon . The country sees few tourists: in 2016, there were an estimated 13,000 visitors to the country"
+    },
+    {
+      "id": "fact_06",
+      "topic": "Country context",
+      "fact": "Discovered and claimed by Portugal in the late 15th century, the islands had a sugar-based economy that gave way to coffee and cocoa in the 19th century – all grown with plantation slave labor, a form of which lingered into the 20th century. Although independence was achieved in 1975, democratic reforms were not instituted until the late 1980s, and the first free elections were held in 1991"
+    },
+    {
+      "id": "fact_07",
+      "topic": "Country context",
+      "fact": "This small poor island economy has become increasingly dependent on cocoa since independence in 1975. However, cocoa production has substantially declined because of drought and mismanagement. The resulting shortage of cocoa for export has created a persistent balance-of-payments problem. São Tomé has to import all fuels, most manufactured goods, consumer goods, and a substantial amount of food."
+    },
+    {
+      "id": "fact_08",
+      "topic": "Country context",
+      "fact": "São Tomé and Principe is Africa's second-smallest sovereign country by territory. It spans a total land area of just 1,001 square kilometres and features an entirely maritime border with no direct land neighbours. The nation is made up of two main islands with steep mountainous slopes of volcanic origin"
+    }
+  ],
+  "hotels": [
+    {
+      "id": "base_sao_tome",
+      "name": "Suggested base area: São Tomé",
+      "neighborhood": "São Tomé",
+      "tier": "Area suggestion, not a hotel listing",
+      "price_night": "Rates and availability vary by property; check providers directly.",
+      "description": "São Tomé is one of the guide-listed cities to consider as a base. Compare location, transport and current reviews.",
+      "tips": "Verify current prices and availability with the property or booking provider."
+    },
+    {
+      "id": "base_santo_antonio",
+      "name": "Suggested base area: Santo António",
+      "neighborhood": "Santo António",
+      "tier": "Area suggestion, not a hotel listing",
+      "price_night": "Rates and availability vary by property; check providers directly.",
+      "description": "Santo António is one of the guide-listed cities to consider as a base. Compare location, transport and current reviews.",
+      "tips": "Verify current prices and availability with the property or booking provider."
+    },
+    {
+      "id": "base_unesco_world_heritage_site",
+      "name": "Suggested base area: UNESCO World Heritage Site",
+      "neighborhood": "UNESCO World Heritage Site",
+      "tier": "Area suggestion, not a hotel listing",
+      "price_night": "Rates and availability vary by property; check providers directly.",
+      "description": "UNESCO World Heritage Site is one of the guide-listed cities to consider as a base. Compare location, transport and current reviews.",
+      "tips": "Verify current prices and availability with the property or booking provider."
+    }
+  ],
+  "airports": [],
+  "content_sources": [
+    {
+      "id": "wikivoyage_country",
+      "title": "Wikivoyage: São Tomé and Príncipe country guide and revision history",
+      "publisher": "Wikivoyage contributors",
+      "url": "https://en.wikivoyage.org/wiki/S%C3%A3o_Tom%C3%A9_and_Pr%C3%ADncipe",
+      "history_url": "https://en.wikivoyage.org/w/index.php?title=S%C3%A3o_Tom%C3%A9_and_Pr%C3%ADncipe&action=history",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "changes_made": "Selected entries and descriptions were shortened and structured into an offline guide.",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "wikivoyage_phrasebook",
+      "title": "Wikivoyage phrasebook: French phrasebook",
+      "publisher": "Wikivoyage contributors",
+      "url": "https://en.wikivoyage.org/wiki/French_phrasebook",
+      "history_url": "https://en.wikivoyage.org/w/index.php?title=French_phrasebook&action=history",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "changes_made": "Selected phrasebook entries were shortened and structured for offline use.",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "image_sao_tome",
+      "title": "Wikimedia Commons image: Allophylus africanus à São Tomé (cropped).jpg",
+      "publisher": "Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:Allophylus_africanus_%C3%A0_S%C3%A3o_Tom%C3%A9_(cropped).jpg",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "image_roca_sao_joao_dos_angolares",
+      "title": "Wikimedia Commons image: Parc de la roça São João dos Angolares (São Tomé) (1).jpg",
+      "publisher": "Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:Parc_de_la_ro%C3%A7a_S%C3%A3o_Jo%C3%A3o_dos_Angolares_(S%C3%A3o_Tom%C3%A9)_(1).jpg",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "country_metadata_reference",
+      "title": "CountryInfo and pycountry reference data",
+      "publisher": "CountryInfo contributors; pycountry contributors",
+      "url": "https://github.com/porimol/countryinfo",
+      "history_url": "https://github.com/porimol/countryinfo/commits/main",
+      "license": "CountryInfo MIT; ISO reference values from pycountry",
+      "changes_made": "Country currency code, language code and timezone fields copied from packaged reference data; confirm before travel."
+    },
+    {
+      "id": "wikivoyage_sight_sao_tome_and_principe",
+      "title": "Wikivoyage: São Tomé and Príncipe",
+      "publisher": "Wikivoyage contributors",
+      "url": "https://en.wikivoyage.org/wiki/S%C3%A3o_Tom%C3%A9_and_Pr%C3%ADncipe",
+      "history_url": "https://en.wikivoyage.org/w/index.php?title=S%C3%A3o_Tom%C3%A9_and_Pr%C3%ADncipe&action=history",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "changes_made": "Selected place names and concise visitor descriptions were structured for the offline guide."
+    },
+    {
+      "id": "wikipedia_cuisine",
+      "title": "Wikipedia: Cuisine of São Tomé and Príncipe",
+      "publisher": "Wikipedia contributors",
+      "url": "https://en.wikipedia.org/wiki/Cuisine_of_São_Tomé_and_Príncipe",
+      "history_url": "https://en.wikipedia.org/w/index.php?title=Cuisine_of_São_Tomé_and_Príncipe&action=history",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "changes_made": "Selected local dish names were structured for the offline guide.",
+      "checked_on": "2026-12-10"
+    }
+  ]
+}

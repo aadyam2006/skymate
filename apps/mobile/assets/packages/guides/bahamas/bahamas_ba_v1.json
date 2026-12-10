@@ -1,0 +1,649 @@
+{
+  "manifest": {
+    "package_id": "bahamas_ba_v1",
+    "destination_id": "bahamas",
+    "name": "Bahamas",
+    "country": "Bahamas",
+    "region": null,
+    "coverage_scope": "country",
+    "version": 4,
+    "schema_version": "1.0.0",
+    "created_at": "2026-12-10T00:00:00Z",
+    "size_bytes": 131072,
+    "checksum_sha256": "9522c6dd75728d6cbb4e0fbec3f0b6be0248cd8d04343d73b823a33b3a89d62c",
+    "checksum_file": "bahamas_ba_v1.sqlite",
+    "capabilities": {
+      "offline_fts": true,
+      "offline_maps": true,
+      "audio_phrases": false
+    },
+    "content_license": "CC BY-SA 4.0 for reused Wikivoyage text; see content_sources for attribution and history links."
+  },
+  "overview": {
+    "tagline": "Bahamas: country-wide travel guide",
+    "summary": "The Bahamas is an archipelago nation in the Atlantic Ocean off the east coast of Florida . The country is made up of about 3,000 islands and cays, of which approximately 30 are populated. The capital city of Nassau, is on the island of New Providence and is home to about half of the country's population. The Bahamas is renowned for its natural beauty and unique culture, and is a popular tropical vacation destination",
+    "currency": {
+      "name": "Bahamian Dollar",
+      "code": "BSD",
+      "symbol": "—",
+      "tipping_culture": "Tipping customs vary by service and region; check the bill and ask locally."
+    },
+    "language": "English",
+    "timezone": "UTC−05:00",
+    "emergency_numbers": {},
+    "cultural_dos_and_donts": {
+      "dos": [
+        "Follow posted guidance at cultural, religious and protected sites.",
+        "Ask permission before photographing people or private places."
+      ],
+      "donts": [
+        "Do not enter sacred, protected or private areas without permission.",
+        "Check current local travel and safety guidance before setting out."
+      ]
+    }
+  },
+  "landmarks": [
+    {
+      "id": "nassau",
+      "name": "Nassau",
+      "category": "City in the country guide",
+      "neighborhood": "Bahamas",
+      "description": "Capital",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Bahamas",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 25.078056,
+        "lng": -77.338611
+      },
+      "image_asset": "assets/packages/guides/bahamas/images/nassau.webp",
+      "image_author": "Unknown author Unknown author",
+      "image_license": "Public domain",
+      "image_license_url": "https://commons.wikimedia.org/wiki/File:1926_Nassau_hurricane_damage_collage.jpg",
+      "image_source_url": "https://commons.wikimedia.org/wiki/File:1926_Nassau_hurricane_damage_collage.jpg",
+      "image_credit": "Unknown author Unknown author, Public domain; “1926 Nassau hurricane damage collage.jpg” — https://commons.wikimedia.org/wiki/File:1926_Nassau_hurricane_damage_collage.jpg; license: https://commons.wikimedia.org/wiki/File:1926_Nassau_hurricane_damage_collage.jpg"
+    },
+    {
+      "id": "freeport",
+      "name": "Freeport",
+      "category": "City in the country guide",
+      "neighborhood": "Bahamas",
+      "description": "Freeport is listed as a destination in the country guide. Check current local visitor information before traveling.",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Bahamas",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 26.52,
+        "lng": -78.66
+      }
+    },
+    {
+      "id": "matthew_town",
+      "name": "Matthew Town",
+      "category": "City in the country guide",
+      "neighborhood": "Bahamas",
+      "description": "Matthew Town is listed as a destination in the country guide. Check current local visitor information before traveling.",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Bahamas",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 20.95,
+        "lng": -73.666667
+      }
+    },
+    {
+      "id": "alice_town",
+      "name": "Alice Town",
+      "category": "City in the country guide",
+      "neighborhood": "Bahamas",
+      "description": "Bimini",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Bahamas",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 25.727694,
+        "lng": -79.2976
+      }
+    },
+    {
+      "id": "cruise_lines",
+      "name": "cruise lines",
+      "category": "Sight in the country guide",
+      "neighborhood": "Bahamas",
+      "description": "Several cruise lines operate private island retreats in the Bahamas. Disney Cruise Line owns Castaway Cay and Lookout Cay at Lighthouse Point, Norwegian Cruise Line owns Great Stirrup Cay, Princess Cruise Line owns Little Stirrup Cay, Carnival Cruise Line owns Half Moon Cay, and Royal Caribbean owns Coco Cay. To visit these islands you usually have to be a passenger on the cruise line that owns the island",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Bahamas",
+        "sight",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "disney_cruise_line",
+      "name": "Disney Cruise Line",
+      "category": "Sight in the country guide",
+      "neighborhood": "Bahamas",
+      "description": "Several cruise lines operate private island retreats in the Bahamas. Disney Cruise Line owns Castaway Cay and Lookout Cay at Lighthouse Point, Norwegian Cruise Line owns Great Stirrup Cay, Princess Cruise Line owns Little Stirrup Cay, Carnival Cruise Line owns Half Moon Cay, and Royal Caribbean owns Coco Cay. To visit these islands you usually have to be a passenger on the cruise line that owns the island",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Bahamas",
+        "sight",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "paradise_island",
+      "name": "Paradise Island",
+      "category": "Sight in the country guide",
+      "neighborhood": "Bahamas",
+      "description": "Dolphin Cay on Paradise Island",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Bahamas",
+        "sight",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "exuma",
+      "name": "Exuma",
+      "category": "Sight in the country guide",
+      "neighborhood": "Bahamas",
+      "description": "The Thunderball Grotto in Exuma",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Bahamas",
+        "sight",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "new_providence",
+      "name": "New Providence",
+      "category": "Region in the country guide",
+      "neighborhood": "Bahamas",
+      "description": "( Nassau , Paradise Island ) Dominated by the capital Nassau , and paired with smaller Paradise Island, home to the gigantic Atlantis casino resort",
+      "tips": [
+        "Check current local access, transport and opening details before setting out."
+      ],
+      "tags": [
+        "Bahamas",
+        "region",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "grand_bahama",
+      "name": "Grand Bahama",
+      "category": "Region in the country guide",
+      "neighborhood": "Bahamas",
+      "description": "An ecological playground featuring an underwater limestone cave system. The centre of eco-tourism, offering nature tours, national parks and botanical gardens",
+      "tips": [
+        "Check current local access, transport and opening details before setting out."
+      ],
+      "tags": [
+        "Bahamas",
+        "region",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country"
+    }
+  ],
+  "foods": [
+    {
+      "id": "conch",
+      "name": "conch",
+      "category": "Local food",
+      "description": "As you'd expect in an island nation, seafood is very popular. The national dish is (pronounced \"conk\" with a hard K), a type of mollusk, served deep-fried (\"cracked\") or raw with a twist of lemon, and as elsewhere in the Caribbean, the classic accompaniment is peas and rice",
+      "where_to_try": "Look for conch at restaurants and markets in Bahamas; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country",
+      "image_asset": "assets/packages/guides/bahamas/images/conch.webp",
+      "image_author": "Original uploader was Brian0918 at en.wikipedia",
+      "image_license": "CC BY-SA 3.0",
+      "image_license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "image_source_url": "https://commons.wikimedia.org/wiki/File:Conch_shell_2.jpg",
+      "image_credit": "Original uploader was Brian0918 at en.wikipedia, CC BY-SA 3.0; “Conch shell 2.jpg” — https://commons.wikimedia.org/wiki/File:Conch_shell_2.jpg; license: http://creativecommons.org/licenses/by-sa/3.0/"
+    },
+    {
+      "id": "peas_and_rice",
+      "name": "peas and rice",
+      "category": "Local food",
+      "description": "As you'd expect in an island nation, seafood is very popular. The national dish is conch (pronounced \"conk\" with a hard K), a type of mollusk, served deep-fried (\"cracked\") or raw with a twist of lemon, and as elsewhere in the Caribbean, the classic accompaniment is",
+      "where_to_try": "Look for peas and rice at restaurants and markets in Bahamas; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "fish_fry",
+      "name": "Fish Fry",
+      "category": "Local food",
+      "description": "Ordinary meals can be purchased for anywhere from $5-25 a plate. Authentic island food can be found at the , a collection of small open air restaurants where many locals hang out. Meals can be had for about $8. Sunday night the locals flock to this area for some authentic Bahamian nightlife. You can find fast-food chains such as KFC or McDonalds, especially in the downtown areas, but as it is a highly touristed",
+      "where_to_try": "Look for Fish Fry at restaurants and markets in Bahamas; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "conch_salad",
+      "name": "conch salad",
+      "category": "Local food",
+      "description": "conch salad is listed as a local food in the cited cuisine reference. Recipes and ingredients vary by region and cook.",
+      "where_to_try": "Ask at local restaurants or markets; availability varies by region and season.",
+      "dietary_notes": "Ingredients and cross-contact vary by recipe and venue. Ask staff about allergens and preparation.",
+      "source_id": "sky_mate_editorial"
+    },
+    {
+      "id": "cracked_conch",
+      "name": "cracked conch",
+      "category": "Local food",
+      "description": "cracked conch is listed as a local food in the cited cuisine reference. Recipes and ingredients vary by region and cook.",
+      "where_to_try": "Ask at local restaurants or markets; availability varies by region and season.",
+      "dietary_notes": "Ingredients and cross-contact vary by recipe and venue. Ask staff about allergens and preparation.",
+      "source_id": "sky_mate_editorial"
+    },
+    {
+      "id": "conch_fritters",
+      "name": "conch fritters",
+      "category": "Local food",
+      "description": "conch fritters is listed as a local food in the cited cuisine reference. Recipes and ingredients vary by region and cook.",
+      "where_to_try": "Ask at local restaurants or markets; availability varies by region and season.",
+      "dietary_notes": "Ingredients and cross-contact vary by recipe and venue. Ask staff about allergens and preparation.",
+      "source_id": "sky_mate_editorial"
+    },
+    {
+      "id": "bahamian_rock_lobster",
+      "name": "Bahamian rock lobster",
+      "category": "Local food",
+      "description": "Bahamian rock lobster is listed as a local food in the cited cuisine reference. Recipes and ingredients vary by region and cook.",
+      "where_to_try": "Ask at local restaurants or markets; availability varies by region and season.",
+      "dietary_notes": "Ingredients and cross-contact vary by recipe and venue. Ask staff about allergens and preparation.",
+      "source_id": "sky_mate_editorial"
+    },
+    {
+      "id": "johnny_cake",
+      "name": "Johnny cake",
+      "category": "Local food",
+      "description": "Johnny cake is listed as a local food in the cited cuisine reference. Recipes and ingredients vary by region and cook.",
+      "where_to_try": "Ask at local restaurants or markets; availability varies by region and season.",
+      "dietary_notes": "Ingredients and cross-contact vary by recipe and venue. Ask staff about allergens and preparation.",
+      "source_id": "sky_mate_editorial"
+    }
+  ],
+  "phrases": [
+    {
+      "id": "phrase_a_a_a",
+      "category": "Travel basics",
+      "english": "a, à, â",
+      "translated": "like f a ther (U.S. English) or c a t (UK English); ( IPA : a ). In Quebec French, sometimes more like \"aw\" as in the standard UK pronunciation of n o t",
+      "phonetic": " IPA : ɔ ",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_e_ai_er_es_ez_et",
+      "category": "Travel basics",
+      "english": "é, ai, -er, -es, -ez, -et",
+      "translated": "similar to d ay but shorter",
+      "phonetic": " IPA : e ",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_e_e",
+      "category": "Travel basics",
+      "english": "è, ê",
+      "translated": "more open, like s e t ( IPA : ɛ ). Sometimes diphthongised in Quebec French",
+      "phonetic": " IPA : ɛɪ̯ ",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_i_i",
+      "category": "Travel basics",
+      "english": "i, î",
+      "translated": "like s ee , but shorter and tenser",
+      "phonetic": " IPA : i ",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_o_o_au_eau",
+      "category": "Travel basics",
+      "english": "o, ô, au, eau",
+      "translated": "generally like b oa t",
+      "phonetic": " IPA : o ",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_l_ll",
+      "category": "Travel basics",
+      "english": "l, ll",
+      "translated": "light L (higher-pitched, non-dental), like British l ight ( IPA : l ); some exceptions for \"ll\" in the combination \"ille\" (sometimes pronounced ee-yuh, IPA : j ), or in \"guillotine\"",
+      "phonetic": "sometimes pronounced ee-yuh, IPA : j ",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_q_u",
+      "category": "Travel basics",
+      "english": "q(u)",
+      "translated": "most of the time k, like qu ick only in loanwords",
+      "phonetic": "most of the time k, like qu ick only in loanwords",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_t_th",
+      "category": "Travel basics",
+      "english": "t, th",
+      "translated": "like s t ill but pronounced with the tongue touching the teeth ( IPA : t̪ ); in Quebec, like ca ts ( IPA : t͡s ) when before \"i\" or \"y\"; like the second pronunciation of c in tion",
+      "phonetic": "tion",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_an_en_em",
+      "category": "Travel basics",
+      "english": "an, en, em",
+      "translated": "nasal a ( IPA : ɑ̃ ). Not always pronounced as a nasal, especially if the n or m is doubled: Emmanuel is pronounced as a normal \"emm\" sound",
+      "phonetic": "Emmanuel",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_in_ain",
+      "category": "Travel basics",
+      "english": "in, ain",
+      "translated": "nasal è",
+      "phonetic": " IPA : ɛ̃ ",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_ai_ail",
+      "category": "Travel basics",
+      "english": "aï, ail",
+      "translated": "like the English pronoun I",
+      "phonetic": " IPA : aj ",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_ay_ei",
+      "category": "Travel basics",
+      "english": "ay, éi",
+      "translated": "é and i smooshed together",
+      "phonetic": "é",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    }
+  ],
+  "quizzes": [
+    {
+      "id": "bahamas_country_quiz_v1",
+      "title": "Bahamas Places and Phrases Quiz",
+      "difficulty": "easy",
+      "questions": [
+        {
+          "id": "bahamas_q01",
+          "question": "Which destination is described this way: Capital",
+          "options": [
+            "Nassau",
+            "Freeport",
+            "Matthew Town",
+            "Alice Town"
+          ],
+          "correct_index": 0,
+          "explanation": "Nassau: Capital"
+        },
+        {
+          "id": "bahamas_q02",
+          "question": "Which destination is described this way: Freeport is listed as a destination in the country guide. Check current local visitor information before traveling.",
+          "options": [
+            "Alice Town",
+            "Freeport",
+            "cruise lines",
+            "Disney Cruise Line"
+          ],
+          "correct_index": 1,
+          "explanation": "Freeport: Freeport is listed as a destination in the country guide. Check current local visitor information before traveling."
+        },
+        {
+          "id": "bahamas_q03",
+          "question": "Which destination is described this way: Matthew Town is listed as a destination in the country guide. Check current local visitor information before traveling.",
+          "options": [
+            "Alice Town",
+            "Disney Cruise Line",
+            "Matthew Town",
+            "Paradise Island"
+          ],
+          "correct_index": 2,
+          "explanation": "Matthew Town: Matthew Town is listed as a destination in the country guide. Check current local visitor information before traveling."
+        },
+        {
+          "id": "bahamas_q04",
+          "question": "Which destination is described this way: Bimini",
+          "options": [
+            "cruise lines",
+            "Disney Cruise Line",
+            "Exuma",
+            "Alice Town"
+          ],
+          "correct_index": 3,
+          "explanation": "Alice Town: Bimini"
+        },
+        {
+          "id": "bahamas_q05",
+          "question": "Which destination is described this way: Several cruise lines operate private island retreats in the Bahamas. Disney Cruise Line owns Castaway Cay and Lookout Cay at Lighthouse Point, Norwegian Cruise Line owns Great Stirrup Cay, Princess Cruise Line owns Little Stirrup Cay, Carnival Cruise Line owns Half Moon Cay, and Royal Caribbean owns Coco Cay. To visit these islands you usually have to be a passenger on the cruise line that owns the island",
+          "options": [
+            "cruise lines",
+            "Disney Cruise Line",
+            "Paradise Island",
+            "Exuma"
+          ],
+          "correct_index": 0,
+          "explanation": "cruise lines: Several cruise lines operate private island retreats in the Bahamas. Disney Cruise Line owns Castaway Cay and Lookout Cay at Lighthouse Point, Norwegian Cruise Line owns Great Stirrup Cay, Princess Cruise Line owns Little Stirrup Cay, Carnival Cruise Line owns Half Moon Cay, and Royal Caribbean owns Coco Cay. To visit these islands you usually have to be a passenger on the cruise line that owns the island"
+        },
+        {
+          "id": "bahamas_q06",
+          "question": "Which destination is described this way: Several cruise lines operate private island retreats in the Bahamas. Disney Cruise Line owns Castaway Cay and Lookout Cay at Lighthouse Point, Norwegian Cruise Line owns Great Stirrup Cay, Princess Cruise Line owns Little Stirrup Cay, Carnival Cruise Line owns Half Moon Cay, and Royal Caribbean owns Coco Cay. To visit these islands you usually have to be a passenger on the cruise line that owns the island",
+          "options": [
+            "Exuma",
+            "Disney Cruise Line",
+            "Nassau",
+            "Freeport"
+          ],
+          "correct_index": 1,
+          "explanation": "Disney Cruise Line: Several cruise lines operate private island retreats in the Bahamas. Disney Cruise Line owns Castaway Cay and Lookout Cay at Lighthouse Point, Norwegian Cruise Line owns Great Stirrup Cay, Princess Cruise Line owns Little Stirrup Cay, Carnival Cruise Line owns Half Moon Cay, and Royal Caribbean owns Coco Cay. To visit these islands you usually have to be a passenger on the cruise line that owns the island"
+        },
+        {
+          "id": "bahamas_q07",
+          "question": "Which destination is described this way: Dolphin Cay on Paradise Island",
+          "options": [
+            "Exuma",
+            "Freeport",
+            "Paradise Island",
+            "Matthew Town"
+          ],
+          "correct_index": 2,
+          "explanation": "Paradise Island: Dolphin Cay on Paradise Island"
+        },
+        {
+          "id": "bahamas_q08",
+          "question": "Which destination is described this way: The Thunderball Grotto in Exuma",
+          "options": [
+            "Nassau",
+            "Freeport",
+            "Alice Town",
+            "Exuma"
+          ],
+          "correct_index": 3,
+          "explanation": "Exuma: The Thunderball Grotto in Exuma"
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "id": "fact_01",
+      "topic": "Country context",
+      "fact": "The name of the country is said to be derived from the Spanish words \"baha mar\" or shallow water. Before 1973, the islands were officially the Bahama Islands although often dubbed the Bahamas. The country's name was formally changed when the country gained Independence from the United Kingdom"
+    },
+    {
+      "id": "fact_02",
+      "topic": "Country context",
+      "fact": "The people of the Bahamas are Bahamians. While the country's name is pronounce \"buh-HA-muss\", a person from the Bahamas is called \"buh-HAYm-yun\" (Bahamian)"
+    },
+    {
+      "id": "fact_03",
+      "topic": "Country context",
+      "fact": "When Christopher Columbus arrived in the West Indies in 1492, he landed on a Bahamian island he named San Salvador. San Salvador island (formerly Watling Island) has long been thought to be the island where Columbus landed. But in truth, historians do not agree on the exact site of the landing. The possibility narrows between two islands: San Salvador and Samana Cay, about 80 mi (130 km) southeast"
+    },
+    {
+      "id": "fact_04",
+      "topic": "Country context",
+      "fact": "Arawak Indians inhabited the islands when Christopher Columbus first set foot in the New World in 1492 on the island of San Salvador; see Voyages of Columbus . For years, San Salvador was thought to be the island known today as Cat Island . But Watling Island was thought to more closely resembled Columbus' descriptions and in 1926 the island was renamed. However, it has since been argued that"
+    },
+    {
+      "id": "fact_05",
+      "topic": "Country context",
+      "fact": "British settlement of the islands began in 1647; the islands became a colony in 1783. The Bahamas were also infamous as a pirate nest with some even trying to form a pirate Republic. Since attaining independence from the UK in 1973, the Bahamas have prospered through tourism and international banking and investment management. Because of its location, the country is also a major transshipment"
+    },
+    {
+      "id": "fact_06",
+      "topic": "Country context",
+      "fact": "The official language spoken in the Bahamas is English. The populace is predictably friendly and more religious than one might expect: the Bahamas have one of the highest ratios of churches per capita in the world, with Baptists being the largest single group. Bahamians often talk about the country being a \"Christian nation\", however, there is also a fairly \"libertarian\" attitude about personal"
+    },
+    {
+      "id": "fact_07",
+      "topic": "Country context",
+      "fact": "The biggest event in the Bahamian calendar is Junkanoo , a street carnival held on the early mornings of both Boxing Day (December 26) and New Year's Day (January 1). Junkanoo groups \"rush\" through the streets of towns, especially Nassau , wearing spectacular yet disposable costumes of crepe paper and playing distinctive Junkanoo music, which combines African rhythms with loud brass and cowbells."
+    },
+    {
+      "id": "fact_08",
+      "topic": "Country context",
+      "fact": "There are many types of music known in the Bahamian culture but the four most prevalent forms of music are Calypso, Soca, Junkanoo and Rake and scrape. The music of the Bahamas is associated primarily with junkanoo, a celebration which occurs on Boxing Day and again on New Year's Day. Parades and other celebrations mark the ceremony. Groups like The Baha Men, Ronnie Butler and Kirkland Bodie have"
+    }
+  ],
+  "hotels": [
+    {
+      "id": "base_nassau",
+      "name": "Suggested base area: Nassau",
+      "neighborhood": "Nassau",
+      "tier": "Area suggestion, not a hotel listing",
+      "price_night": "Rates and availability vary by property; check providers directly.",
+      "description": "Nassau is one of the guide-listed cities to consider as a base. Compare location, transport and current reviews.",
+      "tips": "Verify current prices and availability with the property or booking provider."
+    },
+    {
+      "id": "base_freeport",
+      "name": "Suggested base area: Freeport",
+      "neighborhood": "Freeport",
+      "tier": "Area suggestion, not a hotel listing",
+      "price_night": "Rates and availability vary by property; check providers directly.",
+      "description": "Freeport is one of the guide-listed cities to consider as a base. Compare location, transport and current reviews.",
+      "tips": "Verify current prices and availability with the property or booking provider."
+    },
+    {
+      "id": "base_matthew_town",
+      "name": "Suggested base area: Matthew Town",
+      "neighborhood": "Matthew Town",
+      "tier": "Area suggestion, not a hotel listing",
+      "price_night": "Rates and availability vary by property; check providers directly.",
+      "description": "Matthew Town is one of the guide-listed cities to consider as a base. Compare location, transport and current reviews.",
+      "tips": "Verify current prices and availability with the property or booking provider."
+    }
+  ],
+  "airports": [],
+  "content_sources": [
+    {
+      "id": "wikivoyage_country",
+      "title": "Wikivoyage: Bahamas country guide and revision history",
+      "publisher": "Wikivoyage contributors",
+      "url": "https://en.wikivoyage.org/wiki/Bahamas",
+      "history_url": "https://en.wikivoyage.org/w/index.php?title=Bahamas&action=history",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "changes_made": "Selected entries and descriptions were shortened and structured into an offline guide.",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "wikivoyage_phrasebook",
+      "title": "Wikivoyage phrasebook: French phrasebook",
+      "publisher": "Wikivoyage contributors",
+      "url": "https://en.wikivoyage.org/wiki/French_phrasebook",
+      "history_url": "https://en.wikivoyage.org/w/index.php?title=French_phrasebook&action=history",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "changes_made": "Selected phrasebook entries were shortened and structured for offline use.",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "image_nassau",
+      "title": "Wikimedia Commons image: 1926 Nassau hurricane damage collage.jpg",
+      "publisher": "Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:1926_Nassau_hurricane_damage_collage.jpg",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "image_conch",
+      "title": "Wikimedia Commons image: Conch shell 2.jpg",
+      "publisher": "Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:Conch_shell_2.jpg",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "country_metadata_reference",
+      "title": "CountryInfo and pycountry reference data",
+      "publisher": "CountryInfo contributors; pycountry contributors",
+      "url": "https://github.com/porimol/countryinfo",
+      "history_url": "https://github.com/porimol/countryinfo/commits/main",
+      "license": "CountryInfo MIT; ISO reference values from pycountry",
+      "changes_made": "Country currency code, language code and timezone fields copied from packaged reference data; confirm before travel."
+    },
+    {
+      "id": "wikipedia_cuisine",
+      "title": "Wikipedia: Bahamian cuisine",
+      "publisher": "Wikipedia contributors",
+      "url": "https://en.wikipedia.org/wiki/Bahamian_cuisine",
+      "history_url": "https://en.wikipedia.org/w/index.php?title=Bahamian_cuisine&action=history",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "changes_made": "Selected local dish names were structured for the offline guide.",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "sky_mate_editorial",
+      "title": "SkyMate editorial food entries",
+      "publisher": "SkyMate",
+      "changes_made": "Original short food guide entries; descriptions avoid venue, price and recipe claims.",
+      "checked_on": "2026-12-10"
+    }
+  ]
+}

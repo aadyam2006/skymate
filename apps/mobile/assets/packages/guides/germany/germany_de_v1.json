@@ -1,0 +1,803 @@
+{
+  "manifest": {
+    "package_id": "germany_de_v1",
+    "destination_id": "germany",
+    "name": "Germany",
+    "country": "Germany",
+    "version": 3,
+    "schema_version": "1.0.0",
+    "created_at": "2026-12-09T00:00:00Z",
+    "size_bytes": 139264,
+    "checksum_sha256": "24e6b4870ba178caad3c04a7fbb27f31fbb99b3ba8dea02fd5448a54a99eaa78",
+    "checksum_file": "germany_de_v1.sqlite",
+    "capabilities": {
+      "offline_fts": true,
+      "offline_maps": true,
+      "audio_phrases": false
+    },
+    "coverage_scope": "country"
+  },
+  "overview": {
+    "tagline": "A country of historic cities, regional food traditions, and varied landscapes.",
+    "summary": "This starter guide highlights well-known places across Germany, with a Berlin focus for practical city travel. Opening hours, access rules, transport fares, and restaurant availability can change; check official providers before setting out.",
+    "currency": {
+      "name": "Euro",
+      "code": "EUR",
+      "symbol": "€",
+      "tipping_culture": "Service may be included. If you choose to tip, rounding up or leaving a modest amount is common; check the bill and local context."
+    },
+    "language": "German",
+    "timezone": "Central European Time (CET, UTC+1) / Central European Summer Time (CEST, UTC+2)",
+    "emergency_numbers": {
+      "police": "110",
+      "ambulance": "112",
+      "fire": "112"
+    },
+    "getting_around": "Germany has national, regional, and local rail and transit networks. Check the operator for current routes, fares, construction, and ticket validity; a local ticket may not cover long-distance trains.",
+    "cultural_dos_and_donts": {
+      "dos": [
+        "Greet staff when entering a small shop or restaurant; Guten Tag is a polite start.",
+        "Validate paper public-transport tickets when the operator requires it.",
+        "Check whether a restaurant bill already includes service before adding a tip.",
+        "Ask before photographing people, especially in private or sensitive settings.",
+        "Carry a payment backup; acceptance of cash and cards varies by business."
+      ],
+      "donts": [
+        "Do not assume a ticket for one fare zone covers the airport or a neighboring city.",
+        "Do not cross roads against a red pedestrian signal, especially around children.",
+        "Do not assume every venue accepts cards or that every card will work.",
+        "Do not treat the Holocaust memorials as ordinary photo backdrops; be respectful.",
+        "Do not rely on old fare screenshots or prices; check the transport operator's current information."
+      ]
+    }
+  },
+  "landmarks": [
+    {
+      "id": "brandenburg_gate",
+      "name": "Brandenburg Gate",
+      "local_name": "Brandenburger Tor",
+      "category": "Historic landmark",
+      "description": "Neoclassical city gate on Pariser Platz and a widely recognized symbol of Berlin and German reunification.",
+      "neighborhood": "Mitte, Berlin",
+      "coordinates": {
+        "lat": 52.5163,
+        "lng": 13.3777
+      },
+      "estimated_duration_hours": 0.5,
+      "tips": [
+        "Pair the visit with the nearby Reichstag district and Memorial to the Murdered Jews of Europe.",
+        "The gate is outdoors; check event access restrictions before traveling."
+      ],
+      "tags": [
+        "Berlin",
+        "history",
+        "architecture"
+      ],
+      "image_asset": "assets/packages/guides/germany/images/brandenburg_gate.webp",
+      "image_author": "Cezary p at Polish Wikipedia",
+      "image_license": "CC BY-SA 3.0",
+      "image_license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "image_source_url": "https://commons.wikimedia.org/wiki/File:Berlin-Brandenburg_Gate_overview.jpg",
+      "image_credit": "Cezary p at Polish Wikipedia, CC BY-SA 3.0; “Berlin-Brandenburg Gate overview.jpg” — https://commons.wikimedia.org/wiki/File:Berlin-Brandenburg_Gate_overview.jpg; license: http://creativecommons.org/licenses/by-sa/3.0/"
+    },
+    {
+      "id": "reichstag_building",
+      "name": "Reichstag Building",
+      "local_name": "Reichstagsgebäude",
+      "category": "Parliament and architecture",
+      "description": "The Bundestag building is known for its glass dome and rooftop terrace. Visitors need to follow the Bundestag's current registration and access instructions.",
+      "neighborhood": "Government District, Berlin",
+      "coordinates": {
+        "lat": 52.5186,
+        "lng": 13.3762
+      },
+      "estimated_duration_hours": 1.5,
+      "tips": [
+        "Register through the official Bundestag visitor service before planning a dome visit.",
+        "Bring the identification requested in your confirmation and allow time for security."
+      ],
+      "tags": [
+        "Berlin",
+        "government",
+        "dome"
+      ]
+    },
+    {
+      "id": "museum_island",
+      "name": "Museum Island",
+      "local_name": "Museumsinsel",
+      "category": "UNESCO cultural site",
+      "description": "An ensemble of museum buildings on the Spree in central Berlin. The five museums trace changing approaches to museum architecture and hold collections spanning multiple civilizations.",
+      "neighborhood": "Mitte, Berlin",
+      "coordinates": {
+        "lat": 52.5169,
+        "lng": 13.401
+      },
+      "estimated_duration_hours": 3,
+      "tips": [
+        "Choose the museums that interest you and check each institution's current opening and ticket information.",
+        "Allow time to walk the island and its river-side approaches."
+      ],
+      "tags": [
+        "Berlin",
+        "museum",
+        "UNESCO",
+        "art"
+      ]
+    },
+    {
+      "id": "berlin_wall_memorial",
+      "name": "Berlin Wall Memorial",
+      "local_name": "Gedenkstätte Berliner Mauer",
+      "category": "History and remembrance",
+      "description": "A memorial site along Bernauer Straße that documents the Berlin Wall and the division of the city. Visit with care and respect for its commemorative purpose.",
+      "neighborhood": "Mitte, Berlin",
+      "coordinates": {
+        "lat": 52.5351,
+        "lng": 13.3903
+      },
+      "estimated_duration_hours": 1.5,
+      "tips": [
+        "Read the site's visitor guidance before you go; the grounds and exhibitions have different access details.",
+        "Keep voices low and follow signs around memorial areas."
+      ],
+      "tags": [
+        "Berlin",
+        "history",
+        "memorial"
+      ]
+    },
+    {
+      "id": "east_side_gallery",
+      "name": "East Side Gallery",
+      "local_name": "East Side Gallery",
+      "category": "Open-air art and history",
+      "description": "A long preserved section of the former Berlin Wall covered with murals by international artists. The outdoor gallery links contemporary public art with the history of the divided city.",
+      "neighborhood": "Friedrichshain, Berlin",
+      "coordinates": {
+        "lat": 52.505,
+        "lng": 13.4397
+      },
+      "estimated_duration_hours": 1,
+      "tips": [
+        "Walk the path without touching or climbing on the wall paintings.",
+        "Expect crowds near the best-known murals and keep cycle paths clear."
+      ],
+      "tags": [
+        "Berlin",
+        "street art",
+        "history"
+      ]
+    },
+    {
+      "id": "sanssouci_palace",
+      "name": "Sanssouci Palace and Park",
+      "local_name": "Schloss Sanssouci",
+      "category": "Palace and gardens",
+      "description": "The palace and surrounding designed landscape form part of the UNESCO-listed Palaces and Parks of Potsdam and Berlin ensemble.",
+      "neighborhood": "Potsdam, Brandenburg",
+      "coordinates": {
+        "lat": 52.4036,
+        "lng": 13.0385
+      },
+      "estimated_duration_hours": 3,
+      "tips": [
+        "Potsdam is outside central Berlin; check the transit fare zone for your route.",
+        "Palace interior access and garden conditions vary by season; check the official foundation before visiting."
+      ],
+      "tags": [
+        "Potsdam",
+        "UNESCO",
+        "palace",
+        "gardens"
+      ]
+    },
+    {
+      "id": "cologne_cathedral",
+      "name": "Cologne Cathedral",
+      "local_name": "Kölner Dom",
+      "category": "UNESCO religious architecture",
+      "description": "A Gothic cathedral begun in 1248 and completed in 1880. UNESCO recognizes it as a major work of Gothic architecture.",
+      "neighborhood": "Altstadt-Nord, Cologne",
+      "coordinates": {
+        "lat": 50.9413,
+        "lng": 6.9583
+      },
+      "estimated_duration_hours": 1.5,
+      "tips": [
+        "Check current visitor access and worship schedules; some areas may be restricted during services.",
+        "Dress and behave respectfully inside this active place of worship."
+      ],
+      "tags": [
+        "Cologne",
+        "UNESCO",
+        "cathedral",
+        "architecture"
+      ]
+    },
+    {
+      "id": "neuschwanstein_castle",
+      "name": "Neuschwanstein Castle",
+      "local_name": "Schloss Neuschwanstein",
+      "category": "Palace and mountain landscape",
+      "description": "A 19th-century palace in Bavaria, part of the Palaces of King Ludwig II of Bavaria UNESCO World Heritage property inscribed in 2025.",
+      "neighborhood": "Schwangau, Bavaria",
+      "coordinates": {
+        "lat": 47.5576,
+        "lng": 10.7498
+      },
+      "estimated_duration_hours": 4,
+      "tips": [
+        "Use the official palace administration for current tickets, access, and visitor rules.",
+        "The approach is steep; plan footwear and mobility needs before booking."
+      ],
+      "tags": [
+        "Bavaria",
+        "UNESCO",
+        "castle",
+        "mountains"
+      ]
+    },
+    {
+      "id": "miniatur_wunderland",
+      "name": "Miniatur Wunderland",
+      "category": "Museum and model railway",
+      "description": "A large model railway and miniature world attraction in Hamburg's historic Speicherstadt warehouse district.",
+      "neighborhood": "Speicherstadt, Hamburg",
+      "coordinates": {
+        "lat": 53.5439,
+        "lng": 9.9897
+      },
+      "estimated_duration_hours": 3,
+      "tips": [
+        "Reserve or check timed-entry information with the venue, especially for busy dates.",
+        "The exhibit is detailed; allow more time if you want to explore each section."
+      ],
+      "tags": [
+        "Hamburg",
+        "museum",
+        "family"
+      ]
+    },
+    {
+      "id": "marienplatz_munich",
+      "name": "Marienplatz",
+      "local_name": "Marienplatz",
+      "category": "Historic city square",
+      "description": "Munich's central square, framed by the New Town Hall and close to the city's pedestrian shopping streets and historic center.",
+      "neighborhood": "Altstadt-Lehel, Munich",
+      "coordinates": {
+        "lat": 48.1374,
+        "lng": 11.5755
+      },
+      "estimated_duration_hours": 1,
+      "tips": [
+        "Expect busy pedestrian areas around the square; agree on a meeting point if traveling in a group.",
+        "Check the New Town Hall's official information for current visitor access."
+      ],
+      "tags": [
+        "Munich",
+        "square",
+        "architecture"
+      ]
+    }
+  ],
+  "foods": [
+    {
+      "id": "currywurst",
+      "name": "Currywurst",
+      "category": "Street food",
+      "description": "Sliced sausage served with a spiced tomato-curry sauce, often with fries or a bread roll. Berlin has many snack stands, including vegetarian or vegan versions at some venues.",
+      "where_to_try": "Imbiss stands and casual restaurants in Berlin; ask about the sausage ingredients and sauce.",
+      "dietary_notes": "Usually contains meat and may contain allergens in the sauce. Vegetarian and vegan versions vary by vendor; confirm ingredients.",
+      "image_asset": "assets/packages/guides/germany/images/currywurst.webp",
+      "image_author": "Rainer Z ...",
+      "image_license": "CC BY-SA 3.0",
+      "image_license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "image_source_url": "https://commons.wikimedia.org/wiki/File:Currywurst-1.jpg",
+      "image_credit": "Rainer Z ..., CC BY-SA 3.0; “Currywurst-1.jpg” — https://commons.wikimedia.org/wiki/File:Currywurst-1.jpg; license: https://creativecommons.org/licenses/by-sa/3.0"
+    },
+    {
+      "id": "berliner_pfannkuchen",
+      "name": "Berliner Pfannkuchen",
+      "local_name": "Pfannkuchen",
+      "category": "Bakery",
+      "description": "A filled, deep-fried yeast dough pastry dusted with sugar. In Berlin, Pfannkuchen usually refers to this pastry; the flat pancake is commonly called Eierkuchen.",
+      "where_to_try": "Bakeries across Berlin, often available year-round.",
+      "dietary_notes": "Usually contains wheat, egg, and dairy; fillings and recipes vary."
+    },
+    {
+      "id": "doener_kebab",
+      "name": "Döner Kebab",
+      "category": "Street food",
+      "description": "A pita or flatbread sandwich with seasoned spit-roasted filling, salad, and sauces. Berlin has a broad range of shops and variations.",
+      "where_to_try": "Döner shops across Berlin; ask which fillings and sauces are available.",
+      "dietary_notes": "Meat, vegetarian, and vegan options vary. Ask about allergens, sauces, and preparation surfaces."
+    },
+    {
+      "id": "eisbein",
+      "name": "Eisbein mit Erbspüree",
+      "category": "Regional main",
+      "description": "A traditional Berlin-style pork knuckle dish commonly served with sauerkraut and pea purée.",
+      "where_to_try": "Traditional Berlin restaurants and taverns; check menus before visiting.",
+      "dietary_notes": "Contains pork; recipes may include dairy or other allergens. Not suitable for vegetarian or halal diets."
+    },
+    {
+      "id": "boulette",
+      "name": "Berliner Boulette",
+      "category": "Regional main",
+      "description": "A seasoned pan-fried meat patty served in Berlin pubs, snack shops, or with sides as a meal.",
+      "where_to_try": "Traditional Berlin eateries and Imbiss counters.",
+      "dietary_notes": "Usually meat-based and may contain egg, wheat, or dairy binders; ask the venue."
+    },
+    {
+      "id": "pretzel",
+      "name": "Brezel",
+      "category": "Bakery snack",
+      "description": "A baked, knotted bread with a browned crust, especially associated with southern Germany and Bavaria.",
+      "where_to_try": "Bakeries, market stalls, and beer gardens, especially in southern cities.",
+      "dietary_notes": "Typically wheat-based; some versions contain butter or other allergens. Check the bakery's ingredient notice."
+    },
+    {
+      "id": "weisswurst",
+      "name": "Weißwurst",
+      "category": "Bavarian breakfast",
+      "description": "A pale Bavarian sausage traditionally served warm with sweet mustard and a pretzel.",
+      "where_to_try": "Bavarian inns and breakfast venues; availability and serving style vary.",
+      "dietary_notes": "Contains meat and may contain allergens. Confirm ingredients and preparation with the restaurant."
+    },
+    {
+      "id": "kaesespaetzle",
+      "name": "Käsespätzle",
+      "category": "Regional comfort food",
+      "description": "Soft egg noodles layered or tossed with melted cheese and often topped with fried onions; common in southern German and Alpine regions.",
+      "where_to_try": "Regional restaurants in Bavaria, Swabia, and Alpine areas.",
+      "dietary_notes": "Usually contains wheat, egg, and dairy; ask whether the noodles or toppings contain additional ingredients."
+    }
+  ],
+  "phrases": [
+    {
+      "id": "guten_tag",
+      "category": "Greeting",
+      "english": "Hello / Good day",
+      "translated": "Guten Tag",
+      "phonetic": "GOO-ten tahk",
+      "context_tip": "A polite greeting for shops, restaurants, and formal introductions."
+    },
+    {
+      "id": "hallo",
+      "category": "Greeting",
+      "english": "Hello",
+      "translated": "Hallo",
+      "phonetic": "HAH-loh",
+      "context_tip": "A common informal greeting."
+    },
+    {
+      "id": "guten_morgen",
+      "category": "Greeting",
+      "english": "Good morning",
+      "translated": "Guten Morgen",
+      "phonetic": "GOO-ten MOR-gen",
+      "context_tip": "A polite morning greeting."
+    },
+    {
+      "id": "guten_abend",
+      "category": "Greeting",
+      "english": "Good evening",
+      "translated": "Guten Abend",
+      "phonetic": "GOO-ten AH-bent",
+      "context_tip": "A polite evening greeting."
+    },
+    {
+      "id": "bitte",
+      "category": "Courtesy",
+      "english": "Please / You're welcome",
+      "translated": "Bitte",
+      "phonetic": "BIT-tuh",
+      "context_tip": "Meaning depends on context; it can also be used when offering or handing something over."
+    },
+    {
+      "id": "danke",
+      "category": "Courtesy",
+      "english": "Thank you",
+      "translated": "Danke",
+      "phonetic": "DAHN-kuh",
+      "context_tip": "A simple, widely useful expression of thanks."
+    },
+    {
+      "id": "vielen_dank",
+      "category": "Courtesy",
+      "english": "Thank you very much",
+      "translated": "Vielen Dank",
+      "phonetic": "FEE-len dahnk",
+      "context_tip": "A slightly more emphatic thank-you."
+    },
+    {
+      "id": "entschuldigung",
+      "category": "Courtesy",
+      "english": "Excuse me / Sorry",
+      "translated": "Entschuldigung",
+      "phonetic": "ent-SHOOL-dee-goong",
+      "context_tip": "Use to get someone's attention or apologize politely."
+    },
+    {
+      "id": "sprechen_sie_englisch",
+      "category": "Communication",
+      "english": "Do you speak English?",
+      "translated": "Sprechen Sie Englisch?",
+      "phonetic": "SHPREKH-en zee ENG-lish",
+      "context_tip": "Sie is the polite form of 'you'."
+    },
+    {
+      "id": "ich_verstehe_nicht",
+      "category": "Communication",
+      "english": "I don't understand",
+      "translated": "Ich verstehe nicht",
+      "phonetic": "ikh fer-SHTAY-uh nikht",
+      "context_tip": "You can follow with 'Langsamer, bitte' to ask someone to speak more slowly."
+    },
+    {
+      "id": "wo_ist_toilette",
+      "category": "Getting around",
+      "english": "Where is the toilet?",
+      "translated": "Wo ist die Toilette?",
+      "phonetic": "voh ist dee toy-LET-uh",
+      "context_tip": "A direct, polite question; WC is also widely understood."
+    },
+    {
+      "id": "die_rechnung_bitte",
+      "category": "Dining",
+      "english": "The bill, please",
+      "translated": "Die Rechnung, bitte",
+      "phonetic": "dee REKH-noong BIT-tuh",
+      "context_tip": "Use when you are ready to pay at a restaurant."
+    }
+  ],
+  "quizzes": [
+    {
+      "id": "germany_travel_quiz_v1",
+      "title": "Germany Travel Basics",
+      "difficulty": "easy",
+      "questions": [
+        {
+          "id": "de_q01",
+          "question": "What is the capital of Germany?",
+          "options": [
+            "Berlin",
+            "Munich",
+            "Hamburg",
+            "Cologne"
+          ],
+          "correct_index": 0,
+          "explanation": "Berlin is Germany's capital."
+        },
+        {
+          "id": "de_q02",
+          "question": "Which currency is used in Germany?",
+          "options": [
+            "Swiss franc",
+            "Euro",
+            "Pound sterling",
+            "Krone"
+          ],
+          "correct_index": 1,
+          "explanation": "Germany uses the euro (EUR)."
+        },
+        {
+          "id": "de_q03",
+          "question": "Which number is used for police emergencies in Germany?",
+          "options": [
+            "911",
+            "112",
+            "110",
+            "999"
+          ],
+          "correct_index": 2,
+          "explanation": "The police emergency number is 110. Fire and rescue services use 112."
+        },
+        {
+          "id": "de_q04",
+          "question": "Which emergency number reaches fire and rescue services in Germany?",
+          "options": [
+            "115",
+            "110",
+            "101",
+            "112"
+          ],
+          "correct_index": 3,
+          "explanation": "112 is the emergency number for fire and rescue services."
+        },
+        {
+          "id": "de_q05",
+          "question": "What does 'Danke' mean?",
+          "options": [
+            "Thank you",
+            "Excuse me",
+            "Good night",
+            "Where is it?"
+          ],
+          "correct_index": 0,
+          "explanation": "Danke means 'thank you'."
+        },
+        {
+          "id": "de_q06",
+          "question": "Which phrase can mean 'please' or 'you're welcome'?",
+          "options": [
+            "Danke",
+            "Bitte",
+            "Hallo",
+            "Hilfe"
+          ],
+          "correct_index": 1,
+          "explanation": "Bitte is used for 'please' and also as 'you're welcome' in response to thanks."
+        },
+        {
+          "id": "de_q07",
+          "question": "Where is Museum Island?",
+          "options": [
+            "Hamburg",
+            "Cologne",
+            "Berlin",
+            "Munich"
+          ],
+          "correct_index": 2,
+          "explanation": "Museum Island is in central Berlin and is a UNESCO World Heritage site."
+        },
+        {
+          "id": "de_q08",
+          "question": "Which city is home to Cologne Cathedral?",
+          "options": [
+            "Bremen",
+            "Potsdam",
+            "Dresden",
+            "Cologne"
+          ],
+          "correct_index": 3,
+          "explanation": "Cologne Cathedral stands in Cologne and is inscribed on UNESCO's World Heritage List."
+        },
+        {
+          "id": "de_q09",
+          "question": "Which city is associated with Marienplatz?",
+          "options": [
+            "Munich",
+            "Hamburg",
+            "Berlin",
+            "Frankfurt"
+          ],
+          "correct_index": 0,
+          "explanation": "Marienplatz is Munich's central historic square."
+        },
+        {
+          "id": "de_q10",
+          "question": "Which food is a Berlin street-food classic of sausage with curry-spiced tomato sauce?",
+          "options": [
+            "Weißwurst",
+            "Currywurst",
+            "Käsespätzle",
+            "Rote Grütze"
+          ],
+          "correct_index": 1,
+          "explanation": "Currywurst is commonly served at Berlin Imbiss stands."
+        },
+        {
+          "id": "de_q11",
+          "question": "Which ticket area includes Berlin Brandenburg Airport (BER)?",
+          "options": [
+            "A only",
+            "AB only",
+            "ABC",
+            "B only"
+          ],
+          "correct_index": 2,
+          "explanation": "Berlin's ABC area includes the surrounding area and BER Airport. Check the operator for current ticket rules."
+        },
+        {
+          "id": "de_q12",
+          "question": "Which palace is in Potsdam?",
+          "options": [
+            "Reichstag Building",
+            "Neuschwanstein Castle",
+            "Cologne Cathedral",
+            "Sanssouci Palace"
+          ],
+          "correct_index": 3,
+          "explanation": "Sanssouci Palace is in Potsdam and forms part of the Potsdam-Berlin UNESCO property."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "id": "de_fact_capital",
+      "topic": "Capital",
+      "fact": "Berlin is Germany's capital."
+    },
+    {
+      "id": "de_fact_currency",
+      "topic": "Currency",
+      "fact": "Germany's currency is the euro (EUR)."
+    },
+    {
+      "id": "de_fact_museum_island",
+      "topic": "World Heritage",
+      "fact": "Berlin's Museum Island was inscribed on UNESCO's World Heritage List in 1999."
+    },
+    {
+      "id": "de_fact_cologne",
+      "topic": "World Heritage",
+      "fact": "Construction of Cologne Cathedral began in 1248 and was completed in 1880; UNESCO inscribed it in 1996."
+    },
+    {
+      "id": "de_fact_neuschwanstein",
+      "topic": "World Heritage",
+      "fact": "The Palaces of King Ludwig II of Bavaria, including Neuschwanstein, were added to the UNESCO World Heritage List in 2025."
+    },
+    {
+      "id": "de_fact_germany_languages",
+      "topic": "Language",
+      "fact": "German is Germany's official language; English is also used in many visitor-facing settings, but availability varies."
+    },
+    {
+      "id": "de_fact_emergency",
+      "topic": "Safety",
+      "fact": "Germany uses 110 for police emergencies and 112 for fire and medical rescue emergencies."
+    },
+    {
+      "id": "de_fact_currywurst",
+      "topic": "Food",
+      "fact": "Currywurst is a popular Berlin snack, typically sliced sausage with curry-spiced tomato sauce."
+    }
+  ],
+  "hotels": [
+    {
+      "id": "stay_berlin_mitte",
+      "name": "Stay in Mitte",
+      "neighborhood": "Mitte, Berlin",
+      "tier": "Area guide",
+      "price_night": "Compare current rates with providers",
+      "airport_distance": "Route and time vary by address and service",
+      "nearest_transit": "Several U-Bahn, S-Bahn, tram, and bus connections; check the address",
+      "description": "A central base near Museum Island, the Brandenburg Gate, and government-district sights.",
+      "tips": "Compare late-night transit, noise, and walking distance for the specific property."
+    },
+    {
+      "id": "stay_munich_altstadt",
+      "name": "Stay near Munich Old Town",
+      "neighborhood": "Altstadt-Lehel, Munich",
+      "tier": "Area guide",
+      "price_night": "Compare current rates with providers",
+      "airport_distance": "Route and time vary by address and service",
+      "nearest_transit": "Choose lodging near a suitable U-Bahn or S-Bahn stop",
+      "description": "Convenient for Marienplatz, the historic center, and central rail connections.",
+      "tips": "Check event dates and cancellation terms; central rates can vary widely."
+    },
+    {
+      "id": "stay_hamburg_speicherstadt",
+      "name": "Stay near Speicherstadt",
+      "neighborhood": "HafenCity / Speicherstadt, Hamburg",
+      "tier": "Area guide",
+      "price_night": "Compare current rates with providers",
+      "airport_distance": "Route and time vary by address and service",
+      "nearest_transit": "Check the nearest U-Bahn or S-Bahn station for the exact property",
+      "description": "A useful base for the harbor, Speicherstadt, and Miniatur Wunderland.",
+      "tips": "Verify the route to Hamburg Hauptbahnhof and the airport before booking."
+    }
+  ],
+  "airports": [
+    {
+      "id": "ber_berlin",
+      "name": "Berlin Brandenburg Airport",
+      "code": "BER",
+      "distance_to_center": "South-east of central Berlin; exact trip varies by destination",
+      "express_train": "Regional, S-Bahn, and other services connect BER with Berlin; check live operator routes and fares.",
+      "taxi_estimate": "Use the official taxi rank or compare current licensed-provider estimates.",
+      "arrival_tips": "Berlin's ABC fare area includes BER. Check the fare, route, and validation rules before boarding."
+    },
+    {
+      "id": "fra_frankfurt",
+      "name": "Frankfurt Airport",
+      "code": "FRA",
+      "distance_to_center": "South-west of central Frankfurt; trip varies by station and service",
+      "express_train": "Rail connections are available; verify the current station, train type, and ticket with Deutsche Bahn.",
+      "taxi_estimate": "Use signed official taxi ranks and confirm the fare method before departure.",
+      "arrival_tips": "Frankfurt Airport has separate regional and long-distance rail stations; follow signs for your train."
+    },
+    {
+      "id": "muc_munich",
+      "name": "Munich Airport",
+      "code": "MUC",
+      "distance_to_center": "North-east of central Munich; trip varies by service",
+      "express_train": "S-Bahn services connect the airport and city; check current route disruptions and fares.",
+      "taxi_estimate": "Use marked taxi ranks or current licensed app estimates.",
+      "arrival_tips": "Allow extra time for airport travel and check the operator's live departure information."
+    }
+  ],
+  "content_sources": [
+    {
+      "id": "visitberlin_sights",
+      "title": "Berlin official visitor guide: sights",
+      "url": "https://www.visitberlin.de/en/sights-berlin",
+      "checked_on": "2026-12-09"
+    },
+    {
+      "id": "visitberlin_top10",
+      "title": "Berlin official visitor guide: top attractions",
+      "url": "https://www.visitberlin.de/en/berlins-top-10-attractions",
+      "checked_on": "2026-12-09"
+    },
+    {
+      "id": "unesco_museum_island",
+      "title": "UNESCO: Museum Island, Berlin",
+      "url": "https://whc.unesco.org/en/list/896/",
+      "checked_on": "2026-12-09"
+    },
+    {
+      "id": "unesco_cologne",
+      "title": "UNESCO: Cologne Cathedral",
+      "url": "https://whc.unesco.org/en/list/292/",
+      "checked_on": "2026-12-09"
+    },
+    {
+      "id": "unesco_potsdam",
+      "title": "UNESCO: Palaces and Parks of Potsdam and Berlin",
+      "url": "https://whc.unesco.org/en/list/532",
+      "checked_on": "2026-12-09"
+    },
+    {
+      "id": "unesco_neuschwanstein",
+      "title": "UNESCO: Germany World Heritage properties",
+      "url": "https://whc.unesco.org/en/statesparties/de",
+      "checked_on": "2026-12-09"
+    },
+    {
+      "id": "visitberlin_food",
+      "title": "Berlin official visitor guide: Berlin cuisine",
+      "url": "https://www.visitberlin.de/en/berlin-cuisine",
+      "checked_on": "2026-12-09"
+    },
+    {
+      "id": "visitberlin_street_food",
+      "title": "Berlin official visitor guide: street food",
+      "url": "https://www.visitberlin.de/en/street-food-berlin",
+      "checked_on": "2026-12-09"
+    },
+    {
+      "id": "germany_travel_cuisine",
+      "title": "Germany Travel: German cuisine",
+      "url": "https://www.germany.travel/en/experience-enjoy/german-cuisine.html",
+      "checked_on": "2026-12-09"
+    },
+    {
+      "id": "berlin_emergency",
+      "title": "Berlin official emergency contacts",
+      "url": "https://www.berlin.de/en/tourism/travel-information/1749512-2862820-police.en.html",
+      "checked_on": "2026-12-09"
+    },
+    {
+      "id": "berlin_transit",
+      "title": "Berlin official public transport fares and zones",
+      "url": "https://www.berlin.de/en/public-transportation/1772016-2913840-tickets-fares-and-route-maps.en.html",
+      "checked_on": "2026-12-09"
+    },
+    {
+      "id": "goethe_a1_phrases",
+      "title": "Goethe-Institut German A1 phrase and vocabulary resources",
+      "url": "https://lernen.goethe.de/deutschonline/A1/PDF/EN/A1_deutschonline_course_vocabulary_1-18_alphabetical.pdf",
+      "checked_on": "2026-12-09"
+    },
+    {
+      "id": "image_brandenburg_gate",
+      "title": "Wikimedia Commons image: Berlin-Brandenburg Gate overview.jpg",
+      "publisher": "Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:Berlin-Brandenburg_Gate_overview.jpg",
+      "checked_on": "2026-12-09"
+    },
+    {
+      "id": "image_currywurst",
+      "title": "Wikimedia Commons image: Currywurst-1.jpg",
+      "publisher": "Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:Currywurst-1.jpg",
+      "checked_on": "2026-12-09"
+    }
+  ]
+}

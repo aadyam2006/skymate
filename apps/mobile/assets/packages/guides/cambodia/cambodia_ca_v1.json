@@ -1,0 +1,728 @@
+{
+  "manifest": {
+    "package_id": "cambodia_ca_v1",
+    "destination_id": "cambodia",
+    "name": "Cambodia",
+    "country": "Cambodia",
+    "region": null,
+    "coverage_scope": "country",
+    "version": 3,
+    "schema_version": "1.0.0",
+    "created_at": "2026-12-10T00:00:00Z",
+    "size_bytes": 131072,
+    "checksum_sha256": "ddd2284698dc004235cb3935b8c1e795c0193a1684e21c1d0758afd6b85c815c",
+    "checksum_file": "cambodia_ca_v1.sqlite",
+    "capabilities": {
+      "offline_fts": true,
+      "offline_maps": true,
+      "audio_phrases": false
+    },
+    "content_license": "CC BY-SA 4.0 for reused Wikivoyage text; see content_sources for attribution and history links."
+  },
+  "overview": {
+    "tagline": "Cambodia: country-wide travel guide",
+    "summary": "The Kingdom of Cambodia (កម្ពុជា kampuciə ) is in Southeast Asia . While the Angkor Wat commemorates Cambodia's glorious history, the country has been ravaged by colonialism, the Indochina Wars , and the Khmer Rouge regime, and remains one of Asia's poorest countries. However, in the 21st century, the country is getting back on its feet, its economy is growing as fast as Vietnam's, and Cambodia has become one of Asia's most popular tourist destinations",
+    "currency": {
+      "name": "Riel",
+      "code": "KHR",
+      "symbol": "—",
+      "tipping_culture": "Tipping customs vary by service and region; check the bill and ask locally."
+    },
+    "language": "Khmer",
+    "timezone": "UTC+07:00",
+    "emergency_numbers": {},
+    "cultural_dos_and_donts": {
+      "dos": [
+        "Follow posted guidance at cultural, religious and protected sites.",
+        "Ask permission before photographing people or private places."
+      ],
+      "donts": [
+        "Do not enter sacred, protected or private areas without permission.",
+        "Check current local travel and safety guidance before setting out."
+      ]
+    }
+  },
+  "landmarks": [
+    {
+      "id": "phnom_penh",
+      "name": "Phnom Penh",
+      "category": "City in the country guide",
+      "neighborhood": "Cambodia",
+      "description": "the rough, drab capital is home to the beautiful Royal Palace, and is a good base for visiting historical sites related to the 1970s genocide",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Cambodia",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 11.569583,
+        "lng": 104.921028
+      },
+      "image_asset": "assets/packages/guides/cambodia/images/phnom_penh.webp",
+      "image_author": "KY Geologist",
+      "image_license": "CC BY 2.0",
+      "image_license_url": "https://creativecommons.org/licenses/by/2.0",
+      "image_source_url": "https://commons.wikimedia.org/wiki/File:Phnom_Penh_aerial.jpg",
+      "image_credit": "KY Geologist, CC BY 2.0; “Phnom Penh aerial.jpg” — https://commons.wikimedia.org/wiki/File:Phnom_Penh_aerial.jpg; license: https://creativecommons.org/licenses/by/2.0"
+    },
+    {
+      "id": "banlung",
+      "name": "Banlung",
+      "category": "City in the country guide",
+      "neighborhood": "Cambodia",
+      "description": "far northeastern provincial capital near some great waterfalls and national parks",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Cambodia",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 13.746667,
+        "lng": 107.004444
+      }
+    },
+    {
+      "id": "battambang",
+      "name": "Battambang",
+      "category": "City in the country guide",
+      "neighborhood": "Cambodia",
+      "description": "the second biggest town in Cambodia, with bamboo trains",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Cambodia",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 13.102778,
+        "lng": 103.198333
+      }
+    },
+    {
+      "id": "kampot",
+      "name": "Kampot",
+      "category": "City in the country guide",
+      "neighborhood": "Cambodia",
+      "description": "riverside town on the way to Sihanoukville, gateway to the Bokor National Park, and the pepper and durian capital of Cambodia",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Cambodia",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 10.6,
+        "lng": 104.166667
+      }
+    },
+    {
+      "id": "koh_kong",
+      "name": "Koh Kong",
+      "category": "City in the country guide",
+      "neighborhood": "Cambodia",
+      "description": "small border crossing town near the Thai border",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Cambodia",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 11.616667,
+        "lng": 102.983333
+      }
+    },
+    {
+      "id": "kampong_thom",
+      "name": "Kampong Thom",
+      "category": "City in the country guide",
+      "neighborhood": "Cambodia",
+      "description": "access to less well known (and less crowded) ancient temples and other sites",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Cambodia",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 12.7,
+        "lng": 104.9
+      }
+    },
+    {
+      "id": "kratie",
+      "name": "Kratie",
+      "category": "City in the country guide",
+      "neighborhood": "Cambodia",
+      "description": "relaxed river town in the northeast on the Mekong, and an excellent place to get a close look at endangered river dolphins",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Cambodia",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 12.48811,
+        "lng": 106.01879
+      }
+    },
+    {
+      "id": "siem_reap",
+      "name": "Siem Reap",
+      "category": "City in the country guide",
+      "neighborhood": "Cambodia",
+      "description": "access point for Angkor Wat and various other attractions in the north",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Cambodia",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 13.362222,
+        "lng": 103.859722
+      }
+    },
+    {
+      "id": "sihanoukville",
+      "name": "Sihanoukville",
+      "category": "City in the country guide",
+      "neighborhood": "Cambodia",
+      "description": "seaside town in the south, also known as Kompong Som",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Cambodia",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 10.6333,
+        "lng": 103.5
+      }
+    },
+    {
+      "id": "angkor_archaeological_park",
+      "name": "Angkor Archaeological Park",
+      "category": "Region in the country guide",
+      "neighborhood": "Cambodia",
+      "description": "home of the imposing ruins of ancient Khmer civilization",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Cambodia",
+        "region",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 13.433333,
+        "lng": 103.833333
+      }
+    },
+    {
+      "id": "bokor_national_park",
+      "name": "Bokor National Park",
+      "category": "Region in the country guide",
+      "neighborhood": "Cambodia",
+      "description": "ghostly former French hill resort",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Cambodia",
+        "region",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 10.862047,
+        "lng": 104.032225
+      }
+    },
+    {
+      "id": "kampong_cham",
+      "name": "Kampong Cham",
+      "category": "Region in the country guide",
+      "neighborhood": "Cambodia",
+      "description": "nice countryside village on the Mekong river and good place to meet real Cambodia",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Cambodia",
+        "region",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 11.993333,
+        "lng": 105.463611
+      }
+    }
+  ],
+  "foods": [
+    {
+      "id": "amok",
+      "name": "Amok",
+      "category": "Local food",
+      "description": "a Khmer steamed curry served in banana leaves or a hollowed-out coconut and often considered one of the national dishes of Cambodia. Although traditionally made with certain kinds of fish, modern renditions may also include chicken, beef or even tofu. A proper amok's texture should resemble that of a mousse or a souffle",
+      "where_to_try": "Look for Amok at restaurants and markets in Cambodia; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country",
+      "image_asset": "assets/packages/guides/cambodia/images/amok.webp",
+      "image_author": "David Jones",
+      "image_license": "CC BY 2.0",
+      "image_license_url": "https://creativecommons.org/licenses/by/2.0",
+      "image_source_url": "https://commons.wikimedia.org/wiki/File:Amok_trey.jpg",
+      "image_credit": "David Jones, CC BY 2.0; “Amok trey.jpg” — https://commons.wikimedia.org/wiki/File:Amok_trey.jpg; license: https://creativecommons.org/licenses/by/2.0"
+    },
+    {
+      "id": "kuytheav",
+      "name": "Kuytheav",
+      "category": "Local food",
+      "description": "A noodle soup generally served for breakfast. Can be made with pork, beef or seafood. Flavourings are added to the customers taste in the form of lime juice, chilli powder, sugar and fish sauce",
+      "where_to_try": "Look for Kuytheav at restaurants and markets in Cambodia; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "somlah_machou_khmae",
+      "name": "Somlah Machou Khmae",
+      "category": "Local food",
+      "description": "A sweet and sour soup made with pineapple, tomatoes and fish",
+      "where_to_try": "Look for Somlah Machou Khmae at restaurants and markets in Cambodia; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "bai_sarch_ch_rouk",
+      "name": "Bai Sarch Ch'rouk",
+      "category": "Local food",
+      "description": "Another breakfast staple. Rice ( bai ) with pork meat ( sarch chrouk ) often barbequed. Very tasty and served with some pickled vegetables",
+      "where_to_try": "Look for Bai Sarch Ch'rouk at restaurants and markets in Cambodia; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "saik_ch_rouk_cha_kn_yei",
+      "name": "Saik Ch'rouk Cha Kn'yei",
+      "category": "Local food",
+      "description": "Pork fried with ginger. Ginger is commonly used as a vegetable. This tasty dish is available just about everywhere",
+      "where_to_try": "Look for Saik Ch'rouk Cha Kn'yei at restaurants and markets in Cambodia; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "lok_lak",
+      "name": "Lok lak",
+      "category": "Local food",
+      "description": "Chopped up beef cooked quickly. Probably a holdover from the French colonial period. Served with a simple dipping sauce made from lime juice and black pepper, lettuce, onion, and often with chips",
+      "where_to_try": "Look for Lok lak at restaurants and markets in Cambodia; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "mi_bai_chaa",
+      "name": "Mi/Bai Chaa",
+      "category": "Local food",
+      "description": "Fried noodles or rice. Never particularly inspiring, but a good traveller's staple",
+      "where_to_try": "Look for Mi/Bai Chaa at restaurants and markets in Cambodia; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "trey_ch_ien_chou_ayme",
+      "name": "Trey Ch'ien Chou 'Ayme",
+      "category": "Local food",
+      "description": "Fish ( trey ) fried with a sweet chilli sauce and vegetables. Chou 'ayme is the phrase for \"sweet and sour\"",
+      "where_to_try": "Look for Trey Ch'ien Chou 'Ayme at restaurants and markets in Cambodia; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "k_dam",
+      "name": "K'dam",
+      "category": "Local food",
+      "description": "Crab. Kampot in the south is famous for its crab cooked in locally sourced black pepper. A very tasty meal",
+      "where_to_try": "Look for K'dam at restaurants and markets in Cambodia; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country"
+    }
+  ],
+  "phrases": [
+    {
+      "id": "phrase_one_day",
+      "category": "Problems",
+      "english": "One day",
+      "translated": "( Mouy t'ngai )",
+      "phonetic": "Mouy t'ngai",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_hello_formal",
+      "category": "Travel basics",
+      "english": "Hello. (\"formal\")",
+      "translated": "ជម្រាបសួរ",
+      "phonetic": "chum reap suor",
+      "context_tip": "Use a polite tone; see the linked phrasebook for context."
+    },
+    {
+      "id": "phrase_hello_informal",
+      "category": "Travel basics",
+      "english": "Hello. ( informal )",
+      "translated": "សួស្តី",
+      "phonetic": "sous-dey",
+      "context_tip": "Use a polite tone; see the linked phrasebook for context."
+    },
+    {
+      "id": "phrase_hello_answering_the_phone",
+      "category": "Travel basics",
+      "english": "Hello. ( answering the phone )",
+      "translated": "អាឡូ",
+      "phonetic": "allo",
+      "context_tip": "Use a polite tone; see the linked phrasebook for context."
+    },
+    {
+      "id": "phrase_how_are_you",
+      "category": "Travel basics",
+      "english": "How are you?",
+      "translated": "",
+      "phonetic": "niak sok sabai teh?",
+      "context_tip": "Use a polite tone; see the linked phrasebook for context."
+    },
+    {
+      "id": "phrase_fine_thank_you",
+      "category": "Travel basics",
+      "english": "Fine, thank you",
+      "translated": "សុខសប្បាយ",
+      "phonetic": "sok sabai",
+      "context_tip": "Use a polite tone; see the linked phrasebook for context."
+    },
+    {
+      "id": "phrase_what_is_your_name",
+      "category": "Travel basics",
+      "english": "What is your name?",
+      "translated": "",
+      "phonetic": "niak chmuah ey?",
+      "context_tip": "Use a polite tone; see the linked phrasebook for context."
+    },
+    {
+      "id": "phrase_my_name_is",
+      "category": "Travel basics",
+      "english": "My name is ______",
+      "translated": "ខ្ញុំឈ្មោះ",
+      "phonetic": "knyom chmuah _____",
+      "context_tip": "Use a polite tone; see the linked phrasebook for context."
+    },
+    {
+      "id": "phrase_nice_to_meet_you",
+      "category": "Travel basics",
+      "english": "Nice to meet you",
+      "translated": "",
+      "phonetic": "reak reay dae bahn skoal loak",
+      "context_tip": "Use a polite tone; see the linked phrasebook for context."
+    },
+    {
+      "id": "phrase_thank_you",
+      "category": "Travel basics",
+      "english": "Thank you",
+      "translated": "អរគុណ",
+      "phonetic": "aw khun",
+      "context_tip": "Use a polite tone; see the linked phrasebook for context."
+    },
+    {
+      "id": "phrase_you_re_welcome",
+      "category": "Travel basics",
+      "english": "You're welcome",
+      "translated": "( m'n ay te ) or អញ្ជើញ",
+      "phonetic": "m'n ay te",
+      "context_tip": "Use a polite tone; see the linked phrasebook for context."
+    },
+    {
+      "id": "phrase_excuse_me",
+      "category": "Travel basics",
+      "english": "Excuse me",
+      "translated": "សូមទោស",
+      "phonetic": "soum toh",
+      "context_tip": "Use a polite tone; see the linked phrasebook for context."
+    }
+  ],
+  "quizzes": [
+    {
+      "id": "cambodia_country_quiz_v1",
+      "title": "Cambodia Places and Phrases Quiz",
+      "difficulty": "easy",
+      "questions": [
+        {
+          "id": "cambodia_q01",
+          "question": "Which destination is described this way: the rough, drab capital is home to the beautiful Royal Palace, and is a good base for visiting historical sites related to the 1970s genocide",
+          "options": [
+            "Phnom Penh",
+            "Banlung",
+            "Battambang",
+            "Kampot"
+          ],
+          "correct_index": 0,
+          "explanation": "Phnom Penh: the rough, drab capital is home to the beautiful Royal Palace, and is a good base for visiting historical sites related to the 1970s genocide"
+        },
+        {
+          "id": "cambodia_q02",
+          "question": "Which destination is described this way: far northeastern provincial capital near some great waterfalls and national parks",
+          "options": [
+            "Kampot",
+            "Banlung",
+            "Koh Kong",
+            "Kampong Thom"
+          ],
+          "correct_index": 1,
+          "explanation": "Banlung: far northeastern provincial capital near some great waterfalls and national parks"
+        },
+        {
+          "id": "cambodia_q03",
+          "question": "Which destination is described this way: the second biggest town in Cambodia, with bamboo trains",
+          "options": [
+            "Kampot",
+            "Kampong Thom",
+            "Battambang",
+            "Kratie"
+          ],
+          "correct_index": 2,
+          "explanation": "Battambang: the second biggest town in Cambodia, with bamboo trains"
+        },
+        {
+          "id": "cambodia_q04",
+          "question": "Which destination is described this way: riverside town on the way to Sihanoukville, gateway to the Bokor National Park, and the pepper and durian capital of Cambodia",
+          "options": [
+            "Koh Kong",
+            "Kampong Thom",
+            "Siem Reap",
+            "Kampot"
+          ],
+          "correct_index": 3,
+          "explanation": "Kampot: riverside town on the way to Sihanoukville, gateway to the Bokor National Park, and the pepper and durian capital of Cambodia"
+        },
+        {
+          "id": "cambodia_q05",
+          "question": "Which destination is described this way: small border crossing town near the Thai border",
+          "options": [
+            "Koh Kong",
+            "Kampong Thom",
+            "Kratie",
+            "Siem Reap"
+          ],
+          "correct_index": 0,
+          "explanation": "Koh Kong: small border crossing town near the Thai border"
+        },
+        {
+          "id": "cambodia_q06",
+          "question": "Which destination is described this way: access to less well known (and less crowded) ancient temples and other sites",
+          "options": [
+            "Siem Reap",
+            "Kampong Thom",
+            "Sihanoukville",
+            "Angkor Archaeological Park"
+          ],
+          "correct_index": 1,
+          "explanation": "Kampong Thom: access to less well known (and less crowded) ancient temples and other sites"
+        },
+        {
+          "id": "cambodia_q07",
+          "question": "Which destination is described this way: relaxed river town in the northeast on the Mekong, and an excellent place to get a close look at endangered river dolphins",
+          "options": [
+            "Siem Reap",
+            "Angkor Archaeological Park",
+            "Kratie",
+            "Bokor National Park"
+          ],
+          "correct_index": 2,
+          "explanation": "Kratie: relaxed river town in the northeast on the Mekong, and an excellent place to get a close look at endangered river dolphins"
+        },
+        {
+          "id": "cambodia_q08",
+          "question": "Which destination is described this way: access point for Angkor Wat and various other attractions in the north",
+          "options": [
+            "Sihanoukville",
+            "Angkor Archaeological Park",
+            "Kampong Cham",
+            "Siem Reap"
+          ],
+          "correct_index": 3,
+          "explanation": "Siem Reap: access point for Angkor Wat and various other attractions in the north"
+        },
+        {
+          "id": "cambodia_q09",
+          "question": "Which destination is described this way: seaside town in the south, also known as Kompong Som",
+          "options": [
+            "Sihanoukville",
+            "Angkor Archaeological Park",
+            "Bokor National Park",
+            "Kampong Cham"
+          ],
+          "correct_index": 0,
+          "explanation": "Sihanoukville: seaside town in the south, also known as Kompong Som"
+        },
+        {
+          "id": "cambodia_q10",
+          "question": "Which destination is described this way: home of the imposing ruins of ancient Khmer civilization",
+          "options": [
+            "Kampong Cham",
+            "Angkor Archaeological Park",
+            "Phnom Penh",
+            "Banlung"
+          ],
+          "correct_index": 1,
+          "explanation": "Angkor Archaeological Park: home of the imposing ruins of ancient Khmer civilization"
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "id": "fact_01",
+      "topic": "Country context",
+      "fact": "Cambodia has had a pretty bad run of luck for the last half-millennium or so. Ever since the fall of Angkor in 1431, the once mighty Khmer Empire was plundered by all its neighbours. Cambodia was colonised by the French in the 19th century, and during the 1970s suffered heavy carpet bombing by the USA. After a false dawn of independence in 1953, Cambodia promptly plunged back into the horrors of"
+    },
+    {
+      "id": "fact_02",
+      "topic": "Country context",
+      "fact": "In 2011, 10% of the population lived on less than US$1.25 per day, down from 31% in 2007. However, 41% of the population still lived on less than US$2 per day, and 72% lived on less than US$3 per day. The provision of even basic services remains spotty. Short power outages are not uncommon—stay calm, the power will probably come back on in a few minutes. Political intrigue remains as complex and"
+    },
+    {
+      "id": "fact_03",
+      "topic": "Country context",
+      "fact": "The elaborate urban culture of Angkor and other sites can attest to the fact that the Khmer Empire was once wealthy and powerful. Its zenith came under Jayavarman VII (1181-c.1218), when the Empire made significant territorial gains. The Angkorian civilization harnessed Cambodia's water for agriculture through elaborate systems of canals and dams. Crops surplus permitted a sophisticated urban"
+    },
+    {
+      "id": "fact_04",
+      "topic": "Country context",
+      "fact": "The period following the fall of the Khmer Empire has been described as Cambodia's Dark Ages. Climatic factors precipitated this fall, but eventually the Khmer Empire never recovered from the sacking by its neighbours, based in Ayutthaya (in modern day Thailand). Cambodia spent much of the next four hundred years squeezed and threatened by the rivalries of the expanding Siamese and Vietnamese"
+    },
+    {
+      "id": "fact_05",
+      "topic": "Country context",
+      "fact": "The French came to dominate Cambodia as a protectorate from the 1860s, part of a wider ambition to control the area then termed Indochina (modern day Cambodia, Vietnam, and Laos). The French were always more concerned with their possessions in Vietnam. Education of Cambodians was neglected for all but the established elite. Paradoxically, it was from this privileged colonial elite that many \"Red"
+    },
+    {
+      "id": "fact_06",
+      "topic": "Country context",
+      "fact": "Prince Sihanouk was noted for making very strange movies which he wrote, starred in, and directed. His rule was characterized at this point by a Buddhist revival and an emphasis on education. He succeeded in helping create an educated elite who became increasingly disenchanted with the lack of available jobs. As the economic situation in Cambodia deteriorated, many young people were attracted to"
+    },
+    {
+      "id": "fact_07",
+      "topic": "Country context",
+      "fact": "As the Second Indochina War spread to Cambodia's border (an important part of the \"Ho Chi Minh trail\"), the United States became increasingly concerned with the spread of communism in the country and the use of the country by the North Vietnamese to supply their guerrilla fighters in South Vietnam. The US Air Force bombed Cambodia from 1964 to 1973, with the period from March 1969 to May 1970"
+    },
+    {
+      "id": "fact_08",
+      "topic": "Country context",
+      "fact": "In March 1970, while overseas visiting Moscow and Beijing, Sihanouk was overthrown by Lon Nol and other generals who were looked upon favourably by the United States. Sihanouk then put his support behind the Khmer Rouge. This change influenced many to follow suit. Meanwhile the Khmer Rouge followed the Vietnamese example and began to endear themselves to the rural poor"
+    }
+  ],
+  "hotels": [
+    {
+      "id": "base_phnom_penh",
+      "name": "Suggested base area: Phnom Penh",
+      "neighborhood": "Phnom Penh",
+      "tier": "Area suggestion, not a hotel listing",
+      "price_night": "Rates and availability vary by property; check providers directly.",
+      "description": "Phnom Penh is one of the guide-listed cities to consider as a base. Compare location, transport and current reviews.",
+      "tips": "Verify current prices and availability with the property or booking provider."
+    },
+    {
+      "id": "base_banlung",
+      "name": "Suggested base area: Banlung",
+      "neighborhood": "Banlung",
+      "tier": "Area suggestion, not a hotel listing",
+      "price_night": "Rates and availability vary by property; check providers directly.",
+      "description": "Banlung is one of the guide-listed cities to consider as a base. Compare location, transport and current reviews.",
+      "tips": "Verify current prices and availability with the property or booking provider."
+    },
+    {
+      "id": "base_battambang",
+      "name": "Suggested base area: Battambang",
+      "neighborhood": "Battambang",
+      "tier": "Area suggestion, not a hotel listing",
+      "price_night": "Rates and availability vary by property; check providers directly.",
+      "description": "Battambang is one of the guide-listed cities to consider as a base. Compare location, transport and current reviews.",
+      "tips": "Verify current prices and availability with the property or booking provider."
+    }
+  ],
+  "airports": [],
+  "content_sources": [
+    {
+      "id": "wikivoyage_country",
+      "title": "Wikivoyage: Cambodia country guide and revision history",
+      "publisher": "Wikivoyage contributors",
+      "url": "https://en.wikivoyage.org/wiki/Cambodia",
+      "history_url": "https://en.wikivoyage.org/w/index.php?title=Cambodia&action=history",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "changes_made": "Selected entries and descriptions were shortened and structured into an offline guide.",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "wikivoyage_phrasebook",
+      "title": "Wikivoyage phrasebook: Khmer phrasebook",
+      "publisher": "Wikivoyage contributors",
+      "url": "https://en.wikivoyage.org/wiki/Khmer_phrasebook",
+      "history_url": "https://en.wikivoyage.org/w/index.php?title=Khmer_phrasebook&action=history",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "changes_made": "Selected phrasebook entries were shortened and structured for offline use.",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "image_phnom_penh",
+      "title": "Wikimedia Commons image: Phnom Penh aerial.jpg",
+      "publisher": "Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:Phnom_Penh_aerial.jpg",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "image_amok",
+      "title": "Wikimedia Commons image: Amok trey.jpg",
+      "publisher": "Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:Amok_trey.jpg",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "country_metadata_reference",
+      "title": "CountryInfo and pycountry reference data",
+      "publisher": "CountryInfo contributors; pycountry contributors",
+      "url": "https://github.com/porimol/countryinfo",
+      "history_url": "https://github.com/porimol/countryinfo/commits/main",
+      "license": "CountryInfo MIT; ISO reference values from pycountry",
+      "changes_made": "Country currency code, language code and timezone fields copied from packaged reference data; confirm before travel."
+    }
+  ]
+}

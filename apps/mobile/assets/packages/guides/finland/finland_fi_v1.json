@@ -1,0 +1,836 @@
+{
+  "manifest": {
+    "package_id": "finland_fi_v1",
+    "destination_id": "finland",
+    "name": "Finland",
+    "country": "Finland",
+    "version": 3,
+    "schema_version": "1.0.0",
+    "created_at": "2026-12-10T00:00:00Z",
+    "size_bytes": 122880,
+    "checksum_sha256": "b12465aaa6aba8127dabc6476ccee8770e7ee04d541c08cb823b1a5110821202",
+    "checksum_file": "finland_fi_v1.sqlite",
+    "coverage_scope": "country",
+    "capabilities": {
+      "offline_fts": true,
+      "offline_maps": true,
+      "audio_phrases": false
+    }
+  },
+  "overview": {
+    "tagline": "City design, thousands of lakes and Arctic Lapland.",
+    "summary": "Country-level starter guide spanning Helsinki, western cities, lake districts and Finnish Lapland. Finland is geographically large and seasons vary; check transport, weather and daylight. Sámi communities are especially important in the north; use Sámi-led sources and follow local guidance. Åland is autonomous and Swedish-speaking, with specific local travel context.",
+    "currency": {
+      "name": "Euro",
+      "code": "EUR",
+      "symbol": "€",
+      "tipping_culture": "Tipping is optional; service is generally included."
+    },
+    "language": "Finnish and Swedish are national languages; Sámi languages have protected status in the Sámi homeland. Phrases use standard Finnish.",
+    "timezone": "Eastern European Time with seasonal daylight saving.",
+    "emergency_numbers": {
+      "national_emergency": "112 (Police, fire and ambulance)",
+      "note": "Use for emergencies requiring immediate help."
+    },
+    "getting_around": "Rail links cities and overnight trains reach Lapland; regional buses and ferries serve other areas. Check schedules and winter conditions.",
+    "travel_permits": "Entry rules depend on nationality; check current Finnish and Schengen rules. Outdoor activities and saunas may have local booking and safety guidance.",
+    "cultural_dos_and_donts": {
+      "dos": [
+        "Check weather, daylight and trail conditions before outdoor trips.",
+        "Follow host or venue sauna etiquette.",
+        "Ask about allergens; dishes may contain fish, dairy, rye or nuts.",
+        "Use Sámi-led sources and local guidance in the north."
+      ],
+      "donts": [
+        "Do not disturb reindeer or wildlife.",
+        "Do not leave marked trails in protected areas.",
+        "Do not assume every region shares the same language or seasonal transport."
+      ]
+    }
+  },
+  "landmarks": [
+    {
+      "id": "fi_helsinki",
+      "name": "Helsinki",
+      "category": "Capital city",
+      "description": "Baltic capital with design districts, market halls and access to nearby islands.",
+      "neighborhood": "Uusimaa",
+      "coordinates": {
+        "lat": 60.17,
+        "lng": 24.938
+      },
+      "estimated_duration_hours": 4,
+      "tips": [
+        "Check current transport, opening and seasonal access information.",
+        "Follow local safety and protected-area guidance."
+      ],
+      "tags": [
+        "Uusimaa",
+        "Capital city"
+      ],
+      "source_id": "tourism",
+      "image_asset": "assets/packages/guides/finland/images/fi_helsinki.webp",
+      "image_author": "Alvesgaspar",
+      "image_license": "CC BY-SA 3.0",
+      "image_license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "image_source_url": "https://commons.wikimedia.org/wiki/File:Helsinki_July_2013-15.jpg",
+      "image_credit": "Alvesgaspar, CC BY-SA 3.0; “Helsinki July 2013-15.jpg” — https://commons.wikimedia.org/wiki/File:Helsinki_July_2013-15.jpg; license: https://creativecommons.org/licenses/by-sa/3.0"
+    },
+    {
+      "id": "fi_suomenlinna",
+      "name": "Suomenlinna",
+      "category": "UNESCO sea fortress",
+      "description": "Historic island fortress reached by ferry from Helsinki and listed by UNESCO.",
+      "neighborhood": "Helsinki",
+      "coordinates": {
+        "lat": 60.147,
+        "lng": 24.988
+      },
+      "estimated_duration_hours": 4,
+      "tips": [
+        "Check current transport, opening and seasonal access information.",
+        "Follow local safety and protected-area guidance."
+      ],
+      "tags": [
+        "Helsinki",
+        "UNESCO sea fortress"
+      ],
+      "source_id": "unesco"
+    },
+    {
+      "id": "fi_turku",
+      "name": "Turku and River Aura",
+      "category": "Historic city",
+      "description": "Finland’s oldest city area follows the River Aura and has a castle and cathedral.",
+      "neighborhood": "Southwest Finland",
+      "coordinates": {
+        "lat": 60.451,
+        "lng": 22.267
+      },
+      "estimated_duration_hours": 4,
+      "tips": [
+        "Check current transport, opening and seasonal access information.",
+        "Follow local safety and protected-area guidance."
+      ],
+      "tags": [
+        "Southwest Finland",
+        "Historic city"
+      ],
+      "source_id": "tourism"
+    },
+    {
+      "id": "fi_tampere",
+      "name": "Tampere",
+      "category": "Lakeside city",
+      "description": "City known for industrial heritage, museums and sauna culture.",
+      "neighborhood": "Pirkanmaa",
+      "coordinates": {
+        "lat": 61.498,
+        "lng": 23.761
+      },
+      "estimated_duration_hours": 4,
+      "tips": [
+        "Check current transport, opening and seasonal access information.",
+        "Follow local safety and protected-area guidance."
+      ],
+      "tags": [
+        "Pirkanmaa",
+        "Lakeside city"
+      ],
+      "source_id": "tourism"
+    },
+    {
+      "id": "fi_porvoo",
+      "name": "Old Porvoo",
+      "category": "Historic town",
+      "description": "Riverside historic town with colourful wooden warehouses.",
+      "neighborhood": "Uusimaa",
+      "coordinates": {
+        "lat": 60.394,
+        "lng": 25.665
+      },
+      "estimated_duration_hours": 4,
+      "tips": [
+        "Check current transport, opening and seasonal access information.",
+        "Follow local safety and protected-area guidance."
+      ],
+      "tags": [
+        "Uusimaa",
+        "Historic town"
+      ],
+      "source_id": "tourism"
+    },
+    {
+      "id": "fi_rovaniemi",
+      "name": "Rovaniemi",
+      "category": "Lapland city",
+      "description": "Regional hub on the Arctic Circle with access to northern nature.",
+      "neighborhood": "Lapland",
+      "coordinates": {
+        "lat": 66.503,
+        "lng": 25.729
+      },
+      "estimated_duration_hours": 4,
+      "tips": [
+        "Check current transport, opening and seasonal access information.",
+        "Follow local safety and protected-area guidance."
+      ],
+      "tags": [
+        "Lapland",
+        "Lapland city"
+      ],
+      "source_id": "lapland"
+    },
+    {
+      "id": "fi_oulu",
+      "name": "Oulu",
+      "category": "Coastal city",
+      "description": "Northern city where sea, rivers, forests and urban culture meet.",
+      "neighborhood": "North Ostrobothnia",
+      "coordinates": {
+        "lat": 65.012,
+        "lng": 25.465
+      },
+      "estimated_duration_hours": 4,
+      "tips": [
+        "Check current transport, opening and seasonal access information.",
+        "Follow local safety and protected-area guidance."
+      ],
+      "tags": [
+        "North Ostrobothnia",
+        "Coastal city"
+      ],
+      "source_id": "tourism"
+    },
+    {
+      "id": "fi_inari",
+      "name": "Inari and Lake Inari",
+      "category": "Northern lake region",
+      "description": "Northern community with Sámi cultural institutions and Arctic landscapes.",
+      "neighborhood": "Lapland",
+      "coordinates": {
+        "lat": 68.906,
+        "lng": 27.028
+      },
+      "estimated_duration_hours": 4,
+      "tips": [
+        "Check current transport, opening and seasonal access information.",
+        "Follow local safety and protected-area guidance."
+      ],
+      "tags": [
+        "Lapland",
+        "Northern lake region"
+      ],
+      "source_id": "lapland"
+    },
+    {
+      "id": "fi_old_rauma",
+      "name": "Old Rauma",
+      "category": "UNESCO wooden town",
+      "description": "Historic wooden town centre on Finland’s west coast.",
+      "neighborhood": "Satakunta",
+      "coordinates": {
+        "lat": 61.128,
+        "lng": 21.511
+      },
+      "estimated_duration_hours": 4,
+      "tips": [
+        "Check current transport, opening and seasonal access information.",
+        "Follow local safety and protected-area guidance."
+      ],
+      "tags": [
+        "Satakunta",
+        "UNESCO wooden town"
+      ],
+      "source_id": "unesco"
+    },
+    {
+      "id": "fi_saimaa",
+      "name": "Lake Saimaa",
+      "category": "Lake district",
+      "description": "Large lake region with islands, waterways and small towns.",
+      "neighborhood": "South Savo",
+      "coordinates": {
+        "lat": 61.2,
+        "lng": 28
+      },
+      "estimated_duration_hours": 4,
+      "tips": [
+        "Check current transport, opening and seasonal access information.",
+        "Follow local safety and protected-area guidance."
+      ],
+      "tags": [
+        "South Savo",
+        "Lake district"
+      ],
+      "source_id": "tourism"
+    },
+    {
+      "id": "fi_oulanka",
+      "name": "Oulanka National Park",
+      "category": "National park",
+      "description": "Forest and river landscape with marked hiking routes.",
+      "neighborhood": "Northern Ostrobothnia",
+      "coordinates": {
+        "lat": 66.37,
+        "lng": 29.35
+      },
+      "estimated_duration_hours": 4,
+      "tips": [
+        "Check current transport, opening and seasonal access information.",
+        "Follow local safety and protected-area guidance."
+      ],
+      "tags": [
+        "Northern Ostrobothnia",
+        "National park"
+      ],
+      "source_id": "tourism"
+    },
+    {
+      "id": "fi_levi",
+      "name": "Levi",
+      "category": "Lapland resort",
+      "description": "Seasonal outdoor base in Finnish Lapland.",
+      "neighborhood": "Lapland",
+      "coordinates": {
+        "lat": 67.805,
+        "lng": 24.805
+      },
+      "estimated_duration_hours": 4,
+      "tips": [
+        "Check current transport, opening and seasonal access information.",
+        "Follow local safety and protected-area guidance."
+      ],
+      "tags": [
+        "Lapland",
+        "Lapland resort"
+      ],
+      "source_id": "tourism"
+    }
+  ],
+  "foods": [
+    {
+      "id": "fi_rye",
+      "name": "Rye bread (ruisleipä)",
+      "category": "Bread",
+      "description": "Dense, tangy rye bread served with meals or toppings.",
+      "where_to_try": "Bakeries and market halls",
+      "dietary_notes": "Contains rye and gluten; toppings may contain dairy or fish.",
+      "source_id": "food",
+      "image_asset": "assets/packages/guides/finland/images/fi_rye.webp",
+      "image_author": "Capvideo",
+      "image_license": "CC BY 4.0",
+      "image_license_url": "https://creativecommons.org/licenses/by/4.0",
+      "image_source_url": "https://commons.wikimedia.org/wiki/File:Finnish_Cardamom_Bread.jpg",
+      "image_credit": "Capvideo, CC BY 4.0; “Finnish Cardamom Bread.jpg” — https://commons.wikimedia.org/wiki/File:Finnish_Cardamom_Bread.jpg; license: https://creativecommons.org/licenses/by/4.0"
+    },
+    {
+      "id": "fi_karjalanpiirakka",
+      "name": "Karelian pie",
+      "category": "Savory pastry",
+      "description": "Thin rye crust filled with rice or potato, often served with egg butter.",
+      "where_to_try": "Bakeries nationwide",
+      "dietary_notes": "Contains rye/gluten; egg butter contains egg and dairy.",
+      "source_id": "food"
+    },
+    {
+      "id": "fi_lohikeitto",
+      "name": "Salmon soup",
+      "category": "Soup",
+      "description": "Salmon, potatoes, vegetables, dill and often cream.",
+      "where_to_try": "Lunch cafés",
+      "dietary_notes": "Contains fish and often dairy.",
+      "source_id": "food"
+    },
+    {
+      "id": "fi_poronkäristys",
+      "name": "Sautéed reindeer",
+      "category": "Regional meat dish",
+      "description": "Thin reindeer slices cooked with onion; often served with potato and lingonberry.",
+      "where_to_try": "Northern restaurants",
+      "dietary_notes": "Contains reindeer; sourcing and preparation vary; respect Sámi context.",
+      "source_id": "food"
+    },
+    {
+      "id": "fi_kalakukko",
+      "name": "Kalakukko",
+      "category": "Baked fish loaf",
+      "description": "Rye-crust loaf traditionally filled with fish and pork.",
+      "where_to_try": "Savo bakeries",
+      "dietary_notes": "Contains rye/gluten and often fish and pork.",
+      "source_id": "food"
+    },
+    {
+      "id": "fi_mustamakkara",
+      "name": "Mustamakkara",
+      "category": "Sausage",
+      "description": "Blood sausage associated with Tampere, often served with lingonberry.",
+      "where_to_try": "Tampere markets",
+      "dietary_notes": "Contains pork and blood; ask about grains.",
+      "source_id": "food"
+    },
+    {
+      "id": "fi_karjalanpaisti",
+      "name": "Karelian stew",
+      "category": "Stew",
+      "description": "Slow-cooked meat stew associated with eastern Finland.",
+      "where_to_try": "Home-style restaurants",
+      "dietary_notes": "Contains meat; check stock and ingredients.",
+      "source_id": "food"
+    },
+    {
+      "id": "fi_korvapuusti",
+      "name": "Cinnamon bun",
+      "category": "Pastry",
+      "description": "Finnish cinnamon and cardamom bun enjoyed with coffee.",
+      "where_to_try": "Cafés and bakeries",
+      "dietary_notes": "Usually contains wheat, dairy and egg.",
+      "source_id": "food"
+    },
+    {
+      "id": "fi_mustikkapiirakka",
+      "name": "Bilberry pie",
+      "category": "Dessert",
+      "description": "Seasonal pie made with forest bilberries.",
+      "where_to_try": "Cafés and summer markets",
+      "dietary_notes": "May contain wheat and dairy.",
+      "source_id": "food"
+    },
+    {
+      "id": "fi_muikku",
+      "name": "Vendace",
+      "category": "Fish dish",
+      "description": "Small freshwater fish, often fried in lake regions.",
+      "where_to_try": "Eastern Finland",
+      "dietary_notes": "Contains fish; ask about cooking oil and cross-contact.",
+      "source_id": "food"
+    }
+  ],
+  "phrases": [
+    {
+      "id": "fi_phrase_01",
+      "category": "Finnish",
+      "english": "Hello",
+      "translated": "Hei",
+      "phonetic": "",
+      "context_tip": "Common greeting."
+    },
+    {
+      "id": "fi_phrase_02",
+      "category": "Finnish",
+      "english": "Good morning",
+      "translated": "Hyvää huomenta",
+      "phonetic": "",
+      "context_tip": "Morning greeting."
+    },
+    {
+      "id": "fi_phrase_03",
+      "category": "Finnish",
+      "english": "Goodbye",
+      "translated": "Näkemiin",
+      "phonetic": "",
+      "context_tip": "Polite farewell."
+    },
+    {
+      "id": "fi_phrase_04",
+      "category": "Finnish",
+      "english": "Thank you",
+      "translated": "Kiitos",
+      "phonetic": "",
+      "context_tip": "Common thanks."
+    },
+    {
+      "id": "fi_phrase_05",
+      "category": "Finnish",
+      "english": "Please / here you are",
+      "translated": "Ole hyvä",
+      "phonetic": "",
+      "context_tip": "Meaning depends on context."
+    },
+    {
+      "id": "fi_phrase_06",
+      "category": "Finnish",
+      "english": "Excuse me",
+      "translated": "Anteeksi",
+      "phonetic": "",
+      "context_tip": "Get attention or apologize."
+    },
+    {
+      "id": "fi_phrase_07",
+      "category": "Finnish",
+      "english": "Do you speak English?",
+      "translated": "Puhutko englantia?",
+      "phonetic": "",
+      "context_tip": "Availability varies."
+    },
+    {
+      "id": "fi_phrase_08",
+      "category": "Finnish",
+      "english": "Where is the station?",
+      "translated": "Missä asema on?",
+      "phonetic": "",
+      "context_tip": "Ask for directions."
+    },
+    {
+      "id": "fi_phrase_09",
+      "category": "Finnish",
+      "english": "Where is the toilet?",
+      "translated": "Missä wc on?",
+      "phonetic": "",
+      "context_tip": "Useful at a venue."
+    },
+    {
+      "id": "fi_phrase_10",
+      "category": "Finnish",
+      "english": "Could I have the menu?",
+      "translated": "Saisinko ruokalistan?",
+      "phonetic": "",
+      "context_tip": "Polite restaurant request."
+    },
+    {
+      "id": "fi_phrase_11",
+      "category": "Finnish",
+      "english": "Does this contain nuts?",
+      "translated": "Sisältääkö tämä pähkinää?",
+      "phonetic": "",
+      "context_tip": "Name allergy and ask about cross-contact."
+    },
+    {
+      "id": "fi_phrase_12",
+      "category": "Finnish",
+      "english": "I need help",
+      "translated": "Tarvitsen apua",
+      "phonetic": "",
+      "context_tip": "For emergencies call 112."
+    }
+  ],
+  "facts": [
+    {
+      "id": "fi_fact_01",
+      "topic": "Geography",
+      "fact": "Finland includes Baltic coastline, lake districts, forests and northern Lapland."
+    },
+    {
+      "id": "fi_fact_02",
+      "topic": "Languages",
+      "fact": "Finnish and Swedish are national languages; Sámi languages are protected."
+    },
+    {
+      "id": "fi_fact_03",
+      "topic": "Currency",
+      "fact": "Finland uses the euro."
+    },
+    {
+      "id": "fi_fact_04",
+      "topic": "Emergency",
+      "fact": "112 is the emergency number."
+    },
+    {
+      "id": "fi_fact_05",
+      "topic": "Sauna",
+      "fact": "Sauna is important in Finnish everyday culture; follow host etiquette."
+    },
+    {
+      "id": "fi_fact_06",
+      "topic": "Seasons",
+      "fact": "Daylight and weather vary greatly through the year."
+    },
+    {
+      "id": "fi_fact_07",
+      "topic": "Food",
+      "fact": "Rye bread, salmon soup and Karelian pies are familiar Finnish foods."
+    },
+    {
+      "id": "fi_fact_08",
+      "topic": "Nature",
+      "fact": "Public access to nature comes with responsibilities and local restrictions."
+    }
+  ],
+  "hotels": [
+    {
+      "id": "fi_area_1",
+      "name": "Helsinki and Uusimaa",
+      "neighborhood": "Helsinki and Uusimaa",
+      "tier": "Area guide",
+      "price_night": "Compare current rates with providers",
+      "rating": null,
+      "airport_distance": "Confirm route and journey time for the exact address",
+      "nearest_transit": "Check current local operator information",
+      "description": "Capital museums, design and island visits.",
+      "tips": "Check ferry and museum schedules."
+    },
+    {
+      "id": "fi_area_2",
+      "name": "Turku and southwest coast",
+      "neighborhood": "Turku and southwest coast",
+      "tier": "Area guide",
+      "price_night": "Compare current rates with providers",
+      "rating": null,
+      "airport_distance": "Confirm route and journey time for the exact address",
+      "nearest_transit": "Check current local operator information",
+      "description": "Historic towns and archipelago connections.",
+      "tips": "Verify seasonal ferries."
+    },
+    {
+      "id": "fi_area_3",
+      "name": "Lakeland",
+      "neighborhood": "Lakeland",
+      "tier": "Area guide",
+      "price_night": "Compare current rates with providers",
+      "rating": null,
+      "airport_distance": "Confirm route and journey time for the exact address",
+      "nearest_transit": "Check current local operator information",
+      "description": "Lakeside towns, forests and regional cuisine.",
+      "tips": "Plan boat services and nature access."
+    },
+    {
+      "id": "fi_area_4",
+      "name": "Lapland",
+      "neighborhood": "Lapland",
+      "tier": "Area guide",
+      "price_night": "Compare current rates with providers",
+      "rating": null,
+      "airport_distance": "Confirm route and journey time for the exact address",
+      "nearest_transit": "Check current local operator information",
+      "description": "Arctic landscapes and seasonal outdoor activities.",
+      "tips": "Plan distances, daylight, weather and local guidance."
+    }
+  ],
+  "airports": [
+    {
+      "id": "fi_air_hel",
+      "name": "Helsinki Airport",
+      "code": "HEL",
+      "distance_to_center": "Rail links central Helsinki; confirm journey time.",
+      "express_train": "Check current rail routes and notices.",
+      "taxi_estimate": "Use official ranks or licensed providers; confirm fare and destination.",
+      "arrival_tips": "Confirm rail platform and route."
+    },
+    {
+      "id": "fi_air_rvn",
+      "name": "Rovaniemi Airport",
+      "code": "RVN",
+      "distance_to_center": "Close to Rovaniemi; onward Lapland travel needs planning.",
+      "express_train": "Check airport bus and transfer schedules.",
+      "taxi_estimate": "Use official ranks or licensed providers; confirm fare and destination.",
+      "arrival_tips": "Reserve peak-season transfers."
+    },
+    {
+      "id": "fi_air_tku",
+      "name": "Turku Airport",
+      "code": "TKU",
+      "distance_to_center": "Journey to centre varies by service.",
+      "express_train": "Check current bus information.",
+      "taxi_estimate": "Use official ranks or licensed providers; confirm fare and destination.",
+      "arrival_tips": "Confirm airport bus schedule."
+    },
+    {
+      "id": "fi_air_oul",
+      "name": "Oulu Airport",
+      "code": "OUL",
+      "distance_to_center": "Outside centre; confirm route and time.",
+      "express_train": "Check current bus information.",
+      "taxi_estimate": "Use official ranks or licensed providers; confirm fare and destination.",
+      "arrival_tips": "Verify local transport schedule."
+    }
+  ],
+  "content_sources": [
+    {
+      "id": "tourism",
+      "title": "Visit Finland: Places to go",
+      "url": "https://www.visitfinland.com/en/places-to-go/",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "food",
+      "title": "Visit Finland: Iconic Finnish foods",
+      "url": "https://www.visitfinland.com/en/articles/finlands-traditional-and-iconic-foods/",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "unesco",
+      "title": "UNESCO: Finland",
+      "url": "https://whc.unesco.org/en/statesparties/fi/",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "lapland",
+      "title": "Visit Finland: Rovaniemi and Lapland",
+      "url": "https://www.visitfinland.com/en/articles/guide-to-eastern-lapland-and-rovaniemi-region/",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "emergency",
+      "title": "112 Finland",
+      "url": "https://112.fi/en/112",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "image_fi_helsinki",
+      "title": "Wikimedia Commons image: Helsinki July 2013-15.jpg",
+      "publisher": "Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:Helsinki_July_2013-15.jpg",
+      "checked_on": "2026-12-09"
+    },
+    {
+      "id": "image_fi_rye",
+      "title": "Wikimedia Commons image: Finnish Cardamom Bread.jpg",
+      "publisher": "Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:Finnish_Cardamom_Bread.jpg",
+      "checked_on": "2026-12-10"
+    }
+  ],
+  "quizzes": [
+    {
+      "id": "finland_travel_quiz_v1",
+      "title": "Finland Places, Food & Travel Basics",
+      "difficulty": "medium",
+      "questions": [
+        {
+          "id": "fi_q01",
+          "question": "What is Finland’s emergency number?",
+          "options": [
+            "112",
+            "911",
+            "999",
+            "110"
+          ],
+          "correct_index": 0,
+          "explanation": "112 is the emergency number."
+        },
+        {
+          "id": "fi_q02",
+          "question": "What is lohikeitto?",
+          "options": [
+            "Rye bread",
+            "Salmon soup",
+            "Pastry",
+            "Berry pie"
+          ],
+          "correct_index": 1,
+          "explanation": "It is Finnish salmon soup."
+        },
+        {
+          "id": "fi_q03",
+          "question": "What does “Kiitos” mean?",
+          "options": [
+            "Station",
+            "Goodbye",
+            "Thank you",
+            "Help"
+          ],
+          "correct_index": 2,
+          "explanation": "Kiitos means thank you."
+        },
+        {
+          "id": "fi_q04",
+          "question": "Where is Suomenlinna?",
+          "options": [
+            "Lake Saimaa",
+            "Lapland",
+            "Tampere",
+            "Islands off Helsinki"
+          ],
+          "correct_index": 3,
+          "explanation": "The fortress is reached by ferry from Helsinki."
+        },
+        {
+          "id": "fi_q05",
+          "question": "What is ruisleipä?",
+          "options": [
+            "Rye bread",
+            "Salmon soup",
+            "Fish stew",
+            "Cheese"
+          ],
+          "correct_index": 0,
+          "explanation": "It is Finnish rye bread."
+        },
+        {
+          "id": "fi_q06",
+          "question": "Which city is Finland’s capital?",
+          "options": [
+            "Turku",
+            "Helsinki",
+            "Oulu",
+            "Tampere"
+          ],
+          "correct_index": 1,
+          "explanation": "Helsinki is the capital."
+        },
+        {
+          "id": "fi_q07",
+          "question": "What should hikers check in Lapland?",
+          "options": [
+            "Nothing",
+            "Only restaurant menus",
+            "Weather, daylight and trail conditions",
+            "Last year’s forecast"
+          ],
+          "correct_index": 2,
+          "explanation": "Conditions vary with season."
+        },
+        {
+          "id": "fi_q08",
+          "question": "What is karjalanpiirakka?",
+          "options": [
+            "Cheese",
+            "Smoked fish",
+            "Sausage",
+            "Rye-crust pie"
+          ],
+          "correct_index": 3,
+          "explanation": "It is a Karelian pie."
+        },
+        {
+          "id": "fi_q09",
+          "question": "How should visitors approach Sámi cultural experiences?",
+          "options": [
+            "Use Sámi-led sources and local guidance",
+            "Photograph without asking",
+            "Treat culture as a show",
+            "Approach reindeer freely"
+          ],
+          "correct_index": 0,
+          "explanation": "Respect community guidance."
+        },
+        {
+          "id": "fi_q10",
+          "question": "Where is Old Rauma?",
+          "options": [
+            "Helsinki",
+            "Rauma",
+            "Rovaniemi",
+            "Kuopio"
+          ],
+          "correct_index": 1,
+          "explanation": "Old Rauma is a UNESCO-listed wooden town."
+        },
+        {
+          "id": "fi_q11",
+          "question": "What should visitors do before winter activities?",
+          "options": [
+            "Assume every trail is open",
+            "Ignore weather",
+            "Check operator safety guidance and dress for conditions",
+            "Wear indoor shoes"
+          ],
+          "correct_index": 2,
+          "explanation": "Prepare for current winter conditions."
+        },
+        {
+          "id": "fi_q12",
+          "question": "What does “Anteeksi” mean?",
+          "options": [
+            "Station",
+            "Good morning",
+            "Thank you",
+            "Excuse me / sorry"
+          ],
+          "correct_index": 3,
+          "explanation": "Anteeksi is used to apologize or get attention."
+        }
+      ]
+    }
+  ]
+}

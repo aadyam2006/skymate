@@ -1,0 +1,750 @@
+{
+  "manifest": {
+    "package_id": "nicaragua_ni_v1",
+    "destination_id": "nicaragua",
+    "name": "Nicaragua",
+    "country": "Nicaragua",
+    "region": null,
+    "coverage_scope": "country",
+    "version": 3,
+    "schema_version": "1.0.0",
+    "created_at": "2026-12-10T00:00:00Z",
+    "size_bytes": 147456,
+    "checksum_sha256": "a24c8b8561ff1b2c1a700c15955b9fcf90178282def70402be81499c10f1fc09",
+    "checksum_file": "nicaragua_ni_v1.sqlite",
+    "capabilities": {
+      "offline_fts": true,
+      "offline_maps": true,
+      "audio_phrases": false
+    },
+    "content_license": "CC BY-SA 4.0 for reused Wikivoyage text; see content_sources for attribution and history links."
+  },
+  "overview": {
+    "tagline": "Nicaragua: country-wide travel guide",
+    "summary": "Nicaragua is the largest country in Central America by area and the least densely populated. Nicaraguans (or \"Nicas\" as they are often called) like to refer to their country as the \"país de lagos y volcanes\"; the country of lakes and volcanoes. And those are indeed striking features as Nicaragua contains the largest freshwater body in Central America, Lake Nicaragua or Cocibolca . Inside Lake Nicaragua the famed Volcano Concepcion on Ometepe rises to about a mile in altitude, but other volcanoes such as Momotombo or Mombacho are also impressive",
+    "currency": {
+      "name": "Cordoba Oro",
+      "code": "NIO",
+      "symbol": "—",
+      "tipping_culture": "Tipping customs vary by service and region; check the bill and ask locally."
+    },
+    "language": "Spanish",
+    "timezone": "UTC−06:00",
+    "emergency_numbers": {},
+    "cultural_dos_and_donts": {
+      "dos": [
+        "Nicaraguan Spanish has a distinction between \"formal\" and \"informal\" you. The formal form (\"usted\" for one person, \"ustedes\" for several people) is used with strangers, older people and higher-ranking people. The informal form (\"tu\" or \"vos\" with one person;",
+        "Don (for men) and Doña (for women) are a common term to politely address people with their given name. e.g. Don Ramon or Doña Maria. It can be loosely translated as Mr./Mrs",
+        "Nicaraguans are very conscious about their appearance and don't understand why \"rich\" tourists would go around in shabby clothes or unkempt. It's true a smile goes a long way, but in Nicaragua a shower with your smile goes an even longer way",
+        "While Nicaragua has a sizable irreligious minority and a growing (US-style) evangelical community, most people like their faith (usually Catholic) the way it is, thank you, and don't take too well to it being ridiculed or overt attempts at proselytizing"
+      ],
+      "donts": [
+        "Men in shorts are not a common sight among Nicaraguans, and considering mosquito-risk, you should consider wearing pants or jeans",
+        "Some Nicaraguan women bath with a t-shirt on top of their bathing-suit. While you don't have to do that, females going topless at the beach is certainly a no-no",
+        "It is common to be given nicknames by strangers based on your appearance. If you are visibly white, people will probably call you \"chele\" (from leche , milk). Nicknames such as \"gorda\" (fat lady), \"flaco\" (skinny man), or \"negro\" (black), are common and are",
+        "In a similar vein as the above, people might comment on your weight or, if they see you again after some time, on gains or losses in it. As weight is plain to see, they don't consider it an offensive topic to talk about. In fact it is sometimes even treated"
+      ]
+    }
+  },
+  "landmarks": [
+    {
+      "id": "managua",
+      "name": "Managua",
+      "category": "City in the country guide",
+      "neighborhood": "Nicaragua",
+      "description": "capital leveled by a 1972 earthquake and decried as bland, slowly coming into its own again",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Nicaragua",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 12.154681,
+        "lng": -86.273725
+      },
+      "image_asset": "assets/packages/guides/nicaragua/images/managua.webp",
+      "image_author": "US Army Map Service",
+      "image_license": "Public domain",
+      "image_license_url": "https://commons.wikimedia.org/wiki/File:Managua_1956.jpg",
+      "image_source_url": "https://commons.wikimedia.org/wiki/File:Managua_1956.jpg",
+      "image_credit": "US Army Map Service, Public domain; “Managua 1956.jpg” — https://commons.wikimedia.org/wiki/File:Managua_1956.jpg; license: https://commons.wikimedia.org/wiki/File:Managua_1956.jpg"
+    },
+    {
+      "id": "leon",
+      "name": "León",
+      "category": "City in the country guide",
+      "neighborhood": "Nicaragua",
+      "description": "colonial city, famous for students, leftist politics and its large cathedral",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Nicaragua",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 12.434825,
+        "lng": -86.878833
+      }
+    },
+    {
+      "id": "granada",
+      "name": "Granada",
+      "category": "City in the country guide",
+      "neighborhood": "Nicaragua",
+      "description": "charming colonial beauty, favorite with tourists and expats",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Nicaragua",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 11.93035,
+        "lng": -85.953592
+      }
+    },
+    {
+      "id": "masaya",
+      "name": "Masaya",
+      "category": "City in the country guide",
+      "neighborhood": "Nicaragua",
+      "description": "pre-colonial city with a famous artisan market and easy access to the Pueblos Blancos",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Nicaragua",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 11.973617,
+        "lng": -86.096058
+      }
+    },
+    {
+      "id": "esteli",
+      "name": "Estelí",
+      "category": "City in the country guide",
+      "neighborhood": "Nicaragua",
+      "description": "enjoy the many murals and the surrounding nature reserves",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Nicaragua",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 13.092931,
+        "lng": -86.356158
+      }
+    },
+    {
+      "id": "matagalpa",
+      "name": "Matagalpa",
+      "category": "City in the country guide",
+      "neighborhood": "Nicaragua",
+      "description": "sip coffee where it is grown in this \"Northern Pearl\" with eternal spring",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Nicaragua",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 12.928361,
+        "lng": -85.918447
+      }
+    },
+    {
+      "id": "jinotega",
+      "name": "Jinotega",
+      "category": "City in the country guide",
+      "neighborhood": "Nicaragua",
+      "description": "coffee city in the mountainous north, with a cathedral and beautiful Lago Apanás",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Nicaragua",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 13.091983,
+        "lng": -86.003181
+      }
+    },
+    {
+      "id": "bluefields",
+      "name": "Bluefields",
+      "category": "City in the country guide",
+      "neighborhood": "Nicaragua",
+      "description": "the biggest city on the Caribbean Coast and a major travel hub",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Nicaragua",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 12.013125,
+        "lng": -83.764911
+      }
+    },
+    {
+      "id": "san_carlos",
+      "name": "San Carlos",
+      "category": "City in the country guide",
+      "neighborhood": "Nicaragua",
+      "description": "gateway to the Rio San Juan region",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Nicaragua",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 11.123039,
+        "lng": -84.778344
+      }
+    },
+    {
+      "id": "san_juan_del_sur",
+      "name": "San Juan del Sur",
+      "category": "City in the country guide",
+      "neighborhood": "Nicaragua",
+      "description": "surfer town, party mecca and an anchoring point for large cruise ships",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Nicaragua",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 11.254197,
+        "lng": -85.872281
+      }
+    },
+    {
+      "id": "isla_de_ometepe",
+      "name": "Isla de Ometepe",
+      "category": "Region in the country guide",
+      "neighborhood": "Nicaragua",
+      "description": "spectacular island with two big volcanoes",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Nicaragua",
+        "region",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 11.498386,
+        "lng": -85.625539
+      }
+    },
+    {
+      "id": "laguna_de_apoyo",
+      "name": "Laguna de Apoyo",
+      "category": "Region in the country guide",
+      "neighborhood": "Nicaragua",
+      "description": "crater lake and nature reserve with dark sand beaches",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Nicaragua",
+        "region",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 11.91316,
+        "lng": -86.037228
+      }
+    }
+  ],
+  "foods": [
+    {
+      "id": "salsa_lizano",
+      "name": "salsa Lizano",
+      "category": "Local food",
+      "description": "While nowhere near as omnipresent as in neighboring Costa Rica, (a kind of Worcestershire-like sauce) can usually be had with your meal and is sold in most supermarkets. Soy sauce ( salsa china ) and Worcestershire sauce ( salsa inglesa ) are commonly sold in supermarkets as well. If they don't have it, just ask",
+      "where_to_try": "Look for salsa Lizano at restaurants and markets in Nicaragua; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country",
+      "image_asset": "assets/packages/guides/nicaragua/images/salsa_lizano.webp",
+      "image_author": "Seanclare at English Wikipedia",
+      "image_license": "CC BY-SA 3.0",
+      "image_license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "image_source_url": "https://commons.wikimedia.org/wiki/File:Salsa_lizano.jpg",
+      "image_credit": "Seanclare at English Wikipedia, CC BY-SA 3.0; “Salsa lizano.jpg” — https://commons.wikimedia.org/wiki/File:Salsa_lizano.jpg; license: http://creativecommons.org/licenses/by-sa/3.0/"
+    },
+    {
+      "id": "salsa_china",
+      "name": "salsa china",
+      "category": "Local food",
+      "description": "While nowhere near as omnipresent as in neighboring Costa Rica, salsa Lizano (a kind of Worcestershire-like sauce) can usually be had with your meal and is sold in most supermarkets. Soy sauce ( ) and Worcestershire sauce ( salsa inglesa ) are commonly sold in supermarkets as well. If they don't have it, just ask",
+      "where_to_try": "Look for salsa china at restaurants and markets in Nicaragua; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "salsa_inglesa",
+      "name": "salsa inglesa",
+      "category": "Local food",
+      "description": "While nowhere near as omnipresent as in neighboring Costa Rica, salsa Lizano (a kind of Worcestershire-like sauce) can usually be had with your meal and is sold in most supermarkets. Soy sauce ( salsa china ) and Worcestershire sauce ( ) are commonly sold in supermarkets as well. If they don't have it, just ask",
+      "where_to_try": "Look for salsa inglesa at restaurants and markets in Nicaragua; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "carne_en_baho",
+      "name": "carne en baho",
+      "category": "Local food",
+      "description": "One alternative to the fried offering in the typical menu is . This is a combination of beef, yucca, sweet potato, potato and other ingredients steamed in plantain leaves for several hours",
+      "where_to_try": "Look for carne en baho at restaurants and markets in Nicaragua; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "tres_leches",
+      "name": "Tres Leches",
+      "category": "Local food",
+      "description": "One typical dessert is which is a soft spongy cake that combines three varieties of milk (condensed, evaporated and fresh, hence the name) for a sweet concoction. Your diet expert and your dentist will hate it, but as it is typically only eaten at special occasions, it is okay to indulge once in a while",
+      "where_to_try": "Look for Tres Leches at restaurants and markets in Nicaragua; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "pan_de_coco",
+      "name": "pan de coco",
+      "category": "Local food",
+      "description": "On the Caribbean coast you can have pretty much anything \"de coco\" (with or made out of coconut) try (coconut bread)or gallo pinto with coconut. A famous delicacy of the Caribbean coast is rundown (sometimes spelled and pronounced ron-don) which consists of fish and some other ingredients cooked until the fish \"runs down\" as it takes a lot of time to prepare it should be ordered up to a day in advance and preferably",
+      "where_to_try": "Look for pan de coco at restaurants and markets in Nicaragua; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "platanas_maduros",
+      "name": "platanas maduros",
+      "category": "Local food",
+      "description": "Plantains are a big part of the Nicaraguan diet. You will find it prepared in a variety of forms: fried (subdivided into maduros/sweet, tajadas/long thin fried chips, and tostones/smashed and twice fried), baked, boiled, with cream or cheese, as chips for a dip. Green bananas and guineo bananas are also boiled and eaten as side dishes. Ripe (yellow plantains) ( ) can be eaten fresh as well, also people don't seem to",
+      "where_to_try": "Look for platanas maduros at restaurants and markets in Nicaragua; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "maracuya",
+      "name": "maracuya",
+      "category": "Local food",
+      "description": "Passion fruit (known in international Spanish as , and in Nicaragua more commonly as calala ) is fairly common in Nicaragua. Nicaraguans seem to prefer to use them for making sweetened drinks ( refrescos ) etc, but they can be eaten fresh as well. They are especially good with ice cream or plain yogurt",
+      "where_to_try": "Look for maracuya at restaurants and markets in Nicaragua; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "calala",
+      "name": "calala",
+      "category": "Local food",
+      "description": "Passion fruit (known in international Spanish as maracuya , and in Nicaragua more commonly as ) is fairly common in Nicaragua. Nicaraguans seem to prefer to use them for making sweetened drinks ( refrescos ) etc, but they can be eaten fresh as well. They are especially good with ice cream or plain yogurt",
+      "where_to_try": "Look for calala at restaurants and markets in Nicaragua; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "refrescos",
+      "name": "refrescos",
+      "category": "Local food",
+      "description": "Passion fruit (known in international Spanish as maracuya , and in Nicaragua more commonly as calala ) is fairly common in Nicaragua. Nicaraguans seem to prefer to use them for making sweetened drinks ( ) etc, but they can be eaten fresh as well. They are especially good with ice cream or plain yogurt",
+      "where_to_try": "Look for refrescos at restaurants and markets in Nicaragua; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "only",
+      "name": "only",
+      "category": "Local food",
+      "description": "If you travel to Chinandega, ask the locals who sells \"Tonqua\" It is a great fruit that is candied in sugar and is available in Chinandega. Most Nicaraguans outside of Chinandega do not know what Tonqua is. Tonqua is a Chinese word for a fruit, because tonqua is a plant that Chinese immigrants introduced to the Chinandega area",
+      "where_to_try": "Look for only at restaurants and markets in Nicaragua; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country"
+    }
+  ],
+  "phrases": [
+    {
+      "id": "phrase_ai_ay",
+      "category": "Travel basics",
+      "english": "ai, ay",
+      "translated": "like 'eye': baile",
+      "phonetic": "baile",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_ei_ey",
+      "category": "Travel basics",
+      "english": "ei, ey",
+      "translated": "like 'ay' in \"say\": reina, rey.",
+      "phonetic": "reina, rey",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_don_t_smoke",
+      "category": "Basics",
+      "english": "DON'T SMOKE",
+      "translated": "No fumar/fume",
+      "phonetic": "noh foo-MAHR/FOO-meh",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_leave_me_alone",
+      "category": "Problems",
+      "english": "Leave me alone",
+      "translated": "Déjame en paz.",
+      "phonetic": "DEH-hah-meh ehn PAHS",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_don_t_touch_me",
+      "category": "Problems",
+      "english": "Don't touch me!",
+      "translated": "¡No me toques!",
+      "phonetic": "noh meh TOH-kehs!",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_i_ll_call_the_police",
+      "category": "Problems",
+      "english": "I'll call the police",
+      "translated": "Llamaré a la policía.",
+      "phonetic": "yah-mah-REH ah lah poh-lee-SEE-ah",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_stop_thief",
+      "category": "Problems",
+      "english": "Stop! Thief!",
+      "translated": "¡Alto, ladrón!",
+      "phonetic": "AHL-toh, lah-DROHN!",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_i_need_help",
+      "category": "Problems",
+      "english": "I need help",
+      "translated": "Necesito ayuda.",
+      "phonetic": "neh-seh-SEE-toh ah-YOO-dah",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_it_s_an_emergency",
+      "category": "Problems",
+      "english": "It's an emergency",
+      "translated": "Es una emergencia.",
+      "phonetic": "ehs OO-nah eh-mehr-HEHN-syah",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_i_m_lost",
+      "category": "Problems",
+      "english": "I'm lost",
+      "translated": "Estoy perdido/a",
+      "phonetic": "ehs-TOY pehr-DEE-doh/dah",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_i_lost_my_purse_handbag",
+      "category": "Problems",
+      "english": "I lost my purse/handbag",
+      "translated": "Perdí mi bolsa/bolso/cartera.",
+      "phonetic": "pehr-DEE mee BOHL-sah / BOHL-soh / kahr-TEH-rah",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_i_lost_my_wallet",
+      "category": "Problems",
+      "english": "I lost my wallet",
+      "translated": "Perdí la cartera/billetera.",
+      "phonetic": "pehr-DEE lah kahr-TEH-rah / bee-yeh-TEH-rah",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    }
+  ],
+  "quizzes": [
+    {
+      "id": "nicaragua_country_quiz_v1",
+      "title": "Nicaragua Places and Phrases Quiz",
+      "difficulty": "easy",
+      "questions": [
+        {
+          "id": "nicaragua_q01",
+          "question": "Which destination is described this way: capital leveled by a 1972 earthquake and decried as bland, slowly coming into its own again",
+          "options": [
+            "Managua",
+            "León",
+            "Granada",
+            "Masaya"
+          ],
+          "correct_index": 0,
+          "explanation": "Managua: capital leveled by a 1972 earthquake and decried as bland, slowly coming into its own again"
+        },
+        {
+          "id": "nicaragua_q02",
+          "question": "Which destination is described this way: colonial city, famous for students, leftist politics and its large cathedral",
+          "options": [
+            "Masaya",
+            "León",
+            "Estelí",
+            "Matagalpa"
+          ],
+          "correct_index": 1,
+          "explanation": "León: colonial city, famous for students, leftist politics and its large cathedral"
+        },
+        {
+          "id": "nicaragua_q03",
+          "question": "Which destination is described this way: charming colonial beauty, favorite with tourists and expats",
+          "options": [
+            "Masaya",
+            "Matagalpa",
+            "Granada",
+            "Jinotega"
+          ],
+          "correct_index": 2,
+          "explanation": "Granada: charming colonial beauty, favorite with tourists and expats"
+        },
+        {
+          "id": "nicaragua_q04",
+          "question": "Which destination is described this way: pre-colonial city with a famous artisan market and easy access to the Pueblos Blancos",
+          "options": [
+            "Estelí",
+            "Matagalpa",
+            "Bluefields",
+            "Masaya"
+          ],
+          "correct_index": 3,
+          "explanation": "Masaya: pre-colonial city with a famous artisan market and easy access to the Pueblos Blancos"
+        },
+        {
+          "id": "nicaragua_q05",
+          "question": "Which destination is described this way: enjoy the many murals and the surrounding nature reserves",
+          "options": [
+            "Estelí",
+            "Matagalpa",
+            "Jinotega",
+            "Bluefields"
+          ],
+          "correct_index": 0,
+          "explanation": "Estelí: enjoy the many murals and the surrounding nature reserves"
+        },
+        {
+          "id": "nicaragua_q06",
+          "question": "Which destination is described this way: sip coffee where it is grown in this \"Northern Pearl\" with eternal spring",
+          "options": [
+            "Bluefields",
+            "Matagalpa",
+            "San Carlos",
+            "San Juan del Sur"
+          ],
+          "correct_index": 1,
+          "explanation": "Matagalpa: sip coffee where it is grown in this \"Northern Pearl\" with eternal spring"
+        },
+        {
+          "id": "nicaragua_q07",
+          "question": "Which destination is described this way: coffee city in the mountainous north, with a cathedral and beautiful Lago Apanás",
+          "options": [
+            "Bluefields",
+            "San Juan del Sur",
+            "Jinotega",
+            "Isla de Ometepe"
+          ],
+          "correct_index": 2,
+          "explanation": "Jinotega: coffee city in the mountainous north, with a cathedral and beautiful Lago Apanás"
+        },
+        {
+          "id": "nicaragua_q08",
+          "question": "Which destination is described this way: the biggest city on the Caribbean Coast and a major travel hub",
+          "options": [
+            "San Carlos",
+            "San Juan del Sur",
+            "Laguna de Apoyo",
+            "Bluefields"
+          ],
+          "correct_index": 3,
+          "explanation": "Bluefields: the biggest city on the Caribbean Coast and a major travel hub"
+        },
+        {
+          "id": "nicaragua_q09",
+          "question": "Which destination is described this way: gateway to the Rio San Juan region",
+          "options": [
+            "San Carlos",
+            "San Juan del Sur",
+            "Isla de Ometepe",
+            "Laguna de Apoyo"
+          ],
+          "correct_index": 0,
+          "explanation": "San Carlos: gateway to the Rio San Juan region"
+        },
+        {
+          "id": "nicaragua_q10",
+          "question": "Which destination is described this way: surfer town, party mecca and an anchoring point for large cruise ships",
+          "options": [
+            "Laguna de Apoyo",
+            "San Juan del Sur",
+            "Managua",
+            "León"
+          ],
+          "correct_index": 1,
+          "explanation": "San Juan del Sur: surfer town, party mecca and an anchoring point for large cruise ships"
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "id": "fact_01",
+      "topic": "Country context",
+      "fact": "Nicaraguans like to call their country \"país de lagos y volcanes\" - Land of lakes and volcanoes and this certainly an apt description of the overall layout, particularly of the Western half of the country"
+    },
+    {
+      "id": "fact_02",
+      "topic": "Country context",
+      "fact": "Temperature is most influenced by altitude. On the Pacific side there is a pronounced dry (November-April, known locally as \"verano\") and rainy season (known locally as \"invierno\") but the further east you got the longer the rainy season becomes and the rainier the dry season gets. Torrential downpours in the rainy season (May–October) can catch you by surprise and soak you within minutes, even"
+    },
+    {
+      "id": "fact_03",
+      "topic": "Country context",
+      "fact": "Nicaragua has an area of 130,373 km 2 . The most noteworthy features of Nicaragua's geography are visible at a glance: Lake Nicaragua in the southwest with a mostly low lying plain west of it that experiences dry seasons and has historically been the densest populated and most agriculturally used part of the country. In the north, high mountains gave rise to coffee and tobacco farming and this is"
+    },
+    {
+      "id": "fact_04",
+      "topic": "Country context",
+      "fact": "Nicaragua's capital and largest city is Managua . Somewhere between a quarter and a third of the Nicaraguan population lives in or around the capital and it is thus the largest city and metro-area in mainland Central America , behind Guatemala City"
+    },
+    {
+      "id": "fact_05",
+      "topic": "Country context",
+      "fact": "Although Columbus (known in Spanish as Cristobal Colón) made landfall in northeastern Nicaragua on one of his voyages, it was the western half of the country that first drew Spanish attention. The Conquistadors wreaked havoc on most indigenous civilizations through war, assimilation, enslavement, disease and deportation, however traces of indigenous cultures are still very visible in many aspects"
+    },
+    {
+      "id": "fact_06",
+      "topic": "Country context",
+      "fact": "Nicaragua declared independence from Spain in 1821 becoming part of the short-lived first Mexican empire for two years before joining the (also short-lived) United Provinces of Central America; by 1838 upon the breakdown of this attempt at Central American Unity, the country became fully independent. The Caribbean Coast came under British control and remained a protectorate administered by the"
+    },
+    {
+      "id": "fact_07",
+      "topic": "Country context",
+      "fact": "It was also roughly in this time (the 1850s) that Nicaragua became a major transit country for people wishing to get from the US East Coast to the West. American railroad and steamboat tycoon Cornelius Vanderbilt invested in the Ruta del Tránsito , and travelers such as Mark Twain passed along it"
+    },
+    {
+      "id": "fact_08",
+      "topic": "Country context",
+      "fact": "The US Marines invaded Nicaragua several times. The invasions were almost always justified with domestic strife between conservative and liberal factions, but the US also tried to install leaders on friendly terms with them and - more importantly - their banana business. One of the cities that witnessed an invasion was San Juan Del Sur. General Sandino, seeing the US as invaders, took the war to"
+    }
+  ],
+  "hotels": [
+    {
+      "id": "base_managua",
+      "name": "Suggested base area: Managua",
+      "neighborhood": "Managua",
+      "tier": "Area suggestion, not a hotel listing",
+      "price_night": "Rates and availability vary by property; check providers directly.",
+      "description": "Managua is one of the guide-listed cities to consider as a base. Compare location, transport and current reviews.",
+      "tips": "Verify current prices and availability with the property or booking provider."
+    },
+    {
+      "id": "base_leon",
+      "name": "Suggested base area: León",
+      "neighborhood": "León",
+      "tier": "Area suggestion, not a hotel listing",
+      "price_night": "Rates and availability vary by property; check providers directly.",
+      "description": "León is one of the guide-listed cities to consider as a base. Compare location, transport and current reviews.",
+      "tips": "Verify current prices and availability with the property or booking provider."
+    },
+    {
+      "id": "base_granada",
+      "name": "Suggested base area: Granada",
+      "neighborhood": "Granada",
+      "tier": "Area suggestion, not a hotel listing",
+      "price_night": "Rates and availability vary by property; check providers directly.",
+      "description": "Granada is one of the guide-listed cities to consider as a base. Compare location, transport and current reviews.",
+      "tips": "Verify current prices and availability with the property or booking provider."
+    }
+  ],
+  "airports": [],
+  "content_sources": [
+    {
+      "id": "wikivoyage_country",
+      "title": "Wikivoyage: Nicaragua country guide and revision history",
+      "publisher": "Wikivoyage contributors",
+      "url": "https://en.wikivoyage.org/wiki/Nicaragua",
+      "history_url": "https://en.wikivoyage.org/w/index.php?title=Nicaragua&action=history",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "changes_made": "Selected entries and descriptions were shortened and structured into an offline guide.",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "wikivoyage_phrasebook",
+      "title": "Wikivoyage phrasebook: Spanish phrasebook",
+      "publisher": "Wikivoyage contributors",
+      "url": "https://en.wikivoyage.org/wiki/Spanish_phrasebook",
+      "history_url": "https://en.wikivoyage.org/w/index.php?title=Spanish_phrasebook&action=history",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "changes_made": "Selected phrasebook entries were shortened and structured for offline use.",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "image_managua",
+      "title": "Wikimedia Commons image: Managua 1956.jpg",
+      "publisher": "Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:Managua_1956.jpg",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "image_salsa_lizano",
+      "title": "Wikimedia Commons image: Salsa lizano.jpg",
+      "publisher": "Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:Salsa_lizano.jpg",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "country_metadata_reference",
+      "title": "CountryInfo and pycountry reference data",
+      "publisher": "CountryInfo contributors; pycountry contributors",
+      "url": "https://github.com/porimol/countryinfo",
+      "history_url": "https://github.com/porimol/countryinfo/commits/main",
+      "license": "CountryInfo MIT; ISO reference values from pycountry",
+      "changes_made": "Country currency code, language code and timezone fields copied from packaged reference data; confirm before travel."
+    }
+  ]
+}

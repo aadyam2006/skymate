@@ -1,0 +1,712 @@
+{
+  "manifest": {
+    "package_id": "rwanda_rw_v1",
+    "destination_id": "rwanda",
+    "name": "Rwanda",
+    "country": "Rwanda",
+    "region": null,
+    "coverage_scope": "country",
+    "version": 3,
+    "schema_version": "1.0.0",
+    "created_at": "2026-12-10T00:00:00Z",
+    "size_bytes": 126976,
+    "checksum_sha256": "c4f77ee376628ad96eed1ab25cc356a4f16e5c808714a04e55c3301398c0491b",
+    "checksum_file": "rwanda_rw_v1.sqlite",
+    "capabilities": {
+      "offline_fts": true,
+      "offline_maps": true,
+      "audio_phrases": false
+    },
+    "content_license": "CC BY-SA 4.0 for reused Wikivoyage text; see content_sources for attribution and history links."
+  },
+  "overview": {
+    "tagline": "Rwanda: country-wide travel guide",
+    "summary": "Rwanda is an East African country known as the land of a thousand hills. It is easily accessible from Kenya and Uganda , and is one of the safest and most organised countries on the continent. The rolling green highlands, volcanic mountains, and ancient rainforests make it a striking destination. Rwanda is best known for mountain gorilla trekking in Volcanoes National Park , but also offers savannah wildlife in Akagera National Park , chimpanzee tracking and canopy walks in Nyungwe National Park , and a vibrant capital in Kigali . The country is compact, well connected, and easy to travel around",
+    "currency": {
+      "name": "Rwanda Franc",
+      "code": "RWF",
+      "symbol": "—",
+      "tipping_culture": "Tipping customs vary by service and region; check the bill and ask locally."
+    },
+    "language": "Kinyarwanda, English, French, Swahili (macrolanguage)",
+    "timezone": "UTC+02:00",
+    "emergency_numbers": {},
+    "cultural_dos_and_donts": {
+      "dos": [
+        "Follow posted guidance at cultural, religious and protected sites.",
+        "Ask permission before photographing people or private places."
+      ],
+      "donts": [
+        "Do not enter sacred, protected or private areas without permission.",
+        "Check current local travel and safety guidance before setting out."
+      ]
+    }
+  },
+  "landmarks": [
+    {
+      "id": "kigali",
+      "name": "Kigali",
+      "category": "City in the country guide",
+      "neighborhood": "Rwanda",
+      "description": "the capital city",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Rwanda",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": -1.968611,
+        "lng": 30.060556
+      },
+      "image_asset": "assets/packages/guides/rwanda/images/kigali.webp",
+      "image_author": "Dushime rw",
+      "image_license": "CC BY-SA 4.0",
+      "image_license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "image_source_url": "https://commons.wikimedia.org/wiki/File:Green_Kigali.jpg",
+      "image_credit": "Dushime rw, CC BY-SA 4.0; “Green Kigali.jpg” — https://commons.wikimedia.org/wiki/File:Green_Kigali.jpg; license: https://creativecommons.org/licenses/by-sa/4.0"
+    },
+    {
+      "id": "gicumbi",
+      "name": "Gicumbi",
+      "category": "City in the country guide",
+      "neighborhood": "Rwanda",
+      "description": "(formerly Byumba)",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Rwanda",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": -1.577,
+        "lng": 30.065
+      }
+    },
+    {
+      "id": "rusizi",
+      "name": "Rusizi",
+      "category": "City in the country guide",
+      "neighborhood": "Rwanda",
+      "description": "(formerly Cyangugu)",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Rwanda",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": -2.4833,
+        "lng": 28.896
+      }
+    },
+    {
+      "id": "gisenyi",
+      "name": "Gisenyi",
+      "category": "City in the country guide",
+      "neighborhood": "Rwanda",
+      "description": "Gisenyi is listed as a destination in the country guide. Check current local visitor information before traveling.",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Rwanda",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": -1.6951,
+        "lng": 29.3485
+      }
+    },
+    {
+      "id": "butare",
+      "name": "Butare",
+      "category": "City in the country guide",
+      "neighborhood": "Rwanda",
+      "description": "(Huye)",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Rwanda",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": -2.604,
+        "lng": 29.741
+      }
+    },
+    {
+      "id": "kabuga",
+      "name": "Kabuga",
+      "category": "City in the country guide",
+      "neighborhood": "Rwanda",
+      "description": "Kabuga is listed as a destination in the country guide. Check current local visitor information before traveling.",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Rwanda",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": -1.97649,
+        "lng": 30.2247
+      }
+    },
+    {
+      "id": "kibeho",
+      "name": "Kibeho",
+      "category": "City in the country guide",
+      "neighborhood": "Rwanda",
+      "description": "Kibeho is listed as a destination in the country guide. Check current local visitor information before traveling.",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Rwanda",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": -2.63629,
+        "lng": 29.54678
+      }
+    },
+    {
+      "id": "kibungo",
+      "name": "Kibungo",
+      "category": "City in the country guide",
+      "neighborhood": "Rwanda",
+      "description": "Kibungo is listed as a destination in the country guide. Check current local visitor information before traveling.",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Rwanda",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": -2.16091,
+        "lng": 30.54374
+      }
+    },
+    {
+      "id": "karongi",
+      "name": "Karongi",
+      "category": "City in the country guide",
+      "neighborhood": "Rwanda",
+      "description": "(formerly Kibuye)",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Rwanda",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": -2.05,
+        "lng": 29.35
+      }
+    },
+    {
+      "id": "muhanga",
+      "name": "Muhanga",
+      "category": "City in the country guide",
+      "neighborhood": "Rwanda",
+      "description": "(formerly Gitarama)",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Rwanda",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": -2.084,
+        "lng": 29.753
+      }
+    },
+    {
+      "id": "musanze",
+      "name": "Musanze",
+      "category": "City in the country guide",
+      "neighborhood": "Rwanda",
+      "description": "(formerly Ruhengeri)",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Rwanda",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": -1.5,
+        "lng": 29.634
+      }
+    },
+    {
+      "id": "ngororero",
+      "name": "Ngororero",
+      "category": "City in the country guide",
+      "neighborhood": "Rwanda",
+      "description": "Ngororero is listed as a destination in the country guide. Check current local visitor information before traveling.",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Rwanda",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": -1.866667,
+        "lng": 29.65
+      }
+    }
+  ],
+  "foods": [
+    {
+      "id": "zingalo",
+      "name": "Zingalo",
+      "category": "Local food",
+      "description": "The local \"Brochettes\" (skewers) are delicious and are available in most bars and restaurants, as well as ubiquitous vendors along the roads. Small bars will primarily serve goat brochettes, and goat liver brochettes are often of higher quality to the locals. is goat intestine, sometimes also served as a brochette. Some locals prefer this and it could be brought to you without asking at very \"local\" places. So, if",
+      "where_to_try": "Look for Zingalo at restaurants and markets in Rwanda; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "ibitoke",
+      "name": "ibitoke",
+      "category": "Local food",
+      "description": "The local \"Brochettes\" (skewers) are delicious and are available in most bars and restaurants, as well as ubiquitous vendors along the roads. Small bars will primarily serve goat brochettes, and goat liver brochettes are often of higher quality to the locals. Zingalo is goat intestine, sometimes also served as a brochette. Some locals prefer this and it could be brought to you without asking at very \"local\" places.",
+      "where_to_try": "Look for ibitoke at restaurants and markets in Rwanda; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "matoke",
+      "name": "matoke",
+      "category": "Local food",
+      "description": "If Rwanda has a staple food, it is ibitoke (sing. igitoke). Ibitoke are starchy, potato-like bananas, which are not sweet like plantains. While plantains are available in Rwanda, they are not seen as particularly Rwandan food. Igitoke/banana are served boiled in sauce, grilled, or even fried. You can also refer to them as , which is usually easier for foreigners to pronounce. The sweet bananas in Rwanda are",
+      "where_to_try": "Look for matoke at restaurants and markets in Rwanda; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "isombe",
+      "name": "Isombe",
+      "category": "Local food",
+      "description": "Isombe is listed as a local food in the cited cuisine reference. Recipes and ingredients vary by region and cook.",
+      "where_to_try": "Ask at local restaurants or markets; availability varies by region and season.",
+      "dietary_notes": "Ingredients and cross-contact vary by recipe and venue. Ask staff about allergens and preparation.",
+      "source_id": "wikipedia_cuisine"
+    },
+    {
+      "id": "ugali",
+      "name": "Ugali",
+      "category": "Local food",
+      "description": "Ugali is listed as a local food in the cited cuisine reference. Recipes and ingredients vary by region and cook.",
+      "where_to_try": "Ask at local restaurants or markets; availability varies by region and season.",
+      "dietary_notes": "Ingredients and cross-contact vary by recipe and venue. Ask staff about allergens and preparation.",
+      "source_id": "wikipedia_cuisine"
+    },
+    {
+      "id": "brochettes",
+      "name": "Brochettes",
+      "category": "Local food",
+      "description": "Brochettes is listed as a local food in the cited cuisine reference. Recipes and ingredients vary by region and cook.",
+      "where_to_try": "Ask at local restaurants or markets; availability varies by region and season.",
+      "dietary_notes": "Ingredients and cross-contact vary by recipe and venue. Ask staff about allergens and preparation.",
+      "source_id": "wikipedia_cuisine"
+    },
+    {
+      "id": "tilapia",
+      "name": "Tilapia",
+      "category": "Local food",
+      "description": "Tilapia is listed as a local food in the cited cuisine reference. Recipes and ingredients vary by region and cook.",
+      "where_to_try": "Ask at local restaurants or markets; availability varies by region and season.",
+      "dietary_notes": "Ingredients and cross-contact vary by recipe and venue. Ask staff about allergens and preparation.",
+      "source_id": "wikipedia_cuisine"
+    },
+    {
+      "id": "chapati",
+      "name": "Chapati",
+      "category": "Local food",
+      "description": "Chapati is listed as a local food in the cited cuisine reference. Recipes and ingredients vary by region and cook.",
+      "where_to_try": "Ask at local restaurants or markets; availability varies by region and season.",
+      "dietary_notes": "Ingredients and cross-contact vary by recipe and venue. Ask staff about allergens and preparation.",
+      "source_id": "wikipedia_cuisine"
+    }
+  ],
+  "phrases": [
+    {
+      "id": "phrase_leave_me_alone",
+      "category": "Problems",
+      "english": "Leave me alone",
+      "translated": "Ndeka njyenyine.",
+      "phonetic": "nd-.ekah n-jye-n-yin-eh",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_don_t_touch_me",
+      "category": "Problems",
+      "english": "Don't touch me!",
+      "translated": "Ntunkoreho !",
+      "phonetic": "nt-uh-n-kor-ei-hau !",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_i_ll_call_the_police",
+      "category": "Problems",
+      "english": "I'll call the police",
+      "translated": "Ndahamagara polisi.",
+      "phonetic": "Nda-ham-ag-arah po-li-s",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_stop_thief",
+      "category": "Problems",
+      "english": "Stop! Thief!",
+      "translated": "Reka ! Umujura!",
+      "phonetic": "ra-ika! u-mu-jurah!",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_i_need_your_help",
+      "category": "Problems",
+      "english": "I need your help",
+      "translated": "Ndashaka ubufasha bwawe.",
+      "phonetic": "Nd-ash-aka u-bufash-ah bu-awe",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_it_s_an_emergency",
+      "category": "Problems",
+      "english": "It's an emergency",
+      "translated": "Birihutirwa.",
+      "phonetic": "Bi-ri-huti-rua",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_i_m_lost",
+      "category": "Problems",
+      "english": "I'm lost",
+      "translated": "Nabuze.",
+      "phonetic": "Na-bu-zeh",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_i_lost_my_bag",
+      "category": "Problems",
+      "english": "I lost my bag",
+      "translated": "Nabuze igikapu cyanjye.",
+      "phonetic": "Na-buz-eh i-ki-kapu ki-an-jye",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_i_lost_my_wallet",
+      "category": "Problems",
+      "english": "I lost my wallet",
+      "translated": "Nabuze ikofi yanjye.",
+      "phonetic": "Na-buz-.h i-kof-i ian-jye",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_i_m_sick",
+      "category": "Problems",
+      "english": "I'm sick",
+      "translated": "Ndarwaye.",
+      "phonetic": "Ndi-arua-ye",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_i_ve_been_injured",
+      "category": "Problems",
+      "english": "I've been injured",
+      "translated": "Navunitse.",
+      "phonetic": "Ni-avu-nitseh",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_i_need_a_doctor",
+      "category": "Problems",
+      "english": "I need a doctor",
+      "translated": "Nkeneye muganga.",
+      "phonetic": "nk-ene-yie mu-ga-ngah",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    }
+  ],
+  "quizzes": [
+    {
+      "id": "rwanda_country_quiz_v1",
+      "title": "Rwanda Places and Phrases Quiz",
+      "difficulty": "easy",
+      "questions": [
+        {
+          "id": "rwanda_q01",
+          "question": "Which destination is described this way: the capital city",
+          "options": [
+            "Kigali",
+            "Gicumbi",
+            "Rusizi",
+            "Gisenyi"
+          ],
+          "correct_index": 0,
+          "explanation": "Kigali: the capital city"
+        },
+        {
+          "id": "rwanda_q02",
+          "question": "Which destination is described this way: (formerly Byumba)",
+          "options": [
+            "Gisenyi",
+            "Gicumbi",
+            "Butare",
+            "Kabuga"
+          ],
+          "correct_index": 1,
+          "explanation": "Gicumbi: (formerly Byumba)"
+        },
+        {
+          "id": "rwanda_q03",
+          "question": "Which destination is described this way: (formerly Cyangugu)",
+          "options": [
+            "Gisenyi",
+            "Kabuga",
+            "Rusizi",
+            "Kibeho"
+          ],
+          "correct_index": 2,
+          "explanation": "Rusizi: (formerly Cyangugu)"
+        },
+        {
+          "id": "rwanda_q04",
+          "question": "Which destination is described this way: Gisenyi is listed as a destination in the country guide. Check current local visitor information before traveling.",
+          "options": [
+            "Butare",
+            "Kabuga",
+            "Kibungo",
+            "Gisenyi"
+          ],
+          "correct_index": 3,
+          "explanation": "Gisenyi: Gisenyi is listed as a destination in the country guide. Check current local visitor information before traveling."
+        },
+        {
+          "id": "rwanda_q05",
+          "question": "Which destination is described this way: (Huye)",
+          "options": [
+            "Butare",
+            "Kabuga",
+            "Kibeho",
+            "Kibungo"
+          ],
+          "correct_index": 0,
+          "explanation": "Butare: (Huye)"
+        },
+        {
+          "id": "rwanda_q06",
+          "question": "Which destination is described this way: Kabuga is listed as a destination in the country guide. Check current local visitor information before traveling.",
+          "options": [
+            "Kibungo",
+            "Kabuga",
+            "Karongi",
+            "Muhanga"
+          ],
+          "correct_index": 1,
+          "explanation": "Kabuga: Kabuga is listed as a destination in the country guide. Check current local visitor information before traveling."
+        },
+        {
+          "id": "rwanda_q07",
+          "question": "Which destination is described this way: Kibeho is listed as a destination in the country guide. Check current local visitor information before traveling.",
+          "options": [
+            "Kibungo",
+            "Muhanga",
+            "Kibeho",
+            "Musanze"
+          ],
+          "correct_index": 2,
+          "explanation": "Kibeho: Kibeho is listed as a destination in the country guide. Check current local visitor information before traveling."
+        },
+        {
+          "id": "rwanda_q08",
+          "question": "Which destination is described this way: Kibungo is listed as a destination in the country guide. Check current local visitor information before traveling.",
+          "options": [
+            "Karongi",
+            "Muhanga",
+            "Ngororero",
+            "Kibungo"
+          ],
+          "correct_index": 3,
+          "explanation": "Kibungo: Kibungo is listed as a destination in the country guide. Check current local visitor information before traveling."
+        },
+        {
+          "id": "rwanda_q09",
+          "question": "Which destination is described this way: (formerly Kibuye)",
+          "options": [
+            "Karongi",
+            "Muhanga",
+            "Musanze",
+            "Ngororero"
+          ],
+          "correct_index": 0,
+          "explanation": "Karongi: (formerly Kibuye)"
+        },
+        {
+          "id": "rwanda_q10",
+          "question": "Which destination is described this way: (formerly Gitarama)",
+          "options": [
+            "Ngororero",
+            "Muhanga",
+            "Kigali",
+            "Gicumbi"
+          ],
+          "correct_index": 1,
+          "explanation": "Muhanga: (formerly Gitarama)"
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "id": "fact_01",
+      "topic": "Country context",
+      "fact": "Rwanda has come a long way since the civil war and the 1994 Genocide against the Tutsi devastated this small country. Shake off your memories of tragic history and expect a warm and friendly welcome to the beautiful country now that this country is modernizing. It is a fast-growing country in Africa in terms of a lot of categories. It is sometimes called \"The Singapore of Africa\", due to both"
+    },
+    {
+      "id": "fact_02",
+      "topic": "Country context",
+      "fact": "Hunter gatherers settled the territory in the stone and iron ages, followed later by Bantu peoples. The population coalesced first into clans and then into kingdoms. The Kingdom of Rwanda dominated from the mid-eighteenth century, with the Tutsi kings conquering others militarily and centralising power. The Tutsi and the Hutu shared a common language, religion and culture, and originally referred"
+    },
+    {
+      "id": "fact_03",
+      "topic": "Country context",
+      "fact": "Germany colonized Rwanda in 1884 as part of German East Africa , followed by Belgium, which annexed it in 1916 during World War I. Both European nations ruled through the kings and perpetuated a pro-Tutsi divide-and-rule policy. The Hutu population revolted in 1959, who massacred numerous Tutsi, displaced more, and ultimately established an independent, Hutu-dominated state in 1962"
+    },
+    {
+      "id": "fact_04",
+      "topic": "Country context",
+      "fact": "The Tutsi-led Rwandan Patriotic Front (RPF) launched a civil war in 1990. The rebels were led by Paul Kagame, a refugee fled to Uganda and proved his ability in overthrowing Uganda's Idi Amin regime. When the Rwandan president was killed in an airliner crash in 1994, it ignited the Rwandan genocide. Hutu extremists killed an estimated 500,000 to 1 million Tutsi and moderate Hutu. The RPF ended"
+    },
+    {
+      "id": "fact_05",
+      "topic": "Country context",
+      "fact": "Rwanda eventually recovered from the genocide, and since the accession of Paul Kagame as president in 2000, Rwanda has adopted market-oriented reforms and emerged as one of the fastest growing economies in the world. However, concerns remain about human rights due to the authoritarian nature of Kagame's rule"
+    },
+    {
+      "id": "fact_06",
+      "topic": "Country context",
+      "fact": "The population is young and predominantly rural, with a density among the highest in Africa. Rwandans are composed of three ethnic groups: the Hutu, Tutsi and Twa"
+    },
+    {
+      "id": "fact_07",
+      "topic": "Country context",
+      "fact": "Although Rwanda is located only two degrees south of the equator, Rwanda's high elevation makes the climate temperate. The average daily temperature near Lake Kivu, at an altitude of 1,463 m (4,800 ft) is 22.8°C (73°F). During the two rainy seasons (Feb–May and Sep–Dec), heavy downpours occur almost daily, alternating with sunny weather. Annual rainfall averages 800 mm (31.5 in) but is generally"
+    }
+  ],
+  "hotels": [
+    {
+      "id": "base_kigali",
+      "name": "Suggested base area: Kigali",
+      "neighborhood": "Kigali",
+      "tier": "Area suggestion, not a hotel listing",
+      "price_night": "Rates and availability vary by property; check providers directly.",
+      "description": "Kigali is one of the guide-listed cities to consider as a base. Compare location, transport and current reviews.",
+      "tips": "Verify current prices and availability with the property or booking provider."
+    },
+    {
+      "id": "base_gicumbi",
+      "name": "Suggested base area: Gicumbi",
+      "neighborhood": "Gicumbi",
+      "tier": "Area suggestion, not a hotel listing",
+      "price_night": "Rates and availability vary by property; check providers directly.",
+      "description": "Gicumbi is one of the guide-listed cities to consider as a base. Compare location, transport and current reviews.",
+      "tips": "Verify current prices and availability with the property or booking provider."
+    },
+    {
+      "id": "base_rusizi",
+      "name": "Suggested base area: Rusizi",
+      "neighborhood": "Rusizi",
+      "tier": "Area suggestion, not a hotel listing",
+      "price_night": "Rates and availability vary by property; check providers directly.",
+      "description": "Rusizi is one of the guide-listed cities to consider as a base. Compare location, transport and current reviews.",
+      "tips": "Verify current prices and availability with the property or booking provider."
+    }
+  ],
+  "airports": [],
+  "content_sources": [
+    {
+      "id": "wikivoyage_country",
+      "title": "Wikivoyage: Rwanda country guide and revision history",
+      "publisher": "Wikivoyage contributors",
+      "url": "https://en.wikivoyage.org/wiki/Rwanda",
+      "history_url": "https://en.wikivoyage.org/w/index.php?title=Rwanda&action=history",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "changes_made": "Selected entries and descriptions were shortened and structured into an offline guide.",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "wikivoyage_phrasebook",
+      "title": "Wikivoyage phrasebook: Kinyarwanda phrasebook",
+      "publisher": "Wikivoyage contributors",
+      "url": "https://en.wikivoyage.org/wiki/Kinyarwanda_phrasebook",
+      "history_url": "https://en.wikivoyage.org/w/index.php?title=Kinyarwanda_phrasebook&action=history",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "changes_made": "Selected phrasebook entries were shortened and structured for offline use.",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "image_kigali",
+      "title": "Wikimedia Commons image: Green Kigali.jpg",
+      "publisher": "Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:Green_Kigali.jpg",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "country_metadata_reference",
+      "title": "CountryInfo and pycountry reference data",
+      "publisher": "CountryInfo contributors; pycountry contributors",
+      "url": "https://github.com/porimol/countryinfo",
+      "history_url": "https://github.com/porimol/countryinfo/commits/main",
+      "license": "CountryInfo MIT; ISO reference values from pycountry",
+      "changes_made": "Country currency code, language code and timezone fields copied from packaged reference data; confirm before travel."
+    },
+    {
+      "id": "wikipedia_cuisine",
+      "title": "Wikipedia: Rwandan cuisine",
+      "publisher": "Wikipedia contributors",
+      "url": "https://en.wikipedia.org/wiki/Rwandan_cuisine",
+      "history_url": "https://en.wikipedia.org/w/index.php?title=Rwandan_cuisine&action=history",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "changes_made": "Selected local dish names were structured for the offline guide.",
+      "checked_on": "2026-12-10"
+    }
+  ]
+}

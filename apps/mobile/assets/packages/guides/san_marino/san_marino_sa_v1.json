@@ -1,0 +1,647 @@
+{
+  "manifest": {
+    "package_id": "san_marino_sa_v1",
+    "destination_id": "san_marino",
+    "name": "San Marino",
+    "country": "San Marino",
+    "region": null,
+    "coverage_scope": "country",
+    "version": 3,
+    "schema_version": "1.0.0",
+    "created_at": "2026-12-10T00:00:00Z",
+    "size_bytes": 135168,
+    "checksum_sha256": "2ddeedcda9b735bfa8b1b941935993b0727a6a5f0e158817d9c9605070ac86fd",
+    "checksum_file": "san_marino_sa_v1.sqlite",
+    "capabilities": {
+      "offline_fts": true,
+      "offline_maps": true,
+      "audio_phrases": false
+    },
+    "content_license": "CC BY-SA 4.0 for reused Wikivoyage text; see content_sources for attribution and history links."
+  },
+  "overview": {
+    "tagline": "San Marino: country-wide travel guide",
+    "summary": "San Marino , completely surrounded by Italy , is one of the world's smallest countries, and claims to be the world's oldest republic",
+    "currency": {
+      "name": "Euro",
+      "code": "EUR",
+      "symbol": "€",
+      "tipping_culture": "Tipping customs vary by service and region; check the bill and ask locally."
+    },
+    "language": "Italian",
+    "timezone": "UTC+01:00",
+    "emergency_numbers": {},
+    "cultural_dos_and_donts": {
+      "dos": [
+        "Follow posted guidance at cultural, religious and protected sites.",
+        "Ask permission before photographing people or private places."
+      ],
+      "donts": [
+        "Do not enter sacred, protected or private areas without permission.",
+        "Check current local travel and safety guidance before setting out."
+      ]
+    }
+  },
+  "landmarks": [
+    {
+      "id": "basilica_di_san_marino",
+      "name": "Basilica di San Marino",
+      "category": "Sight in the country guide",
+      "neighborhood": "San Marino",
+      "description": "A neoclassical style Catholic church dedicated to the founder and patron saint of San Marino, Saint Marinus. It is the main church of San Marino. Rebuilt several times, the current incarnation is from the 19th century. ( updated Feb 2020 )",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "San Marino",
+        "sight",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 43.936944,
+        "lng": 12.446667
+      },
+      "image_asset": "assets/packages/guides/san_marino/images/basilica_di_san_marino.webp",
+      "image_author": "Adam91",
+      "image_license": "CC BY 3.0",
+      "image_license_url": "https://creativecommons.org/licenses/by/3.0",
+      "image_source_url": "https://commons.wikimedia.org/wiki/File:Basilica_di_San_Marino_(2).JPG",
+      "image_credit": "Adam91, CC BY 3.0; “Basilica di San Marino (2).JPG” — https://commons.wikimedia.org/wiki/File:Basilica_di_San_Marino_(2).JPG; license: https://creativecommons.org/licenses/by/3.0"
+    },
+    {
+      "id": "piazza_della_liberta",
+      "name": "Piazza della Libertà",
+      "category": "Sight in the country guide",
+      "neighborhood": "San Marino",
+      "description": "This small square offers expansive views and is flanked on both sides by two government buildings, including the Palazzo Pubblico, the town hall. Inside the town hall, see the council chambers for its frescos. The buildings and statue (Statua della Libertà) in the centre of the square are lit up at night, which combined with the limited tourists during that time, makes for a serene sight. ( updated Apr 2017 )",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "San Marino",
+        "sight",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 43.9365,
+        "lng": 12.4467
+      }
+    },
+    {
+      "id": "state_museum",
+      "name": "State Museum",
+      "category": "Sight in the country guide",
+      "neighborhood": "San Marino",
+      "description": "( Museo di Stato ), , ☏ , museodistato@omniway.sm . . Museum of art, architecture, and archaeology. Ticket is also valid for Palazzo Pubblico. €8 . ( updated Jul 2023 )",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "San Marino",
+        "sight",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 43.935955,
+        "lng": 12.44663
+      }
+    },
+    {
+      "id": "st_francis_museum",
+      "name": "St. Francis' Museum",
+      "category": "Sight in the country guide",
+      "neighborhood": "San Marino",
+      "description": "( Museo San Francesco ), , ☏ . . Art collection located in a centuries-old cloister. €4.50 . ( updated Jun 2020 )",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "San Marino",
+        "sight",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 43.935293,
+        "lng": 12.447027
+      }
+    },
+    {
+      "id": "torture_museum",
+      "name": "Torture Museum",
+      "category": "Sight in the country guide",
+      "neighborhood": "San Marino",
+      "description": "( Museo della Tortura ), , ☏ . . Small, kitschy museum catering to tourists ( updated May 2016 )",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "San Marino",
+        "sight",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 43.935183,
+        "lng": 12.446989
+      }
+    },
+    {
+      "id": "wax_museum",
+      "name": "Wax Museum",
+      "category": "Sight in the country guide",
+      "neighborhood": "San Marino",
+      "description": "( Museo delle Cere ), , ☏ , info@museodellecerersm.com . . ( updated May 2016 )",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "San Marino",
+        "sight",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 43.93519,
+        "lng": 12.448776
+      }
+    },
+    {
+      "id": "san_marino_experience",
+      "name": "San Marino Experience",
+      "category": "Experience in the country guide",
+      "neighborhood": "San Marino",
+      "description": "Biking is also popular and at “ San Marino Experience ” you can rent an ebike",
+      "tips": [
+        "Check current local access, transport and opening details before setting out."
+      ],
+      "tags": [
+        "San Marino",
+        "experience",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "san_marino_adventures",
+      "name": "San Marino Adventures",
+      "category": "Experience in the country guide",
+      "neighborhood": "San Marino",
+      "description": "☏ . . Activities including suspended trails, rock climbing, and ziplines",
+      "tips": [
+        "Check current local access, transport and opening details before setting out."
+      ],
+      "tags": [
+        "San Marino",
+        "experience",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "self_guided_audio_tour_of_san_marino",
+      "name": "Self-guided audio tour of San Marino",
+      "category": "Experience in the country guide",
+      "neighborhood": "San Marino",
+      "description": "An audio guide that leads visitors through the historic centre, including the towers, main squares and landmarks. Ideal for exploring the city independently at your own pace. Official website",
+      "tips": [
+        "Check current local access, transport and opening details before setting out."
+      ],
+      "tags": [
+        "San Marino",
+        "experience",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "sight_guaita_tower",
+      "name": "Guaita Tower",
+      "category": "Place and local sightseeing",
+      "neighborhood": "Mount Titano",
+      "description": "The First Tower and a symbol of San Marino, standing above the historic centre on Mount Titano.",
+      "tips": [
+        "Check current admission and opening times; the steep historic streets require comfortable footwear."
+      ],
+      "tags": [
+        "San Marino",
+        "Mount Titano",
+        "travel"
+      ],
+      "source_id": "wikivoyage_sight_san_marino"
+    }
+  ],
+  "foods": [
+    {
+      "id": "fagioli_con_le_cotiche",
+      "name": "fagioli con le cotiche",
+      "category": "Local food",
+      "description": "fagioli con le cotiche is listed as a local food in the cited cuisine reference. Recipes and ingredients vary by region and cook.",
+      "where_to_try": "Ask at local restaurants or markets; availability varies by region and season.",
+      "dietary_notes": "Ingredients and cross-contact vary by recipe and venue. Ask staff about allergens and preparation.",
+      "source_id": "wikipedia_cuisine"
+    },
+    {
+      "id": "pasta_e_ceci",
+      "name": "pasta e ceci",
+      "category": "Local food",
+      "description": "pasta e ceci is listed as a local food in the cited cuisine reference. Recipes and ingredients vary by region and cook.",
+      "where_to_try": "Ask at local restaurants or markets; availability varies by region and season.",
+      "dietary_notes": "Ingredients and cross-contact vary by recipe and venue. Ask staff about allergens and preparation.",
+      "source_id": "wikipedia_cuisine"
+    },
+    {
+      "id": "nidi_di_rondine",
+      "name": "nidi di rondine",
+      "category": "Local food",
+      "description": "nidi di rondine is listed as a local food in the cited cuisine reference. Recipes and ingredients vary by region and cook.",
+      "where_to_try": "Ask at local restaurants or markets; availability varies by region and season.",
+      "dietary_notes": "Ingredients and cross-contact vary by recipe and venue. Ask staff about allergens and preparation.",
+      "source_id": "wikipedia_cuisine"
+    },
+    {
+      "id": "erbazzone",
+      "name": "Erbazzone",
+      "category": "Local food",
+      "description": "Erbazzone is listed as a local food in the cited cuisine reference. Recipes and ingredients vary by region and cook.",
+      "where_to_try": "Ask at local restaurants or markets; availability varies by region and season.",
+      "dietary_notes": "Ingredients and cross-contact vary by recipe and venue. Ask staff about allergens and preparation.",
+      "source_id": "wikipedia_cuisine"
+    },
+    {
+      "id": "piada",
+      "name": "piada",
+      "category": "Local food",
+      "description": "piada is listed as a local food in the cited cuisine reference. Recipes and ingredients vary by region and cook.",
+      "where_to_try": "Ask at local restaurants or markets; availability varies by region and season.",
+      "dietary_notes": "Ingredients and cross-contact vary by recipe and venue. Ask staff about allergens and preparation.",
+      "source_id": "wikipedia_cuisine"
+    },
+    {
+      "id": "piadina",
+      "name": "piadina",
+      "category": "Local food",
+      "description": "piadina is listed as a local food in the cited cuisine reference. Recipes and ingredients vary by region and cook.",
+      "where_to_try": "Ask at local restaurants or markets; availability varies by region and season.",
+      "dietary_notes": "Ingredients and cross-contact vary by recipe and venue. Ask staff about allergens and preparation.",
+      "source_id": "wikipedia_cuisine"
+    },
+    {
+      "id": "bustrengo",
+      "name": "Bustrengo",
+      "category": "Local food",
+      "description": "Bustrengo is listed as a local food in the cited cuisine reference. Recipes and ingredients vary by region and cook.",
+      "where_to_try": "Ask at local restaurants or markets; availability varies by region and season.",
+      "dietary_notes": "Ingredients and cross-contact vary by recipe and venue. Ask staff about allergens and preparation.",
+      "source_id": "wikipedia_cuisine"
+    },
+    {
+      "id": "torta_tre_monti",
+      "name": "Torta Tre Monti",
+      "category": "Local food",
+      "description": "Torta Tre Monti is listed as a local food in the cited cuisine reference. Recipes and ingredients vary by region and cook.",
+      "where_to_try": "Ask at local restaurants or markets; availability varies by region and season.",
+      "dietary_notes": "Ingredients and cross-contact vary by recipe and venue. Ask staff about allergens and preparation.",
+      "source_id": "wikipedia_cuisine"
+    }
+  ],
+  "phrases": [
+    {
+      "id": "phrase_no_smoking",
+      "category": "Basics",
+      "english": "NO SMOKING",
+      "translated": "NON FUMATORI ( nohn foo-mah-TOH-ree ) / VIETATO FUMARE",
+      "phonetic": "nohn foo-mah-TOH-ree",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_leave_me_alone",
+      "category": "Problems",
+      "english": "Leave me alone",
+      "translated": "Mi lasci in pace. (formal) / Lasciami in pace. (informal) ( mee LAH-shee een PAH-cheh )",
+      "phonetic": "mee LAH-shee een PAH-cheh",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_don_t_touch_me",
+      "category": "Problems",
+      "english": "Don't touch me!",
+      "translated": "Non mi toccare! (informal)",
+      "phonetic": "NOHN mee toh-KAH-reh!",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_i_ll_call_the_police",
+      "category": "Problems",
+      "english": "I'll call the police",
+      "translated": "Chiamo la polizia.",
+      "phonetic": "KYAH-moh lah poh-lee-TSEE-ah!",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_help_me",
+      "category": "Problems",
+      "english": "Help me!",
+      "translated": "Aiutami! (informal)",
+      "phonetic": "\"ah-YOO-tah-mi\"",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_stop_thief",
+      "category": "Problems",
+      "english": "Stop! Thief!",
+      "translated": "Al ladro!",
+      "phonetic": "ahl LAH-droh!",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_i_need_your_help",
+      "category": "Problems",
+      "english": "I need your help",
+      "translated": "Ho bisogno del tuo aiuto (informal).",
+      "phonetic": "oh bee-ZOH-nyoh dehl too-oh ah-YOO-toh",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_it_s_an_emergency",
+      "category": "Problems",
+      "english": "It's an emergency",
+      "translated": "È un'emergenza.",
+      "phonetic": "eh oo-neh-mehr-JEN-tsah",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_i_m_lost",
+      "category": "Problems",
+      "english": "I'm lost",
+      "translated": "Mi sono perso ( male )( mee soh-noh PEHR-soh ) / Mi sono persa ( female )",
+      "phonetic": "male",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_i_lost_my_bag",
+      "category": "Problems",
+      "english": "I lost my bag",
+      "translated": "Ho perso la mia borsa.",
+      "phonetic": "oh PEHR-soh lah MEE-ah BOHR-sah",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_i_lost_my_wallet",
+      "category": "Problems",
+      "english": "I lost my wallet",
+      "translated": "Ho perso il mio portafoglio.",
+      "phonetic": "oh PEHR-soh eel myoh pohr-tah-FOH-lyoh",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_i_m_sick",
+      "category": "Problems",
+      "english": "I'm sick",
+      "translated": "Sono malato. ( male )( SOH-noh mah-LAH-toh ) / Sono malata ( female )",
+      "phonetic": "male",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    }
+  ],
+  "quizzes": [
+    {
+      "id": "san_marino_country_quiz_v1",
+      "title": "San Marino Travel and Culture Quiz",
+      "difficulty": "easy",
+      "questions": [
+        {
+          "id": "san_marino_q01",
+          "question": "Which destination is described this way: A neoclassical style Catholic church dedicated to the founder and patron saint of San Marino, Saint Marinus. It is the main church of San Marino. Rebuilt several times, the current incarnation is from the 19th century. ( updated Feb 2020 )",
+          "options": [
+            "Basilica di San Marino",
+            "Piazza della Libertà",
+            "State Museum",
+            "St. Francis' Museum"
+          ],
+          "correct_index": 0,
+          "explanation": "Basilica di San Marino: A neoclassical style Catholic church dedicated to the founder and patron saint of San Marino, Saint Marinus. It is the main church of San Marino. Rebuilt several times, the current incarnation is from the 19th century. ( updated Feb 2020 )"
+        },
+        {
+          "id": "san_marino_q02",
+          "question": "Which destination is described this way: This small square offers expansive views and is flanked on both sides by two government buildings, including the Palazzo Pubblico, the town hall. Inside the town hall, see the council chambers for its frescos. The buildings and statue (Statua della Libertà) in the centre of the square are lit up at night, which combined with the limited tourists during that time, makes for a serene sight. ( updated Apr 2017 )",
+          "options": [
+            "St. Francis' Museum",
+            "Piazza della Libertà",
+            "Torture Museum",
+            "Wax Museum"
+          ],
+          "correct_index": 1,
+          "explanation": "Piazza della Libertà: This small square offers expansive views and is flanked on both sides by two government buildings, including the Palazzo Pubblico, the town hall. Inside the town hall, see the council chambers for its frescos. The buildings and statue (Statua della Libertà) in the centre of the square are lit up at night, which combined with the limited tourists during that time, makes for a serene sight. ( updated Apr 2017 )"
+        },
+        {
+          "id": "san_marino_q03",
+          "question": "Which destination is described this way: ( Museo di Stato ), , ☏ , museodistato@omniway.sm . . Museum of art, architecture, and archaeology. Ticket is also valid for Palazzo Pubblico. €8 . ( updated Jul 2023 )",
+          "options": [
+            "St. Francis' Museum",
+            "Wax Museum",
+            "State Museum",
+            "Basilica di San Marino"
+          ],
+          "correct_index": 2,
+          "explanation": "State Museum: ( Museo di Stato ), , ☏ , museodistato@omniway.sm . . Museum of art, architecture, and archaeology. Ticket is also valid for Palazzo Pubblico. €8 . ( updated Jul 2023 )"
+        },
+        {
+          "id": "san_marino_q04",
+          "question": "Which destination is described this way: ( Museo San Francesco ), , ☏ . . Art collection located in a centuries-old cloister. €4.50 . ( updated Jun 2020 )",
+          "options": [
+            "Torture Museum",
+            "Wax Museum",
+            "Piazza della Libertà",
+            "St. Francis' Museum"
+          ],
+          "correct_index": 3,
+          "explanation": "St. Francis' Museum: ( Museo San Francesco ), , ☏ . . Art collection located in a centuries-old cloister. €4.50 . ( updated Jun 2020 )"
+        },
+        {
+          "id": "san_marino_q05",
+          "question": "Which destination is described this way: ( Museo della Tortura ), , ☏ . . Small, kitschy museum catering to tourists ( updated May 2016 )",
+          "options": [
+            "Torture Museum",
+            "Wax Museum",
+            "Basilica di San Marino",
+            "Piazza della Libertà"
+          ],
+          "correct_index": 0,
+          "explanation": "Torture Museum: ( Museo della Tortura ), , ☏ . . Small, kitschy museum catering to tourists ( updated May 2016 )"
+        },
+        {
+          "id": "san_marino_q06",
+          "question": "Which destination is described this way: ( Museo delle Cere ), , ☏ , info@museodellecerersm.com . . ( updated May 2016 )",
+          "options": [
+            "Piazza della Libertà",
+            "Wax Museum",
+            "State Museum",
+            "St. Francis' Museum"
+          ],
+          "correct_index": 1,
+          "explanation": "Wax Museum: ( Museo delle Cere ), , ☏ , info@museodellecerersm.com . . ( updated May 2016 )"
+        },
+        {
+          "id": "san_marino_sa_v1_phrase_q01",
+          "question": "How do you say “NO SMOKING” in the local language?",
+          "options": [
+            "Mi lasci in pace. (formal) / Lasciami in pace. (informal) ( mee LAH-shee een PAH-cheh )",
+            "NON FUMATORI ( nohn foo-mah-TOH-ree ) / VIETATO FUMARE",
+            "Non mi toccare! (informal)",
+            "Chiamo la polizia."
+          ],
+          "correct_index": 1,
+          "explanation": "NO SMOKING: NON FUMATORI ( nohn foo-mah-TOH-ree ) / VIETATO FUMARE"
+        },
+        {
+          "id": "san_marino_sa_v1_phrase_q02",
+          "question": "How do you say “Leave me alone” in the local language?",
+          "options": [
+            "Mi lasci in pace. (formal) / Lasciami in pace. (informal) ( mee LAH-shee een PAH-cheh )",
+            "Chiamo la polizia.",
+            "Non mi toccare! (informal)",
+            "NON FUMATORI ( nohn foo-mah-TOH-ree ) / VIETATO FUMARE"
+          ],
+          "correct_index": 0,
+          "explanation": "Leave me alone: Mi lasci in pace. (formal) / Lasciami in pace. (informal) ( mee LAH-shee een PAH-cheh )"
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "id": "fact_01",
+      "topic": "Country context",
+      "fact": "The Republic of San Marino ( Italian : Repubblica di San Marino ) is the world's oldest republic and Europe's third smallest state. It is the sole survivor of the patchwork of independent city-states that used to make up the Italian peninsula before the unification of Italy. It lies 657 m (2,156 ft) above sea level with spectacular views of the surrounding countryside and Adriatic coast, only 10"
+    },
+    {
+      "id": "fact_02",
+      "topic": "Country context",
+      "fact": "Legend has it that the founder of San Marino, Saint Marinus, a stonemason, arrived from the island of Rab in Dalmatia, and climbed Mount Titano to found a small community of Christians, persecuted for their faith by the Emperor Diocletian. The country is said to have been founded in 301 AD. San Marino gave itself a constitution in 1600, the oldest written constitution still in effect, and the"
+    },
+    {
+      "id": "fact_03",
+      "topic": "Country context",
+      "fact": "During the tumultuous period starting with the French Revolution, San Marino managed to preserve its independence through several strokes of luck. First, a Sammarinese politician befriended Corsican general Napoleon Bonaparte during his Italian campaign, but wisely declined his offers for more territory. Later, the small republic gave refuge to other Republicans throughout Italy, including"
+    },
+    {
+      "id": "fact_04",
+      "topic": "Country context",
+      "fact": "San Marino is made up of a few towns dotted around the countryside. The capital of San Marino, the City of San Marino ( Città di San Marino ), is situated high up on a mountain top. The capital is surrounded by a wall and three distinct towers which overlook the rest of the country. \"San Marino: Historic Centre and Mount Titano\" became part of the UNESCO World Heritage List in 2008"
+    },
+    {
+      "id": "fact_05",
+      "topic": "Country context",
+      "fact": "The towns surrounding the capital are more industrial and generally not as attractive as the main city. San Marino is 20 times bigger than Monaco and half the size of Liechtenstein"
+    },
+    {
+      "id": "fact_06",
+      "topic": "Country context",
+      "fact": "San Marino is one of the few diarchies in the world (like Andorra ). Every six months, the Grand and General Council (the parliament) elects two individuals (Captains Regent) to be the heads of state. This is a practice that comes from the Roman Republic and has been in effect since 1243. Women were not allowed to serve in this capacity until 1972"
+    },
+    {
+      "id": "fact_07",
+      "topic": "Country context",
+      "fact": "San Marino's foreign policy is aligned with that of Italy . Social and political trends in the republic also track closely with those of its larger neighbour. To give just one example, San Marino was governed by a local fascist party from 1923, and just three days after Mussolini's fall in 1943, the Sammarinese fascists also lost power. Nonetheless, San Marino stayed officially neutral in both"
+    },
+    {
+      "id": "fact_08",
+      "topic": "Country context",
+      "fact": "Like Switzerland , San Marino is vigorously committed to neutrality and has good relations with almost every single country in the world. In 2011, the Grand and General Council rejected calls to join the European Union"
+    }
+  ],
+  "hotels": [
+    {
+      "id": "base_basilica_di_san_marino",
+      "name": "Suggested base area: Basilica di San Marino",
+      "neighborhood": "Basilica di San Marino",
+      "tier": "Area suggestion, not a hotel listing",
+      "price_night": "Rates and availability vary by property; check providers directly.",
+      "description": "Basilica di San Marino is one of the guide-listed cities to consider as a base. Compare location, transport and current reviews.",
+      "tips": "Verify current prices and availability with the property or booking provider."
+    },
+    {
+      "id": "base_piazza_della_liberta",
+      "name": "Suggested base area: Piazza della Libertà",
+      "neighborhood": "Piazza della Libertà",
+      "tier": "Area suggestion, not a hotel listing",
+      "price_night": "Rates and availability vary by property; check providers directly.",
+      "description": "Piazza della Libertà is one of the guide-listed cities to consider as a base. Compare location, transport and current reviews.",
+      "tips": "Verify current prices and availability with the property or booking provider."
+    },
+    {
+      "id": "base_state_museum",
+      "name": "Suggested base area: State Museum",
+      "neighborhood": "State Museum",
+      "tier": "Area suggestion, not a hotel listing",
+      "price_night": "Rates and availability vary by property; check providers directly.",
+      "description": "State Museum is one of the guide-listed cities to consider as a base. Compare location, transport and current reviews.",
+      "tips": "Verify current prices and availability with the property or booking provider."
+    }
+  ],
+  "airports": [],
+  "content_sources": [
+    {
+      "id": "wikivoyage_country",
+      "title": "Wikivoyage: San Marino country guide and revision history",
+      "publisher": "Wikivoyage contributors",
+      "url": "https://en.wikivoyage.org/wiki/San_Marino",
+      "history_url": "https://en.wikivoyage.org/w/index.php?title=San_Marino&action=history",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "changes_made": "Selected entries and descriptions were shortened and structured into an offline guide.",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "wikivoyage_phrasebook",
+      "title": "Wikivoyage phrasebook: Italian phrasebook",
+      "publisher": "Wikivoyage contributors",
+      "url": "https://en.wikivoyage.org/wiki/Italian_phrasebook",
+      "history_url": "https://en.wikivoyage.org/w/index.php?title=Italian_phrasebook&action=history",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "changes_made": "Selected phrasebook entries were shortened and structured for offline use.",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "image_basilica_di_san_marino",
+      "title": "Wikimedia Commons image: Basilica di San Marino (2).JPG",
+      "publisher": "Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:Basilica_di_San_Marino_(2).JPG",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "country_metadata_reference",
+      "title": "CountryInfo and pycountry reference data",
+      "publisher": "CountryInfo contributors; pycountry contributors",
+      "url": "https://github.com/porimol/countryinfo",
+      "history_url": "https://github.com/porimol/countryinfo/commits/main",
+      "license": "CountryInfo MIT; ISO reference values from pycountry",
+      "changes_made": "Country currency code, language code and timezone fields copied from packaged reference data; confirm before travel."
+    },
+    {
+      "id": "wikivoyage_sight_san_marino",
+      "title": "Wikivoyage: San Marino",
+      "publisher": "Wikivoyage contributors",
+      "url": "https://en.wikivoyage.org/wiki/San_Marino",
+      "history_url": "https://en.wikivoyage.org/w/index.php?title=San_Marino&action=history",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "changes_made": "Selected place names and concise visitor descriptions were structured for the offline guide."
+    },
+    {
+      "id": "wikipedia_cuisine",
+      "title": "Wikipedia: Sammarinese cuisine",
+      "publisher": "Wikipedia contributors",
+      "url": "https://en.wikipedia.org/wiki/Sammarinese_cuisine",
+      "history_url": "https://en.wikipedia.org/w/index.php?title=Sammarinese_cuisine&action=history",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "changes_made": "Selected local dish names were structured for the offline guide.",
+      "checked_on": "2026-12-10"
+    }
+  ]
+}

@@ -1,0 +1,731 @@
+{
+  "manifest": {
+    "package_id": "cameroon_ca_v1",
+    "destination_id": "cameroon",
+    "name": "Cameroon",
+    "country": "Cameroon",
+    "region": null,
+    "coverage_scope": "country",
+    "version": 3,
+    "schema_version": "1.0.0",
+    "created_at": "2026-12-10T00:00:00Z",
+    "size_bytes": 131072,
+    "checksum_sha256": "99776de620c8a66acbe917fe426f6dfa473bc01b8a9b7982f5b808f45abf1535",
+    "checksum_file": "cameroon_ca_v1.sqlite",
+    "capabilities": {
+      "offline_fts": true,
+      "offline_maps": true,
+      "audio_phrases": false
+    },
+    "content_license": "CC BY-SA 4.0 for reused Wikivoyage text; see content_sources for attribution and history links."
+  },
+  "overview": {
+    "tagline": "Cameroon: country-wide travel guide",
+    "summary": "Cameroon ( French : Cameroun ) is a country in Central Africa . Known as \"Africa in miniature\", the country is known for its geological, linguistic, artistic, and cultural diversity: some 250 languages are spoken in this mid-sized country. Cameroon was colonised by three European countries — Germany, France, and the United Kingdom",
+    "currency": {
+      "name": "CFA Franc BEAC",
+      "code": "XAF",
+      "symbol": "—",
+      "tipping_culture": "Tipping customs vary by service and region; check the bill and ask locally."
+    },
+    "language": "English, French",
+    "timezone": "UTC+01:00",
+    "emergency_numbers": {},
+    "cultural_dos_and_donts": {
+      "dos": [
+        "Always make it a point to greet and acknowledge people wherever you go; not doing so is considered extremely rude . As a foreigner, you might get some leeway, but still, greet and acknowledge people to not stand out like a sore thumb",
+        "Respect for elders is very important. When visiting a Cameroonian home, it is customary to greet the oldest person first. If you're waiting to enter a building, allow someone older to go in first. If you're on public transportation, give up your seat for",
+        "Always use your right hand when shaking hands, bringing something to someone, and so on. The left hand is considered unclean in Cameroon. It would be considered impolite to use your left hand to offer something to someone",
+        "Cameroonians typically eat with their hands. Never use your left hand to eat a meal"
+      ],
+      "donts": [
+        "People often lower their heads when greeting someone senior (age or position) to them. Making direct eye contact with them would be seen as rude manners",
+        "If you've been invited to a Cameroonian home, do not show up empty-handed. In addition, do not ask your host to give you a tour of their home",
+        "In Cameroon, family takes precedence over everything else and it is the main focus of the Cameroonian social system. It's common for extended families to live together and it is common for Cameroonians to hire their relatives because they consider it",
+        "As is the case throughout Africa , you should never beckon a Cameroonian person directly , even if they have done something wrong in your opinion; the Cameroonians are very sensitive to being beckoned directly. As a foreigner, your words might have an even"
+      ]
+    }
+  },
+  "landmarks": [
+    {
+      "id": "yaounde",
+      "name": "Yaoundé",
+      "category": "City in the country guide",
+      "neighborhood": "Cameroon",
+      "description": "the vibrant, bustling capital city of the country. Predominantly French-speaking",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Cameroon",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 3.857778,
+        "lng": 11.518056
+      },
+      "image_asset": "assets/packages/guides/cameroon/images/yaounde.webp",
+      "image_author": "No machine-readable author provided. Eavebe assumed (based on copyright claims).",
+      "image_license": "CC BY-SA 3.0",
+      "image_license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "image_source_url": "https://commons.wikimedia.org/wiki/File:Yaound%C3%A9_1.jpg",
+      "image_credit": "No machine-readable author provided. Eavebe assumed (based on copyright claims)., CC BY-SA 3.0; “Yaoundé 1.jpg” — https://commons.wikimedia.org/wiki/File:Yaound%C3%A9_1.jpg; license: https://creativecommons.org/licenses/by-sa/3.0"
+    },
+    {
+      "id": "bafoussam",
+      "name": "Bafoussam",
+      "category": "City in the country guide",
+      "neighborhood": "Cameroon",
+      "description": "(French-speaking)",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Cameroon",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 5.466667,
+        "lng": 10.416667
+      }
+    },
+    {
+      "id": "bamenda",
+      "name": "Bamenda",
+      "category": "City in the country guide",
+      "neighborhood": "Cameroon",
+      "description": "(English-speaking)",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Cameroon",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 5.961389,
+        "lng": 10.151667
+      }
+    },
+    {
+      "id": "buea",
+      "name": "Buea",
+      "category": "City in the country guide",
+      "neighborhood": "Cameroon",
+      "description": "(English-speaking)",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Cameroon",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 4.166667,
+        "lng": 9.233333
+      }
+    },
+    {
+      "id": "douala",
+      "name": "Douala",
+      "category": "City in the country guide",
+      "neighborhood": "Cameroon",
+      "description": "the economical capital of the country. It handles Cameroon's international trade. Predominantly French-speaking",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Cameroon",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 4.05,
+        "lng": 9.7
+      }
+    },
+    {
+      "id": "garoua",
+      "name": "Garoua",
+      "category": "City in the country guide",
+      "neighborhood": "Cameroon",
+      "description": "(French-speaking)",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Cameroon",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 9.3,
+        "lng": 13.4
+      }
+    },
+    {
+      "id": "limbe",
+      "name": "Limbe",
+      "category": "City in the country guide",
+      "neighborhood": "Cameroon",
+      "description": "a peaceful coastal town with numerous black sand beaches. Predominantly English-speaking",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Cameroon",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 4.016667,
+        "lng": 9.216667
+      }
+    },
+    {
+      "id": "ngaoundere",
+      "name": "Ngaoundere",
+      "category": "City in the country guide",
+      "neighborhood": "Cameroon",
+      "description": "(French-speaking)",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Cameroon",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 7.321389,
+        "lng": 13.583889
+      }
+    },
+    {
+      "id": "dja_faunal_reserve",
+      "name": "Dja Faunal Reserve",
+      "category": "Region in the country guide",
+      "neighborhood": "Cameroon",
+      "description": "is on the UNESCO World Heritage List",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Cameroon",
+        "region",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 3.0167,
+        "lng": 12.9833
+      }
+    },
+    {
+      "id": "korup_national_park",
+      "name": "Korup National Park",
+      "category": "Region in the country guide",
+      "neighborhood": "Cameroon",
+      "description": "this is some accessible lowland rainforest accessible through Mundemba (where trips can be organized at tourist informational office) with primate and reptilian habitat. (Rough road between Kumba and Mundemba.)",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Cameroon",
+        "region",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 5.093333,
+        "lng": 8.841111
+      }
+    },
+    {
+      "id": "mount_cameroon",
+      "name": "Mount Cameroon",
+      "category": "Region in the country guide",
+      "neighborhood": "Cameroon",
+      "description": "the highest mountain in West Africa",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Cameroon",
+        "region",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 4.216667,
+        "lng": 9.1725
+      }
+    },
+    {
+      "id": "ngoketunjia",
+      "name": "Ngoketunjia",
+      "category": "Region in the country guide",
+      "neighborhood": "Cameroon",
+      "description": "in the North West Province is a bastion of culture and tradition",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Cameroon",
+        "region",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 5.987778,
+        "lng": 10.436111
+      }
+    }
+  ],
+  "foods": [
+    {
+      "id": "poisson_breze",
+      "name": "Poisson brézè",
+      "category": "Local food",
+      "description": "barbecue fish",
+      "where_to_try": "Look for Poisson brézè at restaurants and markets in Cameroon; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "ndole",
+      "name": "Ndole",
+      "category": "Local food",
+      "description": "slightly bitter vegetables with peanuts, fish, prawns or beef. Often considered the national dish",
+      "where_to_try": "Look for Ndole at restaurants and markets in Cameroon; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "poulet_dg",
+      "name": "Poulet DG",
+      "category": "Local food",
+      "description": "chicken with sauce",
+      "where_to_try": "Look for Poulet DG at restaurants and markets in Cameroon; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "tripes",
+      "name": "Tripes",
+      "category": "Local food",
+      "description": "tripe in tomato or peanut sauce",
+      "where_to_try": "Look for Tripes at restaurants and markets in Cameroon; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "sauce_arachide",
+      "name": "Sauce arachide",
+      "category": "Local food",
+      "description": "peanut sauce with rice and meat",
+      "where_to_try": "Look for Sauce arachide at restaurants and markets in Cameroon; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "brochettes",
+      "name": "Brochettes",
+      "category": "Local food",
+      "description": "barbecued skewers",
+      "where_to_try": "Look for Brochettes at restaurants and markets in Cameroon; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "mbol",
+      "name": "Mbol",
+      "category": "Local food",
+      "description": "black vegetable sauce served with kilichi, beef in some other form or prawns",
+      "where_to_try": "Look for Mbol at restaurants and markets in Cameroon; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "nkui",
+      "name": "Nkui",
+      "category": "Local food",
+      "description": "brown vegetable sauce eaten with corn couscous",
+      "where_to_try": "Look for Nkui at restaurants and markets in Cameroon; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "bush_meat",
+      "name": "Bush meat",
+      "category": "Local food",
+      "description": "from monkeys to snakes, perhaps a bit too exotic to visitors",
+      "where_to_try": "Look for Bush meat at restaurants and markets in Cameroon; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "mielie_meal",
+      "name": "Mielie meal",
+      "category": "Local food",
+      "description": "maize porridge",
+      "where_to_try": "Look for Mielie meal at restaurants and markets in Cameroon; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "koki",
+      "name": "Koki",
+      "category": "Local food",
+      "description": "white bean dumplings",
+      "where_to_try": "Look for Koki at restaurants and markets in Cameroon; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "banane_plantain",
+      "name": "Banane plantain",
+      "category": "Local food",
+      "description": "grilled, steamed or deep fried plantains",
+      "where_to_try": "Look for Banane plantain at restaurants and markets in Cameroon; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country"
+    }
+  ],
+  "phrases": [
+    {
+      "id": "phrase_a_a_a",
+      "category": "Travel basics",
+      "english": "a, à, â",
+      "translated": "like f a ther (U.S. English) or c a t (UK English); ( IPA : a ). In Quebec French, sometimes more like \"aw\" as in the standard UK pronunciation of n o t",
+      "phonetic": " IPA : ɔ ",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_e_ai_er_es_ez_et",
+      "category": "Travel basics",
+      "english": "é, ai, -er, -es, -ez, -et",
+      "translated": "similar to d ay but shorter",
+      "phonetic": " IPA : e ",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_e_e",
+      "category": "Travel basics",
+      "english": "è, ê",
+      "translated": "more open, like s e t ( IPA : ɛ ). Sometimes diphthongised in Quebec French",
+      "phonetic": " IPA : ɛɪ̯ ",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_i_i",
+      "category": "Travel basics",
+      "english": "i, î",
+      "translated": "like s ee , but shorter and tenser",
+      "phonetic": " IPA : i ",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_o_o_au_eau",
+      "category": "Travel basics",
+      "english": "o, ô, au, eau",
+      "translated": "generally like b oa t",
+      "phonetic": " IPA : o ",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_l_ll",
+      "category": "Travel basics",
+      "english": "l, ll",
+      "translated": "light L (higher-pitched, non-dental), like British l ight ( IPA : l ); some exceptions for \"ll\" in the combination \"ille\" (sometimes pronounced ee-yuh, IPA : j ), or in \"guillotine\"",
+      "phonetic": "sometimes pronounced ee-yuh, IPA : j ",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_q_u",
+      "category": "Travel basics",
+      "english": "q(u)",
+      "translated": "most of the time k, like qu ick only in loanwords",
+      "phonetic": "most of the time k, like qu ick only in loanwords",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_t_th",
+      "category": "Travel basics",
+      "english": "t, th",
+      "translated": "like s t ill but pronounced with the tongue touching the teeth ( IPA : t̪ ); in Quebec, like ca ts ( IPA : t͡s ) when before \"i\" or \"y\"; like the second pronunciation of c in tion",
+      "phonetic": "tion",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_an_en_em",
+      "category": "Travel basics",
+      "english": "an, en, em",
+      "translated": "nasal a ( IPA : ɑ̃ ). Not always pronounced as a nasal, especially if the n or m is doubled: Emmanuel is pronounced as a normal \"emm\" sound",
+      "phonetic": "Emmanuel",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_in_ain",
+      "category": "Travel basics",
+      "english": "in, ain",
+      "translated": "nasal è",
+      "phonetic": " IPA : ɛ̃ ",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_ai_ail",
+      "category": "Travel basics",
+      "english": "aï, ail",
+      "translated": "like the English pronoun I",
+      "phonetic": " IPA : aj ",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_ay_ei",
+      "category": "Travel basics",
+      "english": "ay, éi",
+      "translated": "é and i smooshed together",
+      "phonetic": "é",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    }
+  ],
+  "quizzes": [
+    {
+      "id": "cameroon_country_quiz_v1",
+      "title": "Cameroon Places and Phrases Quiz",
+      "difficulty": "easy",
+      "questions": [
+        {
+          "id": "cameroon_q01",
+          "question": "Which destination is described this way: the vibrant, bustling capital city of the country. Predominantly French-speaking",
+          "options": [
+            "Yaoundé",
+            "Bafoussam",
+            "Bamenda",
+            "Buea"
+          ],
+          "correct_index": 0,
+          "explanation": "Yaoundé: the vibrant, bustling capital city of the country. Predominantly French-speaking"
+        },
+        {
+          "id": "cameroon_q02",
+          "question": "Which destination is described this way: (French-speaking)",
+          "options": [
+            "Buea",
+            "Bafoussam",
+            "Douala",
+            "Garoua"
+          ],
+          "correct_index": 1,
+          "explanation": "Bafoussam: (French-speaking)"
+        },
+        {
+          "id": "cameroon_q03",
+          "question": "Which destination is described this way: (English-speaking)",
+          "options": [
+            "Buea",
+            "Garoua",
+            "Bamenda",
+            "Limbe"
+          ],
+          "correct_index": 2,
+          "explanation": "Bamenda: (English-speaking)"
+        },
+        {
+          "id": "cameroon_q04",
+          "question": "Which destination is described this way: (English-speaking)",
+          "options": [
+            "Douala",
+            "Garoua",
+            "Ngaoundere",
+            "Buea"
+          ],
+          "correct_index": 3,
+          "explanation": "Buea: (English-speaking)"
+        },
+        {
+          "id": "cameroon_q05",
+          "question": "Which destination is described this way: the economical capital of the country. It handles Cameroon's international trade. Predominantly French-speaking",
+          "options": [
+            "Douala",
+            "Garoua",
+            "Limbe",
+            "Ngaoundere"
+          ],
+          "correct_index": 0,
+          "explanation": "Douala: the economical capital of the country. It handles Cameroon's international trade. Predominantly French-speaking"
+        },
+        {
+          "id": "cameroon_q06",
+          "question": "Which destination is described this way: (French-speaking)",
+          "options": [
+            "Ngaoundere",
+            "Garoua",
+            "Dja Faunal Reserve",
+            "Korup National Park"
+          ],
+          "correct_index": 1,
+          "explanation": "Garoua: (French-speaking)"
+        },
+        {
+          "id": "cameroon_q07",
+          "question": "Which destination is described this way: a peaceful coastal town with numerous black sand beaches. Predominantly English-speaking",
+          "options": [
+            "Ngaoundere",
+            "Korup National Park",
+            "Limbe",
+            "Mount Cameroon"
+          ],
+          "correct_index": 2,
+          "explanation": "Limbe: a peaceful coastal town with numerous black sand beaches. Predominantly English-speaking"
+        },
+        {
+          "id": "cameroon_q08",
+          "question": "Which destination is described this way: (French-speaking)",
+          "options": [
+            "Dja Faunal Reserve",
+            "Korup National Park",
+            "Ngoketunjia",
+            "Ngaoundere"
+          ],
+          "correct_index": 3,
+          "explanation": "Ngaoundere: (French-speaking)"
+        },
+        {
+          "id": "cameroon_q09",
+          "question": "Which destination is described this way: is on the UNESCO World Heritage List",
+          "options": [
+            "Dja Faunal Reserve",
+            "Korup National Park",
+            "Mount Cameroon",
+            "Ngoketunjia"
+          ],
+          "correct_index": 0,
+          "explanation": "Dja Faunal Reserve: is on the UNESCO World Heritage List"
+        },
+        {
+          "id": "cameroon_q10",
+          "question": "Which destination is described this way: this is some accessible lowland rainforest accessible through Mundemba (where trips can be organized at tourist informational office) with primate and reptilian habitat. (Rough road between Kumba and Mundemba.)",
+          "options": [
+            "Ngoketunjia",
+            "Korup National Park",
+            "Yaoundé",
+            "Bafoussam"
+          ],
+          "correct_index": 1,
+          "explanation": "Korup National Park: this is some accessible lowland rainforest accessible through Mundemba (where trips can be organized at tourist informational office) with primate and reptilian habitat. (Rough road between Kumba and Mundemba.)"
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "id": "fact_01",
+      "topic": "Country context",
+      "fact": "The territory of present-day Cameroon was first settled during the Neolithic period. Portuguese sailors reached the coast in 1472. Over the following few centuries, European interests regularised trade with the coastal peoples, and Christian missionaries pushed inland. In the early 19th century, Modibo Adama led Fulani soldiers on a jihad in the north against non-Muslim and partially Muslim"
+    },
+    {
+      "id": "fact_02",
+      "topic": "Country context",
+      "fact": "The German Empire claimed the territory as the colony of Kamerun in 1884 and began a steady push inland. With the defeat of Germany in World War I, Kamerun became a League of Nations mandate territory and was split into French Cameroun and British Cameroons in 1919. The French carefully integrated the economy of Cameroun with that of France and improved the infrastructure with capital investments"
+    },
+    {
+      "id": "fact_03",
+      "topic": "Country context",
+      "fact": "The British administered their territory from neighbouring Nigeria. Natives complained that this made them a neglected \"colony of a colony\". The League of Nations mandates were converted into United Nations Trusteeships in 1946, and the question of independence became a pressing issue in French Cameroun. France outlawed the most radical political party, the Union des Populations du Cameroun"
+    },
+    {
+      "id": "fact_04",
+      "topic": "Country context",
+      "fact": "On 1 January 1960, French Cameroun gained independence from France under President Ahmadou Ahidjo, and on 1 October 1961, the majority-Muslim Northern Cameroons became a part of Nigeria, while the majority-Christian Southern Cameroons (since renamed Ambazonia) united with its neighbour to form the Federal Republic of Cameroon"
+    },
+    {
+      "id": "fact_05",
+      "topic": "Country context",
+      "fact": "Varies with terrain, from tropical along the coast to semiarid and hot in the north. If you are going during the summer, plan on lots of rain every day. It might be cold up in the mountains, especially at night"
+    }
+  ],
+  "hotels": [
+    {
+      "id": "base_yaounde",
+      "name": "Suggested base area: Yaoundé",
+      "neighborhood": "Yaoundé",
+      "tier": "Area suggestion, not a hotel listing",
+      "price_night": "Rates and availability vary by property; check providers directly.",
+      "description": "Yaoundé is one of the guide-listed cities to consider as a base. Compare location, transport and current reviews.",
+      "tips": "Verify current prices and availability with the property or booking provider."
+    },
+    {
+      "id": "base_bafoussam",
+      "name": "Suggested base area: Bafoussam",
+      "neighborhood": "Bafoussam",
+      "tier": "Area suggestion, not a hotel listing",
+      "price_night": "Rates and availability vary by property; check providers directly.",
+      "description": "Bafoussam is one of the guide-listed cities to consider as a base. Compare location, transport and current reviews.",
+      "tips": "Verify current prices and availability with the property or booking provider."
+    },
+    {
+      "id": "base_bamenda",
+      "name": "Suggested base area: Bamenda",
+      "neighborhood": "Bamenda",
+      "tier": "Area suggestion, not a hotel listing",
+      "price_night": "Rates and availability vary by property; check providers directly.",
+      "description": "Bamenda is one of the guide-listed cities to consider as a base. Compare location, transport and current reviews.",
+      "tips": "Verify current prices and availability with the property or booking provider."
+    }
+  ],
+  "airports": [],
+  "content_sources": [
+    {
+      "id": "wikivoyage_country",
+      "title": "Wikivoyage: Cameroon country guide and revision history",
+      "publisher": "Wikivoyage contributors",
+      "url": "https://en.wikivoyage.org/wiki/Cameroon",
+      "history_url": "https://en.wikivoyage.org/w/index.php?title=Cameroon&action=history",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "changes_made": "Selected entries and descriptions were shortened and structured into an offline guide.",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "wikivoyage_phrasebook",
+      "title": "Wikivoyage phrasebook: French phrasebook",
+      "publisher": "Wikivoyage contributors",
+      "url": "https://en.wikivoyage.org/wiki/French_phrasebook",
+      "history_url": "https://en.wikivoyage.org/w/index.php?title=French_phrasebook&action=history",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "changes_made": "Selected phrasebook entries were shortened and structured for offline use.",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "image_yaounde",
+      "title": "Wikimedia Commons image: Yaoundé 1.jpg",
+      "publisher": "Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:Yaound%C3%A9_1.jpg",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "country_metadata_reference",
+      "title": "CountryInfo and pycountry reference data",
+      "publisher": "CountryInfo contributors; pycountry contributors",
+      "url": "https://github.com/porimol/countryinfo",
+      "history_url": "https://github.com/porimol/countryinfo/commits/main",
+      "license": "CountryInfo MIT; ISO reference values from pycountry",
+      "changes_made": "Country currency code, language code and timezone fields copied from packaged reference data; confirm before travel."
+    }
+  ]
+}

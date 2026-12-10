@@ -1,0 +1,728 @@
+{
+  "manifest": {
+    "package_id": "zimbabwe_zi_v1",
+    "destination_id": "zimbabwe",
+    "name": "Zimbabwe",
+    "country": "Zimbabwe",
+    "region": null,
+    "coverage_scope": "country",
+    "version": 3,
+    "schema_version": "1.0.0",
+    "created_at": "2026-12-10T00:00:00Z",
+    "size_bytes": 159744,
+    "checksum_sha256": "c7ba456b567606063394b29bbb321801d035f0cb4b7c042cf92b10f66a96659a",
+    "checksum_file": "zimbabwe_zi_v1.sqlite",
+    "capabilities": {
+      "offline_fts": true,
+      "offline_maps": true,
+      "audio_phrases": false
+    },
+    "content_license": "CC BY-SA 4.0 for reused Wikivoyage text; see content_sources for attribution and history links."
+  },
+  "overview": {
+    "tagline": "Zimbabwe: country-wide travel guide",
+    "summary": "Zimbabwe is a landlocked country in Southern Africa . For those looking to travel in Africa , Zimbabwe is a great starting place. It is rich in fauna (being home to the big five) and flora and has numerous ancient stone cities including the largest in Africa south of the Sahara, Great Zimbabwe . Its border with Zambia is formed by the Zambezi River which when in full flood drops as the world's largest curtain of falling water at the mighty Victoria Falls which is a major tourist attraction",
+    "currency": {
+      "name": "US Dollar",
+      "code": "USD",
+      "symbol": "$",
+      "tipping_culture": "Tipping customs vary by service and region; check the bill and ask locally."
+    },
+    "language": "English, Shona, North Ndebele, Chichewa, Kalanga, Nambya, Ndau, Tsonga, Southern Sotho, Tonga (Zambia), Tswana, Venda, Xhosa",
+    "timezone": "UTC+02:00",
+    "emergency_numbers": {},
+    "cultural_dos_and_donts": {
+      "dos": [
+        "Follow posted guidance at cultural, religious and protected sites.",
+        "Ask permission before photographing people or private places."
+      ],
+      "donts": [
+        "Do not enter sacred, protected or private areas without permission.",
+        "Check current local travel and safety guidance before setting out."
+      ]
+    }
+  },
+  "landmarks": [
+    {
+      "id": "harare",
+      "name": "Harare",
+      "category": "City in the country guide",
+      "neighborhood": "Zimbabwe",
+      "description": "the capital and the largest city in Zimbabwe, Harare is a vibrant. diverse and cosmopolitan city in a larger metropolitan province",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Zimbabwe",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": -17.829167,
+        "lng": 31.052222
+      },
+      "image_asset": "assets/packages/guides/zimbabwe/images/harare.webp",
+      "image_author": "Radozw at Serbian Wikipedia",
+      "image_license": "CC BY-SA 3.0",
+      "image_license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "image_source_url": "https://commons.wikimedia.org/wiki/File:Harare_skyline.jpg",
+      "image_credit": "Radozw at Serbian Wikipedia, CC BY-SA 3.0; “Harare skyline.jpg” — https://commons.wikimedia.org/wiki/File:Harare_skyline.jpg; license: http://creativecommons.org/licenses/by-sa/3.0/"
+    },
+    {
+      "id": "bulawayo",
+      "name": "Bulawayo",
+      "category": "City in the country guide",
+      "neighborhood": "Zimbabwe",
+      "description": "the second largest city is laid back and inviting, with historic Victorian, Edwardian and midcentury architecture. It is the second city, both by population and economic activity",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Zimbabwe",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": -20.166667,
+        "lng": 28.566667
+      }
+    },
+    {
+      "id": "chimanimani",
+      "name": "Chimanimani",
+      "category": "City in the country guide",
+      "neighborhood": "Zimbabwe",
+      "description": "A scenic town nestled amid the Chimanimani mountains",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Zimbabwe",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": -20.183333,
+        "lng": 32.866667
+      }
+    },
+    {
+      "id": "gweru",
+      "name": "Gweru",
+      "category": "City in the country guide",
+      "neighborhood": "Zimbabwe",
+      "description": "Located in the centre of the country close to the Danangombe ruins. Also the capital of the Midlands Province",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Zimbabwe",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": -19.453333,
+        "lng": 29.815278
+      }
+    },
+    {
+      "id": "kariba",
+      "name": "Kariba",
+      "category": "City in the country guide",
+      "neighborhood": "Zimbabwe",
+      "description": "a popular lakeshore holiday resort on border with Zambia that also seves as a launchpad to the Mana Pools National Park",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Zimbabwe",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": -16.533333,
+        "lng": 28.8
+      }
+    },
+    {
+      "id": "masvingo",
+      "name": "Masvingo",
+      "category": "City in the country guide",
+      "neighborhood": "Zimbabwe",
+      "description": "named (meaning \"ruins\") after the nearby Great Zimbabwe National Monument",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Zimbabwe",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": -20.074444,
+        "lng": 30.832778
+      }
+    },
+    {
+      "id": "mutare",
+      "name": "Mutare",
+      "category": "City in the country guide",
+      "neighborhood": "Zimbabwe",
+      "description": "perched along Christmas Pass, within the scenic Eastern Highlands is the gateway to both mountain country and the Mozambique coast along the Indian Ocean",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Zimbabwe",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": -18.972778,
+        "lng": 32.669444
+      }
+    },
+    {
+      "id": "victoria_falls",
+      "name": "Victoria Falls",
+      "category": "Region in the country guide",
+      "neighborhood": "Zimbabwe",
+      "description": "is a popular tourist destination located in the western corner of the country. It is one of the seven natural wonders of the world and the spray from waterfall waters a rainforest",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Zimbabwe",
+        "region",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": -17.933333,
+        "lng": 25.833333
+      }
+    },
+    {
+      "id": "gonarezhou_national_park",
+      "name": "Gonarezhou National Park",
+      "category": "Region in the country guide",
+      "neighborhood": "Zimbabwe",
+      "description": "Tucked in an isolated corner of Zimbabwe, much of the park remains pristine wilderness",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Zimbabwe",
+        "region",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": -21.666667,
+        "lng": 31.666667
+      }
+    },
+    {
+      "id": "great_zimbabwe",
+      "name": "Great Zimbabwe",
+      "category": "Region in the country guide",
+      "neighborhood": "Zimbabwe",
+      "description": "The archaeological remains of an ancient city built of stone (the largest in Southern Africa), that was the capital of a vast empire known as the Munhumutapa Empire (also called Monomotapa Empire) covering the modern states of Zimbabwe (which took its name from this city) and Mozambique. The word 'Zimbabwe' means 'house of stone.'",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Zimbabwe",
+        "region",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": -20.27,
+        "lng": 30.933
+      }
+    },
+    {
+      "id": "matobo",
+      "name": "Matobo",
+      "category": "Region in the country guide",
+      "neighborhood": "Zimbabwe",
+      "description": "(formerly Matopos) — This area southwest of Bulawayo in Matabeleland boasts exquisite rock formations, as if nature had been playing marbles. Rocks are found balancing in ways that defy logic, a situation created by the eroding winds blowing out the sand between. There are also ancient San cave paintings across the park (Bambata, Inanke, Nswatugi, Pomongwe caves)",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Zimbabwe",
+        "region",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": -20.5,
+        "lng": 28.5
+      }
+    },
+    {
+      "id": "mutoroshanga_ethel_mine",
+      "name": "Mutoroshanga Ethel Mine",
+      "category": "Region in the country guide",
+      "neighborhood": "Zimbabwe",
+      "description": "Mutoroshanga Ethel Mine is listed as a destination in the country guide. Check current local visitor information before traveling.",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Zimbabwe",
+        "region",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": -17.065353,
+        "lng": 30.706956
+      }
+    }
+  ],
+  "foods": [
+    {
+      "id": "very",
+      "name": "very",
+      "category": "Local food",
+      "description": "For a sample of what Zimbabweans eat (in some form, nearly e day), ask for \"sadza and stew/relish.\" The stew part will be familiar, served over a large portion of sadza - a thick ground corn paste (vaguely like polenta and the consistency of thick mashed potatoes) that locals eat at for lunch and supper. It's inexpensive, quite tasty and very filling. There is a plethora of good Zimbabwean food- \"Mbambaira\" or sweet",
+      "where_to_try": "Look for very at restaurants and markets in Zimbabwe; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country",
+      "image_asset": "assets/packages/guides/zimbabwe/images/very.webp",
+      "image_author": "Mihaisiscanu",
+      "image_license": "CC BY-SA 4.0",
+      "image_license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "image_source_url": "https://commons.wikimedia.org/wiki/File:Karl_G._Jansky_Very_Large_Array.jpg",
+      "image_credit": "Mihaisiscanu, CC BY-SA 4.0; “Karl G. Jansky Very Large Array.jpg” — https://commons.wikimedia.org/wiki/File:Karl_G._Jansky_Very_Large_Array.jpg; license: https://creativecommons.org/licenses/by-sa/4.0"
+    },
+    {
+      "id": "peri_peri_chicken",
+      "name": "peri-peri chicken",
+      "category": "Local food",
+      "description": "Specialities worth sampling include , a Portuguese/Mozambican influence, meat pies (which make an excellent portable, inexpensive, and delicious snack or lunch and can be found easily at many supermarkets and bakeries.), samosas (Indian origin) bream , sadza nedovi (sadza with vegetables cooked in a peanut sauce), boerewors (spicy farmer sausages) and vetkoek (a delicious fried pastry), both South African in origin",
+      "where_to_try": "Look for peri-peri chicken at restaurants and markets in Zimbabwe; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "meat_pies",
+      "name": "meat pies",
+      "category": "Local food",
+      "description": "Specialities worth sampling include peri-peri chicken , a Portuguese/Mozambican influence, (which make an excellent portable, inexpensive, and delicious snack or lunch and can be found easily at many supermarkets and bakeries.), samosas (Indian origin) bream , sadza nedovi (sadza with vegetables cooked in a peanut sauce), boerewors (spicy farmer sausages) and vetkoek (a delicious fried pastry), both South African in",
+      "where_to_try": "Look for meat pies at restaurants and markets in Zimbabwe; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "samosas",
+      "name": "samosas",
+      "category": "Local food",
+      "description": "Specialities worth sampling include peri-peri chicken , a Portuguese/Mozambican influence, meat pies (which make an excellent portable, inexpensive, and delicious snack or lunch and can be found easily at many supermarkets and bakeries.), (Indian origin) bream , sadza nedovi (sadza with vegetables cooked in a peanut sauce), boerewors (spicy farmer sausages) and vetkoek (a delicious fried pastry), both South African",
+      "where_to_try": "Look for samosas at restaurants and markets in Zimbabwe; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "bream",
+      "name": "bream",
+      "category": "Local food",
+      "description": "Specialities worth sampling include peri-peri chicken , a Portuguese/Mozambican influence, meat pies (which make an excellent portable, inexpensive, and delicious snack or lunch and can be found easily at many supermarkets and bakeries.), samosas (Indian origin) , sadza nedovi (sadza with vegetables cooked in a peanut sauce), boerewors (spicy farmer sausages) and vetkoek (a delicious fried pastry), both South",
+      "where_to_try": "Look for bream at restaurants and markets in Zimbabwe; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "sadza_nedovi",
+      "name": "sadza nedovi",
+      "category": "Local food",
+      "description": "Specialities worth sampling include peri-peri chicken , a Portuguese/Mozambican influence, meat pies (which make an excellent portable, inexpensive, and delicious snack or lunch and can be found easily at many supermarkets and bakeries.), samosas (Indian origin) bream , (sadza with vegetables cooked in a peanut sauce), boerewors (spicy farmer sausages) and vetkoek (a delicious fried pastry), both South African in",
+      "where_to_try": "Look for sadza nedovi at restaurants and markets in Zimbabwe; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "boerewors",
+      "name": "boerewors",
+      "category": "Local food",
+      "description": "Specialities worth sampling include peri-peri chicken , a Portuguese/Mozambican influence, meat pies (which make an excellent portable, inexpensive, and delicious snack or lunch and can be found easily at many supermarkets and bakeries.), samosas (Indian origin) bream , sadza nedovi (sadza with vegetables cooked in a peanut sauce), (spicy farmer sausages) and vetkoek (a delicious fried pastry), both South African in",
+      "where_to_try": "Look for boerewors at restaurants and markets in Zimbabwe; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "vetkoek",
+      "name": "vetkoek",
+      "category": "Local food",
+      "description": "Specialities worth sampling include peri-peri chicken , a Portuguese/Mozambican influence, meat pies (which make an excellent portable, inexpensive, and delicious snack or lunch and can be found easily at many supermarkets and bakeries.), samosas (Indian origin) bream , sadza nedovi (sadza with vegetables cooked in a peanut sauce), boerewors (spicy farmer sausages) and (a delicious fried pastry), both South African",
+      "where_to_try": "Look for vetkoek at restaurants and markets in Zimbabwe; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "braai",
+      "name": "braai",
+      "category": "Local food",
+      "description": "Zimbabwe has traditionally been a cattle rearing country, particularly in the south and west, and therefore features excellent (and affordable) beef. The is a typical Southern African barbeque that crosses all classes and ethnicities, consisting of a variety of grilled meats (steaks, beef short ribs, sausage, chuck and sometimes offal) and a peri peri or other sauce over wood fire grill. Drinks are served and it is",
+      "where_to_try": "Look for braai at restaurants and markets in Zimbabwe; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country"
+    }
+  ],
+  "phrases": [
+    {
+      "id": "phrase_a_a_a",
+      "category": "Travel basics",
+      "english": "a, à, â",
+      "translated": "like f a ther (U.S. English) or c a t (UK English); ( IPA : a ). In Quebec French, sometimes more like \"aw\" as in the standard UK pronunciation of n o t",
+      "phonetic": " IPA : ɔ ",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_e_ai_er_es_ez_et",
+      "category": "Travel basics",
+      "english": "é, ai, -er, -es, -ez, -et",
+      "translated": "similar to d ay but shorter",
+      "phonetic": " IPA : e ",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_e_e",
+      "category": "Travel basics",
+      "english": "è, ê",
+      "translated": "more open, like s e t ( IPA : ɛ ). Sometimes diphthongised in Quebec French",
+      "phonetic": " IPA : ɛɪ̯ ",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_i_i",
+      "category": "Travel basics",
+      "english": "i, î",
+      "translated": "like s ee , but shorter and tenser",
+      "phonetic": " IPA : i ",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_o_o_au_eau",
+      "category": "Travel basics",
+      "english": "o, ô, au, eau",
+      "translated": "generally like b oa t",
+      "phonetic": " IPA : o ",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_l_ll",
+      "category": "Travel basics",
+      "english": "l, ll",
+      "translated": "light L (higher-pitched, non-dental), like British l ight ( IPA : l ); some exceptions for \"ll\" in the combination \"ille\" (sometimes pronounced ee-yuh, IPA : j ), or in \"guillotine\"",
+      "phonetic": "sometimes pronounced ee-yuh, IPA : j ",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_q_u",
+      "category": "Travel basics",
+      "english": "q(u)",
+      "translated": "most of the time k, like qu ick only in loanwords",
+      "phonetic": "most of the time k, like qu ick only in loanwords",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_t_th",
+      "category": "Travel basics",
+      "english": "t, th",
+      "translated": "like s t ill but pronounced with the tongue touching the teeth ( IPA : t̪ ); in Quebec, like ca ts ( IPA : t͡s ) when before \"i\" or \"y\"; like the second pronunciation of c in tion",
+      "phonetic": "tion",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_an_en_em",
+      "category": "Travel basics",
+      "english": "an, en, em",
+      "translated": "nasal a ( IPA : ɑ̃ ). Not always pronounced as a nasal, especially if the n or m is doubled: Emmanuel is pronounced as a normal \"emm\" sound",
+      "phonetic": "Emmanuel",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_in_ain",
+      "category": "Travel basics",
+      "english": "in, ain",
+      "translated": "nasal è",
+      "phonetic": " IPA : ɛ̃ ",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_ai_ail",
+      "category": "Travel basics",
+      "english": "aï, ail",
+      "translated": "like the English pronoun I",
+      "phonetic": " IPA : aj ",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_ay_ei",
+      "category": "Travel basics",
+      "english": "ay, éi",
+      "translated": "é and i smooshed together",
+      "phonetic": "é",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    }
+  ],
+  "quizzes": [
+    {
+      "id": "zimbabwe_country_quiz_v1",
+      "title": "Zimbabwe Places and Phrases Quiz",
+      "difficulty": "easy",
+      "questions": [
+        {
+          "id": "zimbabwe_q01",
+          "question": "Which destination is described this way: the capital and the largest city in Zimbabwe, Harare is a vibrant. diverse and cosmopolitan city in a larger metropolitan province",
+          "options": [
+            "Harare",
+            "Bulawayo",
+            "Chimanimani",
+            "Gweru"
+          ],
+          "correct_index": 0,
+          "explanation": "Harare: the capital and the largest city in Zimbabwe, Harare is a vibrant. diverse and cosmopolitan city in a larger metropolitan province"
+        },
+        {
+          "id": "zimbabwe_q02",
+          "question": "Which destination is described this way: the second largest city is laid back and inviting, with historic Victorian, Edwardian and midcentury architecture. It is the second city, both by population and economic activity",
+          "options": [
+            "Gweru",
+            "Bulawayo",
+            "Kariba",
+            "Masvingo"
+          ],
+          "correct_index": 1,
+          "explanation": "Bulawayo: the second largest city is laid back and inviting, with historic Victorian, Edwardian and midcentury architecture. It is the second city, both by population and economic activity"
+        },
+        {
+          "id": "zimbabwe_q03",
+          "question": "Which destination is described this way: A scenic town nestled amid the Chimanimani mountains",
+          "options": [
+            "Gweru",
+            "Masvingo",
+            "Chimanimani",
+            "Mutare"
+          ],
+          "correct_index": 2,
+          "explanation": "Chimanimani: A scenic town nestled amid the Chimanimani mountains"
+        },
+        {
+          "id": "zimbabwe_q04",
+          "question": "Which destination is described this way: Located in the centre of the country close to the Danangombe ruins. Also the capital of the Midlands Province",
+          "options": [
+            "Kariba",
+            "Masvingo",
+            "Victoria Falls",
+            "Gweru"
+          ],
+          "correct_index": 3,
+          "explanation": "Gweru: Located in the centre of the country close to the Danangombe ruins. Also the capital of the Midlands Province"
+        },
+        {
+          "id": "zimbabwe_q05",
+          "question": "Which destination is described this way: a popular lakeshore holiday resort on border with Zambia that also seves as a launchpad to the Mana Pools National Park",
+          "options": [
+            "Kariba",
+            "Masvingo",
+            "Mutare",
+            "Victoria Falls"
+          ],
+          "correct_index": 0,
+          "explanation": "Kariba: a popular lakeshore holiday resort on border with Zambia that also seves as a launchpad to the Mana Pools National Park"
+        },
+        {
+          "id": "zimbabwe_q06",
+          "question": "Which destination is described this way: named (meaning \"ruins\") after the nearby Great Zimbabwe National Monument",
+          "options": [
+            "Victoria Falls",
+            "Masvingo",
+            "Gonarezhou National Park",
+            "Great Zimbabwe"
+          ],
+          "correct_index": 1,
+          "explanation": "Masvingo: named (meaning \"ruins\") after the nearby Great Zimbabwe National Monument"
+        },
+        {
+          "id": "zimbabwe_q07",
+          "question": "Which destination is described this way: perched along Christmas Pass, within the scenic Eastern Highlands is the gateway to both mountain country and the Mozambique coast along the Indian Ocean",
+          "options": [
+            "Victoria Falls",
+            "Great Zimbabwe",
+            "Mutare",
+            "Matobo"
+          ],
+          "correct_index": 2,
+          "explanation": "Mutare: perched along Christmas Pass, within the scenic Eastern Highlands is the gateway to both mountain country and the Mozambique coast along the Indian Ocean"
+        },
+        {
+          "id": "zimbabwe_q08",
+          "question": "Which destination is described this way: is a popular tourist destination located in the western corner of the country. It is one of the seven natural wonders of the world and the spray from waterfall waters a rainforest",
+          "options": [
+            "Gonarezhou National Park",
+            "Great Zimbabwe",
+            "Mutoroshanga Ethel Mine",
+            "Victoria Falls"
+          ],
+          "correct_index": 3,
+          "explanation": "Victoria Falls: is a popular tourist destination located in the western corner of the country. It is one of the seven natural wonders of the world and the spray from waterfall waters a rainforest"
+        },
+        {
+          "id": "zimbabwe_q09",
+          "question": "Which destination is described this way: Tucked in an isolated corner of Zimbabwe, much of the park remains pristine wilderness",
+          "options": [
+            "Gonarezhou National Park",
+            "Great Zimbabwe",
+            "Matobo",
+            "Mutoroshanga Ethel Mine"
+          ],
+          "correct_index": 0,
+          "explanation": "Gonarezhou National Park: Tucked in an isolated corner of Zimbabwe, much of the park remains pristine wilderness"
+        },
+        {
+          "id": "zimbabwe_q10",
+          "question": "Which destination is described this way: The archaeological remains of an ancient city built of stone (the largest in Southern Africa), that was the capital of a vast empire known as the Munhumutapa Empire (also called Monomotapa Empire) covering the modern states of Zimbabwe (which took its name from this city) and Mozambique. The word 'Zimbabwe' means 'house of stone.'",
+          "options": [
+            "Mutoroshanga Ethel Mine",
+            "Great Zimbabwe",
+            "Harare",
+            "Bulawayo"
+          ],
+          "correct_index": 1,
+          "explanation": "Great Zimbabwe: The archaeological remains of an ancient city built of stone (the largest in Southern Africa), that was the capital of a vast empire known as the Munhumutapa Empire (also called Monomotapa Empire) covering the modern states of Zimbabwe (which took its name from this city) and Mozambique. The word 'Zimbabwe' means 'house of stone.'"
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "id": "fact_01",
+      "topic": "Country context",
+      "fact": "Stone cities were built in many locations in present-day Zimbabwe. The most impressive structures and the best known of these, Great Zimbabwe, were built in the 15th century, but people had been living on the site from about 400 AD. The Khami Ruins just outside Bulawayo are also a wonderful example"
+    },
+    {
+      "id": "fact_02",
+      "topic": "Country context",
+      "fact": "The population was overwhelmingly made up of Shona speakers until the 19th century when the Nguni tribe (in 1839-40) of the Ndebele settled in what is now Matabeleland, and then in 1890, the territory came under the control of the British South Africa Company under charter from the British Government"
+    },
+    {
+      "id": "fact_03",
+      "topic": "Country context",
+      "fact": "The United Kingdom annexed the land, then called Southern Rhodesia, from the British South Africa Company in 1923, when the country got its own government and Prime Minister. A 1961 constitution was formulated that favoured whites in power. In 1965, this white supremacist government unilaterally declared independence as Rhodesia, but the UK did not recognize the act and demanded voting rights for"
+    },
+    {
+      "id": "fact_04",
+      "topic": "Country context",
+      "fact": "Robert Mugabe became the first democratic leader of Zimbabwe. While initially lauded for his talk of reconciliation and his government's investment in education, healthcare and infrastructure, he slowly consolidated power from 1980-1987 as prime minister, and 1987-2017 as president. Starting in 2000, the government expropriated some very productive farms, which were in the hands of white"
+    },
+    {
+      "id": "fact_05",
+      "topic": "Country context",
+      "fact": "Rigged elections and human rights abuses led to widespread emigration and international sanctions. Eventually, misrule and sanctions triggered massive, runaway inflation and a third of the population to choose to migrate. Elections were routinely marred by violence, directed by the ruling ZANU-PF party against opposition supporters. Following widespread protests, a power-sharing agreement was"
+    },
+    {
+      "id": "fact_06",
+      "topic": "Country context",
+      "fact": "Mr. Mugabe remained President until November 2017 when, at the age of 93 with serious questions about his health, he failed in a brazen attempt to continue the family stranglehold on power by sacking the country's vice president as a first step toward installing his wife Grace as a presidential candidate for the 2018 election cycle. This led to an enraged military deposing him; most of the"
+    },
+    {
+      "id": "fact_07",
+      "topic": "Country context",
+      "fact": "Mnangagwa remained President when he was elected in the 2018 general elections which like the 2013 elections were widely criticized for irregularities domestically and internationally. The current government has rolled back some of the excesses of Mugabe, and declared the country \"open for business\", as well as a proposal to re-join the Commonwealth, but his time in office has not been free of"
+    },
+    {
+      "id": "fact_08",
+      "topic": "Country context",
+      "fact": "Zimbabwe has an excellent subtropical highland climate that is moderated by altitude. The rainy season is in summer from November to March. Although there are recurring droughts, floods and severe storms are rare. Winter temperatures can drop below 5° Celsius whilst summers can be very hot, they rarely go over 32°C (90°F), with the exception of lower regions of the country such as the Zambezi"
+    }
+  ],
+  "hotels": [
+    {
+      "id": "base_harare",
+      "name": "Suggested base area: Harare",
+      "neighborhood": "Harare",
+      "tier": "Area suggestion, not a hotel listing",
+      "price_night": "Rates and availability vary by property; check providers directly.",
+      "description": "Harare is one of the guide-listed cities to consider as a base. Compare location, transport and current reviews.",
+      "tips": "Verify current prices and availability with the property or booking provider."
+    },
+    {
+      "id": "base_bulawayo",
+      "name": "Suggested base area: Bulawayo",
+      "neighborhood": "Bulawayo",
+      "tier": "Area suggestion, not a hotel listing",
+      "price_night": "Rates and availability vary by property; check providers directly.",
+      "description": "Bulawayo is one of the guide-listed cities to consider as a base. Compare location, transport and current reviews.",
+      "tips": "Verify current prices and availability with the property or booking provider."
+    },
+    {
+      "id": "base_chimanimani",
+      "name": "Suggested base area: Chimanimani",
+      "neighborhood": "Chimanimani",
+      "tier": "Area suggestion, not a hotel listing",
+      "price_night": "Rates and availability vary by property; check providers directly.",
+      "description": "Chimanimani is one of the guide-listed cities to consider as a base. Compare location, transport and current reviews.",
+      "tips": "Verify current prices and availability with the property or booking provider."
+    }
+  ],
+  "airports": [],
+  "content_sources": [
+    {
+      "id": "wikivoyage_country",
+      "title": "Wikivoyage: Zimbabwe country guide and revision history",
+      "publisher": "Wikivoyage contributors",
+      "url": "https://en.wikivoyage.org/wiki/Zimbabwe",
+      "history_url": "https://en.wikivoyage.org/w/index.php?title=Zimbabwe&action=history",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "changes_made": "Selected entries and descriptions were shortened and structured into an offline guide.",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "wikivoyage_phrasebook",
+      "title": "Wikivoyage phrasebook: French phrasebook",
+      "publisher": "Wikivoyage contributors",
+      "url": "https://en.wikivoyage.org/wiki/French_phrasebook",
+      "history_url": "https://en.wikivoyage.org/w/index.php?title=French_phrasebook&action=history",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "changes_made": "Selected phrasebook entries were shortened and structured for offline use.",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "image_harare",
+      "title": "Wikimedia Commons image: Harare skyline.jpg",
+      "publisher": "Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:Harare_skyline.jpg",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "image_very",
+      "title": "Wikimedia Commons image: Karl G. Jansky Very Large Array.jpg",
+      "publisher": "Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:Karl_G._Jansky_Very_Large_Array.jpg",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "country_metadata_reference",
+      "title": "CountryInfo and pycountry reference data",
+      "publisher": "CountryInfo contributors; pycountry contributors",
+      "url": "https://github.com/porimol/countryinfo",
+      "history_url": "https://github.com/porimol/countryinfo/commits/main",
+      "license": "CountryInfo MIT; ISO reference values from pycountry",
+      "changes_made": "Country currency code, language code and timezone fields copied from packaged reference data; confirm before travel."
+    }
+  ]
+}

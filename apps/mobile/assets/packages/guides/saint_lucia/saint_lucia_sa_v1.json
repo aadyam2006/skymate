@@ -1,0 +1,635 @@
+{
+  "manifest": {
+    "package_id": "saint_lucia_sa_v1",
+    "destination_id": "saint_lucia",
+    "name": "Saint Lucia",
+    "country": "Saint Lucia",
+    "region": null,
+    "coverage_scope": "country",
+    "version": 5,
+    "schema_version": "1.0.0",
+    "created_at": "2026-12-10T00:00:00Z",
+    "size_bytes": 126976,
+    "checksum_sha256": "a4ae187ba96a9e9c848bf53739e78112bb273c5ed80e5fffc289061c8ce6a257",
+    "checksum_file": "saint_lucia_sa_v1.sqlite",
+    "capabilities": {
+      "offline_fts": true,
+      "offline_maps": true,
+      "audio_phrases": false
+    },
+    "content_license": "CC BY-SA 4.0 for reused Wikivoyage text; see content_sources for attribution and history links."
+  },
+  "overview": {
+    "tagline": "Saint Lucia: country-wide travel guide",
+    "summary": "Saint Lucia is an island nation in the Caribbean . Saint Lucia is a popular destination due to its tropical weather, lush and mountainous scenery, numerous beaches, local accommodations, and range of resorts. St. Lucia has become a significant wedding destination",
+    "currency": {
+      "name": "East Caribbean Dollar",
+      "code": "XCD",
+      "symbol": "—",
+      "tipping_culture": "Tipping customs vary by service and region; check the bill and ask locally."
+    },
+    "language": "English",
+    "timezone": "UTC−04:00",
+    "emergency_numbers": {},
+    "cultural_dos_and_donts": {
+      "dos": [
+        "All beaches on St. Lucia are open to the public",
+        "Nude sunbathing is illegal in St. Lucia"
+      ],
+      "donts": [
+        "Do not enter sacred, protected or private areas without permission.",
+        "Check current local travel and safety guidance before setting out."
+      ]
+    }
+  },
+  "landmarks": [
+    {
+      "id": "castries",
+      "name": "Castries",
+      "category": "City in the country guide",
+      "neighborhood": "Saint Lucia",
+      "description": "the capital",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Saint Lucia",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 14.010833,
+        "lng": -60.989444
+      },
+      "image_asset": "assets/packages/guides/saint_lucia/images/castries.webp",
+      "image_author": "Archives départementales de l'Hérault (France) DAASI",
+      "image_license": "CC BY-SA 4.0",
+      "image_license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "image_source_url": "https://commons.wikimedia.org/wiki/File:Castries_(35).jpg",
+      "image_credit": "Archives départementales de l'Hérault (France) DAASI, CC BY-SA 4.0; “Castries (35).jpg” — https://commons.wikimedia.org/wiki/File:Castries_(35).jpg; license: https://creativecommons.org/licenses/by-sa/4.0"
+    },
+    {
+      "id": "vieux_fort",
+      "name": "Vieux Fort",
+      "category": "City in the country guide",
+      "neighborhood": "Saint Lucia",
+      "description": "where the international airport is located",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Saint Lucia",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 13.728,
+        "lng": -60.954
+      }
+    },
+    {
+      "id": "soufriere",
+      "name": "Soufriere",
+      "category": "City in the country guide",
+      "neighborhood": "Saint Lucia",
+      "description": "old capital",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Saint Lucia",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 13.85616,
+        "lng": -61.0566
+      }
+    },
+    {
+      "id": "gros_islet",
+      "name": "Gros Islet",
+      "category": "City in the country guide",
+      "neighborhood": "Saint Lucia",
+      "description": "Gros Islet is listed as a destination in the country guide. Check current local visitor information before traveling.",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Saint Lucia",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 14.081,
+        "lng": -60.953
+      }
+    },
+    {
+      "id": "marigot_bay",
+      "name": "Marigot Bay",
+      "category": "City in the country guide",
+      "neighborhood": "Saint Lucia",
+      "description": "Marigot Bay is listed as a destination in the country guide. Check current local visitor information before traveling.",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Saint Lucia",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 13.966178,
+        "lng": -61.024031
+      }
+    },
+    {
+      "id": "unesco_world_heritage_site",
+      "name": "UNESCO World Heritage Site",
+      "category": "Sight in the country guide",
+      "neighborhood": "Saint Lucia",
+      "description": "The Pitons - Two volcanic plugs arising from the sea created by volcanic activity in the past. They are listed as a UNESCO World Heritage Site and depicted in the national flag",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Saint Lucia",
+        "sight",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "martinique",
+      "name": "Martinique",
+      "category": "Sight in the country guide",
+      "neighborhood": "Saint Lucia",
+      "description": "Pigeon Island nature reserve - just north of Gros Islet , the park has some of the oldest buildings on Saint Lucia and affords views across to Martinique",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Saint Lucia",
+        "sight",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "the_pitons",
+      "name": "The Pitons",
+      "category": "Sight in the country guide",
+      "neighborhood": "Saint Lucia",
+      "description": "Two volcanic plugs arising from the sea created by volcanic activity in the past. They are listed as a UNESCO World Heritage Site and depicted in the national flag",
+      "tips": [
+        "Check current local access, transport and opening details before setting out."
+      ],
+      "tags": [
+        "Saint Lucia",
+        "sight",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "pigeon_island_nature_reserve",
+      "name": "Pigeon Island nature reserve",
+      "category": "Sight in the country guide",
+      "neighborhood": "Saint Lucia",
+      "description": "just north of Gros Islet , the park has some of the oldest buildings on Saint Lucia and affords views across to Martinique",
+      "tips": [
+        "Check current local access, transport and opening details before setting out."
+      ],
+      "tags": [
+        "Saint Lucia",
+        "sight",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "diamond_falls_botanical_gardens",
+      "name": "Diamond Falls Botanical Gardens",
+      "category": "Sight in the country guide",
+      "neighborhood": "Saint Lucia",
+      "description": "in Soufriere , as the home of the Diamond Waterfall and the oldest botanical gardens on the island of St. Lucia",
+      "tips": [
+        "Check current local access, transport and opening details before setting out."
+      ],
+      "tags": [
+        "Saint Lucia",
+        "sight",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country"
+    }
+  ],
+  "foods": [
+    {
+      "id": "every_second_saturday",
+      "name": "Every Second Saturday",
+      "category": "Local food",
+      "description": "Canaries Creole Pot",
+      "where_to_try": "Look for Every Second Saturday at restaurants and markets in Saint Lucia; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "saturday",
+      "name": "Saturday",
+      "category": "Local food",
+      "description": "Dennery (East coast) Fish Fry",
+      "where_to_try": "Look for Saturday at restaurants and markets in Saint Lucia; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "green_fig_and_saltfish",
+      "name": "green fig and saltfish",
+      "category": "Local food",
+      "description": "green fig and saltfish is listed as a local food in the cited cuisine reference. Recipes and ingredients vary by region and cook.",
+      "where_to_try": "Ask at local restaurants or markets; availability varies by region and season.",
+      "dietary_notes": "Ingredients and cross-contact vary by recipe and venue. Ask staff about allergens and preparation.",
+      "source_id": "sky_mate_editorial"
+    },
+    {
+      "id": "bouyon",
+      "name": "bouyon",
+      "category": "Local food",
+      "description": "bouyon is listed as a local food in the cited cuisine reference. Recipes and ingredients vary by region and cook.",
+      "where_to_try": "Ask at local restaurants or markets; availability varies by region and season.",
+      "dietary_notes": "Ingredients and cross-contact vary by recipe and venue. Ask staff about allergens and preparation.",
+      "source_id": "sky_mate_editorial"
+    },
+    {
+      "id": "callaloo_soup",
+      "name": "callaloo soup",
+      "category": "Local food",
+      "description": "callaloo soup is listed as a local food in the cited cuisine reference. Recipes and ingredients vary by region and cook.",
+      "where_to_try": "Ask at local restaurants or markets; availability varies by region and season.",
+      "dietary_notes": "Ingredients and cross-contact vary by recipe and venue. Ask staff about allergens and preparation.",
+      "source_id": "sky_mate_editorial"
+    },
+    {
+      "id": "accra",
+      "name": "accra",
+      "category": "Local food",
+      "description": "accra is listed as a local food in the cited cuisine reference. Recipes and ingredients vary by region and cook.",
+      "where_to_try": "Ask at local restaurants or markets; availability varies by region and season.",
+      "dietary_notes": "Ingredients and cross-contact vary by recipe and venue. Ask staff about allergens and preparation.",
+      "source_id": "sky_mate_editorial"
+    },
+    {
+      "id": "bakes",
+      "name": "bakes",
+      "category": "Local food",
+      "description": "bakes is listed as a local food in the cited cuisine reference. Recipes and ingredients vary by region and cook.",
+      "where_to_try": "Ask at local restaurants or markets; availability varies by region and season.",
+      "dietary_notes": "Ingredients and cross-contact vary by recipe and venue. Ask staff about allergens and preparation.",
+      "source_id": "sky_mate_editorial"
+    },
+    {
+      "id": "lambi",
+      "name": "lambi",
+      "category": "Local food",
+      "description": "lambi is listed as a local food in the cited cuisine reference. Recipes and ingredients vary by region and cook.",
+      "where_to_try": "Ask at local restaurants or markets; availability varies by region and season.",
+      "dietary_notes": "Ingredients and cross-contact vary by recipe and venue. Ask staff about allergens and preparation.",
+      "source_id": "sky_mate_editorial"
+    }
+  ],
+  "phrases": [
+    {
+      "id": "phrase_a_a_a",
+      "category": "Travel basics",
+      "english": "a, à, â",
+      "translated": "like f a ther (U.S. English) or c a t (UK English); ( IPA : a ). In Quebec French, sometimes more like \"aw\" as in the standard UK pronunciation of n o t",
+      "phonetic": " IPA : ɔ ",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_e_ai_er_es_ez_et",
+      "category": "Travel basics",
+      "english": "é, ai, -er, -es, -ez, -et",
+      "translated": "similar to d ay but shorter",
+      "phonetic": " IPA : e ",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_e_e",
+      "category": "Travel basics",
+      "english": "è, ê",
+      "translated": "more open, like s e t ( IPA : ɛ ). Sometimes diphthongised in Quebec French",
+      "phonetic": " IPA : ɛɪ̯ ",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_i_i",
+      "category": "Travel basics",
+      "english": "i, î",
+      "translated": "like s ee , but shorter and tenser",
+      "phonetic": " IPA : i ",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_o_o_au_eau",
+      "category": "Travel basics",
+      "english": "o, ô, au, eau",
+      "translated": "generally like b oa t",
+      "phonetic": " IPA : o ",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_l_ll",
+      "category": "Travel basics",
+      "english": "l, ll",
+      "translated": "light L (higher-pitched, non-dental), like British l ight ( IPA : l ); some exceptions for \"ll\" in the combination \"ille\" (sometimes pronounced ee-yuh, IPA : j ), or in \"guillotine\"",
+      "phonetic": "sometimes pronounced ee-yuh, IPA : j ",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_q_u",
+      "category": "Travel basics",
+      "english": "q(u)",
+      "translated": "most of the time k, like qu ick only in loanwords",
+      "phonetic": "most of the time k, like qu ick only in loanwords",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_t_th",
+      "category": "Travel basics",
+      "english": "t, th",
+      "translated": "like s t ill but pronounced with the tongue touching the teeth ( IPA : t̪ ); in Quebec, like ca ts ( IPA : t͡s ) when before \"i\" or \"y\"; like the second pronunciation of c in tion",
+      "phonetic": "tion",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_an_en_em",
+      "category": "Travel basics",
+      "english": "an, en, em",
+      "translated": "nasal a ( IPA : ɑ̃ ). Not always pronounced as a nasal, especially if the n or m is doubled: Emmanuel is pronounced as a normal \"emm\" sound",
+      "phonetic": "Emmanuel",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_in_ain",
+      "category": "Travel basics",
+      "english": "in, ain",
+      "translated": "nasal è",
+      "phonetic": " IPA : ɛ̃ ",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_ai_ail",
+      "category": "Travel basics",
+      "english": "aï, ail",
+      "translated": "like the English pronoun I",
+      "phonetic": " IPA : aj ",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_ay_ei",
+      "category": "Travel basics",
+      "english": "ay, éi",
+      "translated": "é and i smooshed together",
+      "phonetic": "é",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    }
+  ],
+  "quizzes": [
+    {
+      "id": "saint_lucia_country_quiz_v1",
+      "title": "Saint Lucia Travel and Culture Quiz",
+      "difficulty": "easy",
+      "questions": [
+        {
+          "id": "saint_lucia_q01",
+          "question": "Which destination is described this way: the capital",
+          "options": [
+            "Castries",
+            "Vieux Fort",
+            "Soufriere",
+            "Gros Islet"
+          ],
+          "correct_index": 0,
+          "explanation": "Castries: the capital"
+        },
+        {
+          "id": "saint_lucia_q02",
+          "question": "Which destination is described this way: where the international airport is located",
+          "options": [
+            "Gros Islet",
+            "Vieux Fort",
+            "Marigot Bay",
+            "UNESCO World Heritage Site"
+          ],
+          "correct_index": 1,
+          "explanation": "Vieux Fort: where the international airport is located"
+        },
+        {
+          "id": "saint_lucia_q03",
+          "question": "Which destination is described this way: old capital",
+          "options": [
+            "Gros Islet",
+            "UNESCO World Heritage Site",
+            "Soufriere",
+            "Martinique"
+          ],
+          "correct_index": 2,
+          "explanation": "Soufriere: old capital"
+        },
+        {
+          "id": "saint_lucia_q04",
+          "question": "Which destination is described this way: Gros Islet is listed as a destination in the country guide. Check current local visitor information before traveling.",
+          "options": [
+            "Marigot Bay",
+            "UNESCO World Heritage Site",
+            "Castries",
+            "Gros Islet"
+          ],
+          "correct_index": 3,
+          "explanation": "Gros Islet: Gros Islet is listed as a destination in the country guide. Check current local visitor information before traveling."
+        },
+        {
+          "id": "saint_lucia_q05",
+          "question": "Which destination is described this way: Marigot Bay is listed as a destination in the country guide. Check current local visitor information before traveling.",
+          "options": [
+            "Marigot Bay",
+            "UNESCO World Heritage Site",
+            "Martinique",
+            "Castries"
+          ],
+          "correct_index": 0,
+          "explanation": "Marigot Bay: Marigot Bay is listed as a destination in the country guide. Check current local visitor information before traveling."
+        },
+        {
+          "id": "saint_lucia_q06",
+          "question": "Which destination is described this way: The Pitons - Two volcanic plugs arising from the sea created by volcanic activity in the past. They are listed as a UNESCO World Heritage Site and depicted in the national flag",
+          "options": [
+            "Castries",
+            "UNESCO World Heritage Site",
+            "Vieux Fort",
+            "Soufriere"
+          ],
+          "correct_index": 1,
+          "explanation": "UNESCO World Heritage Site: The Pitons - Two volcanic plugs arising from the sea created by volcanic activity in the past. They are listed as a UNESCO World Heritage Site and depicted in the national flag"
+        },
+        {
+          "id": "saint_lucia_q07",
+          "question": "Which destination is described this way: Pigeon Island nature reserve - just north of Gros Islet , the park has some of the oldest buildings on Saint Lucia and affords views across to Martinique",
+          "options": [
+            "Castries",
+            "Soufriere",
+            "Martinique",
+            "Gros Islet"
+          ],
+          "correct_index": 2,
+          "explanation": "Martinique: Pigeon Island nature reserve - just north of Gros Islet , the park has some of the oldest buildings on Saint Lucia and affords views across to Martinique"
+        },
+        {
+          "id": "saint_lucia_sa_v1_food_q01",
+          "question": "Which dish matches this description: Anse La Raye \"Seafood Friday\"",
+          "options": [
+            "Every Second Saturday",
+            "Castries",
+            "Friday night",
+            "Saturday"
+          ],
+          "correct_index": 2,
+          "explanation": "Friday night: Anse La Raye \"Seafood Friday\""
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "id": "fact_01",
+      "topic": "Country context",
+      "fact": "Tourism is vital to Saint Lucia's economy. Its economic importance is expected to continue to increase as the market for bananas becomes more competitive. Tourism tends to be more substantial during the dry season (January through April), although there are a handful of events held at other times of the year attracting visitors including the St. Lucia Jazz and Arts Festival (May), Carnival"
+    },
+    {
+      "id": "fact_02",
+      "topic": "Country context",
+      "fact": "Saint Lucia's first known inhabitants were Arawaks, believed to have come from northern South America around 200-400 CE. Numerous archaeological sites on the island have produced specimens of the Arawaks' ancestors well-developed pottery. These Caribs gradually replaced Arawaks during the period from 800 to 1000 CE"
+    },
+    {
+      "id": "fact_03",
+      "topic": "Country context",
+      "fact": "Europeans first landed on the island in either 1492 or 1502 during Spain's early exploration of the Caribbean. The British failed in their first attempts at colonization in the early 17th century. The island was first settled by the French, who signed a treaty with the local Caribs in 1660. Like the British and Dutch, the French began to develop the island for the cultivation of sugar cane on"
+    },
+    {
+      "id": "fact_04",
+      "topic": "Country context",
+      "fact": "Caribbean conditions were hard, and many slaves died before they lived long enough to have children. The French (and later British) continued to import slaves until the latter nation abolished the trade, and then the legal institution. By that time, people of ethnic African descent greatly outnumbered those of ethnic European background. Following the abolition of slavery, the British brought in"
+    },
+    {
+      "id": "fact_05",
+      "topic": "Country context",
+      "fact": "Thereafter Saint Lucia was much contested by the two European powers until the British secured it in 1814. It was part of the British Windward Islands colony. It joined the West Indies Federation (1958–62) when the colony was dissolved. In 1967, Saint Lucia became one of the six members of the West Indies Associated States, with internal self-government. In 1979 it gained full independence"
+    },
+    {
+      "id": "fact_06",
+      "topic": "Country context",
+      "fact": "Tropical, moderated by northeast trade winds; dry season from January through April, rainy season from May through September; The most recent hurricane tocause damage in St. Lucia was Beryl (end of June, 2024), although this storm was downgraded to a tropical storm, as it reached St Lucia's shores. Prior to this storm, Hurricane Thomas caused considerable damage in 2014"
+    },
+    {
+      "id": "fact_07",
+      "topic": "Country context",
+      "fact": "Volcanic and mountainous with some broad, fertile valleys. Its natural hazards include volcanic activity and strong rains causing flooding. Its highest point is Mount Gimie at 950 m"
+    }
+  ],
+  "hotels": [
+    {
+      "id": "base_castries",
+      "name": "Suggested base area: Castries",
+      "neighborhood": "Castries",
+      "tier": "Area suggestion, not a hotel listing",
+      "price_night": "Rates and availability vary by property; check providers directly.",
+      "description": "Castries is one of the guide-listed cities to consider as a base. Compare location, transport and current reviews.",
+      "tips": "Verify current prices and availability with the property or booking provider."
+    },
+    {
+      "id": "base_vieux_fort",
+      "name": "Suggested base area: Vieux Fort",
+      "neighborhood": "Vieux Fort",
+      "tier": "Area suggestion, not a hotel listing",
+      "price_night": "Rates and availability vary by property; check providers directly.",
+      "description": "Vieux Fort is one of the guide-listed cities to consider as a base. Compare location, transport and current reviews.",
+      "tips": "Verify current prices and availability with the property or booking provider."
+    },
+    {
+      "id": "base_soufriere",
+      "name": "Suggested base area: Soufriere",
+      "neighborhood": "Soufriere",
+      "tier": "Area suggestion, not a hotel listing",
+      "price_night": "Rates and availability vary by property; check providers directly.",
+      "description": "Soufriere is one of the guide-listed cities to consider as a base. Compare location, transport and current reviews.",
+      "tips": "Verify current prices and availability with the property or booking provider."
+    }
+  ],
+  "airports": [],
+  "content_sources": [
+    {
+      "id": "wikivoyage_country",
+      "title": "Wikivoyage: Saint Lucia country guide and revision history",
+      "publisher": "Wikivoyage contributors",
+      "url": "https://en.wikivoyage.org/wiki/Saint_Lucia",
+      "history_url": "https://en.wikivoyage.org/w/index.php?title=Saint_Lucia&action=history",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "changes_made": "Selected entries and descriptions were shortened and structured into an offline guide.",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "wikivoyage_phrasebook",
+      "title": "Wikivoyage phrasebook: French phrasebook",
+      "publisher": "Wikivoyage contributors",
+      "url": "https://en.wikivoyage.org/wiki/French_phrasebook",
+      "history_url": "https://en.wikivoyage.org/w/index.php?title=French_phrasebook&action=history",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "changes_made": "Selected phrasebook entries were shortened and structured for offline use.",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "image_castries",
+      "title": "Wikimedia Commons image: Castries (35).jpg",
+      "publisher": "Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:Castries_(35).jpg",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "country_metadata_reference",
+      "title": "CountryInfo and pycountry reference data",
+      "publisher": "CountryInfo contributors; pycountry contributors",
+      "url": "https://github.com/porimol/countryinfo",
+      "history_url": "https://github.com/porimol/countryinfo/commits/main",
+      "license": "CountryInfo MIT; ISO reference values from pycountry",
+      "changes_made": "Country currency code, language code and timezone fields copied from packaged reference data; confirm before travel."
+    },
+    {
+      "id": "wikipedia_cuisine",
+      "title": "Wikipedia: Saint Lucian cuisine",
+      "publisher": "Wikipedia contributors",
+      "url": "https://en.wikipedia.org/wiki/Saint_Lucian_cuisine",
+      "history_url": "https://en.wikipedia.org/w/index.php?title=Saint_Lucian_cuisine&action=history",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "changes_made": "Selected local dish names were structured for the offline guide.",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "sky_mate_editorial",
+      "title": "SkyMate editorial food entries",
+      "publisher": "SkyMate",
+      "changes_made": "Original short food guide entries; descriptions avoid venue, price and recipe claims.",
+      "checked_on": "2026-12-10"
+    }
+  ]
+}

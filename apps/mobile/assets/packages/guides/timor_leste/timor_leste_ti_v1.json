@@ -1,0 +1,658 @@
+{
+  "manifest": {
+    "package_id": "timor_leste_ti_v1",
+    "destination_id": "timor_leste",
+    "name": "Timor-Leste",
+    "country": "Timor-Leste",
+    "region": null,
+    "coverage_scope": "country",
+    "version": 4,
+    "schema_version": "1.0.0",
+    "created_at": "2026-12-10T00:00:00Z",
+    "size_bytes": 131072,
+    "checksum_sha256": "0e804e59f16695b704cc5329c1dfdf540f479937ceceb0503b7d30ec10531fe2",
+    "checksum_file": "timor_leste_ti_v1.sqlite",
+    "capabilities": {
+      "offline_fts": true,
+      "offline_maps": true,
+      "audio_phrases": false
+    },
+    "content_license": "CC BY-SA 4.0 for reused Wikivoyage text; see content_sources for attribution and history links."
+  },
+  "overview": {
+    "tagline": "Timor-Leste: country-wide travel guide",
+    "summary": "The Democratic Republic of Timor-Leste , commonly known as Timor-Leste ( Tetum : Timór Lorosa'e ) or East Timor , is one of the world's newest countries: after a long struggle, it gained independence from Indonesia in 2002 and is now an off-the-beaten-path destination for diving and adventure. A former Portuguese colony, it is one of only two countries in Asia with a Roman Catholic majority, the other one being the Philippines",
+    "currency": {
+      "name": "US Dollar",
+      "code": "USD",
+      "symbol": "$",
+      "tipping_culture": "Tipping customs vary by service and region; check the bill and ask locally."
+    },
+    "language": "Portuguese, Tetum",
+    "timezone": "UTC+09:00",
+    "emergency_numbers": {},
+    "cultural_dos_and_donts": {
+      "dos": [
+        "Dress code: Dress conservatively, especially outside Dili and when visiting churches or rural villages. Avoid shorts, sleeveless tops, or revealing clothing in religious sites and government buildings. Swimwear is fine at the beach, but cover up when walking",
+        "Sacred sites ( Uma Lulik ): Traditional sacred houses ( uma lulik ) and certain natural sites are revered in local animist traditions. Never enter an uma lulik , touch sacred objects, or take photographs without explicit permission from local elders or guides",
+        "Photography: Always ask permission before taking photos of people, especially in rural areas, as well as police, military personnel, or government buildings",
+        "Social etiquette: Elders, community leaders ( chefe de suco ), and clergy are held in high esteem; greet them politely. Use your right hand (or both hands) when giving or receiving money, gifts, or food, as the left hand is traditionally considered unclean."
+      ],
+      "donts": [
+        "Sensitive topics: While Timor-Leste maintains friendly relations with Indonesia today, the 1975–1999 occupation remains a painful memory for many families. Avoid making light of the conflict or praising the Suharto regime"
+      ]
+    }
+  },
+  "landmarks": [
+    {
+      "id": "dili",
+      "name": "Dili",
+      "category": "City in the country guide",
+      "neighborhood": "Timor-Leste",
+      "description": "the not-quite-bustling capital of Timor-Leste",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Timor-Leste",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": -8.553611,
+        "lng": 125.578333
+      },
+      "image_asset": "assets/packages/guides/timor_leste/images/dili.webp",
+      "image_author": "United States Army Map Service",
+      "image_license": "Public domain",
+      "image_license_url": "https://commons.wikimedia.org/wiki/File:Dili_1943.jpg",
+      "image_source_url": "https://commons.wikimedia.org/wiki/File:Dili_1943.jpg",
+      "image_credit": "United States Army Map Service, Public domain; “Dili 1943.jpg” — https://commons.wikimedia.org/wiki/File:Dili_1943.jpg; license: https://commons.wikimedia.org/wiki/File:Dili_1943.jpg"
+    },
+    {
+      "id": "baucau",
+      "name": "Baucau",
+      "category": "City in the country guide",
+      "neighborhood": "Timor-Leste",
+      "description": "the second largest city, known for its colonial architecture",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Timor-Leste",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": -8.466667,
+        "lng": 126.45
+      }
+    },
+    {
+      "id": "ermera",
+      "name": "Ermera",
+      "category": "City in the country guide",
+      "neighborhood": "Timor-Leste",
+      "description": "the once-former capital of the Timor-Leste community is situated in one of Timor's most beautiful highlands",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Timor-Leste",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": -8.752222,
+        "lng": 125.396944
+      }
+    },
+    {
+      "id": "gleno",
+      "name": "Gleno",
+      "category": "City in the country guide",
+      "neighborhood": "Timor-Leste",
+      "description": "the capital of the Ermera District situated in a beautiful valley",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Timor-Leste",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": -8.722754,
+        "lng": 125.435468
+      }
+    },
+    {
+      "id": "liquica",
+      "name": "Liquiçá",
+      "category": "City in the country guide",
+      "neighborhood": "Timor-Leste",
+      "description": "a small district just to the west of Dili",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Timor-Leste",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": -8.683333,
+        "lng": 125.2
+      }
+    },
+    {
+      "id": "lospalos",
+      "name": "Lospalos",
+      "category": "City in the country guide",
+      "neighborhood": "Timor-Leste",
+      "description": "the capital of Lautém district",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Timor-Leste",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": -8.516667,
+        "lng": 127.033333
+      }
+    },
+    {
+      "id": "maliana",
+      "name": "Maliana",
+      "category": "City in the country guide",
+      "neighborhood": "Timor-Leste",
+      "description": "Timor-Leste's third largest city near the eastern Indonesian border",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Timor-Leste",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": -8.991667,
+        "lng": 125.219722
+      }
+    },
+    {
+      "id": "suai",
+      "name": "Suai",
+      "category": "City in the country guide",
+      "neighborhood": "Timor-Leste",
+      "description": "contains many traditional fishing villages dating back to Portuguese colonial times",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Timor-Leste",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": -9.3,
+        "lng": 125.25
+      }
+    },
+    {
+      "id": "nino_konis_santana_national_park",
+      "name": "Nino Konis Santana National Park",
+      "category": "Region in the country guide",
+      "neighborhood": "Timor-Leste",
+      "description": "Timor-Leste's first and only national park, a place rich in biodiversity (especially birds), indigenous culture, prehistoric rock art, and marine life (especially coral and coral fish). Includes the wetland-like Lake Ira Lalaro with estuarine crocodiles, Com Beach, a portion of the Coral Triangle, and the mystic, uninhabited Jaco Island",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Timor-Leste",
+        "region",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": -8.456,
+        "lng": 127.1734
+      }
+    },
+    {
+      "id": "north_coast",
+      "name": "North Coast",
+      "category": "Region in the country guide",
+      "neighborhood": "Timor-Leste",
+      "description": "Home to most of the Timor-Leste people, the North Coast is rich in cultural and historical attractions. The island of Atauro is famous for its dive sites",
+      "tips": [
+        "Check current local access, transport and opening details before setting out."
+      ],
+      "tags": [
+        "Timor-Leste",
+        "region",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country"
+    }
+  ],
+  "foods": [
+    {
+      "id": "batar_da_an",
+      "name": "batar da'an",
+      "category": "Local food",
+      "description": "batar da'an is listed as a local food in the cited cuisine reference. Recipes and ingredients vary by region and cook.",
+      "where_to_try": "Ask at local restaurants or markets; availability varies by region and season.",
+      "dietary_notes": "Ingredients and cross-contact vary by recipe and venue. Ask staff about allergens and preparation.",
+      "source_id": "sky_mate_editorial"
+    },
+    {
+      "id": "ikan_sabuko",
+      "name": "ikan sabuko",
+      "category": "Local food",
+      "description": "ikan sabuko is listed as a local food in the cited cuisine reference. Recipes and ingredients vary by region and cook.",
+      "where_to_try": "Ask at local restaurants or markets; availability varies by region and season.",
+      "dietary_notes": "Ingredients and cross-contact vary by recipe and venue. Ask staff about allergens and preparation.",
+      "source_id": "sky_mate_editorial"
+    },
+    {
+      "id": "tukir",
+      "name": "tukir",
+      "category": "Local food",
+      "description": "tukir is listed as a local food in the cited cuisine reference. Recipes and ingredients vary by region and cook.",
+      "where_to_try": "Ask at local restaurants or markets; availability varies by region and season.",
+      "dietary_notes": "Ingredients and cross-contact vary by recipe and venue. Ask staff about allergens and preparation.",
+      "source_id": "sky_mate_editorial"
+    },
+    {
+      "id": "katupa",
+      "name": "katupa",
+      "category": "Local food",
+      "description": "katupa is listed as a local food in the cited cuisine reference. Recipes and ingredients vary by region and cook.",
+      "where_to_try": "Ask at local restaurants or markets; availability varies by region and season.",
+      "dietary_notes": "Ingredients and cross-contact vary by recipe and venue. Ask staff about allergens and preparation.",
+      "source_id": "sky_mate_editorial"
+    },
+    {
+      "id": "fehuk",
+      "name": "fehuk",
+      "category": "Local food",
+      "description": "fehuk is listed as a local food in the cited cuisine reference. Recipes and ingredients vary by region and cook.",
+      "where_to_try": "Ask at local restaurants or markets; availability varies by region and season.",
+      "dietary_notes": "Ingredients and cross-contact vary by recipe and venue. Ask staff about allergens and preparation.",
+      "source_id": "sky_mate_editorial"
+    },
+    {
+      "id": "paun",
+      "name": "paun",
+      "category": "Local food",
+      "description": "paun is listed as a local food in the cited cuisine reference. Recipes and ingredients vary by region and cook.",
+      "where_to_try": "Ask at local restaurants or markets; availability varies by region and season.",
+      "dietary_notes": "Ingredients and cross-contact vary by recipe and venue. Ask staff about allergens and preparation.",
+      "source_id": "sky_mate_editorial"
+    },
+    {
+      "id": "bibinka",
+      "name": "bibinka",
+      "category": "Local food",
+      "description": "bibinka is listed as a local food in the cited cuisine reference. Recipes and ingredients vary by region and cook.",
+      "where_to_try": "Ask at local restaurants or markets; availability varies by region and season.",
+      "dietary_notes": "Ingredients and cross-contact vary by recipe and venue. Ask staff about allergens and preparation.",
+      "source_id": "sky_mate_editorial"
+    },
+    {
+      "id": "supu",
+      "name": "supu",
+      "category": "Local food",
+      "description": "supu is listed as a local food in the cited cuisine reference. Recipes and ingredients vary by region and cook.",
+      "where_to_try": "Ask at local restaurants or markets; availability varies by region and season.",
+      "dietary_notes": "Ingredients and cross-contact vary by recipe and venue. Ask staff about allergens and preparation.",
+      "source_id": "sky_mate_editorial"
+    }
+  ],
+  "phrases": [
+    {
+      "id": "phrase_hello",
+      "category": "Basics",
+      "english": "Hello",
+      "translated": "Ola / Elo",
+      "phonetic": " ",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_hello_informal",
+      "category": "Basics",
+      "english": "Hello. ( informal )",
+      "translated": "Oi",
+      "phonetic": " ",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_how_are_you",
+      "category": "Basics",
+      "english": "How are you?",
+      "translated": "Diak ka lai? / O di'ak ka lae?",
+      "phonetic": " ",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_fine_thank_you",
+      "category": "Basics",
+      "english": "Fine, thank you",
+      "translated": "Diak, obrigadu (m)/ obrigada (f)",
+      "phonetic": " ",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_what_is_your_name",
+      "category": "Basics",
+      "english": "What is your name?",
+      "translated": "Ita nia naran saida? / O nia naran sa?",
+      "phonetic": " ",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_my_name_is",
+      "category": "Basics",
+      "english": "My name is ______",
+      "translated": "Ha'u nia naran _____. / Men dak narana _____",
+      "phonetic": "Ha'u nia naran _____. / Men dak narana _____",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_please",
+      "category": "Basics",
+      "english": "Please",
+      "translated": "Ibrig./Favór ida",
+      "phonetic": "Ibrig./Favór ida",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_thank_you",
+      "category": "Basics",
+      "english": "Thank you",
+      "translated": "( Obrigadu (m), Obrigada (f) (barak.) )",
+      "phonetic": "Obrigadu (m), Obrigada (f) (barak.)",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_you_re_welcome",
+      "category": "Basics",
+      "english": "You're welcome",
+      "translated": "La iha buat ida. / Lalika temi",
+      "phonetic": "La iha buat ida. / Lalika temi",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_yes",
+      "category": "Basics",
+      "english": "Yes",
+      "translated": "Sin / Lo'os",
+      "phonetic": " ",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_excuse_me_getting_attention",
+      "category": "Basics",
+      "english": "Excuse me. ( getting attention )",
+      "translated": "Kolisensa.",
+      "phonetic": " ",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_excuse_me_begging_pardon",
+      "category": "Basics",
+      "english": "Excuse me. ( begging pardon )",
+      "translated": "Deskupa.",
+      "phonetic": " ",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    }
+  ],
+  "quizzes": [
+    {
+      "id": "timor_leste_country_quiz_v1",
+      "title": "Timor-Leste Places and Phrases Quiz",
+      "difficulty": "easy",
+      "questions": [
+        {
+          "id": "timor_leste_q01",
+          "question": "Which destination is described this way: the not-quite-bustling capital of Timor-Leste",
+          "options": [
+            "Dili",
+            "Baucau",
+            "Ermera",
+            "Gleno"
+          ],
+          "correct_index": 0,
+          "explanation": "Dili: the not-quite-bustling capital of Timor-Leste"
+        },
+        {
+          "id": "timor_leste_q02",
+          "question": "Which destination is described this way: the second largest city, known for its colonial architecture",
+          "options": [
+            "Gleno",
+            "Baucau",
+            "Liquiçá",
+            "Lospalos"
+          ],
+          "correct_index": 1,
+          "explanation": "Baucau: the second largest city, known for its colonial architecture"
+        },
+        {
+          "id": "timor_leste_q03",
+          "question": "Which destination is described this way: the once-former capital of the Timor-Leste community is situated in one of Timor's most beautiful highlands",
+          "options": [
+            "Gleno",
+            "Lospalos",
+            "Ermera",
+            "Maliana"
+          ],
+          "correct_index": 2,
+          "explanation": "Ermera: the once-former capital of the Timor-Leste community is situated in one of Timor's most beautiful highlands"
+        },
+        {
+          "id": "timor_leste_q04",
+          "question": "Which destination is described this way: the capital of the Ermera District situated in a beautiful valley",
+          "options": [
+            "Liquiçá",
+            "Lospalos",
+            "Suai",
+            "Gleno"
+          ],
+          "correct_index": 3,
+          "explanation": "Gleno: the capital of the Ermera District situated in a beautiful valley"
+        },
+        {
+          "id": "timor_leste_q05",
+          "question": "Which destination is described this way: a small district just to the west of Dili",
+          "options": [
+            "Liquiçá",
+            "Lospalos",
+            "Maliana",
+            "Suai"
+          ],
+          "correct_index": 0,
+          "explanation": "Liquiçá: a small district just to the west of Dili"
+        },
+        {
+          "id": "timor_leste_q06",
+          "question": "Which destination is described this way: the capital of Lautém district",
+          "options": [
+            "Suai",
+            "Lospalos",
+            "Nino Konis Santana National Park",
+            "Dili"
+          ],
+          "correct_index": 1,
+          "explanation": "Lospalos: the capital of Lautém district"
+        },
+        {
+          "id": "timor_leste_q07",
+          "question": "Which destination is described this way: Timor-Leste's third largest city near the eastern Indonesian border",
+          "options": [
+            "Suai",
+            "Dili",
+            "Maliana",
+            "Baucau"
+          ],
+          "correct_index": 2,
+          "explanation": "Maliana: Timor-Leste's third largest city near the eastern Indonesian border"
+        },
+        {
+          "id": "timor_leste_q08",
+          "question": "Which destination is described this way: contains many traditional fishing villages dating back to Portuguese colonial times",
+          "options": [
+            "Nino Konis Santana National Park",
+            "Dili",
+            "Ermera",
+            "Suai"
+          ],
+          "correct_index": 3,
+          "explanation": "Suai: contains many traditional fishing villages dating back to Portuguese colonial times"
+        },
+        {
+          "id": "timor_leste_q09",
+          "question": "Which destination is described this way: Timor-Leste's first and only national park, a place rich in biodiversity (especially birds), indigenous culture, prehistoric rock art, and marine life (especially coral and coral fish). Includes the wetland-like Lake Ira Lalaro with estuarine crocodiles, Com Beach, a portion of the Coral Triangle, and the mystic, uninhabited Jaco Island",
+          "options": [
+            "Nino Konis Santana National Park",
+            "Dili",
+            "Baucau",
+            "Ermera"
+          ],
+          "correct_index": 0,
+          "explanation": "Nino Konis Santana National Park: Timor-Leste's first and only national park, a place rich in biodiversity (especially birds), indigenous culture, prehistoric rock art, and marine life (especially coral and coral fish). Includes the wetland-like Lake Ira Lalaro with estuarine crocodiles, Com Beach, a portion of the Coral Triangle, and the mystic, uninhabited Jaco Island"
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "id": "fact_01",
+      "topic": "Country context",
+      "fact": "\"Timor\" is derived from timur , meaning \"east\" in Malay, and \"Leste\" is Portuguese for \"east\"—making the country's name literally \"East East\". Bordered by Indonesia to the west and separated from Australia by the Timor Sea, Timor-Leste is one of the world's youngest nations and the only sovereign Portuguese-speaking country in Asia"
+    },
+    {
+      "id": "fact_02",
+      "topic": "Country context",
+      "fact": "The eastern half of the island of Timor was a hub of Portuguese trade and influence from the 16th century, and Portugal formally established the eastern half of the island as a colony in 1702, leaving a lasting imprint on the country's architecture, language, and predominantly Catholic faith. During World War II , despite Portugal's neutrality, Japan occupied the territory from 1942 to 1945."
+    },
+    {
+      "id": "fact_03",
+      "topic": "Country context",
+      "fact": "Following the overthrow of Portugal's dictatorship during the Carnation Revolution in April 1974, Lisbon began a rapid decolonisation process and Timor-Leste declared independence on 28 November 1975. Just nine days later, Indonesian forces invaded on 7 December 1975, annexing the territory in July 1976 as the province of Timor Timur . Over the next 24 years of brutal occupation and forced"
+    },
+    {
+      "id": "fact_04",
+      "topic": "Country context",
+      "fact": "In a UN-supervised referendum on 30 August 1999, the population voted overwhelmingly for independence. In retaliation, pro-Indonesian militias backed by the Indonesian military unleashed a campaign of destruction and violence that displaced hundreds of thousands of people and destroyed nearly 70% of the country's infrastructure. An Australian-led UN peacekeeping force intervened to restore order,"
+    },
+    {
+      "id": "fact_05",
+      "topic": "Country context",
+      "fact": "Today, Timor-Leste remains one of Asia's youngest and poorest nations, facing high unemployment and lingering social challenges. The economy relies heavily on offshore oil and gas revenues via its Petroleum Fund, which is projected to deplete in the 2030s. While foreign aid and infrastructure partnerships—notably with Australia and China 's Belt and Road Initiative—have helped rebuild roads and"
+    },
+    {
+      "id": "fact_06",
+      "topic": "Country context",
+      "fact": "Timor-Leste has a tropical climate characterised by high temperatures, considerable humidity and distinct wet and dry seasons. However, climatic conditions vary considerably according to altitude and location. Coastal areas are generally hot throughout the year, while the mountainous interior, particularly around Mount Ramelau, can be significantly cooler"
+    },
+    {
+      "id": "fact_07",
+      "topic": "Country context",
+      "fact": "The rainy season generally lasts from December to May, while the dry season usually extends from June to November. These periods are approximate, as the timing and intensity of rainfall vary between regions and from year to year. Some southern areas receive rain for longer periods than the northern coast, and local microclimates are common in mountainous areas"
+    },
+    {
+      "id": "fact_08",
+      "topic": "Country context",
+      "fact": "In lowland and coastal areas, daytime temperatures frequently exceed 30 °C, while average temperatures are generally closer to the mid-20s °C. Nights are usually warmer near the coast, whereas temperatures in the highlands can drop considerably, especially during the dry season"
+    }
+  ],
+  "hotels": [
+    {
+      "id": "base_dili",
+      "name": "Suggested base area: Dili",
+      "neighborhood": "Dili",
+      "tier": "Area suggestion, not a hotel listing",
+      "price_night": "Rates and availability vary by property; check providers directly.",
+      "description": "Dili is one of the guide-listed cities to consider as a base. Compare location, transport and current reviews.",
+      "tips": "Verify current prices and availability with the property or booking provider."
+    },
+    {
+      "id": "base_baucau",
+      "name": "Suggested base area: Baucau",
+      "neighborhood": "Baucau",
+      "tier": "Area suggestion, not a hotel listing",
+      "price_night": "Rates and availability vary by property; check providers directly.",
+      "description": "Baucau is one of the guide-listed cities to consider as a base. Compare location, transport and current reviews.",
+      "tips": "Verify current prices and availability with the property or booking provider."
+    },
+    {
+      "id": "base_ermera",
+      "name": "Suggested base area: Ermera",
+      "neighborhood": "Ermera",
+      "tier": "Area suggestion, not a hotel listing",
+      "price_night": "Rates and availability vary by property; check providers directly.",
+      "description": "Ermera is one of the guide-listed cities to consider as a base. Compare location, transport and current reviews.",
+      "tips": "Verify current prices and availability with the property or booking provider."
+    }
+  ],
+  "airports": [],
+  "content_sources": [
+    {
+      "id": "wikivoyage_country",
+      "title": "Wikivoyage: Timor-Leste country guide and revision history",
+      "publisher": "Wikivoyage contributors",
+      "url": "https://en.wikivoyage.org/wiki/Timor-Leste",
+      "history_url": "https://en.wikivoyage.org/w/index.php?title=Timor-Leste&action=history",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "changes_made": "Selected entries and descriptions were shortened and structured into an offline guide.",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "wikivoyage_phrasebook",
+      "title": "Wikivoyage phrasebook: Tetum phrasebook",
+      "publisher": "Wikivoyage contributors",
+      "url": "https://en.wikivoyage.org/wiki/Tetum_phrasebook",
+      "history_url": "https://en.wikivoyage.org/w/index.php?title=Tetum_phrasebook&action=history",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "changes_made": "Selected phrasebook entries were shortened and structured for offline use.",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "image_dili",
+      "title": "Wikimedia Commons image: Dili 1943.jpg",
+      "publisher": "Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:Dili_1943.jpg",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "country_metadata_reference",
+      "title": "CountryInfo and pycountry reference data",
+      "publisher": "CountryInfo contributors; pycountry contributors",
+      "url": "https://github.com/porimol/countryinfo",
+      "history_url": "https://github.com/porimol/countryinfo/commits/main",
+      "license": "CountryInfo MIT; ISO reference values from pycountry",
+      "changes_made": "Country currency code, language code and timezone fields copied from packaged reference data; confirm before travel."
+    },
+    {
+      "id": "sky_mate_editorial",
+      "title": "SkyMate editorial food entries",
+      "publisher": "SkyMate",
+      "changes_made": "Original short food guide entries; descriptions avoid venue, price and recipe claims.",
+      "checked_on": "2026-12-10"
+    }
+  ]
+}

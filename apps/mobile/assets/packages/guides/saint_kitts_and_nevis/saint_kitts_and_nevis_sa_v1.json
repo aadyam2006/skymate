@@ -1,0 +1,656 @@
+{
+  "manifest": {
+    "package_id": "saint_kitts_and_nevis_sa_v1",
+    "destination_id": "saint_kitts_and_nevis",
+    "name": "Saint Kitts and Nevis",
+    "country": "Saint Kitts and Nevis",
+    "region": null,
+    "coverage_scope": "country",
+    "version": 4,
+    "schema_version": "1.0.0",
+    "created_at": "2026-12-10T00:00:00Z",
+    "size_bytes": 131072,
+    "checksum_sha256": "ffab882ec4f2f0ffe774c8e8561d9bebb191d8fed4b85492550062ea7262f713",
+    "checksum_file": "saint_kitts_and_nevis_sa_v1.sqlite",
+    "capabilities": {
+      "offline_fts": true,
+      "offline_maps": true,
+      "audio_phrases": false
+    },
+    "content_license": "CC BY-SA 4.0 for reused Wikivoyage text; see content_sources for attribution and history links."
+  },
+  "overview": {
+    "tagline": "Saint Kitts and Nevis: country-wide travel guide",
+    "summary": "Saint Kitts and Nevis are a pair of tropical islands in the Caribbean , about one-third of the way from Puerto Rico to Trinidad and Tobago . What is really remarkable on Saint Kitts and Nevis is the natural aspect. Many tropical birds which one rarely finds elsewhere are present in great concentration in the nature and there are also the famous monkeys which, it is said, were introduced by the pirates. It is called \"The Mother Colony of the West Indies\"",
+    "currency": {
+      "name": "East Caribbean Dollar",
+      "code": "XCD",
+      "symbol": "—",
+      "tipping_culture": "Tipping customs vary by service and region; check the bill and ask locally."
+    },
+    "language": "English",
+    "timezone": "UTC−04:00",
+    "emergency_numbers": {},
+    "cultural_dos_and_donts": {
+      "dos": [
+        "Follow posted guidance at cultural, religious and protected sites.",
+        "Ask permission before photographing people or private places."
+      ],
+      "donts": [
+        "Do not enter sacred, protected or private areas without permission.",
+        "Check current local travel and safety guidance before setting out."
+      ]
+    }
+  },
+  "landmarks": [
+    {
+      "id": "basseterre",
+      "name": "Basseterre",
+      "category": "City in the country guide",
+      "neighborhood": "Saint Kitts and Nevis",
+      "description": "Basseterre is listed as a destination in the country guide. Check current local visitor information before traveling.",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Saint Kitts and Nevis",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 17.298333,
+        "lng": -62.734167
+      },
+      "image_asset": "assets/packages/guides/saint_kitts_and_nevis/images/basseterre.webp",
+      "image_author": "J. Stephen Conn",
+      "image_license": "CC BY-SA 1.0",
+      "image_license_url": "https://creativecommons.org/licenses/by-sa/1.0",
+      "image_source_url": "https://commons.wikimedia.org/wiki/File:Basseterre.jpeg",
+      "image_credit": "J. Stephen Conn, CC BY-SA 1.0; “Basseterre.jpeg” — https://commons.wikimedia.org/wiki/File:Basseterre.jpeg; license: https://creativecommons.org/licenses/by-sa/1.0"
+    },
+    {
+      "id": "cayon",
+      "name": "Cayon",
+      "category": "City in the country guide",
+      "neighborhood": "Saint Kitts and Nevis",
+      "description": "Cayon is listed as a destination in the country guide. Check current local visitor information before traveling.",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Saint Kitts and Nevis",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 17.35,
+        "lng": -62.733333
+      }
+    },
+    {
+      "id": "charlestown",
+      "name": "Charlestown",
+      "category": "City in the country guide",
+      "neighborhood": "Saint Kitts and Nevis",
+      "description": "MISSING WIKILINK Charlestown",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Saint Kitts and Nevis",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 17.15,
+        "lng": -62.583333
+      }
+    },
+    {
+      "id": "dieppe_bay_town",
+      "name": "Dieppe Bay Town",
+      "category": "City in the country guide",
+      "neighborhood": "Saint Kitts and Nevis",
+      "description": "Dieppe Bay Town is listed as a destination in the country guide. Check current local visitor information before traveling.",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Saint Kitts and Nevis",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 17.35,
+        "lng": -62.733333
+      }
+    },
+    {
+      "id": "gingerland",
+      "name": "Gingerland",
+      "category": "City in the country guide",
+      "neighborhood": "Saint Kitts and Nevis",
+      "description": "Gingerland is listed as a destination in the country guide. Check current local visitor information before traveling.",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Saint Kitts and Nevis",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 17.1236,
+        "lng": -62.5611
+      }
+    },
+    {
+      "id": "newcastle",
+      "name": "Newcastle",
+      "category": "City in the country guide",
+      "neighborhood": "Saint Kitts and Nevis",
+      "description": "Newcastle is listed as a destination in the country guide. Check current local visitor information before traveling.",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Saint Kitts and Nevis",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 17.1236,
+        "lng": -62.5611
+      }
+    },
+    {
+      "id": "old_road_town",
+      "name": "Old Road Town",
+      "category": "City in the country guide",
+      "neighborhood": "Saint Kitts and Nevis",
+      "description": "Old Road Town is listed as a destination in the country guide. Check current local visitor information before traveling.",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Saint Kitts and Nevis",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 17.316667,
+        "lng": -62.8
+      }
+    },
+    {
+      "id": "sandy_point_town",
+      "name": "Sandy Point Town",
+      "category": "City in the country guide",
+      "neighborhood": "Saint Kitts and Nevis",
+      "description": "Sandy Point Town is listed as a destination in the country guide. Check current local visitor information before traveling.",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Saint Kitts and Nevis",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 17.35,
+        "lng": -62.833333
+      }
+    },
+    {
+      "id": "unesco_world_heritage",
+      "name": "UNESCO World Heritage",
+      "category": "Sight in the country guide",
+      "neighborhood": "Saint Kitts and Nevis",
+      "description": "Its strategic location made Saint Kitts a colonial hotspot and a focus point of European nations in their struggle for power over the West Indies islands. The colonial settlers rapidly expanded sugar plantations and imported African slaves, thus laying the foundations for the islands' colourful culture. Festivities, crafts and other displays of that culture are among the islands' main tourist attractions now, as are",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Saint Kitts and Nevis",
+        "sight",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "cross_channel_swim",
+      "name": "cross channel swim",
+      "category": "Experience in the country guide",
+      "neighborhood": "Saint Kitts and Nevis",
+      "description": "The Nevis to St Kitts cross channel swim , every year in March or April. A 2.6 mile / 4.1 km swim across \"The Narrows\". Must register in advance on the website . US$250 as of 2026",
+      "tips": [
+        "Check current local access, transport and opening details before setting out."
+      ],
+      "tags": [
+        "Saint Kitts and Nevis",
+        "experience",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country"
+    }
+  ],
+  "foods": [
+    {
+      "id": "goat_water",
+      "name": "goat water",
+      "category": "Local food",
+      "description": "goat water is listed as a local food in the cited cuisine reference. Recipes and ingredients vary by region and cook.",
+      "where_to_try": "Ask at local restaurants or markets; availability varies by region and season.",
+      "dietary_notes": "Ingredients and cross-contact vary by recipe and venue. Ask staff about allergens and preparation.",
+      "source_id": "sky_mate_editorial",
+      "image_asset": "assets/packages/guides/saint_kitts_and_nevis/images/goat_water.webp",
+      "image_author": "Cbeanstudies",
+      "image_license": "CC BY-SA 4.0",
+      "image_license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "image_source_url": "https://commons.wikimedia.org/wiki/File:Goat_Water.jpg",
+      "image_credit": "Cbeanstudies, CC BY-SA 4.0; “Goat Water.jpg” — https://commons.wikimedia.org/wiki/File:Goat_Water.jpg; license: https://creativecommons.org/licenses/by-sa/4.0"
+    },
+    {
+      "id": "fungi",
+      "name": "fungi",
+      "category": "Local food",
+      "description": "fungi is listed as a local food in the cited cuisine reference. Recipes and ingredients vary by region and cook.",
+      "where_to_try": "Ask at local restaurants or markets; availability varies by region and season.",
+      "dietary_notes": "Ingredients and cross-contact vary by recipe and venue. Ask staff about allergens and preparation.",
+      "source_id": "sky_mate_editorial"
+    },
+    {
+      "id": "saltfish",
+      "name": "saltfish",
+      "category": "Local food",
+      "description": "saltfish is listed as a local food in the cited cuisine reference. Recipes and ingredients vary by region and cook.",
+      "where_to_try": "Ask at local restaurants or markets; availability varies by region and season.",
+      "dietary_notes": "Ingredients and cross-contact vary by recipe and venue. Ask staff about allergens and preparation.",
+      "source_id": "sky_mate_editorial"
+    },
+    {
+      "id": "conch_water",
+      "name": "conch water",
+      "category": "Local food",
+      "description": "conch water is listed as a local food in the cited cuisine reference. Recipes and ingredients vary by region and cook.",
+      "where_to_try": "Ask at local restaurants or markets; availability varies by region and season.",
+      "dietary_notes": "Ingredients and cross-contact vary by recipe and venue. Ask staff about allergens and preparation.",
+      "source_id": "sky_mate_editorial"
+    },
+    {
+      "id": "stewed_saltfish",
+      "name": "stewed saltfish",
+      "category": "Local food",
+      "description": "stewed saltfish is listed as a local food in the cited cuisine reference. Recipes and ingredients vary by region and cook.",
+      "where_to_try": "Ask at local restaurants or markets; availability varies by region and season.",
+      "dietary_notes": "Ingredients and cross-contact vary by recipe and venue. Ask staff about allergens and preparation.",
+      "source_id": "sky_mate_editorial"
+    },
+    {
+      "id": "black_pudding",
+      "name": "black pudding",
+      "category": "Local food",
+      "description": "black pudding is listed as a local food in the cited cuisine reference. Recipes and ingredients vary by region and cook.",
+      "where_to_try": "Ask at local restaurants or markets; availability varies by region and season.",
+      "dietary_notes": "Ingredients and cross-contact vary by recipe and venue. Ask staff about allergens and preparation.",
+      "source_id": "sky_mate_editorial"
+    },
+    {
+      "id": "sugar_cake",
+      "name": "sugar cake",
+      "category": "Local food",
+      "description": "sugar cake is listed as a local food in the cited cuisine reference. Recipes and ingredients vary by region and cook.",
+      "where_to_try": "Ask at local restaurants or markets; availability varies by region and season.",
+      "dietary_notes": "Ingredients and cross-contact vary by recipe and venue. Ask staff about allergens and preparation.",
+      "source_id": "sky_mate_editorial"
+    },
+    {
+      "id": "johnny_cake",
+      "name": "johnny cake",
+      "category": "Local food",
+      "description": "johnny cake is listed as a local food in the cited cuisine reference. Recipes and ingredients vary by region and cook.",
+      "where_to_try": "Ask at local restaurants or markets; availability varies by region and season.",
+      "dietary_notes": "Ingredients and cross-contact vary by recipe and venue. Ask staff about allergens and preparation.",
+      "source_id": "sky_mate_editorial"
+    }
+  ],
+  "phrases": [
+    {
+      "id": "phrase_ai_ay",
+      "category": "Travel basics",
+      "english": "ai, ay",
+      "translated": "like 'eye': baile",
+      "phonetic": "baile",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_ei_ey",
+      "category": "Travel basics",
+      "english": "ei, ey",
+      "translated": "like 'ay' in \"say\": reina, rey.",
+      "phonetic": "reina, rey",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_don_t_smoke",
+      "category": "Basics",
+      "english": "DON'T SMOKE",
+      "translated": "No fumar/fume",
+      "phonetic": "noh foo-MAHR/FOO-meh",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_leave_me_alone",
+      "category": "Problems",
+      "english": "Leave me alone",
+      "translated": "Déjame en paz.",
+      "phonetic": "DEH-hah-meh ehn PAHS",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_don_t_touch_me",
+      "category": "Problems",
+      "english": "Don't touch me!",
+      "translated": "¡No me toques!",
+      "phonetic": "noh meh TOH-kehs!",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_i_ll_call_the_police",
+      "category": "Problems",
+      "english": "I'll call the police",
+      "translated": "Llamaré a la policía.",
+      "phonetic": "yah-mah-REH ah lah poh-lee-SEE-ah",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_stop_thief",
+      "category": "Problems",
+      "english": "Stop! Thief!",
+      "translated": "¡Alto, ladrón!",
+      "phonetic": "AHL-toh, lah-DROHN!",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_i_need_help",
+      "category": "Problems",
+      "english": "I need help",
+      "translated": "Necesito ayuda.",
+      "phonetic": "neh-seh-SEE-toh ah-YOO-dah",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_it_s_an_emergency",
+      "category": "Problems",
+      "english": "It's an emergency",
+      "translated": "Es una emergencia.",
+      "phonetic": "ehs OO-nah eh-mehr-HEHN-syah",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_i_m_lost",
+      "category": "Problems",
+      "english": "I'm lost",
+      "translated": "Estoy perdido/a",
+      "phonetic": "ehs-TOY pehr-DEE-doh/dah",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_i_lost_my_purse_handbag",
+      "category": "Problems",
+      "english": "I lost my purse/handbag",
+      "translated": "Perdí mi bolsa/bolso/cartera.",
+      "phonetic": "pehr-DEE mee BOHL-sah / BOHL-soh / kahr-TEH-rah",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_i_lost_my_wallet",
+      "category": "Problems",
+      "english": "I lost my wallet",
+      "translated": "Perdí la cartera/billetera.",
+      "phonetic": "pehr-DEE lah kahr-TEH-rah / bee-yeh-TEH-rah",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    }
+  ],
+  "quizzes": [
+    {
+      "id": "saint_kitts_and_nevis_country_quiz_v1",
+      "title": "Saint Kitts and Nevis Places and Phrases Quiz",
+      "difficulty": "easy",
+      "questions": [
+        {
+          "id": "saint_kitts_and_nevis_q01",
+          "question": "Which destination is described this way: Basseterre is listed as a destination in the country guide. Check current local visitor information before traveling.",
+          "options": [
+            "Basseterre",
+            "Cayon",
+            "Charlestown",
+            "Dieppe Bay Town"
+          ],
+          "correct_index": 0,
+          "explanation": "Basseterre: Basseterre is listed as a destination in the country guide. Check current local visitor information before traveling."
+        },
+        {
+          "id": "saint_kitts_and_nevis_q02",
+          "question": "Which destination is described this way: Cayon is listed as a destination in the country guide. Check current local visitor information before traveling.",
+          "options": [
+            "Dieppe Bay Town",
+            "Cayon",
+            "Gingerland",
+            "Newcastle"
+          ],
+          "correct_index": 1,
+          "explanation": "Cayon: Cayon is listed as a destination in the country guide. Check current local visitor information before traveling."
+        },
+        {
+          "id": "saint_kitts_and_nevis_q03",
+          "question": "Which destination is described this way: MISSING WIKILINK Charlestown",
+          "options": [
+            "Dieppe Bay Town",
+            "Newcastle",
+            "Charlestown",
+            "Old Road Town"
+          ],
+          "correct_index": 2,
+          "explanation": "Charlestown: MISSING WIKILINK Charlestown"
+        },
+        {
+          "id": "saint_kitts_and_nevis_q04",
+          "question": "Which destination is described this way: Dieppe Bay Town is listed as a destination in the country guide. Check current local visitor information before traveling.",
+          "options": [
+            "Gingerland",
+            "Newcastle",
+            "Sandy Point Town",
+            "Dieppe Bay Town"
+          ],
+          "correct_index": 3,
+          "explanation": "Dieppe Bay Town: Dieppe Bay Town is listed as a destination in the country guide. Check current local visitor information before traveling."
+        },
+        {
+          "id": "saint_kitts_and_nevis_q05",
+          "question": "Which destination is described this way: Gingerland is listed as a destination in the country guide. Check current local visitor information before traveling.",
+          "options": [
+            "Gingerland",
+            "Newcastle",
+            "Old Road Town",
+            "Sandy Point Town"
+          ],
+          "correct_index": 0,
+          "explanation": "Gingerland: Gingerland is listed as a destination in the country guide. Check current local visitor information before traveling."
+        },
+        {
+          "id": "saint_kitts_and_nevis_q06",
+          "question": "Which destination is described this way: Newcastle is listed as a destination in the country guide. Check current local visitor information before traveling.",
+          "options": [
+            "Sandy Point Town",
+            "Newcastle",
+            "UNESCO World Heritage",
+            "Basseterre"
+          ],
+          "correct_index": 1,
+          "explanation": "Newcastle: Newcastle is listed as a destination in the country guide. Check current local visitor information before traveling."
+        },
+        {
+          "id": "saint_kitts_and_nevis_q07",
+          "question": "Which destination is described this way: Old Road Town is listed as a destination in the country guide. Check current local visitor information before traveling.",
+          "options": [
+            "Sandy Point Town",
+            "Basseterre",
+            "Old Road Town",
+            "Cayon"
+          ],
+          "correct_index": 2,
+          "explanation": "Old Road Town: Old Road Town is listed as a destination in the country guide. Check current local visitor information before traveling."
+        },
+        {
+          "id": "saint_kitts_and_nevis_q08",
+          "question": "Which destination is described this way: Sandy Point Town is listed as a destination in the country guide. Check current local visitor information before traveling.",
+          "options": [
+            "UNESCO World Heritage",
+            "Basseterre",
+            "Charlestown",
+            "Sandy Point Town"
+          ],
+          "correct_index": 3,
+          "explanation": "Sandy Point Town: Sandy Point Town is listed as a destination in the country guide. Check current local visitor information before traveling."
+        },
+        {
+          "id": "saint_kitts_and_nevis_q09",
+          "question": "Which destination is described this way: Its strategic location made Saint Kitts a colonial hotspot and a focus point of European nations in their struggle for power over the West Indies islands. The colonial settlers rapidly expanded sugar plantations and imported African slaves, thus laying the foundations for the islands' colourful culture. Festivities, crafts and other displays of that culture are among the islands' main tourist attractions now, as are",
+          "options": [
+            "UNESCO World Heritage",
+            "Basseterre",
+            "Cayon",
+            "Charlestown"
+          ],
+          "correct_index": 0,
+          "explanation": "UNESCO World Heritage: Its strategic location made Saint Kitts a colonial hotspot and a focus point of European nations in their struggle for power over the West Indies islands. The colonial settlers rapidly expanded sugar plantations and imported African slaves, thus laying the foundations for the islands' colourful culture. Festivities, crafts and other displays of that culture are among the islands' main tourist attractions now, as are"
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "id": "fact_01",
+      "topic": "Country context",
+      "fact": "As if it were the custom in the Caribbean, Saint Kitts and Nevis changed hands many times between English and French, which has left it a heritage of cities with names from both countries. Conversely, the architecture in the island nation is very British (Victorian style) with driving on the left and especially in downtown Basseterre: Circus Place, the reproduction of the 'Berkeley Memorial Clock'"
+    },
+    {
+      "id": "fact_02",
+      "topic": "Country context",
+      "fact": "The islands became an associated state of the United Kingdom with full internal autonomy in 1967. The island of Anguilla rebelled and was allowed to secede in 1971. Saint Kitts and Nevis achieved independence in 1983. In 1998, a vote in Nevis on a referendum to separate from Saint Kitts fell short of the two-thirds majority needed"
+    },
+    {
+      "id": "fact_03",
+      "topic": "Country context",
+      "fact": "There are also several ancient British fortifications which have been restored with minutiae and reproducing the tiniest details of original construction. Saint Kitts and Nevis will be called to be developed in the near future, in fact many projects are in progress or completion, notably vast dockings to accommodate the largest liners and cruisers with terminals, loading docks, etc"
+    },
+    {
+      "id": "fact_04",
+      "topic": "Country context",
+      "fact": "A road permits going to the southeast end of Saint Kitts (Turtle Beach) where one feels that a certain febrility in the air will make of this part of the island an appreciated place. Indeed, one has only to take a little adventure in the underwoods with some fruit in hand to see oneself quite soon surrounded by monkeys coming gently to meet one to get fed. For the inhabitants of the islands, on"
+    },
+    {
+      "id": "fact_05",
+      "topic": "Country context",
+      "fact": "Tropical tempered by constant sea breezes; little seasonal temperature variation; rainy season (May to November)"
+    },
+    {
+      "id": "fact_06",
+      "topic": "Country context",
+      "fact": "With coastlines in the shape of a baseball bat and ball, the two volcanic islands are separated by a three km wide channel called The Narrows; on the southern tip of long, baseball bat-shaped Saint Kitts lies the Great Salt Pond; Nevis Peak sits in the centre of its almost circular namesake island and its ball shape complements that of its sister island. The highest point is Mount Liamuiga (Saint"
+    }
+  ],
+  "hotels": [
+    {
+      "id": "base_basseterre",
+      "name": "Suggested base area: Basseterre",
+      "neighborhood": "Basseterre",
+      "tier": "Area suggestion, not a hotel listing",
+      "price_night": "Rates and availability vary by property; check providers directly.",
+      "description": "Basseterre is one of the guide-listed cities to consider as a base. Compare location, transport and current reviews.",
+      "tips": "Verify current prices and availability with the property or booking provider."
+    },
+    {
+      "id": "base_cayon",
+      "name": "Suggested base area: Cayon",
+      "neighborhood": "Cayon",
+      "tier": "Area suggestion, not a hotel listing",
+      "price_night": "Rates and availability vary by property; check providers directly.",
+      "description": "Cayon is one of the guide-listed cities to consider as a base. Compare location, transport and current reviews.",
+      "tips": "Verify current prices and availability with the property or booking provider."
+    },
+    {
+      "id": "base_charlestown",
+      "name": "Suggested base area: Charlestown",
+      "neighborhood": "Charlestown",
+      "tier": "Area suggestion, not a hotel listing",
+      "price_night": "Rates and availability vary by property; check providers directly.",
+      "description": "Charlestown is one of the guide-listed cities to consider as a base. Compare location, transport and current reviews.",
+      "tips": "Verify current prices and availability with the property or booking provider."
+    }
+  ],
+  "airports": [],
+  "content_sources": [
+    {
+      "id": "wikivoyage_country",
+      "title": "Wikivoyage: Saint Kitts and Nevis country guide and revision history",
+      "publisher": "Wikivoyage contributors",
+      "url": "https://en.wikivoyage.org/wiki/Saint_Kitts_and_Nevis",
+      "history_url": "https://en.wikivoyage.org/w/index.php?title=Saint_Kitts_and_Nevis&action=history",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "changes_made": "Selected entries and descriptions were shortened and structured into an offline guide.",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "wikivoyage_phrasebook",
+      "title": "Wikivoyage phrasebook: Spanish phrasebook",
+      "publisher": "Wikivoyage contributors",
+      "url": "https://en.wikivoyage.org/wiki/Spanish_phrasebook",
+      "history_url": "https://en.wikivoyage.org/w/index.php?title=Spanish_phrasebook&action=history",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "changes_made": "Selected phrasebook entries were shortened and structured for offline use.",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "image_basseterre",
+      "title": "Wikimedia Commons image: Basseterre.jpeg",
+      "publisher": "Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:Basseterre.jpeg",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "country_metadata_reference",
+      "title": "CountryInfo and pycountry reference data",
+      "publisher": "CountryInfo contributors; pycountry contributors",
+      "url": "https://github.com/porimol/countryinfo",
+      "history_url": "https://github.com/porimol/countryinfo/commits/main",
+      "license": "CountryInfo MIT; ISO reference values from pycountry",
+      "changes_made": "Country currency code, language code and timezone fields copied from packaged reference data; confirm before travel."
+    },
+    {
+      "id": "image_goat_water",
+      "title": "Wikimedia Commons image: Goat Water.jpg",
+      "publisher": "Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:Goat_Water.jpg",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "sky_mate_editorial",
+      "title": "SkyMate editorial food entries",
+      "publisher": "SkyMate",
+      "changes_made": "Original short food guide entries; descriptions avoid venue, price and recipe claims.",
+      "checked_on": "2026-12-10"
+    }
+  ]
+}

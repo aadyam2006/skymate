@@ -1,0 +1,845 @@
+{
+  "manifest": {
+    "package_id": "netherlands_nl_v1",
+    "destination_id": "netherlands",
+    "name": "Netherlands",
+    "country": "Netherlands",
+    "version": 3,
+    "schema_version": "1.0.0",
+    "created_at": "2026-12-10T00:00:00Z",
+    "size_bytes": 135168,
+    "checksum_sha256": "65f0f80edad150953f9e811ea0c480fed874e48cb8e18931c76e021ba7bdb3c8",
+    "checksum_file": "netherlands_nl_v1.sqlite",
+    "coverage_scope": "country",
+    "capabilities": {
+      "offline_fts": true,
+      "offline_maps": true,
+      "audio_phrases": false
+    }
+  },
+  "overview": {
+    "tagline": "Canal cities, modern architecture, coastal landscapes and approachable regional food.",
+    "summary": "A country-level starter guide to the European Netherlands. The Kingdom of the Netherlands also includes Caribbean countries and territories that are not covered in this pack. Distances are compact compared with many countries, but bike traffic, weather and transit conditions still require attention. Dutch is the national language; English is widely used in many visitor settings, but this is not universal.",
+    "currency": {
+      "name": "Euro",
+      "code": "EUR",
+      "symbol": "€",
+      "tipping_culture": "Tipping is optional and practices vary. Service charges are usually shown in prices; check the bill and use your judgment rather than assuming a fixed percentage."
+    },
+    "language": "Dutch is the national language; Frisian also has official status in Friesland. English is widely understood in many visitor locations. The phrase guide uses standard Netherlands Dutch and marks formal or informal forms where useful.",
+    "timezone": "The European Netherlands uses Central European Time and observes daylight saving seasonally. Confirm local time for travel.",
+    "emergency_numbers": {
+      "national_emergency": "112 (Police, Fire or Ambulance)",
+      "note": "Use for urgent situations where immediate help is needed."
+    },
+    "getting_around": "The Netherlands has dense rail, tram, metro, bus and ferry networks, plus extensive cycling infrastructure. Check current operator schedules and disruption notices. Watch carefully for bicycles when walking and crossing streets.",
+    "travel_permits": "Entry requirements depend on nationality and itinerary; check current Dutch and Schengen guidance. Museums, parks, events and protected landscapes can use timed entry, seasonal schedules or local access rules.",
+    "cultural_dos_and_donts": {
+      "dos": [
+        "Look both ways for bicycles and follow marked crossings.",
+        "Keep to the correct side of shared paths and walkways; do not stop in cycle lanes.",
+        "Ask permission before photographing people, private homes or sensitive sites.",
+        "Ask venues about allergens and cross-contact.",
+        "Use official transit, weather and protected-area notices for current access."
+      ],
+      "donts": [
+        "Do not walk in cycle lanes or step into a cycle path without checking.",
+        "Do not photograph people in sensitive settings without consent.",
+        "Do not feed wildlife or leave marked paths in protected areas.",
+        "Do not assume that all parts of the Kingdom use the same local rules or transport systems.",
+        "Do not rely on old screenshots for transit disruptions, museum hours or seasonal access."
+      ]
+    }
+  },
+  "landmarks": [
+    {
+      "id": "amsterdam_canal_ring",
+      "name": "Canal Ring of Amsterdam",
+      "category": "Historic canal district",
+      "description": "A UNESCO-listed canal district around Amsterdam’s historic centre, best explored on foot, by transit or through licensed boat operators.",
+      "neighborhood": "Amsterdam, North Holland",
+      "coordinates": {
+        "lat": 52.3667,
+        "lng": 4.9
+      },
+      "estimated_duration_hours": 3,
+      "tips": [
+        "Respect residents and quiet hours; check current canal cruise and museum schedules.",
+        "Check official access, transport and opening details before travelling."
+      ],
+      "tags": [
+        "Amsterdam",
+        "Historic canal district"
+      ],
+      "source_id": "unesco_netherlands",
+      "image_asset": "assets/packages/guides/netherlands/images/amsterdam_canal_ring.webp",
+      "image_author": "User:hugolingeman",
+      "image_license": "CC BY-SA 3.0",
+      "image_license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "image_source_url": "https://commons.wikimedia.org/wiki/File:Singel_Amsterdam.jpeg",
+      "image_credit": "User:hugolingeman, CC BY-SA 3.0; “Singel Amsterdam.jpeg” — https://commons.wikimedia.org/wiki/File:Singel_Amsterdam.jpeg; license: https://creativecommons.org/licenses/by-sa/3.0"
+    },
+    {
+      "id": "kinderdijk",
+      "name": "Kinderdijk windmills",
+      "category": "Water-management heritage landscape",
+      "description": "A UNESCO-listed network of historic windmills and water-management works.",
+      "neighborhood": "South Holland",
+      "coordinates": {
+        "lat": 51.8833,
+        "lng": 4.6333
+      },
+      "estimated_duration_hours": 3,
+      "tips": [
+        "Check official site opening and boat schedules; stay on public paths.",
+        "Check official access, transport and opening details before travelling."
+      ],
+      "tags": [
+        "South Holland",
+        "Water-management heritage landscape"
+      ],
+      "source_id": "unesco_netherlands"
+    },
+    {
+      "id": "rotterdam",
+      "name": "Rotterdam city centre and harbour",
+      "category": "Modern city and port",
+      "description": "A modern architectural city with a major port, museums and public transport.",
+      "neighborhood": "South Holland",
+      "coordinates": {
+        "lat": 51.9244,
+        "lng": 4.4777
+      },
+      "estimated_duration_hours": 3,
+      "tips": [
+        "Check venue hours and transit notices; follow pedestrian and cycling markings.",
+        "Check official access, transport and opening details before travelling."
+      ],
+      "tags": [
+        "South Holland",
+        "Modern city and port"
+      ],
+      "source_id": "holland_tourism"
+    },
+    {
+      "id": "utrecht",
+      "name": "Utrecht canals and historic centre",
+      "category": "Historic city centre",
+      "description": "A university city with historic canals, wharf cellars and a central cathedral tower.",
+      "neighborhood": "Utrecht",
+      "coordinates": {
+        "lat": 52.0907,
+        "lng": 5.1214
+      },
+      "estimated_duration_hours": 3,
+      "tips": [
+        "Watch for bicycles on narrow streets and check tower or museum booking details.",
+        "Check official access, transport and opening details before travelling."
+      ],
+      "tags": [
+        "Utrecht",
+        "Historic city centre"
+      ],
+      "source_id": "holland_tourism"
+    },
+    {
+      "id": "delft",
+      "name": "Delft historic centre",
+      "category": "Historic town",
+      "description": "A compact historic centre known for canals, market squares and blue-and-white ceramics.",
+      "neighborhood": "South Holland",
+      "coordinates": {
+        "lat": 52.0116,
+        "lng": 4.3571
+      },
+      "estimated_duration_hours": 3,
+      "tips": [
+        "Use marked pedestrian routes and check church and museum hours.",
+        "Check official access, transport and opening details before travelling."
+      ],
+      "tags": [
+        "South Holland",
+        "Historic town"
+      ],
+      "source_id": "holland_tourism"
+    },
+    {
+      "id": "the_hague",
+      "name": "The Hague city centre and Mauritshuis",
+      "category": "Government and museum district",
+      "description": "The seat of Dutch government, with museums, civic sites and links to the coast.",
+      "neighborhood": "South Holland",
+      "coordinates": {
+        "lat": 52.0809,
+        "lng": 4.3113
+      },
+      "estimated_duration_hours": 3,
+      "tips": [
+        "Check museum reservations and current tram service.",
+        "Check official access, transport and opening details before travelling."
+      ],
+      "tags": [
+        "South Holland",
+        "Government and museum district"
+      ],
+      "source_id": "holland_tourism"
+    },
+    {
+      "id": "wadden_sea",
+      "name": "Wadden Sea coast",
+      "category": "Intertidal protected landscape",
+      "description": "A large intertidal landscape shared by several countries and listed by UNESCO; access and wildlife protections vary by location.",
+      "neighborhood": "Friesland and North Holland",
+      "coordinates": {
+        "lat": 53.4,
+        "lng": 5.3
+      },
+      "estimated_duration_hours": 3,
+      "tips": [
+        "Use authorized guides for mudflat walks and check tide, weather and nature rules.",
+        "Check official access, transport and opening details before travelling."
+      ],
+      "tags": [
+        "Friesland and North Holland",
+        "Intertidal protected landscape"
+      ],
+      "source_id": "unesco_netherlands"
+    },
+    {
+      "id": "hoge_veluwe",
+      "name": "Hoge Veluwe National Park",
+      "category": "National park and landscape",
+      "description": "A national park combining heath, woodland and sand landscapes with designated paths and visitor facilities.",
+      "neighborhood": "Gelderland",
+      "coordinates": {
+        "lat": 52.0833,
+        "lng": 5.8167
+      },
+      "estimated_duration_hours": 3,
+      "tips": [
+        "Check current entry, bicycle availability and park rules before visiting.",
+        "Check official access, transport and opening details before travelling."
+      ],
+      "tags": [
+        "Gelderland",
+        "National park and landscape"
+      ],
+      "source_id": "holland_tourism"
+    },
+    {
+      "id": "texel",
+      "name": "Texel island",
+      "category": "Wadden island and nature area",
+      "description": "A Wadden island with dunes, beaches and villages, reached by ferry from the mainland.",
+      "neighborhood": "North Holland",
+      "coordinates": {
+        "lat": 53.0833,
+        "lng": 4.8
+      },
+      "estimated_duration_hours": 3,
+      "tips": [
+        "Check ferry schedules, nature-area closures and local cycling conditions.",
+        "Check official access, transport and opening details before travelling."
+      ],
+      "tags": [
+        "North Holland",
+        "Wadden island and nature area"
+      ],
+      "source_id": "holland_tourism"
+    },
+    {
+      "id": "maastricht",
+      "name": "Maastricht historic centre",
+      "category": "Historic city",
+      "description": "A southern city with Roman remains, historic squares and a distinct border-region setting.",
+      "neighborhood": "Limburg",
+      "coordinates": {
+        "lat": 50.8514,
+        "lng": 5.6909
+      },
+      "estimated_duration_hours": 3,
+      "tips": [
+        "Check museum and cave tour access; reserve specialist tours ahead.",
+        "Check official access, transport and opening details before travelling."
+      ],
+      "tags": [
+        "Limburg",
+        "Historic city"
+      ],
+      "source_id": "holland_tourism"
+    },
+    {
+      "id": "giethoorn",
+      "name": "Giethoorn and Weerribben-Wieden",
+      "category": "Village and wetland landscape",
+      "description": "A village and wetland region with narrow waterways and small footbridges.",
+      "neighborhood": "Overijssel",
+      "coordinates": {
+        "lat": 52.74,
+        "lng": 6.08
+      },
+      "estimated_duration_hours": 3,
+      "tips": [
+        "Book boats with responsible operators and keep clear of private property.",
+        "Check official access, transport and opening details before travelling."
+      ],
+      "tags": [
+        "Overijssel",
+        "Village and wetland landscape"
+      ],
+      "source_id": "holland_tourism"
+    },
+    {
+      "id": "zaanse_schans",
+      "name": "Zaanse Schans",
+      "category": "Historic windmill and craft area",
+      "description": "An open-air heritage area with historic windmills and craft demonstrations near Zaandam.",
+      "neighborhood": "North Holland",
+      "coordinates": {
+        "lat": 52.473,
+        "lng": 4.816
+      },
+      "estimated_duration_hours": 3,
+      "tips": [
+        "Check official opening details and visitor guidance; be considerate around homes.",
+        "Check official access, transport and opening details before travelling."
+      ],
+      "tags": [
+        "North Holland",
+        "Historic windmill and craft area"
+      ],
+      "source_id": "holland_tourism"
+    }
+  ],
+  "foods": [
+    {
+      "id": "stroopwafel",
+      "name": "Stroopwafel",
+      "category": "Syrup waffle",
+      "description": "Two thin waffles joined with a caramel-like syrup filling, often served fresh at markets.",
+      "where_to_try": "Bakeries and street markets.",
+      "dietary_notes": "Usually contains gluten, dairy and may contain egg; check ingredients.",
+      "source_id": "iamsterdam_food",
+      "image_asset": "assets/packages/guides/netherlands/images/stroopwafel.webp",
+      "image_author": "Andy Mabbett",
+      "image_license": "CC BY-SA 3.0",
+      "image_license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "image_source_url": "https://commons.wikimedia.org/wiki/File:Stroopwafel_making_07.jpg",
+      "image_credit": "Andy Mabbett, CC BY-SA 3.0; “Stroopwafel making 07.jpg” — https://commons.wikimedia.org/wiki/File:Stroopwafel_making_07.jpg; license: https://creativecommons.org/licenses/by-sa/3.0"
+    },
+    {
+      "id": "bitterballen",
+      "name": "Bitterballen",
+      "category": "Fried savoury snack",
+      "description": "Crisp crumbed balls filled with thick ragout, commonly served with mustard.",
+      "where_to_try": "Cafes and bars; fillings vary.",
+      "dietary_notes": "Usually contains meat, gluten and may contain dairy; ask about ingredients.",
+      "source_id": "iamsterdam_food"
+    },
+    {
+      "id": "haring",
+      "name": "Haring / broodje haring",
+      "category": "Fish snack",
+      "description": "Dutch-style cured herring served with onions and pickles, sometimes in a soft roll.",
+      "where_to_try": "Fish stalls and markets; availability can be seasonal.",
+      "dietary_notes": "Contains fish; ask about preparation and cross-contact.",
+      "source_id": "iamsterdam_food"
+    },
+    {
+      "id": "kibbeling",
+      "name": "Kibbeling",
+      "category": "Fried fish",
+      "description": "Bite-sized battered white fish, often served with a sauce.",
+      "where_to_try": "Fish stalls and markets.",
+      "dietary_notes": "Contains fish and commonly gluten; ask about shared fryer oil.",
+      "source_id": "iamsterdam_food"
+    },
+    {
+      "id": "stamppot",
+      "name": "Stamppot",
+      "category": "Potato and vegetable dish",
+      "description": "Mashed potatoes combined with vegetables such as kale or sauerkraut; toppings vary.",
+      "where_to_try": "Restaurants and winter menus.",
+      "dietary_notes": "May include sausage, meat gravy and dairy; check ingredients.",
+      "source_id": "workinnl_cuisine"
+    },
+    {
+      "id": "erwtensoep",
+      "name": "Erwtensoep / snert",
+      "category": "Pea soup",
+      "description": "Thick split-pea soup, often cooked with vegetables and smoked sausage.",
+      "where_to_try": "Cafes and winter menus.",
+      "dietary_notes": "Often contains pork and may contain celery; ask about stock.",
+      "source_id": "workinnl_cuisine"
+    },
+    {
+      "id": "poffertjes",
+      "name": "Poffertjes",
+      "category": "Mini pancakes",
+      "description": "Small fluffy pancakes commonly served with butter and powdered sugar.",
+      "where_to_try": "Pancake houses and market stalls.",
+      "dietary_notes": "Usually contains gluten, egg and dairy.",
+      "source_id": "iamsterdam_food"
+    },
+    {
+      "id": "pannenkoeken",
+      "name": "Dutch pannenkoeken",
+      "category": "Pancake",
+      "description": "Large thin pancakes with sweet or savoury toppings.",
+      "where_to_try": "Pancake restaurants.",
+      "dietary_notes": "Contains gluten and often egg or dairy; toppings vary.",
+      "source_id": "workinnl_cuisine"
+    },
+    {
+      "id": "dutch_cheese",
+      "name": "Dutch cheeses",
+      "category": "Cheese",
+      "description": "A broad range of Dutch cheeses, including styles associated with Gouda and Edam.",
+      "where_to_try": "Cheese shops and markets.",
+      "dietary_notes": "Contains dairy; check milk and allergen details.",
+      "source_id": "workinnl_cuisine"
+    },
+    {
+      "id": "oliebol",
+      "name": "Oliebol",
+      "category": "Fried sweet dough",
+      "description": "A fried dough ball commonly sold around the winter holiday season, sometimes with raisins.",
+      "where_to_try": "Seasonal stalls and bakeries.",
+      "dietary_notes": "Usually contains gluten and may contain egg, dairy or raisins.",
+      "source_id": "workinnl_cuisine"
+    }
+  ],
+  "phrases": [
+    {
+      "id": "nl_phrase_01",
+      "category": "Dutch",
+      "english": "Hello",
+      "translated": "Hallo",
+      "phonetic": "",
+      "context_tip": "Neutral everyday greeting."
+    },
+    {
+      "id": "nl_phrase_02",
+      "category": "Dutch",
+      "english": "Hi",
+      "translated": "Hoi",
+      "phonetic": "",
+      "context_tip": "Informal greeting."
+    },
+    {
+      "id": "nl_phrase_03",
+      "category": "Dutch",
+      "english": "Good morning",
+      "translated": "Goedemorgen",
+      "phonetic": "",
+      "context_tip": "Common morning greeting."
+    },
+    {
+      "id": "nl_phrase_04",
+      "category": "Dutch",
+      "english": "Good afternoon",
+      "translated": "Goedemiddag",
+      "phonetic": "",
+      "context_tip": "Common daytime greeting."
+    },
+    {
+      "id": "nl_phrase_05",
+      "category": "Dutch",
+      "english": "Goodbye",
+      "translated": "Tot ziens",
+      "phonetic": "",
+      "context_tip": "Polite farewell."
+    },
+    {
+      "id": "nl_phrase_06",
+      "category": "Dutch",
+      "english": "Please / here you are (formal)",
+      "translated": "Alstublieft",
+      "phonetic": "",
+      "context_tip": "Formal form; can mean please or here you are, depending on context."
+    },
+    {
+      "id": "nl_phrase_07",
+      "category": "Dutch",
+      "english": "Please / here you are (informal)",
+      "translated": "Alsjeblieft",
+      "phonetic": "",
+      "context_tip": "Informal form; context determines whether it means please or here you are."
+    },
+    {
+      "id": "nl_phrase_08",
+      "category": "Dutch",
+      "english": "Thank you (formal)",
+      "translated": "Dank u wel",
+      "phonetic": "",
+      "context_tip": "Polite/formal thank you."
+    },
+    {
+      "id": "nl_phrase_09",
+      "category": "Dutch",
+      "english": "Thank you (informal)",
+      "translated": "Dank je wel",
+      "phonetic": "",
+      "context_tip": "Informal thank you."
+    },
+    {
+      "id": "nl_phrase_10",
+      "category": "Dutch",
+      "english": "Excuse me",
+      "translated": "Pardon",
+      "phonetic": "",
+      "context_tip": "Use to get attention or apologize."
+    },
+    {
+      "id": "nl_phrase_11",
+      "category": "Dutch",
+      "english": "Do you speak English?",
+      "translated": "Spreekt u Engels?",
+      "phonetic": "",
+      "context_tip": "Polite singular form; English availability varies."
+    },
+    {
+      "id": "nl_phrase_12",
+      "category": "Dutch",
+      "english": "Where is the train station?",
+      "translated": "Waar is het station?",
+      "phonetic": "",
+      "context_tip": "Useful for asking directions."
+    }
+  ],
+  "quizzes": [
+    {
+      "id": "netherlands_travel_quiz_v1",
+      "title": "Netherlands Places, Food & Travel Basics",
+      "difficulty": "medium",
+      "questions": [
+        {
+          "id": "nl_q01",
+          "question": "What is the Netherlands emergency number?",
+          "options": [
+            "112",
+            "911",
+            "999",
+            "111"
+          ],
+          "correct_index": 0,
+          "explanation": "Government.nl identifies 112 as the emergency number for urgent help."
+        },
+        {
+          "id": "nl_q02",
+          "question": "Which city is known for its historic canal ring?",
+          "options": [
+            "Eindhoven",
+            "Amsterdam",
+            "Maastricht",
+            "Groningen"
+          ],
+          "correct_index": 1,
+          "explanation": "Amsterdam’s canal ring is a UNESCO-listed heritage area."
+        },
+        {
+          "id": "nl_q03",
+          "question": "What does “Dank u wel” mean?",
+          "options": [
+            "Please sit down",
+            "Goodbye",
+            "Thank you (formal)",
+            "Where is the station?"
+          ],
+          "correct_index": 2,
+          "explanation": "Dank u wel is a polite/formal way to say thank you."
+        },
+        {
+          "id": "nl_q04",
+          "question": "Which site is famous for historic windmills and water management?",
+          "options": [
+            "Texel",
+            "Rotterdam port",
+            "Utrecht canals",
+            "Kinderdijk"
+          ],
+          "correct_index": 3,
+          "explanation": "Kinderdijk is a UNESCO-listed windmill and water-management landscape."
+        },
+        {
+          "id": "nl_q05",
+          "question": "What should a pedestrian watch for in Dutch cities?",
+          "options": [
+            "Bicycles and cycle lanes",
+            "Only taxis",
+            "No traffic",
+            "Boats on every street"
+          ],
+          "correct_index": 0,
+          "explanation": "Bicycle paths are common; check carefully before crossing."
+        },
+        {
+          "id": "nl_q06",
+          "question": "Which dish is often made with split peas and sausage?",
+          "options": [
+            "Stroopwafel",
+            "Erwtensoep",
+            "Poffertjes",
+            "Haring"
+          ],
+          "correct_index": 1,
+          "explanation": "Erwtensoep is a thick pea soup, often served with sausage."
+        },
+        {
+          "id": "nl_q07",
+          "question": "What is a stroopwafel?",
+          "options": [
+            "A fish sandwich",
+            "A cheese",
+            "Two thin waffles with syrup filling",
+            "A potato stew"
+          ],
+          "correct_index": 2,
+          "explanation": "A stroopwafel has two thin waffle layers joined by syrup filling."
+        },
+        {
+          "id": "nl_q08",
+          "question": "Where are the Wadden Islands?",
+          "options": [
+            "In the Rhine delta only",
+            "In the Alps",
+            "In South Holland only",
+            "Along the northern coast"
+          ],
+          "correct_index": 3,
+          "explanation": "The Wadden Islands lie along the northern coast."
+        },
+        {
+          "id": "nl_q09",
+          "question": "What should visitors do before a mudflat walk?",
+          "options": [
+            "Use an authorized guide and check tide conditions",
+            "Walk at any tide",
+            "Ignore weather",
+            "Leave marked areas"
+          ],
+          "correct_index": 0,
+          "explanation": "Mudflat walks require tide awareness and appropriate local guidance."
+        },
+        {
+          "id": "nl_q10",
+          "question": "What does “Alstublieft” commonly mean?",
+          "options": [
+            "Good morning",
+            "Please / here you are (formal)",
+            "Train station",
+            "Good night"
+          ],
+          "correct_index": 1,
+          "explanation": "Depending on context, alstublieft is a formal please or here-you-are."
+        },
+        {
+          "id": "nl_q11",
+          "question": "Is English spoken everywhere in the Netherlands?",
+          "options": [
+            "No one speaks English",
+            "Yes, in every conversation",
+            "No, availability varies",
+            "Only in airports"
+          ],
+          "correct_index": 2,
+          "explanation": "English is common in many visitor settings but should not be assumed universally."
+        },
+        {
+          "id": "nl_q12",
+          "question": "What is a good food allergy practice?",
+          "options": [
+            "Ask only after ordering",
+            "Rely only on dish names",
+            "Assume shared fryers are safe",
+            "Ask about ingredients and cross-contact"
+          ],
+          "correct_index": 3,
+          "explanation": "Preparation varies; ask the venue directly before ordering."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "id": "nl_fact_01",
+      "topic": "Emergency",
+      "fact": "112 is the Netherlands number for urgent Police, Fire or Ambulance assistance."
+    },
+    {
+      "id": "nl_fact_02",
+      "topic": "Geography",
+      "fact": "This guide covers the European Netherlands, not Caribbean parts of the Kingdom."
+    },
+    {
+      "id": "nl_fact_03",
+      "topic": "Language",
+      "fact": "Dutch is the national language; Frisian has official status in Friesland."
+    },
+    {
+      "id": "nl_fact_04",
+      "topic": "Cycling",
+      "fact": "Cycling is a major part of daily transport; pedestrians should stay out of cycle lanes."
+    },
+    {
+      "id": "nl_fact_05",
+      "topic": "Water management",
+      "fact": "Canals, dikes, polders and windmills reflect long-standing water management."
+    },
+    {
+      "id": "nl_fact_06",
+      "topic": "Food",
+      "fact": "Dutch food includes regional and seasonal dishes; ingredients vary by venue."
+    },
+    {
+      "id": "nl_fact_07",
+      "topic": "Transport",
+      "fact": "Rail and urban transit are extensive, but service changes and disruptions occur."
+    },
+    {
+      "id": "nl_fact_08",
+      "topic": "Nature",
+      "fact": "Wetlands, dunes and islands have conservation rules and tide-dependent access."
+    }
+  ],
+  "hotels": [
+    {
+      "id": "nl_area_amsterdam",
+      "name": "Amsterdam and North Holland",
+      "neighborhood": "Amsterdam and North Holland",
+      "tier": "Area guide",
+      "price_night": "Compare current rates with providers",
+      "rating": null,
+      "airport_distance": "Confirm route and journey time for the exact address",
+      "nearest_transit": "Check current local operator information",
+      "description": "City base for canals, museums, markets and day trips to nearby towns.",
+      "tips": "Check museum reservations, transit and local cycle routes."
+    },
+    {
+      "id": "nl_area_rotterdam_hague",
+      "name": "Rotterdam and The Hague",
+      "neighborhood": "Rotterdam and The Hague",
+      "tier": "Area guide",
+      "price_night": "Compare current rates with providers",
+      "rating": null,
+      "airport_distance": "Confirm route and journey time for the exact address",
+      "nearest_transit": "Check current local operator information",
+      "description": "South Holland base for modern architecture, government sites and coastal access.",
+      "tips": "Compare rail/tram routes and event schedules."
+    },
+    {
+      "id": "nl_area_friesland",
+      "name": "Friesland and the Wadden coast",
+      "neighborhood": "Friesland and the Wadden coast",
+      "tier": "Area guide",
+      "price_night": "Compare current rates with providers",
+      "rating": null,
+      "airport_distance": "Confirm route and journey time for the exact address",
+      "nearest_transit": "Check current local operator information",
+      "description": "Northern region for island ferries, wetlands and Frisian culture.",
+      "tips": "Plan ferry schedules and consult tide and nature notices."
+    },
+    {
+      "id": "nl_area_limburg",
+      "name": "Limburg and the south",
+      "neighborhood": "Limburg and the south",
+      "tier": "Area guide",
+      "price_night": "Compare current rates with providers",
+      "rating": null,
+      "airport_distance": "Confirm route and journey time for the exact address",
+      "nearest_transit": "Check current local operator information",
+      "description": "Southern base for Maastricht, hills, regional food and cross-border rail.",
+      "tips": "Check local buses and cross-border service information."
+    }
+  ],
+  "airports": [
+    {
+      "id": "nl_airport_ams",
+      "name": "Amsterdam Airport Schiphol",
+      "code": "AMS",
+      "distance_to_center": "Route and journey time vary by traffic and exact destination.",
+      "express_train": "Check current rail, bus and shuttle availability and operating hours.",
+      "taxi_estimate": "Use official airport taxi ranks or licensed providers; confirm fare and destination.",
+      "arrival_tips": "Confirm terminal and onward transport for Amsterdam before arrival."
+    },
+    {
+      "id": "nl_airport_rtm",
+      "name": "Rotterdam The Hague Airport",
+      "code": "RTM",
+      "distance_to_center": "Route and journey time vary by traffic and exact destination.",
+      "express_train": "Check current rail, bus and shuttle availability and operating hours.",
+      "taxi_estimate": "Use official airport taxi ranks or licensed providers; confirm fare and destination.",
+      "arrival_tips": "Confirm terminal and onward transport for Rotterdam and The Hague before arrival."
+    },
+    {
+      "id": "nl_airport_ein",
+      "name": "Eindhoven Airport",
+      "code": "EIN",
+      "distance_to_center": "Route and journey time vary by traffic and exact destination.",
+      "express_train": "Check current rail, bus and shuttle availability and operating hours.",
+      "taxi_estimate": "Use official airport taxi ranks or licensed providers; confirm fare and destination.",
+      "arrival_tips": "Confirm terminal and onward transport for Eindhoven before arrival."
+    },
+    {
+      "id": "nl_airport_mst",
+      "name": "Maastricht Aachen Airport",
+      "code": "MST",
+      "distance_to_center": "Route and journey time vary by traffic and exact destination.",
+      "express_train": "Check current rail, bus and shuttle availability and operating hours.",
+      "taxi_estimate": "Use official airport taxi ranks or licensed providers; confirm fare and destination.",
+      "arrival_tips": "Confirm terminal and onward transport for Limburg before arrival."
+    }
+  ],
+  "content_sources": [
+    {
+      "id": "holland_tourism",
+      "title": "Holland.com: Explore the Netherlands",
+      "url": "https://www.holland.com/global/tourism/visit-the-netherlands",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "iamsterdam_food",
+      "title": "I amsterdam: Dutch foods to try",
+      "url": "https://www.iamsterdam.com/en/see-and-do/restaurant-and-bars/dutch-foods-to-try",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "workinnl_cuisine",
+      "title": "WorkinNL: Cuisine in the Netherlands",
+      "url": "https://www.workinnl.nl/en/living-in-nl/culture/cuisine/default.aspx",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "government_112",
+      "title": "Government.nl: Emergency number 112",
+      "url": "https://www.government.nl/themes/justice-security-and-defence/emergency-number-112",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "unesco_netherlands",
+      "title": "UNESCO World Heritage Convention: Kingdom of the Netherlands",
+      "url": "https://whc.unesco.org/en/statesparties/nl/",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "leiden_dutch_phrases",
+      "title": "Leiden University: Useful Dutch phrases",
+      "url": "https://www.universiteitleiden.nl/binaries/content/assets/governance-and-global-affairs/luc/getting-started/introweek-issue2020s.pdf",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "image_amsterdam_canal_ring",
+      "title": "Wikimedia Commons image: Singel Amsterdam.jpeg",
+      "publisher": "Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:Singel_Amsterdam.jpeg",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "image_stroopwafel",
+      "title": "Wikimedia Commons image: Stroopwafel making 07.jpg",
+      "publisher": "Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:Stroopwafel_making_07.jpg",
+      "checked_on": "2026-12-10"
+    }
+  ]
+}

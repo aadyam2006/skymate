@@ -1,0 +1,827 @@
+{
+  "manifest": {
+    "package_id": "lithuania_lt_v1",
+    "destination_id": "lithuania",
+    "name": "Lithuania",
+    "country": "Lithuania",
+    "version": 3,
+    "schema_version": "1.0.0",
+    "created_at": "2026-12-10T00:00:00Z",
+    "size_bytes": 122880,
+    "checksum_sha256": "01ca144da7bc614bff5d4daa908ea2b84bc482aa8e4994444554f9ded0135400",
+    "checksum_file": "lithuania_lt_v1.sqlite",
+    "coverage_scope": "country",
+    "capabilities": {
+      "offline_fts": true,
+      "offline_maps": true,
+      "audio_phrases": false
+    }
+  },
+  "overview": {
+    "tagline": "Baroque Vilnius, Baltic dunes and five distinct ethnographic regions.",
+    "summary": "Country-level starter guide to Lithuania, spanning Vilnius, Kaunas, the coast, lake districts and regional heritage. Travel times and seasonal access vary; check current transport and protected-area guidance. Lithuania has five ethnographic regions with distinct traditions; respect local communities and cultural sites.",
+    "currency": {
+      "name": "Euro",
+      "code": "EUR",
+      "symbol": "€",
+      "tipping_culture": "Tipping is optional and discretionary; check the bill and local expectations."
+    },
+    "language": "Lithuanian is the official language. Polish, Russian and other languages are also used in some communities. Phrases use standard Lithuanian.",
+    "timezone": "Eastern European Time with seasonal daylight saving.",
+    "emergency_numbers": {
+      "national_emergency": "112 (Police, fire and ambulance)",
+      "note": "Use for emergencies requiring immediate help."
+    },
+    "getting_around": "Rail and intercity buses connect major cities; regional buses and coastal routes vary. Check operator schedules and seasonal service.",
+    "travel_permits": "Entry rules depend on nationality; check current Lithuanian and Schengen guidance. Follow local heritage, coastal and nature-reserve access notices.",
+    "cultural_dos_and_donts": {
+      "dos": [
+        "Respect religious services and local customs at churches and heritage sites.",
+        "Check seasonal ferry, bus and museum schedules.",
+        "Ask about ingredients; traditional dishes often use potato, dairy, meat or fish.",
+        "Follow marked paths in dunes and protected landscapes."
+      ],
+      "donts": [
+        "Do not climb or mark historic structures.",
+        "Do not leave marked routes on fragile coastal dunes.",
+        "Do not rely on old transport schedules or seasonal hours."
+      ]
+    }
+  },
+  "landmarks": [
+    {
+      "id": "lt_vilnius_old_town",
+      "name": "Vilnius Old Town",
+      "category": "UNESCO historic centre",
+      "description": "Baroque and medieval streets in Lithuania’s capital, protected as a UNESCO World Heritage property.",
+      "neighborhood": "Vilnius County",
+      "coordinates": {
+        "lat": 54.687,
+        "lng": 25.279
+      },
+      "estimated_duration_hours": 3,
+      "tips": [
+        "Check current transport, opening and seasonal access.",
+        "Respect marked paths, worship and protected heritage."
+      ],
+      "tags": [
+        "Vilnius County",
+        "UNESCO historic centre"
+      ],
+      "source_id": "unesco",
+      "image_asset": "assets/packages/guides/lithuania/images/lt_vilnius_old_town.webp",
+      "image_author": "BigHead",
+      "image_license": "CC BY-SA 4.0",
+      "image_license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "image_source_url": "https://commons.wikimedia.org/wiki/File:Vilnius_old_town_by_Augustas_Didzgalvis.jpg",
+      "image_credit": "BigHead, CC BY-SA 4.0; “Vilnius old town by Augustas Didzgalvis.jpg” — https://commons.wikimedia.org/wiki/File:Vilnius_old_town_by_Augustas_Didzgalvis.jpg; license: https://creativecommons.org/licenses/by-sa/4.0"
+    },
+    {
+      "id": "lt_trakai",
+      "name": "Trakai Island Castle",
+      "category": "Historic castle",
+      "description": "Gothic island castle in a lake landscape west of Vilnius.",
+      "neighborhood": "Vilnius County",
+      "coordinates": {
+        "lat": 54.652,
+        "lng": 24.934
+      },
+      "estimated_duration_hours": 3,
+      "tips": [
+        "Check current transport, opening and seasonal access.",
+        "Respect marked paths, worship and protected heritage."
+      ],
+      "tags": [
+        "Vilnius County",
+        "Historic castle"
+      ],
+      "source_id": "tourism"
+    },
+    {
+      "id": "lt_kaunas",
+      "name": "Kaunas modernist architecture",
+      "category": "Architecture",
+      "description": "Interwar modernist buildings across Lithuania’s second city.",
+      "neighborhood": "Kaunas County",
+      "coordinates": {
+        "lat": 54.898,
+        "lng": 23.903
+      },
+      "estimated_duration_hours": 3,
+      "tips": [
+        "Check current transport, opening and seasonal access.",
+        "Respect marked paths, worship and protected heritage."
+      ],
+      "tags": [
+        "Kaunas County",
+        "Architecture"
+      ],
+      "source_id": "tourism"
+    },
+    {
+      "id": "lt_curonian_spit",
+      "name": "Curonian Spit",
+      "category": "UNESCO coastal landscape",
+      "description": "A long sand-dune peninsula shared with Russia and listed as a UNESCO World Heritage property.",
+      "neighborhood": "Klaipėda County",
+      "coordinates": {
+        "lat": 55.3,
+        "lng": 21
+      },
+      "estimated_duration_hours": 3,
+      "tips": [
+        "Check current transport, opening and seasonal access.",
+        "Respect marked paths, worship and protected heritage."
+      ],
+      "tags": [
+        "Klaipėda County",
+        "UNESCO coastal landscape"
+      ],
+      "source_id": "unesco"
+    },
+    {
+      "id": "lt_klaipeda",
+      "name": "Klaipėda old town",
+      "category": "Port city",
+      "description": "Historic port city and gateway to the Curonian Spit and Baltic coast.",
+      "neighborhood": "Klaipėda County",
+      "coordinates": {
+        "lat": 55.704,
+        "lng": 21.144
+      },
+      "estimated_duration_hours": 3,
+      "tips": [
+        "Check current transport, opening and seasonal access.",
+        "Respect marked paths, worship and protected heritage."
+      ],
+      "tags": [
+        "Klaipėda County",
+        "Port city"
+      ],
+      "source_id": "tourism"
+    },
+    {
+      "id": "lt_hill_crosses",
+      "name": "Hill of Crosses",
+      "category": "Pilgrimage site",
+      "description": "A hill near Šiauliai covered with crosses placed by visitors over generations.",
+      "neighborhood": "Šiauliai County",
+      "coordinates": {
+        "lat": 56.015,
+        "lng": 23.416
+      },
+      "estimated_duration_hours": 3,
+      "tips": [
+        "Check current transport, opening and seasonal access.",
+        "Respect marked paths, worship and protected heritage."
+      ],
+      "tags": [
+        "Šiauliai County",
+        "Pilgrimage site"
+      ],
+      "source_id": "tourism"
+    },
+    {
+      "id": "lt_kernave",
+      "name": "Kernavė archaeological site",
+      "category": "UNESCO archaeology",
+      "description": "Archaeological and cultural landscape associated with Lithuania’s early history.",
+      "neighborhood": "Vilnius County",
+      "coordinates": {
+        "lat": 54.886,
+        "lng": 24.855
+      },
+      "estimated_duration_hours": 3,
+      "tips": [
+        "Check current transport, opening and seasonal access.",
+        "Respect marked paths, worship and protected heritage."
+      ],
+      "tags": [
+        "Vilnius County",
+        "UNESCO archaeology"
+      ],
+      "source_id": "unesco"
+    },
+    {
+      "id": "lt_palanga",
+      "name": "Palanga seaside",
+      "category": "Coastal resort",
+      "description": "Baltic resort town with a beach, botanical park and Amber Museum.",
+      "neighborhood": "Klaipėda County",
+      "coordinates": {
+        "lat": 55.918,
+        "lng": 21.068
+      },
+      "estimated_duration_hours": 3,
+      "tips": [
+        "Check current transport, opening and seasonal access.",
+        "Respect marked paths, worship and protected heritage."
+      ],
+      "tags": [
+        "Klaipėda County",
+        "Coastal resort"
+      ],
+      "source_id": "tourism"
+    },
+    {
+      "id": "lt_druskininkai",
+      "name": "Druskininkai",
+      "category": "Forest spa town",
+      "description": "Southern Lithuanian town known for woodland surroundings and spa facilities.",
+      "neighborhood": "Alytus County",
+      "coordinates": {
+        "lat": 54.016,
+        "lng": 23.987
+      },
+      "estimated_duration_hours": 3,
+      "tips": [
+        "Check current transport, opening and seasonal access.",
+        "Respect marked paths, worship and protected heritage."
+      ],
+      "tags": [
+        "Alytus County",
+        "Forest spa town"
+      ],
+      "source_id": "tourism"
+    },
+    {
+      "id": "lt_aukstaitija",
+      "name": "Aukštaitija National Park",
+      "category": "Lake district park",
+      "description": "A lake-rich national park and ethnographic region in northeastern Lithuania.",
+      "neighborhood": "Utena County",
+      "coordinates": {
+        "lat": 55.35,
+        "lng": 25.95
+      },
+      "estimated_duration_hours": 3,
+      "tips": [
+        "Check current transport, opening and seasonal access.",
+        "Respect marked paths, worship and protected heritage."
+      ],
+      "tags": [
+        "Utena County",
+        "Lake district park"
+      ],
+      "source_id": "tourism"
+    },
+    {
+      "id": "lt_rumsiskes",
+      "name": "Rumšiškės open-air museum",
+      "category": "Cultural museum",
+      "description": "Open-air museum presenting traditional architecture and rural life from across Lithuania.",
+      "neighborhood": "Kaunas County",
+      "coordinates": {
+        "lat": 54.866,
+        "lng": 24.209
+      },
+      "estimated_duration_hours": 3,
+      "tips": [
+        "Check current transport, opening and seasonal access.",
+        "Respect marked paths, worship and protected heritage."
+      ],
+      "tags": [
+        "Kaunas County",
+        "Cultural museum"
+      ],
+      "source_id": "tourism"
+    },
+    {
+      "id": "lt_zemaiciu",
+      "name": "Samogitia region",
+      "category": "Ethnographic region",
+      "description": "Western region with distinct cultural traditions and landscape.",
+      "neighborhood": "Telšiai County",
+      "coordinates": {
+        "lat": 55.983,
+        "lng": 22.25
+      },
+      "estimated_duration_hours": 3,
+      "tips": [
+        "Check current transport, opening and seasonal access.",
+        "Respect marked paths, worship and protected heritage."
+      ],
+      "tags": [
+        "Telšiai County",
+        "Ethnographic region"
+      ],
+      "source_id": "tourism"
+    }
+  ],
+  "foods": [
+    {
+      "id": "lt_saltibarsciai",
+      "name": "Šaltibarščiai",
+      "category": "Cold soup",
+      "description": "Bright pink chilled beet soup, often served with kefir or buttermilk and potatoes.",
+      "where_to_try": "Cafés and restaurants in warm seasons",
+      "dietary_notes": "Contains dairy; recipes and garnishes vary.",
+      "source_id": "food",
+      "image_asset": "assets/packages/guides/lithuania/images/lt_saltibarsciai.webp",
+      "image_author": "Bdx",
+      "image_license": "CC0",
+      "image_license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "image_source_url": "https://commons.wikimedia.org/wiki/File:%C5%A0altibar%C5%A1%C4%8Diai,_Pirmas_blynas,_Vilnius,_June_2026.jpg",
+      "image_credit": "Bdx, CC0; “Šaltibarščiai, Pirmas blynas, Vilnius, June 2026.jpg” — https://commons.wikimedia.org/wiki/File:%C5%A0altibar%C5%A1%C4%8Diai,_Pirmas_blynas,_Vilnius,_June_2026.jpg; license: http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+    },
+    {
+      "id": "lt_cepelinai",
+      "name": "Cepelinai",
+      "category": "Potato dumplings",
+      "description": "Large potato dumplings with fillings such as meat or curd, served with sauce.",
+      "where_to_try": "Traditional restaurants",
+      "dietary_notes": "May contain meat, dairy, egg and gluten; ask about filling.",
+      "source_id": "food"
+    },
+    {
+      "id": "lt_sakotis",
+      "name": "Šakotis",
+      "category": "Cake",
+      "description": "Traditional spit-baked tree-like cake served at celebrations.",
+      "where_to_try": "Bakeries and specialty shops",
+      "dietary_notes": "Usually contains wheat, egg and dairy.",
+      "source_id": "food"
+    },
+    {
+      "id": "lt_black_bread",
+      "name": "Lithuanian dark rye bread",
+      "category": "Bread",
+      "description": "Dense rye bread served with meals and used in snacks.",
+      "where_to_try": "Bakeries and markets",
+      "dietary_notes": "Contains rye and gluten.",
+      "source_id": "food"
+    },
+    {
+      "id": "lt_kugelis",
+      "name": "Kugelis",
+      "category": "Potato bake",
+      "description": "Grated-potato casserole, sometimes served with bacon or sour cream.",
+      "where_to_try": "Home-style restaurants",
+      "dietary_notes": "May contain dairy, egg and pork.",
+      "source_id": "food"
+    },
+    {
+      "id": "lt_kibinai",
+      "name": "Kibinai",
+      "category": "Pastry",
+      "description": "Baked pastries associated with the Karaim community and Trakai, often filled with meat.",
+      "where_to_try": "Trakai bakeries and cafés",
+      "dietary_notes": "Usually contains wheat; fillings may contain meat, dairy or egg.",
+      "source_id": "food"
+    },
+    {
+      "id": "lt_curd_cheese",
+      "name": "Fresh curd cheese",
+      "category": "Dairy",
+      "description": "Fresh curd served with vegetables or used in sweet and savory dishes.",
+      "where_to_try": "Markets and restaurants",
+      "dietary_notes": "Contains dairy.",
+      "source_id": "food"
+    },
+    {
+      "id": "lt_apple_cheese",
+      "name": "Apple cheese",
+      "category": "Sweet preserve",
+      "description": "Dense apple confectionery traditionally pressed into a firm sliceable form.",
+      "where_to_try": "Markets and specialty shops",
+      "dietary_notes": "May contain added sugar; recipes vary.",
+      "source_id": "food"
+    },
+    {
+      "id": "lt_skilandis",
+      "name": "Skilandis",
+      "category": "Cured meat",
+      "description": "Traditional cold-smoked and cured meat product.",
+      "where_to_try": "Markets and delis",
+      "dietary_notes": "Contains meat; check curing ingredients.",
+      "source_id": "food"
+    },
+    {
+      "id": "lt_fish_soup",
+      "name": "Curonian coast fish soup",
+      "category": "Soup",
+      "description": "Regional fish soup reflecting Lithuania’s coastal fishing traditions.",
+      "where_to_try": "Coastal restaurants",
+      "dietary_notes": "Contains fish; stock and recipe vary.",
+      "source_id": "food"
+    }
+  ],
+  "phrases": [
+    {
+      "id": "lt_phrase_01",
+      "category": "Lithuanian",
+      "english": "Hello",
+      "translated": "Labas",
+      "phonetic": "",
+      "context_tip": "Common greeting."
+    },
+    {
+      "id": "lt_phrase_02",
+      "category": "Lithuanian",
+      "english": "Good morning",
+      "translated": "Labas rytas",
+      "phonetic": "",
+      "context_tip": "Morning greeting."
+    },
+    {
+      "id": "lt_phrase_03",
+      "category": "Lithuanian",
+      "english": "Goodbye",
+      "translated": "Viso gero",
+      "phonetic": "",
+      "context_tip": "Polite farewell."
+    },
+    {
+      "id": "lt_phrase_04",
+      "category": "Lithuanian",
+      "english": "Thank you",
+      "translated": "Ačiū",
+      "phonetic": "",
+      "context_tip": "Common thanks."
+    },
+    {
+      "id": "lt_phrase_05",
+      "category": "Lithuanian",
+      "english": "Please / here you are",
+      "translated": "Prašom",
+      "phonetic": "",
+      "context_tip": "Meaning depends on context."
+    },
+    {
+      "id": "lt_phrase_06",
+      "category": "Lithuanian",
+      "english": "Excuse me",
+      "translated": "Atsiprašau",
+      "phonetic": "",
+      "context_tip": "Apologize or get attention."
+    },
+    {
+      "id": "lt_phrase_07",
+      "category": "Lithuanian",
+      "english": "Do you speak English?",
+      "translated": "Ar kalbate angliškai?",
+      "phonetic": "",
+      "context_tip": "Formal question; availability varies."
+    },
+    {
+      "id": "lt_phrase_08",
+      "category": "Lithuanian",
+      "english": "Where is the station?",
+      "translated": "Kur yra stotis?",
+      "phonetic": "",
+      "context_tip": "Ask for directions."
+    },
+    {
+      "id": "lt_phrase_09",
+      "category": "Lithuanian",
+      "english": "Where is the toilet?",
+      "translated": "Kur yra tualetas?",
+      "phonetic": "",
+      "context_tip": "Useful at a venue."
+    },
+    {
+      "id": "lt_phrase_10",
+      "category": "Lithuanian",
+      "english": "Could I have the menu?",
+      "translated": "Ar galėčiau gauti meniu?",
+      "phonetic": "",
+      "context_tip": "Polite restaurant request."
+    },
+    {
+      "id": "lt_phrase_11",
+      "category": "Lithuanian",
+      "english": "Does this contain nuts?",
+      "translated": "Ar čia yra riešutų?",
+      "phonetic": "",
+      "context_tip": "Name the allergy and ask about cross-contact."
+    },
+    {
+      "id": "lt_phrase_12",
+      "category": "Lithuanian",
+      "english": "I need help",
+      "translated": "Man reikia pagalbos",
+      "phonetic": "",
+      "context_tip": "Call 112 for emergencies."
+    }
+  ],
+  "facts": [
+    {
+      "id": "lt_fact_01",
+      "topic": "Regions",
+      "fact": "Lithuania is traditionally divided into five ethnographic regions."
+    },
+    {
+      "id": "lt_fact_02",
+      "topic": "Language",
+      "fact": "Lithuanian is the official language."
+    },
+    {
+      "id": "lt_fact_03",
+      "topic": "Currency",
+      "fact": "Lithuania uses the euro."
+    },
+    {
+      "id": "lt_fact_04",
+      "topic": "Emergency",
+      "fact": "112 is the emergency number."
+    },
+    {
+      "id": "lt_fact_05",
+      "topic": "Coast",
+      "fact": "The Curonian Spit’s dunes are fragile and need protection."
+    },
+    {
+      "id": "lt_fact_06",
+      "topic": "Food",
+      "fact": "Potato, rye, dairy and seasonal produce feature in local dishes."
+    },
+    {
+      "id": "lt_fact_07",
+      "topic": "Heritage",
+      "fact": "Vilnius Old Town and the Curonian Spit are UNESCO World Heritage properties."
+    },
+    {
+      "id": "lt_fact_08",
+      "topic": "Seasonality",
+      "fact": "Coastal and regional transport and attractions can vary by season."
+    }
+  ],
+  "hotels": [
+    {
+      "id": "lt_area_1",
+      "name": "Vilnius and southeast",
+      "neighborhood": "Vilnius and southeast",
+      "tier": "Area guide",
+      "price_night": "Compare current rates with providers",
+      "rating": null,
+      "airport_distance": "Confirm route and journey time for the exact address",
+      "nearest_transit": "Check current local operator information",
+      "description": "Capital heritage and lake-country day trips.",
+      "tips": "Check museum reservations and regional transit."
+    },
+    {
+      "id": "lt_area_2",
+      "name": "Kaunas and central Lithuania",
+      "neighborhood": "Kaunas and central Lithuania",
+      "tier": "Area guide",
+      "price_night": "Compare current rates with providers",
+      "rating": null,
+      "airport_distance": "Confirm route and journey time for the exact address",
+      "nearest_transit": "Check current local operator information",
+      "description": "Modernist architecture and central-city culture.",
+      "tips": "Verify current museum and bus schedules."
+    },
+    {
+      "id": "lt_area_3",
+      "name": "Curonian coast and Klaipėda",
+      "neighborhood": "Curonian coast and Klaipėda",
+      "tier": "Area guide",
+      "price_night": "Compare current rates with providers",
+      "rating": null,
+      "airport_distance": "Confirm route and journey time for the exact address",
+      "nearest_transit": "Check current local operator information",
+      "description": "Baltic beaches, fishing heritage and dune landscapes.",
+      "tips": "Book ferry connections and follow dune rules."
+    },
+    {
+      "id": "lt_area_4",
+      "name": "Aukštaitija and the lake district",
+      "neighborhood": "Aukštaitija and the lake district",
+      "tier": "Area guide",
+      "price_night": "Compare current rates with providers",
+      "rating": null,
+      "airport_distance": "Confirm route and journey time for the exact address",
+      "nearest_transit": "Check current local operator information",
+      "description": "Lakes, forests and ethnographic-region experiences.",
+      "tips": "Plan seasonal transport and protected-area visits."
+    }
+  ],
+  "airports": [
+    {
+      "id": "lt_air_vno",
+      "name": "Vilnius Airport",
+      "code": "VNO",
+      "distance_to_center": "Close to city; confirm route and journey time.",
+      "express_train": "Check current train and bus connections.",
+      "taxi_estimate": "Use official ranks or licensed providers; confirm fare and destination.",
+      "arrival_tips": "Confirm city-bound transport and ticket."
+    },
+    {
+      "id": "lt_air_kun",
+      "name": "Kaunas Airport",
+      "code": "KUN",
+      "distance_to_center": "Journey to Kaunas varies by service.",
+      "express_train": "Check current airport bus and intercity links.",
+      "taxi_estimate": "Use official ranks or licensed providers; confirm fare and destination.",
+      "arrival_tips": "Verify schedule and route."
+    },
+    {
+      "id": "lt_air_plq",
+      "name": "Palanga Airport",
+      "code": "PLQ",
+      "distance_to_center": "Serves the coastal region; confirm onward journey.",
+      "express_train": "Check regional bus connections.",
+      "taxi_estimate": "Use official ranks or licensed providers; confirm fare and destination.",
+      "arrival_tips": "Confirm seasonal and local transport."
+    }
+  ],
+  "content_sources": [
+    {
+      "id": "tourism",
+      "title": "Lithuania Travel: Regions",
+      "url": "https://lithuania.travel/en/where-to-visit/regions",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "food",
+      "title": "Lithuania Travel: Food and drink",
+      "url": "https://lithuania.travel/en/what-to-do/food-and-drink",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "food_products",
+      "title": "Lithuania Travel: Lithuanian products",
+      "url": "https://lithuania.travel/en/what-to-do/food-and-drink/lithuanian-products/",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "unesco",
+      "title": "UNESCO: Lithuania",
+      "url": "https://whc.unesco.org/en/statesparties/lt/",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "emergency",
+      "title": "Lithuania emergency services 112",
+      "url": "https://112.lt/en/",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "image_lt_vilnius_old_town",
+      "title": "Wikimedia Commons image: Vilnius old town by Augustas Didzgalvis.jpg",
+      "publisher": "Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:Vilnius_old_town_by_Augustas_Didzgalvis.jpg",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "image_lt_saltibarsciai",
+      "title": "Wikimedia Commons image: Šaltibarščiai, Pirmas blynas, Vilnius, June 2026.jpg",
+      "publisher": "Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:%C5%A0altibar%C5%A1%C4%8Diai,_Pirmas_blynas,_Vilnius,_June_2026.jpg",
+      "checked_on": "2026-12-10"
+    }
+  ],
+  "quizzes": [
+    {
+      "id": "lithuania_travel_quiz_v1",
+      "title": "Lithuania Places, Food & Travel Basics",
+      "difficulty": "medium",
+      "questions": [
+        {
+          "id": "lt_q01",
+          "question": "What is Lithuania’s emergency number?",
+          "options": [
+            "112",
+            "911",
+            "999",
+            "110"
+          ],
+          "correct_index": 0,
+          "explanation": "112 is the emergency number."
+        },
+        {
+          "id": "lt_q02",
+          "question": "Which city is Lithuania’s capital?",
+          "options": [
+            "Kaunas",
+            "Vilnius",
+            "Klaipėda",
+            "Šiauliai"
+          ],
+          "correct_index": 1,
+          "explanation": "Vilnius is the capital."
+        },
+        {
+          "id": "lt_q03",
+          "question": "What is šaltibarščiai?",
+          "options": [
+            "Cake",
+            "Potato dumpling",
+            "Cold beet soup",
+            "Rye bread"
+          ],
+          "correct_index": 2,
+          "explanation": "It is a cold pink beet soup."
+        },
+        {
+          "id": "lt_q04",
+          "question": "What are cepelinai?",
+          "options": [
+            "Pastry",
+            "Smoked fish",
+            "Cheese",
+            "Potato dumplings"
+          ],
+          "correct_index": 3,
+          "explanation": "Cepelinai are large potato dumplings."
+        },
+        {
+          "id": "lt_q05",
+          "question": "Where is Trakai Island Castle?",
+          "options": [
+            "In a lake near Vilnius",
+            "On the Baltic coast",
+            "In Kaunas centre",
+            "In a forest near Palanga"
+          ],
+          "correct_index": 0,
+          "explanation": "Trakai is west of Vilnius."
+        },
+        {
+          "id": "lt_q06",
+          "question": "What does “Ačiū” mean?",
+          "options": [
+            "Goodbye",
+            "Thank you",
+            "Station",
+            "Help"
+          ],
+          "correct_index": 1,
+          "explanation": "Ačiū means thank you."
+        },
+        {
+          "id": "lt_q07",
+          "question": "What should visitors protect on the Curonian Spit?",
+          "options": [
+            "Castle walls only",
+            "Cycle lanes",
+            "Fragile dunes and marked paths",
+            "Nothing"
+          ],
+          "correct_index": 2,
+          "explanation": "Dunes are vulnerable; follow marked routes."
+        },
+        {
+          "id": "lt_q08",
+          "question": "Which city is Lithuania’s second largest?",
+          "options": [
+            "Trakai",
+            "Vilnius",
+            "Palanga",
+            "Kaunas"
+          ],
+          "correct_index": 3,
+          "explanation": "Kaunas is Lithuania’s second city."
+        },
+        {
+          "id": "lt_q09",
+          "question": "What is šakotis?",
+          "options": [
+            "Spit-baked cake",
+            "Cold soup",
+            "Fish stew",
+            "Potato bread"
+          ],
+          "correct_index": 0,
+          "explanation": "It is a traditional tree-shaped cake."
+        },
+        {
+          "id": "lt_q10",
+          "question": "How many ethnographic regions does the official guide describe?",
+          "options": [
+            "Two",
+            "Five",
+            "Three",
+            "Ten"
+          ],
+          "correct_index": 1,
+          "explanation": "Lithuania is traditionally divided into five ethnographic regions."
+        },
+        {
+          "id": "lt_q11",
+          "question": "What should you check before regional travel?",
+          "options": [
+            "Nothing",
+            "Only old timetables",
+            "Current bus and rail schedules",
+            "Metro maps"
+          ],
+          "correct_index": 2,
+          "explanation": "Regional transit varies."
+        },
+        {
+          "id": "lt_q12",
+          "question": "What does “Prašom” mean?",
+          "options": [
+            "Help",
+            "Good morning",
+            "Station",
+            "Please / here you are"
+          ],
+          "correct_index": 3,
+          "explanation": "Meaning depends on context."
+        }
+      ]
+    }
+  ]
+}

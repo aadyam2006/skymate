@@ -1,0 +1,746 @@
+{
+  "manifest": {
+    "package_id": "bosnia_and_herzegovina_bo_v1",
+    "destination_id": "bosnia_and_herzegovina",
+    "name": "Bosnia and Herzegovina",
+    "country": "Bosnia and Herzegovina",
+    "region": null,
+    "coverage_scope": "country",
+    "version": 3,
+    "schema_version": "1.0.0",
+    "created_at": "2026-12-10T00:00:00Z",
+    "size_bytes": 143360,
+    "checksum_sha256": "c3b6cb2c45ef29ae30c60e3c4331f19a1db45254358c01b59eeedcab7112fee5",
+    "checksum_file": "bosnia_and_herzegovina_bo_v1.sqlite",
+    "capabilities": {
+      "offline_fts": true,
+      "offline_maps": true,
+      "audio_phrases": false
+    },
+    "content_license": "CC BY-SA 4.0 for reused Wikivoyage text; see content_sources for attribution and history links."
+  },
+  "overview": {
+    "tagline": "Bosnia and Herzegovina: country-wide travel guide",
+    "summary": "Bosnia and Herzegovina ( Bosnian : Bosna i Hercegovina , Босна и Херцеговина, usually shortened to BiH ) is a European country on the Balkan Peninsula . Mostly mountainous, it has access to a tiny portion of the Adriatic Sea coastline in the south. Visitors find well-restored historic cities, a warm and welcoming atmosphere, bustling city life and medieval monuments",
+    "currency": {
+      "name": "Convertible Mark",
+      "code": "BAM",
+      "symbol": "—",
+      "tipping_culture": "Tipping customs vary by service and region; check the bill and ask locally."
+    },
+    "language": "Bosnian, Croatian, Serbian",
+    "timezone": "UTC+01:00",
+    "emergency_numbers": {},
+    "cultural_dos_and_donts": {
+      "dos": [
+        "Follow posted guidance at cultural, religious and protected sites.",
+        "Ask permission before photographing people or private places."
+      ],
+      "donts": [
+        "Do not enter sacred, protected or private areas without permission.",
+        "Check current local travel and safety guidance before setting out."
+      ]
+    }
+  },
+  "landmarks": [
+    {
+      "id": "sarajevo",
+      "name": "Sarajevo",
+      "category": "City in the country guide",
+      "neighborhood": "Bosnia and Herzegovina",
+      "description": "the national capital; a cosmopolitan European city with a unique Eastern twist as can be seen in its vast diversity of architectural styles",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Bosnia and Herzegovina",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 43.856389,
+        "lng": 18.413056
+      },
+      "image_asset": "assets/packages/guides/bosnia_and_herzegovina/images/sarajevo.webp",
+      "image_author": "Julian Nyča",
+      "image_license": "CC BY-SA 4.0",
+      "image_license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "image_source_url": "https://commons.wikimedia.org/wiki/File:Sarajevo_City_Panorama.JPG",
+      "image_credit": "Julian Nyča, CC BY-SA 4.0; “Sarajevo City Panorama.JPG” — https://commons.wikimedia.org/wiki/File:Sarajevo_City_Panorama.JPG; license: https://creativecommons.org/licenses/by-sa/4.0"
+    },
+    {
+      "id": "banja_luka",
+      "name": "Banja Luka",
+      "category": "City in the country guide",
+      "neighborhood": "Bosnia and Herzegovina",
+      "description": "the second largest city, serving as the de facto capital of Republika Srpska , with some historical sights and a rich nightlife",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Bosnia and Herzegovina",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 44.7725,
+        "lng": 17.1925
+      }
+    },
+    {
+      "id": "bihac",
+      "name": "Bihać",
+      "category": "City in the country guide",
+      "neighborhood": "Bosnia and Herzegovina",
+      "description": "city near Croatian border, surrounded by an impressive nature preserve",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Bosnia and Herzegovina",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 44.814722,
+        "lng": 15.869167
+      }
+    },
+    {
+      "id": "jajce",
+      "name": "Jajce",
+      "category": "City in the country guide",
+      "neighborhood": "Bosnia and Herzegovina",
+      "description": "a small city with a beautiful waterfall and number of historical attractions dotted around its centre",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Bosnia and Herzegovina",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 44.340253,
+        "lng": 17.257233
+      }
+    },
+    {
+      "id": "mostar",
+      "name": "Mostar",
+      "category": "City in the country guide",
+      "neighborhood": "Bosnia and Herzegovina",
+      "description": "a nice old town on the Neretva River, symbolised by its medieval bridge",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Bosnia and Herzegovina",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 43.343611,
+        "lng": 17.8075
+      }
+    },
+    {
+      "id": "neum",
+      "name": "Neum",
+      "category": "City in the country guide",
+      "neighborhood": "Bosnia and Herzegovina",
+      "description": "the only coastal town, with sandy beaches backed by steep hills",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Bosnia and Herzegovina",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 42.926111,
+        "lng": 17.616667
+      }
+    },
+    {
+      "id": "tuzla",
+      "name": "Tuzla",
+      "category": "City in the country guide",
+      "neighborhood": "Bosnia and Herzegovina",
+      "description": "third largest city with much industry, though has a lovely old town and monuments to the brutal war too",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Bosnia and Herzegovina",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 44.539111,
+        "lng": 18.675193
+      }
+    },
+    {
+      "id": "teslic",
+      "name": "Teslic",
+      "category": "City in the country guide",
+      "neighborhood": "Bosnia and Herzegovina",
+      "description": "а health spa resort with the biggest tourist capacity in the country",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Bosnia and Herzegovina",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 44.606667,
+        "lng": 17.86
+      }
+    },
+    {
+      "id": "zenica",
+      "name": "Zenica",
+      "category": "City in the country guide",
+      "neighborhood": "Bosnia and Herzegovina",
+      "description": "city with an Ottoman old quarter",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Bosnia and Herzegovina",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 44.201667,
+        "lng": 17.903889
+      }
+    },
+    {
+      "id": "kozara_national_park",
+      "name": "Kozara National Park",
+      "category": "Region in the country guide",
+      "neighborhood": "Bosnia and Herzegovina",
+      "description": "national park in the north-west with dense forests and hilly meadows, a hiking and hunting destination",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Bosnia and Herzegovina",
+        "region",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 45.008333,
+        "lng": 16.891667
+      }
+    },
+    {
+      "id": "meugorje",
+      "name": "Međugorje",
+      "category": "Region in the country guide",
+      "neighborhood": "Bosnia and Herzegovina",
+      "description": "inland town between mountains with a mild Mediterranean climate, but perhaps best known due to claims of apparitions of the Virgin Mary to six locals",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Bosnia and Herzegovina",
+        "region",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 43.190159,
+        "lng": 17.67786
+      }
+    },
+    {
+      "id": "srebrenica",
+      "name": "Srebrenica",
+      "category": "Region in the country guide",
+      "neighborhood": "Bosnia and Herzegovina",
+      "description": "small town in the north-east with beautiful nature, but best known as the site of a genocidal massacre during the Bosnian War",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Bosnia and Herzegovina",
+        "region",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 44.1,
+        "lng": 19.3
+      }
+    }
+  ],
+  "foods": [
+    {
+      "id": "cevapi",
+      "name": "Cevapi",
+      "category": "Local food",
+      "description": "The ubiquitous Balkan kebab, mostly available in Sarajevo (normally 2-4 KM). There are two prominent variations: the \"Banja Luka\" Cevap , a larger kebab with a square shape, and the \"Sarajevo\" Cevap , smaller and round. If you have not had them before, every visitor should try an order of Cevapi at least once. There are several variations of pita (around 2 KM)",
+      "where_to_try": "Look for Cevapi at restaurants and markets in Bosnia and Herzegovina; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country",
+      "image_asset": "assets/packages/guides/bosnia_and_herzegovina/images/cevapi.webp",
+      "image_author": "Christian Paul from Vancouver, Canada",
+      "image_license": "CC BY-SA 2.0",
+      "image_license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+      "image_source_url": "https://commons.wikimedia.org/wiki/File:Cevapi_s_kajmakom.jpg",
+      "image_credit": "Christian Paul from Vancouver, Canada, CC BY-SA 2.0; “Cevapi s kajmakom.jpg” — https://commons.wikimedia.org/wiki/File:Cevapi_s_kajmakom.jpg; license: https://creativecommons.org/licenses/by-sa/2.0"
+    },
+    {
+      "id": "trahana",
+      "name": "Trahana",
+      "category": "Local food",
+      "description": "A traditional sourdough soup filling, hand made in most regions and a staple during the fasting month of Ramadan",
+      "where_to_try": "Look for Trahana at restaurants and markets in Bosnia and Herzegovina; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "stews",
+      "name": "Stews",
+      "category": "Local food",
+      "description": "In every-day cooking, Bosnians eat lots of stew-type meals, like Kupus , a traditional boiled cabbage dish; Grah , beans prepared in a similar fashion, so-called \"vegetarian\" dish with beans, yet cooked with bacon or smoked meats; and a fairly-runny variation of Hungarian goulash . All are made with garlic, onions, celery and carrots, followed by a vegetable, smoked meat and several cups of water. This is then",
+      "where_to_try": "Look for Stews at restaurants and markets in Bosnia and Herzegovina; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "janjetina",
+      "name": "Janjetina",
+      "category": "Local food",
+      "description": "Basically \"lamb on a spit\" can be found all along Bosnian roads and recreational places. This is a very tasty treat, usually reserved for special occasions. A whole lamb is cooked on a spit, by rotating over a coal fire for a long time. When you order, you pay by the kilogram, around 25 KM/kg. On special occasions families make such roasts at home",
+      "where_to_try": "Look for Janjetina at restaurants and markets in Bosnia and Herzegovina; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "smoked_meats",
+      "name": "Smoked meats",
+      "category": "Local food",
+      "description": "A staple of Bosnian cuisine, more so than the stereotypical foods of pita and cevapi. Amongst the non-Muslim populations, pork rules, and prosciutto , smoked neck , smoked ribs , bacon and hundreds of varieties of smoked sausage make this a real BBQ country. The Muslims have equally-tasty lamb or beef alternatives. The meat is prepared by first curing in salt for several days, which removes water and dehydrates the",
+      "where_to_try": "Look for Smoked meats at restaurants and markets in Bosnia and Herzegovina; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "meza",
+      "name": "Meza",
+      "category": "Local food",
+      "description": "A large platter of arranged smoked meats, which usually includes some type of smoked ham (in traditional non-Muslim homes) and sausage thinly cut and beautifully presented with cheese, the well-known Balkan condiment ajvar , hard-boiled eggs and freshly cut tomatoes, cucumbers or other salad vegetables. And as always, bread",
+      "where_to_try": "Look for Meza at restaurants and markets in Bosnia and Herzegovina; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "cheese",
+      "name": "Cheese",
+      "category": "Local food",
+      "description": "There is supposed to be a large variety, but it is hard to find. Try to find the yellow cheese in oil if you can",
+      "where_to_try": "Look for Cheese at restaurants and markets in Bosnia and Herzegovina; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "dolma",
+      "name": "Dolma",
+      "category": "Local food",
+      "description": "Fermented vegetables (often wine leaves) stuffed with rice and meat",
+      "where_to_try": "Look for Dolma at restaurants and markets in Bosnia and Herzegovina; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "salads",
+      "name": "Salads",
+      "category": "Local food",
+      "description": "Typically composed of mixed tomatoes, lettuce, onions and bell peppers, often with feta cheese. A Caesar salad is unheard of in Bosnia, and generally most vinaigrettes are of the Italian variety, balsamic vinegar and olive or corn oil. You may also come across many condiments",
+      "where_to_try": "Look for Salads at restaurants and markets in Bosnia and Herzegovina; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "ajvar",
+      "name": "Ajvar",
+      "category": "Local food",
+      "description": "A canned (or home made if you are lucky) spread, something like a bruschetta spread, made of roasted peppers & aubergine (eggplant), which are ground and seasoned with pepper and salt and slow cooked",
+      "where_to_try": "Look for Ajvar at restaurants and markets in Bosnia and Herzegovina; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "pickled_vegetables",
+      "name": "Pickled vegetables",
+      "category": "Local food",
+      "description": "Served as condiments, such as pickled peppers, onions, cucumbers (\"pickles\"), and tomatoes",
+      "where_to_try": "Look for Pickled vegetables at restaurants and markets in Bosnia and Herzegovina; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country"
+    }
+  ],
+  "phrases": [
+    {
+      "id": "phrase_leave_me_alone",
+      "category": "Problems",
+      "english": "Leave me alone",
+      "translated": "Pusti me na miru.",
+      "phonetic": "POOS-tee meh nah MEE-roo",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_don_t_touch_me",
+      "category": "Problems",
+      "english": "Don't touch me!",
+      "translated": "Ne diraj me!",
+      "phonetic": "neh DEE-rah-ee meh!",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_i_ll_call_the_police",
+      "category": "Problems",
+      "english": "I'll call the police",
+      "translated": "Zvaću policiju.",
+      "phonetic": "ZVAH-tchoo poh-LEE-tsee-oo",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_stop_thief",
+      "category": "Problems",
+      "english": "Stop! Thief!",
+      "translated": "Stanite! Lopov!",
+      "phonetic": "STAH-nee-teh! LOH-pohv!",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_i_need_your_help",
+      "category": "Problems",
+      "english": "I need your help",
+      "translated": "Treba mi vaša pomoć.",
+      "phonetic": "TREH-bah mee VAH-shah POH-mohch",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_it_s_an_emergency",
+      "category": "Problems",
+      "english": "It's an emergency",
+      "translated": "Hitno je.",
+      "phonetic": "HEET-noh yeh",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_i_m_lost",
+      "category": "Problems",
+      "english": "I'm lost",
+      "translated": "Izgubio [m] ( EEZ-goo-byoh ) izgubila [f] ( EEZ-goo-bee-lah ) sam se.",
+      "phonetic": "EEZ-goo-byoh",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_i_lost_my_bag",
+      "category": "Problems",
+      "english": "I lost my bag",
+      "translated": "Izgubio [m] ( EEZ-goo-byoh ) izgubila [f] ( EEZ-goo-bee-lah ) sam torbu.",
+      "phonetic": "EEZ-goo-byoh",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_i_lost_my_wallet",
+      "category": "Problems",
+      "english": "I lost my wallet",
+      "translated": "Izgubio [m] ( EEZ-goo-byoh ) izgubila [f] ( EEZ-goo-bee-lah ) sam novčanik.",
+      "phonetic": "EEZ-goo-byoh",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_i_m_sick",
+      "category": "Problems",
+      "english": "I'm sick",
+      "translated": "Bolestan [m] ( BOH-lehs-tahn ) /bolesna [f] ( BOH-lehs-nah ) sam.",
+      "phonetic": "BOH-lehs-tahn",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_i_ve_been_injured",
+      "category": "Problems",
+      "english": "I've been injured",
+      "translated": "Povrijedio [m] ( poh--VREE-eh-dyoh ) /povrijedila [f] ( poh-VREE-eh-dee-lah ) sam se.",
+      "phonetic": "poh--VREE-eh-dyoh",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_i_need_a_doctor",
+      "category": "Problems",
+      "english": "I need a doctor",
+      "translated": "Treba mi doktor.",
+      "phonetic": "TREH-bah mee DOHK-tohr",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    }
+  ],
+  "quizzes": [
+    {
+      "id": "bosnia_and_herzegovina_country_quiz_v1",
+      "title": "Bosnia and Herzegovina Places and Phrases Quiz",
+      "difficulty": "easy",
+      "questions": [
+        {
+          "id": "bosnia_and_herzegovina_q01",
+          "question": "Which destination is described this way: the national capital; a cosmopolitan European city with a unique Eastern twist as can be seen in its vast diversity of architectural styles",
+          "options": [
+            "Sarajevo",
+            "Banja Luka",
+            "Bihać",
+            "Jajce"
+          ],
+          "correct_index": 0,
+          "explanation": "Sarajevo: the national capital; a cosmopolitan European city with a unique Eastern twist as can be seen in its vast diversity of architectural styles"
+        },
+        {
+          "id": "bosnia_and_herzegovina_q02",
+          "question": "Which destination is described this way: the second largest city, serving as the de facto capital of Republika Srpska , with some historical sights and a rich nightlife",
+          "options": [
+            "Jajce",
+            "Banja Luka",
+            "Mostar",
+            "Neum"
+          ],
+          "correct_index": 1,
+          "explanation": "Banja Luka: the second largest city, serving as the de facto capital of Republika Srpska , with some historical sights and a rich nightlife"
+        },
+        {
+          "id": "bosnia_and_herzegovina_q03",
+          "question": "Which destination is described this way: city near Croatian border, surrounded by an impressive nature preserve",
+          "options": [
+            "Jajce",
+            "Neum",
+            "Bihać",
+            "Tuzla"
+          ],
+          "correct_index": 2,
+          "explanation": "Bihać: city near Croatian border, surrounded by an impressive nature preserve"
+        },
+        {
+          "id": "bosnia_and_herzegovina_q04",
+          "question": "Which destination is described this way: a small city with a beautiful waterfall and number of historical attractions dotted around its centre",
+          "options": [
+            "Mostar",
+            "Neum",
+            "Teslic",
+            "Jajce"
+          ],
+          "correct_index": 3,
+          "explanation": "Jajce: a small city with a beautiful waterfall and number of historical attractions dotted around its centre"
+        },
+        {
+          "id": "bosnia_and_herzegovina_q05",
+          "question": "Which destination is described this way: a nice old town on the Neretva River, symbolised by its medieval bridge",
+          "options": [
+            "Mostar",
+            "Neum",
+            "Tuzla",
+            "Teslic"
+          ],
+          "correct_index": 0,
+          "explanation": "Mostar: a nice old town on the Neretva River, symbolised by its medieval bridge"
+        },
+        {
+          "id": "bosnia_and_herzegovina_q06",
+          "question": "Which destination is described this way: the only coastal town, with sandy beaches backed by steep hills",
+          "options": [
+            "Teslic",
+            "Neum",
+            "Zenica",
+            "Kozara National Park"
+          ],
+          "correct_index": 1,
+          "explanation": "Neum: the only coastal town, with sandy beaches backed by steep hills"
+        },
+        {
+          "id": "bosnia_and_herzegovina_q07",
+          "question": "Which destination is described this way: third largest city with much industry, though has a lovely old town and monuments to the brutal war too",
+          "options": [
+            "Teslic",
+            "Kozara National Park",
+            "Tuzla",
+            "Međugorje"
+          ],
+          "correct_index": 2,
+          "explanation": "Tuzla: third largest city with much industry, though has a lovely old town and monuments to the brutal war too"
+        },
+        {
+          "id": "bosnia_and_herzegovina_q08",
+          "question": "Which destination is described this way: а health spa resort with the biggest tourist capacity in the country",
+          "options": [
+            "Zenica",
+            "Kozara National Park",
+            "Srebrenica",
+            "Teslic"
+          ],
+          "correct_index": 3,
+          "explanation": "Teslic: а health spa resort with the biggest tourist capacity in the country"
+        },
+        {
+          "id": "bosnia_and_herzegovina_q09",
+          "question": "Which destination is described this way: city with an Ottoman old quarter",
+          "options": [
+            "Zenica",
+            "Kozara National Park",
+            "Međugorje",
+            "Srebrenica"
+          ],
+          "correct_index": 0,
+          "explanation": "Zenica: city with an Ottoman old quarter"
+        },
+        {
+          "id": "bosnia_and_herzegovina_q10",
+          "question": "Which destination is described this way: national park in the north-west with dense forests and hilly meadows, a hiking and hunting destination",
+          "options": [
+            "Srebrenica",
+            "Kozara National Park",
+            "Sarajevo",
+            "Banja Luka"
+          ],
+          "correct_index": 1,
+          "explanation": "Kozara National Park: national park in the north-west with dense forests and hilly meadows, a hiking and hunting destination"
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "id": "fact_01",
+      "topic": "Country context",
+      "fact": "The first thing to grasp is that while Bosnia and Herzegovina is commonly seen as a politically divided nation, and as a unique kind of a federal country, comprising two political units (mainly...), these units are decidedly not \"Bosnia\" and \"Herzegovina\". Not only are the units (which are constitutionally labelled as \"entities\") not named \"Bosnia\" and \"Herzegovina\"—they don't even roughly"
+    },
+    {
+      "id": "fact_02",
+      "topic": "Country context",
+      "fact": "Constitutionally, the country is divided into two \"entities\" (they're the easiest to compare to federal units)"
+    },
+    {
+      "id": "fact_03",
+      "topic": "Country context",
+      "fact": "Territorially, they take up portions of both the region of Bosnia and the region of Herzegovina. Each has its own capital, government, president, parliament, and police departments. Until 2006, Republika Srpska even had its own armed forces. Along with the two entities, there's a third something: The District of Brčko is a small area within Posavina that functions as a condominium of the two"
+    },
+    {
+      "id": "fact_04",
+      "topic": "Country context",
+      "fact": "Bosnia and Herzegovina, as a country, is not explicitly federal. The Federation of Bosnia and Herzegovina, as one of the two entities, has \"Federation\" in its name because it comprises ten cantons . Each canton has a cantonal government with a prime minister, alongside various agencies (such as tourist boards), etc. It is these ten cantons that are in a federation and not the two entities. Unlike"
+    },
+    {
+      "id": "fact_05",
+      "topic": "Country context",
+      "fact": "There are several official tourism associations operating in BiH, but none at the national level"
+    },
+    {
+      "id": "fact_06",
+      "topic": "Country context",
+      "fact": "At the entity level, there is only the Tourism organisation of Republika Srpska"
+    },
+    {
+      "id": "fact_07",
+      "topic": "Country context",
+      "fact": "At the canton level (FBiH does not have its tourist board), each canton should ostensibly have its tourist board, but most are either defunct or simply don't have a website; the operational ones are"
+    },
+    {
+      "id": "fact_08",
+      "topic": "Country context",
+      "fact": "The native Muslim population is referred to as Bosniaks, as a distinct ethnic group. Bosnia's Catholics and Orthodox Christians historically looked up to Croatia and Serbia respectively for guidance and as the parent country and both had aspirations for political union with either Croatia or Serbia once the Yugoslavian union began to fall apart in the early 1990s. This spelled disaster for the"
+    }
+  ],
+  "hotels": [
+    {
+      "id": "base_sarajevo",
+      "name": "Suggested base area: Sarajevo",
+      "neighborhood": "Sarajevo",
+      "tier": "Area suggestion, not a hotel listing",
+      "price_night": "Rates and availability vary by property; check providers directly.",
+      "description": "Sarajevo is one of the guide-listed cities to consider as a base. Compare location, transport and current reviews.",
+      "tips": "Verify current prices and availability with the property or booking provider."
+    },
+    {
+      "id": "base_banja_luka",
+      "name": "Suggested base area: Banja Luka",
+      "neighborhood": "Banja Luka",
+      "tier": "Area suggestion, not a hotel listing",
+      "price_night": "Rates and availability vary by property; check providers directly.",
+      "description": "Banja Luka is one of the guide-listed cities to consider as a base. Compare location, transport and current reviews.",
+      "tips": "Verify current prices and availability with the property or booking provider."
+    },
+    {
+      "id": "base_bihac",
+      "name": "Suggested base area: Bihać",
+      "neighborhood": "Bihać",
+      "tier": "Area suggestion, not a hotel listing",
+      "price_night": "Rates and availability vary by property; check providers directly.",
+      "description": "Bihać is one of the guide-listed cities to consider as a base. Compare location, transport and current reviews.",
+      "tips": "Verify current prices and availability with the property or booking provider."
+    }
+  ],
+  "airports": [],
+  "content_sources": [
+    {
+      "id": "wikivoyage_country",
+      "title": "Wikivoyage: Bosnia and Herzegovina country guide and revision history",
+      "publisher": "Wikivoyage contributors",
+      "url": "https://en.wikivoyage.org/wiki/Bosnia_and_Herzegovina",
+      "history_url": "https://en.wikivoyage.org/w/index.php?title=Bosnia_and_Herzegovina&action=history",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "changes_made": "Selected entries and descriptions were shortened and structured into an offline guide.",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "wikivoyage_phrasebook",
+      "title": "Wikivoyage phrasebook: Bosnian phrasebook",
+      "publisher": "Wikivoyage contributors",
+      "url": "https://en.wikivoyage.org/wiki/Bosnian_phrasebook",
+      "history_url": "https://en.wikivoyage.org/w/index.php?title=Bosnian_phrasebook&action=history",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "changes_made": "Selected phrasebook entries were shortened and structured for offline use.",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "image_sarajevo",
+      "title": "Wikimedia Commons image: Sarajevo City Panorama.JPG",
+      "publisher": "Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:Sarajevo_City_Panorama.JPG",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "image_cevapi",
+      "title": "Wikimedia Commons image: Cevapi s kajmakom.jpg",
+      "publisher": "Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:Cevapi_s_kajmakom.jpg",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "country_metadata_reference",
+      "title": "CountryInfo and pycountry reference data",
+      "publisher": "CountryInfo contributors; pycountry contributors",
+      "url": "https://github.com/porimol/countryinfo",
+      "history_url": "https://github.com/porimol/countryinfo/commits/main",
+      "license": "CountryInfo MIT; ISO reference values from pycountry",
+      "changes_made": "Country currency code, language code and timezone fields copied from packaged reference data; confirm before travel."
+    }
+  ]
+}

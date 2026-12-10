@@ -1,0 +1,759 @@
+{
+  "manifest": {
+    "package_id": "bhutan_bh_v1",
+    "destination_id": "bhutan",
+    "name": "Bhutan",
+    "country": "Bhutan",
+    "region": null,
+    "coverage_scope": "country",
+    "version": 3,
+    "schema_version": "1.0.0",
+    "created_at": "2026-12-10T00:00:00Z",
+    "size_bytes": 147456,
+    "checksum_sha256": "5da4f9c83283e5ed492ded082b4308b9415d19a65582ce6440a6b4337ed2cb41",
+    "checksum_file": "bhutan_bh_v1.sqlite",
+    "capabilities": {
+      "offline_fts": true,
+      "offline_maps": true,
+      "audio_phrases": false
+    },
+    "content_license": "CC BY-SA 4.0 for reused Wikivoyage text; see content_sources for attribution and history links."
+  },
+  "overview": {
+    "tagline": "Bhutan: country-wide travel guide",
+    "summary": "The Kingdom of Bhutan ( Dzongkha : འབྲུག་ཡུལ་ , Druk Yul ) is a small country in the Himalayas between Tibet and India . Besides the stunning natural scenery, the enduring image of the country for most visitors is the strong sense of culture and tradition that binds the kingdom and clearly distinguishes it from its larger neighbours. Bhutan is famously known as the Land of the Thunder Dragon. Bhutan is a bastion of Vajrayana Buddhism, and the profound teachings of this tradition remain well preserved and exert a strong influence in all aspects of life",
+    "currency": {
+      "name": "Ngultrum",
+      "code": "BTN",
+      "symbol": "—",
+      "tipping_culture": "Tipping customs vary by service and region; check the bill and ask locally."
+    },
+    "language": "Dzongkha",
+    "timezone": "UTC+06:00",
+    "emergency_numbers": {},
+    "cultural_dos_and_donts": {
+      "dos": [
+        "The Bhutanese king and royal family enjoy a deserved high level of respect in Bhutan. Speaking ill of them is considered extremely disrespectful",
+        "As is the case in many countries in Asia , Bhutanese culture is hierarchical, which means that showing respect for the elderly is important. Try to conduct yourself appropriately when conversing with someone older than you or in a position of authority",
+        "Religion plays an important role in the lives of many Bhutanese people. Although Vajrayana Buddhism is the country's state religion, the Bhutanese constitution prohibits political activities and parties based on religion and allows people the right to freely",
+        "Sacred objects . Always pass mani stones, stupas and other religious objects with your right side nearest to the object, and turn prayer wheels in a clockwise direction. Never sit on mani stones or stupas"
+      ],
+      "donts": [
+        "Clothing . When visiting temples, remove shoes and headgear and wear clothing that expresses respect for the sacred nature of the site. Shorts and revealing clothes should be avoided. Dress respectfully when visiting temples and Dzongs (fortified buildings,",
+        "Donations . At monasteries, it is custom to make a small donation to the monks as a sign of respect; and also to the Buddhist statues as a means of developing a generous and spacious mind. There are many places in each temple where you can donate, and it is",
+        "Smoking . It is illegal to smoke at monasteries and in public places. Larger cafes and restaurants will have a designated smoking area",
+        "Wildlife, animal products and souvenirs. Environmental conservation is critically important to Bhutan. You could be imprisoned for harming protected species . Littering is illegal in Bhutan"
+      ]
+    }
+  },
+  "landmarks": [
+    {
+      "id": "thimphu",
+      "name": "Thimphu",
+      "category": "City in the country guide",
+      "neighborhood": "Bhutan",
+      "description": "(ཐིམ་ཕུ) – the capital city",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Bhutan",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 27.466667,
+        "lng": 89.641667
+      },
+      "image_asset": "assets/packages/guides/bhutan/images/thimphu.webp",
+      "image_author": "Christopher Fynn",
+      "image_license": "CC BY-SA 3.0",
+      "image_license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "image_source_url": "https://commons.wikimedia.org/wiki/File:Thimphu_from_the_south_080907.JPG",
+      "image_credit": "Christopher Fynn, CC BY-SA 3.0; “Thimphu from the south 080907.JPG” — https://commons.wikimedia.org/wiki/File:Thimphu_from_the_south_080907.JPG; license: https://creativecommons.org/licenses/by-sa/3.0"
+    },
+    {
+      "id": "gelephu",
+      "name": "Gelephu",
+      "category": "City in the country guide",
+      "neighborhood": "Bhutan",
+      "description": "(དགེ་ལེགས་ཕུ་) – site of the Gelephu Mindfulness City, a hugely ambitious special economic zone near the Indian border",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Bhutan",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 26.870556,
+        "lng": 90.485556
+      }
+    },
+    {
+      "id": "jakar",
+      "name": "Jakar",
+      "category": "City in the country guide",
+      "neighborhood": "Bhutan",
+      "description": "(བྱ་ཀར) – an administrative town in the north. Seat of the first and second king. Often considered the birthplace of Buddhism in Bhutan",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Bhutan",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 27.55,
+        "lng": 90.733333
+      }
+    },
+    {
+      "id": "paro",
+      "name": "Paro",
+      "category": "City in the country guide",
+      "neighborhood": "Bhutan",
+      "description": "(སྤ་རོ་) – the location of the international airport and Taktsang Monastery",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Bhutan",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 27.433333,
+        "lng": 89.416667
+      }
+    },
+    {
+      "id": "punakha",
+      "name": "Punakha",
+      "category": "City in the country guide",
+      "neighborhood": "Bhutan",
+      "description": "(སྤུ་ན་ཁ་) – Home to Bhutan's most celebrated dzong",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Bhutan",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 27.616667,
+        "lng": 89.866667
+      }
+    },
+    {
+      "id": "phuentsholing",
+      "name": "Phuentsholing",
+      "category": "City in the country guide",
+      "neighborhood": "Bhutan",
+      "description": "(ཕུན་ཚོགས་གླིང་) – a town on the Indian border. The point of entry for travellers arriving from Siliguri",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Bhutan",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 26.85,
+        "lng": 89.383333
+      }
+    },
+    {
+      "id": "samdrup_jongkhar",
+      "name": "Samdrup Jongkhar",
+      "category": "City in the country guide",
+      "neighborhood": "Bhutan",
+      "description": "(བསམ་གྲུབ་ལྗོངས་མཁར་) – an administrative town in the southeast, near the Indian border",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Bhutan",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 26.916667,
+        "lng": 91.616667
+      }
+    },
+    {
+      "id": "trashigang",
+      "name": "Trashigang",
+      "category": "City in the country guide",
+      "neighborhood": "Bhutan",
+      "description": "(བཀྲ་ཤིས་སྒང་།) – a picturesque administrative town in the east",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Bhutan",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 27.333333,
+        "lng": 91.566667
+      }
+    },
+    {
+      "id": "trashiyangtse",
+      "name": "Trashiyangtse",
+      "category": "City in the country guide",
+      "neighborhood": "Bhutan",
+      "description": "(བཀྲིས་གཡང་རྩེ་རྫོང་ཁག) – an attractive town in East Bhutan. Famous for Chorten Kora stupa",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Bhutan",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 27.63,
+        "lng": 91.56
+      }
+    },
+    {
+      "id": "jigme_dorji_national_park",
+      "name": "Jigme Dorji National Park",
+      "category": "Region in the country guide",
+      "neighborhood": "Bhutan",
+      "description": "Jigme Dorji National Park is listed as a destination in the country guide. Check current local visitor information before traveling.",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Bhutan",
+        "region",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 27.75,
+        "lng": 89.516667
+      }
+    },
+    {
+      "id": "jigme_singye_wangchuck_national_park",
+      "name": "Jigme Singye Wangchuck National Park",
+      "category": "Region in the country guide",
+      "neighborhood": "Bhutan",
+      "description": "Jigme Singye Wangchuck National Park is listed as a destination in the country guide. Check current local visitor information before traveling.",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Bhutan",
+        "region",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 27.282728,
+        "lng": 90.3844
+      }
+    },
+    {
+      "id": "royal_manas_national_park",
+      "name": "Royal Manas National Park",
+      "category": "Region in the country guide",
+      "neighborhood": "Bhutan",
+      "description": "Royal Manas National Park is listed as a destination in the country guide. Check current local visitor information before traveling.",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Bhutan",
+        "region",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 26.899444,
+        "lng": 90.758056
+      }
+    }
+  ],
+  "foods": [
+    {
+      "id": "ema_datshi",
+      "name": "Ema datshi",
+      "category": "Local food",
+      "description": "The national dish of Bhutan. A spicy mix of chillies and the delicious local cheese known as datsi . This dish is a staple of nearly every meal and can be found throughout the country. Variations include adding green beans, ferns, potatoes, mushrooms or swapping the regular cheese for yak cheese",
+      "where_to_try": "Look for Ema datshi at restaurants and markets in Bhutan; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country",
+      "image_asset": "assets/packages/guides/bhutan/images/ema_datshi.webp",
+      "image_author": "Satdeep Gill",
+      "image_license": "CC BY-SA 4.0",
+      "image_license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "image_source_url": "https://commons.wikimedia.org/wiki/File:Buff_Ema_datshi.jpg",
+      "image_credit": "Satdeep Gill, CC BY-SA 4.0; “Buff Ema datshi.jpg” — https://commons.wikimedia.org/wiki/File:Buff_Ema_datshi.jpg; license: https://creativecommons.org/licenses/by-sa/4.0"
+    },
+    {
+      "id": "momos",
+      "name": "Momos",
+      "category": "Local food",
+      "description": "These Tibetan-style dumplings are stuffed with pork, beef or cabbages and cheese. Traditionally eaten during special occasions, these tasty treats are a Bhutanese favourite",
+      "where_to_try": "Look for Momos at restaurants and markets in Bhutan; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "phaksha_paa",
+      "name": "Phaksha paa",
+      "category": "Local food",
+      "description": "Pork cooked with spicy red chillies. This dish can also include Radishes or Spinach. A popular variation uses sun-dried (known as Sicaam)",
+      "where_to_try": "Look for Phaksha paa at restaurants and markets in Bhutan; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "hoentoe",
+      "name": "Hoentoe",
+      "category": "Local food",
+      "description": "Aromatic buckwheat dumplings stuffed with turnip greens, datshi (cheese), spinach and other ingredients",
+      "where_to_try": "Look for Hoentoe at restaurants and markets in Bhutan; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "jasha_maru",
+      "name": "Jasha maru",
+      "category": "Local food",
+      "description": "Spicy minced chicken, tomatoes and other ingredients that is usually served with rice",
+      "where_to_try": "Look for Jasha maru at restaurants and markets in Bhutan; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "red_rice",
+      "name": "Red rice",
+      "category": "Local food",
+      "description": "This rice is similar to brown rice and is extremely nutritious and filling. When cooked it is pale pink, soft and slightly sticky",
+      "where_to_try": "Look for Red rice at restaurants and markets in Bhutan; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "kewa_datsi",
+      "name": "Kewa-datsi",
+      "category": "Local food",
+      "description": "A potato, cheese and chilli dish",
+      "where_to_try": "Look for Kewa-datsi at restaurants and markets in Bhutan; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "shamu_datsi",
+      "name": "Shamu-datsi",
+      "category": "Local food",
+      "description": "A mushroom, cheese and chilli dish",
+      "where_to_try": "Look for Shamu-datsi at restaurants and markets in Bhutan; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "mutter_paneer",
+      "name": "Mutter paneer",
+      "category": "Local food",
+      "description": "Though not a Bhutanese dish, this Indian staple of curried peas and cheese is readily available throughout Bhutan and is therefore an additional choice for vegetarians",
+      "where_to_try": "Look for Mutter paneer at restaurants and markets in Bhutan; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "cheese_momo",
+      "name": "Cheese momo",
+      "category": "Local food",
+      "description": "A small steamed bun that traditionally contained cheese, cabbage and sometimes onion. However, these days other vegetables, including green papaya, may be substituted for cabbage",
+      "where_to_try": "Look for Cheese momo at restaurants and markets in Bhutan; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "khuli",
+      "name": "Khuli",
+      "category": "Local food",
+      "description": "Buckwheat pancakes - a specialty of Bumthang. They are often served with ema-datsi as an alternative to rice",
+      "where_to_try": "Look for Khuli at restaurants and markets in Bhutan; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "puta",
+      "name": "Puta",
+      "category": "Local food",
+      "description": "A dish of buckwheat noodles usually served with curd - a specialty of Bumthang",
+      "where_to_try": "Look for Puta at restaurants and markets in Bhutan; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country"
+    }
+  ],
+  "phrases": [
+    {
+      "id": "phrase_hello_formal",
+      "category": "Basics",
+      "english": "Hello (formal)",
+      "translated": "Kuzoozangpo la",
+      "phonetic": "Kuzoozangpo la",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_hello_informal",
+      "category": "Basics",
+      "english": "Hello (informal)",
+      "translated": "Kuzoozangpo",
+      "phonetic": "Kuzoozangpo",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_how_are_you",
+      "category": "Basics",
+      "english": "How are you?",
+      "translated": "Gadaybay Zhu yi Ga?",
+      "phonetic": "Gadaybay Zhu yi Ga?",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_i_m_fine",
+      "category": "Basics",
+      "english": "I'm fine",
+      "translated": "Legshom (Layshom) or Legshom bey rang yoe",
+      "phonetic": "full",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_what_is_your_name",
+      "category": "Basics",
+      "english": "What is your name?",
+      "translated": "Chhoe gi ming ga chi mo?: What is your name",
+      "phonetic": "formal",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_my_name_is",
+      "category": "Basics",
+      "english": "My name is _____",
+      "translated": "Nge gi ming _____ in",
+      "phonetic": "Nge gi ming _____ in",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_i_am_from",
+      "category": "Basics",
+      "english": "I am from ____",
+      "translated": "Nga ____ lay in la",
+      "phonetic": "Nga ____ lay in la",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_thank_you",
+      "category": "Basics",
+      "english": "Thank you",
+      "translated": "Kadrin chhe",
+      "phonetic": "Kadrin chhe",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_see_you_later_formal",
+      "category": "Basics",
+      "english": "See you later (formal)",
+      "translated": "Shoo lay log jay gay",
+      "phonetic": "Shoo lay log jay gay",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_see_you_later_alternate",
+      "category": "Basics",
+      "english": "See you later (alternate)",
+      "translated": "Tama chhay gay",
+      "phonetic": "Tama chhay gay",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_see_you_tomorrow",
+      "category": "Basics",
+      "english": "See you tomorrow",
+      "translated": "Naba chhay gay",
+      "phonetic": "Naba chhay gay",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_how_much",
+      "category": "Basics",
+      "english": "How much",
+      "translated": "Gademchi",
+      "phonetic": "Gademchi",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    }
+  ],
+  "quizzes": [
+    {
+      "id": "bhutan_country_quiz_v1",
+      "title": "Bhutan Places and Phrases Quiz",
+      "difficulty": "easy",
+      "questions": [
+        {
+          "id": "bhutan_q01",
+          "question": "Which destination is described this way: (ཐིམ་ཕུ) – the capital city",
+          "options": [
+            "Thimphu",
+            "Gelephu",
+            "Jakar",
+            "Paro"
+          ],
+          "correct_index": 0,
+          "explanation": "Thimphu: (ཐིམ་ཕུ) – the capital city"
+        },
+        {
+          "id": "bhutan_q02",
+          "question": "Which destination is described this way: (དགེ་ལེགས་ཕུ་) – site of the Gelephu Mindfulness City, a hugely ambitious special economic zone near the Indian border",
+          "options": [
+            "Paro",
+            "Gelephu",
+            "Punakha",
+            "Phuentsholing"
+          ],
+          "correct_index": 1,
+          "explanation": "Gelephu: (དགེ་ལེགས་ཕུ་) – site of the Gelephu Mindfulness City, a hugely ambitious special economic zone near the Indian border"
+        },
+        {
+          "id": "bhutan_q03",
+          "question": "Which destination is described this way: (བྱ་ཀར) – an administrative town in the north. Seat of the first and second king. Often considered the birthplace of Buddhism in Bhutan",
+          "options": [
+            "Paro",
+            "Phuentsholing",
+            "Jakar",
+            "Samdrup Jongkhar"
+          ],
+          "correct_index": 2,
+          "explanation": "Jakar: (བྱ་ཀར) – an administrative town in the north. Seat of the first and second king. Often considered the birthplace of Buddhism in Bhutan"
+        },
+        {
+          "id": "bhutan_q04",
+          "question": "Which destination is described this way: (སྤ་རོ་) – the location of the international airport and Taktsang Monastery",
+          "options": [
+            "Punakha",
+            "Phuentsholing",
+            "Trashigang",
+            "Paro"
+          ],
+          "correct_index": 3,
+          "explanation": "Paro: (སྤ་རོ་) – the location of the international airport and Taktsang Monastery"
+        },
+        {
+          "id": "bhutan_q05",
+          "question": "Which destination is described this way: (སྤུ་ན་ཁ་) – Home to Bhutan's most celebrated dzong",
+          "options": [
+            "Punakha",
+            "Phuentsholing",
+            "Samdrup Jongkhar",
+            "Trashigang"
+          ],
+          "correct_index": 0,
+          "explanation": "Punakha: (སྤུ་ན་ཁ་) – Home to Bhutan's most celebrated dzong"
+        },
+        {
+          "id": "bhutan_q06",
+          "question": "Which destination is described this way: (ཕུན་ཚོགས་གླིང་) – a town on the Indian border. The point of entry for travellers arriving from Siliguri",
+          "options": [
+            "Trashigang",
+            "Phuentsholing",
+            "Trashiyangtse",
+            "Jigme Dorji National Park"
+          ],
+          "correct_index": 1,
+          "explanation": "Phuentsholing: (ཕུན་ཚོགས་གླིང་) – a town on the Indian border. The point of entry for travellers arriving from Siliguri"
+        },
+        {
+          "id": "bhutan_q07",
+          "question": "Which destination is described this way: (བསམ་གྲུབ་ལྗོངས་མཁར་) – an administrative town in the southeast, near the Indian border",
+          "options": [
+            "Trashigang",
+            "Jigme Dorji National Park",
+            "Samdrup Jongkhar",
+            "Jigme Singye Wangchuck National Park"
+          ],
+          "correct_index": 2,
+          "explanation": "Samdrup Jongkhar: (བསམ་གྲུབ་ལྗོངས་མཁར་) – an administrative town in the southeast, near the Indian border"
+        },
+        {
+          "id": "bhutan_q08",
+          "question": "Which destination is described this way: (བཀྲ་ཤིས་སྒང་།) – a picturesque administrative town in the east",
+          "options": [
+            "Trashiyangtse",
+            "Jigme Dorji National Park",
+            "Royal Manas National Park",
+            "Trashigang"
+          ],
+          "correct_index": 3,
+          "explanation": "Trashigang: (བཀྲ་ཤིས་སྒང་།) – a picturesque administrative town in the east"
+        },
+        {
+          "id": "bhutan_q09",
+          "question": "Which destination is described this way: (བཀྲིས་གཡང་རྩེ་རྫོང་ཁག) – an attractive town in East Bhutan. Famous for Chorten Kora stupa",
+          "options": [
+            "Trashiyangtse",
+            "Jigme Dorji National Park",
+            "Jigme Singye Wangchuck National Park",
+            "Royal Manas National Park"
+          ],
+          "correct_index": 0,
+          "explanation": "Trashiyangtse: (བཀྲིས་གཡང་རྩེ་རྫོང་ཁག) – an attractive town in East Bhutan. Famous for Chorten Kora stupa"
+        },
+        {
+          "id": "bhutan_q10",
+          "question": "Which destination is described this way: Jigme Dorji National Park is listed as a destination in the country guide. Check current local visitor information before traveling.",
+          "options": [
+            "Royal Manas National Park",
+            "Jigme Dorji National Park",
+            "Thimphu",
+            "Gelephu"
+          ],
+          "correct_index": 1,
+          "explanation": "Jigme Dorji National Park: Jigme Dorji National Park is listed as a destination in the country guide. Check current local visitor information before traveling."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "id": "fact_01",
+      "topic": "Country context",
+      "fact": "Perched high in the Himalayas, Bhutan is the world's only Vajrayana Buddhist country. Furthermore, as an initiative of the fourth king, it has developed the philosophy of Gross National Happiness, whereby development is measured using a holistic approach of well-being, not just based on gross domestic product. As part of this philosophy, all citizens receive free education and medical care"
+    },
+    {
+      "id": "fact_02",
+      "topic": "Country context",
+      "fact": "Major sources of income for the kingdom are tourism, hydroelectric power, and agriculture"
+    },
+    {
+      "id": "fact_03",
+      "topic": "Country context",
+      "fact": "Culturally, Bhutan is predominantly Buddhist with Dzongkha as a national language (although there are regional variations - such as Sharchopkha , the predominant language in Eastern Bhutan ), and a common dress code and architectural style. Bhutanese people primarily consist of the Ngalops and Sharchops, called the Western Bhutanese and Eastern Bhutanese, and Lhotshamphas (Southern Bhutanese), a"
+    },
+    {
+      "id": "fact_04",
+      "topic": "Country context",
+      "fact": "The Druk is the Thunder Dragon of Tibetan and Bhutanese mythology. As the national symbol of Bhutan, it appears on the national flag holding jewels in its claws. In Dzongkha, Bhutan is called Druk Yul (\"Land of Druk\"), and Bhutanese leaders are called Druk Gyalpo , \"Thunder Dragon Kings\". In the 12th century, the founder of the Drukpa Kagyu lineage of Tibetan Buddhism, Tsangpa Gyare, heard a loud"
+    },
+    {
+      "id": "fact_05",
+      "topic": "Country context",
+      "fact": "The ideology of Gross National Happiness was the brainchild of King Jigme Singye Wangchuck who, having gained a modern education in India and the UK , realised that mere economic success did not necessarily translate into a content and happy society. Consequently, soon after his coronation in 1974, the young king began to float the idea of developing a new set of guidelines by which to govern the"
+    },
+    {
+      "id": "fact_06",
+      "topic": "Country context",
+      "fact": "On 19 July 2011, 68 countries joined the Kingdom of Bhutan in co-sponsoring a resolution titled “Happiness: Towards a holistic approach to development,” which was adopted by consensus by the 193-member UN General Assembly. In follow up to the resolution, the Royal Government of Bhutan convened a High Level Meeting on “Happiness and Well Being: Defining a New Economic Paradigm” on 2 April 2012 at"
+    },
+    {
+      "id": "fact_07",
+      "topic": "Country context",
+      "fact": "The first humans probably arrived some time after the Ice Age, and little is known about Bhutan's prehistory. Historical records began with the arrival of Buddhism in the 7th century, when Guru Rinpoche (Padmasambhava) visited Bhutan and established monasteries"
+    },
+    {
+      "id": "fact_08",
+      "topic": "Country context",
+      "fact": "In 1865, Britain and Bhutan signed the Treaty of Sinchulu, under which Bhutan would receive an annual subsidy in exchange for ceding some border land. Under British influence, a monarchy was set up in 1907; three years later, a treaty was signed whereby the British agreed not to interfere in Bhutanese internal affairs and Bhutan allowed Britain to direct its foreign affairs. This role was assumed"
+    }
+  ],
+  "hotels": [
+    {
+      "id": "base_thimphu",
+      "name": "Suggested base area: Thimphu",
+      "neighborhood": "Thimphu",
+      "tier": "Area suggestion, not a hotel listing",
+      "price_night": "Rates and availability vary by property; check providers directly.",
+      "description": "Thimphu is one of the guide-listed cities to consider as a base. Compare location, transport and current reviews.",
+      "tips": "Verify current prices and availability with the property or booking provider."
+    },
+    {
+      "id": "base_gelephu",
+      "name": "Suggested base area: Gelephu",
+      "neighborhood": "Gelephu",
+      "tier": "Area suggestion, not a hotel listing",
+      "price_night": "Rates and availability vary by property; check providers directly.",
+      "description": "Gelephu is one of the guide-listed cities to consider as a base. Compare location, transport and current reviews.",
+      "tips": "Verify current prices and availability with the property or booking provider."
+    },
+    {
+      "id": "base_jakar",
+      "name": "Suggested base area: Jakar",
+      "neighborhood": "Jakar",
+      "tier": "Area suggestion, not a hotel listing",
+      "price_night": "Rates and availability vary by property; check providers directly.",
+      "description": "Jakar is one of the guide-listed cities to consider as a base. Compare location, transport and current reviews.",
+      "tips": "Verify current prices and availability with the property or booking provider."
+    }
+  ],
+  "airports": [],
+  "content_sources": [
+    {
+      "id": "wikivoyage_country",
+      "title": "Wikivoyage: Bhutan country guide and revision history",
+      "publisher": "Wikivoyage contributors",
+      "url": "https://en.wikivoyage.org/wiki/Bhutan",
+      "history_url": "https://en.wikivoyage.org/w/index.php?title=Bhutan&action=history",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "changes_made": "Selected entries and descriptions were shortened and structured into an offline guide.",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "wikivoyage_phrasebook",
+      "title": "Wikivoyage phrasebook: Dzongkha phrasebook",
+      "publisher": "Wikivoyage contributors",
+      "url": "https://en.wikivoyage.org/wiki/Dzongkha_phrasebook",
+      "history_url": "https://en.wikivoyage.org/w/index.php?title=Dzongkha_phrasebook&action=history",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "changes_made": "Selected phrasebook entries were shortened and structured for offline use.",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "image_thimphu",
+      "title": "Wikimedia Commons image: Thimphu from the south 080907.JPG",
+      "publisher": "Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:Thimphu_from_the_south_080907.JPG",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "image_ema_datshi",
+      "title": "Wikimedia Commons image: Buff Ema datshi.jpg",
+      "publisher": "Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:Buff_Ema_datshi.jpg",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "country_metadata_reference",
+      "title": "CountryInfo and pycountry reference data",
+      "publisher": "CountryInfo contributors; pycountry contributors",
+      "url": "https://github.com/porimol/countryinfo",
+      "history_url": "https://github.com/porimol/countryinfo/commits/main",
+      "license": "CountryInfo MIT; ISO reference values from pycountry",
+      "changes_made": "Country currency code, language code and timezone fields copied from packaged reference data; confirm before travel."
+    }
+  ]
+}

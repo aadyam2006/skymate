@@ -1,0 +1,739 @@
+{
+  "manifest": {
+    "package_id": "hungary_hu_v1",
+    "destination_id": "hungary",
+    "name": "Hungary",
+    "country": "Hungary",
+    "region": null,
+    "coverage_scope": "country",
+    "version": 3,
+    "schema_version": "1.0.0",
+    "created_at": "2026-12-10T00:00:00Z",
+    "size_bytes": 147456,
+    "checksum_sha256": "17a3a35f18691d70f243312fa19db48c9ac711d9282f1049cdfec459127abb6e",
+    "checksum_file": "hungary_hu_v1.sqlite",
+    "capabilities": {
+      "offline_fts": true,
+      "offline_maps": true,
+      "audio_phrases": false
+    },
+    "content_license": "CC BY-SA 4.0 for reused Wikivoyage text; see content_sources for attribution and history links."
+  },
+  "overview": {
+    "tagline": "Hungary: country-wide travel guide",
+    "summary": "Hungary ( Hungarian : Magyarország ) is a small landlocked country in central Europe , at a historical crossroads between the Balkans and the Great Eurasian Steppe. Its capital city, Budapest , boasts Habsburg architecture, and ornate Turkish bathhouses remnant of its Ottoman past, while its villages preserve strong folk traditions. Straddling the Peri-Carpathian Steppe and the Carpathian Mountains, Hungary offers a diverse range of landscapes—from relatively low mountain ranges and thermal hot springs, to the Great Plain in the east, along with a variety of lakes and rivers. The vast Lake Balaton is a key destination for Hungary's warm summers",
+    "currency": {
+      "name": "Forint",
+      "code": "HUF",
+      "symbol": "—",
+      "tipping_culture": "Tipping customs vary by service and region; check the bill and ask locally."
+    },
+    "language": "Hungarian",
+    "timezone": "UTC+01:00",
+    "emergency_numbers": {},
+    "cultural_dos_and_donts": {
+      "dos": [
+        "The 1956 Revolution continues to be a sensitive subject with many of the Hungarians, and anti-Russian sentiment used to be high due to the violent suppression of the uprising by the Soviet army. This, however, seems to have faded away, and surprisingly,",
+        "You are well advised not to discuss the Treaty of Trianon (1920) at all — many Hungarians can take it surprisingly sensitively, even today",
+        "Open display of the Communist red star and hammer and sickle symbol, the Nazi swastika and SS symbols, and the Hungarian fascist Arrow Cross, is prohibited by law. Make sure your clothing does not have these symbols on it, even if it's just a joke. You can be",
+        "Members of the Roma community may find \"Gypsy\", or the traditional Hungarian label cigány (pronounced tzigan ) to be offensive; some, however, may even refer to themselves as such. There are also some niche cases; e.g. when used in connection with music,"
+      ],
+      "donts": [
+        "As a rural tradition, Hungarians affectionately refer to themselves as \"dancing with tears in our eyes\" (\"sírva vígad a magyar\"), as in a bittersweet resignation to the perceived bad luck in their long history. Avoid mocking Hungarian history and Hungarian",
+        "Hungarian Revolution of 1956 — the Soviets arrested and killed thousands of Hungarians for revolting against the Hungarian People's Republic, leading to the exodus of nearly a quarter of a million Hungarians",
+        "Anything regarding the Hungarian People's Republic — thousands of Hungarians were arrested, imprisoned, tortured, exiled, and mistreated by the pro-Soviet communist government. However, some elderly people may have more positive thoughts about the later,",
+        "Hungary's relationship with Russia — although relations have improved since the early 1990s, there is some antipathy and distrust towards Russia in some circles"
+      ]
+    }
+  },
+  "landmarks": [
+    {
+      "id": "budapest",
+      "name": "Budapest",
+      "category": "City in the country guide",
+      "neighborhood": "Hungary",
+      "description": "with green filled parks, interesting museums, and a pulsating nightlife, Budapest is one of Europe's most delightful and enjoyable cities",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Hungary",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 47.498333,
+        "lng": 19.040833
+      },
+      "image_asset": "assets/packages/guides/hungary/images/budapest.webp",
+      "image_author": "TSolange",
+      "image_license": "CC BY 4.0",
+      "image_license_url": "https://creativecommons.org/licenses/by/4.0",
+      "image_source_url": "https://commons.wikimedia.org/wiki/File:Budapest,_agosto_2024_36.jpg",
+      "image_credit": "TSolange, CC BY 4.0; “Budapest, agosto 2024 36.jpg” — https://commons.wikimedia.org/wiki/File:Budapest,_agosto_2024_36.jpg; license: https://creativecommons.org/licenses/by/4.0"
+    },
+    {
+      "id": "debrecen",
+      "name": "Debrecen",
+      "category": "City in the country guide",
+      "neighborhood": "Hungary",
+      "description": "the second-largest city in the country",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Hungary",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 47.53,
+        "lng": 21.639167
+      }
+    },
+    {
+      "id": "gyor",
+      "name": "Győr",
+      "category": "City in the country guide",
+      "neighborhood": "Hungary",
+      "description": "there are many cafés, restaurants, boutiques, and nightclubs in its lovely baroque city center",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Hungary",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 47.684167,
+        "lng": 17.634444
+      }
+    },
+    {
+      "id": "kecskemet",
+      "name": "Kecskemét",
+      "category": "City in the country guide",
+      "neighborhood": "Hungary",
+      "description": "a town famous for its vibrant music scene, plum brandy, and Art Nouveau architecture",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Hungary",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 46.9075,
+        "lng": 19.691667
+      }
+    },
+    {
+      "id": "miskolc",
+      "name": "Miskolc",
+      "category": "City in the country guide",
+      "neighborhood": "Hungary",
+      "description": "with the unique cave bath in Miskolc-Tapolca , the third-largest city in the country, located near the Bükk hills",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Hungary",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 48.1,
+        "lng": 20.783333
+      }
+    },
+    {
+      "id": "nyiregyhaza",
+      "name": "Nyíregyháza",
+      "category": "City in the country guide",
+      "neighborhood": "Hungary",
+      "description": "a medium-sized city with a busy water resort, museum village, and annual autumn festival",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Hungary",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 47.95,
+        "lng": 21.716667
+      }
+    },
+    {
+      "id": "pecs",
+      "name": "Pécs",
+      "category": "City in the country guide",
+      "neighborhood": "Hungary",
+      "description": "a pleasant cultural centre and university town",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Hungary",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 46.070833,
+        "lng": 18.233056
+      }
+    },
+    {
+      "id": "szeged",
+      "name": "Szeged",
+      "category": "City in the country guide",
+      "neighborhood": "Hungary",
+      "description": "the sunniest city in Hungary",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Hungary",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 46.25,
+        "lng": 20.166667
+      }
+    },
+    {
+      "id": "szekesfehervar",
+      "name": "Székesfehérvár",
+      "category": "City in the country guide",
+      "neighborhood": "Hungary",
+      "description": "former royal seat, famous for its baroque architecture and museums",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Hungary",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 47.191017,
+        "lng": 18.410811
+      }
+    },
+    {
+      "id": "lake_balaton",
+      "name": "Lake Balaton",
+      "category": "Region in the country guide",
+      "neighborhood": "Hungary",
+      "description": "the major lake of Hungary and the biggest lake in Central Europe",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Hungary",
+        "region",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 46.85,
+        "lng": 17.72
+      }
+    },
+    {
+      "id": "hortobagy_national_park",
+      "name": "Hortobágy National Park",
+      "category": "Region in the country guide",
+      "neighborhood": "Hungary",
+      "description": "Hungary's largest protected area and the largest semi-natural grassland in Europe",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Hungary",
+        "region",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 47.59458,
+        "lng": 21.15678
+      }
+    }
+  ],
+  "foods": [
+    {
+      "id": "gulyas",
+      "name": "gulyás",
+      "category": "Local food",
+      "description": "A fancy serving of soup",
+      "where_to_try": "Look for gulyás at restaurants and markets in Hungary; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country",
+      "image_asset": "assets/packages/guides/hungary/images/gulyas.webp",
+      "image_author": "Wikimedia Commons contributor",
+      "image_license": "CC BY-SA 4.0",
+      "image_license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "image_source_url": "https://commons.wikimedia.org/wiki/File:Guly%C3%A1s_Gergely.JPG",
+      "image_credit": "Wikimedia Commons contributor, CC BY-SA 4.0; “Gulyás Gergely.JPG” — https://commons.wikimedia.org/wiki/File:Guly%C3%A1s_Gergely.JPG; license: https://creativecommons.org/licenses/by-sa/4.0"
+    },
+    {
+      "id": "porkolt",
+      "name": "Pörkölt",
+      "category": "Local food",
+      "description": "(is a meat stew which originates from Hungary) and Nokedli (a pasta, used as side dish)",
+      "where_to_try": "Look for Pörkölt at restaurants and markets in Hungary; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "nokedli",
+      "name": "Nokedli",
+      "category": "Local food",
+      "description": "Pörkölt (is a meat stew which originates from Hungary) and (a pasta, used as side dish)",
+      "where_to_try": "Look for Nokedli at restaurants and markets in Hungary; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "magyar_konyha",
+      "name": "Magyar konyha",
+      "category": "Local food",
+      "description": "Hungarians are quite proud of their cuisine ( ), and most of the time not without reason. Food is usually spicy, but not hot by general standards, and it's tasty rather than healthy: many dishes are prepared with lard or deep-fried. The national spice is paprika , made from ground sweet bell peppers",
+      "where_to_try": "Look for Magyar konyha at restaurants and markets in Hungary; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "paprika",
+      "name": "paprika",
+      "category": "Local food",
+      "description": "Hungarians are quite proud of their cuisine ( Magyar konyha ), and most of the time not without reason. Food is usually spicy, but not hot by general standards, and it's tasty rather than healthy: many dishes are prepared with lard or deep-fried. The national spice is , made from ground sweet bell peppers",
+      "where_to_try": "Look for paprika at restaurants and markets in Hungary; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "goose_liver",
+      "name": "goose liver",
+      "category": "Local food",
+      "description": "Meat is popular, especially pork (sertés), beef (marha) and venison (őz). Less common are lamb and mutton. Chicken (csirke) and turkey (pulyka) are common, and you will also find game birds excellent in smarter restaurants and country areas: pheasant (fácán), partridge (fogoly) and duck (kacsa). Goose is also quite popular in Hungary. While tourists gorge on ( libamáj ), still cheap by Western standards, probably",
+      "where_to_try": "Look for goose liver at restaurants and markets in Hungary; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "libamaj",
+      "name": "libamáj",
+      "category": "Local food",
+      "description": "Meat is popular, especially pork (sertés), beef (marha) and venison (őz). Less common are lamb and mutton. Chicken (csirke) and turkey (pulyka) are common, and you will also find game birds excellent in smarter restaurants and country areas: pheasant (fácán), partridge (fogoly) and duck (kacsa). Goose is also quite popular in Hungary. While tourists gorge on goose liver ( ), still cheap by Western standards,",
+      "where_to_try": "Look for libamáj at restaurants and markets in Hungary; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "sult_libacomb",
+      "name": "sült libacomb",
+      "category": "Local food",
+      "description": "Meat is popular, especially pork (sertés), beef (marha) and venison (őz). Less common are lamb and mutton. Chicken (csirke) and turkey (pulyka) are common, and you will also find game birds excellent in smarter restaurants and country areas: pheasant (fácán), partridge (fogoly) and duck (kacsa). Goose is also quite popular in Hungary. While tourists gorge on goose liver ( libamáj ), still cheap by Western standards,",
+      "where_to_try": "Look for sült libacomb at restaurants and markets in Hungary; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "roast_goose_leg",
+      "name": "roast goose leg",
+      "category": "Local food",
+      "description": "Meat is popular, especially pork (sertés), beef (marha) and venison (őz). Less common are lamb and mutton. Chicken (csirke) and turkey (pulyka) are common, and you will also find game birds excellent in smarter restaurants and country areas: pheasant (fácán), partridge (fogoly) and duck (kacsa). Goose is also quite popular in Hungary. While tourists gorge on goose liver ( libamáj ), still cheap by Western standards,",
+      "where_to_try": "Look for roast goose leg at restaurants and markets in Hungary; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "csirke_paprikas",
+      "name": "csirke paprikás",
+      "category": "Local food",
+      "description": "Meat is popular, especially pork (sertés), beef (marha) and venison (őz). Less common are lamb and mutton. Chicken (csirke) and turkey (pulyka) are common, and you will also find game birds excellent in smarter restaurants and country areas: pheasant (fácán), partridge (fogoly) and duck (kacsa). Goose is also quite popular in Hungary. While tourists gorge on goose liver ( libamáj ), still cheap by Western standards,",
+      "where_to_try": "Look for csirke paprikás at restaurants and markets in Hungary; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "halaszle",
+      "name": "halászlé",
+      "category": "Local food",
+      "description": "Meat is popular, especially pork (sertés), beef (marha) and venison (őz). Less common are lamb and mutton. Chicken (csirke) and turkey (pulyka) are common, and you will also find game birds excellent in smarter restaurants and country areas: pheasant (fácán), partridge (fogoly) and duck (kacsa). Goose is also quite popular in Hungary. While tourists gorge on goose liver ( libamáj ), still cheap by Western standards,",
+      "where_to_try": "Look for halászlé at restaurants and markets in Hungary; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "toltott",
+      "name": "töltött",
+      "category": "Local food",
+      "description": "Stuffed ( ) vegetables of all kinds are also popular, and Hungarian pancakes ( palacsinta ), both savoury and sweet, are a treat. Common snacks include kolbász , a Hungarianised version of the Polish kielbasa sausage, and lángos , deep-fried dough with a variety of toppings (mostly sour cream, cheese, or garlic)",
+      "where_to_try": "Look for töltött at restaurants and markets in Hungary; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country"
+    }
+  ],
+  "phrases": [
+    {
+      "id": "phrase_leave_me_alone",
+      "category": "Problems",
+      "english": "Leave me alone",
+      "translated": "Hagyj békén!",
+      "phonetic": "hådʸ BEY-keyn",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_don_t_touch_me",
+      "category": "Problems",
+      "english": "Don't touch me!",
+      "translated": "Ne érj hozzám!",
+      "phonetic": "ne eyrʸ",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_i_ll_call_the_police",
+      "category": "Problems",
+      "english": "I'll call the police",
+      "translated": "Hívom a rendőrséget.",
+      "phonetic": "HEE-vom å REN-dø̱r-shey-get",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_stop_thief",
+      "category": "Problems",
+      "english": "Stop! Thief!",
+      "translated": "Megállj! Tolvaj!",
+      "phonetic": "ME-\"guy\" Thol-vay",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_i_need_your_help",
+      "category": "Problems",
+      "english": "I need your help",
+      "translated": "Segítened kell.",
+      "phonetic": "SHE-gee-te-ned kel",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_it_s_an_emergency",
+      "category": "Problems",
+      "english": "It's an emergency",
+      "translated": "Vészhelyzet van.",
+      "phonetic": "VEYS-hey-zet vån",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_i_m_lost",
+      "category": "Problems",
+      "english": "I'm lost",
+      "translated": "Eltévedtem.",
+      "phonetic": "EL-tey-ved-tem",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_i_lost_my_bag",
+      "category": "Problems",
+      "english": "I lost my bag",
+      "translated": "Elveszett a táskám.",
+      "phonetic": "EL-ve-set å TASH-kam",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_i_lost_my_wallet",
+      "category": "Problems",
+      "english": "I lost my wallet",
+      "translated": "Elveszett a tárcám.",
+      "phonetic": "EL-ve-set å TAR-tsam",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_i_m_sick",
+      "category": "Problems",
+      "english": "I'm sick",
+      "translated": "Rosszul vagyok.",
+      "phonetic": "RO-soul VÅ-djok",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_i_ve_been_injured",
+      "category": "Problems",
+      "english": "I've been injured",
+      "translated": "Megsérültem.",
+      "phonetic": "MEG-shey-růl-tem",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_i_need_a_doctor",
+      "category": "Problems",
+      "english": "I need a doctor",
+      "translated": "Szükségem van egy orvosra.",
+      "phonetic": "SŮK-shey-gem vån edj Or-vosh-rå",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    }
+  ],
+  "quizzes": [
+    {
+      "id": "hungary_country_quiz_v1",
+      "title": "Hungary Places and Phrases Quiz",
+      "difficulty": "easy",
+      "questions": [
+        {
+          "id": "hungary_q01",
+          "question": "Which destination is described this way: with green filled parks, interesting museums, and a pulsating nightlife, Budapest is one of Europe's most delightful and enjoyable cities",
+          "options": [
+            "Budapest",
+            "Debrecen",
+            "Győr",
+            "Kecskemét"
+          ],
+          "correct_index": 0,
+          "explanation": "Budapest: with green filled parks, interesting museums, and a pulsating nightlife, Budapest is one of Europe's most delightful and enjoyable cities"
+        },
+        {
+          "id": "hungary_q02",
+          "question": "Which destination is described this way: the second-largest city in the country",
+          "options": [
+            "Kecskemét",
+            "Debrecen",
+            "Miskolc",
+            "Nyíregyháza"
+          ],
+          "correct_index": 1,
+          "explanation": "Debrecen: the second-largest city in the country"
+        },
+        {
+          "id": "hungary_q03",
+          "question": "Which destination is described this way: there are many cafés, restaurants, boutiques, and nightclubs in its lovely baroque city center",
+          "options": [
+            "Kecskemét",
+            "Nyíregyháza",
+            "Győr",
+            "Pécs"
+          ],
+          "correct_index": 2,
+          "explanation": "Győr: there are many cafés, restaurants, boutiques, and nightclubs in its lovely baroque city center"
+        },
+        {
+          "id": "hungary_q04",
+          "question": "Which destination is described this way: a town famous for its vibrant music scene, plum brandy, and Art Nouveau architecture",
+          "options": [
+            "Miskolc",
+            "Nyíregyháza",
+            "Szeged",
+            "Kecskemét"
+          ],
+          "correct_index": 3,
+          "explanation": "Kecskemét: a town famous for its vibrant music scene, plum brandy, and Art Nouveau architecture"
+        },
+        {
+          "id": "hungary_q05",
+          "question": "Which destination is described this way: with the unique cave bath in Miskolc-Tapolca , the third-largest city in the country, located near the Bükk hills",
+          "options": [
+            "Miskolc",
+            "Nyíregyháza",
+            "Pécs",
+            "Szeged"
+          ],
+          "correct_index": 0,
+          "explanation": "Miskolc: with the unique cave bath in Miskolc-Tapolca , the third-largest city in the country, located near the Bükk hills"
+        },
+        {
+          "id": "hungary_q06",
+          "question": "Which destination is described this way: a medium-sized city with a busy water resort, museum village, and annual autumn festival",
+          "options": [
+            "Szeged",
+            "Nyíregyháza",
+            "Székesfehérvár",
+            "Lake Balaton"
+          ],
+          "correct_index": 1,
+          "explanation": "Nyíregyháza: a medium-sized city with a busy water resort, museum village, and annual autumn festival"
+        },
+        {
+          "id": "hungary_q07",
+          "question": "Which destination is described this way: a pleasant cultural centre and university town",
+          "options": [
+            "Szeged",
+            "Lake Balaton",
+            "Pécs",
+            "Hortobágy National Park"
+          ],
+          "correct_index": 2,
+          "explanation": "Pécs: a pleasant cultural centre and university town"
+        },
+        {
+          "id": "hungary_q08",
+          "question": "Which destination is described this way: the sunniest city in Hungary",
+          "options": [
+            "Székesfehérvár",
+            "Lake Balaton",
+            "Budapest",
+            "Szeged"
+          ],
+          "correct_index": 3,
+          "explanation": "Szeged: the sunniest city in Hungary"
+        },
+        {
+          "id": "hungary_q09",
+          "question": "Which destination is described this way: former royal seat, famous for its baroque architecture and museums",
+          "options": [
+            "Székesfehérvár",
+            "Lake Balaton",
+            "Hortobágy National Park",
+            "Budapest"
+          ],
+          "correct_index": 0,
+          "explanation": "Székesfehérvár: former royal seat, famous for its baroque architecture and museums"
+        },
+        {
+          "id": "hungary_q10",
+          "question": "Which destination is described this way: the major lake of Hungary and the biggest lake in Central Europe",
+          "options": [
+            "Budapest",
+            "Lake Balaton",
+            "Debrecen",
+            "Győr"
+          ],
+          "correct_index": 1,
+          "explanation": "Lake Balaton: the major lake of Hungary and the biggest lake in Central Europe"
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "id": "fact_01",
+      "topic": "Country context",
+      "fact": "Hungary is one of the 15 most popular tourist destinations in the world, with a capital regarded as one of the most beautiful in the world . Despite its relatively small size, Hungary is home to numerous World Heritage Sites, UNESCO Biosphere reserves, the second largest thermal lake in the world (Lake Hévíz), the largest lake in Central Europe ( Lake Balaton ), and the largest natural grassland"
+    },
+    {
+      "id": "fact_02",
+      "topic": "Country context",
+      "fact": "You can expect to find safe food and water, good safety and a generally stable political climate"
+    },
+    {
+      "id": "fact_03",
+      "topic": "Country context",
+      "fact": "Hungary has been ethnically diverse since its inception, and while today over 90% of the population are ethnically Hungarian, pockets of ethnic and cultural Slovaks, Romanians, Germans, Romani/Sinti people (Gypsies), and others dot the country. Due to the border changes of Hungary after World War I, over 2 million ethnic and cultural Hungarians live in bordering countries, as well. The"
+    },
+    {
+      "id": "fact_04",
+      "topic": "Country context",
+      "fact": "Roman Catholicism is the traditional religion of the Hungarian people (except in the east, where many are Calvinists ), but modern Hungary is largely a secular society, and less than 20% of Hungarians attend church regularly"
+    },
+    {
+      "id": "fact_05",
+      "topic": "Country context",
+      "fact": "The region of present-day Hungary was inhabited by various peoples, including Celts , Romans , Huns, Goths, Avars, and Slavs. The Magyars, a Finno-Ugric nomadic tribe led by Árpád, migrated into the Carpathian Basin. This is considered the foundation of the Hungarian nation"
+    },
+    {
+      "id": "fact_06",
+      "topic": "Country context",
+      "fact": "Hungary became a powerful European kingdom, as part of the Latin Christian world. It fought against Mongol invasions and later against the Ottoman Empire . Its defeat at the hands of the Ottomans in 1526 led to a dynastic crisis until the 1848 revolution"
+    },
+    {
+      "id": "fact_07",
+      "topic": "Country context",
+      "fact": "From the end of World War I , Hungary lost territory and population, creating deep national trauma. It was allied with Nazi Germany during most of World War II , brutally occupied by the Soviets in 1945 and taken over by communists shortly thereafter. It became a scene of an uprising against Soviet rule in 1956 led by Imre Nagy, but it was crushed. It transitioned to a democracy in 1989. It"
+    },
+    {
+      "id": "fact_08",
+      "topic": "Country context",
+      "fact": "Since the inauguration of the new government in 2026, the governing party is called Tisza ( TEE-sah ; portmanteau for Party of Respect and Freedom in Hungarian, but also alludes to the name of the Tisza River). It commands a supermajority in the new parliament and wows to reverse the direction of the previous government (this includes the possible forced removal of some public officials appointed"
+    }
+  ],
+  "hotels": [
+    {
+      "id": "base_budapest",
+      "name": "Suggested base area: Budapest",
+      "neighborhood": "Budapest",
+      "tier": "Area suggestion, not a hotel listing",
+      "price_night": "Rates and availability vary by property; check providers directly.",
+      "description": "Budapest is one of the guide-listed cities to consider as a base. Compare location, transport and current reviews.",
+      "tips": "Verify current prices and availability with the property or booking provider."
+    },
+    {
+      "id": "base_debrecen",
+      "name": "Suggested base area: Debrecen",
+      "neighborhood": "Debrecen",
+      "tier": "Area suggestion, not a hotel listing",
+      "price_night": "Rates and availability vary by property; check providers directly.",
+      "description": "Debrecen is one of the guide-listed cities to consider as a base. Compare location, transport and current reviews.",
+      "tips": "Verify current prices and availability with the property or booking provider."
+    },
+    {
+      "id": "base_gyor",
+      "name": "Suggested base area: Győr",
+      "neighborhood": "Győr",
+      "tier": "Area suggestion, not a hotel listing",
+      "price_night": "Rates and availability vary by property; check providers directly.",
+      "description": "Győr is one of the guide-listed cities to consider as a base. Compare location, transport and current reviews.",
+      "tips": "Verify current prices and availability with the property or booking provider."
+    }
+  ],
+  "airports": [],
+  "content_sources": [
+    {
+      "id": "wikivoyage_country",
+      "title": "Wikivoyage: Hungary country guide and revision history",
+      "publisher": "Wikivoyage contributors",
+      "url": "https://en.wikivoyage.org/wiki/Hungary",
+      "history_url": "https://en.wikivoyage.org/w/index.php?title=Hungary&action=history",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "changes_made": "Selected entries and descriptions were shortened and structured into an offline guide.",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "wikivoyage_phrasebook",
+      "title": "Wikivoyage phrasebook: Hungarian phrasebook",
+      "publisher": "Wikivoyage contributors",
+      "url": "https://en.wikivoyage.org/wiki/Hungarian_phrasebook",
+      "history_url": "https://en.wikivoyage.org/w/index.php?title=Hungarian_phrasebook&action=history",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "changes_made": "Selected phrasebook entries were shortened and structured for offline use.",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "image_budapest",
+      "title": "Wikimedia Commons image: Budapest, agosto 2024 36.jpg",
+      "publisher": "Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:Budapest,_agosto_2024_36.jpg",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "image_gulyas",
+      "title": "Wikimedia Commons image: Gulyás Gergely.JPG",
+      "publisher": "Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:Guly%C3%A1s_Gergely.JPG",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "country_metadata_reference",
+      "title": "CountryInfo and pycountry reference data",
+      "publisher": "CountryInfo contributors; pycountry contributors",
+      "url": "https://github.com/porimol/countryinfo",
+      "history_url": "https://github.com/porimol/countryinfo/commits/main",
+      "license": "CountryInfo MIT; ISO reference values from pycountry",
+      "changes_made": "Country currency code, language code and timezone fields copied from packaged reference data; confirm before travel."
+    }
+  ]
+}

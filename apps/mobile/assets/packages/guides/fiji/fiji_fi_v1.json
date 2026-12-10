@@ -1,0 +1,705 @@
+{
+  "manifest": {
+    "package_id": "fiji_fi_v1",
+    "destination_id": "fiji",
+    "name": "Fiji",
+    "country": "Fiji",
+    "region": null,
+    "coverage_scope": "country",
+    "version": 3,
+    "schema_version": "1.0.0",
+    "created_at": "2026-12-10T00:00:00Z",
+    "size_bytes": 151552,
+    "checksum_sha256": "08b2b0d9b98872dcee8d8ccf7fdfec330ad0dc4f9b94b3a71afbe53402bd6b98",
+    "checksum_file": "fiji_fi_v1.sqlite",
+    "capabilities": {
+      "offline_fts": true,
+      "offline_maps": true,
+      "audio_phrases": false
+    },
+    "content_license": "CC BY-SA 4.0 for reused Wikivoyage text; see content_sources for attribution and history links."
+  },
+  "overview": {
+    "tagline": "Fiji: country-wide travel guide",
+    "summary": "Fiji (Fijian: Viti , Hindi: फ़िजी) (sometimes called the Fiji Islands ) is an archipelago nation in Melanesia in the Pacific Ocean. It lies 2000 km north of New Zealand and consists of 332 islands, Viti Levu and Vanua Levu being the largest ones. Set within miles of open ocean, Fiji offers a spiritual heritage and natural beauty in the tropical setting of its atmosphere",
+    "currency": {
+      "name": "Fiji Dollar",
+      "code": "FJD",
+      "symbol": "—",
+      "tipping_culture": "Tipping customs vary by service and region; check the bill and ask locally."
+    },
+    "language": "English, Fijian, Hindi, Urdu",
+    "timezone": "UTC+12:00",
+    "emergency_numbers": {},
+    "cultural_dos_and_donts": {
+      "dos": [
+        "Follow posted guidance at cultural, religious and protected sites.",
+        "Ask permission before photographing people or private places."
+      ],
+      "donts": [
+        "Do not enter sacred, protected or private areas without permission.",
+        "Check current local travel and safety guidance before setting out."
+      ]
+    }
+  },
+  "landmarks": [
+    {
+      "id": "suva",
+      "name": "Suva",
+      "category": "City in the country guide",
+      "neighborhood": "Fiji",
+      "description": "the capital, famously rainy and not often visited by tourists",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Fiji",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": -18.126667,
+        "lng": 178.44
+      },
+      "image_asset": "assets/packages/guides/fiji/images/suva.webp",
+      "image_author": "Maksym Kozlenko",
+      "image_license": "CC BY-SA 4.0",
+      "image_license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "image_source_url": "https://commons.wikimedia.org/wiki/File:Suva,_Fiji_52.jpg",
+      "image_credit": "Maksym Kozlenko, CC BY-SA 4.0; “Suva, Fiji 52.jpg” — https://commons.wikimedia.org/wiki/File:Suva,_Fiji_52.jpg; license: https://creativecommons.org/licenses/by-sa/4.0"
+    },
+    {
+      "id": "lautoka",
+      "name": "Lautoka",
+      "category": "City in the country guide",
+      "neighborhood": "Fiji",
+      "description": "Lautoka is listed as a destination in the country guide. Check current local visitor information before traveling.",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Fiji",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": -17.624167,
+        "lng": 177.452778
+      }
+    },
+    {
+      "id": "levuka",
+      "name": "Levuka",
+      "category": "City in the country guide",
+      "neighborhood": "Fiji",
+      "description": "Levuka is listed as a destination in the country guide. Check current local visitor information before traveling.",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Fiji",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": -17.684014,
+        "lng": 178.840128
+      }
+    },
+    {
+      "id": "nadi",
+      "name": "Nadi",
+      "category": "City in the country guide",
+      "neighborhood": "Fiji",
+      "description": "(pronounced 'Nandi') — transit hub near the main airport",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Fiji",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": -17.8,
+        "lng": 177.416667
+      }
+    },
+    {
+      "id": "nausori",
+      "name": "Nausori",
+      "category": "City in the country guide",
+      "neighborhood": "Fiji",
+      "description": "Nausori is listed as a destination in the country guide. Check current local visitor information before traveling.",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Fiji",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": -18.024444,
+        "lng": 178.545428
+      }
+    },
+    {
+      "id": "taveuni",
+      "name": "Taveuni",
+      "category": "City in the country guide",
+      "neighborhood": "Fiji",
+      "description": "Taveuni is listed as a destination in the country guide. Check current local visitor information before traveling.",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Fiji",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": -16.9,
+        "lng": 0
+      }
+    },
+    {
+      "id": "denarau",
+      "name": "Denarau",
+      "category": "Region in the country guide",
+      "neighborhood": "Fiji",
+      "description": "gated tourist enclave near Nadi",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Fiji",
+        "region",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": -17.777,
+        "lng": 177.3723
+      }
+    },
+    {
+      "id": "nananu_i_ra_island",
+      "name": "Nananu-i-Ra Island",
+      "category": "Region in the country guide",
+      "neighborhood": "Fiji",
+      "description": "off the northern coast of Viti Levu",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Fiji",
+        "region",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": -17.3,
+        "lng": 178.216667
+      }
+    },
+    {
+      "id": "ovalau",
+      "name": "Ovalau",
+      "category": "Region in the country guide",
+      "neighborhood": "Fiji",
+      "description": "sixth largest island, part of the Lomaiviti group",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Fiji",
+        "region",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": -17.688056,
+        "lng": 178.790556
+      }
+    },
+    {
+      "id": "viti_levu",
+      "name": "Viti Levu",
+      "category": "Sight in the country guide",
+      "neighborhood": "Fiji",
+      "description": "In short, the natural treasures alone are worth the trip, but this island nation does have a number of cultural sights to offer. There's the beautiful Garden of the Sleeping Giant on Nadi , once owned by famous actor Raymond Burr who lived here. It holds over 20 hectares full of orchids native to Fiji, many cultivated and exotic plants plus a lovely lily pond. Make a trip to one of the many villages to take part in",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Fiji",
+        "sight",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "rugby_union",
+      "name": "Rugby union",
+      "category": "Sight in the country guide",
+      "neighborhood": "Fiji",
+      "description": "is the national sport, and even in the poorest villages, you can see children playing rugby in any open field available making use of plastic bottles or something similar as substitutes if they can't afford to buy an actual rugby ball. The ANZ stadium in Suva is Fiji's national stadium, and the Fijian national team typically performs a traditional war dance known as the cibi before every test match. Fiji contests",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Fiji",
+        "sight",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "tonga",
+      "name": "Tonga",
+      "category": "Sight in the country guide",
+      "neighborhood": "Fiji",
+      "description": "Rugby union is the national sport, and even in the poorest villages, you can see children playing rugby in any open field available making use of plastic bottles or something similar as substitutes if they can't afford to buy an actual rugby ball. The ANZ stadium in Suva is Fiji's national stadium, and the Fijian national team typically performs a traditional war dance known as the cibi before every test match. Fiji",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Fiji",
+        "sight",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country"
+    }
+  ],
+  "foods": [
+    {
+      "id": "palusami",
+      "name": "palusami",
+      "category": "Local food",
+      "description": "baked taro leaves marinated in lemon juice and coconut milk often with some meat or fish filling and a bit of onion or garlic",
+      "where_to_try": "Look for palusami at restaurants and markets in Fiji; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "kokoda",
+      "name": "kokoda",
+      "category": "Local food",
+      "description": "raw fish or other seafood marinated in lemon and coconut milk, similar to ceviche",
+      "where_to_try": "Look for kokoda at restaurants and markets in Fiji; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "lovo",
+      "name": "lovo",
+      "category": "Local food",
+      "description": "food cooked in a pit oven. Not found at restaurants, but many hotels offer lomo \"feasts\" for dinner",
+      "where_to_try": "Look for lovo at restaurants and markets in Fiji; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "tubers",
+      "name": "tubers",
+      "category": "Local food",
+      "description": "Traditional food in Fiji relies heavily on like taro, yams, sweet potatoes ( kumala ), manioc ( tavioka ) and breadfruit ( uto ), served with a relish made from meat, fish, seafood, and vegetables. Dishes to look out for",
+      "where_to_try": "Look for tubers at restaurants and markets in Fiji; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "kumala",
+      "name": "kumala",
+      "category": "Local food",
+      "description": "Traditional food in Fiji relies heavily on tubers like taro, yams, sweet potatoes ( ), manioc ( tavioka ) and breadfruit ( uto ), served with a relish made from meat, fish, seafood, and vegetables. Dishes to look out for",
+      "where_to_try": "Look for kumala at restaurants and markets in Fiji; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "tavioka",
+      "name": "tavioka",
+      "category": "Local food",
+      "description": "Traditional food in Fiji relies heavily on tubers like taro, yams, sweet potatoes ( kumala ), manioc ( ) and breadfruit ( uto ), served with a relish made from meat, fish, seafood, and vegetables. Dishes to look out for",
+      "where_to_try": "Look for tavioka at restaurants and markets in Fiji; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "uto",
+      "name": "uto",
+      "category": "Local food",
+      "description": "Traditional food in Fiji relies heavily on tubers like taro, yams, sweet potatoes ( kumala ), manioc ( tavioka ) and breadfruit ( ), served with a relish made from meat, fish, seafood, and vegetables. Dishes to look out for",
+      "where_to_try": "Look for uto at restaurants and markets in Fiji; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "lomo",
+      "name": "lomo",
+      "category": "Local food",
+      "description": "lovo , food cooked in a pit oven. Not found at restaurants, but many hotels offer \"feasts\" for dinner",
+      "where_to_try": "Look for lomo at restaurants and markets in Fiji; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "vutu",
+      "name": "Vutu",
+      "category": "Local food",
+      "description": "Don't miss fresh tropical fruits, found at the farmer's market in any town when in season. is a local variety of nut mainly grown on the island of Beqa , but also available in Suva and other towns around January and February. A great deal of food is cooked in coconut milk. Chicken is often served chopped into pieces with the bones left",
+      "where_to_try": "Look for Vutu at restaurants and markets in Fiji; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "thali",
+      "name": "thali",
+      "category": "Local food",
+      "description": "While traditional Fijian cuisine is quite bland, Indian migrants brought along their food and have definitely spiced things up. South Asian cuisine is widely available and platters served with rice and roti flatbread are spicy, cheap and often delicious",
+      "where_to_try": "Look for thali at restaurants and markets in Fiji; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "roti",
+      "name": "roti",
+      "category": "Local food",
+      "description": "While traditional Fijian cuisine is quite bland, Indian migrants brought along their food and have definitely spiced things up. South Asian cuisine is widely available and thali platters served with rice and flatbread are spicy, cheap and often delicious",
+      "where_to_try": "Look for roti at restaurants and markets in Fiji; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country"
+    }
+  ],
+  "phrases": [
+    {
+      "id": "phrase_1_o_clock",
+      "category": "Basics",
+      "english": "1 o'clock",
+      "translated": "dua na kaloko",
+      "phonetic": "dua na kaloko",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_i_will_catch_a_bus",
+      "category": "Transportation",
+      "english": "I will catch a bus",
+      "translated": "au na vodo basi",
+      "phonetic": "au na vodo basi",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_i_don_t_have_any_money",
+      "category": "Money",
+      "english": "I don't have any money",
+      "translated": "e sega na noqu ilavo",
+      "phonetic": "e sega na noqu ilavo",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_how_much_does_it_cost",
+      "category": "Money",
+      "english": "How much does it cost?",
+      "translated": "E Vica na kena isau?",
+      "phonetic": "E Vica na kena isau?",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_i_d_like_a_coffee_please",
+      "category": "Eating",
+      "english": "I'd like a coffee, please",
+      "translated": "au kerea dua na mequ bilo kofi",
+      "phonetic": "au kerea dua na mequ bilo kofi",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_two_beers_please",
+      "category": "Eating",
+      "english": "Two beers, please",
+      "translated": "rua na bia, kerekere",
+      "phonetic": "rua na bia, kerekere",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_new_zealand",
+      "category": "Eating",
+      "english": "New Zealand",
+      "translated": "Niusiladi",
+      "phonetic": " ",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_papua_new_guinea",
+      "category": "Eating",
+      "english": "Papua New Guinea",
+      "translated": "Papua Niu Kini",
+      "phonetic": " ",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_port_moresby",
+      "category": "Eating",
+      "english": "Port Moresby",
+      "translated": "Poti Moresipi",
+      "phonetic": " ",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_i_m_going_shopping",
+      "category": "Shopping",
+      "english": "I'm going shopping",
+      "translated": "au lai volivoli",
+      "phonetic": "au lai volivoli",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    }
+  ],
+  "quizzes": [
+    {
+      "id": "fiji_country_quiz_v1",
+      "title": "Fiji Places and Phrases Quiz",
+      "difficulty": "easy",
+      "questions": [
+        {
+          "id": "fiji_q01",
+          "question": "Which destination is described this way: the capital, famously rainy and not often visited by tourists",
+          "options": [
+            "Suva",
+            "Lautoka",
+            "Levuka",
+            "Nadi"
+          ],
+          "correct_index": 0,
+          "explanation": "Suva: the capital, famously rainy and not often visited by tourists"
+        },
+        {
+          "id": "fiji_q02",
+          "question": "Which destination is described this way: Lautoka is listed as a destination in the country guide. Check current local visitor information before traveling.",
+          "options": [
+            "Nadi",
+            "Lautoka",
+            "Nausori",
+            "Taveuni"
+          ],
+          "correct_index": 1,
+          "explanation": "Lautoka: Lautoka is listed as a destination in the country guide. Check current local visitor information before traveling."
+        },
+        {
+          "id": "fiji_q03",
+          "question": "Which destination is described this way: Levuka is listed as a destination in the country guide. Check current local visitor information before traveling.",
+          "options": [
+            "Nadi",
+            "Taveuni",
+            "Levuka",
+            "Denarau"
+          ],
+          "correct_index": 2,
+          "explanation": "Levuka: Levuka is listed as a destination in the country guide. Check current local visitor information before traveling."
+        },
+        {
+          "id": "fiji_q04",
+          "question": "Which destination is described this way: (pronounced 'Nandi') — transit hub near the main airport",
+          "options": [
+            "Nausori",
+            "Taveuni",
+            "Nananu-i-Ra Island",
+            "Nadi"
+          ],
+          "correct_index": 3,
+          "explanation": "Nadi: (pronounced 'Nandi') — transit hub near the main airport"
+        },
+        {
+          "id": "fiji_q05",
+          "question": "Which destination is described this way: Nausori is listed as a destination in the country guide. Check current local visitor information before traveling.",
+          "options": [
+            "Nausori",
+            "Taveuni",
+            "Denarau",
+            "Nananu-i-Ra Island"
+          ],
+          "correct_index": 0,
+          "explanation": "Nausori: Nausori is listed as a destination in the country guide. Check current local visitor information before traveling."
+        },
+        {
+          "id": "fiji_q06",
+          "question": "Which destination is described this way: Taveuni is listed as a destination in the country guide. Check current local visitor information before traveling.",
+          "options": [
+            "Nananu-i-Ra Island",
+            "Taveuni",
+            "Ovalau",
+            "Viti Levu"
+          ],
+          "correct_index": 1,
+          "explanation": "Taveuni: Taveuni is listed as a destination in the country guide. Check current local visitor information before traveling."
+        },
+        {
+          "id": "fiji_q07",
+          "question": "Which destination is described this way: gated tourist enclave near Nadi",
+          "options": [
+            "Nananu-i-Ra Island",
+            "Viti Levu",
+            "Denarau",
+            "Rugby union"
+          ],
+          "correct_index": 2,
+          "explanation": "Denarau: gated tourist enclave near Nadi"
+        },
+        {
+          "id": "fiji_q08",
+          "question": "Which destination is described this way: off the northern coast of Viti Levu",
+          "options": [
+            "Ovalau",
+            "Viti Levu",
+            "Tonga",
+            "Nananu-i-Ra Island"
+          ],
+          "correct_index": 3,
+          "explanation": "Nananu-i-Ra Island: off the northern coast of Viti Levu"
+        },
+        {
+          "id": "fiji_q09",
+          "question": "Which destination is described this way: sixth largest island, part of the Lomaiviti group",
+          "options": [
+            "Ovalau",
+            "Viti Levu",
+            "Rugby union",
+            "Tonga"
+          ],
+          "correct_index": 0,
+          "explanation": "Ovalau: sixth largest island, part of the Lomaiviti group"
+        },
+        {
+          "id": "fiji_q10",
+          "question": "Which destination is described this way: In short, the natural treasures alone are worth the trip, but this island nation does have a number of cultural sights to offer. There's the beautiful Garden of the Sleeping Giant on Nadi , once owned by famous actor Raymond Burr who lived here. It holds over 20 hectares full of orchids native to Fiji, many cultivated and exotic plants plus a lovely lily pond. Make a trip to one of the many villages to take part in",
+          "options": [
+            "Tonga",
+            "Viti Levu",
+            "Suva",
+            "Lautoka"
+          ],
+          "correct_index": 1,
+          "explanation": "Viti Levu: In short, the natural treasures alone are worth the trip, but this island nation does have a number of cultural sights to offer. There's the beautiful Garden of the Sleeping Giant on Nadi , once owned by famous actor Raymond Burr who lived here. It holds over 20 hectares full of orchids native to Fiji, many cultivated and exotic plants plus a lovely lily pond. Make a trip to one of the many villages to take part in"
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "id": "fact_01",
+      "topic": "Country context",
+      "fact": "Fiji is the product of volcanic mountains and warm tropical waters. Its majestic and varied coral reefs today draw tourists from around the world, but were the nightmare of European mariners until well into the 19th century because of brutal tribal warfare and cannibalism. As a result, Fijians have retained their land and often much of the non-commercial, sharing attitude of people who live in"
+    },
+    {
+      "id": "fact_02",
+      "topic": "Country context",
+      "fact": "Internal political unrest since 2005 has reduced tourism. The Fiji tourism industry has responded by lowering prices and increasing promotion of the main resort areas that are far removed from the politics in and around the capital, Suva"
+    },
+    {
+      "id": "fact_03",
+      "topic": "Country context",
+      "fact": "While the 180-degree longitude line crosses through Fiji, the international date line passes east of all of Fiji, making it one of the first countries to enter every new day"
+    },
+    {
+      "id": "fact_04",
+      "topic": "Country context",
+      "fact": "Tropical marine; only slight seasonal temperature variation. Tropical cyclonic storms (the South Pacific version of hurricanes ) can occur from November-April. Temperature sensitive visitors may wish to visit during the Southern Hemisphere winter"
+    },
+    {
+      "id": "fact_05",
+      "topic": "Country context",
+      "fact": "Fiji is 3,000 km east of Australia within the waters of the South Pacific Ocean. It comprises a group of 332 islands across its archipelago"
+    },
+    {
+      "id": "fact_06",
+      "topic": "Country context",
+      "fact": "Mostly mountains of volcanic origin. In most of the interior of the main islands there are some roads, many trails, and an amazing number of remote villages. Buses and open or canvas topped \"carriers\" traverse the mountains of Vanua Levu several times a day and the interior mountains of Viti Levu many times weekly. (The Tacirua Transport \"hydromaster\" bus which leaves from Nausori in the morning,"
+    },
+    {
+      "id": "fact_07",
+      "topic": "Country context",
+      "fact": "Austronesians were the first settlers, who reached Fiji by 1100 BC. From 500 BC, Melanesian mariners reached Fiji, giving rise to the modern Fijians. By the 10th century, it came under the sphere of influence within the Tu'i Tonga Dynasty, bringing Polynesian customs"
+    },
+    {
+      "id": "fact_08",
+      "topic": "Country context",
+      "fact": "Europeans explored Fiji in the 17th century, including Abel Tasman, who in 1643, accidentally discovered the islands. Then in 1774, Captain Cook explored Fiji, combining the names \"Fisi\" that people from Tonga called Fiji, and \"Viti\" that natives Fijians called their islands. It was briefly ruled under an independent kingdom until being transitioned to colonial rule under the British Empire in"
+    }
+  ],
+  "hotels": [
+    {
+      "id": "base_suva",
+      "name": "Suggested base area: Suva",
+      "neighborhood": "Suva",
+      "tier": "Area suggestion, not a hotel listing",
+      "price_night": "Rates and availability vary by property; check providers directly.",
+      "description": "Suva is one of the guide-listed cities to consider as a base. Compare location, transport and current reviews.",
+      "tips": "Verify current prices and availability with the property or booking provider."
+    },
+    {
+      "id": "base_lautoka",
+      "name": "Suggested base area: Lautoka",
+      "neighborhood": "Lautoka",
+      "tier": "Area suggestion, not a hotel listing",
+      "price_night": "Rates and availability vary by property; check providers directly.",
+      "description": "Lautoka is one of the guide-listed cities to consider as a base. Compare location, transport and current reviews.",
+      "tips": "Verify current prices and availability with the property or booking provider."
+    },
+    {
+      "id": "base_levuka",
+      "name": "Suggested base area: Levuka",
+      "neighborhood": "Levuka",
+      "tier": "Area suggestion, not a hotel listing",
+      "price_night": "Rates and availability vary by property; check providers directly.",
+      "description": "Levuka is one of the guide-listed cities to consider as a base. Compare location, transport and current reviews.",
+      "tips": "Verify current prices and availability with the property or booking provider."
+    }
+  ],
+  "airports": [],
+  "content_sources": [
+    {
+      "id": "wikivoyage_country",
+      "title": "Wikivoyage: Fiji country guide and revision history",
+      "publisher": "Wikivoyage contributors",
+      "url": "https://en.wikivoyage.org/wiki/Fiji",
+      "history_url": "https://en.wikivoyage.org/w/index.php?title=Fiji&action=history",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "changes_made": "Selected entries and descriptions were shortened and structured into an offline guide.",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "wikivoyage_phrasebook",
+      "title": "Wikivoyage phrasebook: Fijian phrasebook",
+      "publisher": "Wikivoyage contributors",
+      "url": "https://en.wikivoyage.org/wiki/Fijian_phrasebook",
+      "history_url": "https://en.wikivoyage.org/w/index.php?title=Fijian_phrasebook&action=history",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "changes_made": "Selected phrasebook entries were shortened and structured for offline use.",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "image_suva",
+      "title": "Wikimedia Commons image: Suva, Fiji 52.jpg",
+      "publisher": "Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:Suva,_Fiji_52.jpg",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "country_metadata_reference",
+      "title": "CountryInfo and pycountry reference data",
+      "publisher": "CountryInfo contributors; pycountry contributors",
+      "url": "https://github.com/porimol/countryinfo",
+      "history_url": "https://github.com/porimol/countryinfo/commits/main",
+      "license": "CountryInfo MIT; ISO reference values from pycountry",
+      "changes_made": "Country currency code, language code and timezone fields copied from packaged reference data; confirm before travel."
+    }
+  ]
+}

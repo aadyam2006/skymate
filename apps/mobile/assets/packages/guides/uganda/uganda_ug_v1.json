@@ -1,0 +1,690 @@
+{
+  "manifest": {
+    "package_id": "uganda_ug_v1",
+    "destination_id": "uganda",
+    "name": "Uganda",
+    "country": "Uganda",
+    "region": null,
+    "coverage_scope": "country",
+    "version": 3,
+    "schema_version": "1.0.0",
+    "created_at": "2026-12-10T00:00:00Z",
+    "size_bytes": 143360,
+    "checksum_sha256": "e734a7ac6d109d66b78acd205ad549f0bc9e6d9556ca9a99210e5d7bcc356f51",
+    "checksum_file": "uganda_ug_v1.sqlite",
+    "capabilities": {
+      "offline_fts": true,
+      "offline_maps": true,
+      "audio_phrases": false
+    },
+    "content_license": "CC BY-SA 4.0 for reused Wikivoyage text; see content_sources for attribution and history links."
+  },
+  "overview": {
+    "tagline": "Uganda: country-wide travel guide",
+    "summary": "Uganda was nicknamed the \" Pearl of Africa\" by Winston Churchill. It is home to one of the most diverse and concentrated ranges of African fauna including the highly endangered mountain gorilla and the endangered common chimpanzee",
+    "currency": {
+      "name": "Uganda Shilling",
+      "code": "UGX",
+      "symbol": "—",
+      "tipping_culture": "Tipping customs vary by service and region; check the bill and ask locally."
+    },
+    "language": "English, Swahili (macrolanguage)",
+    "timezone": "UTC+03:00",
+    "emergency_numbers": {},
+    "cultural_dos_and_donts": {
+      "dos": [
+        "Follow posted guidance at cultural, religious and protected sites.",
+        "Ask permission before photographing people or private places."
+      ],
+      "donts": [
+        "Do not enter sacred, protected or private areas without permission.",
+        "Check current local travel and safety guidance before setting out."
+      ]
+    }
+  },
+  "landmarks": [
+    {
+      "id": "bwindi_impenetrable_national_park",
+      "name": "Bwindi Impenetrable National Park",
+      "category": "Region in the country guide",
+      "neighborhood": "Uganda",
+      "description": "with half of the world's population of mountain gorillas, this is the main place to see them",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Uganda",
+        "region",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": -1.05,
+        "lng": 29.716667
+      },
+      "image_asset": "assets/packages/guides/uganda/images/bwindi_impenetrable_national_park.webp",
+      "image_author": "Wikimedia Commons contributor",
+      "image_license": "CC BY-SA 3.0",
+      "image_license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "image_source_url": "https://commons.wikimedia.org/wiki/File:Bwindi.JPG",
+      "image_credit": "Wikimedia Commons contributor, CC BY-SA 3.0; “Bwindi.JPG” — https://commons.wikimedia.org/wiki/File:Bwindi.JPG; license: http://creativecommons.org/licenses/by-sa/3.0/"
+    },
+    {
+      "id": "ajai_game_reserve",
+      "name": "Ajai Game Reserve",
+      "category": "Region in the country guide",
+      "neighborhood": "Uganda",
+      "description": "fairly small reserve on the east bank of the Albert Nile",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Uganda",
+        "region",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 2.866667,
+        "lng": 31.283333
+      }
+    },
+    {
+      "id": "mgahinga_gorilla_national_park",
+      "name": "Mgahinga Gorilla National Park",
+      "category": "Region in the country guide",
+      "neighborhood": "Uganda",
+      "description": "a bit off the beaten track, this park is home to the beautiful Virunga Mountains as well as to its own gorilla troop and a range of other wildlife",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Uganda",
+        "region",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": -1.366667,
+        "lng": 29.633333
+      }
+    },
+    {
+      "id": "kidepo_valley_national_park",
+      "name": "Kidepo Valley National Park",
+      "category": "Region in the country guide",
+      "neighborhood": "Uganda",
+      "description": "located in the extreme NE corner of Uganda on the South Sudan border. Incredible wildlife here that comes right up to the Apoka Lodge. Elephants, zebras, Nile buffaloes, kobs often visit the lodge",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Uganda",
+        "region",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 3.93,
+        "lng": 33.806944
+      }
+    },
+    {
+      "id": "murchison_falls_national_park",
+      "name": "Murchison Falls National Park",
+      "category": "Region in the country guide",
+      "neighborhood": "Uganda",
+      "description": "along the river Nile, this excellent park offers great wildlife and bird watching and is home to the striking and powerful Murchison Falls",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Uganda",
+        "region",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 2.3667,
+        "lng": 31.8167
+      }
+    },
+    {
+      "id": "queen_elizabeth_national_park",
+      "name": "Queen Elizabeth National Park",
+      "category": "Region in the country guide",
+      "neighborhood": "Uganda",
+      "description": "has several parts to it, but the main section between Lake Edward and Lake George is a more concentrated version of East African parks as far as animals are concerned, although with less splendid vistas unless the mist-shrouded Ruwenzori Mountains are visible. The Ugandan kob is an endemic antelope (and is on the coat of arms along with the crested crane , including on currency). Worth considering is a drive among",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Uganda",
+        "region",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": -0.137222,
+        "lng": 30.041111
+      }
+    },
+    {
+      "id": "kibale_forest_national_park",
+      "name": "Kibale Forest National Park",
+      "category": "Region in the country guide",
+      "neighborhood": "Uganda",
+      "description": "near the town of Fort Portal is famed for chimpanzee tracking and is highly recommended. Twitchers will know that some of the best birding in central Africa is here too. The Kasese Crater Lakes are in the area",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Uganda",
+        "region",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 0.433333,
+        "lng": 30.383333
+      }
+    },
+    {
+      "id": "rwenzori_national_park",
+      "name": "Rwenzori National Park",
+      "category": "Region in the country guide",
+      "neighborhood": "Uganda",
+      "description": "is a mountain range in south-west Uganda bordering the Democratic Republic of the Congo. It is 120 km (75 mi) long and 48 km (30 mi) wide with its highest peak at Mt Stanley (5109 m/16,761 ft). The range was first described in the 2nd century by ancient Greek astronomer Ptolemy as the \"Mountains of the moon\", and first ascended in 1896 by Italian explorers. By the end of 2006, its ice cap has retreated from 6.4 km²",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Uganda",
+        "region",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 0.4,
+        "lng": 29.95
+      }
+    },
+    {
+      "id": "ssese_islands",
+      "name": "Ssese Islands",
+      "category": "Region in the country guide",
+      "neighborhood": "Uganda",
+      "description": "is a beautiful stretch of islands on Victoria Lake with isolated beaches and a bit of jungle. Jungle walks you could easily manage on your own, spending half a day",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Uganda",
+        "region",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": -0.433333,
+        "lng": 32.25
+      }
+    },
+    {
+      "id": "lake_bunyonyi",
+      "name": "Lake Bunyonyi",
+      "category": "Region in the country guide",
+      "neighborhood": "Uganda",
+      "description": "is probably one of the deepest lakes in Africa. Its twenty nine islands offer a variety of accommodation including backpackers and swimming is popular due to the small numbers of bilharzia parasites and absence of hippos and crocodiles. The lake is 25 km (15.5 mi) long and 7 km (4.3 mi) wide and lies at an altitude of 1,950 m (6,437 ft)",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Uganda",
+        "region",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": -1.283333,
+        "lng": 29.916667
+      }
+    }
+  ],
+  "foods": [
+    {
+      "id": "nakati",
+      "name": "Nakati",
+      "category": "Local food",
+      "description": "Nakati is listed as a local food in the cited cuisine reference. Recipes and ingredients vary by region and cook.",
+      "where_to_try": "Ask at local restaurants or markets; availability varies by region and season.",
+      "dietary_notes": "Ingredients and cross-contact vary by recipe and venue. Ask staff about allergens and preparation.",
+      "source_id": "wikipedia_cuisine",
+      "image_asset": "assets/packages/guides/uganda/images/nakati.webp",
+      "image_author": "Bukulu Steven",
+      "image_license": "CC BY-SA 4.0",
+      "image_license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "image_source_url": "https://commons.wikimedia.org/wiki/File:Nakati.JPG",
+      "image_credit": "Bukulu Steven, CC BY-SA 4.0; “Nakati.JPG” — https://commons.wikimedia.org/wiki/File:Nakati.JPG; license: https://creativecommons.org/licenses/by-sa/4.0"
+    },
+    {
+      "id": "matooke",
+      "name": "matooke",
+      "category": "Local food",
+      "description": "matooke is listed as a local food in the cited cuisine reference. Recipes and ingredients vary by region and cook.",
+      "where_to_try": "Ask at local restaurants or markets; availability varies by region and season.",
+      "dietary_notes": "Ingredients and cross-contact vary by recipe and venue. Ask staff about allergens and preparation.",
+      "source_id": "wikipedia_cuisine"
+    },
+    {
+      "id": "ugali",
+      "name": "ugali",
+      "category": "Local food",
+      "description": "ugali is listed as a local food in the cited cuisine reference. Recipes and ingredients vary by region and cook.",
+      "where_to_try": "Ask at local restaurants or markets; availability varies by region and season.",
+      "dietary_notes": "Ingredients and cross-contact vary by recipe and venue. Ask staff about allergens and preparation.",
+      "source_id": "wikipedia_cuisine"
+    },
+    {
+      "id": "posho",
+      "name": "Posho",
+      "category": "Local food",
+      "description": "Posho is listed as a local food in the cited cuisine reference. Recipes and ingredients vary by region and cook.",
+      "where_to_try": "Ask at local restaurants or markets; availability varies by region and season.",
+      "dietary_notes": "Ingredients and cross-contact vary by recipe and venue. Ask staff about allergens and preparation.",
+      "source_id": "wikipedia_cuisine"
+    },
+    {
+      "id": "chapati",
+      "name": "Chapati",
+      "category": "Local food",
+      "description": "Chapati is listed as a local food in the cited cuisine reference. Recipes and ingredients vary by region and cook.",
+      "where_to_try": "Ask at local restaurants or markets; availability varies by region and season.",
+      "dietary_notes": "Ingredients and cross-contact vary by recipe and venue. Ask staff about allergens and preparation.",
+      "source_id": "wikipedia_cuisine"
+    },
+    {
+      "id": "sesame",
+      "name": "sesame",
+      "category": "Local food",
+      "description": "sesame is listed as a local food in the cited cuisine reference. Recipes and ingredients vary by region and cook.",
+      "where_to_try": "Ask at local restaurants or markets; availability varies by region and season.",
+      "dietary_notes": "Ingredients and cross-contact vary by recipe and venue. Ask staff about allergens and preparation.",
+      "source_id": "wikipedia_cuisine"
+    },
+    {
+      "id": "malewa",
+      "name": "Malewa",
+      "category": "Local food",
+      "description": "Malewa is listed as a local food in the cited cuisine reference. Recipes and ingredients vary by region and cook.",
+      "where_to_try": "Ask at local restaurants or markets; availability varies by region and season.",
+      "dietary_notes": "Ingredients and cross-contact vary by recipe and venue. Ask staff about allergens and preparation.",
+      "source_id": "wikipedia_cuisine"
+    },
+    {
+      "id": "kawunga",
+      "name": "kawunga",
+      "category": "Local food",
+      "description": "kawunga is listed as a local food in the cited cuisine reference. Recipes and ingredients vary by region and cook.",
+      "where_to_try": "Ask at local restaurants or markets; availability varies by region and season.",
+      "dietary_notes": "Ingredients and cross-contact vary by recipe and venue. Ask staff about allergens and preparation.",
+      "source_id": "wikipedia_cuisine"
+    }
+  ],
+  "phrases": [
+    {
+      "id": "phrase_hello_informal",
+      "category": "Basics",
+      "english": "Hello. ( informal )",
+      "translated": "Ki kati?",
+      "phonetic": "Ki kati?",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_how_are_you",
+      "category": "Basics",
+      "english": "How are you?",
+      "translated": "oli otya ?",
+      "phonetic": "?",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_fine_thank_you",
+      "category": "Basics",
+      "english": "Fine, thank you",
+      "translated": "bulungi .",
+      "phonetic": "bulungi .",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_what_is_your_name",
+      "category": "Basics",
+      "english": "What is your name?",
+      "translated": "Erinnya lyo ggwe ani ?",
+      "phonetic": "? ?",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_my_name_is",
+      "category": "Basics",
+      "english": "My name is ______",
+      "translated": "Erinnya lyange nze ______ .",
+      "phonetic": "_____",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_nice_to_meet_you",
+      "category": "Basics",
+      "english": "Nice to meet you",
+      "translated": "Kirungi okukusisinkana.",
+      "phonetic": "Kirungi okukusisinkana.",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_please",
+      "category": "Basics",
+      "english": "Please",
+      "translated": "Mwattu.",
+      "phonetic": " ",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_thank_you_very_much",
+      "category": "Basics",
+      "english": "Thank you (very much)",
+      "translated": "Webale",
+      "phonetic": "nyo",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_you_re_welcome",
+      "category": "Basics",
+      "english": "You're welcome",
+      "translated": "Kale.",
+      "phonetic": "Kale.",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_yes",
+      "category": "Basics",
+      "english": "Yes",
+      "translated": "Yee.",
+      "phonetic": "Yee.",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_excuse_me_getting_attention",
+      "category": "Basics",
+      "english": "Excuse me. ( getting attention )",
+      "translated": "Owange.",
+      "phonetic": "Owange.",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_excuse_me_begging_pardon",
+      "category": "Basics",
+      "english": "Excuse me. ( begging pardon )",
+      "translated": "Wangi.",
+      "phonetic": "Wangi.",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    }
+  ],
+  "quizzes": [
+    {
+      "id": "uganda_country_quiz_v1",
+      "title": "Uganda Places and Phrases Quiz",
+      "difficulty": "easy",
+      "questions": [
+        {
+          "id": "uganda_q01",
+          "question": "Which destination is described this way: fairly small reserve on the east bank of the Albert Nile",
+          "options": [
+            "Ajai Game Reserve",
+            "Bwindi Impenetrable National Park",
+            "Mgahinga Gorilla National Park",
+            "Kidepo Valley National Park"
+          ],
+          "correct_index": 0,
+          "explanation": "Ajai Game Reserve: fairly small reserve on the east bank of the Albert Nile"
+        },
+        {
+          "id": "uganda_q02",
+          "question": "Which destination is described this way: with half of the world's population of mountain gorillas, this is the main place to see them",
+          "options": [
+            "Kidepo Valley National Park",
+            "Bwindi Impenetrable National Park",
+            "Murchison Falls National Park",
+            "Queen Elizabeth National Park"
+          ],
+          "correct_index": 1,
+          "explanation": "Bwindi Impenetrable National Park: with half of the world's population of mountain gorillas, this is the main place to see them"
+        },
+        {
+          "id": "uganda_q03",
+          "question": "Which destination is described this way: a bit off the beaten track, this park is home to the beautiful Virunga Mountains as well as to its own gorilla troop and a range of other wildlife",
+          "options": [
+            "Kidepo Valley National Park",
+            "Queen Elizabeth National Park",
+            "Mgahinga Gorilla National Park",
+            "Kibale Forest National Park"
+          ],
+          "correct_index": 2,
+          "explanation": "Mgahinga Gorilla National Park: a bit off the beaten track, this park is home to the beautiful Virunga Mountains as well as to its own gorilla troop and a range of other wildlife"
+        },
+        {
+          "id": "uganda_q04",
+          "question": "Which destination is described this way: located in the extreme NE corner of Uganda on the South Sudan border. Incredible wildlife here that comes right up to the Apoka Lodge. Elephants, zebras, Nile buffaloes, kobs often visit the lodge",
+          "options": [
+            "Murchison Falls National Park",
+            "Queen Elizabeth National Park",
+            "Rwenzori National Park",
+            "Kidepo Valley National Park"
+          ],
+          "correct_index": 3,
+          "explanation": "Kidepo Valley National Park: located in the extreme NE corner of Uganda on the South Sudan border. Incredible wildlife here that comes right up to the Apoka Lodge. Elephants, zebras, Nile buffaloes, kobs often visit the lodge"
+        },
+        {
+          "id": "uganda_q05",
+          "question": "Which destination is described this way: along the river Nile, this excellent park offers great wildlife and bird watching and is home to the striking and powerful Murchison Falls",
+          "options": [
+            "Murchison Falls National Park",
+            "Queen Elizabeth National Park",
+            "Kibale Forest National Park",
+            "Rwenzori National Park"
+          ],
+          "correct_index": 0,
+          "explanation": "Murchison Falls National Park: along the river Nile, this excellent park offers great wildlife and bird watching and is home to the striking and powerful Murchison Falls"
+        },
+        {
+          "id": "uganda_q06",
+          "question": "Which destination is described this way: has several parts to it, but the main section between Lake Edward and Lake George is a more concentrated version of East African parks as far as animals are concerned, although with less splendid vistas unless the mist-shrouded Ruwenzori Mountains are visible. The Ugandan kob is an endemic antelope (and is on the coat of arms along with the crested crane , including on currency). Worth considering is a drive among",
+          "options": [
+            "Rwenzori National Park",
+            "Queen Elizabeth National Park",
+            "Ssese Islands",
+            "Lake Bunyonyi"
+          ],
+          "correct_index": 1,
+          "explanation": "Queen Elizabeth National Park: has several parts to it, but the main section between Lake Edward and Lake George is a more concentrated version of East African parks as far as animals are concerned, although with less splendid vistas unless the mist-shrouded Ruwenzori Mountains are visible. The Ugandan kob is an endemic antelope (and is on the coat of arms along with the crested crane , including on currency). Worth considering is a drive among"
+        },
+        {
+          "id": "uganda_q07",
+          "question": "Which destination is described this way: near the town of Fort Portal is famed for chimpanzee tracking and is highly recommended. Twitchers will know that some of the best birding in central Africa is here too. The Kasese Crater Lakes are in the area",
+          "options": [
+            "Rwenzori National Park",
+            "Lake Bunyonyi",
+            "Kibale Forest National Park",
+            "Ajai Game Reserve"
+          ],
+          "correct_index": 2,
+          "explanation": "Kibale Forest National Park: near the town of Fort Portal is famed for chimpanzee tracking and is highly recommended. Twitchers will know that some of the best birding in central Africa is here too. The Kasese Crater Lakes are in the area"
+        },
+        {
+          "id": "uganda_q08",
+          "question": "Which destination is described this way: is a mountain range in south-west Uganda bordering the Democratic Republic of the Congo. It is 120 km (75 mi) long and 48 km (30 mi) wide with its highest peak at Mt Stanley (5109 m/16,761 ft). The range was first described in the 2nd century by ancient Greek astronomer Ptolemy as the \"Mountains of the moon\", and first ascended in 1896 by Italian explorers. By the end of 2006, its ice cap has retreated from 6.4 km²",
+          "options": [
+            "Ssese Islands",
+            "Lake Bunyonyi",
+            "Bwindi Impenetrable National Park",
+            "Rwenzori National Park"
+          ],
+          "correct_index": 3,
+          "explanation": "Rwenzori National Park: is a mountain range in south-west Uganda bordering the Democratic Republic of the Congo. It is 120 km (75 mi) long and 48 km (30 mi) wide with its highest peak at Mt Stanley (5109 m/16,761 ft). The range was first described in the 2nd century by ancient Greek astronomer Ptolemy as the \"Mountains of the moon\", and first ascended in 1896 by Italian explorers. By the end of 2006, its ice cap has retreated from 6.4 km²"
+        },
+        {
+          "id": "uganda_q09",
+          "question": "Which destination is described this way: is a beautiful stretch of islands on Victoria Lake with isolated beaches and a bit of jungle. Jungle walks you could easily manage on your own, spending half a day",
+          "options": [
+            "Ssese Islands",
+            "Lake Bunyonyi",
+            "Ajai Game Reserve",
+            "Bwindi Impenetrable National Park"
+          ],
+          "correct_index": 0,
+          "explanation": "Ssese Islands: is a beautiful stretch of islands on Victoria Lake with isolated beaches and a bit of jungle. Jungle walks you could easily manage on your own, spending half a day"
+        },
+        {
+          "id": "uganda_q10",
+          "question": "Which destination is described this way: is probably one of the deepest lakes in Africa. Its twenty nine islands offer a variety of accommodation including backpackers and swimming is popular due to the small numbers of bilharzia parasites and absence of hippos and crocodiles. The lake is 25 km (15.5 mi) long and 7 km (4.3 mi) wide and lies at an altitude of 1,950 m (6,437 ft)",
+          "options": [
+            "Bwindi Impenetrable National Park",
+            "Lake Bunyonyi",
+            "Mgahinga Gorilla National Park",
+            "Kidepo Valley National Park"
+          ],
+          "correct_index": 1,
+          "explanation": "Lake Bunyonyi: is probably one of the deepest lakes in Africa. Its twenty nine islands offer a variety of accommodation including backpackers and swimming is popular due to the small numbers of bilharzia parasites and absence of hippos and crocodiles. The lake is 25 km (15.5 mi) long and 7 km (4.3 mi) wide and lies at an altitude of 1,950 m (6,437 ft)"
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "id": "fact_01",
+      "topic": "Country context",
+      "fact": "The term for whites (or other White foreigners) is muzungu (plural Bazungu), and visitors should get used to hearing it shouted out by children in every corner of the country. It is not a derogatory term as such (it means something on the lines of \"one who is searching\"), so smile and wave in reply - if you can, do this over and over again. Otherwise, ignore"
+    },
+    {
+      "id": "fact_02",
+      "topic": "Country context",
+      "fact": "Evidence of humans living in what is now Uganda stretches back to at least 50,000 years ago, and possibly up to 100,000 years ago, based on stone tools recovered in the area. These people were hunter-gatherers. Between 1,700 and 2,300 years ago, Bantu-speaking populations migrated from central and western Africa to the southern parts of Uganda. The Empire of Kitara in the fourteenth and fifteenth"
+    },
+    {
+      "id": "fact_03",
+      "topic": "Country context",
+      "fact": "Arab traders moved inland from the Indian Ocean coast of East Africa in the 1830s and were the first to bring Islam to the country. They were followed in the 1860s by British explorers searching for the source of the Nile. Protestant missionaries entered Uganda in 1877 and were followed by Catholic missionaries in 1879. The United Kingdom placed the area under the charter of the British East"
+    },
+    {
+      "id": "fact_04",
+      "topic": "Country context",
+      "fact": "Uganda achieved independence from Britain in 1962, with the first elections held on 1 March 1961. Benedicto Kiwanuka of the Democratic Party became the first Chief Minister. Uganda became a republic the following year, maintaining its Commonwealth membership. In succeeding years, supporters of a centralized state vied with those in favour of a loose federation and a strong role for tribally-based"
+    },
+    {
+      "id": "fact_05",
+      "topic": "Country context",
+      "fact": "On 25 January 1971, Obote's government was ousted in a military coup led by the commander of the armed forces, Idi Amin Dada. Amin declared himself \"president\", dissolved the parliament, and amended the constitution to give himself absolute power. Idi Amin's eight-year rule produced economic decline, social disintegration, and massive human rights violations. The Acholi and Langi ethnic groups"
+    },
+    {
+      "id": "fact_06",
+      "topic": "Country context",
+      "fact": "In October 1978, Tanzanian armed forces repulsed an incursion of Amin's troops into Tanzanian territory. The Tanzanian army, backed by Ugandan exiles waged a war against Amin's troops and the Libyan soldiers sent to help him. On 11 April 1979, Kampala was captured, and Amin fled with his remaining forces. This led to the return of Obote, who was deposed once more in 1985 by General Tito Okello."
+    },
+    {
+      "id": "fact_07",
+      "topic": "Country context",
+      "fact": "Yoweri Museveni has been in power since 1986. In the mid to late 1990s, he was lauded by the West as part of a new generation of African leaders"
+    },
+    {
+      "id": "fact_08",
+      "topic": "Country context",
+      "fact": "Uganda is mostly plateau with a rim of mountains and rainforests in the west and savanna in the north. It lies on the southern edge of Lake Victoria and includes many islands"
+    }
+  ],
+  "hotels": [
+    {
+      "id": "base_ajai_game_reserve",
+      "name": "Suggested base area: Ajai Game Reserve",
+      "neighborhood": "Ajai Game Reserve",
+      "tier": "Area suggestion, not a hotel listing",
+      "price_night": "Rates and availability vary by property; check providers directly.",
+      "description": "Ajai Game Reserve is one of the guide-listed cities to consider as a base. Compare location, transport and current reviews.",
+      "tips": "Verify current prices and availability with the property or booking provider."
+    },
+    {
+      "id": "base_bwindi_impenetrable_national_park",
+      "name": "Suggested base area: Bwindi Impenetrable National Park",
+      "neighborhood": "Bwindi Impenetrable National Park",
+      "tier": "Area suggestion, not a hotel listing",
+      "price_night": "Rates and availability vary by property; check providers directly.",
+      "description": "Bwindi Impenetrable National Park is one of the guide-listed cities to consider as a base. Compare location, transport and current reviews.",
+      "tips": "Verify current prices and availability with the property or booking provider."
+    },
+    {
+      "id": "base_mgahinga_gorilla_national_park",
+      "name": "Suggested base area: Mgahinga Gorilla National Park",
+      "neighborhood": "Mgahinga Gorilla National Park",
+      "tier": "Area suggestion, not a hotel listing",
+      "price_night": "Rates and availability vary by property; check providers directly.",
+      "description": "Mgahinga Gorilla National Park is one of the guide-listed cities to consider as a base. Compare location, transport and current reviews.",
+      "tips": "Verify current prices and availability with the property or booking provider."
+    }
+  ],
+  "airports": [],
+  "content_sources": [
+    {
+      "id": "wikivoyage_country",
+      "title": "Wikivoyage: Uganda country guide and revision history",
+      "publisher": "Wikivoyage contributors",
+      "url": "https://en.wikivoyage.org/wiki/Uganda",
+      "history_url": "https://en.wikivoyage.org/w/index.php?title=Uganda&action=history",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "changes_made": "Selected entries and descriptions were shortened and structured into an offline guide.",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "wikivoyage_phrasebook",
+      "title": "Wikivoyage phrasebook: Luganda phrasebook",
+      "publisher": "Wikivoyage contributors",
+      "url": "https://en.wikivoyage.org/wiki/Luganda_phrasebook",
+      "history_url": "https://en.wikivoyage.org/w/index.php?title=Luganda_phrasebook&action=history",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "changes_made": "Selected phrasebook entries were shortened and structured for offline use.",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "image_bwindi_impenetrable_national_park",
+      "title": "Wikimedia Commons image: Bwindi.JPG",
+      "publisher": "Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:Bwindi.JPG",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "country_metadata_reference",
+      "title": "CountryInfo and pycountry reference data",
+      "publisher": "CountryInfo contributors; pycountry contributors",
+      "url": "https://github.com/porimol/countryinfo",
+      "history_url": "https://github.com/porimol/countryinfo/commits/main",
+      "license": "CountryInfo MIT; ISO reference values from pycountry",
+      "changes_made": "Country currency code, language code and timezone fields copied from packaged reference data; confirm before travel."
+    },
+    {
+      "id": "wikipedia_cuisine",
+      "title": "Wikipedia: Ugandan cuisine",
+      "publisher": "Wikipedia contributors",
+      "url": "https://en.wikipedia.org/wiki/Ugandan_cuisine",
+      "history_url": "https://en.wikipedia.org/w/index.php?title=Ugandan_cuisine&action=history",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "changes_made": "Selected local dish names were structured for the offline guide.",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "image_nakati",
+      "title": "Wikimedia Commons image: Nakati.JPG",
+      "publisher": "Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:Nakati.JPG",
+      "checked_on": "2026-12-10"
+    }
+  ]
+}

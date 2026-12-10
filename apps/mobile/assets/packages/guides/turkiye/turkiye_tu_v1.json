@@ -1,0 +1,750 @@
+{
+  "manifest": {
+    "package_id": "turkiye_tu_v1",
+    "destination_id": "turkiye",
+    "name": "Türkiye",
+    "country": "Türkiye",
+    "region": null,
+    "coverage_scope": "country",
+    "version": 4,
+    "schema_version": "1.0.0",
+    "created_at": "2026-12-10T00:00:00Z",
+    "size_bytes": 151552,
+    "checksum_sha256": "ff079221a1236fb83afd250d35ef3d05f4c1dedaae9e356dca686ca93743fc8d",
+    "checksum_file": "turkiye_tu_v1.sqlite",
+    "capabilities": {
+      "offline_fts": true,
+      "offline_maps": true,
+      "audio_phrases": false
+    },
+    "content_license": "CC BY-SA 4.0 for reused Wikivoyage text; see content_sources for attribution and history links."
+  },
+  "overview": {
+    "tagline": "Türkiye: country-wide travel guide",
+    "summary": "Turkey ( Turkish : Türkiye ), officially the Republic of Türkiye ( Türkiye Cumhuriyeti ; TOOR-kee-yay ), is a bi-continental country: an oft-repeated cliché about Turkey is that it is the bridge between Europe and Asia . This is true not only geographically, but also culturally, and many Turks value their European and Asian identities equally. Therefore, Turkey is the ultimate \"exotic — but with a twist\" destination for many: plenty of travellers to the country will find a charming novelty in every corner, yet at the same time, will have a feel of comforting familiarity, regardless of which direction or how far they are arriving from. Add the Turks' legendary warmth towards the visitors to the mix, and you get the idea",
+    "currency": {
+      "name": "Turkish Lira",
+      "code": "TRY",
+      "symbol": "₺",
+      "tipping_culture": "Tipping customs vary by service and region; check the bill and ask locally."
+    },
+    "language": "Turkish",
+    "timezone": "UTC+02:00",
+    "emergency_numbers": {},
+    "cultural_dos_and_donts": {
+      "dos": [
+        "When you are invited into a Turkish home, make sure to bring them a gift. Anything is fine from flowers to chocolate and indeed something representative from your country (but not wine and other alcoholic beverages if you are about to meet the host or if you",
+        "People in Turkey respect elderly people, so in a bus, tram, subway and in other forms of public transportation, young(er) people will always offer you a place to sit if you are an old(er) person as well as a handicapped person or a pregnant woman or have",
+        "It is respectful to bend slightly (not a complete bow) when greeting someone older or in a position of authority",
+        "Try to use some Turkish phrases. They will be complimentary if you try, and there is no reason to be embarrassed. They realize that Turkish is very difficult for foreigners and won't scoff at all at your mistakes; on the contrary, they will be delighted at"
+      ],
+      "donts": [
+        "Showing up late to a social gathering or a party isn't rude, but it is important to be on time for business appointments and other formal situations",
+        "A handshake when greeting and parting with someone is very common in Turkey, especially in formal situations. If you are a man greeting a woman you can wait and see whether she offers a handshake. Greeting someone without a handshake is also very common and",
+        "Article 301 of the Turkish Penal Code prohibits 'public denigration' of the country, Turkish government institutions, the Turkish military, the Turkish police, or Turkish national heroes. Doing so is punishable by up to two years of imprisonment . What counts",
+        "Article 299 of the Turkish Penal Code prohibits insulting the president, a crime which is punishable by up to four years of imprisonment . Since Erdoğan's presidency, the law has been used to prosecute thousands of people"
+      ]
+    }
+  },
+  "landmarks": [
+    {
+      "id": "ankara",
+      "name": "Ankara",
+      "category": "City in the country guide",
+      "neighborhood": "Türkiye",
+      "description": "the capital of Turkey and its second largest city",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Türkiye",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 39.956,
+        "lng": 32.854
+      },
+      "image_asset": "assets/packages/guides/turkiye/images/ankara.webp",
+      "image_author": "YGulyayeva",
+      "image_license": "CC BY-SA 4.0",
+      "image_license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "image_source_url": "https://commons.wikimedia.org/wiki/File:Ankara_city.jpg",
+      "image_credit": "YGulyayeva, CC BY-SA 4.0; “Ankara city.jpg” — https://commons.wikimedia.org/wiki/File:Ankara_city.jpg; license: https://creativecommons.org/licenses/by-sa/4.0"
+    },
+    {
+      "id": "antalya",
+      "name": "Antalya",
+      "category": "City in the country guide",
+      "neighborhood": "Türkiye",
+      "description": "the fastest growing city, hub to an array of beach resorts",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Türkiye",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 36.911,
+        "lng": 30.69
+      }
+    },
+    {
+      "id": "bodrum",
+      "name": "Bodrum",
+      "category": "City in the country guide",
+      "neighborhood": "Türkiye",
+      "description": "a trendy coastal town in Southern Aegean which turns into a crowded city in season when it serves as a playground for Turkish and international holidaymakers alike, featuring a citadel, Roman ruins, trendy clubs and a number of villages surrounding the peninsula each with a different character from classy to rustic",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Türkiye",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 37.038,
+        "lng": 27.42
+      }
+    },
+    {
+      "id": "edirne",
+      "name": "Edirne",
+      "category": "City in the country guide",
+      "neighborhood": "Türkiye",
+      "description": "the second capital of the Ottoman Empire",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Türkiye",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 41.677,
+        "lng": 26.564
+      }
+    },
+    {
+      "id": "istanbul",
+      "name": "Istanbul",
+      "category": "City in the country guide",
+      "neighborhood": "Türkiye",
+      "description": "Turkey's largest city, the former capital of both the Ottoman and Byzantine Empires, and the only major city in the world to straddle two continents",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Türkiye",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 41.018,
+        "lng": 28.97
+      }
+    },
+    {
+      "id": "izmir",
+      "name": "Izmir",
+      "category": "City in the country guide",
+      "neighborhood": "Türkiye",
+      "description": "Turkey's third largest city, hub to an array of beach resorts",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Türkiye",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 38.415,
+        "lng": 27.144
+      }
+    },
+    {
+      "id": "konya",
+      "name": "Konya",
+      "category": "City in the country guide",
+      "neighborhood": "Türkiye",
+      "description": "a quite large city that is the heartland of mystic Sufi order, the site of Rumi's tomb, and with some elegant Seljuq architecture, all surrounded by vast steppes",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Türkiye",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 37.872,
+        "lng": 32.492
+      }
+    },
+    {
+      "id": "trabzon",
+      "name": "Trabzon",
+      "category": "City in the country guide",
+      "neighborhood": "Türkiye",
+      "description": "the wonderful Sumela Monastery is just outside the city and it is a great gateway to exploring the Turkish Northeast",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Türkiye",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 41.0063,
+        "lng": 39.7258
+      }
+    },
+    {
+      "id": "urfa",
+      "name": "Urfa",
+      "category": "City in the country guide",
+      "neighborhood": "Türkiye",
+      "description": "a city with beautiful architecture and extremely friendly locals at the gates of Eastern World; where Turkish, Kurdish, Arabic, and Assyrian cultures mingle",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Türkiye",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 37.161,
+        "lng": 38.792
+      }
+    },
+    {
+      "id": "ani",
+      "name": "Ani",
+      "category": "Region in the country guide",
+      "neighborhood": "Türkiye",
+      "description": "the impressive ruins of the medieval Armenian capital, known as the city of a thousand churches",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Türkiye",
+        "region",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 40.508613,
+        "lng": 43.572205
+      }
+    },
+    {
+      "id": "cappadocia",
+      "name": "Cappadocia",
+      "category": "Region in the country guide",
+      "neighborhood": "Türkiye",
+      "description": "an area in the central highlands best known for its unique moon-like landscape (the \"fairy chimneys\"), underground cities, cave churches and houses carved in the rocks",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Türkiye",
+        "region",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 38.6583,
+        "lng": 34.8536
+      }
+    },
+    {
+      "id": "ephesus",
+      "name": "Ephesus",
+      "category": "Region in the country guide",
+      "neighborhood": "Türkiye",
+      "description": "the well-preserved ruins of a Graeco-Roman city on the west coast",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Türkiye",
+        "region",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 37.9419,
+        "lng": 27.3415
+      }
+    }
+  ],
+  "foods": [
+    {
+      "id": "baklava",
+      "name": "baklava",
+      "category": "Local food",
+      "description": "Assortment of Turkish foods; , sarma , yoğurt , etli nohut-pilav and komposto/hoşaf",
+      "where_to_try": "Look for baklava at restaurants and markets in Türkiye; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country",
+      "image_asset": "assets/packages/guides/turkiye/images/baklava.webp",
+      "image_author": "Wikimedia Commons contributor",
+      "image_license": "CC BY-SA 3.0",
+      "image_license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "image_source_url": "https://commons.wikimedia.org/wiki/File:Baklava.jpg",
+      "image_credit": "Wikimedia Commons contributor, CC BY-SA 3.0; “Baklava.jpg” — https://commons.wikimedia.org/wiki/File:Baklava.jpg; license: http://creativecommons.org/licenses/by-sa/3.0/"
+    },
+    {
+      "id": "sarma",
+      "name": "sarma",
+      "category": "Local food",
+      "description": "Assortment of Turkish foods; baklava , , yoğurt , etli nohut-pilav and komposto/hoşaf",
+      "where_to_try": "Look for sarma at restaurants and markets in Türkiye; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "yogurt",
+      "name": "yoğurt",
+      "category": "Local food",
+      "description": "Assortment of Turkish foods; baklava , sarma , , etli nohut-pilav and komposto/hoşaf",
+      "where_to_try": "Look for yoğurt at restaurants and markets in Türkiye; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "etli_nohut_pilav",
+      "name": "etli nohut-pilav",
+      "category": "Local food",
+      "description": "Assortment of Turkish foods; baklava , sarma , yoğurt , and komposto/hoşaf",
+      "where_to_try": "Look for etli nohut-pilav at restaurants and markets in Türkiye; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "komposto_hosaf",
+      "name": "komposto/hoşaf",
+      "category": "Local food",
+      "description": "Assortment of Turkish foods; baklava , sarma , yoğurt , etli nohut-pilav and",
+      "where_to_try": "Look for komposto/hoşaf at restaurants and markets in Türkiye; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "meze",
+      "name": "meze",
+      "category": "Local food",
+      "description": "meze is listed among foods in this country travel guide. Ask about ingredients and preparation locally",
+      "where_to_try": "Look for meze at restaurants and markets in Türkiye; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "a_collection_of_several_distinctive_regional_cuisines",
+      "name": "a collection of several distinctive regional cuisines",
+      "category": "Local food",
+      "description": "Turkish cuisine combines Balkan, Mediterranean, Central Asian, Caucasian, and Levantine influences, and is extremely rich, reflecting the cultural and biological diversity of the land. Indeed, Turkish cuisine is often said to be not a single, unified national cuisine, but , with preferences on cooking styles and ingredients overlapping in some cases, and diverging in others: e.g., olive oil and other vegetable oils",
+      "where_to_try": "Look for a collection of several distinctive regional cuisines at restaurants and markets in Türkiye; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "lahmacun",
+      "name": "Lahmacun",
+      "category": "Local food",
+      "description": "Lahmacun is listed among foods in this country travel guide. Ask about ingredients and preparation locally",
+      "where_to_try": "Look for Lahmacun at restaurants and markets in Türkiye; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "pide",
+      "name": "Pide",
+      "category": "Local food",
+      "description": "Pide is listed among foods in this country travel guide. Ask about ingredients and preparation locally",
+      "where_to_try": "Look for Pide at restaurants and markets in Türkiye; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "esnaf_lokantas",
+      "name": "esnaf lokantası",
+      "category": "Local food",
+      "description": "If you're looking for an overall trip; an is a traditional Turkish eatery that serves hearty, home-style meals, primarily featuring sulu yemek —slow-cooked, saucy dishes like stews and braised vegetables such as dolma , karnıyarık (aubergine with minced meat) or kuru fasulye (beans in tomato sauce). These restaurants cater mainly to workers and locals, offering affordable, ready-to-eat meals in a casual setting.",
+      "where_to_try": "Look for esnaf lokantası at restaurants and markets in Türkiye; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "sulu_yemek",
+      "name": "sulu yemek",
+      "category": "Local food",
+      "description": "If you're looking for an overall trip; an esnaf lokantası is a traditional Turkish eatery that serves hearty, home-style meals, primarily featuring —slow-cooked, saucy dishes like stews and braised vegetables such as dolma , karnıyarık (aubergine with minced meat) or kuru fasulye (beans in tomato sauce). These restaurants cater mainly to workers and locals, offering affordable, ready-to-eat meals in a casual",
+      "where_to_try": "Look for sulu yemek at restaurants and markets in Türkiye; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country"
+    }
+  ],
+  "phrases": [
+    {
+      "id": "phrase_tuvalet_wc",
+      "category": "Travel basics",
+      "english": "TUVALET / WC",
+      "translated": "Toilet",
+      "phonetic": "Toilet",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_yasak_yasaktir",
+      "category": "Travel basics",
+      "english": "YASAK / YASAKTIR",
+      "translated": "Forbidden",
+      "phonetic": "Forbidden",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_hello",
+      "category": "Basics",
+      "english": "Hello",
+      "translated": "Merhaba.",
+      "phonetic": "mehr hah bah",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_hello_informal",
+      "category": "Basics",
+      "english": "Hello. (informal)",
+      "translated": "Selam.",
+      "phonetic": "sell um",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_how_are_you_polite_plural",
+      "category": "Basics",
+      "english": "How are you? (polite/plural)",
+      "translated": "Nasılsınız?",
+      "phonetic": "na suhl suhn uhz",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_how_are_you_informal_singular",
+      "category": "Basics",
+      "english": "How are you? (informal singular)",
+      "translated": "Nasılsın?",
+      "phonetic": "na suhl suhn",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_fine_thank_you",
+      "category": "Basics",
+      "english": "Fine, thank you",
+      "translated": "Teşekkürler, iyiyim.(literally “Thank you. I’m fine.”)",
+      "phonetic": "teh shek ür lerr ee yee yeem",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_what_is_your_name_polite",
+      "category": "Basics",
+      "english": "What is your name? (polite)",
+      "translated": "Adınız nedir?",
+      "phonetic": "ad uhn uhz ne deer",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_what_is_your_name_informal_singular",
+      "category": "Basics",
+      "english": "What is your name? (informal singular)",
+      "translated": "Adın ne?",
+      "phonetic": "ad uhn ne",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_my_name_is",
+      "category": "Basics",
+      "english": "My name is ______",
+      "translated": "Adım _______ . ( Ad uhm _____ . ) Benim adım ______ .",
+      "phonetic": "Ad uhm _____",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_nice_to_meet_you",
+      "category": "Basics",
+      "english": "Nice to meet you",
+      "translated": "Memnun oldum.",
+      "phonetic": "mem noon oll doom",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_please",
+      "category": "Basics",
+      "english": "Please",
+      "translated": "Lütfen. (you don't need to use this word to be polite: it is for emphasis such as pleading or commanding and is much less used than \"please\" in English)",
+      "phonetic": "Luet fen",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    }
+  ],
+  "quizzes": [
+    {
+      "id": "turkiye_country_quiz_v1",
+      "title": "Türkiye Places and Phrases Quiz",
+      "difficulty": "easy",
+      "questions": [
+        {
+          "id": "turkiye_q01",
+          "question": "Which destination is described this way: the capital of Turkey and its second largest city",
+          "options": [
+            "Ankara",
+            "Antalya",
+            "Bodrum",
+            "Edirne"
+          ],
+          "correct_index": 0,
+          "explanation": "Ankara: the capital of Turkey and its second largest city"
+        },
+        {
+          "id": "turkiye_q02",
+          "question": "Which destination is described this way: the fastest growing city, hub to an array of beach resorts",
+          "options": [
+            "Edirne",
+            "Antalya",
+            "Istanbul",
+            "Izmir"
+          ],
+          "correct_index": 1,
+          "explanation": "Antalya: the fastest growing city, hub to an array of beach resorts"
+        },
+        {
+          "id": "turkiye_q03",
+          "question": "Which destination is described this way: a trendy coastal town in Southern Aegean which turns into a crowded city in season when it serves as a playground for Turkish and international holidaymakers alike, featuring a citadel, Roman ruins, trendy clubs and a number of villages surrounding the peninsula each with a different character from classy to rustic",
+          "options": [
+            "Edirne",
+            "Izmir",
+            "Bodrum",
+            "Konya"
+          ],
+          "correct_index": 2,
+          "explanation": "Bodrum: a trendy coastal town in Southern Aegean which turns into a crowded city in season when it serves as a playground for Turkish and international holidaymakers alike, featuring a citadel, Roman ruins, trendy clubs and a number of villages surrounding the peninsula each with a different character from classy to rustic"
+        },
+        {
+          "id": "turkiye_q04",
+          "question": "Which destination is described this way: the second capital of the Ottoman Empire",
+          "options": [
+            "Istanbul",
+            "Izmir",
+            "Trabzon",
+            "Edirne"
+          ],
+          "correct_index": 3,
+          "explanation": "Edirne: the second capital of the Ottoman Empire"
+        },
+        {
+          "id": "turkiye_q05",
+          "question": "Which destination is described this way: Turkey's largest city, the former capital of both the Ottoman and Byzantine Empires, and the only major city in the world to straddle two continents",
+          "options": [
+            "Istanbul",
+            "Izmir",
+            "Konya",
+            "Trabzon"
+          ],
+          "correct_index": 0,
+          "explanation": "Istanbul: Turkey's largest city, the former capital of both the Ottoman and Byzantine Empires, and the only major city in the world to straddle two continents"
+        },
+        {
+          "id": "turkiye_q06",
+          "question": "Which destination is described this way: Turkey's third largest city, hub to an array of beach resorts",
+          "options": [
+            "Trabzon",
+            "Izmir",
+            "Urfa",
+            "Ani"
+          ],
+          "correct_index": 1,
+          "explanation": "Izmir: Turkey's third largest city, hub to an array of beach resorts"
+        },
+        {
+          "id": "turkiye_q07",
+          "question": "Which destination is described this way: a quite large city that is the heartland of mystic Sufi order, the site of Rumi's tomb, and with some elegant Seljuq architecture, all surrounded by vast steppes",
+          "options": [
+            "Trabzon",
+            "Ani",
+            "Konya",
+            "Cappadocia"
+          ],
+          "correct_index": 2,
+          "explanation": "Konya: a quite large city that is the heartland of mystic Sufi order, the site of Rumi's tomb, and with some elegant Seljuq architecture, all surrounded by vast steppes"
+        },
+        {
+          "id": "turkiye_q08",
+          "question": "Which destination is described this way: the wonderful Sumela Monastery is just outside the city and it is a great gateway to exploring the Turkish Northeast",
+          "options": [
+            "Urfa",
+            "Ani",
+            "Ephesus",
+            "Trabzon"
+          ],
+          "correct_index": 3,
+          "explanation": "Trabzon: the wonderful Sumela Monastery is just outside the city and it is a great gateway to exploring the Turkish Northeast"
+        },
+        {
+          "id": "turkiye_q09",
+          "question": "Which destination is described this way: a city with beautiful architecture and extremely friendly locals at the gates of Eastern World; where Turkish, Kurdish, Arabic, and Assyrian cultures mingle",
+          "options": [
+            "Urfa",
+            "Ani",
+            "Cappadocia",
+            "Ephesus"
+          ],
+          "correct_index": 0,
+          "explanation": "Urfa: a city with beautiful architecture and extremely friendly locals at the gates of Eastern World; where Turkish, Kurdish, Arabic, and Assyrian cultures mingle"
+        },
+        {
+          "id": "turkiye_q10",
+          "question": "Which destination is described this way: the impressive ruins of the medieval Armenian capital, known as the city of a thousand churches",
+          "options": [
+            "Ephesus",
+            "Ani",
+            "Ankara",
+            "Antalya"
+          ],
+          "correct_index": 1,
+          "explanation": "Ani: the impressive ruins of the medieval Armenian capital, known as the city of a thousand churches"
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "id": "fact_01",
+      "topic": "Country context",
+      "fact": "There is evidence that the bed of the Black Sea was once an inhabited plain before it was flooded in prehistoric times by rising sea levels. Mount Ararat ( Ağrı Dağı ), at 5,165 m (16,946 ft), is Turkey's highest point and the legendary landing place of Noah's Ark on the far eastern edge of the country. The area that is now Turkey has been part of many of the world's greatest empires throughout"
+    },
+    {
+      "id": "fact_02",
+      "topic": "Country context",
+      "fact": "The Turkish Republic ( Türkiye Cumhuriyeti ) was founded in 1923 from the remnants of the Ottoman Empire. Soon thereafter the country instituted secular laws to replace traditional religious fiats and instigated many other radical reforms to rapidly modernize the state. Granting women suffrage, way before most of the Europe, was one of many reforms of the founder of the Turkish Republic, Mustafa"
+    },
+    {
+      "id": "fact_03",
+      "topic": "Country context",
+      "fact": "Turkey hosts two (Museum of Halicarnassus - Bodrum and Temple of Artemis - Ephesus ) of Seven Wonders of the Ancient World . Also is 'claimed' home to both birthplace (like Santa Claus - Demre and Abraham - Urfa ) and deathplaces (like Hannibal - Gebze and Joshua - Beykoz ) of some historical figures"
+    },
+    {
+      "id": "fact_04",
+      "topic": "Country context",
+      "fact": "Turkey occupies a landmass just over 750,000 km 2 (290,000 sq mi), more than double that of Germany and slightly more than Texas. In terms of the variety of terrain and particularly the diversity of its plant life, Turkey exhibits the characteristics of a small continent. There are, for example, some 10,000 plant species in the country (compared with some 13,000 in all of Europe) — one in three"
+    },
+    {
+      "id": "fact_05",
+      "topic": "Country context",
+      "fact": "While it may sound like a tourism brochure cliché, Turkey is really a curious mix of the west and the east — you may swear you were in a Balkan country or in Greece when in the northwestern and western parts of the country (except that Byzantine-influenced churches are substituted with equally Byzantine-influenced mosques), which are indeed partly inhabited by people originating from the Balkan"
+    },
+    {
+      "id": "fact_06",
+      "topic": "Country context",
+      "fact": "Perhaps one thing common to all of the country is Islam , the faith of the bulk of the population. However, interpretation of it varies vastly across the country: many people in the northwestern and western coasts are fairly liberal about the religion (being nominal Muslims and/or to the point of being irreligious), while the folk of the central steppes and the east are far more conservative"
+    },
+    {
+      "id": "fact_07",
+      "topic": "Country context",
+      "fact": "Women’s attire in Turkey poses no issues , and visitors can feel free to dress as they wish. Only 30-40% of women wear veils, and as a matter of fact it was the Islamic garments which were banned in government buildings and institutions, up until 2017. LGBT individuals face no legal obstacles in the country, as homosexuality was legalized in 1858 during the Ottoman era. However, they should"
+    },
+    {
+      "id": "fact_08",
+      "topic": "Country context",
+      "fact": "Pan-Turkism has been hugely influential in Turkish society, and most Turks feel a deep sense of kinship with the various Turkic Muslim peoples across Eurasia"
+    }
+  ],
+  "hotels": [
+    {
+      "id": "base_ankara",
+      "name": "Suggested base area: Ankara",
+      "neighborhood": "Ankara",
+      "tier": "Area suggestion, not a hotel listing",
+      "price_night": "Rates and availability vary by property; check providers directly.",
+      "description": "Ankara is one of the guide-listed cities to consider as a base. Compare location, transport and current reviews.",
+      "tips": "Verify current prices and availability with the property or booking provider."
+    },
+    {
+      "id": "base_antalya",
+      "name": "Suggested base area: Antalya",
+      "neighborhood": "Antalya",
+      "tier": "Area suggestion, not a hotel listing",
+      "price_night": "Rates and availability vary by property; check providers directly.",
+      "description": "Antalya is one of the guide-listed cities to consider as a base. Compare location, transport and current reviews.",
+      "tips": "Verify current prices and availability with the property or booking provider."
+    },
+    {
+      "id": "base_bodrum",
+      "name": "Suggested base area: Bodrum",
+      "neighborhood": "Bodrum",
+      "tier": "Area suggestion, not a hotel listing",
+      "price_night": "Rates and availability vary by property; check providers directly.",
+      "description": "Bodrum is one of the guide-listed cities to consider as a base. Compare location, transport and current reviews.",
+      "tips": "Verify current prices and availability with the property or booking provider."
+    }
+  ],
+  "airports": [],
+  "content_sources": [
+    {
+      "id": "wikivoyage_country",
+      "title": "Wikivoyage: Turkey country guide and revision history",
+      "publisher": "Wikivoyage contributors",
+      "url": "https://en.wikivoyage.org/wiki/Turkey",
+      "history_url": "https://en.wikivoyage.org/w/index.php?title=Turkey&action=history",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "changes_made": "Selected entries and descriptions were shortened and structured into an offline guide.",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "wikivoyage_phrasebook",
+      "title": "Wikivoyage phrasebook: Turkish phrasebook",
+      "publisher": "Wikivoyage contributors",
+      "url": "https://en.wikivoyage.org/wiki/Turkish_phrasebook",
+      "history_url": "https://en.wikivoyage.org/w/index.php?title=Turkish_phrasebook&action=history",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "changes_made": "Selected phrasebook entries were shortened and structured for offline use.",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "image_ankara",
+      "title": "Wikimedia Commons image: Ankara city.jpg",
+      "publisher": "Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:Ankara_city.jpg",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "image_baklava",
+      "title": "Wikimedia Commons image: Baklava.jpg",
+      "publisher": "Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:Baklava.jpg",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "country_metadata_reference",
+      "title": "CountryInfo and pycountry reference data",
+      "publisher": "CountryInfo contributors; pycountry contributors",
+      "url": "https://github.com/porimol/countryinfo",
+      "history_url": "https://github.com/porimol/countryinfo/commits/main",
+      "license": "CountryInfo MIT; ISO reference values from pycountry",
+      "changes_made": "Country currency code, language code and timezone fields copied from packaged reference data; confirm before travel."
+    }
+  ]
+}

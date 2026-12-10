@@ -1,0 +1,704 @@
+{
+  "manifest": {
+    "package_id": "kazakhstan_ka_v1",
+    "destination_id": "kazakhstan",
+    "name": "Kazakhstan",
+    "country": "Kazakhstan",
+    "region": null,
+    "coverage_scope": "country",
+    "version": 3,
+    "schema_version": "1.0.0",
+    "created_at": "2026-12-10T00:00:00Z",
+    "size_bytes": 135168,
+    "checksum_sha256": "3bb74292e7771d58a484cf6f530c86132096986f48e33a4a0b4b6d729338e000",
+    "checksum_file": "kazakhstan_ka_v1.sqlite",
+    "capabilities": {
+      "offline_fts": true,
+      "offline_maps": true,
+      "audio_phrases": false
+    },
+    "content_license": "CC BY-SA 4.0 for reused Wikivoyage text; see content_sources for attribution and history links."
+  },
+  "overview": {
+    "tagline": "Kazakhstan: country-wide travel guide",
+    "summary": "Kazakhstan (Kazakh: Қазақстан Qazaqstan ; Russian: Казахстан) is the largest of the states of the former Soviet Union apart from Russia , and it dwarfs the other countries of Central Asia and stretches into Eastern Europe . Kazakhstan is the richest country in the region due to its large oil and natural gas reserves and is also the largest in Central Asia. And while the endless, featureless steppe might repel some visitors the emptiness and mystery of this goliath state keeps many others captivated",
+    "currency": {
+      "name": "Tenge",
+      "code": "KZT",
+      "symbol": "—",
+      "tipping_culture": "Tipping customs vary by service and region; check the bill and ask locally."
+    },
+    "language": "Kazakh, Russian",
+    "timezone": "UTC+05:00, UTC+06:00",
+    "emergency_numbers": {},
+    "cultural_dos_and_donts": {
+      "dos": [
+        "Follow posted guidance at cultural, religious and protected sites.",
+        "Ask permission before photographing people or private places."
+      ],
+      "donts": [
+        "Do not enter sacred, protected or private areas without permission.",
+        "Check current local travel and safety guidance before setting out."
+      ]
+    }
+  },
+  "landmarks": [
+    {
+      "id": "astana",
+      "name": "Astana",
+      "category": "City in the country guide",
+      "neighborhood": "Kazakhstan",
+      "description": "second-largest city, and capital since 1997. Worth visiting, but you only need a few days to get to the most worthwhile sights. This city is brand new and being built very rapidly. If you want to see what the old Aqmola looks like, you need to do it now, as it is disappearing very rapidly",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Kazakhstan",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 51.133333,
+        "lng": 71.433333
+      },
+      "image_asset": "assets/packages/guides/kazakhstan/images/astana.webp",
+      "image_author": "Шалкер Гам",
+      "image_license": "CC BY-SA 4.0",
+      "image_license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "image_source_url": "https://commons.wikimedia.org/wiki/File:%D0%9E%D1%82%D0%B5%D0%BB%D1%8C_The_St._Regis_Astana.jpg",
+      "image_credit": "Шалкер Гам, CC BY-SA 4.0; “Отель The St. Regis Astana.jpg” — https://commons.wikimedia.org/wiki/File:%D0%9E%D1%82%D0%B5%D0%BB%D1%8C_The_St._Regis_Astana.jpg; license: https://creativecommons.org/licenses/by-sa/4.0"
+    },
+    {
+      "id": "almaty",
+      "name": "Almaty",
+      "category": "City in the country guide",
+      "neighborhood": "Kazakhstan",
+      "description": "largest city, and capital until 1998. Definitely a must-see. Beside the Soviet-style city, you may want to go to the Medeu and other places in the nearby mountains",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Kazakhstan",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 43.24,
+        "lng": 76.915
+      }
+    },
+    {
+      "id": "aktobe",
+      "name": "Aktobe",
+      "category": "City in the country guide",
+      "neighborhood": "Kazakhstan",
+      "description": "Aktobe is listed as a destination in the country guide. Check current local visitor information before traveling.",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Kazakhstan",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 50.283611,
+        "lng": 57.229722
+      }
+    },
+    {
+      "id": "atyrau",
+      "name": "Atyrau",
+      "category": "City in the country guide",
+      "neighborhood": "Kazakhstan",
+      "description": "oil capital of Kazakhstan, with large onshore Tengiz and offshore Kashagan oilfields nearby",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Kazakhstan",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 47.116667,
+        "lng": 51.883333
+      }
+    },
+    {
+      "id": "pavlodar",
+      "name": "Pavlodar",
+      "category": "City in the country guide",
+      "neighborhood": "Kazakhstan",
+      "description": "Kazakh city in the very north of the country, founded in 1720, closed until 1992 for its military significance in tank production, and home to one very impressive mosque, as well as other interesting Orthodox churches and various memorials",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Kazakhstan",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 52.315556,
+        "lng": 76.956389
+      }
+    },
+    {
+      "id": "semey",
+      "name": "Semey",
+      "category": "City in the country guide",
+      "neighborhood": "Kazakhstan",
+      "description": "( Semipalatinsk ) — university city, notorious for the nearby atomic bomb testing site",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Kazakhstan",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 50.411111,
+        "lng": 80.2275
+      }
+    },
+    {
+      "id": "shymkent",
+      "name": "Shymkent",
+      "category": "City in the country guide",
+      "neighborhood": "Kazakhstan",
+      "description": "Kazakhstan's third-largest city, very crowded with Uzbek people, it is an old market town located near Tashkent and some beautiful mountains; now booming with oil exploration",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Kazakhstan",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 42.3,
+        "lng": 69.6
+      }
+    },
+    {
+      "id": "turkestan",
+      "name": "Turkestan",
+      "category": "City in the country guide",
+      "neighborhood": "Kazakhstan",
+      "description": "another ancient city, long a border town between the Persian culture to the south and the Turkic nomadic culture to the north, now majority Uzbek and home to several important cultural-historical monuments",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Kazakhstan",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 43.301944,
+        "lng": 68.269167
+      }
+    },
+    {
+      "id": "ust_kamenogorsk",
+      "name": "Ust-Kamenogorsk",
+      "category": "City in the country guide",
+      "neighborhood": "Kazakhstan",
+      "description": "mining city in the Altai mountains; primarily Russian-speaking",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Kazakhstan",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 49.95,
+        "lng": 82.616667
+      }
+    },
+    {
+      "id": "aksu_zhabagly",
+      "name": "Aksu-Zhabagly",
+      "category": "Region in the country guide",
+      "neighborhood": "Kazakhstan",
+      "description": "a nature reserve",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Kazakhstan",
+        "region",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 42.3333,
+        "lng": 70.6667
+      }
+    },
+    {
+      "id": "altai_mountains",
+      "name": "Altai Mountains",
+      "category": "Region in the country guide",
+      "neighborhood": "Kazakhstan",
+      "description": "Altai Mountains is listed as a destination in the country guide. Check current local visitor information before traveling.",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Kazakhstan",
+        "region",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 49,
+        "lng": 89
+      }
+    },
+    {
+      "id": "baikonur",
+      "name": "Baikonur",
+      "category": "Region in the country guide",
+      "neighborhood": "Kazakhstan",
+      "description": "site of the spaceport",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Kazakhstan",
+        "region",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 45.63,
+        "lng": 63.314
+      }
+    }
+  ],
+  "foods": [
+    {
+      "id": "beshbarmak",
+      "name": "Beshbarmak",
+      "category": "Local food",
+      "description": "\"five fingers\", a horse meat and pasta dish with potato and onion. The national traditional dish of Kazakhstan and Kyrgyzstan most often served for special occasions. Can also be made with beef or lamb. Most restaurants that serve it will present a portion enough for two or three people",
+      "where_to_try": "Look for Beshbarmak at restaurants and markets in Kazakhstan; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country",
+      "image_asset": "assets/packages/guides/kazakhstan/images/beshbarmak.webp",
+      "image_author": "Sharon Hahn Darlin",
+      "image_license": "CC BY 4.0",
+      "image_license_url": "https://creativecommons.org/licenses/by/4.0",
+      "image_source_url": "https://commons.wikimedia.org/wiki/File:Almaty,_Kazakhstan_(%D0%90%D0%BB%D0%BC%D0%B0%D1%82%D1%8B,_%D2%9A%D0%B0%D0%B7%D0%B0%D2%9B%D1%81%D1%82%D0%B0%D0%BD_-_Beshbarmak_%D0%B1%D0%B5%D1%88%D0%B1%D0%B0%D1%80%D0%BC%D0%B0%D2%9B.jpg",
+      "image_credit": "Sharon Hahn Darlin, CC BY 4.0; “Almaty, Kazakhstan (Алматы, Қазақстан - Beshbarmak бешбармақ.jpg” — https://commons.wikimedia.org/wiki/File:Almaty,_Kazakhstan_(%D0%90%D0%BB%D0%BC%D0%B0%D1%82%D1%8B,_%D2%9A%D0%B0%D0%B7%D0%B0%D2%9B%D1%81%D1%82%D0%B0%D0%BD_-_Beshbarmak_%D0%B1%D0%B5%D1%88%D0%B1%D0%B0%D1%80%D0%BC%D0%B0%D2%9B.jpg; license: https://creativecommons.org/licenses/by/4.0"
+    },
+    {
+      "id": "kazy",
+      "name": "Kazy",
+      "category": "Local food",
+      "description": "handmade horse meat sausage, could be cooked and served with Beshbarmak, but not at the restaurants, unless you ask to do so when preorder menu. If you did not, it would be served as cold meat appetizer with other types of cold meat appetizers (Zhaya, Basturma, Shyzhyk). And separate price would be charged. Kazakh dish",
+      "where_to_try": "Look for Kazy at restaurants and markets in Kazakhstan; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "laghman",
+      "name": "Laghman",
+      "category": "Local food",
+      "description": "a thick noodle dish with meat, carrot and onion, usually served as a soup.Some other veggies could be added too",
+      "where_to_try": "Look for Laghman at restaurants and markets in Kazakhstan; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "manty",
+      "name": "Manty",
+      "category": "Local food",
+      "description": "large steamed dumplings full of meat and onions. Sometimes made with onions or pumpkin. Traditional Uighur dish",
+      "where_to_try": "Look for Manty at restaurants and markets in Kazakhstan; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "plov",
+      "name": "Plov",
+      "category": "Local food",
+      "description": "wonderful dish of fried rice, meat, carrots, and sometimes other bits such as raisins or tomatoes. Traditional Uzbek dish",
+      "where_to_try": "Look for Plov at restaurants and markets in Kazakhstan; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "shashlyk_or_shish_kebab",
+      "name": "Shashlyk or Shish Kebab",
+      "category": "Local food",
+      "description": "skewered, roasted chunks of marinated meat, served with some sort of flatbread (usually lavash) and onions. Various marinates can be used, and different ways to cook it, open fire or other",
+      "where_to_try": "Look for Shashlyk or Shish Kebab at restaurants and markets in Kazakhstan; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "baursaky",
+      "name": "Baursaky",
+      "category": "Local food",
+      "description": "bread best served piping hot. A little like an unsweetened doughnut. Kazakh",
+      "where_to_try": "Look for Baursaky at restaurants and markets in Kazakhstan; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "pelmeni",
+      "name": "Pelmeni",
+      "category": "Local food",
+      "description": "boiled dumplings made from different kinds of meat or potato. Russian",
+      "where_to_try": "Look for Pelmeni at restaurants and markets in Kazakhstan; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country"
+    }
+  ],
+  "phrases": [
+    {
+      "id": "phrase_no_entrance",
+      "category": "Basics",
+      "english": "NO ENTRANCE",
+      "translated": "Жол жоқ",
+      "phonetic": "Жол жоқ",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_entry_forbidden",
+      "category": "Basics",
+      "english": "[ENTRY] FORBIDDEN",
+      "translated": "Кіруге тыйым салынады/Кіруге болмайды",
+      "phonetic": "Кіруге тыйым салынады/Кіруге болмайды",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_no_smoking",
+      "category": "Basics",
+      "english": "NO SMOKING",
+      "translated": "Темекі шекпеңіз/Темекі шешуге болмайды",
+      "phonetic": "Темекі шекпеңіз/Темекі шешуге болмайды",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_danger_no_entry",
+      "category": "Basics",
+      "english": "DANGER - NO ENTRY!",
+      "translated": "Қауіпті ! - Кірмеңіз!/Жол жоқ!",
+      "phonetic": "Қауіпті ! - Кірмеңіз!/Жол жоқ!",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_leave_me_alone",
+      "category": "Problems",
+      "english": "Leave me alone",
+      "translated": "мені мазаламаңыз.",
+      "phonetic": " . ",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_don_t_touch_me",
+      "category": "Problems",
+      "english": "Don't touch me!",
+      "translated": "тиіспеңіз мені/қолыңды тарт!",
+      "phonetic": "!",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_i_ll_call_the_police",
+      "category": "Problems",
+      "english": "I'll call the police",
+      "translated": "Мен полицияны шақырамын.",
+      "phonetic": " . ",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_stop_thief",
+      "category": "Problems",
+      "english": "Stop! Thief!",
+      "translated": "Тоқтат! Ұры!",
+      "phonetic": "Toqhtet! !",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_i_need_your_help",
+      "category": "Problems",
+      "english": "I need your help",
+      "translated": "Маған көмек керек.",
+      "phonetic": " . ",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_it_s_an_emergency",
+      "category": "Problems",
+      "english": "It's an emergency",
+      "translated": "Бұл төтенше жағдай.",
+      "phonetic": " . ",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_i_m_lost",
+      "category": "Problems",
+      "english": "I'm lost",
+      "translated": "Мен адасып кеттім.",
+      "phonetic": " . ",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_i_lost_my_bag",
+      "category": "Problems",
+      "english": "I lost my bag",
+      "translated": "Мен сөмкемді жоғалтып алдым.",
+      "phonetic": " . ",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    }
+  ],
+  "quizzes": [
+    {
+      "id": "kazakhstan_country_quiz_v1",
+      "title": "Kazakhstan Places and Phrases Quiz",
+      "difficulty": "easy",
+      "questions": [
+        {
+          "id": "kazakhstan_q01",
+          "question": "Which destination is described this way: second-largest city, and capital since 1997. Worth visiting, but you only need a few days to get to the most worthwhile sights. This city is brand new and being built very rapidly. If you want to see what the old Aqmola looks like, you need to do it now, as it is disappearing very rapidly",
+          "options": [
+            "Astana",
+            "Almaty",
+            "Aktobe",
+            "Atyrau"
+          ],
+          "correct_index": 0,
+          "explanation": "Astana: second-largest city, and capital since 1997. Worth visiting, but you only need a few days to get to the most worthwhile sights. This city is brand new and being built very rapidly. If you want to see what the old Aqmola looks like, you need to do it now, as it is disappearing very rapidly"
+        },
+        {
+          "id": "kazakhstan_q02",
+          "question": "Which destination is described this way: largest city, and capital until 1998. Definitely a must-see. Beside the Soviet-style city, you may want to go to the Medeu and other places in the nearby mountains",
+          "options": [
+            "Atyrau",
+            "Almaty",
+            "Pavlodar",
+            "Semey"
+          ],
+          "correct_index": 1,
+          "explanation": "Almaty: largest city, and capital until 1998. Definitely a must-see. Beside the Soviet-style city, you may want to go to the Medeu and other places in the nearby mountains"
+        },
+        {
+          "id": "kazakhstan_q03",
+          "question": "Which destination is described this way: Aktobe is listed as a destination in the country guide. Check current local visitor information before traveling.",
+          "options": [
+            "Atyrau",
+            "Semey",
+            "Aktobe",
+            "Shymkent"
+          ],
+          "correct_index": 2,
+          "explanation": "Aktobe: Aktobe is listed as a destination in the country guide. Check current local visitor information before traveling."
+        },
+        {
+          "id": "kazakhstan_q04",
+          "question": "Which destination is described this way: oil capital of Kazakhstan, with large onshore Tengiz and offshore Kashagan oilfields nearby",
+          "options": [
+            "Pavlodar",
+            "Semey",
+            "Turkestan",
+            "Atyrau"
+          ],
+          "correct_index": 3,
+          "explanation": "Atyrau: oil capital of Kazakhstan, with large onshore Tengiz and offshore Kashagan oilfields nearby"
+        },
+        {
+          "id": "kazakhstan_q05",
+          "question": "Which destination is described this way: Kazakh city in the very north of the country, founded in 1720, closed until 1992 for its military significance in tank production, and home to one very impressive mosque, as well as other interesting Orthodox churches and various memorials",
+          "options": [
+            "Pavlodar",
+            "Semey",
+            "Shymkent",
+            "Turkestan"
+          ],
+          "correct_index": 0,
+          "explanation": "Pavlodar: Kazakh city in the very north of the country, founded in 1720, closed until 1992 for its military significance in tank production, and home to one very impressive mosque, as well as other interesting Orthodox churches and various memorials"
+        },
+        {
+          "id": "kazakhstan_q06",
+          "question": "Which destination is described this way: ( Semipalatinsk ) — university city, notorious for the nearby atomic bomb testing site",
+          "options": [
+            "Turkestan",
+            "Semey",
+            "Ust-Kamenogorsk",
+            "Aksu-Zhabagly"
+          ],
+          "correct_index": 1,
+          "explanation": "Semey: ( Semipalatinsk ) — university city, notorious for the nearby atomic bomb testing site"
+        },
+        {
+          "id": "kazakhstan_q07",
+          "question": "Which destination is described this way: Kazakhstan's third-largest city, very crowded with Uzbek people, it is an old market town located near Tashkent and some beautiful mountains; now booming with oil exploration",
+          "options": [
+            "Turkestan",
+            "Aksu-Zhabagly",
+            "Shymkent",
+            "Altai Mountains"
+          ],
+          "correct_index": 2,
+          "explanation": "Shymkent: Kazakhstan's third-largest city, very crowded with Uzbek people, it is an old market town located near Tashkent and some beautiful mountains; now booming with oil exploration"
+        },
+        {
+          "id": "kazakhstan_q08",
+          "question": "Which destination is described this way: another ancient city, long a border town between the Persian culture to the south and the Turkic nomadic culture to the north, now majority Uzbek and home to several important cultural-historical monuments",
+          "options": [
+            "Ust-Kamenogorsk",
+            "Aksu-Zhabagly",
+            "Baikonur",
+            "Turkestan"
+          ],
+          "correct_index": 3,
+          "explanation": "Turkestan: another ancient city, long a border town between the Persian culture to the south and the Turkic nomadic culture to the north, now majority Uzbek and home to several important cultural-historical monuments"
+        },
+        {
+          "id": "kazakhstan_q09",
+          "question": "Which destination is described this way: mining city in the Altai mountains; primarily Russian-speaking",
+          "options": [
+            "Ust-Kamenogorsk",
+            "Aksu-Zhabagly",
+            "Altai Mountains",
+            "Baikonur"
+          ],
+          "correct_index": 0,
+          "explanation": "Ust-Kamenogorsk: mining city in the Altai mountains; primarily Russian-speaking"
+        },
+        {
+          "id": "kazakhstan_q10",
+          "question": "Which destination is described this way: a nature reserve",
+          "options": [
+            "Baikonur",
+            "Aksu-Zhabagly",
+            "Astana",
+            "Almaty"
+          ],
+          "correct_index": 1,
+          "explanation": "Aksu-Zhabagly: a nature reserve"
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "id": "fact_01",
+      "topic": "Country context",
+      "fact": "Ethnic Kazakhs, a mix of Turkic and Mongol nomadic tribes who migrated into the region in the 13th century, were united as a single nation in the mid-16th century. The area was conquered by the Russian Empire in the 18th century, and Kazakhstan became a Soviet Republic in 1936. The traditionally-nomadic Kazakhs were forced to sedentarize as part of Stalin's collectivization policies. While it"
+    },
+    {
+      "id": "fact_02",
+      "topic": "Country context",
+      "fact": "During the launching of the 1950s and 1960s agricultural \"Virgin Lands\" program, Soviet citizens were encouraged to help cultivate Kazakhstan's northern pastures. This influx of immigrants (mostly Russians, but also some other deported nationalities, including the Volga Germans) skewed the ethnic mixture and enabled non-Kazakhs to outnumber natives. Independence has caused many of these newcomers"
+    },
+    {
+      "id": "fact_03",
+      "topic": "Country context",
+      "fact": "Modern Kazakhstan is a neo-patrimonial state characterized by considerable nepotism and dominance over political and economic affairs by President Nursultan Nazarbayev, who stepped down in March 2019 after a 29-year-tenure. However, it is not a severely authoritarian government compared to bordering Turkmenistan, Uzbekistan and China and opposition is not usually sacked or imprisoned. Since"
+    },
+    {
+      "id": "fact_04",
+      "topic": "Country context",
+      "fact": "While Islam is the majority religion, Kazakhstan is nevertheless a secular state with a significant Christian minority, and the variety of Islam practised here tends to be more liberal than that in the Middle East"
+    },
+    {
+      "id": "fact_05",
+      "topic": "Country context",
+      "fact": "Current issues include: developing a cohesive national identity; expanding the development of the country's vast energy resources and exporting them to world markets (an oil pipeline to China has been built; the gas pipeline is under construction); achieving a sustainable economic growth outside the oil, gas, and mining sectors, and strengthening relations with surrounding states and other"
+    }
+  ],
+  "hotels": [
+    {
+      "id": "base_astana",
+      "name": "Suggested base area: Astana",
+      "neighborhood": "Astana",
+      "tier": "Area suggestion, not a hotel listing",
+      "price_night": "Rates and availability vary by property; check providers directly.",
+      "description": "Astana is one of the guide-listed cities to consider as a base. Compare location, transport and current reviews.",
+      "tips": "Verify current prices and availability with the property or booking provider."
+    },
+    {
+      "id": "base_almaty",
+      "name": "Suggested base area: Almaty",
+      "neighborhood": "Almaty",
+      "tier": "Area suggestion, not a hotel listing",
+      "price_night": "Rates and availability vary by property; check providers directly.",
+      "description": "Almaty is one of the guide-listed cities to consider as a base. Compare location, transport and current reviews.",
+      "tips": "Verify current prices and availability with the property or booking provider."
+    },
+    {
+      "id": "base_aktobe",
+      "name": "Suggested base area: Aktobe",
+      "neighborhood": "Aktobe",
+      "tier": "Area suggestion, not a hotel listing",
+      "price_night": "Rates and availability vary by property; check providers directly.",
+      "description": "Aktobe is one of the guide-listed cities to consider as a base. Compare location, transport and current reviews.",
+      "tips": "Verify current prices and availability with the property or booking provider."
+    }
+  ],
+  "airports": [],
+  "content_sources": [
+    {
+      "id": "wikivoyage_country",
+      "title": "Wikivoyage: Kazakhstan country guide and revision history",
+      "publisher": "Wikivoyage contributors",
+      "url": "https://en.wikivoyage.org/wiki/Kazakhstan",
+      "history_url": "https://en.wikivoyage.org/w/index.php?title=Kazakhstan&action=history",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "changes_made": "Selected entries and descriptions were shortened and structured into an offline guide.",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "wikivoyage_phrasebook",
+      "title": "Wikivoyage phrasebook: Kazakh phrasebook",
+      "publisher": "Wikivoyage contributors",
+      "url": "https://en.wikivoyage.org/wiki/Kazakh_phrasebook",
+      "history_url": "https://en.wikivoyage.org/w/index.php?title=Kazakh_phrasebook&action=history",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "changes_made": "Selected phrasebook entries were shortened and structured for offline use.",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "image_astana",
+      "title": "Wikimedia Commons image: Отель The St. Regis Astana.jpg",
+      "publisher": "Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:%D0%9E%D1%82%D0%B5%D0%BB%D1%8C_The_St._Regis_Astana.jpg",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "country_metadata_reference",
+      "title": "CountryInfo and pycountry reference data",
+      "publisher": "CountryInfo contributors; pycountry contributors",
+      "url": "https://github.com/porimol/countryinfo",
+      "history_url": "https://github.com/porimol/countryinfo/commits/main",
+      "license": "CountryInfo MIT; ISO reference values from pycountry",
+      "changes_made": "Country currency code, language code and timezone fields copied from packaged reference data; confirm before travel."
+    },
+    {
+      "id": "image_beshbarmak",
+      "title": "Wikimedia Commons image: Almaty, Kazakhstan (Алматы, Қазақстан - Beshbarmak бешбармақ.jpg",
+      "publisher": "Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:Almaty,_Kazakhstan_(%D0%90%D0%BB%D0%BC%D0%B0%D1%82%D1%8B,_%D2%9A%D0%B0%D0%B7%D0%B0%D2%9B%D1%81%D1%82%D0%B0%D0%BD_-_Beshbarmak_%D0%B1%D0%B5%D1%88%D0%B1%D0%B0%D1%80%D0%BC%D0%B0%D2%9B.jpg",
+      "checked_on": "2026-12-10"
+    }
+  ]
+}

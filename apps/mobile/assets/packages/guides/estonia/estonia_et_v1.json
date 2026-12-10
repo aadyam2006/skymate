@@ -1,0 +1,827 @@
+{
+  "manifest": {
+    "package_id": "estonia_et_v1",
+    "destination_id": "estonia",
+    "name": "Estonia",
+    "country": "Estonia",
+    "version": 3,
+    "schema_version": "1.0.0",
+    "created_at": "2026-12-10T00:00:00Z",
+    "size_bytes": 122880,
+    "checksum_sha256": "95e32240f02fc1c96359f60be9146057b06691132382b9576e1beaf6113c5fb1",
+    "checksum_file": "estonia_et_v1.sqlite",
+    "coverage_scope": "country",
+    "capabilities": {
+      "offline_fts": true,
+      "offline_maps": true,
+      "audio_phrases": false
+    }
+  },
+  "overview": {
+    "tagline": "Medieval Tallinn, island landscapes and forests close to the Baltic.",
+    "summary": "Country-level starter guide to Estonia, from Tallinn and Tartu to islands, bogs and coastal towns. Regional transport and seasonal access vary; verify current schedules, weather and park notices. Estonia has Estonian as its official language and Russian is also spoken in some communities; do not assume one language experience everywhere.",
+    "currency": {
+      "name": "Euro",
+      "code": "EUR",
+      "symbol": "€",
+      "tipping_culture": "Tipping is optional; service is generally included. Small tips for good service are discretionary."
+    },
+    "language": "Estonian is the official language. Russian and other languages are also spoken in some communities. Phrases here use standard Estonian.",
+    "timezone": "Eastern European Time with seasonal daylight saving.",
+    "emergency_numbers": {
+      "national_emergency": "112 (Police, fire and ambulance)",
+      "note": "Use for emergencies requiring immediate help."
+    },
+    "getting_around": "Buses connect towns; rail serves key routes and ferries link islands. Check current operator schedules and seasonal service.",
+    "travel_permits": "Entry rules depend on nationality; check current Estonian and Schengen guidance. Check park and museum access and seasonal hours.",
+    "cultural_dos_and_donts": {
+      "dos": [
+        "Check ferry timetables before island trips.",
+        "Use marked bog-boardwalk routes and follow nature reserve notices.",
+        "Ask permission before photographing people or private homes.",
+        "Ask about allergens in regional dishes."
+      ],
+      "donts": [
+        "Do not walk on fragile bog terrain away from marked routes.",
+        "Do not assume every region shares the same language or transport options.",
+        "Do not rely on old ferry and museum schedules."
+      ]
+    }
+  },
+  "landmarks": [
+    {
+      "id": "ee_tallinn",
+      "name": "Tallinn Old Town",
+      "category": "UNESCO medieval centre",
+      "description": "Walled medieval centre with historic lanes, squares and merchant buildings.",
+      "neighborhood": "Harju County",
+      "coordinates": {
+        "lat": 59.437,
+        "lng": 24.745
+      },
+      "estimated_duration_hours": 3,
+      "tips": [
+        "Check current transport, weather and seasonal opening information.",
+        "Respect local residents, protected habitats and marked paths."
+      ],
+      "tags": [
+        "Harju County",
+        "UNESCO medieval centre"
+      ],
+      "source_id": "unesco",
+      "image_asset": "assets/packages/guides/estonia/images/ee_tallinn.webp",
+      "image_author": "Ivar Leidus ( Iifar )",
+      "image_license": "CC BY-SA 3.0 ee",
+      "image_license_url": "https://creativecommons.org/licenses/by-sa/3.0/ee/deed.en",
+      "image_source_url": "https://commons.wikimedia.org/wiki/File:Old_town_of_Tallinn_06-03-2012.jpg",
+      "image_credit": "Ivar Leidus ( Iifar ), CC BY-SA 3.0 ee; “Old town of Tallinn 06-03-2012.jpg” — https://commons.wikimedia.org/wiki/File:Old_town_of_Tallinn_06-03-2012.jpg; license: https://creativecommons.org/licenses/by-sa/3.0/ee/deed.en"
+    },
+    {
+      "id": "ee_tartu",
+      "name": "Tartu",
+      "category": "University city",
+      "description": "University city and gateway to South Estonia, with historic quarters and cultural venues.",
+      "neighborhood": "Tartu County",
+      "coordinates": {
+        "lat": 58.378,
+        "lng": 26.729
+      },
+      "estimated_duration_hours": 3,
+      "tips": [
+        "Check current transport, weather and seasonal opening information.",
+        "Respect local residents, protected habitats and marked paths."
+      ],
+      "tags": [
+        "Tartu County",
+        "University city"
+      ],
+      "source_id": "regions"
+    },
+    {
+      "id": "ee_saaremaa",
+      "name": "Saaremaa",
+      "category": "Island landscape",
+      "description": "Estonia’s largest island with coastal scenery, local food traditions and Kuressaare Castle.",
+      "neighborhood": "Saare County",
+      "coordinates": {
+        "lat": 58.33,
+        "lng": 22.5
+      },
+      "estimated_duration_hours": 3,
+      "tips": [
+        "Check current transport, weather and seasonal opening information.",
+        "Respect local residents, protected habitats and marked paths."
+      ],
+      "tags": [
+        "Saare County",
+        "Island landscape"
+      ],
+      "source_id": "tourism"
+    },
+    {
+      "id": "ee_lahemaa",
+      "name": "Lahemaa National Park",
+      "category": "Coastal national park",
+      "description": "A protected coastal and forest landscape east of Tallinn.",
+      "neighborhood": "Harju County",
+      "coordinates": {
+        "lat": 59.55,
+        "lng": 25.8
+      },
+      "estimated_duration_hours": 3,
+      "tips": [
+        "Check current transport, weather and seasonal opening information.",
+        "Respect local residents, protected habitats and marked paths."
+      ],
+      "tags": [
+        "Harju County",
+        "Coastal national park"
+      ],
+      "source_id": "tourism"
+    },
+    {
+      "id": "ee_parnu",
+      "name": "Pärnu",
+      "category": "Seaside resort city",
+      "description": "Coastal city known for its beach and summer cultural life.",
+      "neighborhood": "Pärnu County",
+      "coordinates": {
+        "lat": 58.385,
+        "lng": 24.497
+      },
+      "estimated_duration_hours": 3,
+      "tips": [
+        "Check current transport, weather and seasonal opening information.",
+        "Respect local residents, protected habitats and marked paths."
+      ],
+      "tags": [
+        "Pärnu County",
+        "Seaside resort city"
+      ],
+      "source_id": "tourism"
+    },
+    {
+      "id": "ee_narva",
+      "name": "Narva Castle and riverfront",
+      "category": "Historic border city",
+      "description": "Riverfront city with a medieval castle and cross-border history.",
+      "neighborhood": "Ida-Viru County",
+      "coordinates": {
+        "lat": 59.379,
+        "lng": 28.179
+      },
+      "estimated_duration_hours": 3,
+      "tips": [
+        "Check current transport, weather and seasonal opening information.",
+        "Respect local residents, protected habitats and marked paths."
+      ],
+      "tags": [
+        "Ida-Viru County",
+        "Historic border city"
+      ],
+      "source_id": "tourism"
+    },
+    {
+      "id": "ee_viljandi",
+      "name": "Viljandi Castle Hills",
+      "category": "Historic town",
+      "description": "Town and castle-ruin park associated with South Estonian folk culture.",
+      "neighborhood": "Viljandi County",
+      "coordinates": {
+        "lat": 58.363,
+        "lng": 25.597
+      },
+      "estimated_duration_hours": 3,
+      "tips": [
+        "Check current transport, weather and seasonal opening information.",
+        "Respect local residents, protected habitats and marked paths."
+      ],
+      "tags": [
+        "Viljandi County",
+        "Historic town"
+      ],
+      "source_id": "regions"
+    },
+    {
+      "id": "ee_haapsalu",
+      "name": "Haapsalu old town",
+      "category": "Coastal historic town",
+      "description": "Small coastal town with a castle, promenade and historic resort heritage.",
+      "neighborhood": "Lääne County",
+      "coordinates": {
+        "lat": 58.943,
+        "lng": 23.541
+      },
+      "estimated_duration_hours": 3,
+      "tips": [
+        "Check current transport, weather and seasonal opening information.",
+        "Respect local residents, protected habitats and marked paths."
+      ],
+      "tags": [
+        "Lääne County",
+        "Coastal historic town"
+      ],
+      "source_id": "tourism"
+    },
+    {
+      "id": "ee_soomaa",
+      "name": "Soomaa National Park",
+      "category": "Wetland landscape",
+      "description": "Wetlands, rivers and forests known for seasonal flooding.",
+      "neighborhood": "Southwest Estonia",
+      "coordinates": {
+        "lat": 58.43,
+        "lng": 25.1
+      },
+      "estimated_duration_hours": 3,
+      "tips": [
+        "Check current transport, weather and seasonal opening information.",
+        "Respect local residents, protected habitats and marked paths."
+      ],
+      "tags": [
+        "Southwest Estonia",
+        "Wetland landscape"
+      ],
+      "source_id": "tourism"
+    },
+    {
+      "id": "ee_peipsi",
+      "name": "Lake Peipsi Onion Road",
+      "category": "Cultural landscape",
+      "description": "Lakeside villages with distinctive onion-growing and Old Believer food traditions.",
+      "neighborhood": "East Estonia",
+      "coordinates": {
+        "lat": 58.75,
+        "lng": 27.5
+      },
+      "estimated_duration_hours": 3,
+      "tips": [
+        "Check current transport, weather and seasonal opening information.",
+        "Respect local residents, protected habitats and marked paths."
+      ],
+      "tags": [
+        "East Estonia",
+        "Cultural landscape"
+      ],
+      "source_id": "food"
+    },
+    {
+      "id": "ee_hiiumaa",
+      "name": "Hiiumaa",
+      "category": "Island landscape",
+      "description": "Baltic island with lighthouses, coastal villages and nature areas.",
+      "neighborhood": "Hiiumaa County",
+      "coordinates": {
+        "lat": 58.9,
+        "lng": 22.6
+      },
+      "estimated_duration_hours": 3,
+      "tips": [
+        "Check current transport, weather and seasonal opening information.",
+        "Respect local residents, protected habitats and marked paths."
+      ],
+      "tags": [
+        "Hiiumaa County",
+        "Island landscape"
+      ],
+      "source_id": "tourism"
+    },
+    {
+      "id": "ee_setomaa",
+      "name": "Setomaa",
+      "category": "Cultural region",
+      "description": "Southeastern region with distinct Seto cultural traditions and local food.",
+      "neighborhood": "Võru County",
+      "coordinates": {
+        "lat": 57.85,
+        "lng": 27.6
+      },
+      "estimated_duration_hours": 3,
+      "tips": [
+        "Check current transport, weather and seasonal opening information.",
+        "Respect local residents, protected habitats and marked paths."
+      ],
+      "tags": [
+        "Võru County",
+        "Cultural region"
+      ],
+      "source_id": "regions"
+    }
+  ],
+  "foods": [
+    {
+      "id": "ee_black_bread",
+      "name": "Rye black bread (must leib)",
+      "category": "Bread",
+      "description": "Dense dark rye bread served with meals and toppings.",
+      "where_to_try": "Bakeries and market halls",
+      "dietary_notes": "Contains rye and gluten; toppings vary.",
+      "source_id": "food",
+      "image_asset": "assets/packages/guides/estonia/images/ee_black_bread.webp",
+      "image_author": "JIP",
+      "image_license": "CC BY-SA 4.0",
+      "image_license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "image_source_url": "https://commons.wikimedia.org/wiki/File:Estonian_rye_bread_sticks_at_restaurant_100_%C3%B5lle_koht.jpg",
+      "image_credit": "JIP, CC BY-SA 4.0; “Estonian rye bread sticks at restaurant 100 õlle koht.jpg” — https://commons.wikimedia.org/wiki/File:Estonian_rye_bread_sticks_at_restaurant_100_%C3%B5lle_koht.jpg; license: https://creativecommons.org/licenses/by-sa/4.0"
+    },
+    {
+      "id": "ee_kiluvõileib",
+      "name": "Kiluvõileib",
+      "category": "Open sandwich",
+      "description": "Rye bread topped with Baltic sprats and often egg or other garnishes.",
+      "where_to_try": "Cafés and markets",
+      "dietary_notes": "Contains fish and rye/gluten; may include egg or dairy.",
+      "source_id": "food"
+    },
+    {
+      "id": "ee_mulgi_puder",
+      "name": "Mulgi puder",
+      "category": "Potato and barley dish",
+      "description": "Hearty potato and barley porridge traditionally topped with pork; recognized on UNESCO’s intangible heritage list.",
+      "where_to_try": "South Estonia restaurants",
+      "dietary_notes": "Often contains pork; ask about dairy and grain ingredients.",
+      "source_id": "food"
+    },
+    {
+      "id": "ee_kama",
+      "name": "Kama",
+      "category": "Grain food",
+      "description": "Traditional mixture of roasted grains and legumes, eaten with kefir or other dairy.",
+      "where_to_try": "Grocery stores and cafés",
+      "dietary_notes": "May contain wheat, rye, barley, peas and dairy.",
+      "source_id": "food"
+    },
+    {
+      "id": "ee_verivorst",
+      "name": "Verivorst",
+      "category": "Blood sausage",
+      "description": "Blood sausage often served with sauerkraut and lingonberry at festive meals.",
+      "where_to_try": "Seasonal restaurants and markets",
+      "dietary_notes": "Contains blood and meat; ask about grains.",
+      "source_id": "food"
+    },
+    {
+      "id": "ee_vastlakukkel",
+      "name": "Vastlakukkel",
+      "category": "Seasonal bun",
+      "description": "Cream-filled bun associated with Shrove Tuesday season.",
+      "where_to_try": "Bakeries in season",
+      "dietary_notes": "Usually contains wheat, dairy and egg.",
+      "source_id": "food"
+    },
+    {
+      "id": "ee_kohuke",
+      "name": "Kohuke",
+      "category": "Curd snack",
+      "description": "Sweet curd bar often coated in chocolate or glaze.",
+      "where_to_try": "Grocery stores",
+      "dietary_notes": "Contains dairy; coatings may include soy or nuts.",
+      "source_id": "food"
+    },
+    {
+      "id": "ee_smoked_fish",
+      "name": "Smoked island fish",
+      "category": "Smoked fish",
+      "description": "Regional smoked fish traditions are found on Saaremaa and other islands.",
+      "where_to_try": "Island markets and smokehouses",
+      "dietary_notes": "Contains fish; preparation varies.",
+      "source_id": "food"
+    },
+    {
+      "id": "ee_onion_pie",
+      "name": "Peipsi onion pie",
+      "category": "Savory pie",
+      "description": "Local onion-forward baking associated with the Lake Peipsi food region.",
+      "where_to_try": "Onion Road cafés and village markets",
+      "dietary_notes": "May contain wheat, egg or dairy.",
+      "source_id": "food"
+    },
+    {
+      "id": "ee_sprats",
+      "name": "Baltic sprats",
+      "category": "Fish",
+      "description": "Small Baltic fish served smoked, marinated or canned.",
+      "where_to_try": "Markets and restaurants",
+      "dietary_notes": "Contains fish; sauces may contain allergens.",
+      "source_id": "food"
+    }
+  ],
+  "phrases": [
+    {
+      "id": "et_phrase_01",
+      "category": "Estonian",
+      "english": "Hello",
+      "translated": "Tere",
+      "phonetic": "",
+      "context_tip": "Common greeting."
+    },
+    {
+      "id": "et_phrase_02",
+      "category": "Estonian",
+      "english": "Good morning",
+      "translated": "Tere hommikust",
+      "phonetic": "",
+      "context_tip": "Morning greeting."
+    },
+    {
+      "id": "et_phrase_03",
+      "category": "Estonian",
+      "english": "Goodbye",
+      "translated": "Head aega",
+      "phonetic": "",
+      "context_tip": "Polite farewell."
+    },
+    {
+      "id": "et_phrase_04",
+      "category": "Estonian",
+      "english": "Thank you",
+      "translated": "Aitäh",
+      "phonetic": "",
+      "context_tip": "Common thanks."
+    },
+    {
+      "id": "et_phrase_05",
+      "category": "Estonian",
+      "english": "Please / here you are",
+      "translated": "Palun",
+      "phonetic": "",
+      "context_tip": "Meaning depends on context."
+    },
+    {
+      "id": "et_phrase_06",
+      "category": "Estonian",
+      "english": "Excuse me",
+      "translated": "Vabandage",
+      "phonetic": "",
+      "context_tip": "Polite way to get attention."
+    },
+    {
+      "id": "et_phrase_07",
+      "category": "Estonian",
+      "english": "Do you speak English?",
+      "translated": "Kas te räägite inglise keelt?",
+      "phonetic": "",
+      "context_tip": "Formal question; availability varies."
+    },
+    {
+      "id": "et_phrase_08",
+      "category": "Estonian",
+      "english": "Where is the station?",
+      "translated": "Kus on raudteejaam?",
+      "phonetic": "",
+      "context_tip": "Ask for directions."
+    },
+    {
+      "id": "et_phrase_09",
+      "category": "Estonian",
+      "english": "Where is the toilet?",
+      "translated": "Kus on tualett?",
+      "phonetic": "",
+      "context_tip": "Useful at a venue."
+    },
+    {
+      "id": "et_phrase_10",
+      "category": "Estonian",
+      "english": "Could I have the menu?",
+      "translated": "Kas ma saaksin menüü?",
+      "phonetic": "",
+      "context_tip": "Polite restaurant request."
+    },
+    {
+      "id": "et_phrase_11",
+      "category": "Estonian",
+      "english": "Does this contain nuts?",
+      "translated": "Kas see sisaldab pähkleid?",
+      "phonetic": "",
+      "context_tip": "Name the allergy and ask about cross-contact."
+    },
+    {
+      "id": "et_phrase_12",
+      "category": "Estonian",
+      "english": "I need help",
+      "translated": "Ma vajan abi",
+      "phonetic": "",
+      "context_tip": "Call 112 for emergencies."
+    }
+  ],
+  "facts": [
+    {
+      "id": "et_fact_01",
+      "topic": "Geography",
+      "fact": "Estonia includes mainland, large islands, bogs and a long Baltic coast."
+    },
+    {
+      "id": "et_fact_02",
+      "topic": "Language",
+      "fact": "Estonian is the official language; Russian is also spoken in some communities."
+    },
+    {
+      "id": "et_fact_03",
+      "topic": "Currency",
+      "fact": "Estonia uses the euro."
+    },
+    {
+      "id": "et_fact_04",
+      "topic": "Emergency",
+      "fact": "112 is the emergency number."
+    },
+    {
+      "id": "et_fact_05",
+      "topic": "Nature",
+      "fact": "Bog habitats are fragile; use marked boardwalks."
+    },
+    {
+      "id": "et_fact_06",
+      "topic": "Islands",
+      "fact": "Saaremaa and Hiiumaa are among Estonia’s largest islands."
+    },
+    {
+      "id": "et_fact_07",
+      "topic": "Food",
+      "fact": "Regional food traditions include rye bread, fish and South Estonian dishes."
+    },
+    {
+      "id": "et_fact_08",
+      "topic": "Seasonality",
+      "fact": "Ferry, museum and outdoor access can change seasonally."
+    }
+  ],
+  "hotels": [
+    {
+      "id": "ee_area_1",
+      "name": "Tallinn and North Estonia",
+      "neighborhood": "Tallinn and North Estonia",
+      "tier": "Area guide",
+      "price_night": "Compare current rates with providers",
+      "rating": null,
+      "airport_distance": "Confirm route and journey time for the exact address",
+      "nearest_transit": "Check current local operator information",
+      "description": "Historic city base with access to coast and national parks.",
+      "tips": "Check ferry, museum and transit schedules."
+    },
+    {
+      "id": "ee_area_2",
+      "name": "Tartu and South Estonia",
+      "neighborhood": "Tartu and South Estonia",
+      "tier": "Area guide",
+      "price_night": "Compare current rates with providers",
+      "rating": null,
+      "airport_distance": "Confirm route and journey time for the exact address",
+      "nearest_transit": "Check current local operator information",
+      "description": "University city, regional food and cultural landscapes.",
+      "tips": "Check intercity bus and seasonal activities."
+    },
+    {
+      "id": "ee_area_3",
+      "name": "Islands: Saaremaa and Hiiumaa",
+      "neighborhood": "Islands: Saaremaa and Hiiumaa",
+      "tier": "Area guide",
+      "price_night": "Compare current rates with providers",
+      "rating": null,
+      "airport_distance": "Confirm route and journey time for the exact address",
+      "nearest_transit": "Check current local operator information",
+      "description": "Island heritage, coast and local food.",
+      "tips": "Book ferries ahead and verify timetables."
+    },
+    {
+      "id": "ee_area_4",
+      "name": "Pärnu and West Estonia",
+      "neighborhood": "Pärnu and West Estonia",
+      "tier": "Area guide",
+      "price_night": "Compare current rates with providers",
+      "rating": null,
+      "airport_distance": "Confirm route and journey time for the exact address",
+      "nearest_transit": "Check current local operator information",
+      "description": "Coastal towns and summer beach visits.",
+      "tips": "Check seasonal services and weather."
+    }
+  ],
+  "airports": [
+    {
+      "id": "ee_air_tll",
+      "name": "Tallinn Airport",
+      "code": "TLL",
+      "distance_to_center": "Close to centre; confirm route and journey time.",
+      "express_train": "Check current tram and bus services.",
+      "taxi_estimate": "Use official ranks or licensed providers; confirm fare and destination.",
+      "arrival_tips": "Confirm city-bound service and ticket."
+    },
+    {
+      "id": "ee_air_tay",
+      "name": "Tartu Airport",
+      "code": "TAY",
+      "distance_to_center": "Service availability and route vary; verify before booking.",
+      "express_train": "Check current bus and rail connections.",
+      "taxi_estimate": "Use official ranks or licensed providers; confirm fare and destination.",
+      "arrival_tips": "Confirm whether commercial service is operating."
+    },
+    {
+      "id": "ee_air_ure",
+      "name": "Kuressaare Airport",
+      "code": "URE",
+      "distance_to_center": "Island route to town varies.",
+      "express_train": "Check local bus and transfer options.",
+      "taxi_estimate": "Use official ranks or licensed providers; confirm fare and destination.",
+      "arrival_tips": "Verify seasonal flights and ground transport."
+    }
+  ],
+  "content_sources": [
+    {
+      "id": "tourism",
+      "title": "Visit Estonia: Tallinn",
+      "url": "https://visitestonia.com/en/where-to-go/tallinn",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "regions",
+      "title": "Visit Estonia: Tartu and South Estonia",
+      "url": "https://visitestonia.com/en/where-to-go/tartu",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "food",
+      "title": "Visit Estonia: Regional flavors",
+      "url": "https://visitestonia.com/en/what-to-do/regional-flavors",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "unesco",
+      "title": "UNESCO: Estonia",
+      "url": "https://whc.unesco.org/en/statesparties/ee/",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "emergency",
+      "title": "Estonian Rescue Board: Emergency number 112",
+      "url": "https://www.112.ee/en",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "image_ee_tallinn",
+      "title": "Wikimedia Commons image: Old town of Tallinn 06-03-2012.jpg",
+      "publisher": "Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:Old_town_of_Tallinn_06-03-2012.jpg",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "image_ee_black_bread",
+      "title": "Wikimedia Commons image: Estonian rye bread sticks at restaurant 100 õlle koht.jpg",
+      "publisher": "Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:Estonian_rye_bread_sticks_at_restaurant_100_%C3%B5lle_koht.jpg",
+      "checked_on": "2026-12-10"
+    }
+  ],
+  "quizzes": [
+    {
+      "id": "estonia_travel_quiz_v1",
+      "title": "Estonia Places, Food & Travel Basics",
+      "difficulty": "medium",
+      "questions": [
+        {
+          "id": "et_q01",
+          "question": "What is Estonia’s emergency number?",
+          "options": [
+            "112",
+            "911",
+            "999",
+            "110"
+          ],
+          "correct_index": 0,
+          "explanation": "112 is the emergency number."
+        },
+        {
+          "id": "et_q02",
+          "question": "Which city is Estonia’s capital?",
+          "options": [
+            "Tartu",
+            "Tallinn",
+            "Pärnu",
+            "Narva"
+          ],
+          "correct_index": 1,
+          "explanation": "Tallinn is the capital."
+        },
+        {
+          "id": "et_q03",
+          "question": "What does “Aitäh” mean?",
+          "options": [
+            "Station",
+            "Goodbye",
+            "Thank you",
+            "Help"
+          ],
+          "correct_index": 2,
+          "explanation": "Aitäh means thank you."
+        },
+        {
+          "id": "et_q04",
+          "question": "What is mulgi puder?",
+          "options": [
+            "Cheese",
+            "Fish soup",
+            "Sweet bun",
+            "Potato and barley dish"
+          ],
+          "correct_index": 3,
+          "explanation": "It is a South Estonian potato and barley dish."
+        },
+        {
+          "id": "et_q05",
+          "question": "What should you use in bog landscapes?",
+          "options": [
+            "Marked boardwalks",
+            "Unmarked shortcuts",
+            "Private lawns",
+            "River ice"
+          ],
+          "correct_index": 0,
+          "explanation": "Stay on marked paths in fragile wetlands."
+        },
+        {
+          "id": "et_q06",
+          "question": "Which is Estonia’s largest island?",
+          "options": [
+            "Hiiumaa",
+            "Saaremaa",
+            "Muhu",
+            "Ruhnu"
+          ],
+          "correct_index": 1,
+          "explanation": "Saaremaa is Estonia’s largest island."
+        },
+        {
+          "id": "et_q07",
+          "question": "What is kama?",
+          "options": [
+            "Blood sausage",
+            "Smoked fish",
+            "Roasted grain mixture",
+            "Berry pie"
+          ],
+          "correct_index": 2,
+          "explanation": "Kama is a traditional grain mixture."
+        },
+        {
+          "id": "et_q08",
+          "question": "What should visitors check before island travel?",
+          "options": [
+            "Nothing",
+            "Mountain pass closure",
+            "Metro schedule only",
+            "Current ferry timetable"
+          ],
+          "correct_index": 3,
+          "explanation": "Ferry schedules vary."
+        },
+        {
+          "id": "et_q09",
+          "question": "Which city is the gateway to South Estonia?",
+          "options": [
+            "Tartu",
+            "Tallinn",
+            "Narva",
+            "Pärnu"
+          ],
+          "correct_index": 0,
+          "explanation": "Tartu is a regional gateway."
+        },
+        {
+          "id": "et_q10",
+          "question": "What does “Palun” commonly mean?",
+          "options": [
+            "Good morning",
+            "Please / here you are",
+            "Station",
+            "Excuse me"
+          ],
+          "correct_index": 1,
+          "explanation": "Meaning depends on context."
+        },
+        {
+          "id": "et_q11",
+          "question": "Where are onion-growing food traditions prominent?",
+          "options": [
+            "Saaremaa only",
+            "Tallinn harbour only",
+            "Lake Peipsi region",
+            "Pärnu beach"
+          ],
+          "correct_index": 2,
+          "explanation": "Lake Peipsi communities are known for onions and fish traditions."
+        },
+        {
+          "id": "et_q12",
+          "question": "What should visitors do in Setomaa?",
+          "options": [
+            "Ignore local guidance",
+            "Photograph without asking",
+            "Assume customs are identical everywhere",
+            "Respect local cultural traditions"
+          ],
+          "correct_index": 3,
+          "explanation": "Seto traditions are distinct; follow local guidance."
+        }
+      ]
+    }
+  ]
+}

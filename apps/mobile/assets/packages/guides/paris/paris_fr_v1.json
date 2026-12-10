@@ -1,0 +1,679 @@
+{
+  "manifest": {
+    "package_id": "paris_fr_v1",
+    "destination_id": "paris",
+    "name": "Paris",
+    "country": "France",
+    "version": 6,
+    "schema_version": "1.0.0",
+    "created_at": "2026-11-19T12:00:00Z",
+    "size_bytes": 131072,
+    "checksum_sha256": "2bfc105f6cdf746bdb0f29ebef243f2f6aea72969fa3f5fab24d91bddabd4c87",
+    "capabilities": {
+      "offline_fts": true,
+      "offline_slm_rag": true,
+      "offline_maps": true,
+      "audio_phrases": false
+    },
+    "checksum_file": "paris_fr_v1.sqlite",
+    "coverage_scope": "city"
+  },
+  "overview": {
+    "tagline": "The City of Light where timeless art, romantic boulevards, and culinary masteries converge.",
+    "summary": "Paris, the capital of France, is an international epicenter for art, haute couture, gastronomy, and architectural grandeur. Straddling the Seine River, the city's 20 arrondissements offer distinct cultural identities from bohemian Montmartre to historic Saint-Germain-des-Prés.",
+    "currency": {
+      "name": "Euro",
+      "code": "EUR",
+      "symbol": "€",
+      "tipping_culture": "Service is included by law ('service compris'). Leaving 1 to 2 Euros per person or rounding up the bill is appreciated for pleasant service, but large tips are not expected."
+    },
+    "language": "French",
+    "timezone": "CET (UTC+1)",
+    "climate_by_season": {
+      "spring": "Fresh and blossoming (12°C - 19°C). Perfect for terrace cafes.",
+      "summer": "Warm and sunny (22°C - 30°C). Occasional heatwaves.",
+      "autumn": "Romantic and crisp (11°C - 17°C). Golden foliage along the Seine.",
+      "winter": "Chilly and damp (3°C - 8°C). Festive lights across the Champs-Élysées."
+    },
+    "emergency_numbers": {
+      "police": "17 (or European universal 112)",
+      "ambulance": "15 (SAMU)",
+      "tourist_helpline": "+33-1-49-52-42-63 (Paris Visitor Center)"
+    },
+    "cultural_dos_and_donts": {
+      "dos": [
+        "Always greet shopkeepers with 'Bonjour Madame/Monsieur' when entering, and 'Au revoir, bonne journée' when leaving.",
+        "Keep voice levels moderate on metro trains and in cozy bistro dining rooms.",
+        "Take your time at meals—waiters will not bring the bill ('l'addition') until you explicitly ask for it.",
+        "Greet shop and restaurant staff with Bonjour before asking for help.",
+        "Keep to the right on busy escalators and let people pass on the left."
+      ],
+      "donts": [
+        "Do not ask for ice cubes in fine wine or request food substitutions in traditional French restaurants.",
+        "Do not touch produce directly at open-air food markets unless the vendor invites you to.",
+        "Do not enter conversations directly in English without first attempting a polite 'Bonjour, parlez-vous anglais?'.",
+        "Do not assume a service charge is absent; check the bill before tipping extra.",
+        "Do not block Metro doors or station passageways while taking photos."
+      ]
+    },
+    "best_time_to_visit": "Spring and autumn are popular for walking; crowds and weather vary by season.",
+    "getting_around": "Metro, RER, buses, and walking serve most visitor routes; check service notices.",
+    "local_payment_tip": "Check official transit ticket guidance and restaurant bills for included service."
+  },
+  "landmarks": [
+    {
+      "id": "eiffel_tower",
+      "name": "Eiffel Tower (Tour Eiffel)",
+      "local_name": "La Tour Eiffel",
+      "category": "Iconic Monument",
+      "neighborhood": "7th Arrondissement (Champ de Mars)",
+      "description": "Constructed by Gustave Eiffel for the 1889 World's Fair, this 330-meter wrought-iron lattice tower is the undisputed symbol of Paris.",
+      "coordinates": {
+        "lat": 48.8584,
+        "lng": 2.2945
+      },
+      "estimated_duration_hours": 2.5,
+      "tips": [
+        "Book summit tickets at least 2 months in advance or climb the 674 stairs to the second floor for shorter lines.",
+        "Sparkles for 5 minutes at the top of every hour after sunset until 1:00 AM."
+      ],
+      "tags": [
+        "iconic",
+        "viewpoint",
+        "architecture",
+        "monument"
+      ],
+      "image_asset": "assets/packages/guides/paris/images/paris_eiffel_tower.jpg",
+      "visitor_attributes": {
+        "best_time_to_visit": "Late afternoon or evening",
+        "time_needed": "About 2.5 hours; allow extra time for queues and walking.",
+        "planning_note": "Check the official venue’s latest opening, access, and ticket information.",
+        "photography_tip": "Book summit tickets at least 2 months in advance or climb the 674 stairs to the second floor for shorter lines."
+      }
+    },
+    {
+      "id": "louvre_museum",
+      "name": "Louvre Museum (Musée du Louvre)",
+      "local_name": "Musée du Louvre",
+      "category": "Art & History",
+      "neighborhood": "1st Arrondissement",
+      "description": "The world's largest art museum and historic palace housing over 35,000 masterpieces, including Leonardo da Vinci's Mona Lisa, Venus de Milo, and Winged Victory.",
+      "coordinates": {
+        "lat": 48.8606,
+        "lng": 2.3376
+      },
+      "estimated_duration_hours": 3.5,
+      "tips": [
+        "Use the Carrousel du Louvre underground mall entrance (99 Rue de Rivoli) to bypass the glass pyramid line.",
+        "Closed on Tuesdays. Open late until 9:45 PM on Wednesdays and Fridays."
+      ],
+      "tags": [
+        "art",
+        "museum",
+        "history",
+        "culture"
+      ],
+      "image_asset": "assets/packages/guides/paris/images/paris_louvre_museum.jpg",
+      "visitor_attributes": {
+        "best_time_to_visit": "At opening time",
+        "time_needed": "About 3.5 hours; allow extra time for queues and walking.",
+        "planning_note": "Check the official venue’s latest opening, access, and ticket information.",
+        "photography_tip": "Use the Carrousel du Louvre underground mall entrance (99 Rue de Rivoli) to bypass the glass pyramid line."
+      }
+    },
+    {
+      "id": "montmartre_sacre_coeur",
+      "name": "Sacré-Cœur & Montmartre",
+      "local_name": "Basilique du Sacré-Cœur",
+      "category": "Historic & Scenic",
+      "neighborhood": "18th Arrondissement (Montmartre)",
+      "description": "Perched on the summit of the butte Montmartre, this Roman-Byzantine white basilica offers panoramic views stretching across all of Paris.",
+      "coordinates": {
+        "lat": 48.8867,
+        "lng": 2.3431
+      },
+      "estimated_duration_hours": 2,
+      "tips": [
+        "Visit Place du Tertre behind the basilica to see portrait painters and bohemian street artists.",
+        "Avoid petitioners selling friendship bracelets on the stairs."
+      ],
+      "tags": [
+        "scenic",
+        "viewpoint",
+        "bohemian",
+        "church"
+      ],
+      "image_asset": "assets/packages/guides/paris/images/paris_montmartre_sacre_coeur.jpg",
+      "visitor_attributes": {
+        "best_time_to_visit": "Morning or sunset",
+        "time_needed": "About 2 hours; allow extra time for queues and walking.",
+        "planning_note": "Check the official venue’s latest opening, access, and ticket information.",
+        "photography_tip": "Visit Place du Tertre behind the basilica to see portrait painters and bohemian street artists."
+      }
+    },
+    {
+      "id": "notre_dame_cathedral",
+      "name": "Notre-Dame Cathedral",
+      "local_name": "Cathédrale Notre-Dame de Paris",
+      "category": "Gothic Architecture",
+      "neighborhood": "4th Arrondissement (Île de la Cité)",
+      "description": "Masterpiece of French Gothic architecture dating back to 1163, situated on an island in the middle of the Seine River with gargoyles, flying buttresses, and rosette windows.",
+      "coordinates": {
+        "lat": 48.853,
+        "lng": 2.3499
+      },
+      "estimated_duration_hours": 1.5,
+      "tips": [
+        "Walk around to Square Jean XXIII at the rear of the cathedral for scenic river photo angles.",
+        "Combine with a visit to Sainte-Chapelle just 5 minutes away to view radiant 13th-century stained glass."
+      ],
+      "tags": [
+        "gothic",
+        "history",
+        "island",
+        "cathedral"
+      ],
+      "image_asset": "assets/packages/guides/paris/images/paris_notre_dame_cathedral.jpg",
+      "visitor_attributes": {
+        "best_time_to_visit": "Morning",
+        "time_needed": "About 1.5 hours; allow extra time for queues and walking.",
+        "planning_note": "Check the official venue’s latest opening, access, and ticket information.",
+        "photography_tip": "Walk around to Square Jean XXIII at the rear of the cathedral for scenic river photo angles."
+      }
+    },
+    {
+      "id": "arc_de_triomphe",
+      "name": "Arc de Triomphe",
+      "local_name": "Arc de Triomphe de l'Étoile",
+      "category": "Monument",
+      "neighborhood": "8th Arrondissement (Champs-Élysées)",
+      "description": "Commissioned by Napoleon in 1806 to celebrate military victories. The Tomb of the Unknown Soldier and eternal flame lie beneath its monumental arch.",
+      "coordinates": {
+        "lat": 48.8738,
+        "lng": 2.295
+      },
+      "estimated_duration_hours": 1,
+      "tips": [
+        "Never try to cross the chaotic roundabout on foot! Use the underground pedestrian tunnel from the Champs-Élysées.",
+        "The terrace rooftop provides a breathtaking star-shaped view of 12 radiating grand avenues."
+      ],
+      "tags": [
+        "history",
+        "viewpoint",
+        "monument"
+      ],
+      "image_asset": "assets/packages/guides/paris/images/paris_arc_de_triomphe.jpg",
+      "visitor_attributes": {
+        "best_time_to_visit": "Late afternoon",
+        "time_needed": "About 1 hours; allow extra time for queues and walking.",
+        "planning_note": "Check the official venue’s latest opening, access, and ticket information.",
+        "photography_tip": "Never try to cross the chaotic roundabout on foot! Use the underground pedestrian tunnel from the Champs-Élysées."
+      }
+    }
+  ],
+  "foods": [
+    {
+      "id": "food_croissant",
+      "name": "Croissant & Pain au Chocolat",
+      "local_name": "Viennoiseries",
+      "category": "Pastry / Breakfast",
+      "description": "Layered, buttery, flaky crescent pastry baked fresh every morning in artisanal boulangeries.",
+      "where_to_try": "Du Pain et des Idées (10th arr.) or Mamiche (9th arr.). Look for 'Artisan Boulanger' signs.",
+      "dietary_notes": "Contains butter and gluten. Vegan alternatives available in specialized shops like Land & Monkeys.",
+      "price_range": "€1.20 - €2.50",
+      "image_asset": "assets/packages/guides/paris/images/paris_food_croissant.jpg",
+      "food_attributes": {
+        "key_ingredients": "Butter-rich laminated pastry",
+        "flavor_profile": "Flaky and buttery",
+        "dietary_note": "Contains butter and gluten. Vegan alternatives available in specialized shops like Land & Monkeys."
+      }
+    },
+    {
+      "id": "food_boeuf_bourguignon",
+      "name": "Boeuf Bourguignon",
+      "local_name": "Bœuf Bourguignon",
+      "category": "Bistro Classic",
+      "description": "Tender beef braised slowly in red Burgundy wine, seasoned with carrots, garlic, pearl onions, and savory mushrooms.",
+      "where_to_try": "Traditional Parisian bouillons such as Bouillon Pigalle or Bouillon Chartier.",
+      "dietary_notes": "Contains red meat and wine broth.",
+      "price_range": "€12 - €22",
+      "image_asset": "assets/packages/guides/paris/images/paris_food_boeuf_bourguignon.jpg",
+      "food_attributes": {
+        "key_ingredients": "Beef braised with wine, mushrooms, and vegetables",
+        "flavor_profile": "Rich and savory",
+        "dietary_note": "Contains red meat and wine broth."
+      }
+    },
+    {
+      "id": "food_macarons",
+      "name": "Parisian Macarons",
+      "local_name": "Macarons Parisiens",
+      "category": "Confectionery",
+      "description": "Delicate meringue-based almond flour cookies filled with ganache, buttercream, or fruit jam.",
+      "where_to_try": "Pierre Hermé (known for innovative flavors like Ispahan rose-raspberry-lychee) or historic Maison Ladurée.",
+      "dietary_notes": "Naturally gluten-free (made with almond flour), but contains egg whites and dairy.",
+      "price_range": "€2.80 - €3.50 per piece",
+      "image_asset": "assets/packages/guides/paris/images/paris_food_macarons.jpg",
+      "food_attributes": {
+        "key_ingredients": "Almond meringue shells with a filling",
+        "flavor_profile": "Sweet and delicate",
+        "dietary_note": "Naturally gluten-free (made with almond flour), but contains egg whites and dairy."
+      }
+    }
+  ],
+  "phrases": [
+    {
+      "id": "phrase_hello",
+      "category": "Essentials",
+      "english": "Hello / Good day",
+      "translated": "Bonjour",
+      "phonetic": "Bohn-zhoor",
+      "context_tip": "The golden rule of France: Say this immediately upon entering any shop, cafe, or taxi before asking for anything."
+    },
+    {
+      "id": "phrase_please",
+      "category": "Essentials",
+      "english": "Please",
+      "translated": "S'il vous plaît",
+      "phonetic": "Seel voo play",
+      "context_tip": "Universal polite form."
+    },
+    {
+      "id": "phrase_thank_you",
+      "category": "Essentials",
+      "english": "Thank you very much",
+      "translated": "Merci beaucoup",
+      "phonetic": "Mair-see boh-koo",
+      "context_tip": "Say when receiving food or paying."
+    },
+    {
+      "id": "phrase_bill",
+      "category": "Dining",
+      "english": "The bill, please",
+      "translated": "L'addition, s'il vous plaît",
+      "phonetic": "Lah-dee-syohn, seel voo play",
+      "context_tip": "French servers will never bring your bill automatically—you must request it."
+    },
+    {
+      "id": "phrase_restroom",
+      "category": "Navigation",
+      "english": "Where are the restrooms?",
+      "translated": "Où sont les toilettes ?",
+      "phonetic": "Oo sohn lay twah-let?",
+      "context_tip": "Useful in cafes and museums."
+    },
+    {
+      "id": "phrase_speak_english",
+      "category": "Communication",
+      "english": "Do you speak English?",
+      "translated": "Parlez-vous anglais ?",
+      "phonetic": "Par-lay voo ahn-glay?",
+      "context_tip": "Always ask politely in French first; locals appreciate the effort and are far more eager to help."
+    },
+    {
+      "id": "phrase_paris_07",
+      "category": "Getting around",
+      "english": "Where is the Metro?",
+      "translated": "Où est le métro ?",
+      "phonetic": "oo eh luh meh-TROH",
+      "context_tip": "Useful at a station or when asking directions."
+    },
+    {
+      "id": "phrase_paris_08",
+      "category": "Polite basics",
+      "english": "Could you help me?",
+      "translated": "Pouvez-vous m’aider ?",
+      "phonetic": "poo-vay voo meh-DAY",
+      "context_tip": "Polite request for help."
+    },
+    {
+      "id": "phrase_paris_09",
+      "category": "Shopping",
+      "english": "How much does it cost?",
+      "translated": "Combien ça coûte ?",
+      "phonetic": "kom-BYEN sah koot",
+      "context_tip": "Ask before ordering or purchasing."
+    },
+    {
+      "id": "phrase_paris_11",
+      "category": "Shopping",
+      "english": "Do you accept cards?",
+      "translated": "Vous acceptez les cartes ?",
+      "phonetic": "voo zak-sep-TAY lay KART",
+      "context_tip": "Check before ordering at a small shop or café."
+    },
+    {
+      "id": "phrase_paris_12",
+      "category": "Dining",
+      "english": "A table for two, please",
+      "translated": "Une table pour deux, s’il vous plaît",
+      "phonetic": "oon TAH-bluh poor DUH seel voo PLEH",
+      "context_tip": "Useful when arriving at a restaurant."
+    },
+    {
+      "id": "phrase_paris_13",
+      "category": "Dining",
+      "english": "Could I have some water?",
+      "translated": "Je peux avoir de l’eau ?",
+      "phonetic": "zhuh puh ah-VWAHR duh LOH",
+      "context_tip": "Ask for water when ordering at a café."
+    }
+  ],
+  "quizzes": [
+    {
+      "id": "quiz_paris_guide",
+      "title": "Paris Travel & Culture Quiz",
+      "difficulty": "medium",
+      "questions": [
+        {
+          "id": "qp1",
+          "question": "What is the customary etiquette rule when entering any shop or bakery in Paris?",
+          "options": [
+            "Wave silently to the staff",
+            "Say 'Bonjour' immediately before speaking or browsing",
+            "Pick up produce and present it to the counter",
+            "Ask immediately if they speak English"
+          ],
+          "correct_index": 1,
+          "explanation": "In French culture, saying 'Bonjour' upon entering is considered the universal foundation of politeness. Omitting it can be perceived as rude."
+        },
+        {
+          "id": "qp2",
+          "question": "How do tipping customs work in Parisian cafes and restaurants?",
+          "options": [
+            "Tip 20% on all card payments",
+            "Service is already included by law; rounding up €1-2 is customary",
+            "Tipping is strictly prohibited",
+            "Tip only in foreign currency"
+          ],
+          "correct_index": 1,
+          "explanation": "Service is legally included in France ('service compris'). Leaving a few spare Euro coins is a generous gesture for good service, but large tips are not expected."
+        },
+        {
+          "id": "qp3",
+          "question": "Which river flows through the historical heart of Paris, dividing the Left and Right Banks?",
+          "options": [
+            "The Rhine",
+            "The Danube",
+            "The Seine",
+            "The Thames"
+          ],
+          "correct_index": 2,
+          "explanation": "The Seine River flows from east to west through Paris, dividing the city into the Rive Droite (Right Bank) and Rive Gauche (Left Bank)."
+        },
+        {
+          "id": "q_paris_04",
+          "question": "Which river runs through Paris?",
+          "options": [
+            "Seine",
+            "Thames",
+            "Tiber",
+            "Rhine"
+          ],
+          "correct_index": 0,
+          "explanation": "The Seine passes through central Paris and separates the Left and Right Banks."
+        },
+        {
+          "id": "q_paris_05",
+          "question": "What does ‘service compris’ mean?",
+          "options": [
+            "Service is included",
+            "Cash only",
+            "No tax",
+            "No reservations"
+          ],
+          "correct_index": 0,
+          "explanation": "French menus commonly include service; extra tipping is optional."
+        },
+        {
+          "id": "q_paris_06",
+          "question": "What is a polite first word when entering a French shop?",
+          "options": [
+            "Bonjour",
+            "Ciao",
+            "Guten Tag",
+            "Hola"
+          ],
+          "correct_index": 0,
+          "explanation": "Bonjour is a useful everyday courtesy."
+        },
+        {
+          "id": "q_paris_07",
+          "question": "Which museum is home to the Mona Lisa?",
+          "options": [
+            "Louvre Museum",
+            "Musée d’Orsay",
+            "Centre Pompidou",
+            "Rodin Museum"
+          ],
+          "correct_index": 0,
+          "explanation": "The Louvre is one of the world’s major art museums."
+        },
+        {
+          "id": "q_paris_08",
+          "question": "What are Paris’s numbered city districts called?",
+          "options": [
+            "Arrondissements",
+            "Boroughs",
+            "Wards",
+            "Cantons"
+          ],
+          "correct_index": 0,
+          "explanation": "Paris is divided into 20 arrondissements."
+        },
+        {
+          "id": "q_paris_09",
+          "question": "Which currency is used in Paris?",
+          "options": [
+            "Euro",
+            "Pound sterling",
+            "Swiss franc",
+            "US dollar"
+          ],
+          "correct_index": 0,
+          "explanation": "France uses the euro."
+        },
+        {
+          "id": "q_paris_10",
+          "question": "Which language is the primary official language of France?",
+          "options": [
+            "French",
+            "Italian",
+            "German",
+            "Dutch"
+          ],
+          "correct_index": 0,
+          "explanation": "French is the official language of France."
+        },
+        {
+          "id": "q_paris_11",
+          "question": "The Eiffel Tower was built for which event?",
+          "options": [
+            "1889 Exposition Universelle",
+            "1900 Olympic Games",
+            "World Cup final",
+            "Paris Peace Conference"
+          ],
+          "correct_index": 0,
+          "explanation": "The Eiffel Tower was built for the 1889 Exposition Universelle."
+        },
+        {
+          "id": "q_paris_12",
+          "question": "What is the Arc de Triomphe?",
+          "options": [
+            "A monument at Place Charles de Gaulle",
+            "A Metro station only",
+            "A palace in Versailles",
+            "A bridge over the Seine"
+          ],
+          "correct_index": 0,
+          "explanation": "The Arc de Triomphe stands at Place Charles de Gaulle at the western end of the Champs-Élysées."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "id": "fact_eiffel_height",
+      "topic": "Thermal Expansion",
+      "fact": "The Eiffel Tower grows by up to 15 centimeters (6 inches) during hot summer days because thermal expansion causes the wrought iron to expand."
+    },
+    {
+      "id": "fact_one_stop_sign",
+      "topic": "City Traffic",
+      "fact": "Paris famously has only ONE single stop sign in the entire city (at the exit of a building company in the 16th arrondissement). The entire city operates on the 'priorité à droite' (priority to the right) rule!"
+    },
+    {
+      "id": "fact_baguette_law",
+      "topic": "French Law",
+      "fact": "By French law (The 1993 Bread Decree), a traditional baguette can contain only 4 ingredients: wheat flour, water, yeast (or sourdough), and salt. No additives or freezing allowed."
+    },
+    {
+      "id": "fact_paris_04",
+      "topic": "Seine",
+      "fact": "The Seine flows through central Paris."
+    },
+    {
+      "id": "fact_paris_05",
+      "topic": "Arrondissements",
+      "fact": "Paris is divided into 20 arrondissements."
+    },
+    {
+      "id": "fact_paris_06",
+      "topic": "Louvre",
+      "fact": "The Louvre is one of the world’s largest art museums."
+    },
+    {
+      "id": "fact_paris_07",
+      "topic": "Etiquette",
+      "fact": "A greeting such as Bonjour is a useful courtesy when entering a shop."
+    },
+    {
+      "id": "fact_paris_08",
+      "topic": "Transit",
+      "fact": "Paris has Metro, RER, bus, and tram services; check current notices."
+    }
+  ],
+  "airports": [
+    {
+      "id": "cdg_paris",
+      "name": "Paris Charles de Gaulle Airport",
+      "code": "CDG",
+      "distance_to_center": "25 km northeast of Paris",
+      "express_train": "RER B commuter train to Gare du Nord & Châtelet-Les Halles (35 mins, €11.80).",
+      "taxi_estimate": "Official legal flat rates: €56 to Right Bank (Rive Droite) / €65 to Left Bank (Rive Gauche).",
+      "arrival_tips": "NEVER accept rides from solicitors saying 'Taxi, Paris?' inside terminal hallways; only join the official outside taxi queue with luminous rooftop lights."
+    },
+    {
+      "id": "ory_paris",
+      "name": "Paris Orly Airport",
+      "code": "ORY",
+      "distance_to_center": "14 km south of Paris",
+      "express_train": "Metro Line 14 extension direct to Châtelet / Gare de Lyon (25 mins, €10.30).",
+      "taxi_estimate": "Official legal flat rates: €36 to Left Bank / €44 to Right Bank.",
+      "arrival_tips": "Metro Line 14 is fully automated, driverless, and by far the fastest way into central Paris without traffic delays."
+    }
+  ],
+  "hotels": [
+    {
+      "id": "the_hoxton_paris",
+      "name": "The Hoxton, Paris",
+      "neighborhood": "2nd Arrondissement (Sentier / Bourse)",
+      "tier": "Boutique Design • 4-Star",
+      "price_night": "€240 - €420 ($260 - $450)",
+      "rating": 4.8,
+      "airport_distance": "26 km from CDG (40m via RER B to Châtelet or €56 flat taxi)",
+      "nearest_transit": "Grands Boulevards (Line 8 & 9) or Bonne Nouvelle",
+      "description": "An 18th-century grand hôtel particulier featuring courtyards, spiral staircases, and vibrant Jacques' cocktail bar in Paris's thriving foodie quarter.",
+      "tips": "Request a room on the courtyard side for complete pin-drop quiet in the heart of the city."
+    },
+    {
+      "id": "citizenm_champs_elysees",
+      "name": "citizenM Paris Champs-Élysées",
+      "neighborhood": "8th Arrondissement (Champs-Élysées)",
+      "tier": "Modern Tech Luxury • 4-Star",
+      "price_night": "€170 - €290 ($180 - $310)",
+      "rating": 4.7,
+      "airport_distance": "28 km from CDG (45m via RER B + RER A) | 20 km from ORY",
+      "nearest_transit": "Franklin D. Roosevelt (Line 1 & 9, 2 min walk)",
+      "description": "Smart luxury with tablet MoodPad lighting, power rain showers, super king beds, and rooftop terrace steps from the Arc de Triomphe.",
+      "tips": "Take Metro Line 1 directly from your doorstep to the Louvre and Tuileries Garden in 8 minutes."
+    },
+    {
+      "id": "hotel_grands_hommes",
+      "name": "Hôtel des Grands Hommes",
+      "neighborhood": "5th Arrondissement (Latin Quarter)",
+      "tier": "Romantic Neoclassical • 3-Star",
+      "price_night": "€140 - €230 ($150 - $250)",
+      "rating": 4.7,
+      "airport_distance": "16 km from ORY (25m taxi) | 30 km from CDG (40m via RER B to Luxembourg)",
+      "nearest_transit": "RER B Luxembourg Station or Cardinal Lemoine (Line 10)",
+      "description": "Historic boutique property situated directly in front of the monumental Panthéon in the literary heart of Paris.",
+      "tips": "Book a 5th or 6th-floor balcony room for morning coffee with views of the Panthéon dome."
+    },
+    {
+      "id": "citizenm_cdg_airport",
+      "name": "citizenM Paris Charles de Gaulle Airport",
+      "neighborhood": "CDG Terminal 3 Roissypole",
+      "tier": "Airport Transit • 4-Star",
+      "price_night": "€110 - €190 ($120 - $200)",
+      "rating": 4.8,
+      "airport_distance": "0.3 km from CDG Terminal 3 (3-minute covered walk from CDGVAL airport train)",
+      "nearest_transit": "Aéroport Charles de Gaulle 1 (RER B & CDGVAL shuttle)",
+      "description": "Ultra-convenient transit base connected to all CDG terminals via free 24/7 automated CDGVAL shuttle. Soundproof windows with plush bedding.",
+      "tips": "Ideal for overnight flight stopovers or crack-of-dawn morning flights from CDG."
+    },
+    {
+      "id": "stay_area_paris_3rd_and_4th_arrondissements",
+      "name": "Stay in Le Marais",
+      "neighborhood": "3rd and 4th arrondissements",
+      "tier": "Neighborhood guide",
+      "guide_type": "area",
+      "price_night": "Compare current provider rates",
+      "rating": null,
+      "airport_distance": "Varies by property; check the current route from your airport.",
+      "nearest_transit": "Choose a property near the transit line that fits your itinerary.",
+      "description": "Central for historic streets, museums, shops, and dining.",
+      "tips": "Check room size, stairs, and noise in the exact building listing."
+    },
+    {
+      "id": "stay_area_paris_5th_arrondissement",
+      "name": "Stay in Latin Quarter",
+      "neighborhood": "5th arrondissement",
+      "tier": "Neighborhood guide",
+      "guide_type": "area",
+      "price_night": "Compare current provider rates",
+      "rating": null,
+      "airport_distance": "Varies by property; check the current route from your airport.",
+      "nearest_transit": "Choose a property near the transit line that fits your itinerary.",
+      "description": "A central base near the Seine, universities, and Left Bank sights.",
+      "tips": "Compare the nearest Metro/RER entrance and evening street noise."
+    },
+    {
+      "id": "stay_area_paris_6th_arrondissement",
+      "name": "Stay in Saint-Germain-des-Prés",
+      "neighborhood": "6th arrondissement",
+      "tier": "Neighborhood guide",
+      "guide_type": "area",
+      "price_night": "Compare current provider rates",
+      "rating": null,
+      "airport_distance": "Varies by property; check the current route from your airport.",
+      "nearest_transit": "Choose a property near the transit line that fits your itinerary.",
+      "description": "A well-connected Left Bank area with cafés and galleries.",
+      "tips": "Check current rates and whether the property is near your planned transit line."
+    },
+    {
+      "id": "stay_area_paris_18th_arrondissement",
+      "name": "Stay in Montmartre",
+      "neighborhood": "18th arrondissement",
+      "tier": "Neighborhood guide",
+      "guide_type": "area",
+      "price_night": "Compare current provider rates",
+      "rating": null,
+      "airport_distance": "Varies by property; check the current route from your airport.",
+      "nearest_transit": "Choose a property near the transit line that fits your itinerary.",
+      "description": "A hilltop neighborhood known for village-like streets and Sacré-Cœur.",
+      "tips": "Account for hills and stairs; verify the walk from transit with luggage."
+    }
+  ]
+}

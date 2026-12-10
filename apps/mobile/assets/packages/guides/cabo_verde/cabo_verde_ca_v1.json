@@ -1,0 +1,687 @@
+{
+  "manifest": {
+    "package_id": "cabo_verde_ca_v1",
+    "destination_id": "cabo_verde",
+    "name": "Cabo Verde",
+    "country": "Cabo Verde",
+    "region": null,
+    "coverage_scope": "country",
+    "version": 4,
+    "schema_version": "1.0.0",
+    "created_at": "2026-12-10T00:00:00Z",
+    "size_bytes": 122880,
+    "checksum_sha256": "a3135e8b6dbaad3a56dab08e5e91e69910c1cb74138f9faeb5c19ef254a52a88",
+    "checksum_file": "cabo_verde_ca_v1.sqlite",
+    "capabilities": {
+      "offline_fts": true,
+      "offline_maps": true,
+      "audio_phrases": false
+    },
+    "content_license": "CC BY-SA 4.0 for reused Wikivoyage text; see content_sources for attribution and history links."
+  },
+  "overview": {
+    "tagline": "Cabo Verde: country-wide travel guide",
+    "summary": "Cape Verde or CV , officially Cabo Verde (Portuguese: Cabo Verde , Kriolu: Kabu Verdi ) is a country off the coast of West Africa . It is in a cluster of islands of the Atlantic Ocean , 570 km (350 mi) off the western coast of Senegal",
+    "currency": {
+      "name": "Cabo Verde Escudo",
+      "code": "CVE",
+      "symbol": "—",
+      "tipping_culture": "Tipping customs vary by service and region; check the bill and ask locally."
+    },
+    "language": "Portuguese",
+    "timezone": "UTC−01:00",
+    "emergency_numbers": {},
+    "cultural_dos_and_donts": {
+      "dos": [
+        "Follow posted guidance at cultural, religious and protected sites.",
+        "Ask permission before photographing people or private places."
+      ],
+      "donts": [
+        "Do not enter sacred, protected or private areas without permission.",
+        "Check current local travel and safety guidance before setting out."
+      ]
+    }
+  },
+  "landmarks": [
+    {
+      "id": "praia",
+      "name": "Praia",
+      "category": "City in the country guide",
+      "neighborhood": "Cabo Verde",
+      "description": "the capital, on Santiago Island",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Cabo Verde",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 14.917719,
+        "lng": -23.509156
+      },
+      "image_asset": "assets/packages/guides/cabo_verde/images/praia.webp",
+      "image_author": "Xandu",
+      "image_license": "Public domain",
+      "image_license_url": "https://commons.wikimedia.org/wiki/File:Praia_Harbor.jpg",
+      "image_source_url": "https://commons.wikimedia.org/wiki/File:Praia_Harbor.jpg",
+      "image_credit": "Xandu, Public domain; “Praia Harbor.jpg” — https://commons.wikimedia.org/wiki/File:Praia_Harbor.jpg; license: https://commons.wikimedia.org/wiki/File:Praia_Harbor.jpg"
+    },
+    {
+      "id": "mindelo",
+      "name": "Mindelo",
+      "category": "City in the country guide",
+      "neighborhood": "Cabo Verde",
+      "description": "port city on São Vicente , probably the country's liveliest",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Cabo Verde",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 16.891353,
+        "lng": -24.987983
+      }
+    },
+    {
+      "id": "cidade_velha",
+      "name": "Cidade Velha",
+      "category": "City in the country guide",
+      "neighborhood": "Cabo Verde",
+      "description": "(Ribeira Grande) – A historic town on Santiago",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Cabo Verde",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 14.916667,
+        "lng": -23.604167
+      }
+    },
+    {
+      "id": "espargos",
+      "name": "Espargos",
+      "category": "City in the country guide",
+      "neighborhood": "Cabo Verde",
+      "description": "is the capital of Sal where the airport is and Santa Maria is the main tourist area at the south of the island",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Cabo Verde",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 16.754583,
+        "lng": -22.945278
+      }
+    },
+    {
+      "id": "assomada",
+      "name": "Assomada",
+      "category": "City in the country guide",
+      "neighborhood": "Cabo Verde",
+      "description": "is the seat of municipality of Santa Catarina on Santiago",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Cabo Verde",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 15.094881,
+        "lng": -23.665394
+      }
+    },
+    {
+      "id": "santa_maria",
+      "name": "Santa Maria",
+      "category": "City in the country guide",
+      "neighborhood": "Cabo Verde",
+      "description": "former administrative capital and the most populous city on Sal",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Cabo Verde",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 16.6,
+        "lng": -22.904167
+      }
+    },
+    {
+      "id": "sao_filipe",
+      "name": "São Filipe",
+      "category": "City in the country guide",
+      "neighborhood": "Cabo Verde",
+      "description": "capital of island Fogo",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Cabo Verde",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 14.896599,
+        "lng": -24.495499
+      }
+    },
+    {
+      "id": "pico_de_fogo",
+      "name": "Pico de Fogo",
+      "category": "Region in the country guide",
+      "neighborhood": "Cabo Verde",
+      "description": "an active volcano on Fogo that has created a unique landscape best explored on foot or horseback",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Cabo Verde",
+        "region",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 14.949269,
+        "lng": -24.340369
+      }
+    },
+    {
+      "id": "santiago_island",
+      "name": "Santiago Island",
+      "category": "Sight in the country guide",
+      "neighborhood": "Cabo Verde",
+      "description": "1 Praia – the capital, on Santiago Island",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Cabo Verde",
+        "sight",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "sao_vicente",
+      "name": "São Vicente",
+      "category": "Sight in the country guide",
+      "neighborhood": "Cabo Verde",
+      "description": "2 Mindelo – port city on São Vicente , probably the country's liveliest",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Cabo Verde",
+        "sight",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "sal",
+      "name": "Sal",
+      "category": "Sight in the country guide",
+      "neighborhood": "Cabo Verde",
+      "description": "4 Espargos is the capital of Sal where the airport is and Santa Maria is the main tourist area at the south of the island",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Cabo Verde",
+        "sight",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "santa_catarina",
+      "name": "Santa Catarina",
+      "category": "Sight in the country guide",
+      "neighborhood": "Cabo Verde",
+      "description": "5 Assomada is the seat of municipality of Santa Catarina on Santiago",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Cabo Verde",
+        "sight",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country"
+    }
+  ],
+  "foods": [
+    {
+      "id": "lagostada",
+      "name": "Lagostada",
+      "category": "Local food",
+      "description": "a lobster dish",
+      "where_to_try": "Look for Lagostada at restaurants and markets in Cabo Verde; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "cachupa",
+      "name": "Cachupa",
+      "category": "Local food",
+      "description": "the national dish made with maize and potato. Fish or chicken commonly added for flavour",
+      "where_to_try": "Look for Cachupa at restaurants and markets in Cabo Verde; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "tosta_mista",
+      "name": "Tosta mista",
+      "category": "Local food",
+      "description": "common toasted ham and cheese sandwich",
+      "where_to_try": "Look for Tosta mista at restaurants and markets in Cabo Verde; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "cachupa_rica",
+      "name": "cachupa rica",
+      "category": "Local food",
+      "description": "cachupa rica is listed as a local food in the cited cuisine reference. Recipes and ingredients vary by region and cook.",
+      "where_to_try": "Ask at local restaurants or markets; availability varies by region and season.",
+      "dietary_notes": "Ingredients and cross-contact vary by recipe and venue. Ask staff about allergens and preparation.",
+      "source_id": "sky_mate_editorial"
+    },
+    {
+      "id": "pastel_com_diablo_dentro",
+      "name": "pastel com diablo dentro",
+      "category": "Local food",
+      "description": "pastel com diablo dentro is listed as a local food in the cited cuisine reference. Recipes and ingredients vary by region and cook.",
+      "where_to_try": "Ask at local restaurants or markets; availability varies by region and season.",
+      "dietary_notes": "Ingredients and cross-contact vary by recipe and venue. Ask staff about allergens and preparation.",
+      "source_id": "sky_mate_editorial"
+    },
+    {
+      "id": "xer_m",
+      "name": "xerém",
+      "category": "Local food",
+      "description": "xerém is listed as a local food in the cited cuisine reference. Recipes and ingredients vary by region and cook.",
+      "where_to_try": "Ask at local restaurants or markets; availability varies by region and season.",
+      "dietary_notes": "Ingredients and cross-contact vary by recipe and venue. Ask staff about allergens and preparation.",
+      "source_id": "sky_mate_editorial"
+    },
+    {
+      "id": "cuscuz",
+      "name": "cuscuz",
+      "category": "Local food",
+      "description": "cuscuz is listed as a local food in the cited cuisine reference. Recipes and ingredients vary by region and cook.",
+      "where_to_try": "Ask at local restaurants or markets; availability varies by region and season.",
+      "dietary_notes": "Ingredients and cross-contact vary by recipe and venue. Ask staff about allergens and preparation.",
+      "source_id": "sky_mate_editorial"
+    },
+    {
+      "id": "buzio",
+      "name": "buzio",
+      "category": "Local food",
+      "description": "buzio is listed as a local food in the cited cuisine reference. Recipes and ingredients vary by region and cook.",
+      "where_to_try": "Ask at local restaurants or markets; availability varies by region and season.",
+      "dietary_notes": "Ingredients and cross-contact vary by recipe and venue. Ask staff about allergens and preparation.",
+      "source_id": "sky_mate_editorial"
+    }
+  ],
+  "phrases": [
+    {
+      "id": "phrase_a_am_an_am_an",
+      "category": "Travel basics",
+      "english": "ã, -am, -an, -âm, -ân",
+      "translated": "a nasal sound like 'um' in \"umbrella\" [uhn]",
+      "phonetic": " IPA : ɐ̃ ",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_em_en_em_en",
+      "category": "Travel basics",
+      "english": "em, -en, -êm, -ên",
+      "translated": "nasal sound like 'en' in \"end\" [ehn]",
+      "phonetic": " IPA : ẽ ",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_im_in_im_in",
+      "category": "Travel basics",
+      "english": "im, -in, -ím, -ín",
+      "translated": "nasal sound like 'ing' in \"wing\" [een]",
+      "phonetic": " IPA : ĩ ",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_om_on_om_on",
+      "category": "Travel basics",
+      "english": "om, -on, -ôm, -ôn",
+      "translated": "nasal sound like \"Ohm\" [ohn]",
+      "phonetic": " IPA : õ ",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_um_un_um_un",
+      "category": "Travel basics",
+      "english": "um, -un, -úm, -ún",
+      "translated": "nasal sound like 'um' in \"hum\" [oom]",
+      "phonetic": " IPA : ũ ",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_ae_ai",
+      "category": "Travel basics",
+      "english": "ãe, ãi",
+      "translated": "as 'ai' in \"main\" but nasalised [uhny]",
+      "phonetic": " IPA : ɐ̃j̃ ",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_ai_ai",
+      "category": "Travel basics",
+      "english": "ai, ái",
+      "translated": "like 'ie' in \"pie\" [igh]",
+      "phonetic": " IPA : aj ",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_au_au",
+      "category": "Travel basics",
+      "english": "au, áu",
+      "translated": "as 'ow' in \"cow\" [ahw]",
+      "phonetic": " IPA : aw ",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_ei_ei_ei",
+      "category": "Travel basics",
+      "english": "ei, éi, êi",
+      "translated": "as 'ay' in \"play\" [ehy]",
+      "phonetic": " IPA : ɐj ",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_eu_eu",
+      "category": "Travel basics",
+      "english": "eu, êu",
+      "translated": "as in the exclamation \"ew!\" [ihw]",
+      "phonetic": " IPA : ew ",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_oi_oi",
+      "category": "Travel basics",
+      "english": "oi, ôi",
+      "translated": "as 'oy' in \"oyster\" [ohy]",
+      "phonetic": " IPA : oj ",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_toilet_restroom",
+      "category": "Basics",
+      "english": "TOILET/RESTROOM",
+      "translated": "Casa de banho ( KAH-zuh d(ih) BUH-nyoo , /ˈka.zɐ dɨ ˈbɐ.ɲu/)",
+      "phonetic": "KAH-zuh d(ih) BUH-nyoo",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    }
+  ],
+  "quizzes": [
+    {
+      "id": "cabo_verde_country_quiz_v1",
+      "title": "Cabo Verde Places and Phrases Quiz",
+      "difficulty": "easy",
+      "questions": [
+        {
+          "id": "cabo_verde_q01",
+          "question": "Which destination is described this way: the capital, on Santiago Island",
+          "options": [
+            "Praia",
+            "Mindelo",
+            "Cidade Velha",
+            "Espargos"
+          ],
+          "correct_index": 0,
+          "explanation": "Praia: the capital, on Santiago Island"
+        },
+        {
+          "id": "cabo_verde_q02",
+          "question": "Which destination is described this way: port city on São Vicente , probably the country's liveliest",
+          "options": [
+            "Espargos",
+            "Mindelo",
+            "Assomada",
+            "Santa Maria"
+          ],
+          "correct_index": 1,
+          "explanation": "Mindelo: port city on São Vicente , probably the country's liveliest"
+        },
+        {
+          "id": "cabo_verde_q03",
+          "question": "Which destination is described this way: (Ribeira Grande) – A historic town on Santiago",
+          "options": [
+            "Espargos",
+            "Santa Maria",
+            "Cidade Velha",
+            "São Filipe"
+          ],
+          "correct_index": 2,
+          "explanation": "Cidade Velha: (Ribeira Grande) – A historic town on Santiago"
+        },
+        {
+          "id": "cabo_verde_q04",
+          "question": "Which destination is described this way: is the capital of Sal where the airport is and Santa Maria is the main tourist area at the south of the island",
+          "options": [
+            "Assomada",
+            "Santa Maria",
+            "Pico de Fogo",
+            "Espargos"
+          ],
+          "correct_index": 3,
+          "explanation": "Espargos: is the capital of Sal where the airport is and Santa Maria is the main tourist area at the south of the island"
+        },
+        {
+          "id": "cabo_verde_q05",
+          "question": "Which destination is described this way: is the seat of municipality of Santa Catarina on Santiago",
+          "options": [
+            "Assomada",
+            "Santa Maria",
+            "São Filipe",
+            "Pico de Fogo"
+          ],
+          "correct_index": 0,
+          "explanation": "Assomada: is the seat of municipality of Santa Catarina on Santiago"
+        },
+        {
+          "id": "cabo_verde_q06",
+          "question": "Which destination is described this way: former administrative capital and the most populous city on Sal",
+          "options": [
+            "Pico de Fogo",
+            "Santa Maria",
+            "Santiago Island",
+            "São Vicente"
+          ],
+          "correct_index": 1,
+          "explanation": "Santa Maria: former administrative capital and the most populous city on Sal"
+        },
+        {
+          "id": "cabo_verde_q07",
+          "question": "Which destination is described this way: capital of island Fogo",
+          "options": [
+            "Pico de Fogo",
+            "São Vicente",
+            "São Filipe",
+            "Sal"
+          ],
+          "correct_index": 2,
+          "explanation": "São Filipe: capital of island Fogo"
+        },
+        {
+          "id": "cabo_verde_q08",
+          "question": "Which destination is described this way: an active volcano on Fogo that has created a unique landscape best explored on foot or horseback",
+          "options": [
+            "Santiago Island",
+            "São Vicente",
+            "Santa Catarina",
+            "Pico de Fogo"
+          ],
+          "correct_index": 3,
+          "explanation": "Pico de Fogo: an active volcano on Fogo that has created a unique landscape best explored on foot or horseback"
+        },
+        {
+          "id": "cabo_verde_q09",
+          "question": "Which destination is described this way: 1 Praia – the capital, on Santiago Island",
+          "options": [
+            "Santiago Island",
+            "São Vicente",
+            "Sal",
+            "Santa Catarina"
+          ],
+          "correct_index": 0,
+          "explanation": "Santiago Island: 1 Praia – the capital, on Santiago Island"
+        },
+        {
+          "id": "cabo_verde_q10",
+          "question": "Which destination is described this way: 2 Mindelo – port city on São Vicente , probably the country's liveliest",
+          "options": [
+            "Santa Catarina",
+            "São Vicente",
+            "Praia",
+            "Mindelo"
+          ],
+          "correct_index": 1,
+          "explanation": "São Vicente: 2 Mindelo – port city on São Vicente , probably the country's liveliest"
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "id": "fact_01",
+      "topic": "Country context",
+      "fact": "Cape Verde (population 550,000 in 2019) is 500 km from the west coast of Africa. The previously uninhabited islands were discovered and colonized by the Portuguese in the 15th century; they subsequently became a trading centre for African slaves and later an important coaling and re-supply stop for whaling and transatlantic shipping. Independence was achieved in 1975"
+    },
+    {
+      "id": "fact_02",
+      "topic": "Country context",
+      "fact": "Most Cape Verdeans have both African and Portuguese ancestors"
+    },
+    {
+      "id": "fact_03",
+      "topic": "Country context",
+      "fact": "The government declared in 2013 that the country's official name would not be translated into foreign languages and the country is now the Republic of Cabo Verde or simply Cabo Verde , although Cape Verde remains common"
+    },
+    {
+      "id": "fact_04",
+      "topic": "Country context",
+      "fact": "Cape Verde’s climate is temperate, with a warm, dry summer. Precipitation is meagre and falls between June and February, peaking in September"
+    },
+    {
+      "id": "fact_05",
+      "topic": "Country context",
+      "fact": "Some islands see almost no rain: these are Sal, Boavista and Maio. The islands with most rainfall are Santiago, Fogo and Santo Antao"
+    },
+    {
+      "id": "fact_06",
+      "topic": "Country context",
+      "fact": "The national holiday is 5 July, Independence Day"
+    }
+  ],
+  "hotels": [
+    {
+      "id": "base_praia",
+      "name": "Suggested base area: Praia",
+      "neighborhood": "Praia",
+      "tier": "Area suggestion, not a hotel listing",
+      "price_night": "Rates and availability vary by property; check providers directly.",
+      "description": "Praia is one of the guide-listed cities to consider as a base. Compare location, transport and current reviews.",
+      "tips": "Verify current prices and availability with the property or booking provider."
+    },
+    {
+      "id": "base_mindelo",
+      "name": "Suggested base area: Mindelo",
+      "neighborhood": "Mindelo",
+      "tier": "Area suggestion, not a hotel listing",
+      "price_night": "Rates and availability vary by property; check providers directly.",
+      "description": "Mindelo is one of the guide-listed cities to consider as a base. Compare location, transport and current reviews.",
+      "tips": "Verify current prices and availability with the property or booking provider."
+    },
+    {
+      "id": "base_cidade_velha",
+      "name": "Suggested base area: Cidade Velha",
+      "neighborhood": "Cidade Velha",
+      "tier": "Area suggestion, not a hotel listing",
+      "price_night": "Rates and availability vary by property; check providers directly.",
+      "description": "Cidade Velha is one of the guide-listed cities to consider as a base. Compare location, transport and current reviews.",
+      "tips": "Verify current prices and availability with the property or booking provider."
+    }
+  ],
+  "airports": [],
+  "content_sources": [
+    {
+      "id": "wikivoyage_country",
+      "title": "Wikivoyage: Cape Verde country guide and revision history",
+      "publisher": "Wikivoyage contributors",
+      "url": "https://en.wikivoyage.org/wiki/Cape_Verde",
+      "history_url": "https://en.wikivoyage.org/w/index.php?title=Cape_Verde&action=history",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "changes_made": "Selected entries and descriptions were shortened and structured into an offline guide.",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "wikivoyage_phrasebook",
+      "title": "Wikivoyage phrasebook: Portuguese phrasebook",
+      "publisher": "Wikivoyage contributors",
+      "url": "https://en.wikivoyage.org/wiki/Portuguese_phrasebook",
+      "history_url": "https://en.wikivoyage.org/w/index.php?title=Portuguese_phrasebook&action=history",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "changes_made": "Selected phrasebook entries were shortened and structured for offline use.",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "image_praia",
+      "title": "Wikimedia Commons image: Praia Harbor.jpg",
+      "publisher": "Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:Praia_Harbor.jpg",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "country_metadata_reference",
+      "title": "CountryInfo and pycountry reference data",
+      "publisher": "CountryInfo contributors; pycountry contributors",
+      "url": "https://github.com/porimol/countryinfo",
+      "history_url": "https://github.com/porimol/countryinfo/commits/main",
+      "license": "CountryInfo MIT; ISO reference values from pycountry",
+      "changes_made": "Country currency code, language code and timezone fields copied from packaged reference data; confirm before travel."
+    },
+    {
+      "id": "sky_mate_editorial",
+      "title": "SkyMate editorial food entries",
+      "publisher": "SkyMate",
+      "changes_made": "Original short food guide entries; descriptions avoid venue, price and recipe claims.",
+      "checked_on": "2026-12-10"
+    }
+  ]
+}

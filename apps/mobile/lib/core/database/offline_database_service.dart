@@ -8,16 +8,7 @@ import 'package:path_provider/path_provider.dart';
 
 class OfflineDatabaseService {
   static final OfflineDatabaseService instance = OfflineDatabaseService._init();
-  static const _packages = <String, String>{
-    'tokyo': 'tokyo_jp_v1.sqlite',
-    'paris': 'paris_fr_v1.sqlite',
-    'nyc': 'nyc_us_v1.sqlite',
-    'bali': 'bali_id_v1.sqlite',
-    'rome': 'rome_it_v1.sqlite',
-    'dubai': 'dubai_ae_v1.sqlite',
-    'goa': 'goa_in_v1.sqlite',
-    'london': 'london_uk_v1.sqlite',
-  };
+  final Map<String, Map<String, dynamic>> _bundledPackages = {};
   final Map<String, Database> _databases = {};
   final Map<String, _InstalledPackageFiles> _downloadedPackages = {};
   String _destinationId = 'tokyo';
@@ -25,6 +16,17 @@ class OfflineDatabaseService {
   OfflineDatabaseService._init();
 
   Future<void> initialize() async {
+    final packageIndex = jsonDecode(
+        await rootBundle.loadString('assets/packages/index.json')) as Map;
+    for (final entry in (packageIndex['packages'] as List? ?? const [])) {
+      if (entry is! Map) continue;
+      final package = Map<String, dynamic>.from(entry);
+      final id = package['destination_id']?.toString();
+      if (id != null && id.isNotEmpty && package['database_file'] is String) {
+        _bundledPackages[id] = package;
+      }
+    }
+
     final appDirectory = await getApplicationDocumentsDirectory();
     final packagesDirectory = Directory(join(appDirectory.path, 'guide-packs'));
     if (!await packagesDirectory.exists()) return;
@@ -87,6 +89,12 @@ class OfflineDatabaseService {
   bool hasDownloadedPackage(String destinationId) =>
       _downloadedPackages.containsKey(destinationId);
 
+  bool hasBundledPackage(String destinationId) =>
+      _bundledPackages.containsKey(destinationId);
+
+  String? bundledDestinationName(String destinationId) =>
+      _bundledPackages[destinationId]?['name']?.toString();
+
   List<String> get downloadedDestinationIds =>
       List.unmodifiable(_downloadedPackages.keys);
 
@@ -101,7 +109,7 @@ class OfflineDatabaseService {
   }
 
   void setDestination(String destinationId) {
-    if (_packages.containsKey(destinationId) ||
+    if (_bundledPackages.containsKey(destinationId) ||
         _downloadedPackages.containsKey(destinationId)) {
       _destinationId = destinationId;
     }
@@ -109,38 +117,37 @@ class OfflineDatabaseService {
 
   String get destinationName =>
       _downloadedPackages[_destinationId]?.name ??
-      switch (_destinationId) {
-        'nyc' => 'New York City',
-        'tokyo' => 'Tokyo',
-        'paris' => 'Paris',
-        'bali' => 'Bali',
-        'rome' => 'Rome',
-        'dubai' => 'Dubai',
-        'goa' => 'Goa',
-        'london' => 'London',
-        _ => 'selected destination',
-      };
+      _bundledPackages[_destinationId]?['name']?.toString() ??
+      'selected destination';
 
   Future<Database> get database async {
     final destinationId = _destinationId;
     final existing = _databases[destinationId];
     if (existing != null) return existing;
     final downloaded = _downloadedPackages[destinationId];
-    final database = downloaded == null
-        ? await _initDB(_packages[destinationId]!)
-        : await openDatabase(downloaded.databasePath, readOnly: true);
+    final bundled = _bundledPackages[destinationId];
+    final database = bundled != null
+        ? await _initDB(bundled)
+        : downloaded != null
+            ? await openDatabase(downloaded.databasePath, readOnly: true)
+            : throw StateError('The selected guide is not included.');
     _databases[destinationId] = database;
     return database;
   }
 
-  Future<Database> _initDB(String fileName) async {
+  Future<Database> _initDB(Map<String, dynamic> package) async {
+    final fileName = '${package['database_file']}';
+    final guideAssetPath = join(
+      'assets/packages/guides',
+      '${package['folder']}',
+    );
     final docDir = await getApplicationDocumentsDirectory();
     final path = join(docDir.path, fileName);
     final storedDatabase = File(path);
-    final manifestName = fileName.replaceFirst('.sqlite', '.json');
-    final bundledManifest =
-        jsonDecode(await rootBundle.loadString('assets/packages/$manifestName'))
-            as Map<String, dynamic>;
+    final manifestName = '${package['manifest_file']}';
+    final bundledManifest = jsonDecode(await rootBundle
+            .loadString(join(guideAssetPath, manifestName)))
+        as Map<String, dynamic>;
     final expectedVersion =
         '${(bundledManifest['manifest'] as Map<String, dynamic>)['version']}';
     var needsCopy = !await storedDatabase.exists();
@@ -161,9 +168,16 @@ class OfflineDatabaseService {
 
     if (needsCopy) {
       try {
-        final byteData = await rootBundle.load('assets/packages/$fileName');
+        final byteData =
+            await rootBundle.load(join(guideAssetPath, fileName));
         final bytes = byteData.buffer
             .asUint8List(byteData.offsetInBytes, byteData.lengthInBytes);
+        final expectedSize = package['size_bytes'];
+        final expectedHash = package['checksum_sha256'];
+        if (expectedSize is int && bytes.length != expectedSize ||
+            expectedHash is String && sha256.convert(bytes).toString() != expectedHash) {
+          throw const FormatException('Bundled guide database failed integrity checks.');
+        }
         await storedDatabase.writeAsBytes(bytes, flush: true);
       } catch (e) {
         if (!await storedDatabase.exists()) rethrow;

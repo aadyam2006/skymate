@@ -1,0 +1,642 @@
+{
+  "manifest": {
+    "package_id": "mauritania_ma_v1",
+    "destination_id": "mauritania",
+    "name": "Mauritania",
+    "country": "Mauritania",
+    "region": null,
+    "coverage_scope": "country",
+    "version": 3,
+    "schema_version": "1.0.0",
+    "created_at": "2026-12-10T00:00:00Z",
+    "size_bytes": 126976,
+    "checksum_sha256": "06b76d94408d74510c001cb7540e3b04a94da5232822f016830cd784a5e3cc7e",
+    "checksum_file": "mauritania_ma_v1.sqlite",
+    "capabilities": {
+      "offline_fts": true,
+      "offline_maps": true,
+      "audio_phrases": false
+    },
+    "content_license": "CC BY-SA 4.0 for reused Wikivoyage text; see content_sources for attribution and history links."
+  },
+  "overview": {
+    "tagline": "Mauritania: country-wide travel guide",
+    "summary": "Mauritania ( Arabic : موريتانيا, Mūrītānyā ; French : Mauritanie) is a land of desert and ocean. It is of course no wonder that the main attractions for most tourists are the desert in Adrar and Tagant areas (around Atar), and the ocean in Banc d'Arguin (a natural reserve with dunes ending in the sea, full of millions of birds and protected by UNESCO)",
+    "currency": {
+      "name": "MRO",
+      "code": "MRO",
+      "symbol": "—",
+      "tipping_culture": "Tipping customs vary by service and region; check the bill and ask locally."
+    },
+    "language": "Arabic",
+    "timezone": "UTC",
+    "emergency_numbers": {},
+    "cultural_dos_and_donts": {
+      "dos": [
+        "18 February – 19 March 2026 ( 1447 AH )",
+        "8 February – 8 March 2027 ( 1448 AH )",
+        "28 January – 25 February 2028 ( 1449 AH )",
+        "16 January – 12 February 2029 ( 1450 AH )"
+      ],
+      "donts": [
+        "Do not enter sacred, protected or private areas without permission.",
+        "Check current local travel and safety guidance before setting out."
+      ]
+    }
+  },
+  "landmarks": [
+    {
+      "id": "nouakchott",
+      "name": "Nouakchott",
+      "category": "City in the country guide",
+      "neighborhood": "Mauritania",
+      "description": "(Arabic: نواكشوط ) – the capital of Mauritania and one of the largest cities in the Sahel",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Mauritania",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 18.08581,
+        "lng": -15.9785
+      },
+      "image_asset": "assets/packages/guides/mauritania/images/nouakchott.webp",
+      "image_author": "Laminesall96",
+      "image_license": "CC BY-SA 4.0",
+      "image_license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "image_source_url": "https://commons.wikimedia.org/wiki/File:Nouakchott.jpg",
+      "image_credit": "Laminesall96, CC BY-SA 4.0; “Nouakchott.jpg” — https://commons.wikimedia.org/wiki/File:Nouakchott.jpg; license: https://creativecommons.org/licenses/by-sa/4.0"
+    },
+    {
+      "id": "atar",
+      "name": "Atar",
+      "category": "City in the country guide",
+      "neighborhood": "Mauritania",
+      "description": "is a town in northwestern Mauritania, the capital of the Adrar Region and the main settlement on the Adrar Plateau",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Mauritania",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 20.518556,
+        "lng": -13.053889
+      }
+    },
+    {
+      "id": "chinguetti",
+      "name": "Chinguetti",
+      "category": "City in the country guide",
+      "neighborhood": "Mauritania",
+      "description": "(Arabic: شنقيط ) – a UNESCO World Heritage Site and home of the Chinguetti Mosque",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Mauritania",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 20.457417,
+        "lng": -12.362333
+      }
+    },
+    {
+      "id": "nouadhibou",
+      "name": "Nouadhibou",
+      "category": "City in the country guide",
+      "neighborhood": "Mauritania",
+      "description": "(Arabic: نواذيبو ) – the second largest city in the country",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Mauritania",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 20.91475,
+        "lng": -17.050167
+      }
+    },
+    {
+      "id": "tichit",
+      "name": "Tichit",
+      "category": "City in the country guide",
+      "neighborhood": "Mauritania",
+      "description": "is a village at the foot of the Tagant Plateau in central southern Mauritania that is known for its vernacular architecture and proximity to the Dhar Tichitt archaeological sites",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Mauritania",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 18.440389,
+        "lng": -9.494111
+      }
+    },
+    {
+      "id": "banc_d_arguin_national_park",
+      "name": "Banc d'Arguin National Park",
+      "category": "Region in the country guide",
+      "neighborhood": "Mauritania",
+      "description": "a breeding site for many different species of migratory birds, this coastal national park is a world heritage site",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Mauritania",
+        "region",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 20.234722,
+        "lng": -16.108889
+      }
+    },
+    {
+      "id": "sahel",
+      "name": "Sahel",
+      "category": "Sight in the country guide",
+      "neighborhood": "Mauritania",
+      "description": "1 Nouakchott (Arabic: نواكشوط ) – the capital of Mauritania and one of the largest cities in the Sahel",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Mauritania",
+        "sight",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "world_heritage_site",
+      "name": "world heritage site",
+      "category": "Sight in the country guide",
+      "neighborhood": "Mauritania",
+      "description": "1 Banc d'Arguin National Park — a breeding site for many different species of migratory birds, this coastal national park is a world heritage site",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Mauritania",
+        "sight",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "hamoni_library",
+      "name": "Hamoni library",
+      "category": "Experience in the country guide",
+      "neighborhood": "Mauritania",
+      "description": "Visiting the Hamoni library in Chinguetti",
+      "tips": [
+        "Check current local access, transport and opening details before setting out."
+      ],
+      "tags": [
+        "Mauritania",
+        "experience",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "coastal_mauritania",
+      "name": "Coastal Mauritania",
+      "category": "Region in the country guide",
+      "neighborhood": "Mauritania",
+      "description": "( Nouakchott ) the narrow coastal strip with a crashing Atlantic coastline and the capital city",
+      "tips": [
+        "Check current local access, transport and opening details before setting out."
+      ],
+      "tags": [
+        "Mauritania",
+        "region",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country"
+    }
+  ],
+  "foods": [
+    {
+      "id": "thieboudienne",
+      "name": "Thieboudienne",
+      "category": "Local food",
+      "description": "Thieboudienne is listed as a local food in the cited cuisine reference. Recipes and ingredients vary by region and cook.",
+      "where_to_try": "Ask at local restaurants or markets; availability varies by region and season.",
+      "dietary_notes": "Ingredients and cross-contact vary by recipe and venue. Ask staff about allergens and preparation.",
+      "source_id": "wikipedia_cuisine",
+      "image_asset": "assets/packages/guides/mauritania/images/thieboudienne.webp",
+      "image_author": "KVDP",
+      "image_license": "Public domain",
+      "image_license_url": "https://commons.wikimedia.org/wiki/File:Thieboudienne.JPG",
+      "image_source_url": "https://commons.wikimedia.org/wiki/File:Thieboudienne.JPG",
+      "image_credit": "KVDP, Public domain; “Thieboudienne.JPG” — https://commons.wikimedia.org/wiki/File:Thieboudienne.JPG; license: https://commons.wikimedia.org/wiki/File:Thieboudienne.JPG"
+    },
+    {
+      "id": "m_choui",
+      "name": "Méchoui",
+      "category": "Local food",
+      "description": "Méchoui is listed as a local food in the cited cuisine reference. Recipes and ingredients vary by region and cook.",
+      "where_to_try": "Ask at local restaurants or markets; availability varies by region and season.",
+      "dietary_notes": "Ingredients and cross-contact vary by recipe and venue. Ask staff about allergens and preparation.",
+      "source_id": "wikipedia_cuisine"
+    },
+    {
+      "id": "samak_mutabal",
+      "name": "Samak mutabal",
+      "category": "Local food",
+      "description": "Samak mutabal is listed as a local food in the cited cuisine reference. Recipes and ingredients vary by region and cook.",
+      "where_to_try": "Ask at local restaurants or markets; availability varies by region and season.",
+      "dietary_notes": "Ingredients and cross-contact vary by recipe and venue. Ask staff about allergens and preparation.",
+      "source_id": "wikipedia_cuisine"
+    },
+    {
+      "id": "araz_bialkhadrawat",
+      "name": "'araz Bialkhadrawat",
+      "category": "Local food",
+      "description": "'araz Bialkhadrawat is listed as a local food in the cited cuisine reference. Recipes and ingredients vary by region and cook.",
+      "where_to_try": "Ask at local restaurants or markets; availability varies by region and season.",
+      "dietary_notes": "Ingredients and cross-contact vary by recipe and venue. Ask staff about allergens and preparation.",
+      "source_id": "wikipedia_cuisine"
+    },
+    {
+      "id": "fish_balls",
+      "name": "Fish balls",
+      "category": "Local food",
+      "description": "Fish balls is listed as a local food in the cited cuisine reference. Recipes and ingredients vary by region and cook.",
+      "where_to_try": "Ask at local restaurants or markets; availability varies by region and season.",
+      "dietary_notes": "Ingredients and cross-contact vary by recipe and venue. Ask staff about allergens and preparation.",
+      "source_id": "wikipedia_cuisine"
+    },
+    {
+      "id": "couscous",
+      "name": "Couscous",
+      "category": "Local food",
+      "description": "Couscous is listed as a local food in the cited cuisine reference. Recipes and ingredients vary by region and cook.",
+      "where_to_try": "Ask at local restaurants or markets; availability varies by region and season.",
+      "dietary_notes": "Ingredients and cross-contact vary by recipe and venue. Ask staff about allergens and preparation.",
+      "source_id": "wikipedia_cuisine"
+    },
+    {
+      "id": "camel",
+      "name": "Camel",
+      "category": "Local food",
+      "description": "Camel is listed as a local food in the cited cuisine reference. Recipes and ingredients vary by region and cook.",
+      "where_to_try": "Ask at local restaurants or markets; availability varies by region and season.",
+      "dietary_notes": "Ingredients and cross-contact vary by recipe and venue. Ask staff about allergens and preparation.",
+      "source_id": "wikipedia_cuisine"
+    },
+    {
+      "id": "caravane_cheese",
+      "name": "Caravane cheese",
+      "category": "Local food",
+      "description": "Caravane cheese is listed as a local food in the cited cuisine reference. Recipes and ingredients vary by region and cook.",
+      "where_to_try": "Ask at local restaurants or markets; availability varies by region and season.",
+      "dietary_notes": "Ingredients and cross-contact vary by recipe and venue. Ask staff about allergens and preparation.",
+      "source_id": "wikipedia_cuisine"
+    }
+  ],
+  "phrases": [
+    {
+      "id": "phrase_hello_informal",
+      "category": "Basics",
+      "english": "Hello (informal)",
+      "translated": "سَلاَم ( salām ) , مَرْحَبًا",
+      "phonetic": "( salām )",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_peace_be_with_you_formal",
+      "category": "Basics",
+      "english": "Peace be with you. (formal)",
+      "translated": "السَّلَامُ عَلَيْكُمْ",
+      "phonetic": "( 'as-salaamu 'alaikum )",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_how_are_you",
+      "category": "Basics",
+      "english": "How are you?",
+      "translated": "كيف حالك؟ kayfa haalak? (male singular) kayfa haalik? (female singular) kayfa haalukum?",
+      "phonetic": "kayfa haalak? (male singular)",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_leave_me_alone",
+      "category": "Problems",
+      "english": "Leave me alone",
+      "translated": "اتركني / اتركيني utrukni (to a male) / utrukiini",
+      "phonetic": "utrukni",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_turn_left",
+      "category": "Transportation",
+      "english": "Turn left",
+      "translated": "لف يسار lif yassar",
+      "phonetic": "لف يسار lif yassar",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_turn_right",
+      "category": "Transportation",
+      "english": "Turn right",
+      "translated": "لف يمين lif yameen",
+      "phonetic": "لف يمين lif yameen",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_straight_ahead",
+      "category": "Transportation",
+      "english": "straight ahead",
+      "translated": "على طول Ala Tool (Egyptian) or illal amaama الى الامام; dughri (Jordan); quduman",
+      "phonetic": "general",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_wait_or_stay",
+      "category": "Transportation",
+      "english": "Wait or Stay",
+      "translated": "انتظر",
+      "phonetic": "intadhir",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_show_me",
+      "category": "Transportation",
+      "english": "Show me",
+      "translated": "ارني",
+      "phonetic": "areni",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_to_or_at_a_place",
+      "category": "Transportation",
+      "english": "to or at ( a place )",
+      "translated": "الى ilah",
+      "phonetic": "الى ilah",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_wait_one_minute",
+      "category": "Transportation",
+      "english": "Wait one minute",
+      "translated": "إنتظر دقيقه واحده intadhir daqeeqa waaheda",
+      "phonetic": "إنتظر دقيقه واحده intadhir daqeeqa waaheda",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_just_a_moment",
+      "category": "Transportation",
+      "english": "Just a moment",
+      "translated": "لحظة /laH-dha",
+      "phonetic": "لحظة /laH-dha",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    }
+  ],
+  "quizzes": [
+    {
+      "id": "mauritania_country_quiz_v1",
+      "title": "Mauritania Places and Phrases Quiz",
+      "difficulty": "easy",
+      "questions": [
+        {
+          "id": "mauritania_q01",
+          "question": "Which destination is described this way: (Arabic: نواكشوط ) – the capital of Mauritania and one of the largest cities in the Sahel",
+          "options": [
+            "Nouakchott",
+            "Atar",
+            "Chinguetti",
+            "Nouadhibou"
+          ],
+          "correct_index": 0,
+          "explanation": "Nouakchott: (Arabic: نواكشوط ) – the capital of Mauritania and one of the largest cities in the Sahel"
+        },
+        {
+          "id": "mauritania_q02",
+          "question": "Which destination is described this way: is a town in northwestern Mauritania, the capital of the Adrar Region and the main settlement on the Adrar Plateau",
+          "options": [
+            "Nouadhibou",
+            "Atar",
+            "Tichit",
+            "Banc d'Arguin National Park"
+          ],
+          "correct_index": 1,
+          "explanation": "Atar: is a town in northwestern Mauritania, the capital of the Adrar Region and the main settlement on the Adrar Plateau"
+        },
+        {
+          "id": "mauritania_q03",
+          "question": "Which destination is described this way: (Arabic: شنقيط ) – a UNESCO World Heritage Site and home of the Chinguetti Mosque",
+          "options": [
+            "Nouadhibou",
+            "Banc d'Arguin National Park",
+            "Chinguetti",
+            "Sahel"
+          ],
+          "correct_index": 2,
+          "explanation": "Chinguetti: (Arabic: شنقيط ) – a UNESCO World Heritage Site and home of the Chinguetti Mosque"
+        },
+        {
+          "id": "mauritania_q04",
+          "question": "Which destination is described this way: (Arabic: نواذيبو ) – the second largest city in the country",
+          "options": [
+            "Tichit",
+            "Banc d'Arguin National Park",
+            "world heritage site",
+            "Nouadhibou"
+          ],
+          "correct_index": 3,
+          "explanation": "Nouadhibou: (Arabic: نواذيبو ) – the second largest city in the country"
+        },
+        {
+          "id": "mauritania_q05",
+          "question": "Which destination is described this way: is a village at the foot of the Tagant Plateau in central southern Mauritania that is known for its vernacular architecture and proximity to the Dhar Tichitt archaeological sites",
+          "options": [
+            "Tichit",
+            "Banc d'Arguin National Park",
+            "Sahel",
+            "world heritage site"
+          ],
+          "correct_index": 0,
+          "explanation": "Tichit: is a village at the foot of the Tagant Plateau in central southern Mauritania that is known for its vernacular architecture and proximity to the Dhar Tichitt archaeological sites"
+        },
+        {
+          "id": "mauritania_q06",
+          "question": "Which destination is described this way: a breeding site for many different species of migratory birds, this coastal national park is a world heritage site",
+          "options": [
+            "world heritage site",
+            "Banc d'Arguin National Park",
+            "Nouakchott",
+            "Atar"
+          ],
+          "correct_index": 1,
+          "explanation": "Banc d'Arguin National Park: a breeding site for many different species of migratory birds, this coastal national park is a world heritage site"
+        },
+        {
+          "id": "mauritania_q07",
+          "question": "Which destination is described this way: 1 Nouakchott (Arabic: نواكشوط ) – the capital of Mauritania and one of the largest cities in the Sahel",
+          "options": [
+            "world heritage site",
+            "Atar",
+            "Sahel",
+            "Chinguetti"
+          ],
+          "correct_index": 2,
+          "explanation": "Sahel: 1 Nouakchott (Arabic: نواكشوط ) – the capital of Mauritania and one of the largest cities in the Sahel"
+        },
+        {
+          "id": "mauritania_q08",
+          "question": "Which destination is described this way: 1 Banc d'Arguin National Park — a breeding site for many different species of migratory birds, this coastal national park is a world heritage site",
+          "options": [
+            "Nouakchott",
+            "Atar",
+            "Nouadhibou",
+            "world heritage site"
+          ],
+          "correct_index": 3,
+          "explanation": "world heritage site: 1 Banc d'Arguin National Park — a breeding site for many different species of migratory birds, this coastal national park is a world heritage site"
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "id": "fact_01",
+      "topic": "Country context",
+      "fact": "Southwestern Mauritania was once home to the Ghana Empire, one of the earliest urbanised civilisations to emerge in western Africa, with its capital at Koumbi Saleh . Mauritania is an Islamic Republic, and the people in the North have a reputation as being very conservative and quite reserved. The southern part of the country is filled with friendly people, and they are very welcoming, if a"
+    },
+    {
+      "id": "fact_02",
+      "topic": "Country context",
+      "fact": "Mauritania is officially known as the Islamic Republic of Mauritania ( Arabic : الجمهورية الإسلامية الموريتانية , al-Jumhūrīyah al-Islāmīyah al-Mūrītānīyah ), ( French : République islamique de Mauritanie )"
+    },
+    {
+      "id": "fact_03",
+      "topic": "Country context",
+      "fact": "Along with Iran and Pakistan , Mauritania is one of the three countries that style themselves as \"Islamic Republic\", and the only country among them in Africa"
+    },
+    {
+      "id": "fact_04",
+      "topic": "Country context",
+      "fact": "The climate is characterized by extremes in temperature and by meagre and irregular rainfall. Annual temperature variations are small, although diurnal variations can be extreme. The harmattan , a hot, dry and often dust-laden wind, blows from the Sahara throughout the long dry season and is the prevailing wind, except along the narrow coastal strip, which is influenced by oceanic trade winds."
+    },
+    {
+      "id": "fact_05",
+      "topic": "Country context",
+      "fact": "Haratin, sometimes referred to as Black Moors , are the largest single ethnic group in Mauritania, constituting 40% of the population, and are descendants of former slaves. About 30% of the population are Bidhan, also called Moors. The rest of the population mostly consists of members of peoples who also live in neighboring Sahelian countries such as Senegal and Mali, including the Fula, Soninke,"
+    },
+    {
+      "id": "fact_06",
+      "topic": "Country context",
+      "fact": "Islam is the main religion in Mauritania and is practiced by virtually all Mauritanians"
+    }
+  ],
+  "hotels": [
+    {
+      "id": "base_nouakchott",
+      "name": "Suggested base area: Nouakchott",
+      "neighborhood": "Nouakchott",
+      "tier": "Area suggestion, not a hotel listing",
+      "price_night": "Rates and availability vary by property; check providers directly.",
+      "description": "Nouakchott is one of the guide-listed cities to consider as a base. Compare location, transport and current reviews.",
+      "tips": "Verify current prices and availability with the property or booking provider."
+    },
+    {
+      "id": "base_atar",
+      "name": "Suggested base area: Atar",
+      "neighborhood": "Atar",
+      "tier": "Area suggestion, not a hotel listing",
+      "price_night": "Rates and availability vary by property; check providers directly.",
+      "description": "Atar is one of the guide-listed cities to consider as a base. Compare location, transport and current reviews.",
+      "tips": "Verify current prices and availability with the property or booking provider."
+    },
+    {
+      "id": "base_chinguetti",
+      "name": "Suggested base area: Chinguetti",
+      "neighborhood": "Chinguetti",
+      "tier": "Area suggestion, not a hotel listing",
+      "price_night": "Rates and availability vary by property; check providers directly.",
+      "description": "Chinguetti is one of the guide-listed cities to consider as a base. Compare location, transport and current reviews.",
+      "tips": "Verify current prices and availability with the property or booking provider."
+    }
+  ],
+  "airports": [],
+  "content_sources": [
+    {
+      "id": "wikivoyage_country",
+      "title": "Wikivoyage: Mauritania country guide and revision history",
+      "publisher": "Wikivoyage contributors",
+      "url": "https://en.wikivoyage.org/wiki/Mauritania",
+      "history_url": "https://en.wikivoyage.org/w/index.php?title=Mauritania&action=history",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "changes_made": "Selected entries and descriptions were shortened and structured into an offline guide.",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "wikivoyage_phrasebook",
+      "title": "Wikivoyage phrasebook: Arabic phrasebook",
+      "publisher": "Wikivoyage contributors",
+      "url": "https://en.wikivoyage.org/wiki/Arabic_phrasebook",
+      "history_url": "https://en.wikivoyage.org/w/index.php?title=Arabic_phrasebook&action=history",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "changes_made": "Selected phrasebook entries were shortened and structured for offline use.",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "image_nouakchott",
+      "title": "Wikimedia Commons image: Nouakchott.jpg",
+      "publisher": "Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:Nouakchott.jpg",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "country_metadata_reference",
+      "title": "CountryInfo and pycountry reference data",
+      "publisher": "CountryInfo contributors; pycountry contributors",
+      "url": "https://github.com/porimol/countryinfo",
+      "history_url": "https://github.com/porimol/countryinfo/commits/main",
+      "license": "CountryInfo MIT; ISO reference values from pycountry",
+      "changes_made": "Country currency code, language code and timezone fields copied from packaged reference data; confirm before travel."
+    },
+    {
+      "id": "wikipedia_cuisine",
+      "title": "Wikipedia: Mauritanian cuisine",
+      "publisher": "Wikipedia contributors",
+      "url": "https://en.wikipedia.org/wiki/Mauritanian_cuisine",
+      "history_url": "https://en.wikipedia.org/w/index.php?title=Mauritanian_cuisine&action=history",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "changes_made": "Selected local dish names were structured for the offline guide.",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "image_thieboudienne",
+      "title": "Wikimedia Commons image: Thieboudienne.JPG",
+      "publisher": "Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:Thieboudienne.JPG",
+      "checked_on": "2026-12-10"
+    }
+  ]
+}

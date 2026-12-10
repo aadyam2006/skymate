@@ -1,0 +1,852 @@
+{
+  "manifest": {
+    "package_id": "brazil_br_v1",
+    "destination_id": "brazil",
+    "name": "Brazil",
+    "country": "Brazil",
+    "version": 3,
+    "schema_version": "1.0.0",
+    "created_at": "2026-12-09T00:00:00Z",
+    "size_bytes": 139264,
+    "checksum_sha256": "c0084c75859f68d98a409597d1e0a065ea25e0225c5c26f02c480764a4f221f5",
+    "checksum_file": "brazil_br_v1.sqlite",
+    "capabilities": {
+      "offline_fts": true,
+      "offline_maps": true,
+      "audio_phrases": false
+    },
+    "coverage_scope": "country"
+  },
+  "overview": {
+    "tagline": "A multilingual country of vast natural landscapes, creative cities, living cultures and regional food traditions.",
+    "summary": "This country-level starter guide samples destinations and food traditions across Brazil. It is not a substitute for state or city guides: conditions vary widely by region, season and community. Confirm entry rules, health advice, park access, weather, transport and local safety information through current official channels.",
+    "currency": {
+      "name": "Brazilian real",
+      "code": "BRL",
+      "symbol": "R$",
+      "tipping_culture": "Visit Brasil says tipping is not mandatory and some restaurants may add service; check the bill and ask if unsure. Customs vary."
+    },
+    "language": "Portuguese is Brazil’s official language. English and Spanish are spoken by some people in major cities and tourist areas, but not universally. Basic Portuguese and an offline translation tool are useful.",
+    "timezone": "Brazil uses multiple time zones; Brasília Time (BRT, UTC−3) is used by many major cities. Check the local time zone for each destination.",
+    "emergency_numbers": {
+      "police": "190",
+      "ambulance": "192 (SAMU)",
+      "fire": "193"
+    },
+    "getting_around": "Distances are large. Domestic flights, intercity buses, urban transit, boats and local road transfers serve different regions. Confirm routes, terminals, schedules and licensed operators; river and park travel may require local guides.",
+    "travel_permits": "Visa requirements depend on nationality and trip purpose; check Brazil’s official consular/visa portal before booking. Some protected areas and islands use entry limits, environmental fees or authorized routes; verify current local rules.",
+    "cultural_dos_and_donts": {
+      "dos": [
+        "Use Portuguese greetings and ask politely before taking photos of people or community events.",
+        "Choose registered guides and operators for protected areas and adventure activities.",
+        "Check whether a restaurant service charge is already included.",
+        "Confirm food ingredients and allergens; recipes differ by state and household.",
+        "Check local weather, distances and transport before combining regions in one itinerary."
+      ],
+      "donts": [
+        "Do not assume Brazil is culturally or gastronomically uniform.",
+        "Do not approach, feed or touch wildlife.",
+        "Do not enter closed trails, dunes, protected areas or Indigenous territories without authorization.",
+        "Do not display valuables casually in unfamiliar settings; follow current local advice.",
+        "Do not rely on old visa, health or park-access information."
+      ]
+    }
+  },
+  "landmarks": [
+    {
+      "id": "rio_de_janeiro",
+      "name": "Rio de Janeiro: Carioca Landscapes",
+      "category": "Urban cultural landscape",
+      "description": "A UNESCO-listed urban landscape linking the city, mountains, and Atlantic coast.",
+      "neighborhood": "Rio de Janeiro, Rio de Janeiro",
+      "coordinates": {
+        "lat": -22.9068,
+        "lng": -43.1729
+      },
+      "estimated_duration_hours": 3,
+      "tips": [
+        "Use official transport and attraction information; city traffic can add substantial travel time.",
+        "Check current conditions before hiking or visiting beaches."
+      ],
+      "tags": [
+        "Rio de Janeiro",
+        "urban cultural landscape",
+        "Brazil"
+      ],
+      "source_id": "visitbrasil_rio",
+      "image_asset": "assets/packages/guides/brazil/images/rio_de_janeiro.webp",
+      "image_author": "Dlaurini",
+      "image_license": "CC BY-SA 4.0",
+      "image_license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "image_source_url": "https://commons.wikimedia.org/wiki/File:Rio_de_Janeiro-Vista_do_Arpoador.jpg",
+      "image_credit": "Dlaurini, CC BY-SA 4.0; “Rio de Janeiro-Vista do Arpoador.jpg” — https://commons.wikimedia.org/wiki/File:Rio_de_Janeiro-Vista_do_Arpoador.jpg; license: https://creativecommons.org/licenses/by-sa/4.0"
+    },
+    {
+      "id": "iguacu_falls",
+      "name": "Iguaçu Falls",
+      "category": "Waterfalls and national park",
+      "description": "A large waterfall system within Iguaçu National Park, a UNESCO World Heritage property.",
+      "neighborhood": "Foz do Iguaçu, Paraná",
+      "coordinates": {
+        "lat": -25.6953,
+        "lng": -54.4367
+      },
+      "estimated_duration_hours": 3,
+      "tips": [
+        "Check park hours, access points, and weather on the official park site.",
+        "Use marked walkways and follow wildlife guidance."
+      ],
+      "tags": [
+        "Foz do Iguaçu",
+        "waterfalls and national park",
+        "Brazil"
+      ],
+      "source_id": "visitbrasil_iguacu"
+    },
+    {
+      "id": "manaus",
+      "name": "Manaus and the Meeting of the Waters",
+      "category": "Amazon gateway",
+      "description": "Manaus is an Amazon-region gateway; nearby, the Rio Negro and Solimões meet in the Meeting of the Waters.",
+      "neighborhood": "Manaus, Amazonas",
+      "coordinates": {
+        "lat": -3.119,
+        "lng": -60.0217
+      },
+      "estimated_duration_hours": 3,
+      "tips": [
+        "Book river trips with registered operators and confirm inclusions before paying.",
+        "Use local guides and follow community and wildlife protocols."
+      ],
+      "tags": [
+        "Manaus",
+        "amazon gateway",
+        "Brazil"
+      ],
+      "source_id": "visitbrasil_manaus"
+    },
+    {
+      "id": "salvador_pelourinho",
+      "name": "Historic Centre of Salvador de Bahia",
+      "category": "Historic centre",
+      "description": "A UNESCO-listed historic centre and important setting for Afro-Brazilian culture, music, food and history.",
+      "neighborhood": "Salvador, Bahia",
+      "coordinates": {
+        "lat": -12.9714,
+        "lng": -38.5014
+      },
+      "estimated_duration_hours": 3,
+      "tips": [
+        "Ask before photographing residents, religious practice, or cultural events.",
+        "Check current transport and local event information."
+      ],
+      "tags": [
+        "Salvador",
+        "historic centre",
+        "Brazil"
+      ],
+      "source_id": "visitbrasil_salvador"
+    },
+    {
+      "id": "brasilia",
+      "name": "Brasília",
+      "category": "Modernist capital and UNESCO site",
+      "description": "Brazil’s purpose-planned capital, recognized by UNESCO for its modernist urban planning and architecture.",
+      "neighborhood": "Brasília, Federal District",
+      "coordinates": {
+        "lat": -15.7939,
+        "lng": -47.8828
+      },
+      "estimated_duration_hours": 3,
+      "tips": [
+        "Distances between districts are large; plan transport between sites.",
+        "Check public-building access and guided-visit schedules in advance."
+      ],
+      "tags": [
+        "Brasília",
+        "modernist capital and unesco site",
+        "Brazil"
+      ],
+      "source_id": "unesco_brasilia"
+    },
+    {
+      "id": "pantanal",
+      "name": "Pantanal",
+      "category": "Wetland and biodiversity region",
+      "description": "A vast seasonal wetland known for biodiversity and wildlife observation; visitor access depends on season and local conditions.",
+      "neighborhood": "Mato Grosso and Mato Grosso do Sul",
+      "coordinates": {
+        "lat": -19,
+        "lng": -56.5
+      },
+      "estimated_duration_hours": 3,
+      "tips": [
+        "Choose registered nature operators and follow wildlife-distance rules.",
+        "Confirm road, river, and seasonal access with your lodge or guide."
+      ],
+      "tags": [
+        "Mato Grosso and Mato Grosso do Sul",
+        "wetland and biodiversity region",
+        "Brazil"
+      ],
+      "source_id": "visitbrasil_pantanal"
+    },
+    {
+      "id": "fernando_noronha",
+      "name": "Fernando de Noronha",
+      "category": "Protected island archipelago",
+      "description": "An island archipelago with protected marine and coastal landscapes; visitor numbers and access are regulated.",
+      "neighborhood": "Pernambuco",
+      "coordinates": {
+        "lat": -3.8547,
+        "lng": -32.4297
+      },
+      "estimated_duration_hours": 3,
+      "tips": [
+        "Confirm current environmental fees, conservation rules, and entry limits before booking.",
+        "Use marked paths and avoid disturbing wildlife."
+      ],
+      "tags": [
+        "Pernambuco",
+        "protected island archipelago",
+        "Brazil"
+      ],
+      "source_id": "visitbrasil_noronha"
+    },
+    {
+      "id": "ouro_preto",
+      "name": "Historic Town of Ouro Preto",
+      "category": "Historic town",
+      "description": "A UNESCO-listed historic town shaped by Brazil’s eighteenth-century gold period and Baroque architecture.",
+      "neighborhood": "Ouro Preto, Minas Gerais",
+      "coordinates": {
+        "lat": -20.3856,
+        "lng": -43.5035
+      },
+      "estimated_duration_hours": 3,
+      "tips": [
+        "Wear shoes suited to steep, uneven cobbled streets.",
+        "Respect active churches and check opening hours locally."
+      ],
+      "tags": [
+        "Ouro Preto",
+        "historic town",
+        "Brazil"
+      ],
+      "source_id": "unesco_ouro_preto"
+    },
+    {
+      "id": "lencois_maranhenses",
+      "name": "Lençóis Maranhenses National Park",
+      "category": "Dunes and seasonal lagoons",
+      "description": "A protected landscape of dunes and seasonal lagoons; conditions and access vary with rainfall and season.",
+      "neighborhood": "Maranhão",
+      "coordinates": {
+        "lat": -2.486,
+        "lng": -43.128
+      },
+      "estimated_duration_hours": 3,
+      "tips": [
+        "Use authorized local guides and vehicles; do not drive on dunes independently.",
+        "Check park access, seasonal lagoon conditions, and weather before travel."
+      ],
+      "tags": [
+        "Maranhão",
+        "dunes and seasonal lagoons",
+        "Brazil"
+      ],
+      "source_id": "unesco_brazil"
+    },
+    {
+      "id": "chapada_veadeiros",
+      "name": "Chapada dos Veadeiros",
+      "category": "Cerrado protected landscape",
+      "description": "A protected Cerrado landscape of plateaus, canyons and waterfalls, with access managed through local park rules.",
+      "neighborhood": "Goiás",
+      "coordinates": {
+        "lat": -14.1,
+        "lng": -47.5
+      },
+      "estimated_duration_hours": 3,
+      "tips": [
+        "Check current trail openings, park entry and weather conditions.",
+        "Use marked trails and do not enter closed areas or swim where prohibited."
+      ],
+      "tags": [
+        "Goiás",
+        "cerrado protected landscape",
+        "Brazil"
+      ],
+      "source_id": "unesco_brazil"
+    }
+  ],
+  "foods": [
+    {
+      "id": "tacaca",
+      "name": "Tacacá",
+      "category": "Amazonian soup",
+      "description": "A regional soup commonly associated with the Amazon, made with tucupi, jambu and other locally varied ingredients.",
+      "where_to_try": "Northern Brazil, especially Belém and Manaus markets.",
+      "dietary_notes": "Often contains shrimp; ask about seafood and other ingredients.",
+      "source_id": "visitbrasil_foods",
+      "image_asset": "assets/packages/guides/brazil/images/tacaca.webp",
+      "image_author": "Ajmcbarreto",
+      "image_license": "CC BY-SA 4.0",
+      "image_license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "image_source_url": "https://commons.wikimedia.org/wiki/File:Tacac%C3%A1_03.jpg",
+      "image_credit": "Ajmcbarreto, CC BY-SA 4.0; “Tacacá 03.jpg” — https://commons.wikimedia.org/wiki/File:Tacac%C3%A1_03.jpg; license: https://creativecommons.org/licenses/by-sa/4.0"
+    },
+    {
+      "id": "acai",
+      "name": "Açaí",
+      "category": "Amazonian fruit dish",
+      "description": "Açaí is an Amazon-region fruit served in different ways; preparation and toppings vary substantially by place.",
+      "where_to_try": "Northern Brazil; ask whether it is served savory or sweet and what is added.",
+      "dietary_notes": "Toppings can include dairy, nuts or sweeteners; confirm ingredients.",
+      "source_id": "visitbrasil_foods"
+    },
+    {
+      "id": "feijoada",
+      "name": "Feijoada",
+      "category": "Bean and meat stew",
+      "description": "A slow-cooked black-bean dish commonly served with rice and accompaniments; regional versions vary.",
+      "where_to_try": "Restaurants across Brazil, often offered on particular days.",
+      "dietary_notes": "Usually contains pork and may include other meats; confirm ingredients.",
+      "source_id": "gov_brazil_foods"
+    },
+    {
+      "id": "pao_de_queijo",
+      "name": "Pão de queijo",
+      "category": "Cheese bread",
+      "description": "A small baked cheese bread made with cassava starch, associated especially with Minas Gerais.",
+      "where_to_try": "Bakeries and cafés, especially in Minas Gerais.",
+      "dietary_notes": "Contains dairy and may contain egg; check allergen and cross-contact details.",
+      "source_id": "gov_brazil_foods"
+    },
+    {
+      "id": "acaraje",
+      "name": "Acarajé",
+      "category": "Bahian street food",
+      "description": "A black-eyed-pea fritter fried in dendê oil and often filled with vatapá, shrimp and pepper; it carries religious and cultural significance.",
+      "where_to_try": "Bahia, especially Salvador; buy from established baianas and ask about heat level.",
+      "dietary_notes": "Commonly contains shrimp, peanuts or cashews; ask about allergens and spice.",
+      "source_id": "gov_brazil_foods"
+    },
+    {
+      "id": "moqueca_baiana",
+      "name": "Moqueca baiana",
+      "category": "Bahian seafood stew",
+      "description": "A Bahia-style fish or seafood stew often prepared with coconut milk and dendê oil; recipes differ.",
+      "where_to_try": "Bahia; ask which regional style the restaurant serves.",
+      "dietary_notes": "Often contains fish, shellfish and coconut; confirm allergens.",
+      "source_id": "gov_brazil_foods"
+    },
+    {
+      "id": "moqueca_capixaba",
+      "name": "Moqueca capixaba",
+      "category": "Espírito Santo seafood stew",
+      "description": "A distinct Espírito Santo fish stew traditionally cooked in a local clay pot; ingredients differ from Bahia-style moqueca.",
+      "where_to_try": "Vitória and coastal Espírito Santo.",
+      "dietary_notes": "Contains fish and may include shellfish; confirm ingredients.",
+      "source_id": "visitbrasil_foods"
+    },
+    {
+      "id": "churrasco",
+      "name": "Churrasco gaúcho",
+      "category": "Southern barbecue",
+      "description": "A southern Brazilian barbecue tradition often associated with Rio Grande do Sul; cuts and service styles vary.",
+      "where_to_try": "Churrascarias in southern Brazil and beyond.",
+      "dietary_notes": "Meat-centered; ask about separate utensils and cross-contact.",
+      "source_id": "visitbrasil_foods"
+    },
+    {
+      "id": "chimarrao",
+      "name": "Chimarrão",
+      "category": "Yerba mate infusion",
+      "description": "A traditional hot yerba mate drink associated with southern Brazil and shared social customs.",
+      "where_to_try": "Rio Grande do Sul and southern communities.",
+      "dietary_notes": "Contains caffeine; served communally in some settings, so ask about the custom.",
+      "source_id": "visitbrasil_foods"
+    }
+  ],
+  "phrases": [
+    {
+      "id": "ola",
+      "category": "Greeting",
+      "english": "Hello",
+      "translated": "Olá",
+      "phonetic": "oh-LAH",
+      "context_tip": "A friendly greeting; Portuguese is Brazil’s official language."
+    },
+    {
+      "id": "bom_dia",
+      "category": "Greeting",
+      "english": "Good morning",
+      "translated": "Bom dia",
+      "phonetic": "bohn JEE-ah",
+      "context_tip": "Use during the morning."
+    },
+    {
+      "id": "boa_tarde",
+      "category": "Greeting",
+      "english": "Good afternoon",
+      "translated": "Boa tarde",
+      "phonetic": "BOH-ah TAR-jee",
+      "context_tip": "A polite daytime greeting."
+    },
+    {
+      "id": "boa_noite",
+      "category": "Greeting",
+      "english": "Good evening / good night",
+      "translated": "Boa noite",
+      "phonetic": "BOH-ah NOY-chee",
+      "context_tip": "Used in the evening or at night."
+    },
+    {
+      "id": "por_favor",
+      "category": "Courtesy",
+      "english": "Please",
+      "translated": "Por favor",
+      "phonetic": "por fah-VOR",
+      "context_tip": "A polite addition to a request."
+    },
+    {
+      "id": "obrigado",
+      "category": "Courtesy",
+      "english": "Thank you",
+      "translated": "Obrigado / Obrigada",
+      "phonetic": "oh-bree-GAH-doo / dah",
+      "context_tip": "Obrigado is commonly used by a male speaker; obrigada by a female speaker."
+    },
+    {
+      "id": "desculpe",
+      "category": "Courtesy",
+      "english": "Excuse me / sorry",
+      "translated": "Desculpe",
+      "phonetic": "desh-KOOL-pee",
+      "context_tip": "Use to apologize or politely get attention."
+    },
+    {
+      "id": "fala_ingles",
+      "category": "Communication",
+      "english": "Do you speak English?",
+      "translated": "Você fala inglês?",
+      "phonetic": "voh-SAY FAH-lah een-GLAYS",
+      "context_tip": "English is more likely in some tourist areas; do not assume."
+    },
+    {
+      "id": "ajuda",
+      "category": "Emergency",
+      "english": "I need help",
+      "translated": "Preciso de ajuda",
+      "phonetic": "preh-SEE-zoo jee ah-ZHOO-dah",
+      "context_tip": "For urgent medical assistance, call SAMU 192; emergency contacts can vary by service."
+    },
+    {
+      "id": "nao_entendo",
+      "category": "Communication",
+      "english": "I do not understand",
+      "translated": "Não entendo",
+      "phonetic": "now en-TEN-doo",
+      "context_tip": "A translation app can help outside major visitor areas."
+    },
+    {
+      "id": "banheiro",
+      "category": "Directions",
+      "english": "Where is the bathroom?",
+      "translated": "Onde fica o banheiro?",
+      "phonetic": "ON-jee FEE-kah oo bahn-YAY-roo",
+      "context_tip": "A useful question in cafés, stations and public places."
+    },
+    {
+      "id": "quanto_custa",
+      "category": "Shopping",
+      "english": "How much does it cost?",
+      "translated": "Quanto custa?",
+      "phonetic": "KWAN-too KOOS-tah",
+      "context_tip": "Confirm the total before agreeing to a service."
+    }
+  ],
+  "quizzes": [
+    {
+      "id": "brazil_travel_quiz_v1",
+      "title": "Brazil Travel Basics",
+      "difficulty": "easy",
+      "questions": [
+        {
+          "id": "br_q01",
+          "question": "Where is Iguaçu National Park?",
+          "options": [
+            "Paraná",
+            "Goiás",
+            "Bahia",
+            "Acre"
+          ],
+          "correct_index": 0,
+          "explanation": "Iguaçu National Park is in Paraná, near Foz do Iguaçu."
+        },
+        {
+          "id": "br_q02",
+          "question": "Which city is Brazil’s purpose-planned modernist capital?",
+          "options": [
+            "Salvador",
+            "Brasília",
+            "Manaus",
+            "Recife"
+          ],
+          "correct_index": 1,
+          "explanation": "Brasília became Brazil’s capital in 1960 and is recognized by UNESCO for its urban planning."
+        },
+        {
+          "id": "br_q03",
+          "question": "Which food is associated with Bahia and sold by baianas de acarajé?",
+          "options": [
+            "Pão de queijo",
+            "Chimarrão",
+            "Acarajé",
+            "Tacacá"
+          ],
+          "correct_index": 2,
+          "explanation": "Acarajé is an important Bahian food tradition with deep cultural and religious significance."
+        },
+        {
+          "id": "br_q04",
+          "question": "What is the official language of Brazil?",
+          "options": [
+            "Spanish",
+            "French",
+            "English",
+            "Portuguese"
+          ],
+          "correct_index": 3,
+          "explanation": "Portuguese is Brazil’s official language."
+        },
+        {
+          "id": "br_q05",
+          "question": "Which emergency number connects to SAMU ambulance service?",
+          "options": [
+            "192",
+            "911",
+            "999",
+            "110"
+          ],
+          "correct_index": 0,
+          "explanation": "SAMU is reached by dialing 192 in Brazil."
+        },
+        {
+          "id": "br_q06",
+          "question": "Which region is known for pão de queijo?",
+          "options": [
+            "Amazonas",
+            "Minas Gerais",
+            "Amapá",
+            "Roraima"
+          ],
+          "correct_index": 1,
+          "explanation": "Pão de queijo is strongly associated with Minas Gerais."
+        },
+        {
+          "id": "br_q07",
+          "question": "What should you check before a Pantanal wildlife trip?",
+          "options": [
+            "Feed wildlife",
+            "Assume all roads are open",
+            "Season, access and operator guidance",
+            "Travel without a guide in protected areas"
+          ],
+          "correct_index": 2,
+          "explanation": "Seasonal conditions affect access; use a responsible local operator."
+        },
+        {
+          "id": "br_q08",
+          "question": "What is a useful behavior at a cultural or religious event?",
+          "options": [
+            "Photograph everyone closely",
+            "Touch ceremonial objects",
+            "Ignore access limits",
+            "Ask before photographing and follow local guidance"
+          ],
+          "correct_index": 3,
+          "explanation": "Ask permission and respect event-specific rules."
+        },
+        {
+          "id": "br_q09",
+          "question": "How should a visitor handle an unlisted taxi fare?",
+          "options": [
+            "Confirm fare and destination before the trip",
+            "Wait until arrival to negotiate",
+            "Rely on an old screenshot",
+            "Assume the price is fixed everywhere"
+          ],
+          "correct_index": 0,
+          "explanation": "Transport prices and systems vary by city; clarify the terms before travel."
+        },
+        {
+          "id": "br_q10",
+          "question": "Which area is home to the Meeting of the Waters?",
+          "options": [
+            "Near Brasília",
+            "Near Manaus",
+            "Near Ouro Preto",
+            "Near Porto Alegre"
+          ],
+          "correct_index": 1,
+          "explanation": "The Rio Negro and Solimões meet near Manaus."
+        },
+        {
+          "id": "br_q11",
+          "question": "Which is a traditional southern Brazilian mate drink?",
+          "options": [
+            "Tacacá",
+            "Açaí bowl",
+            "Chimarrão",
+            "Moqueca"
+          ],
+          "correct_index": 2,
+          "explanation": "Chimarrão is a yerba mate infusion associated with southern Brazil."
+        },
+        {
+          "id": "br_q12",
+          "question": "Why do Lençóis Maranhenses lagoons change seasonally?",
+          "options": [
+            "They are underground springs",
+            "They are permanent swimming pools",
+            "They are filled by a city water system",
+            "They depend on rainfall and local conditions"
+          ],
+          "correct_index": 3,
+          "explanation": "The lagoon landscape is seasonal; check current conditions before planning."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "id": "br_fact_01",
+      "topic": "Language",
+      "fact": "Portuguese is Brazil’s official language."
+    },
+    {
+      "id": "br_fact_02",
+      "topic": "Geography",
+      "fact": "Brazil has multiple climate zones and ecosystems; travel conditions differ substantially by region."
+    },
+    {
+      "id": "br_fact_03",
+      "topic": "Food",
+      "fact": "Brazilian food traditions vary by region and reflect Indigenous, African, Portuguese and immigrant histories."
+    },
+    {
+      "id": "br_fact_04",
+      "topic": "Heritage",
+      "fact": "UNESCO lists cultural and natural heritage sites across Brazil, including Iguaçu National Park and Brasília."
+    },
+    {
+      "id": "br_fact_05",
+      "topic": "Capital",
+      "fact": "Brasília is a modernist planned capital and UNESCO World Heritage Site."
+    },
+    {
+      "id": "br_fact_06",
+      "topic": "Nature",
+      "fact": "The Pantanal is one of Brazil’s six biomes and is recognized for its wetlands and biodiversity."
+    },
+    {
+      "id": "br_fact_07",
+      "topic": "Transport",
+      "fact": "Long intercity distances make domestic flights and overnight buses common options; confirm current service."
+    },
+    {
+      "id": "br_fact_08",
+      "topic": "Emergency",
+      "fact": "Brazil’s SAMU ambulance service can be called at 192; police at 190 and firefighters at 193."
+    }
+  ],
+  "hotels": [
+    {
+      "id": "br_stay_1",
+      "name": "Centro / Zona Sul",
+      "neighborhood": "Rio de Janeiro",
+      "tier": "Area guide",
+      "price_night": "Compare current rates with providers",
+      "airport_distance": "Varies by city; confirm route and journey time",
+      "nearest_transit": "Check current local transport and provider details",
+      "description": "Choose a base around your actual itinerary; city attractions are spread out.",
+      "tips": "Check current neighborhood guidance, transit, and late-night route options."
+    },
+    {
+      "id": "br_stay_2",
+      "name": "Centro / Pelourinho access",
+      "neighborhood": "Salvador, Bahia",
+      "tier": "Area guide",
+      "price_night": "Compare current rates with providers",
+      "airport_distance": "Varies by city; confirm route and journey time",
+      "nearest_transit": "Check current local transport and provider details",
+      "description": "A useful base for historic-center visits, museums and local food.",
+      "tips": "Confirm uphill walking, transport and current event access."
+    },
+    {
+      "id": "br_stay_3",
+      "name": "Foz do Iguaçu city",
+      "neighborhood": "Paraná",
+      "tier": "Area guide",
+      "price_night": "Compare current rates with providers",
+      "airport_distance": "Varies by city; confirm route and journey time",
+      "nearest_transit": "Check current local transport and provider details",
+      "description": "A practical base for park visits and cross-border regional trips.",
+      "tips": "Confirm whether your itinerary crosses an international border and check entry rules."
+    },
+    {
+      "id": "br_stay_4",
+      "name": "Manaus city or river lodge",
+      "neighborhood": "Amazonas",
+      "tier": "Area guide",
+      "price_night": "Compare current rates with providers",
+      "airport_distance": "Varies by city; confirm route and journey time",
+      "nearest_transit": "Check current local transport and provider details",
+      "description": "Options range from city hotels to guided river lodges.",
+      "tips": "Verify operator registration, transfers, included activities and safety procedures."
+    }
+  ],
+  "airports": [
+    {
+      "id": "gru_sao_paulo",
+      "name": "São Paulo/Guarulhos International Airport",
+      "code": "GRU",
+      "distance_to_center": "Journey time depends on traffic and final destination.",
+      "express_train": "Airport rail, bus and road connections may be available; check the current operator schedule.",
+      "taxi_estimate": "Use official ranks or licensed app pickups and confirm the fare/destination.",
+      "arrival_tips": "Verify terminal, connection time and onward transport before leaving the airport."
+    },
+    {
+      "id": "gig_rio",
+      "name": "Rio de Janeiro/Galeão International Airport",
+      "code": "GIG",
+      "distance_to_center": "Journey time varies with destination and city traffic.",
+      "express_train": "Check current airport bus and road links; service options may change.",
+      "taxi_estimate": "Use official airport pickup areas or licensed app services.",
+      "arrival_tips": "Confirm the pickup point and destination before travel."
+    },
+    {
+      "id": "mao_manaus",
+      "name": "Manaus International Airport",
+      "code": "MAO",
+      "distance_to_center": "Road transfer to central Manaus; time varies by traffic.",
+      "express_train": "Check current local bus, taxi and app-based connections.",
+      "taxi_estimate": "Use official airport taxi or licensed app pickup.",
+      "arrival_tips": "Arrange onward river travel with a confirmed, reputable operator."
+    }
+  ],
+  "content_sources": [
+    {
+      "id": "visitbrasil_language",
+      "title": "Visit Brasil: Language",
+      "url": "https://www.visitbrasil.com/en/info/language/",
+      "checked_on": "2026-12-09"
+    },
+    {
+      "id": "visitbrasil_essentials",
+      "title": "Visit Brasil: Essential Information",
+      "url": "https://www.visitbrasil.com/en-gb/2027/travel-info/",
+      "checked_on": "2026-12-09"
+    },
+    {
+      "id": "visitbrasil_rio",
+      "title": "Visit Brasil: Rio de Janeiro",
+      "url": "https://www.visitbrasil.com/en/location/rio-de-janeiro-en/",
+      "checked_on": "2026-12-09"
+    },
+    {
+      "id": "visitbrasil_iguacu",
+      "title": "Visit Brasil: Foz do Iguaçu",
+      "url": "https://www.visitbrasil.com/en/location/foz-do-iguacu-en/",
+      "checked_on": "2026-12-09"
+    },
+    {
+      "id": "visitbrasil_manaus",
+      "title": "Visit Brasil: Manaus",
+      "url": "https://www.visitbrasil.com/en/location/manaus/",
+      "checked_on": "2026-12-09"
+    },
+    {
+      "id": "visitbrasil_salvador",
+      "title": "Visit Brasil: Salvador",
+      "url": "https://www.visitbrasil.com/en/location/salvador-en/",
+      "checked_on": "2026-12-09"
+    },
+    {
+      "id": "visitbrasil_pantanal",
+      "title": "Visit Brasil: Pantanal",
+      "url": "https://www.visitbrasil.com/en/location/pantanal-en/",
+      "checked_on": "2026-12-09"
+    },
+    {
+      "id": "visitbrasil_noronha",
+      "title": "Visit Brasil: Fernando de Noronha",
+      "url": "https://www.visitbrasil.com/en/location/fernando-de-noronha-en/",
+      "checked_on": "2026-12-09"
+    },
+    {
+      "id": "unesco_brasilia",
+      "title": "UNESCO World Heritage Centre: Brasília",
+      "url": "https://whc.unesco.org/en/list/445/",
+      "checked_on": "2026-12-09"
+    },
+    {
+      "id": "unesco_ouro_preto",
+      "title": "UNESCO World Heritage Centre: Ouro Preto",
+      "url": "https://whc.unesco.org/en/list/124/",
+      "checked_on": "2026-12-09"
+    },
+    {
+      "id": "unesco_brazil",
+      "title": "UNESCO World Heritage Convention: Brazil property list",
+      "url": "https://whc.unesco.org/en/statesparties/br/",
+      "checked_on": "2026-12-09"
+    },
+    {
+      "id": "gov_brazil_foods",
+      "title": "Brazil Ministry of Tourism: Regional foods",
+      "url": "https://www.gov.br/turismo/pt-br/assuntos/noticias/brasil-um-prato-cheio-para-o-turismo",
+      "checked_on": "2026-12-09"
+    },
+    {
+      "id": "visitbrasil_foods",
+      "title": "Visit Brasil: regional cuisine references",
+      "url": "https://www.visitbrasil.com/en/location/manaus/",
+      "checked_on": "2026-12-09"
+    },
+    {
+      "id": "acaraje",
+      "title": "Fundação Cultural Palmares: Acarajé",
+      "url": "https://www.gov.br/palmares/pt-br/assuntos/noticias/voce-conhece-o-acaraje",
+      "checked_on": "2026-12-09"
+    },
+    {
+      "id": "moqueca_capixaba",
+      "title": "Vitória City Hall: Capixaba cuisine",
+      "url": "https://www.vitoria.es.gov.br/turista/comidas-tipicas",
+      "checked_on": "2026-12-09"
+    },
+    {
+      "id": "health",
+      "title": "Brazil Ministry of Health: Traveler health services",
+      "url": "https://www.gov.br/saude/pt-br/assuntos/saude-de-a-a-z/s/saude-do-viajante/durante-sua-estadia",
+      "checked_on": "2026-12-09"
+    },
+    {
+      "id": "image_rio_de_janeiro",
+      "title": "Wikimedia Commons image: Rio de Janeiro-Vista do Arpoador.jpg",
+      "publisher": "Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:Rio_de_Janeiro-Vista_do_Arpoador.jpg",
+      "checked_on": "2026-12-09"
+    },
+    {
+      "id": "image_tacaca",
+      "title": "Wikimedia Commons image: Tacacá 03.jpg",
+      "publisher": "Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:Tacac%C3%A1_03.jpg",
+      "checked_on": "2026-12-09"
+    }
+  ]
+}

@@ -1,0 +1,720 @@
+{
+  "manifest": {
+    "package_id": "myanmar_my_v1",
+    "destination_id": "myanmar",
+    "name": "Myanmar",
+    "country": "Myanmar",
+    "region": null,
+    "coverage_scope": "country",
+    "version": 3,
+    "schema_version": "1.0.0",
+    "created_at": "2026-12-10T00:00:00Z",
+    "size_bytes": 131072,
+    "checksum_sha256": "53a75f20d6a9ad16549925da5db9d45196429f4f1e574cd0b79d02cd82609429",
+    "checksum_file": "myanmar_my_v1.sqlite",
+    "capabilities": {
+      "offline_fts": true,
+      "offline_maps": true,
+      "audio_phrases": false
+    },
+    "content_license": "CC BY-SA 4.0 for reused Wikivoyage text; see content_sources for attribution and history links."
+  },
+  "overview": {
+    "tagline": "Myanmar: country-wide travel guide",
+    "summary": "Myanmar (မြန်မာ myanma ), or Burma is a country in Southeast Asia . The country features awe-inspiring ancient temples, lively local markets, and captivating landscapes, such as unspoiled beaches, picturesque hills, and verdant forests. The genuine warmth of the Burmese people, combined with delectable cuisine, creates an ideal destination for gastronomes and culture aficionados alike",
+    "currency": {
+      "name": "Kyat",
+      "code": "MMK",
+      "symbol": "—",
+      "tipping_culture": "Tipping customs vary by service and region; check the bill and ask locally."
+    },
+    "language": "Burmese",
+    "timezone": "UTC+06:30",
+    "emergency_numbers": {},
+    "cultural_dos_and_donts": {
+      "dos": [
+        "Follow posted guidance at cultural, religious and protected sites.",
+        "Ask permission before photographing people or private places."
+      ],
+      "donts": [
+        "Do not enter sacred, protected or private areas without permission.",
+        "Check current local travel and safety guidance before setting out."
+      ]
+    }
+  },
+  "landmarks": [
+    {
+      "id": "naypyidaw",
+      "name": "Naypyidaw",
+      "category": "City in the country guide",
+      "neighborhood": "Myanmar",
+      "description": "( formerly Pyinmana ) — newly designated capital of the country",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Myanmar",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 19.7475,
+        "lng": 96.115
+      },
+      "image_asset": "assets/packages/guides/myanmar/images/naypyidaw.webp",
+      "image_author": "Jakub Hałun",
+      "image_license": "CC BY-SA 4.0",
+      "image_license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "image_source_url": "https://commons.wikimedia.org/wiki/File:20160808_Naypyidaw_9054.jpg",
+      "image_credit": "Jakub Hałun, CC BY-SA 4.0; “20160808 Naypyidaw 9054.jpg” — https://commons.wikimedia.org/wiki/File:20160808_Naypyidaw_9054.jpg; license: https://creativecommons.org/licenses/by-sa/4.0"
+    },
+    {
+      "id": "bago",
+      "name": "Bago",
+      "category": "City in the country guide",
+      "neighborhood": "Myanmar",
+      "description": "( formerly Pegu ) — historic city near Yangon full of Buddhist sights",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Myanmar",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 17.343333,
+        "lng": 96.498056
+      }
+    },
+    {
+      "id": "kawthaung",
+      "name": "Kawthaung",
+      "category": "City in the country guide",
+      "neighborhood": "Myanmar",
+      "description": "beach town in the far south which is as much like Thailand as Myanmar gets",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Myanmar",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 9.983333,
+        "lng": 98.55
+      }
+    },
+    {
+      "id": "mandalay",
+      "name": "Mandalay",
+      "category": "City in the country guide",
+      "neighborhood": "Myanmar",
+      "description": "former capital of the Konbaung Dynasty built around the Mandalay Royal Palace and main commercial centre of Upper Myanmar",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Myanmar",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 21.983056,
+        "lng": 96.084444
+      }
+    },
+    {
+      "id": "mawlamyine",
+      "name": "Mawlamyine",
+      "category": "City in the country guide",
+      "neighborhood": "Myanmar",
+      "description": "( Moulmein ) — capital of Mon State and the third largest city",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Myanmar",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 16.484722,
+        "lng": 97.625833
+      }
+    },
+    {
+      "id": "pyin_u_lwin",
+      "name": "Pyin U Lwin",
+      "category": "City in the country guide",
+      "neighborhood": "Myanmar",
+      "description": "( Maymyo ) — a cool town (in both temperature and attractions) which is a former British colonial hill station",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Myanmar",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 22.028056,
+        "lng": 96.470556
+      }
+    },
+    {
+      "id": "taunggyi",
+      "name": "Taunggyi",
+      "category": "City in the country guide",
+      "neighborhood": "Myanmar",
+      "description": "capital of Shan State in the heart of the Golden Triangle",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Myanmar",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 20.780556,
+        "lng": 97.037222
+      }
+    },
+    {
+      "id": "twante",
+      "name": "Twante",
+      "category": "City in the country guide",
+      "neighborhood": "Myanmar",
+      "description": "a delta town that is famous for pottery",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Myanmar",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 16.733333,
+        "lng": 95.966667
+      }
+    },
+    {
+      "id": "yangon",
+      "name": "Yangon",
+      "category": "City in the country guide",
+      "neighborhood": "Myanmar",
+      "description": "( formerly Rangoon ) — the economic centre, known for its pagodas and colonial architecture",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Myanmar",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 16.795,
+        "lng": 96.16
+      }
+    },
+    {
+      "id": "bagan",
+      "name": "Bagan",
+      "category": "Region in the country guide",
+      "neighborhood": "Myanmar",
+      "description": "an archaeological zone with thousands of ancient pagodas near the banks of the Irrawaddy River, and a UNESCO World Heritage Site",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Myanmar",
+        "region",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 21.1725,
+        "lng": 94.86
+      }
+    },
+    {
+      "id": "inle_lake",
+      "name": "Inle Lake",
+      "category": "Region in the country guide",
+      "neighborhood": "Myanmar",
+      "description": "a large shallow lake famous for boat trips, visiting floating villages inhabited by the Intha people, hiking, and also a source of excellent silk",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Myanmar",
+        "region",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 20.55,
+        "lng": 96.916667
+      }
+    },
+    {
+      "id": "kengtung",
+      "name": "Kengtung",
+      "category": "Region in the country guide",
+      "neighborhood": "Myanmar",
+      "description": "between Mong La (on the border with China) and Tachileik (on the border with Thailand) in the Golden Triangle, known for the Ann (black teeth people) and Akha tribes and trekking",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Myanmar",
+        "region",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 21.291389,
+        "lng": 99.603889
+      }
+    }
+  ],
+  "foods": [
+    {
+      "id": "curry",
+      "name": "Curry",
+      "category": "Local food",
+      "description": "Burmese people have a very different definition of curry than other countries. It is very spicy compared to Indian and Thai options, and although you may find it served at room temperature in cheaper restaurants, in a typical Burmese home all curry dishes are served hot. Burmese curry does not contain coconut milk, unlike its other SE Asian counterparts, and has a large quantity of onion or tomato depending on",
+      "where_to_try": "Look for Curry at restaurants and markets in Myanmar; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country",
+      "image_asset": "assets/packages/guides/myanmar/images/curry.webp",
+      "image_author": "Francesc Fort",
+      "image_license": "CC BY-SA 4.0",
+      "image_license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "image_source_url": "https://commons.wikimedia.org/wiki/File:Taj_Mahal_-_Lamb_Curry_Madras.jpg",
+      "image_credit": "Francesc Fort, CC BY-SA 4.0; “Taj Mahal - Lamb Curry Madras.jpg” — https://commons.wikimedia.org/wiki/File:Taj_Mahal_-_Lamb_Curry_Madras.jpg; license: https://creativecommons.org/licenses/by-sa/4.0"
+    },
+    {
+      "id": "mohinga",
+      "name": "Mohinga",
+      "category": "Local food",
+      "description": "pronounced mo-HIN-ga",
+      "where_to_try": "Look for Mohinga at restaurants and markets in Myanmar; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "lahpet_thoke",
+      "name": "Lahpet thoke",
+      "category": "Local food",
+      "description": "tea leaf salad, pronounced la-peh THOU",
+      "where_to_try": "Look for Lahpet thoke at restaurants and markets in Myanmar; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "samosa_thoke",
+      "name": "Samosa thoke",
+      "category": "Local food",
+      "description": "samosa salad",
+      "where_to_try": "Look for Samosa thoke at restaurants and markets in Myanmar; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "mote_lin_mayar",
+      "name": "Mote lin-mayar",
+      "category": "Local food",
+      "description": "Couples snacks",
+      "where_to_try": "Look for Mote lin-mayar at restaurants and markets in Myanmar; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "sticky_rice",
+      "name": "Sticky rice",
+      "category": "Local food",
+      "description": "Served plain or with turmeric or black rice",
+      "where_to_try": "Look for Sticky rice at restaurants and markets in Myanmar; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "nan_gyi_thoke",
+      "name": "Nan Gyi Thoke",
+      "category": "Local food",
+      "description": "pronounced nan gyi thou",
+      "where_to_try": "Look for Nan Gyi Thoke at restaurants and markets in Myanmar; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "onnokauswe",
+      "name": "Onnokauswe",
+      "category": "Local food",
+      "description": "pronounced oun-NO-kao-sui",
+      "where_to_try": "Look for Onnokauswe at restaurants and markets in Myanmar; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "shan_tofu",
+      "name": "Shan tofu",
+      "category": "Local food",
+      "description": "Made with mung beans instead of soya beans these yellow blocks are served fried or in a cold noodle salad",
+      "where_to_try": "Look for Shan tofu at restaurants and markets in Myanmar; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country"
+    }
+  ],
+  "phrases": [
+    {
+      "id": "phrase_number_train_bus_etc",
+      "category": "Problems",
+      "english": "number _____ (train, bus, etc.)",
+      "translated": "Burmese uses several measure words. As a general rule, use ku for items, and yau for persons",
+      "phonetic": "ku",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_what_time_is_it",
+      "category": "Problems",
+      "english": "What time is it?",
+      "translated": "Be ne na yee toe bi le?",
+      "phonetic": "Be ne na yee toe bi le?",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_it_is_nine_in_the_morning",
+      "category": "Problems",
+      "english": "It is nine in the morning",
+      "translated": "Ko nai toe bi",
+      "phonetic": "Ko nai toe bi",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_three_thirty_pm",
+      "category": "Problems",
+      "english": "Three-thirty PM",
+      "translated": "Thoun na yee kwe",
+      "phonetic": "Thoun na yee kwe",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_minute_s",
+      "category": "Problems",
+      "english": "_____ minute(s)",
+      "translated": "min-ni",
+      "phonetic": "မိနစ္်",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_hour_s",
+      "category": "Problems",
+      "english": "_____ hour(s)",
+      "translated": "nai yi",
+      "phonetic": "နာရီ",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_day_s",
+      "category": "Problems",
+      "english": "_____ day(s)",
+      "translated": "ye' or nei",
+      "phonetic": "နေ့",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_week_s",
+      "category": "Problems",
+      "english": "_____ week(s)",
+      "translated": "ba",
+      "phonetic": "ba",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_month_s",
+      "category": "Problems",
+      "english": "_____ month(s)",
+      "translated": "la",
+      "phonetic": "လ",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_year_s",
+      "category": "Problems",
+      "english": "_____ year(s)",
+      "translated": "hni",
+      "phonetic": "နှစ်",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_do_you_have_it_in_another_color",
+      "category": "Problems",
+      "english": "Do you have it in another color?",
+      "translated": "Di ha go nao a yaon de she la?",
+      "phonetic": "Di ha go nao a yaon de she la?",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    }
+  ],
+  "quizzes": [
+    {
+      "id": "myanmar_country_quiz_v1",
+      "title": "Myanmar Places and Phrases Quiz",
+      "difficulty": "easy",
+      "questions": [
+        {
+          "id": "myanmar_q01",
+          "question": "Which destination is described this way: ( formerly Pyinmana ) — newly designated capital of the country",
+          "options": [
+            "Naypyidaw",
+            "Bago",
+            "Kawthaung",
+            "Mandalay"
+          ],
+          "correct_index": 0,
+          "explanation": "Naypyidaw: ( formerly Pyinmana ) — newly designated capital of the country"
+        },
+        {
+          "id": "myanmar_q02",
+          "question": "Which destination is described this way: ( formerly Pegu ) — historic city near Yangon full of Buddhist sights",
+          "options": [
+            "Mandalay",
+            "Bago",
+            "Mawlamyine",
+            "Pyin U Lwin"
+          ],
+          "correct_index": 1,
+          "explanation": "Bago: ( formerly Pegu ) — historic city near Yangon full of Buddhist sights"
+        },
+        {
+          "id": "myanmar_q03",
+          "question": "Which destination is described this way: beach town in the far south which is as much like Thailand as Myanmar gets",
+          "options": [
+            "Mandalay",
+            "Pyin U Lwin",
+            "Kawthaung",
+            "Taunggyi"
+          ],
+          "correct_index": 2,
+          "explanation": "Kawthaung: beach town in the far south which is as much like Thailand as Myanmar gets"
+        },
+        {
+          "id": "myanmar_q04",
+          "question": "Which destination is described this way: former capital of the Konbaung Dynasty built around the Mandalay Royal Palace and main commercial centre of Upper Myanmar",
+          "options": [
+            "Mawlamyine",
+            "Pyin U Lwin",
+            "Twante",
+            "Mandalay"
+          ],
+          "correct_index": 3,
+          "explanation": "Mandalay: former capital of the Konbaung Dynasty built around the Mandalay Royal Palace and main commercial centre of Upper Myanmar"
+        },
+        {
+          "id": "myanmar_q05",
+          "question": "Which destination is described this way: ( Moulmein ) — capital of Mon State and the third largest city",
+          "options": [
+            "Mawlamyine",
+            "Pyin U Lwin",
+            "Taunggyi",
+            "Twante"
+          ],
+          "correct_index": 0,
+          "explanation": "Mawlamyine: ( Moulmein ) — capital of Mon State and the third largest city"
+        },
+        {
+          "id": "myanmar_q06",
+          "question": "Which destination is described this way: ( Maymyo ) — a cool town (in both temperature and attractions) which is a former British colonial hill station",
+          "options": [
+            "Twante",
+            "Pyin U Lwin",
+            "Yangon",
+            "Bagan"
+          ],
+          "correct_index": 1,
+          "explanation": "Pyin U Lwin: ( Maymyo ) — a cool town (in both temperature and attractions) which is a former British colonial hill station"
+        },
+        {
+          "id": "myanmar_q07",
+          "question": "Which destination is described this way: capital of Shan State in the heart of the Golden Triangle",
+          "options": [
+            "Twante",
+            "Bagan",
+            "Taunggyi",
+            "Inle Lake"
+          ],
+          "correct_index": 2,
+          "explanation": "Taunggyi: capital of Shan State in the heart of the Golden Triangle"
+        },
+        {
+          "id": "myanmar_q08",
+          "question": "Which destination is described this way: a delta town that is famous for pottery",
+          "options": [
+            "Yangon",
+            "Bagan",
+            "Kengtung",
+            "Twante"
+          ],
+          "correct_index": 3,
+          "explanation": "Twante: a delta town that is famous for pottery"
+        },
+        {
+          "id": "myanmar_q09",
+          "question": "Which destination is described this way: ( formerly Rangoon ) — the economic centre, known for its pagodas and colonial architecture",
+          "options": [
+            "Yangon",
+            "Bagan",
+            "Inle Lake",
+            "Kengtung"
+          ],
+          "correct_index": 0,
+          "explanation": "Yangon: ( formerly Rangoon ) — the economic centre, known for its pagodas and colonial architecture"
+        },
+        {
+          "id": "myanmar_q10",
+          "question": "Which destination is described this way: an archaeological zone with thousands of ancient pagodas near the banks of the Irrawaddy River, and a UNESCO World Heritage Site",
+          "options": [
+            "Kengtung",
+            "Bagan",
+            "Naypyidaw",
+            "Bago"
+          ],
+          "correct_index": 1,
+          "explanation": "Bagan: an archaeological zone with thousands of ancient pagodas near the banks of the Irrawaddy River, and a UNESCO World Heritage Site"
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "id": "fact_01",
+      "topic": "Country context",
+      "fact": "Like most of Southeast Asia's countries, Myanmar's people and history is a glorious mishmash of settlers and invaders from all fronts. The Mon and the Pyu are thought to have come from India , while the now dominant Bamar (Burmese) migrated through Tibet and, by 849, had founded a powerful kingdom centred on Bagan . The ethnic diversity of the region, and the dominance of the Bamar people in the"
+    },
+    {
+      "id": "fact_02",
+      "topic": "Country context",
+      "fact": "Eventually, Britain conquered Burma over a period of 62 years (1824-1886) and incorporated it into its Indian Empire, and King Thibaw, the last Burmese monarch, was exiled to Ratnagiri in what is today India . Like in their other colonies, the British maintained control partly through a \"divide and conquer\" strategy, in which they deliberately stoked tensions between different ethnic and"
+    },
+    {
+      "id": "fact_03",
+      "topic": "Country context",
+      "fact": "Burmese independence fighters led by General Aung San cooperated with the Japanese to oust the British at first; the Japanese promised to grant independence to Burma in exchange. However, life under Japanese occupation was even more brutal than life under British colonialism, and many Burmese were killed, such as in the Kalagong massacre. Aung San subsequently switched allegiance and helped the"
+    },
+    {
+      "id": "fact_04",
+      "topic": "Country context",
+      "fact": "The new union brought together various states defined by ethnic identity, many of whom had centuries-long histories of autonomy from and struggles against each other. In the interest of securing their collective independence from Britain, the tribes reached an agreement to submit to collective governance—with power sharing among the ethnicities and states—for ten years, after which each tribe"
+    },
+    {
+      "id": "fact_05",
+      "topic": "Country context",
+      "fact": "The new government was never formed. Nevertheless, up until Ne Win's coup in 1962, Burma was regarded as one of the most developed and fastest growing economies in Asia, and widely touted as a contender to be the next Japan. Military leader General Ne Win led a coup d'état which ousted the democratically elected government in 1962, and installed himself as leader. General Ne Win dominated the"
+    },
+    {
+      "id": "fact_06",
+      "topic": "Country context",
+      "fact": "Multiparty legislative elections were held in 1990, with the main opposition party - the National League for Democracy (NLD) - winning a landslide victory (392 of 489 seats). But SLORC refused to hand over power, instead placing NLD leader and Nobel Peace Prize recipient Aung San Suu Kyi (daughter of national hero Aung San) under house arrest, which she has endured for 14 of the last 20 years"
+    },
+    {
+      "id": "fact_07",
+      "topic": "Country context",
+      "fact": "Today Myanmar, a resource-rich country, suffers from pervasive government controls, inefficient economic policies, and rural poverty. What was once one of the richest and most developed countries in Asia has since slumped into poverty due to widespread corruption. The junta took steps in the early 1990s to liberalise price controls after decades of failure under the \"Burmese Way to Socialism,\""
+    },
+    {
+      "id": "fact_08",
+      "topic": "Country context",
+      "fact": "In response to the government's attack in May 2003 on Aung San Suu Kyi and her convoy, the United States imposed new economic sanctions against Myanmar, including bans on imports of products from Myanmar and on provision of financial services by US citizens"
+    }
+  ],
+  "hotels": [
+    {
+      "id": "base_naypyidaw",
+      "name": "Suggested base area: Naypyidaw",
+      "neighborhood": "Naypyidaw",
+      "tier": "Area suggestion, not a hotel listing",
+      "price_night": "Rates and availability vary by property; check providers directly.",
+      "description": "Naypyidaw is one of the guide-listed cities to consider as a base. Compare location, transport and current reviews.",
+      "tips": "Verify current prices and availability with the property or booking provider."
+    },
+    {
+      "id": "base_bago",
+      "name": "Suggested base area: Bago",
+      "neighborhood": "Bago",
+      "tier": "Area suggestion, not a hotel listing",
+      "price_night": "Rates and availability vary by property; check providers directly.",
+      "description": "Bago is one of the guide-listed cities to consider as a base. Compare location, transport and current reviews.",
+      "tips": "Verify current prices and availability with the property or booking provider."
+    },
+    {
+      "id": "base_kawthaung",
+      "name": "Suggested base area: Kawthaung",
+      "neighborhood": "Kawthaung",
+      "tier": "Area suggestion, not a hotel listing",
+      "price_night": "Rates and availability vary by property; check providers directly.",
+      "description": "Kawthaung is one of the guide-listed cities to consider as a base. Compare location, transport and current reviews.",
+      "tips": "Verify current prices and availability with the property or booking provider."
+    }
+  ],
+  "airports": [],
+  "content_sources": [
+    {
+      "id": "wikivoyage_country",
+      "title": "Wikivoyage: Myanmar country guide and revision history",
+      "publisher": "Wikivoyage contributors",
+      "url": "https://en.wikivoyage.org/wiki/Myanmar",
+      "history_url": "https://en.wikivoyage.org/w/index.php?title=Myanmar&action=history",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "changes_made": "Selected entries and descriptions were shortened and structured into an offline guide.",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "wikivoyage_phrasebook",
+      "title": "Wikivoyage phrasebook: Burmese phrasebook",
+      "publisher": "Wikivoyage contributors",
+      "url": "https://en.wikivoyage.org/wiki/Burmese_phrasebook",
+      "history_url": "https://en.wikivoyage.org/w/index.php?title=Burmese_phrasebook&action=history",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "changes_made": "Selected phrasebook entries were shortened and structured for offline use.",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "image_naypyidaw",
+      "title": "Wikimedia Commons image: 20160808 Naypyidaw 9054.jpg",
+      "publisher": "Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:20160808_Naypyidaw_9054.jpg",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "image_curry",
+      "title": "Wikimedia Commons image: Taj Mahal - Lamb Curry Madras.jpg",
+      "publisher": "Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:Taj_Mahal_-_Lamb_Curry_Madras.jpg",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "country_metadata_reference",
+      "title": "CountryInfo and pycountry reference data",
+      "publisher": "CountryInfo contributors; pycountry contributors",
+      "url": "https://github.com/porimol/countryinfo",
+      "history_url": "https://github.com/porimol/countryinfo/commits/main",
+      "license": "CountryInfo MIT; ISO reference values from pycountry",
+      "changes_made": "Country currency code, language code and timezone fields copied from packaged reference data; confirm before travel."
+    }
+  ]
+}

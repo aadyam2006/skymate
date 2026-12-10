@@ -1,0 +1,737 @@
+{
+  "manifest": {
+    "package_id": "honduras_ho_v1",
+    "destination_id": "honduras",
+    "name": "Honduras",
+    "country": "Honduras",
+    "region": null,
+    "coverage_scope": "country",
+    "version": 4,
+    "schema_version": "1.0.0",
+    "created_at": "2026-12-10T00:00:00Z",
+    "size_bytes": 131072,
+    "checksum_sha256": "2e8dcd4ea2dfdef1a689b54cdffb27c662a99d30168ab89ace6fdef8094510c3",
+    "checksum_file": "honduras_ho_v1.sqlite",
+    "capabilities": {
+      "offline_fts": true,
+      "offline_maps": true,
+      "audio_phrases": false
+    },
+    "content_license": "CC BY-SA 4.0 for reused Wikivoyage text; see content_sources for attribution and history links."
+  },
+  "overview": {
+    "tagline": "Honduras: country-wide travel guide",
+    "summary": "Honduras has colonial villages (Gracias, Comayagua), ancient Maya ruins ( Copán ), natural parks (Moskitia), and a Pacific and Caribbean coastline and the Bay Islands, with great beaches and coral reefs where snorkeling and diving are exceptional by any standard",
+    "currency": {
+      "name": "Lempira",
+      "code": "HNL",
+      "symbol": "—",
+      "tipping_culture": "Tipping customs vary by service and region; check the bill and ask locally."
+    },
+    "language": "Spanish",
+    "timezone": "UTC−06:00",
+    "emergency_numbers": {},
+    "cultural_dos_and_donts": {
+      "dos": [
+        "Follow posted guidance at cultural, religious and protected sites.",
+        "Ask permission before photographing people or private places."
+      ],
+      "donts": [
+        "Do not enter sacred, protected or private areas without permission.",
+        "Check current local travel and safety guidance before setting out."
+      ]
+    }
+  },
+  "landmarks": [
+    {
+      "id": "tegucigalpa",
+      "name": "Tegucigalpa",
+      "category": "City in the country guide",
+      "neighborhood": "Honduras",
+      "description": "the capital and largest city of Honduras",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Honduras",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 14.105783,
+        "lng": -87.204706
+      },
+      "image_asset": "assets/packages/guides/honduras/images/tegucigalpa.webp",
+      "image_author": "Wikimedia Commons contributor",
+      "image_license": "Public domain",
+      "image_license_url": "https://commons.wikimedia.org/wiki/File:Tegucigalpa.JPG",
+      "image_source_url": "https://commons.wikimedia.org/wiki/File:Tegucigalpa.JPG",
+      "image_credit": "Wikimedia Commons contributor, Public domain; “Tegucigalpa.JPG” — https://commons.wikimedia.org/wiki/File:Tegucigalpa.JPG; license: https://commons.wikimedia.org/wiki/File:Tegucigalpa.JPG"
+    },
+    {
+      "id": "la_ceiba",
+      "name": "La Ceiba",
+      "category": "City in the country guide",
+      "neighborhood": "Honduras",
+      "description": "port city on Caribbean coast with great beaches and daily ferries to the Bay Islands",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Honduras",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 15.783344,
+        "lng": -86.791778
+      }
+    },
+    {
+      "id": "el_progreso",
+      "name": "El Progreso",
+      "category": "City in the country guide",
+      "neighborhood": "Honduras",
+      "description": "located at a strategic crossroads where major highways towards Comayagua, San Pedro Sula and Tela all converge",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Honduras",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 15.400914,
+        "lng": -87.812019
+      }
+    },
+    {
+      "id": "comayagua",
+      "name": "Comayagua",
+      "category": "City in the country guide",
+      "neighborhood": "Honduras",
+      "description": "the former capital of the country is today a quiet colonial town with a beautiful cathedral, notable Spanish architecture and an historic town center",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Honduras",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 14.452767,
+        "lng": -87.637925
+      }
+    },
+    {
+      "id": "gracias",
+      "name": "Gracias",
+      "category": "City in the country guide",
+      "neighborhood": "Honduras",
+      "description": "a pleasant colonial mountain town; nearby Parque Celaque is home to the highest mountain in Honduras set among wonderful cloud forests",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Honduras",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 14.588881,
+        "lng": -88.580547
+      }
+    },
+    {
+      "id": "puerto_cortes",
+      "name": "Puerto Cortes",
+      "category": "City in the country guide",
+      "neighborhood": "Honduras",
+      "description": "the main harbour town on the Caribbean coast",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Honduras",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 15.851433,
+        "lng": -87.942669
+      }
+    },
+    {
+      "id": "san_pedro_sula",
+      "name": "San Pedro Sula",
+      "category": "City in the country guide",
+      "neighborhood": "Honduras",
+      "description": "located in the Sula Valley in the northwest corner of the country, this is a major transportation and economic hub",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Honduras",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 15.505322,
+        "lng": -88.025083
+      }
+    },
+    {
+      "id": "santa_rosa_de_copan",
+      "name": "Santa Rosa de Copán",
+      "category": "City in the country guide",
+      "neighborhood": "Honduras",
+      "description": "temperate mountain city in the western part of the region, and the nearest place of any size to Copán",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Honduras",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 14.767525,
+        "lng": -88.7781
+      }
+    },
+    {
+      "id": "tela",
+      "name": "Tela",
+      "category": "City in the country guide",
+      "neighborhood": "Honduras",
+      "description": "an old city with a beautiful sandy coastline and is also home to the second largest humid tropical botanical garden for commercial plants in the world",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Honduras",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 15.78245,
+        "lng": -87.451406
+      }
+    },
+    {
+      "id": "cusuco_national_park",
+      "name": "Cusuco National Park",
+      "category": "Region in the country guide",
+      "neighborhood": "Honduras",
+      "description": "One of Honduras' most exotic destinations, Leaving from San Pedro Sula by a 4x4 trail into the dense cloud forest",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Honduras",
+        "region",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 15.5419,
+        "lng": -88.2636
+      }
+    },
+    {
+      "id": "bay_islands",
+      "name": "Bay Islands",
+      "category": "Region in the country guide",
+      "neighborhood": "Honduras",
+      "description": "Utila , Roatán , Guanaja , and the Hog Islands are a natural Caribbean paradise very popular for snorkeling and diving",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Honduras",
+        "region",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 16.316706,
+        "lng": -86.537481
+      }
+    },
+    {
+      "id": "copan",
+      "name": "Copán",
+      "category": "Region in the country guide",
+      "neighborhood": "Honduras",
+      "description": "one of the most impressive ruins of the Maya civilization, known for the quality of its sculpture",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Honduras",
+        "region",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 14.838603,
+        "lng": -89.156008
+      }
+    }
+  ],
+  "foods": [
+    {
+      "id": "baleadas",
+      "name": "baleadas",
+      "category": "Local food",
+      "description": "baleadas is listed as a local food in the cited cuisine reference. Recipes and ingredients vary by region and cook.",
+      "where_to_try": "Ask at local restaurants or markets; availability varies by region and season.",
+      "dietary_notes": "Ingredients and cross-contact vary by recipe and venue. Ask staff about allergens and preparation.",
+      "source_id": "sky_mate_editorial",
+      "image_asset": "assets/packages/guides/honduras/images/baleadas.webp",
+      "image_author": "Ser Amantio di Nicolao",
+      "image_license": "CC BY-SA 3.0",
+      "image_license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "image_source_url": "https://commons.wikimedia.org/wiki/File:Large_baleadas_(2)_with_knife_and_fork_on_foil.jpg",
+      "image_credit": "Ser Amantio di Nicolao, CC BY-SA 3.0; “Large baleadas (2) with knife and fork on foil.jpg” — https://commons.wikimedia.org/wiki/File:Large_baleadas_(2)_with_knife_and_fork_on_foil.jpg; license: https://creativecommons.org/licenses/by-sa/3.0"
+    },
+    {
+      "id": "sopa_de_caracol",
+      "name": "sopa de caracol",
+      "category": "Local food",
+      "description": "sopa de caracol is listed as a local food in the cited cuisine reference. Recipes and ingredients vary by region and cook.",
+      "where_to_try": "Ask at local restaurants or markets; availability varies by region and season.",
+      "dietary_notes": "Ingredients and cross-contact vary by recipe and venue. Ask staff about allergens and preparation.",
+      "source_id": "sky_mate_editorial"
+    },
+    {
+      "id": "pollo_chuco",
+      "name": "pollo chuco",
+      "category": "Local food",
+      "description": "pollo chuco is listed as a local food in the cited cuisine reference. Recipes and ingredients vary by region and cook.",
+      "where_to_try": "Ask at local restaurants or markets; availability varies by region and season.",
+      "dietary_notes": "Ingredients and cross-contact vary by recipe and venue. Ask staff about allergens and preparation.",
+      "source_id": "sky_mate_editorial"
+    },
+    {
+      "id": "yuca_con_chicharr_n",
+      "name": "yuca con chicharrón",
+      "category": "Local food",
+      "description": "yuca con chicharrón is listed as a local food in the cited cuisine reference. Recipes and ingredients vary by region and cook.",
+      "where_to_try": "Ask at local restaurants or markets; availability varies by region and season.",
+      "dietary_notes": "Ingredients and cross-contact vary by recipe and venue. Ask staff about allergens and preparation.",
+      "source_id": "sky_mate_editorial"
+    },
+    {
+      "id": "tamales",
+      "name": "tamales",
+      "category": "Local food",
+      "description": "tamales is listed as a local food in the cited cuisine reference. Recipes and ingredients vary by region and cook.",
+      "where_to_try": "Ask at local restaurants or markets; availability varies by region and season.",
+      "dietary_notes": "Ingredients and cross-contact vary by recipe and venue. Ask staff about allergens and preparation.",
+      "source_id": "sky_mate_editorial"
+    },
+    {
+      "id": "sopa_de_mondongo",
+      "name": "sopa de mondongo",
+      "category": "Local food",
+      "description": "sopa de mondongo is listed as a local food in the cited cuisine reference. Recipes and ingredients vary by region and cook.",
+      "where_to_try": "Ask at local restaurants or markets; availability varies by region and season.",
+      "dietary_notes": "Ingredients and cross-contact vary by recipe and venue. Ask staff about allergens and preparation.",
+      "source_id": "sky_mate_editorial"
+    },
+    {
+      "id": "pastelitos",
+      "name": "pastelitos",
+      "category": "Local food",
+      "description": "pastelitos is listed as a local food in the cited cuisine reference. Recipes and ingredients vary by region and cook.",
+      "where_to_try": "Ask at local restaurants or markets; availability varies by region and season.",
+      "dietary_notes": "Ingredients and cross-contact vary by recipe and venue. Ask staff about allergens and preparation.",
+      "source_id": "sky_mate_editorial"
+    },
+    {
+      "id": "horchata",
+      "name": "horchata",
+      "category": "Local food",
+      "description": "horchata is listed as a local food in the cited cuisine reference. Recipes and ingredients vary by region and cook.",
+      "where_to_try": "Ask at local restaurants or markets; availability varies by region and season.",
+      "dietary_notes": "Ingredients and cross-contact vary by recipe and venue. Ask staff about allergens and preparation.",
+      "source_id": "sky_mate_editorial"
+    }
+  ],
+  "phrases": [
+    {
+      "id": "phrase_ai_ay",
+      "category": "Travel basics",
+      "english": "ai, ay",
+      "translated": "like 'eye': baile",
+      "phonetic": "baile",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_ei_ey",
+      "category": "Travel basics",
+      "english": "ei, ey",
+      "translated": "like 'ay' in \"say\": reina, rey.",
+      "phonetic": "reina, rey",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_don_t_smoke",
+      "category": "Basics",
+      "english": "DON'T SMOKE",
+      "translated": "No fumar/fume",
+      "phonetic": "noh foo-MAHR/FOO-meh",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_leave_me_alone",
+      "category": "Problems",
+      "english": "Leave me alone",
+      "translated": "Déjame en paz.",
+      "phonetic": "DEH-hah-meh ehn PAHS",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_don_t_touch_me",
+      "category": "Problems",
+      "english": "Don't touch me!",
+      "translated": "¡No me toques!",
+      "phonetic": "noh meh TOH-kehs!",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_i_ll_call_the_police",
+      "category": "Problems",
+      "english": "I'll call the police",
+      "translated": "Llamaré a la policía.",
+      "phonetic": "yah-mah-REH ah lah poh-lee-SEE-ah",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_stop_thief",
+      "category": "Problems",
+      "english": "Stop! Thief!",
+      "translated": "¡Alto, ladrón!",
+      "phonetic": "AHL-toh, lah-DROHN!",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_i_need_help",
+      "category": "Problems",
+      "english": "I need help",
+      "translated": "Necesito ayuda.",
+      "phonetic": "neh-seh-SEE-toh ah-YOO-dah",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_it_s_an_emergency",
+      "category": "Problems",
+      "english": "It's an emergency",
+      "translated": "Es una emergencia.",
+      "phonetic": "ehs OO-nah eh-mehr-HEHN-syah",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_i_m_lost",
+      "category": "Problems",
+      "english": "I'm lost",
+      "translated": "Estoy perdido/a",
+      "phonetic": "ehs-TOY pehr-DEE-doh/dah",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_i_lost_my_purse_handbag",
+      "category": "Problems",
+      "english": "I lost my purse/handbag",
+      "translated": "Perdí mi bolsa/bolso/cartera.",
+      "phonetic": "pehr-DEE mee BOHL-sah / BOHL-soh / kahr-TEH-rah",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_i_lost_my_wallet",
+      "category": "Problems",
+      "english": "I lost my wallet",
+      "translated": "Perdí la cartera/billetera.",
+      "phonetic": "pehr-DEE lah kahr-TEH-rah / bee-yeh-TEH-rah",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    }
+  ],
+  "quizzes": [
+    {
+      "id": "honduras_country_quiz_v1",
+      "title": "Honduras Places and Phrases Quiz",
+      "difficulty": "easy",
+      "questions": [
+        {
+          "id": "honduras_q01",
+          "question": "Which destination is described this way: the capital and largest city of Honduras",
+          "options": [
+            "Tegucigalpa",
+            "La Ceiba",
+            "El Progreso",
+            "Comayagua"
+          ],
+          "correct_index": 0,
+          "explanation": "Tegucigalpa: the capital and largest city of Honduras"
+        },
+        {
+          "id": "honduras_q02",
+          "question": "Which destination is described this way: port city on Caribbean coast with great beaches and daily ferries to the Bay Islands",
+          "options": [
+            "Comayagua",
+            "La Ceiba",
+            "Gracias",
+            "Puerto Cortes"
+          ],
+          "correct_index": 1,
+          "explanation": "La Ceiba: port city on Caribbean coast with great beaches and daily ferries to the Bay Islands"
+        },
+        {
+          "id": "honduras_q03",
+          "question": "Which destination is described this way: located at a strategic crossroads where major highways towards Comayagua, San Pedro Sula and Tela all converge",
+          "options": [
+            "Comayagua",
+            "Puerto Cortes",
+            "El Progreso",
+            "San Pedro Sula"
+          ],
+          "correct_index": 2,
+          "explanation": "El Progreso: located at a strategic crossroads where major highways towards Comayagua, San Pedro Sula and Tela all converge"
+        },
+        {
+          "id": "honduras_q04",
+          "question": "Which destination is described this way: the former capital of the country is today a quiet colonial town with a beautiful cathedral, notable Spanish architecture and an historic town center",
+          "options": [
+            "Gracias",
+            "Puerto Cortes",
+            "Santa Rosa de Copán",
+            "Comayagua"
+          ],
+          "correct_index": 3,
+          "explanation": "Comayagua: the former capital of the country is today a quiet colonial town with a beautiful cathedral, notable Spanish architecture and an historic town center"
+        },
+        {
+          "id": "honduras_q05",
+          "question": "Which destination is described this way: a pleasant colonial mountain town; nearby Parque Celaque is home to the highest mountain in Honduras set among wonderful cloud forests",
+          "options": [
+            "Gracias",
+            "Puerto Cortes",
+            "San Pedro Sula",
+            "Santa Rosa de Copán"
+          ],
+          "correct_index": 0,
+          "explanation": "Gracias: a pleasant colonial mountain town; nearby Parque Celaque is home to the highest mountain in Honduras set among wonderful cloud forests"
+        },
+        {
+          "id": "honduras_q06",
+          "question": "Which destination is described this way: the main harbour town on the Caribbean coast",
+          "options": [
+            "Santa Rosa de Copán",
+            "Puerto Cortes",
+            "Tela",
+            "Cusuco National Park"
+          ],
+          "correct_index": 1,
+          "explanation": "Puerto Cortes: the main harbour town on the Caribbean coast"
+        },
+        {
+          "id": "honduras_q07",
+          "question": "Which destination is described this way: located in the Sula Valley in the northwest corner of the country, this is a major transportation and economic hub",
+          "options": [
+            "Santa Rosa de Copán",
+            "Cusuco National Park",
+            "San Pedro Sula",
+            "Bay Islands"
+          ],
+          "correct_index": 2,
+          "explanation": "San Pedro Sula: located in the Sula Valley in the northwest corner of the country, this is a major transportation and economic hub"
+        },
+        {
+          "id": "honduras_q08",
+          "question": "Which destination is described this way: temperate mountain city in the western part of the region, and the nearest place of any size to Copán",
+          "options": [
+            "Tela",
+            "Cusuco National Park",
+            "Copán",
+            "Santa Rosa de Copán"
+          ],
+          "correct_index": 3,
+          "explanation": "Santa Rosa de Copán: temperate mountain city in the western part of the region, and the nearest place of any size to Copán"
+        },
+        {
+          "id": "honduras_q09",
+          "question": "Which destination is described this way: an old city with a beautiful sandy coastline and is also home to the second largest humid tropical botanical garden for commercial plants in the world",
+          "options": [
+            "Tela",
+            "Cusuco National Park",
+            "Bay Islands",
+            "Copán"
+          ],
+          "correct_index": 0,
+          "explanation": "Tela: an old city with a beautiful sandy coastline and is also home to the second largest humid tropical botanical garden for commercial plants in the world"
+        },
+        {
+          "id": "honduras_q10",
+          "question": "Which destination is described this way: One of Honduras' most exotic destinations, Leaving from San Pedro Sula by a 4x4 trail into the dense cloud forest",
+          "options": [
+            "Copán",
+            "Cusuco National Park",
+            "Tegucigalpa",
+            "La Ceiba"
+          ],
+          "correct_index": 1,
+          "explanation": "Cusuco National Park: One of Honduras' most exotic destinations, Leaving from San Pedro Sula by a 4x4 trail into the dense cloud forest"
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "id": "fact_01",
+      "topic": "Country context",
+      "fact": "The word Honduras means \"depths\" in the Spanish language"
+    },
+    {
+      "id": "fact_02",
+      "topic": "Country context",
+      "fact": "During the first millennium, Honduras was inhabited by the Maya civilization in the western part and other Pre-Columbian Mesoamerican cultures in the rest. Columbus first explored the country in 1502, and Honduras became a Spanish colony. Honduras, with four other Central American nations, declared its independence from Spain on September 15, 1821 to form a federation of Central American states."
+    },
+    {
+      "id": "fact_03",
+      "topic": "Country context",
+      "fact": "In 1969, El Salvador invaded Honduras after Honduran landowners deported several thousand Salvadorans. Five thousand people ultimately died in what is called “the football war” because it broke out during a soccer game between the two countries. By threatening economic sanctions and military intervention, the Organization of American States (OAS) induced El Salvador to withdraw"
+    },
+    {
+      "id": "fact_04",
+      "topic": "Country context",
+      "fact": "After two and a half decades of mostly military rule, a freely elected civilian government came to power in 1982. During the 1980s, Honduras was a haven for the anti-Communist contras fighting the Sandinista government of Nicaragua and an ally to Salvadoran government forces fighting against leftist guerrillas"
+    },
+    {
+      "id": "fact_05",
+      "topic": "Country context",
+      "fact": "The country was devastated by Hurricane Mitch in 1998, which killed about 5,600 people and caused almost $1 billion in damage, seriously affecting the development of the country and its vital infrastructure"
+    },
+    {
+      "id": "fact_06",
+      "topic": "Country context",
+      "fact": "Honduras is hot and humid almost year-round. Temperatures vary by altitude rather than season. The average high temperature nationwide is 32°C (90°F) and the average low is 20°C (68°F). Temperatures are coolest in mountain areas"
+    },
+    {
+      "id": "fact_07",
+      "topic": "Country context",
+      "fact": "The Caribbean coast can experience a lot of rain, the heaviest being from September to February. In Tegucigalpa, the capital, the climate remains more temperate and the dry season takes place from December to May. The capital can get chilly between December and January when the temperature in the city hovers around 23°C (73°F)"
+    },
+    {
+      "id": "fact_08",
+      "topic": "Country context",
+      "fact": "Honduras consists of a mountainous interior with narrow coastal plains. The Pacific coast is short but the Caribbean coastline is long, including the virtually uninhabited eastern Mosquito Coast. The land experiences frequent, but generally mild, earthquakes. The highest point is Cerro Las Minas at 2,870 meters"
+    }
+  ],
+  "hotels": [
+    {
+      "id": "base_tegucigalpa",
+      "name": "Suggested base area: Tegucigalpa",
+      "neighborhood": "Tegucigalpa",
+      "tier": "Area suggestion, not a hotel listing",
+      "price_night": "Rates and availability vary by property; check providers directly.",
+      "description": "Tegucigalpa is one of the guide-listed cities to consider as a base. Compare location, transport and current reviews.",
+      "tips": "Verify current prices and availability with the property or booking provider."
+    },
+    {
+      "id": "base_la_ceiba",
+      "name": "Suggested base area: La Ceiba",
+      "neighborhood": "La Ceiba",
+      "tier": "Area suggestion, not a hotel listing",
+      "price_night": "Rates and availability vary by property; check providers directly.",
+      "description": "La Ceiba is one of the guide-listed cities to consider as a base. Compare location, transport and current reviews.",
+      "tips": "Verify current prices and availability with the property or booking provider."
+    },
+    {
+      "id": "base_el_progreso",
+      "name": "Suggested base area: El Progreso",
+      "neighborhood": "El Progreso",
+      "tier": "Area suggestion, not a hotel listing",
+      "price_night": "Rates and availability vary by property; check providers directly.",
+      "description": "El Progreso is one of the guide-listed cities to consider as a base. Compare location, transport and current reviews.",
+      "tips": "Verify current prices and availability with the property or booking provider."
+    }
+  ],
+  "airports": [],
+  "content_sources": [
+    {
+      "id": "wikivoyage_country",
+      "title": "Wikivoyage: Honduras country guide and revision history",
+      "publisher": "Wikivoyage contributors",
+      "url": "https://en.wikivoyage.org/wiki/Honduras",
+      "history_url": "https://en.wikivoyage.org/w/index.php?title=Honduras&action=history",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "changes_made": "Selected entries and descriptions were shortened and structured into an offline guide.",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "wikivoyage_phrasebook",
+      "title": "Wikivoyage phrasebook: Spanish phrasebook",
+      "publisher": "Wikivoyage contributors",
+      "url": "https://en.wikivoyage.org/wiki/Spanish_phrasebook",
+      "history_url": "https://en.wikivoyage.org/w/index.php?title=Spanish_phrasebook&action=history",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "changes_made": "Selected phrasebook entries were shortened and structured for offline use.",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "image_tegucigalpa",
+      "title": "Wikimedia Commons image: Tegucigalpa.JPG",
+      "publisher": "Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:Tegucigalpa.JPG",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "country_metadata_reference",
+      "title": "CountryInfo and pycountry reference data",
+      "publisher": "CountryInfo contributors; pycountry contributors",
+      "url": "https://github.com/porimol/countryinfo",
+      "history_url": "https://github.com/porimol/countryinfo/commits/main",
+      "license": "CountryInfo MIT; ISO reference values from pycountry",
+      "changes_made": "Country currency code, language code and timezone fields copied from packaged reference data; confirm before travel."
+    },
+    {
+      "id": "wikipedia_cuisine",
+      "title": "Wikipedia: Honduran cuisine",
+      "publisher": "Wikipedia contributors",
+      "url": "https://en.wikipedia.org/wiki/Honduran_cuisine",
+      "history_url": "https://en.wikipedia.org/w/index.php?title=Honduran_cuisine&action=history",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "changes_made": "Selected local dish names were structured for the offline guide.",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "image_baleadas",
+      "title": "Wikimedia Commons image: Large baleadas (2) with knife and fork on foil.jpg",
+      "publisher": "Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:Large_baleadas_(2)_with_knife_and_fork_on_foil.jpg",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "sky_mate_editorial",
+      "title": "SkyMate editorial food entries",
+      "publisher": "SkyMate",
+      "changes_made": "Original short food guide entries; descriptions avoid venue, price and recipe claims.",
+      "checked_on": "2026-12-10"
+    }
+  ]
+}

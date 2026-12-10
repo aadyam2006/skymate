@@ -1,0 +1,851 @@
+{
+  "manifest": {
+    "package_id": "ireland_en_v1",
+    "destination_id": "ireland",
+    "name": "Ireland",
+    "country": "Ireland",
+    "version": 3,
+    "schema_version": "1.0.0",
+    "created_at": "2026-12-10T00:00:00Z",
+    "size_bytes": 139264,
+    "checksum_sha256": "dbb42191d2e9c6e8199940dd1d7f041e3ed4d46fd5160381770518c41026f208",
+    "checksum_file": "ireland_en_v1.sqlite",
+    "coverage_scope": "country",
+    "capabilities": {
+      "offline_fts": true,
+      "offline_maps": true,
+      "audio_phrases": false
+    }
+  },
+  "overview": {
+    "tagline": "Atlantic coast, ancient heritage, lively towns and strong regional food traditions.",
+    "summary": "A country-level starter guide for the Republic of Ireland. It does not cover Northern Ireland, which is part of the United Kingdom and uses different local arrangements. Weather changes quickly, rural roads can be narrow, and distances across the country take time. English and Irish (Gaeilge) are official languages; this guide includes practical English and a few basic Gaeilge phrases.",
+    "currency": {
+      "name": "Euro",
+      "code": "EUR",
+      "symbol": "€",
+      "tipping_culture": "Tipping is discretionary and practices vary by venue. Check whether a service charge is already included; this guide does not prescribe a universal percentage."
+    },
+    "language": "English and Irish (Gaeilge) are official languages in the Republic of Ireland. English is widely used. Irish language use is strongest in Gaeltacht areas and varies by community; the short Gaeilge phrase list is introductory, not a fluency guide.",
+    "timezone": "Ireland uses Greenwich Mean Time in winter and Irish Standard Time in summer. Confirm local time and daylight-saving dates for travel.",
+    "emergency_numbers": {
+      "national_emergency": "112 or 999 (Police, Fire, Ambulance or Coast Guard)",
+      "note": "Use for an emergency requiring an immediate response."
+    },
+    "getting_around": "Rail, coach, local buses, ferries and driving connect destinations. Rural services may be limited; check current operator schedules and plan extra time for narrow roads, weather and island connections. Drive on the left.",
+    "travel_permits": "Entry requirements depend on nationality and trip details; check current Irish government guidance. Historic sites, parks, islands and coastal paths may have seasonal access rules, closures or reservations.",
+    "cultural_dos_and_donts": {
+      "dos": [
+        "Use a polite greeting and ask before photographing people or private property.",
+        "Check tide, wind and weather guidance before coastal walks.",
+        "Follow heritage-site and park notices and stay on marked trails.",
+        "Ask restaurant staff about ingredients, allergens and cross-contact.",
+        "Call 112 or 999 for emergencies; explain your exact location."
+      ],
+      "donts": [
+        "Do not confuse the Republic of Ireland with Northern Ireland; they are separate jurisdictions.",
+        "Do not approach cliff edges or cross safety barriers for photographs.",
+        "Do not assume a remote bus or ferry runs frequently; confirm the schedule.",
+        "Do not rely on old screenshots for opening hours, road conditions or access.",
+        "Do not treat Irish-language phrases as a substitute for local context or pronunciation."
+      ]
+    }
+  },
+  "landmarks": [
+    {
+      "id": "dublin",
+      "name": "Dublin city centre",
+      "category": "Capital city and cultural district",
+      "description": "A compact capital with museums, Georgian streets, parks, music and public transport connections.",
+      "neighborhood": "Dublin",
+      "coordinates": {
+        "lat": 53.3498,
+        "lng": -6.2603
+      },
+      "estimated_duration_hours": 3,
+      "tips": [
+        "Check venue opening times and public transport notices; book popular attractions ahead.",
+        "Check official access, opening and transport information before travelling."
+      ],
+      "tags": [
+        "Dublin",
+        "Capital city and cultural district"
+      ],
+      "source_id": "ireland_tourism",
+      "image_asset": "assets/packages/guides/ireland/images/dublin.webp",
+      "image_author": "James Allan",
+      "image_license": "CC BY-SA 2.0",
+      "image_license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+      "image_source_url": "https://commons.wikimedia.org/wiki/File:City_centre_pond_-_geograph.org.uk_-_2644463.jpg",
+      "image_credit": "James Allan, CC BY-SA 2.0; “City centre pond - geograph.org.uk - 2644463.jpg” — https://commons.wikimedia.org/wiki/File:City_centre_pond_-_geograph.org.uk_-_2644463.jpg; license: https://creativecommons.org/licenses/by-sa/2.0"
+    },
+    {
+      "id": "bru_na_boinne",
+      "name": "Brú na Bóinne",
+      "category": "Prehistoric archaeological landscape",
+      "description": "A UNESCO World Heritage landscape containing major prehistoric passage tombs, including Newgrange and Knowth.",
+      "neighborhood": "County Meath, Leinster",
+      "coordinates": {
+        "lat": 53.6947,
+        "lng": -6.475
+      },
+      "estimated_duration_hours": 3,
+      "tips": [
+        "Access to monuments is managed through the visitor centre; reserve official tours in advance.",
+        "Check official access, opening and transport information before travelling."
+      ],
+      "tags": [
+        "County Meath",
+        "Prehistoric archaeological landscape"
+      ],
+      "source_id": "unesco_ireland"
+    },
+    {
+      "id": "cliffs_moher",
+      "name": "Cliffs of Moher",
+      "category": "Atlantic sea cliffs",
+      "description": "A dramatic Atlantic coastline with marked visitor paths and exposed cliff-top conditions.",
+      "neighborhood": "County Clare, Munster",
+      "coordinates": {
+        "lat": 52.9715,
+        "lng": -9.4309
+      },
+      "estimated_duration_hours": 3,
+      "tips": [
+        "Check weather and path notices; stay behind barriers and avoid exposed edges in strong wind.",
+        "Check official access, opening and transport information before travelling."
+      ],
+      "tags": [
+        "County Clare",
+        "Atlantic sea cliffs"
+      ],
+      "source_id": "ireland_tourism"
+    },
+    {
+      "id": "galway",
+      "name": "Galway city",
+      "category": "West-coast city",
+      "description": "A west-coast city known for its harbour setting, arts, music and access to Connemara and the Aran Islands.",
+      "neighborhood": "County Galway, Connacht",
+      "coordinates": {
+        "lat": 53.2707,
+        "lng": -9.0568
+      },
+      "estimated_duration_hours": 3,
+      "tips": [
+        "Confirm ferry and bus schedules separately for islands and rural day trips.",
+        "Check official access, opening and transport information before travelling."
+      ],
+      "tags": [
+        "County Galway",
+        "West-coast city"
+      ],
+      "source_id": "ireland_tourism"
+    },
+    {
+      "id": "connemara",
+      "name": "Connemara National Park",
+      "category": "Mountain and bog landscape",
+      "description": "A protected landscape of mountains, bogs and walking routes; weather can shift rapidly.",
+      "neighborhood": "County Galway, Connacht",
+      "coordinates": {
+        "lat": 53.55,
+        "lng": -9.95
+      },
+      "estimated_duration_hours": 3,
+      "tips": [
+        "Check National Parks and Wildlife Service notices and choose a route for your fitness and conditions.",
+        "Check official access, opening and transport information before travelling."
+      ],
+      "tags": [
+        "County Galway",
+        "Mountain and bog landscape"
+      ],
+      "source_id": "ireland_tourism"
+    },
+    {
+      "id": "killarney",
+      "name": "Killarney National Park",
+      "category": "National park and lakes",
+      "description": "A park of lakes, woodland and mountain scenery near Killarney town.",
+      "neighborhood": "County Kerry, Munster",
+      "coordinates": {
+        "lat": 52.0167,
+        "lng": -9.55
+      },
+      "estimated_duration_hours": 3,
+      "tips": [
+        "Use marked routes and check current park and weather notices.",
+        "Check official access, opening and transport information before travelling."
+      ],
+      "tags": [
+        "County Kerry",
+        "National park and lakes"
+      ],
+      "source_id": "ireland_tourism"
+    },
+    {
+      "id": "ring_kerry",
+      "name": "Ring of Kerry",
+      "category": "Scenic touring route",
+      "description": "A long scenic route through the Iveragh Peninsula with coastal and inland stops.",
+      "neighborhood": "County Kerry, Munster",
+      "coordinates": {
+        "lat": 51.95,
+        "lng": -9.75
+      },
+      "estimated_duration_hours": 3,
+      "tips": [
+        "Plan driving time carefully; check road conditions and avoid blocking narrow roads.",
+        "Check official access, opening and transport information before travelling."
+      ],
+      "tags": [
+        "County Kerry",
+        "Scenic touring route"
+      ],
+      "source_id": "ireland_tourism"
+    },
+    {
+      "id": "rock_cashel",
+      "name": "Rock of Cashel",
+      "category": "Historic ecclesiastical site",
+      "description": "A prominent historic site on a limestone outcrop, with buildings spanning several periods.",
+      "neighborhood": "County Tipperary, Munster",
+      "coordinates": {
+        "lat": 52.5208,
+        "lng": -7.8903
+      },
+      "estimated_duration_hours": 3,
+      "tips": [
+        "Check official opening and conservation guidance before visiting.",
+        "Check official access, opening and transport information before travelling."
+      ],
+      "tags": [
+        "County Tipperary",
+        "Historic ecclesiastical site"
+      ],
+      "source_id": "ireland_tourism"
+    },
+    {
+      "id": "kilkenny",
+      "name": "Kilkenny Castle and Medieval Mile",
+      "category": "Castle and historic town",
+      "description": "A historic city route connecting the castle, cathedral and medieval streets.",
+      "neighborhood": "County Kilkenny, Leinster",
+      "coordinates": {
+        "lat": 52.6541,
+        "lng": -7.2448
+      },
+      "estimated_duration_hours": 3,
+      "tips": [
+        "Check castle tours and local pedestrian access; allow time for uneven paths.",
+        "Check official access, opening and transport information before travelling."
+      ],
+      "tags": [
+        "County Kilkenny",
+        "Castle and historic town"
+      ],
+      "source_id": "ireland_tourism"
+    },
+    {
+      "id": "cork",
+      "name": "Cork city and English Market",
+      "category": "City and food market",
+      "description": "A southern city with a historic covered market and river setting.",
+      "neighborhood": "County Cork, Munster",
+      "coordinates": {
+        "lat": 51.8985,
+        "lng": -8.4756
+      },
+      "estimated_duration_hours": 3,
+      "tips": [
+        "Check market opening days and current vendor hours.",
+        "Check official access, opening and transport information before travelling."
+      ],
+      "tags": [
+        "County Cork",
+        "City and food market"
+      ],
+      "source_id": "ireland_tourism"
+    },
+    {
+      "id": "skellig_michael",
+      "name": "Skellig Michael",
+      "category": "Island monastic site",
+      "description": "A remote island with an early monastic site and challenging sea access.",
+      "neighborhood": "County Kerry, Munster",
+      "coordinates": {
+        "lat": 51.77,
+        "lng": -10.54
+      },
+      "estimated_duration_hours": 3,
+      "tips": [
+        "Landing depends on sea and weather conditions; use licensed operators and follow heritage guidance.",
+        "Check official access, opening and transport information before travelling."
+      ],
+      "tags": [
+        "County Kerry",
+        "Island monastic site"
+      ],
+      "source_id": "unesco_ireland"
+    },
+    {
+      "id": "newgrange",
+      "name": "Newgrange",
+      "category": "Prehistoric passage tomb",
+      "description": "A Neolithic passage tomb within the Brú na Bóinne World Heritage property.",
+      "neighborhood": "County Meath, Leinster",
+      "coordinates": {
+        "lat": 53.6947,
+        "lng": -6.475
+      },
+      "estimated_duration_hours": 3,
+      "tips": [
+        "Entry is by managed visitor-centre transport and timed access; check official availability.",
+        "Check official access, opening and transport information before travelling."
+      ],
+      "tags": [
+        "County Meath",
+        "Prehistoric passage tomb"
+      ],
+      "source_id": "unesco_ireland"
+    }
+  ],
+  "foods": [
+    {
+      "id": "irish_stew",
+      "name": "Irish stew",
+      "category": "Stew",
+      "description": "A slow-cooked stew often made with lamb or mutton, potatoes and other vegetables; recipes vary.",
+      "where_to_try": "Pubs and restaurants; regional recipes differ.",
+      "dietary_notes": "Usually contains meat; ask about stock, gluten and preparation.",
+      "source_id": "visit_dublin_food",
+      "image_asset": "assets/packages/guides/ireland/images/irish_stew.webp",
+      "image_author": "charles Haynes",
+      "image_license": "CC BY-SA 2.0",
+      "image_license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+      "image_source_url": "https://commons.wikimedia.org/wiki/File:Irish_stew.jpg",
+      "image_credit": "charles Haynes, CC BY-SA 2.0; “Irish stew.jpg” — https://commons.wikimedia.org/wiki/File:Irish_stew.jpg; license: https://creativecommons.org/licenses/by-sa/2.0"
+    },
+    {
+      "id": "soda_bread",
+      "name": "Soda bread",
+      "category": "Bread",
+      "description": "A quick bread leavened with baking soda; brown and white versions are common.",
+      "where_to_try": "Bakeries, cafes and meals around the country.",
+      "dietary_notes": "Usually contains gluten and may contain dairy; check the recipe.",
+      "source_id": "visit_dublin_food"
+    },
+    {
+      "id": "seafood_chowder",
+      "name": "Seafood chowder",
+      "category": "Seafood soup",
+      "description": "A creamy soup with a changing mix of fish and shellfish depending on the kitchen.",
+      "where_to_try": "Coastal towns and seafood restaurants.",
+      "dietary_notes": "May contain fish, shellfish, dairy and gluten; ask about the exact ingredients.",
+      "source_id": "visit_dublin_food"
+    },
+    {
+      "id": "boxty",
+      "name": "Boxty",
+      "category": "Potato dish",
+      "description": "A traditional potato pancake with regional and family variations.",
+      "where_to_try": "Restaurants and food events, especially in western and northwestern regions.",
+      "dietary_notes": "May contain gluten, egg and dairy; confirm ingredients.",
+      "source_id": "visit_dublin_food"
+    },
+    {
+      "id": "coddle",
+      "name": "Dublin coddle",
+      "category": "One-pot dish",
+      "description": "A Dublin-associated stew commonly made with sausage, bacon, potatoes and onions.",
+      "where_to_try": "Traditional Dublin pubs and restaurants.",
+      "dietary_notes": "Contains pork and may contain gluten; ask about broth and preparation.",
+      "source_id": "visit_dublin_food"
+    },
+    {
+      "id": "colcannon",
+      "name": "Colcannon",
+      "category": "Potato and greens dish",
+      "description": "Mashed potato combined with cabbage or kale, often with butter or milk.",
+      "where_to_try": "Restaurants and seasonal menus.",
+      "dietary_notes": "Often contains dairy; ask about preparation.",
+      "source_id": "visit_dublin_food"
+    },
+    {
+      "id": "full_irish",
+      "name": "Full Irish breakfast",
+      "category": "Breakfast",
+      "description": "A cooked breakfast with components that vary by venue and region.",
+      "where_to_try": "Cafes, hotels and pubs serving breakfast.",
+      "dietary_notes": "May contain meat, egg, gluten and dairy; ask for ingredients and alternatives.",
+      "source_id": "visit_dublin_food"
+    },
+    {
+      "id": "black_pudding",
+      "name": "Black pudding",
+      "category": "Savoury sausage",
+      "description": "A blood sausage served in some breakfasts and regional dishes; recipes vary.",
+      "where_to_try": "Butchers, cafes and breakfast menus.",
+      "dietary_notes": "Contains meat and may contain gluten; check ingredients.",
+      "source_id": "visit_dublin_food"
+    },
+    {
+      "id": "smoked_salmon",
+      "name": "Irish smoked salmon",
+      "category": "Seafood",
+      "description": "Salmon cured or smoked by producers and served in varied ways.",
+      "where_to_try": "Restaurants, markets and food shops.",
+      "dietary_notes": "Contains fish; check preparation and cross-contact.",
+      "source_id": "visit_dublin_food"
+    },
+    {
+      "id": "apple_tart",
+      "name": "Apple tart",
+      "category": "Dessert",
+      "description": "A baked apple pastry or tart, often served with cream or custard.",
+      "where_to_try": "Bakeries and home-style menus.",
+      "dietary_notes": "Usually contains gluten and may contain dairy and egg.",
+      "source_id": "visit_dublin_food"
+    }
+  ],
+  "phrases": [
+    {
+      "id": "ie_phrase_01",
+      "category": "Irish (Gaeilge)",
+      "english": "Hello (Irish)",
+      "translated": "Dia dhuit",
+      "phonetic": "",
+      "context_tip": "A basic Irish greeting; pronunciation varies by dialect."
+    },
+    {
+      "id": "ie_phrase_02",
+      "category": "Irish (Gaeilge)",
+      "english": "Hello to a group (Irish)",
+      "translated": "Dia daoibh",
+      "phonetic": "",
+      "context_tip": "Plural greeting in Irish."
+    },
+    {
+      "id": "ie_phrase_03",
+      "category": "Irish (Gaeilge)",
+      "english": "Thank you (Irish)",
+      "translated": "Go raibh maith agat",
+      "phonetic": "",
+      "context_tip": "A common way to say thank you in Irish."
+    },
+    {
+      "id": "ie_phrase_04",
+      "category": "Irish (Gaeilge)",
+      "english": "Please (Irish)",
+      "translated": "Le do thoil",
+      "phonetic": "",
+      "context_tip": "A polite phrase in Irish."
+    },
+    {
+      "id": "ie_phrase_05",
+      "category": "Irish (Gaeilge)",
+      "english": "Goodbye (Irish)",
+      "translated": "Slán",
+      "phonetic": "",
+      "context_tip": "Common Irish farewell."
+    },
+    {
+      "id": "ie_phrase_06",
+      "category": "Irish (Gaeilge)",
+      "english": "Excuse me (Irish)",
+      "translated": "Gabh mo leithscéal",
+      "phonetic": "",
+      "context_tip": "Use to get attention or politely interrupt."
+    },
+    {
+      "id": "ie_phrase_07",
+      "category": "Irish (Gaeilge)",
+      "english": "Where is the toilet? (Irish)",
+      "translated": "Cá bhfuil an leithreas?",
+      "phonetic": "",
+      "context_tip": "Useful phrase; local pronunciation varies."
+    },
+    {
+      "id": "ie_phrase_08",
+      "category": "Irish (Gaeilge)",
+      "english": "I need help (Irish)",
+      "translated": "Tá cabhair uaim",
+      "phonetic": "",
+      "context_tip": "Use if you need assistance; in an emergency call 112 or 999."
+    },
+    {
+      "id": "ie_phrase_09",
+      "category": "English",
+      "english": "Good morning",
+      "translated": "Good morning",
+      "phonetic": "",
+      "context_tip": "English is widely used; a simple greeting works."
+    },
+    {
+      "id": "ie_phrase_10",
+      "category": "English",
+      "english": "Could I see the menu, please?",
+      "translated": "Could I see the menu, please?",
+      "phonetic": "",
+      "context_tip": "Useful in a cafe or restaurant."
+    },
+    {
+      "id": "ie_phrase_11",
+      "category": "English",
+      "english": "Does this contain shellfish?",
+      "translated": "Does this contain shellfish?",
+      "phonetic": "",
+      "context_tip": "Explain the allergy clearly and ask about cross-contact."
+    },
+    {
+      "id": "ie_phrase_12",
+      "category": "English",
+      "english": "Where is the bus stop?",
+      "translated": "Where is the bus stop?",
+      "phonetic": "",
+      "context_tip": "Ask for local route information."
+    }
+  ],
+  "quizzes": [
+    {
+      "id": "ireland_travel_quiz_v1",
+      "title": "Ireland Places, Food & Travel Basics",
+      "difficulty": "medium",
+      "questions": [
+        {
+          "id": "ie_q01",
+          "question": "What emergency numbers can be called in Ireland?",
+          "options": [
+            "112 or 999",
+            "911 only",
+            "101 only",
+            "000 only"
+          ],
+          "correct_index": 0,
+          "explanation": "The Irish Health Service Executive lists 112 and 999 for emergency services."
+        },
+        {
+          "id": "ie_q02",
+          "question": "What language is Gaeilge?",
+          "options": [
+            "Welsh",
+            "Irish",
+            "Scottish Gaelic",
+            "English"
+          ],
+          "correct_index": 1,
+          "explanation": "Gaeilge is the Irish language; Irish and English are official languages in the Republic."
+        },
+        {
+          "id": "ie_q03",
+          "question": "Where is Brú na Bóinne?",
+          "options": [
+            "County Cork",
+            "County Kerry",
+            "County Meath",
+            "County Galway"
+          ],
+          "correct_index": 2,
+          "explanation": "Brú na Bóinne is in County Meath."
+        },
+        {
+          "id": "ie_q04",
+          "question": "What should you do at the Cliffs of Moher?",
+          "options": [
+            "Leave marked paths",
+            "Approach cliff edges",
+            "Ignore wind notices",
+            "Stay behind safety barriers"
+          ],
+          "correct_index": 3,
+          "explanation": "The cliffs are exposed; follow path and weather safety notices."
+        },
+        {
+          "id": "ie_q05",
+          "question": "Which food is associated with Dublin?",
+          "options": [
+            "Coddle",
+            "Boxty only",
+            "Seafood chowder only",
+            "Soda farl"
+          ],
+          "correct_index": 0,
+          "explanation": "Coddle is commonly associated with Dublin, though recipes vary."
+        },
+        {
+          "id": "ie_q06",
+          "question": "What is boxty made primarily from?",
+          "options": [
+            "Seaweed",
+            "Potato",
+            "Oats only",
+            "Fish"
+          ],
+          "correct_index": 1,
+          "explanation": "Boxty is a traditional potato dish."
+        },
+        {
+          "id": "ie_q07",
+          "question": "What is a safe plan for Skellig Michael?",
+          "options": [
+            "Ignore weather",
+            "Assume boats always land",
+            "Use authorized operators and check sea conditions",
+            "Swim to the island"
+          ],
+          "correct_index": 2,
+          "explanation": "Landing is weather and sea dependent; licensed operators manage access."
+        },
+        {
+          "id": "ie_q08",
+          "question": "Which phrase means “thank you” in Irish?",
+          "options": [
+            "Cá bhfuil an leithreas?",
+            "Dia dhuit",
+            "Slán",
+            "Go raibh maith agat"
+          ],
+          "correct_index": 3,
+          "explanation": "Go raibh maith agat means thank you."
+        },
+        {
+          "id": "ie_q09",
+          "question": "Which national park is near Killarney?",
+          "options": [
+            "Killarney National Park",
+            "Connemara only",
+            "Phoenix Park",
+            "Glenveagh only"
+          ],
+          "correct_index": 0,
+          "explanation": "Killarney National Park is beside Killarney in County Kerry."
+        },
+        {
+          "id": "ie_q10",
+          "question": "What does “Slán” mean?",
+          "options": [
+            "Good morning",
+            "Goodbye",
+            "Please",
+            "Where is the bus?"
+          ],
+          "correct_index": 1,
+          "explanation": "Slán is a common Irish farewell."
+        },
+        {
+          "id": "ie_q11",
+          "question": "Why check rural transport schedules ahead?",
+          "options": [
+            "Schedules never change",
+            "Buses run every minute everywhere",
+            "Services can be limited",
+            "No transport exists"
+          ],
+          "correct_index": 2,
+          "explanation": "Rural and island connections can be infrequent or seasonal."
+        },
+        {
+          "id": "ie_q12",
+          "question": "What should you ask about if you have a food allergy?",
+          "options": [
+            "The landmark ticket desk",
+            "Only the dish name",
+            "Nothing",
+            "Ingredients and cross-contact"
+          ],
+          "correct_index": 3,
+          "explanation": "Ask venue staff directly and describe the allergy clearly."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "id": "ie_fact_01",
+      "topic": "Emergency",
+      "fact": "112 and 999 are the emergency numbers in the Republic of Ireland."
+    },
+    {
+      "id": "ie_fact_02",
+      "topic": "Jurisdiction",
+      "fact": "This guide covers the Republic of Ireland; Northern Ireland is part of the United Kingdom."
+    },
+    {
+      "id": "ie_fact_03",
+      "topic": "Languages",
+      "fact": "English and Irish (Gaeilge) are official languages in the Republic."
+    },
+    {
+      "id": "ie_fact_04",
+      "topic": "Geography",
+      "fact": "Travel across Ireland takes time; rural roads and coastal routes can be narrow or weather-exposed."
+    },
+    {
+      "id": "ie_fact_05",
+      "topic": "Heritage",
+      "fact": "Brú na Bóinne and Skellig Michael are UNESCO World Heritage properties."
+    },
+    {
+      "id": "ie_fact_06",
+      "topic": "Food",
+      "fact": "Irish menus reflect local produce, seafood and regional traditions; recipes vary."
+    },
+    {
+      "id": "ie_fact_07",
+      "topic": "Weather",
+      "fact": "Atlantic weather can change quickly, especially on exposed cliffs and mountain trails."
+    },
+    {
+      "id": "ie_fact_08",
+      "topic": "Transport",
+      "fact": "Check timetables for rural buses, ferries and seasonal visitor services."
+    }
+  ],
+  "hotels": [
+    {
+      "id": "ie_area_dublin",
+      "name": "Dublin and the east",
+      "neighborhood": "Dublin and the east",
+      "tier": "Area guide",
+      "price_night": "Compare current rates with providers",
+      "rating": null,
+      "airport_distance": "Confirm route and journey time for the exact address",
+      "nearest_transit": "Check current local operator information",
+      "description": "Urban base for museums, heritage sites and regional rail and coach connections.",
+      "tips": "Check timed entry, local transit and event notices."
+    },
+    {
+      "id": "ie_area_galway_clare",
+      "name": "Galway, Clare and the west",
+      "neighborhood": "Galway, Clare and the west",
+      "tier": "Area guide",
+      "price_night": "Compare current rates with providers",
+      "rating": null,
+      "airport_distance": "Confirm route and journey time for the exact address",
+      "nearest_transit": "Check current local operator information",
+      "description": "Base for Galway city, Connemara, the Burren and the Cliffs of Moher.",
+      "tips": "Check rural bus times, wind and coastal path notices."
+    },
+    {
+      "id": "ie_area_kerry",
+      "name": "Kerry and the southwest",
+      "neighborhood": "Kerry and the southwest",
+      "tier": "Area guide",
+      "price_night": "Compare current rates with providers",
+      "rating": null,
+      "airport_distance": "Confirm route and journey time for the exact address",
+      "nearest_transit": "Check current local operator information",
+      "description": "Base for Killarney, the Ring of Kerry and island excursions.",
+      "tips": "Plan drive times and check ferry and sea conditions."
+    },
+    {
+      "id": "ie_area_cork",
+      "name": "Cork and the south",
+      "neighborhood": "Cork and the south",
+      "tier": "Area guide",
+      "price_night": "Compare current rates with providers",
+      "rating": null,
+      "airport_distance": "Confirm route and journey time for the exact address",
+      "nearest_transit": "Check current local operator information",
+      "description": "Base for Cork city, coastal towns and regional food destinations.",
+      "tips": "Check local transport and seasonal opening schedules."
+    }
+  ],
+  "airports": [
+    {
+      "id": "ie_airport_dub",
+      "name": "Dublin Airport",
+      "code": "DUB",
+      "distance_to_center": "Route and journey time vary by traffic and exact destination.",
+      "express_train": "Check current airport bus and local transport schedules; not all airports have rail links.",
+      "taxi_estimate": "Use official airport taxi ranks or licensed providers; confirm destination and fare.",
+      "arrival_tips": "Confirm terminal and onward transport for Dublin before arrival."
+    },
+    {
+      "id": "ie_airport_ork",
+      "name": "Cork Airport",
+      "code": "ORK",
+      "distance_to_center": "Route and journey time vary by traffic and exact destination.",
+      "express_train": "Check current airport bus and local transport schedules; not all airports have rail links.",
+      "taxi_estimate": "Use official airport taxi ranks or licensed providers; confirm destination and fare.",
+      "arrival_tips": "Confirm terminal and onward transport for Cork before arrival."
+    },
+    {
+      "id": "ie_airport_snn",
+      "name": "Shannon Airport",
+      "code": "SNN",
+      "distance_to_center": "Route and journey time vary by traffic and exact destination.",
+      "express_train": "Check current airport bus and local transport schedules; not all airports have rail links.",
+      "taxi_estimate": "Use official airport taxi ranks or licensed providers; confirm destination and fare.",
+      "arrival_tips": "Confirm terminal and onward transport for Limerick and Clare before arrival."
+    },
+    {
+      "id": "ie_airport_noc",
+      "name": "Ireland West Airport Knock",
+      "code": "NOC",
+      "distance_to_center": "Route and journey time vary by traffic and exact destination.",
+      "express_train": "Check current airport bus and local transport schedules; not all airports have rail links.",
+      "taxi_estimate": "Use official airport taxi ranks or licensed providers; confirm destination and fare.",
+      "arrival_tips": "Confirm terminal and onward transport for Mayo and the west before arrival."
+    }
+  ],
+  "content_sources": [
+    {
+      "id": "ireland_tourism",
+      "title": "Tourism Ireland: Where to go in Ireland",
+      "url": "https://www.ireland.com/en-us/destinations/where-to-go/",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "discover_ireland",
+      "title": "Fáilte Ireland: Discover Ireland destinations",
+      "url": "https://www.discoverireland.ie/destinations",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "visit_dublin_food",
+      "title": "Visit Dublin: Irish food and ingredients",
+      "url": "https://www.visitdublin.com/guides/irish-food",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "hse_emergency",
+      "title": "Health Service Executive: Emergency care and 112/999",
+      "url": "https://www2.hse.ie/emergencies/when-to-call-112-or-999/",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "hse_irish_phrases",
+      "title": "Health Service Executive: Useful Irish words and phrases",
+      "url": "https://assets.hse.ie/media/documents/Useful_Irish_words_and_phrases.pdf",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "unesco_ireland",
+      "title": "UNESCO World Heritage Convention: Ireland",
+      "url": "https://whc.unesco.org/en/statesparties/ie",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "ireland_languages",
+      "title": "Tourism Ireland: Languages of Ireland",
+      "url": "https://www.ireland.com/en-dk/help-and-advice/practical-information/languages-of-ireland/",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "image_dublin",
+      "title": "Wikimedia Commons image: City centre pond - geograph.org.uk - 2644463.jpg",
+      "publisher": "Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:City_centre_pond_-_geograph.org.uk_-_2644463.jpg",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "image_irish_stew",
+      "title": "Wikimedia Commons image: Irish stew.jpg",
+      "publisher": "Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:Irish_stew.jpg",
+      "checked_on": "2026-12-10"
+    }
+  ]
+}

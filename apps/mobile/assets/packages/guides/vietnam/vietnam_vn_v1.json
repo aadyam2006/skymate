@@ -1,0 +1,649 @@
+{
+  "manifest": {
+    "package_id": "vietnam_vn_v1",
+    "destination_id": "vietnam",
+    "name": "Vietnam",
+    "country": "Vietnam",
+    "region": null,
+    "coverage_scope": "country",
+    "version": 3,
+    "schema_version": "1.0.0",
+    "created_at": "2026-12-10T00:00:00Z",
+    "size_bytes": 126976,
+    "checksum_sha256": "cb416332c397d77a12005a095306d4e43a433a865727b38f8d3daaa98d1511e9",
+    "checksum_file": "vietnam_vn_v1.sqlite",
+    "capabilities": {
+      "offline_fts": true,
+      "offline_maps": true,
+      "audio_phrases": false
+    }
+  },
+  "overview": {
+    "tagline": "A country-wide offline guide to Vietnam.",
+    "summary": "Explore major places, regional foods, useful language and cultural context across Vietnam; check current local details before setting out.",
+    "currency": {
+      "name": "Vietnamese đồng",
+      "code": "VND",
+      "symbol": "₫",
+      "tipping_culture": "Practices vary by place and service; check the bill and ask locally rather than assume a fixed percentage."
+    },
+    "language": "Vietnamese",
+    "timezone": "Vietnam Time (UTC+7).",
+    "emergency_numbers": {
+      "police": "113",
+      "fire": "114",
+      "ambulance": "115"
+    },
+    "cultural_dos_and_donts": {
+      "dos": [
+        "Dress respectfully at temples and memorials.",
+        "Ask permission before photographing people, homes or ceremonies.",
+        "Use licensed transport and allow time for busy traffic."
+      ],
+      "donts": [
+        "Do not assume one city represents the whole country.",
+        "Do not enter sacred, protected or private areas without permission.",
+        "Verify current opening and transport information locally."
+      ]
+    }
+  },
+  "landmarks": [
+    {
+      "id": "ha_long",
+      "name": "Ha Long Bay",
+      "neighborhood": "Quảng Ninh",
+      "category": "Marine landscape",
+      "description": "A seascape of limestone islands, sheltered bays and floating communities in northern Vietnam.",
+      "tips": [
+        "Use authorized operators and check weather-related boat advisories.",
+        "Access, hours and permits can change; verify with the official local operator."
+      ],
+      "tags": [
+        "Vietnam",
+        "Quảng Ninh",
+        "travel"
+      ],
+      "source_id": "official_tourism",
+      "image_asset": "assets/packages/guides/vietnam/images/ha_long.webp",
+      "image_author": "Syced",
+      "image_license": "CC0",
+      "image_license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "image_source_url": "https://commons.wikimedia.org/wiki/File:Ha_Long_bay_tourism_34.jpg",
+      "image_credit": "Syced, CC0; “Ha Long bay tourism 34.jpg” — https://commons.wikimedia.org/wiki/File:Ha_Long_bay_tourism_34.jpg; license: http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+    },
+    {
+      "id": "hoi_an",
+      "name": "Hoi An Ancient Town",
+      "neighborhood": "Quảng Nam",
+      "category": "Historic trading port",
+      "description": "A preserved riverside trading town with timber houses, assembly halls and lantern-lit streets.",
+      "tips": [
+        "Respect residents and check any old-town ticket rules.",
+        "Access, hours and permits can change; verify with the official local operator."
+      ],
+      "tags": [
+        "Vietnam",
+        "Quảng Nam",
+        "travel"
+      ],
+      "source_id": "official_tourism"
+    },
+    {
+      "id": "hue",
+      "name": "Complex of Hue Monuments",
+      "neighborhood": "Thừa Thiên Huế",
+      "category": "Imperial heritage",
+      "description": "A former imperial capital with a citadel, royal tombs and monuments along the Perfume River.",
+      "tips": [
+        "Sites are spread out; allow time for travel between them.",
+        "Access, hours and permits can change; verify with the official local operator."
+      ],
+      "tags": [
+        "Vietnam",
+        "Thừa Thiên Huế",
+        "travel"
+      ],
+      "source_id": "official_tourism"
+    },
+    {
+      "id": "phong_nha",
+      "name": "Phong Nha-Ke Bang National Park",
+      "neighborhood": "Quảng Bình",
+      "category": "Karst and cave landscape",
+      "description": "A protected landscape of limestone mountains, forests and extensive cave systems.",
+      "tips": [
+        "Use authorized cave operators; access varies with seasonal water levels.",
+        "Access, hours and permits can change; verify with the official local operator."
+      ],
+      "tags": [
+        "Vietnam",
+        "Quảng Bình",
+        "travel"
+      ],
+      "source_id": "official_tourism"
+    },
+    {
+      "id": "hanoi",
+      "name": "Hanoi Old Quarter",
+      "neighborhood": "Hanoi",
+      "category": "Historic neighborhood",
+      "description": "Market lanes near Hoàn Kiếm Lake reflect the capital’s layered history.",
+      "tips": [
+        "Cross traffic predictably and use marked crossings.",
+        "Access, hours and permits can change; verify with the official local operator."
+      ],
+      "tags": [
+        "Vietnam",
+        "Hanoi",
+        "travel"
+      ],
+      "source_id": "official_tourism"
+    },
+    {
+      "id": "ho_chi_minh",
+      "name": "Ho Chi Minh City",
+      "neighborhood": "Ho Chi Minh City",
+      "category": "Major city",
+      "description": "A southern metropolis with museums, markets, historic architecture and busy food culture.",
+      "tips": [
+        "Allow extra time for traffic and use licensed transport.",
+        "Access, hours and permits can change; verify with the official local operator."
+      ],
+      "tags": [
+        "Vietnam",
+        "Ho Chi Minh City",
+        "travel"
+      ],
+      "source_id": "official_tourism"
+    },
+    {
+      "id": "sapa",
+      "name": "Sa Pa and Hoàng Liên Sơn",
+      "neighborhood": "Lào Cai",
+      "category": "Mountain landscape",
+      "description": "A highland region of mountain trails, terraced fields and distinct community traditions.",
+      "tips": [
+        "Hire reputable local guides; ask before photographing people.",
+        "Access, hours and permits can change; verify with the official local operator."
+      ],
+      "tags": [
+        "Vietnam",
+        "Lào Cai",
+        "travel"
+      ],
+      "source_id": "official_tourism"
+    },
+    {
+      "id": "mekong",
+      "name": "Mekong Delta",
+      "neighborhood": "Southern Vietnam",
+      "category": "River delta",
+      "description": "A broad delta with canals, orchards, floating markets and rural settlements.",
+      "tips": [
+        "Market activity varies; confirm boat details locally.",
+        "Access, hours and permits can change; verify with the official local operator."
+      ],
+      "tags": [
+        "Vietnam",
+        "Southern Vietnam",
+        "travel"
+      ],
+      "source_id": "official_tourism"
+    },
+    {
+      "id": "my_son",
+      "name": "My Son Sanctuary",
+      "neighborhood": "Quảng Nam",
+      "category": "Cham heritage",
+      "description": "A group of Hindu temple ruins built by the Champa civilization in a forested valley.",
+      "tips": [
+        "Stay on marked paths and protect fragile brick structures.",
+        "Access, hours and permits can change; verify with the official local operator."
+      ],
+      "tags": [
+        "Vietnam",
+        "Quảng Nam",
+        "travel"
+      ],
+      "source_id": "official_tourism"
+    },
+    {
+      "id": "ninh_binh",
+      "name": "Trang An Landscape Complex",
+      "neighborhood": "Ninh Bình",
+      "category": "Karst cultural landscape",
+      "description": "A landscape of limestone peaks, waterways, caves and archaeological sites.",
+      "tips": [
+        "Wear sun protection and follow boat safety instructions.",
+        "Access, hours and permits can change; verify with the official local operator."
+      ],
+      "tags": [
+        "Vietnam",
+        "Ninh Bình",
+        "travel"
+      ],
+      "source_id": "official_tourism"
+    }
+  ],
+  "foods": [
+    {
+      "id": "pho",
+      "name": "Phở",
+      "category": "Regional food",
+      "description": "Noodle soup with regional broth and garnish variations.",
+      "where_to_try": "Breakfast shops and phở restaurants.",
+      "dietary_notes": "Broth may contain beef, chicken or fish sauce; ask about ingredients.",
+      "source_id": "official_tourism",
+      "image_asset": "assets/packages/guides/vietnam/images/pho.webp",
+      "image_author": "Andy Li",
+      "image_license": "CC0",
+      "image_license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "image_source_url": "https://commons.wikimedia.org/wiki/File:Tofu_noodle_soup_(Ph%E1%BB%9F_chay)_-_Pho_Hanoi_Authentic_2024-12-01.jpg",
+      "image_credit": "Andy Li, CC0; “Tofu noodle soup (Phở chay) - Pho Hanoi Authentic 2024-12-01.jpg” — https://commons.wikimedia.org/wiki/File:Tofu_noodle_soup_(Ph%E1%BB%9F_chay)_-_Pho_Hanoi_Authentic_2024-12-01.jpg; license: http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+    },
+    {
+      "id": "banh_mi",
+      "name": "Bánh mì",
+      "category": "Regional food",
+      "description": "A crisp baguette sandwich with variable meats, herbs, pickles and sauces.",
+      "where_to_try": "Bakeries and street-food shops.",
+      "dietary_notes": "Contains wheat; fillings may include egg or soy.",
+      "source_id": "official_tourism"
+    },
+    {
+      "id": "bun_cha",
+      "name": "Bún chả",
+      "category": "Regional food",
+      "description": "Grilled pork with rice noodles, herbs and dipping broth.",
+      "where_to_try": "Hanoi neighborhood eateries.",
+      "dietary_notes": "Pork-based; ask about fish sauce.",
+      "source_id": "official_tourism"
+    },
+    {
+      "id": "goi_cuon",
+      "name": "Gỏi cuốn",
+      "category": "Regional food",
+      "description": "Fresh rice-paper rolls with herbs, noodles and variable fillings.",
+      "where_to_try": "Restaurants and market stalls.",
+      "dietary_notes": "May contain shrimp, pork, peanuts or fish sauce.",
+      "source_id": "official_tourism"
+    },
+    {
+      "id": "cao_lau",
+      "name": "Cao lầu",
+      "category": "Regional food",
+      "description": "Hoi An noodles with greens, herbs and commonly pork.",
+      "where_to_try": "Hoi An eateries.",
+      "dietary_notes": "Usually contains pork and wheat.",
+      "source_id": "official_tourism"
+    },
+    {
+      "id": "bun_bo_hue",
+      "name": "Bún bò Huế",
+      "category": "Regional food",
+      "description": "A spicy beef noodle soup associated with central Vietnam.",
+      "where_to_try": "Huế restaurants and noodle shops.",
+      "dietary_notes": "Often spicy and may contain shrimp paste.",
+      "source_id": "official_tourism"
+    },
+    {
+      "id": "com_tam",
+      "name": "Cơm tấm",
+      "category": "Regional food",
+      "description": "Broken rice served with grilled pork and varied sides.",
+      "where_to_try": "Southern Vietnam restaurants.",
+      "dietary_notes": "Often includes pork, fish sauce and egg.",
+      "source_id": "official_tourism"
+    },
+    {
+      "id": "egg_coffee",
+      "name": "Cà phê trứng",
+      "category": "Regional food",
+      "description": "Vietnamese coffee with whipped egg-yolk and condensed-milk cream.",
+      "where_to_try": "Hanoi cafés.",
+      "dietary_notes": "Contains egg, dairy and coffee.",
+      "source_id": "official_tourism"
+    }
+  ],
+  "phrases": [
+    {
+      "id": "phrase_01",
+      "category": "Travel basics",
+      "english": "Hello",
+      "translated": "Xin chào",
+      "phonetic": "sin chow",
+      "context_tip": "Use a polite tone; point to the written phrase if pronunciation is difficult."
+    },
+    {
+      "id": "phrase_02",
+      "category": "Travel basics",
+      "english": "Thank you",
+      "translated": "Cảm ơn",
+      "phonetic": "gahm uhn",
+      "context_tip": "Use a polite tone; point to the written phrase if pronunciation is difficult."
+    },
+    {
+      "id": "phrase_03",
+      "category": "Travel basics",
+      "english": "Please",
+      "translated": "Làm ơn",
+      "phonetic": "lam uhn",
+      "context_tip": "Use a polite tone; point to the written phrase if pronunciation is difficult."
+    },
+    {
+      "id": "phrase_04",
+      "category": "Travel basics",
+      "english": "Excuse me",
+      "translated": "Xin lỗi",
+      "phonetic": "sin loy",
+      "context_tip": "Use a polite tone; point to the written phrase if pronunciation is difficult."
+    },
+    {
+      "id": "phrase_05",
+      "category": "Travel basics",
+      "english": "How much is this?",
+      "translated": "Cái này bao nhiêu tiền?",
+      "phonetic": "guy nai bow nyew tee-en",
+      "context_tip": "Use a polite tone; point to the written phrase if pronunciation is difficult."
+    },
+    {
+      "id": "phrase_06",
+      "category": "Travel basics",
+      "english": "Where is the restroom?",
+      "translated": "Nhà vệ sinh ở đâu?",
+      "phonetic": "nya veh sing uh dow",
+      "context_tip": "Use a polite tone; point to the written phrase if pronunciation is difficult."
+    },
+    {
+      "id": "phrase_07",
+      "category": "Travel basics",
+      "english": "Water, please",
+      "translated": "Cho tôi xin nước",
+      "phonetic": "cho toy sin nook",
+      "context_tip": "Use a polite tone; point to the written phrase if pronunciation is difficult."
+    },
+    {
+      "id": "phrase_08",
+      "category": "Travel basics",
+      "english": "Not spicy, please",
+      "translated": "Xin đừng cay",
+      "phonetic": "sin doong guy",
+      "context_tip": "Use a polite tone; point to the written phrase if pronunciation is difficult."
+    },
+    {
+      "id": "phrase_09",
+      "category": "Travel basics",
+      "english": "I have a food allergy",
+      "translated": "Tôi bị dị ứng thực phẩm",
+      "phonetic": "toy bee zee ung thook fum",
+      "context_tip": "Use a polite tone; point to the written phrase if pronunciation is difficult."
+    },
+    {
+      "id": "phrase_10",
+      "category": "Travel basics",
+      "english": "Can you help me?",
+      "translated": "Bạn giúp tôi được không?",
+      "phonetic": "ban zup toy duhk khom",
+      "context_tip": "Use a polite tone; point to the written phrase if pronunciation is difficult."
+    },
+    {
+      "id": "phrase_11",
+      "category": "Travel basics",
+      "english": "The bill, please",
+      "translated": "Tính tiền giúp tôi",
+      "phonetic": "ting tee-en zup toy",
+      "context_tip": "Use a polite tone; point to the written phrase if pronunciation is difficult."
+    },
+    {
+      "id": "phrase_12",
+      "category": "Travel basics",
+      "english": "Goodbye",
+      "translated": "Tạm biệt",
+      "phonetic": "tam bee-et",
+      "context_tip": "Use a polite tone; point to the written phrase if pronunciation is difficult."
+    }
+  ],
+  "quizzes": [
+    {
+      "id": "vietnam_country_quiz_v1",
+      "title": "Vietnam Travel and Places Quiz",
+      "difficulty": "easy",
+      "questions": [
+        {
+          "id": "vn_q01",
+          "question": "Which place is described as: A seascape of limestone islands, sheltered bays and floating communities in northern Vietnam.",
+          "options": [
+            "Ha Long Bay",
+            "Hoi An Ancient Town",
+            "Complex of Hue Monuments",
+            "Phong Nha-Ke Bang National Park"
+          ],
+          "correct_index": 0,
+          "explanation": "Ha Long Bay: A seascape of limestone islands, sheltered bays and floating communities in northern Vietnam."
+        },
+        {
+          "id": "vn_q02",
+          "question": "Which place is described as: A preserved riverside trading town with timber houses, assembly halls and lantern-lit streets.",
+          "options": [
+            "Phong Nha-Ke Bang National Park",
+            "Hoi An Ancient Town",
+            "Hanoi Old Quarter",
+            "Ho Chi Minh City"
+          ],
+          "correct_index": 1,
+          "explanation": "Hoi An Ancient Town: A preserved riverside trading town with timber houses, assembly halls and lantern-lit streets."
+        },
+        {
+          "id": "vn_q03",
+          "question": "Which place is described as: A former imperial capital with a citadel, royal tombs and monuments along the Perfume River.",
+          "options": [
+            "Phong Nha-Ke Bang National Park",
+            "Ho Chi Minh City",
+            "Complex of Hue Monuments",
+            "Sa Pa and Hoàng Liên Sơn"
+          ],
+          "correct_index": 2,
+          "explanation": "Complex of Hue Monuments: A former imperial capital with a citadel, royal tombs and monuments along the Perfume River."
+        },
+        {
+          "id": "vn_q04",
+          "question": "Which place is described as: A protected landscape of limestone mountains, forests and extensive cave systems.",
+          "options": [
+            "Hanoi Old Quarter",
+            "Ho Chi Minh City",
+            "Mekong Delta",
+            "Phong Nha-Ke Bang National Park"
+          ],
+          "correct_index": 3,
+          "explanation": "Phong Nha-Ke Bang National Park: A protected landscape of limestone mountains, forests and extensive cave systems."
+        },
+        {
+          "id": "vn_q05",
+          "question": "Which place is described as: Market lanes near Hoàn Kiếm Lake reflect the capital’s layered history.",
+          "options": [
+            "Hanoi Old Quarter",
+            "Ho Chi Minh City",
+            "Sa Pa and Hoàng Liên Sơn",
+            "Mekong Delta"
+          ],
+          "correct_index": 0,
+          "explanation": "Hanoi Old Quarter: Market lanes near Hoàn Kiếm Lake reflect the capital’s layered history."
+        },
+        {
+          "id": "vn_q06",
+          "question": "Which place is described as: A southern metropolis with museums, markets, historic architecture and busy food culture.",
+          "options": [
+            "Mekong Delta",
+            "Ho Chi Minh City",
+            "My Son Sanctuary",
+            "Trang An Landscape Complex"
+          ],
+          "correct_index": 1,
+          "explanation": "Ho Chi Minh City: A southern metropolis with museums, markets, historic architecture and busy food culture."
+        },
+        {
+          "id": "vn_q07",
+          "question": "Which place is described as: A highland region of mountain trails, terraced fields and distinct community traditions.",
+          "options": [
+            "Mekong Delta",
+            "Trang An Landscape Complex",
+            "Sa Pa and Hoàng Liên Sơn",
+            "Ha Long Bay"
+          ],
+          "correct_index": 2,
+          "explanation": "Sa Pa and Hoàng Liên Sơn: A highland region of mountain trails, terraced fields and distinct community traditions."
+        },
+        {
+          "id": "vn_q08",
+          "question": "Which place is described as: A broad delta with canals, orchards, floating markets and rural settlements.",
+          "options": [
+            "My Son Sanctuary",
+            "Trang An Landscape Complex",
+            "Hoi An Ancient Town",
+            "Mekong Delta"
+          ],
+          "correct_index": 3,
+          "explanation": "Mekong Delta: A broad delta with canals, orchards, floating markets and rural settlements."
+        },
+        {
+          "id": "vn_q09",
+          "question": "Which place is described as: A group of Hindu temple ruins built by the Champa civilization in a forested valley.",
+          "options": [
+            "My Son Sanctuary",
+            "Trang An Landscape Complex",
+            "Ha Long Bay",
+            "Hoi An Ancient Town"
+          ],
+          "correct_index": 0,
+          "explanation": "My Son Sanctuary: A group of Hindu temple ruins built by the Champa civilization in a forested valley."
+        },
+        {
+          "id": "vn_q10",
+          "question": "Which place is described as: A landscape of limestone peaks, waterways, caves and archaeological sites.",
+          "options": [
+            "Hoi An Ancient Town",
+            "Trang An Landscape Complex",
+            "Complex of Hue Monuments",
+            "Phong Nha-Ke Bang National Park"
+          ],
+          "correct_index": 1,
+          "explanation": "Trang An Landscape Complex: A landscape of limestone peaks, waterways, caves and archaeological sites."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "id": "fact_01",
+      "topic": "Places",
+      "fact": "Ha Long Bay is in Quảng Ninh: A seascape of limestone islands, sheltered bays and floating communities in northern Vietnam."
+    },
+    {
+      "id": "fact_02",
+      "topic": "Places",
+      "fact": "Hoi An Ancient Town is in Quảng Nam: A preserved riverside trading town with timber houses, assembly halls and lantern-lit streets."
+    },
+    {
+      "id": "fact_03",
+      "topic": "Places",
+      "fact": "Complex of Hue Monuments is in Thừa Thiên Huế: A former imperial capital with a citadel, royal tombs and monuments along the Perfume River."
+    },
+    {
+      "id": "fact_04",
+      "topic": "Places",
+      "fact": "Phong Nha-Ke Bang National Park is in Quảng Bình: A protected landscape of limestone mountains, forests and extensive cave systems."
+    },
+    {
+      "id": "fact_05",
+      "topic": "Places",
+      "fact": "Hanoi Old Quarter is in Hanoi: Market lanes near Hoàn Kiếm Lake reflect the capital’s layered history."
+    },
+    {
+      "id": "fact_06",
+      "topic": "Places",
+      "fact": "Ho Chi Minh City is in Ho Chi Minh City: A southern metropolis with museums, markets, historic architecture and busy food culture."
+    },
+    {
+      "id": "fact_07",
+      "topic": "Places",
+      "fact": "Sa Pa and Hoàng Liên Sơn is in Lào Cai: A highland region of mountain trails, terraced fields and distinct community traditions."
+    },
+    {
+      "id": "fact_08",
+      "topic": "Places",
+      "fact": "Mekong Delta is in Southern Vietnam: A broad delta with canals, orchards, floating markets and rural settlements."
+    }
+  ],
+  "hotels": [
+    {
+      "id": "base_1",
+      "name": "Suggested base area: Hanoi",
+      "neighborhood": "Hanoi",
+      "tier": "Area suggestion, not a hotel listing",
+      "price_night": "Rates vary by property; check providers directly.",
+      "description": "Hanoi can be a base for exploring this region; compare location, transit and recent reviews.",
+      "tips": "Confirm exact location, accessibility and cancellation terms before booking."
+    },
+    {
+      "id": "base_2",
+      "name": "Suggested base area: Da Nang",
+      "neighborhood": "Da Nang",
+      "tier": "Area suggestion, not a hotel listing",
+      "price_night": "Rates vary by property; check providers directly.",
+      "description": "Da Nang can be a base for exploring this region; compare location, transit and recent reviews.",
+      "tips": "Confirm exact location, accessibility and cancellation terms before booking."
+    },
+    {
+      "id": "base_3",
+      "name": "Suggested base area: Ho Chi Minh City",
+      "neighborhood": "Ho Chi Minh City",
+      "tier": "Area suggestion, not a hotel listing",
+      "price_night": "Rates vary by property; check providers directly.",
+      "description": "Ho Chi Minh City can be a base for exploring this region; compare location, transit and recent reviews.",
+      "tips": "Confirm exact location, accessibility and cancellation terms before booking."
+    }
+  ],
+  "airports": [
+    {
+      "id": "airport_1",
+      "name": "Noi Bai International Airport",
+      "code": "HAN",
+      "distance_to_center": "Journey time depends on destination city and route.",
+      "express_train": "Check current official airport and transit information.",
+      "taxi_estimate": "Use official airport taxi information; fares change.",
+      "arrival_tips": "Confirm terminal and transport information on the airport’s official site."
+    },
+    {
+      "id": "airport_2",
+      "name": "Tan Son Nhat International Airport",
+      "code": "SGN",
+      "distance_to_center": "Journey time depends on destination city and route.",
+      "express_train": "Check current official airport and transit information.",
+      "taxi_estimate": "Use official airport taxi information; fares change.",
+      "arrival_tips": "Confirm terminal and transport information on the airport’s official site."
+    }
+  ],
+  "content_sources": [
+    {
+      "id": "official_tourism",
+      "title": "Vietnam National Authority of Tourism",
+      "publisher": "Official tourism authority",
+      "url": "https://vietnam.travel/",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "image_ha_long",
+      "title": "Wikimedia Commons image: Ha Long bay tourism 34.jpg",
+      "publisher": "Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:Ha_Long_bay_tourism_34.jpg",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "image_pho",
+      "title": "Wikimedia Commons image: Tofu noodle soup (Phở chay) - Pho Hanoi Authentic 2024-12-01.jpg",
+      "publisher": "Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:Tofu_noodle_soup_(Ph%E1%BB%9F_chay)_-_Pho_Hanoi_Authentic_2024-12-01.jpg",
+      "checked_on": "2026-12-10"
+    }
+  ]
+}

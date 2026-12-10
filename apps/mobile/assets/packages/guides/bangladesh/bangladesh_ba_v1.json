@@ -1,0 +1,741 @@
+{
+  "manifest": {
+    "package_id": "bangladesh_ba_v1",
+    "destination_id": "bangladesh",
+    "name": "Bangladesh",
+    "country": "Bangladesh",
+    "region": null,
+    "coverage_scope": "country",
+    "version": 5,
+    "schema_version": "1.0.0",
+    "created_at": "2026-12-10T00:00:00Z",
+    "size_bytes": 135168,
+    "checksum_sha256": "83a8c0bdd965b902cebde15c4ad365d94b1bd935f88788eb9d7df2f43a688634",
+    "checksum_file": "bangladesh_ba_v1.sqlite",
+    "capabilities": {
+      "offline_fts": true,
+      "offline_maps": true,
+      "audio_phrases": false
+    },
+    "content_license": "CC BY-SA 4.0 for reused Wikivoyage text; see content_sources for attribution and history links."
+  },
+  "overview": {
+    "tagline": "Bangladesh: country-wide travel guide",
+    "summary": "The People's Republic of Bangladesh ( Bengali : গণপ্রজাতন্ত্রী বাংলাদেশ Goṇoprojātontrī Bānglādesh ) is a country in South Asia , on the edge of the Indian subcontinent. The country is endowed with pristine beaches, numerous archaeological sites, bustling markets, numerous sites of religious importance, forests, delicious food, and more importantly, hospitable and friendly people",
+    "currency": {
+      "name": "Taka",
+      "code": "BDT",
+      "symbol": "—",
+      "tipping_culture": "Tipping customs vary by service and region; check the bill and ask locally."
+    },
+    "language": "Bengali",
+    "timezone": "UTC+06:00",
+    "emergency_numbers": {},
+    "cultural_dos_and_donts": {
+      "dos": [
+        "The Bangladeshis are indirect communicators . They are tempered by the need to save face and they will avoid saying anything that could be construed as critical, judgmental, or offensive. One's point is normally expressed in a roundabout, courteous manner",
+        "The Bangladeshis value openness . It's not uncommon for Bangladeshis to communicate in long, rich, contexualised sentences. They try to not be boastful when communicating",
+        "The Bangladeshis are attentive listeners . They will not try to interrupt whatever you are saying. To not stand out like a sore thumb, you should not attempt to interrupt someone's conversation either",
+        "Direct personal questions are commonly asked. It's not uncommon for Bangladeshis to inquire about who you are, what your educational background is, and so on, but it is not appropriate to ask someone about their salary and profession"
+      ],
+      "donts": [
+        "The Bangladeshis respect their elders . As is the case in South Asia , Bangladesh is a hierarchical country, which means that respect is given to the elderly. It's commonly expected for the senior most person to make decisions in the business world. As",
+        "Do not refer to elders, strangers, or people in higher positions than you by their first names ; it is considered impolite. In some regions of the country, wives don't normally address their husbands by their first names",
+        "It would be wise to understand a little bit about Islam if you plan on staying in the country for long; in a country where more than 90% of the population adheres to Islam, religious identities tend to take preference over national identities",
+        "Always use your right hand when shaking hands, bringing something to someone, and so on. The left hand is considered unclean in Bangladesh. It would be considered impolite to use your left hand to offer something to someone"
+      ]
+    }
+  },
+  "landmarks": [
+    {
+      "id": "dhaka",
+      "name": "Dhaka",
+      "category": "City in the country guide",
+      "neighborhood": "Bangladesh",
+      "description": "the capital of Bangladesh and a booming metropolis",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Bangladesh",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 23.728889,
+        "lng": 90.394444
+      },
+      "image_asset": "assets/packages/guides/bangladesh/images/dhaka.webp",
+      "image_author": "Tanmoyswa",
+      "image_license": "CC BY-SA 4.0",
+      "image_license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "image_source_url": "https://commons.wikimedia.org/wiki/File:Dhaka_City_3.jpg",
+      "image_credit": "Tanmoyswa, CC BY-SA 4.0; “Dhaka City 3.jpg” — https://commons.wikimedia.org/wiki/File:Dhaka_City_3.jpg; license: https://creativecommons.org/licenses/by-sa/4.0"
+    },
+    {
+      "id": "barisal",
+      "name": "Barisal",
+      "category": "City in the country guide",
+      "neighborhood": "Bangladesh",
+      "description": "(Barishal) — southern city famous for growing paddy, floating markets and many rivers, best reached by a slow-paced and relaxing boat ride on the Rocket Steamer",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Bangladesh",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 22.7,
+        "lng": 90.366667
+      }
+    },
+    {
+      "id": "chittagong",
+      "name": "Chittagong",
+      "category": "City in the country guide",
+      "neighborhood": "Bangladesh",
+      "description": "(Chattogram) — a bustling commercial centre and the second largest international shipping port in the country just after Payra port",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Bangladesh",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 22.335,
+        "lng": 91.8325
+      }
+    },
+    {
+      "id": "jessore",
+      "name": "Jessore",
+      "category": "City in the country guide",
+      "neighborhood": "Bangladesh",
+      "description": "(Jashore) — a small town famous for Gur which is a form of cake-like molasses produced from the extract of date trees",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Bangladesh",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 23.166667,
+        "lng": 89.216667
+      }
+    },
+    {
+      "id": "khulna",
+      "name": "Khulna",
+      "category": "City in the country guide",
+      "neighborhood": "Bangladesh",
+      "description": "on the Rupsha river, famous for shrimp and a starting point for journeys into the Sundarbans",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Bangladesh",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 22.816667,
+        "lng": 89.55
+      }
+    },
+    {
+      "id": "mymensingh",
+      "name": "Mymensingh",
+      "category": "City in the country guide",
+      "neighborhood": "Bangladesh",
+      "description": "a historic city by the side of the Brahmaputra River. It has got a rich cultural and political history dating back more than 200 years",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Bangladesh",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 24.75,
+        "lng": 90.416667
+      }
+    },
+    {
+      "id": "rajshahi",
+      "name": "Rajshahi",
+      "category": "City in the country guide",
+      "neighborhood": "Bangladesh",
+      "description": "the Silk City",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Bangladesh",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 24.366667,
+        "lng": 88.6
+      }
+    },
+    {
+      "id": "rangpur",
+      "name": "Rangpur",
+      "category": "City in the country guide",
+      "neighborhood": "Bangladesh",
+      "description": "an important city in the north-west, with agriculture and trade",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Bangladesh",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 25.75,
+        "lng": 89.244444
+      }
+    },
+    {
+      "id": "sylhet",
+      "name": "Sylhet",
+      "category": "City in the country guide",
+      "neighborhood": "Bangladesh",
+      "description": "the largest city in Northeastern Bangladesh, known for the shrine of Sufi saint Hazrat Shahjalal, one of the holiest sites in the country",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Bangladesh",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 24.9,
+        "lng": 91.866667
+      }
+    },
+    {
+      "id": "bagerhat",
+      "name": "Bagerhat",
+      "category": "Region in the country guide",
+      "neighborhood": "Bangladesh",
+      "description": "An important historical centre and site of several historic mosques including the famous Shait Gumbad Masjid (Sixty Domed Mosque)",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Bangladesh",
+        "region",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 22.666667,
+        "lng": 89.8
+      }
+    },
+    {
+      "id": "cox_s_bazar",
+      "name": "Cox's Bazar",
+      "category": "Region in the country guide",
+      "neighborhood": "Bangladesh",
+      "description": "The country's premier beach destination, filled to the brim with boisterous Bangladeshi holiday makers and street vendors (hawkers). It is the world's longest natural coastline with 112 km (70 mi) of pristine unbroken sandy beach",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Bangladesh",
+        "region",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 21.583333,
+        "lng": 92.016667
+      }
+    },
+    {
+      "id": "padna_meghna_river_estuarine",
+      "name": "Padna Meghna River Estuarine",
+      "category": "Region in the country guide",
+      "neighborhood": "Bangladesh",
+      "description": "A low lying island in the Ganges",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Bangladesh",
+        "region",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 23.2579,
+        "lng": 90.6339
+      }
+    }
+  ],
+  "foods": [
+    {
+      "id": "hilsa",
+      "name": "Hilsa",
+      "category": "Local food",
+      "description": "Bangladesh is a seafood lover's paradise. Traditionally most of the country lives off of the once-bountiful freshwater river fish, especially the officially designated \"national fish\" . The Hilsa has a nice flavour but some may find the many fine bones difficult to manage; if you can master eating this fish, consider yourself on par with the locals in fish-eating and deboning expertise. Various recipes exist for",
+      "where_to_try": "Look for Hilsa at restaurants and markets in Bangladesh; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country",
+      "image_asset": "assets/packages/guides/bangladesh/images/hilsa.webp",
+      "image_author": "Rajeeb ( Marajozkee )",
+      "image_license": "CC BY-SA 4.0",
+      "image_license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "image_source_url": "https://commons.wikimedia.org/wiki/File:Hilsa_fish.jpg",
+      "image_credit": "Rajeeb ( Marajozkee ), CC BY-SA 4.0; “Hilsa fish.jpg” — https://commons.wikimedia.org/wiki/File:Hilsa_fish.jpg; license: https://creativecommons.org/licenses/by-sa/4.0"
+    },
+    {
+      "id": "dal",
+      "name": "Dal",
+      "category": "Local food",
+      "description": "is usually a given side dish or meal course for all households, even the poorest or most rural (who often cannot afford any other daily meal courses). Most Bangladeshi dal varies from its West Bengali counterpart, and even more so from its other Indian counterparts, primarily because it is more watery and less concentrated or spiced. An easy analogy would be that whereas most Indian dal is more like thick stew, most",
+      "where_to_try": "Look for Dal at restaurants and markets in Bangladesh; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "deem",
+      "name": "deem",
+      "category": "Local food",
+      "description": "Boiled eggs ( ) are a popular snack (Tk 10-15), and fresh fruit is abundant, such as bananas (Tk 5-7/each), apples (Chinese, Tk 100-150/kg), oranges, grapes, pomegranates and papayas. Delicious and diverse, mangoes (Tk 25-90/kg in summer) are very popular throughout Bangladesh",
+      "where_to_try": "Look for deem at restaurants and markets in Bangladesh; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "haji_biryani",
+      "name": "Haji biryani",
+      "category": "Local food",
+      "description": "Haji biryani is listed as a local food in the cited cuisine reference. Recipes and ingredients vary by region and cook.",
+      "where_to_try": "Ask at local restaurants or markets; availability varies by region and season.",
+      "dietary_notes": "Ingredients and cross-contact vary by recipe and venue. Ask staff about allergens and preparation.",
+      "source_id": "sky_mate_editorial"
+    },
+    {
+      "id": "kala_bhuna",
+      "name": "Kala bhuna",
+      "category": "Local food",
+      "description": "Kala bhuna is listed as a local food in the cited cuisine reference. Recipes and ingredients vary by region and cook.",
+      "where_to_try": "Ask at local restaurants or markets; availability varies by region and season.",
+      "dietary_notes": "Ingredients and cross-contact vary by recipe and venue. Ask staff about allergens and preparation.",
+      "source_id": "sky_mate_editorial"
+    },
+    {
+      "id": "ras_malai",
+      "name": "Ras malai",
+      "category": "Local food",
+      "description": "Ras malai is listed as a local food in the cited cuisine reference. Recipes and ingredients vary by region and cook.",
+      "where_to_try": "Ask at local restaurants or markets; availability varies by region and season.",
+      "dietary_notes": "Ingredients and cross-contact vary by recipe and venue. Ask staff about allergens and preparation.",
+      "source_id": "sky_mate_editorial"
+    },
+    {
+      "id": "roshogolla",
+      "name": "Roshogolla",
+      "category": "Local food",
+      "description": "Roshogolla is listed as a local food in the cited cuisine reference. Recipes and ingredients vary by region and cook.",
+      "where_to_try": "Ask at local restaurants or markets; availability varies by region and season.",
+      "dietary_notes": "Ingredients and cross-contact vary by recipe and venue. Ask staff about allergens and preparation.",
+      "source_id": "sky_mate_editorial"
+    },
+    {
+      "id": "seven_colour_tea",
+      "name": "Seven-colour tea",
+      "category": "Local food",
+      "description": "Seven-colour tea is listed as a local food in the cited cuisine reference. Recipes and ingredients vary by region and cook.",
+      "where_to_try": "Ask at local restaurants or markets; availability varies by region and season.",
+      "dietary_notes": "Ingredients and cross-contact vary by recipe and venue. Ask staff about allergens and preparation.",
+      "source_id": "sky_mate_editorial"
+    }
+  ],
+  "phrases": [
+    {
+      "id": "phrase_aw_oh",
+      "category": "Travel basics",
+      "english": "অ aw/oh",
+      "translated": "like British d aw n ( IPA : ɔ ) or like o pen",
+      "phonetic": " IPA : o ",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_ay_a",
+      "category": "Travel basics",
+      "english": "এ ে ay/a",
+      "translated": "between m a ke and b e d ( IPA : e ), or like c a t",
+      "phonetic": " IPA : æ ",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_k_h",
+      "category": "Travel basics",
+      "english": "খ k h",
+      "translated": "like sin kh ole",
+      "phonetic": " IPA : kʰ ",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_g_h",
+      "category": "Travel basics",
+      "english": "ঘ g h",
+      "translated": "like lo gh ouse",
+      "phonetic": " IPA : ɡʱ ",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_leave_me_alone",
+      "category": "Problems",
+      "english": "Leave me alone",
+      "translated": "আমাকে একা ছেড়ে দিন/দাও।",
+      "phonetic": "AH-mah-kay a-kah ch h ay-rray deen/dow",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_one_o_clock_am",
+      "category": "Problems",
+      "english": "one o'clock AM",
+      "translated": "রাত একটা",
+      "phonetic": "RAHT ack-ttah",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_second_s",
+      "category": "Problems",
+      "english": "_____ second(s)",
+      "translated": "_____ সেকেন্ড",
+      "phonetic": "_____ SAY-kayndd",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_minute_s",
+      "category": "Problems",
+      "english": "_____ minute(s)",
+      "translated": "_____ মিনিট",
+      "phonetic": "_____ MEE-neett",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_hour_s",
+      "category": "Problems",
+      "english": "_____ hour(s)",
+      "translated": "_____ ঘণ্টা",
+      "phonetic": "_____ G H AWN-ttah",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_day_s",
+      "category": "Problems",
+      "english": "_____ day(s)",
+      "translated": "_____ দিন",
+      "phonetic": "_____ deen",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_week_s",
+      "category": "Problems",
+      "english": "_____ week(s)",
+      "translated": "_____ সপ্তাহ/হপ্তা",
+      "phonetic": "_____ SHAWP-tah-hoh/HAWP-tah",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_month_s",
+      "category": "Problems",
+      "english": "_____ month(s)",
+      "translated": "_____ মাস",
+      "phonetic": "_____ MAHSH",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    }
+  ],
+  "quizzes": [
+    {
+      "id": "bangladesh_country_quiz_v1",
+      "title": "Bangladesh Places and Phrases Quiz",
+      "difficulty": "easy",
+      "questions": [
+        {
+          "id": "bangladesh_q01",
+          "question": "Which destination is described this way: the capital of Bangladesh and a booming metropolis",
+          "options": [
+            "Dhaka",
+            "Barisal",
+            "Chittagong",
+            "Jessore"
+          ],
+          "correct_index": 0,
+          "explanation": "Dhaka: the capital of Bangladesh and a booming metropolis"
+        },
+        {
+          "id": "bangladesh_q02",
+          "question": "Which destination is described this way: (Barishal) — southern city famous for growing paddy, floating markets and many rivers, best reached by a slow-paced and relaxing boat ride on the Rocket Steamer",
+          "options": [
+            "Jessore",
+            "Barisal",
+            "Khulna",
+            "Mymensingh"
+          ],
+          "correct_index": 1,
+          "explanation": "Barisal: (Barishal) — southern city famous for growing paddy, floating markets and many rivers, best reached by a slow-paced and relaxing boat ride on the Rocket Steamer"
+        },
+        {
+          "id": "bangladesh_q03",
+          "question": "Which destination is described this way: (Chattogram) — a bustling commercial centre and the second largest international shipping port in the country just after Payra port",
+          "options": [
+            "Jessore",
+            "Mymensingh",
+            "Chittagong",
+            "Rajshahi"
+          ],
+          "correct_index": 2,
+          "explanation": "Chittagong: (Chattogram) — a bustling commercial centre and the second largest international shipping port in the country just after Payra port"
+        },
+        {
+          "id": "bangladesh_q04",
+          "question": "Which destination is described this way: (Jashore) — a small town famous for Gur which is a form of cake-like molasses produced from the extract of date trees",
+          "options": [
+            "Khulna",
+            "Mymensingh",
+            "Rangpur",
+            "Jessore"
+          ],
+          "correct_index": 3,
+          "explanation": "Jessore: (Jashore) — a small town famous for Gur which is a form of cake-like molasses produced from the extract of date trees"
+        },
+        {
+          "id": "bangladesh_q05",
+          "question": "Which destination is described this way: on the Rupsha river, famous for shrimp and a starting point for journeys into the Sundarbans",
+          "options": [
+            "Khulna",
+            "Mymensingh",
+            "Rajshahi",
+            "Rangpur"
+          ],
+          "correct_index": 0,
+          "explanation": "Khulna: on the Rupsha river, famous for shrimp and a starting point for journeys into the Sundarbans"
+        },
+        {
+          "id": "bangladesh_q06",
+          "question": "Which destination is described this way: a historic city by the side of the Brahmaputra River. It has got a rich cultural and political history dating back more than 200 years",
+          "options": [
+            "Rangpur",
+            "Mymensingh",
+            "Sylhet",
+            "Bagerhat"
+          ],
+          "correct_index": 1,
+          "explanation": "Mymensingh: a historic city by the side of the Brahmaputra River. It has got a rich cultural and political history dating back more than 200 years"
+        },
+        {
+          "id": "bangladesh_q07",
+          "question": "Which destination is described this way: the Silk City",
+          "options": [
+            "Rangpur",
+            "Bagerhat",
+            "Rajshahi",
+            "Cox's Bazar"
+          ],
+          "correct_index": 2,
+          "explanation": "Rajshahi: the Silk City"
+        },
+        {
+          "id": "bangladesh_q08",
+          "question": "Which destination is described this way: an important city in the north-west, with agriculture and trade",
+          "options": [
+            "Sylhet",
+            "Bagerhat",
+            "Padna Meghna River Estuarine",
+            "Rangpur"
+          ],
+          "correct_index": 3,
+          "explanation": "Rangpur: an important city in the north-west, with agriculture and trade"
+        },
+        {
+          "id": "bangladesh_q09",
+          "question": "Which destination is described this way: the largest city in Northeastern Bangladesh, known for the shrine of Sufi saint Hazrat Shahjalal, one of the holiest sites in the country",
+          "options": [
+            "Sylhet",
+            "Bagerhat",
+            "Cox's Bazar",
+            "Padna Meghna River Estuarine"
+          ],
+          "correct_index": 0,
+          "explanation": "Sylhet: the largest city in Northeastern Bangladesh, known for the shrine of Sufi saint Hazrat Shahjalal, one of the holiest sites in the country"
+        },
+        {
+          "id": "bangladesh_q10",
+          "question": "Which destination is described this way: An important historical centre and site of several historic mosques including the famous Shait Gumbad Masjid (Sixty Domed Mosque)",
+          "options": [
+            "Padna Meghna River Estuarine",
+            "Bagerhat",
+            "Dhaka",
+            "Barisal"
+          ],
+          "correct_index": 1,
+          "explanation": "Bagerhat: An important historical centre and site of several historic mosques including the famous Shait Gumbad Masjid (Sixty Domed Mosque)"
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "id": "fact_01",
+      "topic": "Country context",
+      "fact": "On land it is nearly completely surrounded by India , but it also has a coast and a short land border with Myanmar"
+    },
+    {
+      "id": "fact_02",
+      "topic": "Country context",
+      "fact": "Bangladesh ( Bengali : BAHNG-lah-daysh ) is one of the most ethnically homogeneous countries in the world, with Bengalis making up 98% of the population. It has the world's highest population density (excepting microstates such as city-states). The country has one of the largest Muslim populations in the world; nine Bangladeshis out of ten are Sunni Muslims"
+    },
+    {
+      "id": "fact_03",
+      "topic": "Country context",
+      "fact": "The country is part of the larger region of Bengal . In the partition of India in 1947, after independence from the British Raj , East Bengal became a part of Pakistan . In 1971, it became the independent country of Bangladesh. West Bengal belongs to India"
+    },
+    {
+      "id": "fact_04",
+      "topic": "Country context",
+      "fact": "The word \"Bangladesh\" literally means \"Land of Bengal\" or \"Bengal Country\". The exact origin of the words \"Bangla\" and \"Bengal\" is uncertain (see Bengal#Name )"
+    },
+    {
+      "id": "fact_05",
+      "topic": "Country context",
+      "fact": "The country is officially known as the \"People's Republic of Bangladesh\". Although the term \"People's Republic\" is commonly associated with communist states, Bangladesh is not a communist country. The term was adopted primarily because Bangladesh gained its independence through a revolutionary struggle"
+    },
+    {
+      "id": "fact_06",
+      "topic": "Country context",
+      "fact": "The region's history goes as far back as 1500 BC , the Chalcolithic period, and the area has long been known as a melting pot of various cultures and civilisations"
+    },
+    {
+      "id": "fact_07",
+      "topic": "Country context",
+      "fact": "The ancient history of Bangladesh began with settled agricultural communities during the Chalcolithic period. Early Dravidian, Austroasiatic, and Tibeto-Burman groups thrived on the fertile plains of the Ganges-Brahmaputra Delta. By the 4th century BCE, these scattered tribal networks evolved into the powerful Hindu Gangaridai Kingdom. Roman and Greek historians, including Ptolemy, documented"
+    },
+    {
+      "id": "fact_08",
+      "topic": "Country context",
+      "fact": "As the region grew, its strategic coastal location turned it into a hub for maritime trade. The area was absorbed into the Maurya Empire under Emperor Ashoka, establishing Buddhism in the region. After the Mauryas collapsed, Bengal fragmented into prosperous local kingdoms like Vanga, Samatata, and Pundravardhana. By the 4th century CE, the Gupta Empire took control, bringing a major revival of"
+    }
+  ],
+  "hotels": [
+    {
+      "id": "base_dhaka",
+      "name": "Suggested base area: Dhaka",
+      "neighborhood": "Dhaka",
+      "tier": "Area suggestion, not a hotel listing",
+      "price_night": "Rates and availability vary by property; check providers directly.",
+      "description": "Dhaka is one of the guide-listed cities to consider as a base. Compare location, transport and current reviews.",
+      "tips": "Verify current prices and availability with the property or booking provider."
+    },
+    {
+      "id": "base_barisal",
+      "name": "Suggested base area: Barisal",
+      "neighborhood": "Barisal",
+      "tier": "Area suggestion, not a hotel listing",
+      "price_night": "Rates and availability vary by property; check providers directly.",
+      "description": "Barisal is one of the guide-listed cities to consider as a base. Compare location, transport and current reviews.",
+      "tips": "Verify current prices and availability with the property or booking provider."
+    },
+    {
+      "id": "base_chittagong",
+      "name": "Suggested base area: Chittagong",
+      "neighborhood": "Chittagong",
+      "tier": "Area suggestion, not a hotel listing",
+      "price_night": "Rates and availability vary by property; check providers directly.",
+      "description": "Chittagong is one of the guide-listed cities to consider as a base. Compare location, transport and current reviews.",
+      "tips": "Verify current prices and availability with the property or booking provider."
+    }
+  ],
+  "airports": [],
+  "content_sources": [
+    {
+      "id": "wikivoyage_country",
+      "title": "Wikivoyage: Bangladesh country guide and revision history",
+      "publisher": "Wikivoyage contributors",
+      "url": "https://en.wikivoyage.org/wiki/Bangladesh",
+      "history_url": "https://en.wikivoyage.org/w/index.php?title=Bangladesh&action=history",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "changes_made": "Selected entries and descriptions were shortened and structured into an offline guide.",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "wikivoyage_phrasebook",
+      "title": "Wikivoyage phrasebook: Bengali phrasebook",
+      "publisher": "Wikivoyage contributors",
+      "url": "https://en.wikivoyage.org/wiki/Bengali_phrasebook",
+      "history_url": "https://en.wikivoyage.org/w/index.php?title=Bengali_phrasebook&action=history",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "changes_made": "Selected phrasebook entries were shortened and structured for offline use.",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "image_dhaka",
+      "title": "Wikimedia Commons image: Dhaka City 3.jpg",
+      "publisher": "Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:Dhaka_City_3.jpg",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "image_hilsa",
+      "title": "Wikimedia Commons image: Hilsa fish.jpg",
+      "publisher": "Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:Hilsa_fish.jpg",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "country_metadata_reference",
+      "title": "CountryInfo and pycountry reference data",
+      "publisher": "CountryInfo contributors; pycountry contributors",
+      "url": "https://github.com/porimol/countryinfo",
+      "history_url": "https://github.com/porimol/countryinfo/commits/main",
+      "license": "CountryInfo MIT; ISO reference values from pycountry",
+      "changes_made": "Country currency code, language code and timezone fields copied from packaged reference data; confirm before travel."
+    },
+    {
+      "id": "wikipedia_cuisine",
+      "title": "Wikipedia: Bangladeshi cuisine",
+      "publisher": "Wikipedia contributors",
+      "url": "https://en.wikipedia.org/wiki/Bangladeshi_cuisine",
+      "history_url": "https://en.wikipedia.org/w/index.php?title=Bangladeshi_cuisine&action=history",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "changes_made": "Selected local dish names were structured for the offline guide.",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "sky_mate_editorial",
+      "title": "SkyMate editorial food entries",
+      "publisher": "SkyMate",
+      "changes_made": "Original short food guide entries; descriptions avoid venue, price and recipe claims.",
+      "checked_on": "2026-12-10"
+    }
+  ]
+}

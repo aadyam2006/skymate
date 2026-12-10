@@ -1,0 +1,691 @@
+{
+  "manifest": {
+    "package_id": "tokyo_jp_v1",
+    "destination_id": "tokyo",
+    "name": "Tokyo",
+    "country": "Japan",
+    "version": 6,
+    "schema_version": "1.0.0",
+    "created_at": "2026-11-19T10:00:00Z",
+    "size_bytes": 131072,
+    "checksum_sha256": "b12ce8003063626efd6cf64c06202689c8cb49b3f6db6f9cb9389a2630938cc9",
+    "capabilities": {
+      "offline_fts": true,
+      "offline_slm_rag": true,
+      "offline_maps": false,
+      "audio_phrases": false
+    },
+    "checksum_file": "tokyo_jp_v1.sqlite",
+    "coverage_scope": "city"
+  },
+  "overview": {
+    "tagline": "The neon-lit metropolis where ancient tradition embraces the futuristic horizon.",
+    "summary": "Tokyo, the capital of Japan, seamlessly blends hyper-modern skyscrapers, neon alleys, and robotics with serene centuries-old Shinto shrines and historic temples. It is globally renowned for world-class gastronomy, pristine train transit, and distinct cultural sub-districts.",
+    "currency": {
+      "name": "Japanese Yen",
+      "code": "JPY",
+      "symbol": "¥",
+      "tipping_culture": "No tipping. In Japanese culture, excellent service is the standard and tipping can be considered rude or confusing."
+    },
+    "language": "Japanese",
+    "timezone": "JST (UTC+9)",
+    "climate_by_season": {
+      "spring": "Mild and pleasant (15°C - 20°C). Cherry blossoms (sakura) bloom late March to early April.",
+      "summer": "Hot and humid (28°C - 35°C) with occasional typhoons.",
+      "autumn": "Crisp and colorful (15°C - 22°C). Vibrant autumn foliage (koyo) through November.",
+      "winter": "Chilly and sunny (5°C - 12°C). Rare snowfall, bright blue skies."
+    },
+    "emergency_numbers": {
+      "police": "110",
+      "ambulance": "119",
+      "tourist_helpline": "+81-3-3201-3331 (Japan Visitor Hotline)"
+    },
+    "cultural_dos_and_donts": {
+      "dos": [
+        "Stand on the left side of escalators in Tokyo (walk on the right).",
+        "Keep your phone on silent mode ('manner mode') on trains and avoid taking calls.",
+        "Carry a small bag for your trash—public trash cans are rare, so people carry waste home.",
+        "Keep conversations quiet on public transport and follow priority-seat signs.",
+        "Carry a small bag for rubbish when public bins are not available."
+      ],
+      "donts": [
+        "Do not stick chopsticks vertically into a bowl of rice (resembles funeral incense rituals).",
+        "Do not walk and eat at the same time in busy public streets; consume food near the shop where you bought it.",
+        "Do not wear shoes inside traditional tatami rooms or temples.",
+        "Do not take photos where signs prohibit it, including some shops and shrines.",
+        "Do not leave luggage unattended in stations or public spaces."
+      ]
+    },
+    "best_time_to_visit": "Spring and autumn are often comfortable; summer is hot and humid.",
+    "getting_around": "Rail and metro networks are extensive; check your route and station exit.",
+    "local_payment_tip": "IC cards and contactless options vary by operator; check station guidance."
+  },
+  "landmarks": [
+    {
+      "id": "sensoji_temple",
+      "name": "Sensō-ji Temple",
+      "local_name": "浅草寺",
+      "category": "Historical & Religious",
+      "neighborhood": "Asakusa",
+      "description": "Tokyo's oldest and most significant Buddhist temple, dedicated to Kannon Bodhisattva, originally founded in 645 AD. The iconic Kaminarimon (Thunder Gate) with its colossal red lantern leads into the Nakamise shopping street.",
+      "coordinates": {
+        "lat": 35.714765,
+        "lng": 139.796655
+      },
+      "estimated_duration_hours": 1.5,
+      "tips": [
+        "Visit early in the morning (before 8 AM) or after sunset to avoid crowds.",
+        "Draw an Omikuji (paper fortune) for ¥100. If bad luck, tie it to the wire rack to leave the misfortune behind."
+      ],
+      "tags": [
+        "history",
+        "temple",
+        "culture",
+        "free",
+        "photography"
+      ],
+      "image_asset": "assets/packages/guides/tokyo/images/sensoji-pagoda.jpg",
+      "visitor_attributes": {
+        "best_time_to_visit": "Early morning",
+        "time_needed": "About 1.5 hours; allow extra time for queues and walking.",
+        "planning_note": "Check the official venue’s latest opening, access, and ticket information.",
+        "photography_tip": "Visit early in the morning (before 8 AM) or after sunset to avoid crowds."
+      }
+    },
+    {
+      "id": "shibuya_crossing",
+      "name": "Shibuya Scramble Crossing",
+      "local_name": "渋谷スクランブル交差点",
+      "category": "Modern & Urban",
+      "neighborhood": "Shibuya",
+      "description": "Reputedly the busiest pedestrian intersection in the world, with up to 3,000 people crossing simultaneously during peak times under towering digital video screens.",
+      "coordinates": {
+        "lat": 35.6595,
+        "lng": 139.7005
+      },
+      "estimated_duration_hours": 1,
+      "tips": [
+        "Best overhead views are from Shibuya Sky observation deck or the second floor of the Tsutaya building.",
+        "Visit the bronze statue of Hachiko, the famously loyal Akita dog, right outside Shibuya Station Hachiko Exit."
+      ],
+      "tags": [
+        "iconic",
+        "urban",
+        "nightlife",
+        "photography",
+        "shopping"
+      ],
+      "visitor_attributes": {
+        "best_time_to_visit": "After dark",
+        "time_needed": "About 1 hours; allow extra time for queues and walking.",
+        "planning_note": "Check the official venue’s latest opening, access, and ticket information.",
+        "photography_tip": "Best overhead views are from Shibuya Sky observation deck or the second floor of the Tsutaya building."
+      },
+      "image_asset": "assets/packages/guides/tokyo/images/guide_shibuya_crossing.jpg",
+      "image_credit": "David Kernan · CC BY 4.0 · Wikimedia Commons",
+      "image_source": "https://commons.wikimedia.org/wiki/File:Shibuya_Crossing,_Aerial.jpg",
+      "image_license": "CC BY 4.0"
+    },
+    {
+      "id": "meiji_shrine",
+      "name": "Meiji Jingu Shrine",
+      "local_name": "明治神宮",
+      "category": "Historical & Religious",
+      "neighborhood": "Harajuku / Shibuya",
+      "description": "A tranquil Shinto shrine dedicated to Emperor Meiji and Empress Shoken, nestled within a 170-acre evergreen forest of over 100,000 trees donated from all over Japan.",
+      "coordinates": {
+        "lat": 35.6764,
+        "lng": 139.6993
+      },
+      "estimated_duration_hours": 2,
+      "tips": [
+        "Wash your hands and mouth at the Temizuya water pavilion before entering the main shrine grounds.",
+        "Combine this with a walk down youthful Takeshita Street right across Harajuku Station."
+      ],
+      "tags": [
+        "nature",
+        "shrine",
+        "tranquil",
+        "spiritual",
+        "culture"
+      ],
+      "visitor_attributes": {
+        "best_time_to_visit": "Morning",
+        "time_needed": "About 2 hours; allow extra time for queues and walking.",
+        "planning_note": "Check the official venue’s latest opening, access, and ticket information.",
+        "photography_tip": "Wash your hands and mouth at the Temizuya water pavilion before entering the main shrine grounds."
+      },
+      "image_asset": "assets/packages/guides/tokyo/images/guide_meiji_shrine.jpg",
+      "image_credit": "MediaByPanda · CC BY-SA 4.0 · Wikimedia Commons",
+      "image_source": "https://commons.wikimedia.org/wiki/File:Meiji_Jingu_Shrine_Tokyo_Japan.jpg",
+      "image_license": "CC BY-SA 4.0"
+    },
+    {
+      "id": "akihabara_electric_town",
+      "name": "Akihabara Electric Town",
+      "local_name": "秋葉原",
+      "category": "Entertainment & Pop Culture",
+      "neighborhood": "Akihabara",
+      "description": "The world epicenter of anime, manga, gaming, electronic hobbyists, and maid cafes. Multistory arcades and retro-computing stores fill the brightly colored avenues.",
+      "coordinates": {
+        "lat": 35.6983,
+        "lng": 139.7731
+      },
+      "estimated_duration_hours": 3,
+      "tips": [
+        "Radio Kaikan and Mandarake Complex are treasure troves for rare figurines and retro gaming consoles.",
+        "On Sunday afternoons, the main street (Chuo-dori) is closed to motor traffic for pedestrians."
+      ],
+      "tags": [
+        "anime",
+        "gaming",
+        "electronics",
+        "shopping",
+        "subculture"
+      ],
+      "image_asset": "assets/packages/guides/tokyo/images/akihabara-night.jpg",
+      "visitor_attributes": {
+        "best_time_to_visit": "Afternoon",
+        "time_needed": "About 3 hours; allow extra time for queues and walking.",
+        "planning_note": "Check the official venue’s latest opening, access, and ticket information.",
+        "photography_tip": "Radio Kaikan and Mandarake Complex are treasure troves for rare figurines and retro gaming consoles."
+      }
+    },
+    {
+      "id": "tsukiji_outer_market",
+      "name": "Tsukiji Outer Market",
+      "local_name": "築地場外市場",
+      "category": "Food & Market",
+      "neighborhood": "Chuo",
+      "description": "A bustling labyrinth of narrow alleys packed with street vendors, sushi stalls, wholesale seafood merchants, and kitchenware artisans.",
+      "coordinates": {
+        "lat": 35.6655,
+        "lng": 139.7708
+      },
+      "estimated_duration_hours": 2,
+      "tips": [
+        "Arrive around 8:00 AM for the freshest sashimi rice bowls (kaisendon) and sweet rolled tamagoyaki omelets.",
+        "Most stalls close by 2:00 PM."
+      ],
+      "tags": [
+        "food",
+        "market",
+        "sushi",
+        "morning",
+        "authentic"
+      ],
+      "image_asset": "assets/packages/guides/tokyo/images/tsukiji-market.jpg",
+      "visitor_attributes": {
+        "best_time_to_visit": "Morning",
+        "time_needed": "About 2 hours; allow extra time for queues and walking.",
+        "planning_note": "Check the official venue’s latest opening, access, and ticket information.",
+        "photography_tip": "Arrive around 8:00 AM for the freshest sashimi rice bowls (kaisendon) and sweet rolled tamagoyaki omelets."
+      }
+    }
+  ],
+  "foods": [
+    {
+      "id": "food_tonkotsu_ramen",
+      "name": "Ramen",
+      "local_name": "ラーメン",
+      "category": "Noodles",
+      "description": "Springy wheat noodles in rich broth (tonkotsu pork bone, shoyu soy sauce, or miso) topped with chashu braised pork, ajitsuke tamago (soft-boiled seasoned egg), and nori seaweed.",
+      "where_to_try": "Ichiran (solo dining booths), Afuri (yuzu shio citrus broth), or Rokurinsha in Tokyo Station Ramen Street.",
+      "dietary_notes": "Traditional broths contain pork/chicken/fish. Vegan ramen is increasingly available at specialty shops like T's TanTan.",
+      "price_range": "¥800 - ¥1,500",
+      "image_asset": "assets/packages/guides/tokyo/images/tokyo_food_tonkotsu_ramen.jpg",
+      "food_attributes": {
+        "key_ingredients": "Wheat noodles, broth, and toppings such as pork, egg, and nori",
+        "flavor_profile": "Rich and savory",
+        "dietary_note": "Traditional broths contain pork/chicken/fish. Vegan ramen is increasingly available at specialty shops like T's TanTan."
+      }
+    },
+    {
+      "id": "food_edomae_sushi",
+      "name": "Edomae Sushi",
+      "local_name": "江戸前寿司",
+      "category": "Seafood",
+      "description": "Tokyo-style nigiri sushi developed during the Edo period. Fresh fish cured, marinated, or lightly simmered over warm seasoned vinegared rice.",
+      "where_to_try": "Conveyor belt sushi (Kura Sushi / Sushiro) for casual fun, or standing sushi bars in Tsukiji and Ginza.",
+      "dietary_notes": "Contains raw seafood. Veggie options include kappa-maki (cucumber roll) and inari (sweet tofu skin).",
+      "price_range": "¥1,500 - ¥15,000+ depending on venue",
+      "image_asset": "assets/packages/guides/tokyo/images/tokyo_food_edomae_sushi.jpg",
+      "food_attributes": {
+        "key_ingredients": "Seasoned rice with seafood or other toppings",
+        "flavor_profile": "Fresh, savory, lightly tangy",
+        "dietary_note": "Contains raw seafood. Veggie options include kappa-maki (cucumber roll) and inari (sweet tofu skin)."
+      }
+    },
+    {
+      "id": "food_yakitori",
+      "name": "Yakitori",
+      "local_name": "焼き鳥",
+      "category": "Skewers / Izakaya",
+      "description": "Bite-sized chicken cuts skewered on bamboo and grilled over charcoal, seasoned with either tare (sweet soy glaze) or shio (sea salt).",
+      "where_to_try": "Omoide Yokocho (Memory Lane) in Shinjuku or Yurakucho train-tracks izakayas.",
+      "dietary_notes": "Meat-based. Often accompanied by edamame and cabbage.",
+      "price_range": "¥150 - ¥350 per skewer",
+      "image_asset": "assets/packages/guides/tokyo/images/tokyo_food_yakitori.jpg",
+      "food_attributes": {
+        "key_ingredients": "Grilled chicken skewers with salt or tare sauce",
+        "flavor_profile": "Smoky and savory",
+        "dietary_note": "Meat-based. Often accompanied by edamame and cabbage."
+      }
+    }
+  ],
+  "phrases": [
+    {
+      "id": "phrase_thank_you",
+      "category": "Essentials",
+      "english": "Thank you very much",
+      "translated": "ありがとうございます",
+      "phonetic": "Arigatou gozaimasu",
+      "context_tip": "Polite form used when paying, receiving food, or asking for help."
+    },
+    {
+      "id": "phrase_excuse_me",
+      "category": "Essentials",
+      "english": "Excuse me / Sorry",
+      "translated": "すみません",
+      "phonetic": "Sumimasen",
+      "context_tip": "Universal phrase: use it to get a waiter's attention, squeeze past people on the train, or apologize."
+    },
+    {
+      "id": "phrase_how_much",
+      "category": "Shopping & Dining",
+      "english": "How much is this?",
+      "translated": "これはいくらですか？",
+      "phonetic": "Kore wa ikura desu ka?",
+      "context_tip": "Point at an item in a store or market."
+    },
+    {
+      "id": "phrase_where_is_station",
+      "category": "Transit & Navigation",
+      "english": "Where is the station?",
+      "translated": "駅はどこですか？",
+      "phonetic": "Eki wa doko desu ka?",
+      "context_tip": "Replace 'Eki' with 'Toire' to ask for the restroom (Toire wa doko desu ka?)."
+    },
+    {
+      "id": "phrase_recommendation",
+      "category": "Dining",
+      "english": "What do you recommend?",
+      "translated": "おすすめは何ですか？",
+      "phonetic": "Osusume wa nan desu ka?",
+      "context_tip": "Great for ordering at small izakayas or sushi counters without English menus."
+    },
+    {
+      "id": "phrase_tokyo_06",
+      "category": "Essentials",
+      "english": "Please",
+      "translated": "お願いします",
+      "phonetic": "Onegaishimasu",
+      "context_tip": "Versatile polite phrase for requests and ordering."
+    },
+    {
+      "id": "phrase_tokyo_07",
+      "category": "Getting around",
+      "english": "Where is the restroom?",
+      "translated": "トイレはどこですか？",
+      "phonetic": "Toire wa doko desu ka?",
+      "context_tip": "Useful in stations and shopping areas."
+    },
+    {
+      "id": "phrase_tokyo_08",
+      "category": "Polite basics",
+      "english": "No, thank you",
+      "translated": "いいえ、結構です",
+      "phonetic": "Iie, kekkō desu",
+      "context_tip": "Polite way to decline an offer."
+    },
+    {
+      "id": "phrase_tokyo_09",
+      "category": "Safety",
+      "english": "Please help me",
+      "translated": "助けてください",
+      "phonetic": "Tasukete kudasai",
+      "context_tip": "Show this text if pronunciation is difficult."
+    },
+    {
+      "id": "phrase_tokyo_10",
+      "category": "Shopping",
+      "english": "Can I pay by card?",
+      "translated": "カードは使えますか？",
+      "phonetic": "Kādo wa tsukaemasu ka?",
+      "context_tip": "Ask before ordering; some smaller places may prefer cash."
+    },
+    {
+      "id": "phrase_tokyo_11",
+      "category": "Essentials",
+      "english": "I don’t understand",
+      "translated": "わかりません",
+      "phonetic": "Wakarimasen",
+      "context_tip": "Ask someone to repeat or show you the information in writing."
+    },
+    {
+      "id": "phrase_tokyo_12",
+      "category": "Getting around",
+      "english": "Please call a taxi",
+      "translated": "タクシーを呼んでください",
+      "phonetic": "Takushī o yonde kudasai",
+      "context_tip": "A polite request to hotel or restaurant staff."
+    }
+  ],
+  "quizzes": [
+    {
+      "id": "quiz_tokyo_guide",
+      "title": "Tokyo Travel & Culture Quiz",
+      "difficulty": "medium",
+      "questions": [
+        {
+          "id": "q1",
+          "question": "What is the standard etiquette regarding tipping at restaurants in Tokyo?",
+          "options": [
+            "Tip 15-20% on credit cards",
+            "Tip only cash into the server's hand",
+            "Do not tip; great service is expected and tipping can cause confusion",
+            "Tip round up to the nearest ¥1,000"
+          ],
+          "correct_index": 2,
+          "explanation": "Tipping is not customary in Japan. Exceptional hospitality (omotenashi) is built into the culture and service charge."
+        },
+        {
+          "id": "q2",
+          "question": "Which Tokyo neighborhood is internationally renowned as the hub for anime, manga, and retro gaming?",
+          "options": [
+            "Ginza",
+            "Akihabara",
+            "Roppongi",
+            "Asakusa"
+          ],
+          "correct_index": 1,
+          "explanation": "Akihabara (Electric Town) is world-famous for its anime, manga, cosplay, arcades, and electronics."
+        },
+        {
+          "id": "q3",
+          "question": "When riding an escalator in Tokyo, on which side do people stand to let runners pass?",
+          "options": [
+            "Left side",
+            "Right side",
+            "Middle only",
+            "Either side is fine"
+          ],
+          "correct_index": 0,
+          "explanation": "In Tokyo (Kanto region), pedestrians stand on the left and pass on the right. (Curiously, Osaka does the opposite!)."
+        },
+        {
+          "id": "q_tokyo_04",
+          "question": "Which district is known for anime, games, and electronics?",
+          "options": [
+            "Akihabara",
+            "Ginza",
+            "Ueno",
+            "Ebisu"
+          ],
+          "correct_index": 0,
+          "explanation": "Akihabara is known for electronics, anime, manga, and gaming."
+        },
+        {
+          "id": "q_tokyo_05",
+          "question": "What is the name of Tokyo’s famous market area?",
+          "options": [
+            "Tsukiji Outer Market",
+            "Nishiki Market",
+            "Kuromon Market",
+            "Ameya-Yokocho"
+          ],
+          "correct_index": 0,
+          "explanation": "The wholesale market moved to Toyosu; Tsukiji Outer Market remains a food destination."
+        },
+        {
+          "id": "q_tokyo_06",
+          "question": "What is the usual Tokyo escalator convention?",
+          "options": [
+            "Stand left, pass right",
+            "Stand right, pass left",
+            "Stand in the middle",
+            "Run on the left"
+          ],
+          "correct_index": 0,
+          "explanation": "Tokyo convention is to stand left; local customs differ elsewhere in Japan."
+        },
+        {
+          "id": "q_tokyo_07",
+          "question": "Which shrine is set in a large wooded precinct near Harajuku?",
+          "options": [
+            "Meiji Jingu",
+            "Senso-ji",
+            "Fushimi Inari",
+            "Ise Grand Shrine"
+          ],
+          "correct_index": 0,
+          "explanation": "Meiji Jingu is a Shinto shrine near Harajuku."
+        },
+        {
+          "id": "q_tokyo_08",
+          "question": "What is the usual tipping custom in Japan?",
+          "options": [
+            "Tipping is generally not expected",
+            "Tip 20%",
+            "Tip only in cash",
+            "Tip every taxi driver"
+          ],
+          "correct_index": 0,
+          "explanation": "Tipping is not customary in Japan and may cause confusion."
+        },
+        {
+          "id": "q_tokyo_09",
+          "question": "Which currency is used in Tokyo?",
+          "options": [
+            "Japanese yen",
+            "Korean won",
+            "Chinese yuan",
+            "Thai baht"
+          ],
+          "correct_index": 0,
+          "explanation": "Japan’s currency is the yen."
+        },
+        {
+          "id": "q_tokyo_10",
+          "question": "What does ‘konbini’ usually mean in Japan?",
+          "options": [
+            "Convenience store",
+            "Temple gate",
+            "Bullet train",
+            "Fish market"
+          ],
+          "correct_index": 0,
+          "explanation": "Konbini is a common Japanese term for a convenience store."
+        },
+        {
+          "id": "q_tokyo_11",
+          "question": "How many special wards are in central Tokyo’s 23-ward area?",
+          "options": [
+            "23",
+            "12",
+            "40",
+            "5"
+          ],
+          "correct_index": 0,
+          "explanation": "Tokyo’s central area includes 23 special wards."
+        },
+        {
+          "id": "q_tokyo_12",
+          "question": "Which Tokyo airport is located within the city?",
+          "options": [
+            "Haneda",
+            "Narita",
+            "Kansai",
+            "Chubu"
+          ],
+          "correct_index": 0,
+          "explanation": "Haneda Airport is in Tokyo; Narita is in neighboring Chiba Prefecture."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "id": "fact_vending_machines",
+      "topic": "Vending Machines",
+      "fact": "Japan has over 4 million vending machines offering everything from hot canned coffee and corn soup in winter to cold green tea and umbrellas."
+    },
+    {
+      "id": "fact_train_punctuality",
+      "topic": "Punctuality",
+      "fact": "Tokyo train operators issue official 'delay certificates' (Chien-shōmeisho) to passengers if a train is delayed by as little as 5 minutes, so workers can show their employers it was not their fault."
+    },
+    {
+      "id": "fact_michelin_stars",
+      "topic": "Gastronomy",
+      "fact": "Tokyo has more Michelin-starred restaurants than any other city on Earth, consistently outpacing Paris and New York."
+    },
+    {
+      "id": "fact_tokyo_04",
+      "topic": "Escalators",
+      "fact": "In Tokyo, people commonly stand on the left side of escalators."
+    },
+    {
+      "id": "fact_tokyo_05",
+      "topic": "Tipping",
+      "fact": "Tipping is generally not customary in Japan."
+    },
+    {
+      "id": "fact_tokyo_06",
+      "topic": "Akihabara",
+      "fact": "Akihabara is known for electronics, anime, manga, and gaming culture."
+    },
+    {
+      "id": "fact_tokyo_07",
+      "topic": "Tsukiji",
+      "fact": "The wholesale market moved to Toyosu; Tsukiji Outer Market remains a food destination."
+    },
+    {
+      "id": "fact_tokyo_08",
+      "topic": "Language",
+      "fact": "Japanese is the main language; simple phrases can help visitors."
+    }
+  ],
+  "airports": [
+    {
+      "id": "hnd_haneda",
+      "name": "Tokyo International Airport (Haneda)",
+      "code": "HND",
+      "distance_to_center": "18 km (Closest to Central Tokyo)",
+      "express_train": "Tokyo Monorail to Hamamatsucho (13 mins, ¥500) or Keikyu Airport Line to Shinagawa (11 mins, ¥300).",
+      "taxi_estimate": "¥6,000 - ¥9,000 (~$40-$60, 25-35 mins)",
+      "arrival_tips": "Add digital Suica to Apple/Google Wallet before landing. Baggage delivery desks (Yamato) in T3 send heavy luggage to your hotel for ¥2,000."
+    },
+    {
+      "id": "nrt_narita",
+      "name": "Narita International Airport",
+      "code": "NRT",
+      "distance_to_center": "65 km east of Tokyo",
+      "express_train": "JR Narita Express (N'EX) to Tokyo/Shinjuku (55 mins, ¥3,070) or Keisei Skyliner to Nippori/Ueno (36 mins, ¥2,570).",
+      "taxi_estimate": "¥25,000 - ¥32,000 (~$170-$220, not recommended due to high highway tolls)",
+      "arrival_tips": "Airport Limousine Bus is great if carrying multiple bags—drops directly at major hotel lobbies in Shinjuku/Roppongi for ¥3,200."
+    }
+  ],
+  "hotels": [
+    {
+      "id": "park_hyatt_tokyo",
+      "name": "Park Hyatt Tokyo",
+      "neighborhood": "Shinjuku",
+      "tier": "Luxury Icon • 5-Star",
+      "price_night": "¥85,000 - ¥140,000 ($550 - $900)",
+      "rating": 4.9,
+      "airport_distance": "18 km from Haneda (25m taxi) | 75 km from Narita (90m Limousine Bus)",
+      "nearest_transit": "JR Shinjuku Station (South Exit) or Tochomae Station (Toei Oedo Line)",
+      "description": "Famed luxury sanctuary occupying top floors of the Shinjuku Park Tower, featured in 'Lost in Translation'. Unrivaled Mount Fuji views and New York Grill on 52nd floor.",
+      "tips": "Book the Airport Limousine Bus directly from Narita or Haneda—it drops you off right at the front lobby."
+    },
+    {
+      "id": "hotel_gracery_shinjuku",
+      "name": "Hotel Gracery Shinjuku (Godzilla Hotel)",
+      "neighborhood": "Kabukicho, Shinjuku",
+      "tier": "Pop Culture Hub • 4-Star",
+      "price_night": "¥22,000 - ¥45,000 ($140 - $290)",
+      "rating": 4.7,
+      "airport_distance": "19 km from Haneda (30m) | 72 km from Narita (60m via N'EX)",
+      "nearest_transit": "Seibu-Shinjuku Station (3m walk) or JR Shinjuku Station (5m walk)",
+      "description": "Iconic modern skyscraper with a life-size roaring Godzilla head on the 8th-floor terrace overlooking Kabukicho's neon entertainment district.",
+      "tips": "Request high-floor rooms facing east for stunning Tokyo skyline views and peaceful sound insulation."
+    },
+    {
+      "id": "nine_hours_capsule",
+      "name": "Nine Hours Capsule Hotel (9h)",
+      "neighborhood": "Ningyocho & Shinjuku",
+      "tier": "Futuristic Pod Budget • $",
+      "price_night": "¥5,500 - ¥9,800 ($35 - $65)",
+      "rating": 4.6,
+      "airport_distance": "16 km from Haneda (25m via Asakusa Line) | 60 km from Narita (50m Keisei Skyliner)",
+      "nearest_transit": "Ningyocho Station (Exit A6, 1 min walk)",
+      "description": "Ultra-sleek cyberpunk sleeping pods designed around the concept of 1h shower + 7h sleep + 1h rest. Clean, silent, with sleep sensor reporting.",
+      "tips": "Great for solo travelers; you check out daily even on multi-night stays, with secure luggage lockers provided."
+    },
+    {
+      "id": "royal_park_haneda",
+      "name": "The Royal Park Hotel Tokyo Haneda",
+      "neighborhood": "Haneda Airport Terminal 3",
+      "tier": "Direct Transit Hotel • 4-Star",
+      "price_night": "¥26,000 - ¥48,000 ($170 - $310)",
+      "rating": 4.8,
+      "airport_distance": "0 km (Directly connected to Haneda T3 International Departures)",
+      "nearest_transit": "Haneda Airport Terminal 3 Station (Monorail & Keikyu Line)",
+      "description": "Integrated directly into Terminal 3. Step off your long-haul flight and check straight into a quiet luxury bed without taking any trains or taxis.",
+      "tips": "Perfect for late night arrivals or early morning domestic transfers to Kyoto or Hokkaido."
+    },
+    {
+      "id": "stay_area_tokyo_asakusa",
+      "name": "Stay in Asakusa",
+      "neighborhood": "Asakusa",
+      "tier": "Neighborhood guide",
+      "guide_type": "area",
+      "price_night": "Compare current provider rates",
+      "rating": null,
+      "airport_distance": "Varies by property; check the current route from your airport.",
+      "nearest_transit": "Choose a property near the transit line that fits your itinerary.",
+      "description": "A traditional-feeling area near Sensō-ji and the Sumida River.",
+      "tips": "Check evening train routes if you plan to stay out late elsewhere."
+    },
+    {
+      "id": "stay_area_tokyo_ueno",
+      "name": "Stay in Ueno",
+      "neighborhood": "Ueno",
+      "tier": "Neighborhood guide",
+      "guide_type": "area",
+      "price_night": "Compare current provider rates",
+      "rating": null,
+      "airport_distance": "Varies by property; check the current route from your airport.",
+      "nearest_transit": "Choose a property near the transit line that fits your itinerary.",
+      "description": "A practical base near major rail connections, parks, and museums.",
+      "tips": "Compare the exact station and line for your airport and day-trip plans."
+    },
+    {
+      "id": "stay_area_tokyo_ginza",
+      "name": "Stay in Ginza",
+      "neighborhood": "Ginza",
+      "tier": "Neighborhood guide",
+      "guide_type": "area",
+      "price_night": "Compare current provider rates",
+      "rating": null,
+      "airport_distance": "Varies by property; check the current route from your airport.",
+      "nearest_transit": "Choose a property near the transit line that fits your itinerary.",
+      "description": "A central shopping and dining district with several nearby rail stations.",
+      "tips": "Rates can vary considerably; check the specific station and property access."
+    },
+    {
+      "id": "stay_area_tokyo_shibuya",
+      "name": "Stay in Shibuya",
+      "neighborhood": "Shibuya",
+      "tier": "Neighborhood guide",
+      "guide_type": "area",
+      "price_night": "Compare current provider rates",
+      "rating": null,
+      "airport_distance": "Varies by property; check the current route from your airport.",
+      "nearest_transit": "Choose a property near the transit line that fits your itinerary.",
+      "description": "A lively base for shopping, nightlife, and western Tokyo connections.",
+      "tips": "Check recent reviews for noise and use the property’s recommended station exit."
+    }
+  ]
+}

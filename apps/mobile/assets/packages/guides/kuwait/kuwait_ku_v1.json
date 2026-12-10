@@ -1,0 +1,692 @@
+{
+  "manifest": {
+    "package_id": "kuwait_ku_v1",
+    "destination_id": "kuwait",
+    "name": "Kuwait",
+    "country": "Kuwait",
+    "region": null,
+    "coverage_scope": "country",
+    "version": 3,
+    "schema_version": "1.0.0",
+    "created_at": "2026-12-10T00:00:00Z",
+    "size_bytes": 126976,
+    "checksum_sha256": "70a61d876911abb60b46b0ff6448e8f65f6df31aac21e3315225424a48f4d644",
+    "checksum_file": "kuwait_ku_v1.sqlite",
+    "capabilities": {
+      "offline_fts": true,
+      "offline_maps": true,
+      "audio_phrases": false
+    },
+    "content_license": "CC BY-SA 4.0 for reused Wikivoyage text; see content_sources for attribution and history links."
+  },
+  "overview": {
+    "tagline": "Kuwait: country-wide travel guide",
+    "summary": "Kuwait (Arabic: الكويت) is a monarchy situated at the Persian Gulf, nestled between Iraq and Saudi Arabia . Historically, Kuwait was a strategic trade port between Mesopotamia, India, and Persia. Like many of its neighbours, Kuwait is endowed with oil and gas wealth",
+    "currency": {
+      "name": "Kuwaiti Dinar",
+      "code": "KWD",
+      "symbol": "—",
+      "tipping_culture": "Tipping customs vary by service and region; check the bill and ask locally."
+    },
+    "language": "Arabic",
+    "timezone": "UTC+03:00",
+    "emergency_numbers": {},
+    "cultural_dos_and_donts": {
+      "dos": [
+        "18 February – 19 March 2026 ( 1447 AH )",
+        "8 February – 8 March 2027 ( 1448 AH )",
+        "28 January – 25 February 2028 ( 1449 AH )",
+        "16 January – 12 February 2029 ( 1450 AH )"
+      ],
+      "donts": [
+        "Do not enter sacred, protected or private areas without permission.",
+        "Check current local travel and safety guidance before setting out."
+      ]
+    }
+  },
+  "landmarks": [
+    {
+      "id": "kuwait_city",
+      "name": "Kuwait City",
+      "category": "City in the country guide",
+      "neighborhood": "Kuwait",
+      "description": "the capital",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Kuwait",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 29.375,
+        "lng": 47.98
+      },
+      "image_asset": "assets/packages/guides/kuwait/images/kuwait_city.webp",
+      "image_author": "KuwaitiG",
+      "image_license": "CC BY-SA 4.0",
+      "image_license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "image_source_url": "https://commons.wikimedia.org/wiki/File:Kuwait_City_from_Sulaibikhat.jpg",
+      "image_credit": "KuwaitiG, CC BY-SA 4.0; “Kuwait City from Sulaibikhat.jpg” — https://commons.wikimedia.org/wiki/File:Kuwait_City_from_Sulaibikhat.jpg; license: https://creativecommons.org/licenses/by-sa/4.0"
+    },
+    {
+      "id": "jahra",
+      "name": "Jahra",
+      "category": "City in the country guide",
+      "neighborhood": "Kuwait",
+      "description": "(Al Jahra) – home to the historic Kuwaiti Red Fort",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Kuwait",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 29.35,
+        "lng": 47.683333
+      }
+    },
+    {
+      "id": "ahmadi",
+      "name": "Ahmadi",
+      "category": "City in the country guide",
+      "neighborhood": "Kuwait",
+      "description": "(Al Ahmadi) – 30 min from Kuwait City by car",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Kuwait",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 29.090556,
+        "lng": 48.065278
+      }
+    },
+    {
+      "id": "hawalli",
+      "name": "Hawalli",
+      "category": "City in the country guide",
+      "neighborhood": "Kuwait",
+      "description": "the closest southern suburb, about 10 min from Kuwait City by car",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Kuwait",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 29.333333,
+        "lng": 48.033333
+      }
+    },
+    {
+      "id": "farwaniya",
+      "name": "Farwaniya",
+      "category": "City in the country guide",
+      "neighborhood": "Kuwait",
+      "description": "20 min from Kuwait City by car",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Kuwait",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 29.275556,
+        "lng": 47.960278
+      }
+    },
+    {
+      "id": "mubarak_al_kabeer",
+      "name": "Mubarak al-Kabeer",
+      "category": "City in the country guide",
+      "neighborhood": "Kuwait",
+      "description": "25 min from Kuwait City by car",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Kuwait",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 29.1875,
+        "lng": 48.084722
+      }
+    },
+    {
+      "id": "shuwaikh",
+      "name": "Shuwaikh",
+      "category": "Region in the country guide",
+      "neighborhood": "Kuwait",
+      "description": "15 minutes south west of Kuwait city by car, an industrial area with a vast amount of shops, mostly specialising in household goods",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Kuwait",
+        "region",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 29.35,
+        "lng": 47.95
+      }
+    },
+    {
+      "id": "farwaniyah",
+      "name": "Farwaniyah",
+      "category": "Region in the country guide",
+      "neighborhood": "Kuwait",
+      "description": "20 minutes south of Kuwait city by car, also by the name of Al Dajeej. An industrial area with a wide range of both modern and traditional shops (e.g. carpets, fabrics, household goods)",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Kuwait",
+        "region",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 29.275556,
+        "lng": 47.960278
+      }
+    },
+    {
+      "id": "salmiya",
+      "name": "Salmiya",
+      "category": "Region in the country guide",
+      "neighborhood": "Kuwait",
+      "description": "10 minutes from Kuwait city, a commercial and residential area with a wide selection of malls, restaurants, entertainment areas, and the beach",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Kuwait",
+        "region",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 29.333333,
+        "lng": 48.083333
+      }
+    },
+    {
+      "id": "rai",
+      "name": "Rai",
+      "category": "Region in the country guide",
+      "neighborhood": "Kuwait",
+      "description": "Here are the Avenues, the second biggest shopping mall in the Middle East",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Kuwait",
+        "region",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 29.309,
+        "lng": 47.945
+      }
+    }
+  ],
+  "foods": [
+    {
+      "id": "biryani",
+      "name": "Biryani",
+      "category": "Local food",
+      "description": "Biryani is listed as a local food in the cited cuisine reference. Recipes and ingredients vary by region and cook.",
+      "where_to_try": "Ask at local restaurants or markets; availability varies by region and season.",
+      "dietary_notes": "Ingredients and cross-contact vary by recipe and venue. Ask staff about allergens and preparation.",
+      "source_id": "wikipedia_cuisine",
+      "image_asset": "assets/packages/guides/kuwait/images/biryani.webp",
+      "image_author": "Rameshng",
+      "image_license": "CC BY-SA 3.0",
+      "image_license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "image_source_url": "https://commons.wikimedia.org/wiki/File:Biryani_rice.JPG",
+      "image_credit": "Rameshng, CC BY-SA 3.0; “Biryani rice.JPG” — https://commons.wikimedia.org/wiki/File:Biryani_rice.JPG; license: https://creativecommons.org/licenses/by-sa/3.0"
+    },
+    {
+      "id": "arabic",
+      "name": "Arabic",
+      "category": "Local food",
+      "description": "Arabic is listed as a local food in the cited cuisine reference. Recipes and ingredients vary by region and cook.",
+      "where_to_try": "Ask at local restaurants or markets; availability varies by region and season.",
+      "dietary_notes": "Ingredients and cross-contact vary by recipe and venue. Ask staff about allergens and preparation.",
+      "source_id": "wikipedia_cuisine"
+    },
+    {
+      "id": "harees",
+      "name": "Harees",
+      "category": "Local food",
+      "description": "Harees is listed as a local food in the cited cuisine reference. Recipes and ingredients vary by region and cook.",
+      "where_to_try": "Ask at local restaurants or markets; availability varies by region and season.",
+      "dietary_notes": "Ingredients and cross-contact vary by recipe and venue. Ask staff about allergens and preparation.",
+      "source_id": "wikipedia_cuisine"
+    },
+    {
+      "id": "jireesh",
+      "name": "Jireesh",
+      "category": "Local food",
+      "description": "Jireesh is listed as a local food in the cited cuisine reference. Recipes and ingredients vary by region and cook.",
+      "where_to_try": "Ask at local restaurants or markets; availability varies by region and season.",
+      "dietary_notes": "Ingredients and cross-contact vary by recipe and venue. Ask staff about allergens and preparation.",
+      "source_id": "wikipedia_cuisine"
+    },
+    {
+      "id": "machboos",
+      "name": "Machboos",
+      "category": "Local food",
+      "description": "Machboos is listed as a local food in the cited cuisine reference. Recipes and ingredients vary by region and cook.",
+      "where_to_try": "Ask at local restaurants or markets; availability varies by region and season.",
+      "dietary_notes": "Ingredients and cross-contact vary by recipe and venue. Ask staff about allergens and preparation.",
+      "source_id": "wikipedia_cuisine"
+    },
+    {
+      "id": "maglooba",
+      "name": "Maglooba",
+      "category": "Local food",
+      "description": "Maglooba is listed as a local food in the cited cuisine reference. Recipes and ingredients vary by region and cook.",
+      "where_to_try": "Ask at local restaurants or markets; availability varies by region and season.",
+      "dietary_notes": "Ingredients and cross-contact vary by recipe and venue. Ask staff about allergens and preparation.",
+      "source_id": "wikipedia_cuisine"
+    },
+    {
+      "id": "mutabbaq_samak",
+      "name": "Mutabbaq samak",
+      "category": "Local food",
+      "description": "Mutabbaq samak is listed as a local food in the cited cuisine reference. Recipes and ingredients vary by region and cook.",
+      "where_to_try": "Ask at local restaurants or markets; availability varies by region and season.",
+      "dietary_notes": "Ingredients and cross-contact vary by recipe and venue. Ask staff about allergens and preparation.",
+      "source_id": "wikipedia_cuisine"
+    },
+    {
+      "id": "quzi",
+      "name": "Quzi",
+      "category": "Local food",
+      "description": "Quzi is listed as a local food in the cited cuisine reference. Recipes and ingredients vary by region and cook.",
+      "where_to_try": "Ask at local restaurants or markets; availability varies by region and season.",
+      "dietary_notes": "Ingredients and cross-contact vary by recipe and venue. Ask staff about allergens and preparation.",
+      "source_id": "wikipedia_cuisine"
+    }
+  ],
+  "phrases": [
+    {
+      "id": "phrase_hello_informal",
+      "category": "Basics",
+      "english": "Hello (informal)",
+      "translated": "سَلاَم ( salām ) , مَرْحَبًا",
+      "phonetic": "( salām )",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_peace_be_with_you_formal",
+      "category": "Basics",
+      "english": "Peace be with you. (formal)",
+      "translated": "السَّلَامُ عَلَيْكُمْ",
+      "phonetic": "( 'as-salaamu 'alaikum )",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_how_are_you",
+      "category": "Basics",
+      "english": "How are you?",
+      "translated": "كيف حالك؟ kayfa haalak? (male singular) kayfa haalik? (female singular) kayfa haalukum?",
+      "phonetic": "kayfa haalak? (male singular)",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_leave_me_alone",
+      "category": "Problems",
+      "english": "Leave me alone",
+      "translated": "اتركني / اتركيني utrukni (to a male) / utrukiini",
+      "phonetic": "utrukni",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_turn_left",
+      "category": "Transportation",
+      "english": "Turn left",
+      "translated": "لف يسار lif yassar",
+      "phonetic": "لف يسار lif yassar",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_turn_right",
+      "category": "Transportation",
+      "english": "Turn right",
+      "translated": "لف يمين lif yameen",
+      "phonetic": "لف يمين lif yameen",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_straight_ahead",
+      "category": "Transportation",
+      "english": "straight ahead",
+      "translated": "على طول Ala Tool (Egyptian) or illal amaama الى الامام; dughri (Jordan); quduman",
+      "phonetic": "general",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_wait_or_stay",
+      "category": "Transportation",
+      "english": "Wait or Stay",
+      "translated": "انتظر",
+      "phonetic": "intadhir",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_show_me",
+      "category": "Transportation",
+      "english": "Show me",
+      "translated": "ارني",
+      "phonetic": "areni",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_to_or_at_a_place",
+      "category": "Transportation",
+      "english": "to or at ( a place )",
+      "translated": "الى ilah",
+      "phonetic": "الى ilah",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_wait_one_minute",
+      "category": "Transportation",
+      "english": "Wait one minute",
+      "translated": "إنتظر دقيقه واحده intadhir daqeeqa waaheda",
+      "phonetic": "إنتظر دقيقه واحده intadhir daqeeqa waaheda",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_just_a_moment",
+      "category": "Transportation",
+      "english": "Just a moment",
+      "translated": "لحظة /laH-dha",
+      "phonetic": "لحظة /laH-dha",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    }
+  ],
+  "quizzes": [
+    {
+      "id": "kuwait_country_quiz_v1",
+      "title": "Kuwait Places and Phrases Quiz",
+      "difficulty": "easy",
+      "questions": [
+        {
+          "id": "kuwait_q01",
+          "question": "Which destination is described this way: the capital",
+          "options": [
+            "Kuwait City",
+            "Jahra",
+            "Ahmadi",
+            "Hawalli"
+          ],
+          "correct_index": 0,
+          "explanation": "Kuwait City: the capital"
+        },
+        {
+          "id": "kuwait_q02",
+          "question": "Which destination is described this way: (Al Jahra) – home to the historic Kuwaiti Red Fort",
+          "options": [
+            "Hawalli",
+            "Jahra",
+            "Farwaniya",
+            "Mubarak al-Kabeer"
+          ],
+          "correct_index": 1,
+          "explanation": "Jahra: (Al Jahra) – home to the historic Kuwaiti Red Fort"
+        },
+        {
+          "id": "kuwait_q03",
+          "question": "Which destination is described this way: (Al Ahmadi) – 30 min from Kuwait City by car",
+          "options": [
+            "Hawalli",
+            "Mubarak al-Kabeer",
+            "Ahmadi",
+            "Shuwaikh"
+          ],
+          "correct_index": 2,
+          "explanation": "Ahmadi: (Al Ahmadi) – 30 min from Kuwait City by car"
+        },
+        {
+          "id": "kuwait_q04",
+          "question": "Which destination is described this way: the closest southern suburb, about 10 min from Kuwait City by car",
+          "options": [
+            "Farwaniya",
+            "Mubarak al-Kabeer",
+            "Farwaniyah",
+            "Hawalli"
+          ],
+          "correct_index": 3,
+          "explanation": "Hawalli: the closest southern suburb, about 10 min from Kuwait City by car"
+        },
+        {
+          "id": "kuwait_q05",
+          "question": "Which destination is described this way: 20 min from Kuwait City by car",
+          "options": [
+            "Farwaniya",
+            "Mubarak al-Kabeer",
+            "Shuwaikh",
+            "Farwaniyah"
+          ],
+          "correct_index": 0,
+          "explanation": "Farwaniya: 20 min from Kuwait City by car"
+        },
+        {
+          "id": "kuwait_q06",
+          "question": "Which destination is described this way: 25 min from Kuwait City by car",
+          "options": [
+            "Farwaniyah",
+            "Mubarak al-Kabeer",
+            "Salmiya",
+            "Rai"
+          ],
+          "correct_index": 1,
+          "explanation": "Mubarak al-Kabeer: 25 min from Kuwait City by car"
+        },
+        {
+          "id": "kuwait_q07",
+          "question": "Which destination is described this way: 15 minutes south west of Kuwait city by car, an industrial area with a vast amount of shops, mostly specialising in household goods",
+          "options": [
+            "Farwaniyah",
+            "Rai",
+            "Shuwaikh",
+            "Kuwait City"
+          ],
+          "correct_index": 2,
+          "explanation": "Shuwaikh: 15 minutes south west of Kuwait city by car, an industrial area with a vast amount of shops, mostly specialising in household goods"
+        },
+        {
+          "id": "kuwait_q08",
+          "question": "Which destination is described this way: 20 minutes south of Kuwait city by car, also by the name of Al Dajeej. An industrial area with a wide range of both modern and traditional shops (e.g. carpets, fabrics, household goods)",
+          "options": [
+            "Salmiya",
+            "Rai",
+            "Jahra",
+            "Farwaniyah"
+          ],
+          "correct_index": 3,
+          "explanation": "Farwaniyah: 20 minutes south of Kuwait city by car, also by the name of Al Dajeej. An industrial area with a wide range of both modern and traditional shops (e.g. carpets, fabrics, household goods)"
+        },
+        {
+          "id": "kuwait_q09",
+          "question": "Which destination is described this way: 10 minutes from Kuwait city, a commercial and residential area with a wide selection of malls, restaurants, entertainment areas, and the beach",
+          "options": [
+            "Salmiya",
+            "Rai",
+            "Kuwait City",
+            "Jahra"
+          ],
+          "correct_index": 0,
+          "explanation": "Salmiya: 10 minutes from Kuwait city, a commercial and residential area with a wide selection of malls, restaurants, entertainment areas, and the beach"
+        },
+        {
+          "id": "kuwait_q10",
+          "question": "Which destination is described this way: Here are the Avenues, the second biggest shopping mall in the Middle East",
+          "options": [
+            "Jahra",
+            "Rai",
+            "Ahmadi",
+            "Hawalli"
+          ],
+          "correct_index": 1,
+          "explanation": "Rai: Here are the Avenues, the second biggest shopping mall in the Middle East"
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "id": "fact_01",
+      "topic": "Country context",
+      "fact": "Kuwait has a population of 3,806,616 (Jun 2012), including about 2 million non-Kuwaitis, with ethnic groups consisting of 45% Kuwaiti, 35% other Arabs, among whom Egyptians predominate, 9% South Asian, 4% Iranian, and 7% others. Kuwait ranks among the most liberal Gulf nations in terms of religion. While Islam is the official religion with fully 85% of the population practicing the Muslim faith"
+    },
+    {
+      "id": "fact_02",
+      "topic": "Country context",
+      "fact": "The country is divided into governorates, which are divided into areas, which are divided into blocks. Knowing the area and block is necessary, as the street numbers may be repeated across different blocks of the same areas. Area names are not repeated across the country, so it would be unusual if you mention the governorate after the area. See the Get around section"
+    },
+    {
+      "id": "fact_03",
+      "topic": "Country context",
+      "fact": "Electrical current is 220 Volts a/c, plugs are either standard British, Europlugs (2 prong diamond-shaped) or German Schuko variety—adapters are readily available"
+    },
+    {
+      "id": "fact_04",
+      "topic": "Country context",
+      "fact": "The Kuwaitis trace their roots to the Al-Anisa and Al-Utub tribes from Nejd province, which is now in Saudi Arabia. They moved to Qatar and then to Al-Qurain, now in Kuwait, by around 1710. By 1752, the long term residents of Al-Qurain decided that they needed a central authority to tamp down tribal warfare in the area. The Al-Sabah tribe was chosen to rule, and the first sheikh, Sabah ibn Jaber,"
+    },
+    {
+      "id": "fact_05",
+      "topic": "Country context",
+      "fact": "In the 1920s and the 1930s, Kuwait's main product was pearls. However, this industry was decimated when the Japanese flooded the market with cultured pearls. In 1938, oil was first struck at the Burgan oil field in Kuwait, and by 1946, oil exports began. In 1961, Kuwait nullified the treaty of 1899, and became an independent nation"
+    },
+    {
+      "id": "fact_06",
+      "topic": "Country context",
+      "fact": "In the early 1990s, Kuwait was invaded and annexed by Iraq. In the months to follow, a US-led coalition completely liberated Kuwait in four days and drove out the Iraqi forces"
+    },
+    {
+      "id": "fact_07",
+      "topic": "Country context",
+      "fact": "Kuwait is an emirate and a developed country. The Kuwaiti dinar, the country's currency, is the strongest currency in the world. Having one of the world's largest oil reserves, Kuwait is often considered to be the most oil-dependent country in the Middle East"
+    },
+    {
+      "id": "fact_08",
+      "topic": "Country context",
+      "fact": "Dry desert; intensely hot summers; short, cool winters. Natural hazards : sudden cloudbursts are common from October to April; they occasionally bring heavy rain which can, in some rare cases, damage roads and houses; sandstorms and dust storms occur throughout the year, but are most common between March and August. Common temperatures range from 5°C in Dec/Jan to over 50°C from Jun to Aug"
+    }
+  ],
+  "hotels": [
+    {
+      "id": "base_kuwait_city",
+      "name": "Suggested base area: Kuwait City",
+      "neighborhood": "Kuwait City",
+      "tier": "Area suggestion, not a hotel listing",
+      "price_night": "Rates and availability vary by property; check providers directly.",
+      "description": "Kuwait City is one of the guide-listed cities to consider as a base. Compare location, transport and current reviews.",
+      "tips": "Verify current prices and availability with the property or booking provider."
+    },
+    {
+      "id": "base_jahra",
+      "name": "Suggested base area: Jahra",
+      "neighborhood": "Jahra",
+      "tier": "Area suggestion, not a hotel listing",
+      "price_night": "Rates and availability vary by property; check providers directly.",
+      "description": "Jahra is one of the guide-listed cities to consider as a base. Compare location, transport and current reviews.",
+      "tips": "Verify current prices and availability with the property or booking provider."
+    },
+    {
+      "id": "base_ahmadi",
+      "name": "Suggested base area: Ahmadi",
+      "neighborhood": "Ahmadi",
+      "tier": "Area suggestion, not a hotel listing",
+      "price_night": "Rates and availability vary by property; check providers directly.",
+      "description": "Ahmadi is one of the guide-listed cities to consider as a base. Compare location, transport and current reviews.",
+      "tips": "Verify current prices and availability with the property or booking provider."
+    }
+  ],
+  "airports": [],
+  "content_sources": [
+    {
+      "id": "wikivoyage_country",
+      "title": "Wikivoyage: Kuwait country guide and revision history",
+      "publisher": "Wikivoyage contributors",
+      "url": "https://en.wikivoyage.org/wiki/Kuwait",
+      "history_url": "https://en.wikivoyage.org/w/index.php?title=Kuwait&action=history",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "changes_made": "Selected entries and descriptions were shortened and structured into an offline guide.",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "wikivoyage_phrasebook",
+      "title": "Wikivoyage phrasebook: Arabic phrasebook",
+      "publisher": "Wikivoyage contributors",
+      "url": "https://en.wikivoyage.org/wiki/Arabic_phrasebook",
+      "history_url": "https://en.wikivoyage.org/w/index.php?title=Arabic_phrasebook&action=history",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "changes_made": "Selected phrasebook entries were shortened and structured for offline use.",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "image_kuwait_city",
+      "title": "Wikimedia Commons image: Kuwait City from Sulaibikhat.jpg",
+      "publisher": "Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:Kuwait_City_from_Sulaibikhat.jpg",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "country_metadata_reference",
+      "title": "CountryInfo and pycountry reference data",
+      "publisher": "CountryInfo contributors; pycountry contributors",
+      "url": "https://github.com/porimol/countryinfo",
+      "history_url": "https://github.com/porimol/countryinfo/commits/main",
+      "license": "CountryInfo MIT; ISO reference values from pycountry",
+      "changes_made": "Country currency code, language code and timezone fields copied from packaged reference data; confirm before travel."
+    },
+    {
+      "id": "wikipedia_cuisine",
+      "title": "Wikipedia: Kuwaiti cuisine",
+      "publisher": "Wikipedia contributors",
+      "url": "https://en.wikipedia.org/wiki/Kuwaiti_cuisine",
+      "history_url": "https://en.wikipedia.org/w/index.php?title=Kuwaiti_cuisine&action=history",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "changes_made": "Selected local dish names were structured for the offline guide.",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "image_biryani",
+      "title": "Wikimedia Commons image: Biryani rice.JPG",
+      "publisher": "Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:Biryani_rice.JPG",
+      "checked_on": "2026-12-10"
+    }
+  ]
+}

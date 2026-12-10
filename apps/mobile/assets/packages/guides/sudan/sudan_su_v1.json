@@ -1,0 +1,676 @@
+{
+  "manifest": {
+    "package_id": "sudan_su_v1",
+    "destination_id": "sudan",
+    "name": "Sudan",
+    "country": "Sudan",
+    "region": null,
+    "coverage_scope": "country",
+    "version": 3,
+    "schema_version": "1.0.0",
+    "created_at": "2026-12-10T00:00:00Z",
+    "size_bytes": 131072,
+    "checksum_sha256": "62d9be27ff33bf8c83017852d8f4f2792119d4435e7c2e8e3aaef02bfdd302d5",
+    "checksum_file": "sudan_su_v1.sqlite",
+    "capabilities": {
+      "offline_fts": true,
+      "offline_maps": true,
+      "audio_phrases": false
+    },
+    "content_license": "CC BY-SA 4.0 for reused Wikivoyage text; see content_sources for attribution and history links."
+  },
+  "overview": {
+    "tagline": "Sudan: country-wide travel guide",
+    "summary": "Sudan (Arabic: السودان, As-Sudan ) is a country in Northeast Africa and is Africa 's third largest country in terms of area. Sudan was the continent's largest country up until the secession of South Sudan in 2011. Since the 1980s, Sudan has been in the news for all the wrong reasons. The country has had a particularly turbulent history since independence from the United Kingdom , and has suffered from decades of conflict and warfare. Under less dire circumstances, however, travelling to Sudan offers one the opportunity to explore a large, diverse nation whose history is believed to go all the way back to 8000 BCE and meet some very hospitable, jovial people",
+    "currency": {
+      "name": "Sudanese Pound",
+      "code": "SDG",
+      "symbol": "—",
+      "tipping_culture": "Tipping customs vary by service and region; check the bill and ask locally."
+    },
+    "language": "Arabic, English",
+    "timezone": "UTC+03:00",
+    "emergency_numbers": {},
+    "cultural_dos_and_donts": {
+      "dos": [
+        "18 February – 19 March 2026 ( 1447 AH )",
+        "8 February – 8 March 2027 ( 1448 AH )",
+        "28 January – 25 February 2028 ( 1449 AH )",
+        "16 January – 12 February 2029 ( 1450 AH )"
+      ],
+      "donts": [
+        "If you've been invited to a Sudanese home, you will often be showered with tea, coffee, and snacks. Refusing any of these would seriously offend the Sudanese and it could get them to think that you do not appreciate them or their hospitality",
+        "Social visiting and hosting have a lot of importance in Sudanese society. Not visiting someone for a long time and/or not talking to someone for a long time could get someone to think that you do not value the relationship you have with them",
+        "Sincerity and genuineness are highly valued in Sudan. Don't say something if you don't mean it. Don't say \"next time\" if you know there isn't going to be a \"next time\"",
+        "Generosity is highly valued in Sudan. Offering someone a ride, helping them out with something, and the like will be greatly appreciated by the locals"
+      ]
+    }
+  },
+  "landmarks": [
+    {
+      "id": "khartoum",
+      "name": "Khartoum",
+      "category": "City in the country guide",
+      "neighborhood": "Sudan",
+      "description": "the national capital, which also consists of Omdurman and Khartoum North (Bahri)",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Sudan",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 15.60308,
+        "lng": 32.52654
+      },
+      "image_asset": "assets/packages/guides/sudan/images/khartoum.webp",
+      "image_author": "Aamirco",
+      "image_license": "Public domain",
+      "image_license_url": "https://commons.wikimedia.org/wiki/File:Khartoum.jpg",
+      "image_source_url": "https://commons.wikimedia.org/wiki/File:Khartoum.jpg",
+      "image_credit": "Aamirco, Public domain; “Khartoum.jpg” — https://commons.wikimedia.org/wiki/File:Khartoum.jpg; license: https://commons.wikimedia.org/wiki/File:Khartoum.jpg"
+    },
+    {
+      "id": "abyei",
+      "name": "Abyei",
+      "category": "City in the country guide",
+      "neighborhood": "Sudan",
+      "description": "simultaneously part of both Sudan and South Sudan until a referendum can be held in the area",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Sudan",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 9.595556,
+        "lng": 28.436944
+      }
+    },
+    {
+      "id": "el_obeid",
+      "name": "El-Obeid",
+      "category": "City in the country guide",
+      "neighborhood": "Sudan",
+      "description": "capital of North Kurdufan state",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Sudan",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 13.183333,
+        "lng": 30.216667
+      }
+    },
+    {
+      "id": "gedaref",
+      "name": "Gedaref",
+      "category": "City in the country guide",
+      "neighborhood": "Sudan",
+      "description": "capital of Gedaref state",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Sudan",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 14.033333,
+        "lng": 35.383333
+      }
+    },
+    {
+      "id": "kassala",
+      "name": "Kassala",
+      "category": "City in the country guide",
+      "neighborhood": "Sudan",
+      "description": "Kassala is listed as a destination in the country guide. Check current local visitor information before traveling.",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Sudan",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 15.45,
+        "lng": 36.4
+      }
+    },
+    {
+      "id": "nyala",
+      "name": "Nyala",
+      "category": "City in the country guide",
+      "neighborhood": "Sudan",
+      "description": "capital of Darfur",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Sudan",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 12.05,
+        "lng": 24.883333
+      }
+    },
+    {
+      "id": "port_sudan",
+      "name": "Port Sudan",
+      "category": "City in the country guide",
+      "neighborhood": "Sudan",
+      "description": "Sudan's main Red Sea port",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Sudan",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 19.615833,
+        "lng": 37.216389
+      }
+    },
+    {
+      "id": "atbara",
+      "name": "Atbara",
+      "category": "City in the country guide",
+      "neighborhood": "Sudan",
+      "description": "an important railway junction and railroad manufacturing centre",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Sudan",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 19.615833,
+        "lng": 37.216389
+      }
+    },
+    {
+      "id": "jebel_barkal",
+      "name": "Jebel Barkal",
+      "category": "Region in the country guide",
+      "neighborhood": "Sudan",
+      "description": "ancient Egyptian/Kush ruins with ruins of several temples, palaces, & a few pyramids. A UNESCO World Heritage site",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Sudan",
+        "region",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 18.5368,
+        "lng": 31.8276
+      }
+    },
+    {
+      "id": "meroe",
+      "name": "Meroë",
+      "category": "Region in the country guide",
+      "neighborhood": "Sudan",
+      "description": "ancient Nubian royal city on the banks of the Nile, home to over 200 pyramids. A UNESCO World Heritage site",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Sudan",
+        "region",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 16.935139,
+        "lng": 33.75075
+      }
+    }
+  ],
+  "foods": [
+    {
+      "id": "foul",
+      "name": "Foul",
+      "category": "Local food",
+      "description": "made from fava beans, is a common dish. It is eaten daily in breakfast by many Sudanese and can be considered the national dish",
+      "where_to_try": "Look for Foul at restaurants and markets in Sudan; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "kissra",
+      "name": "Kissra",
+      "category": "Local food",
+      "description": "Local Sudanese breads are Kissra , a bread made from durra or corn; and Gurassa , a thick bread from wheat flour similar to pancake, but thicker. Sudanese also class Aseeda , a porridge made from wheat, millet or corn, as a bread",
+      "where_to_try": "Look for Kissra at restaurants and markets in Sudan; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "gurassa_bil_damaa",
+      "name": "Gurassa Bil Damaa",
+      "category": "Local food",
+      "description": "One local Northern Sudanese dish is Gurassa Bil Damaa , which is a bread of unleavened wheat similar to a pancake but thicker, topped up with meat stew or chicken",
+      "where_to_try": "Look for Gurassa Bil Damaa at restaurants and markets in Sudan; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "mukhbaza",
+      "name": "Mukhbaza",
+      "category": "Local food",
+      "description": "Some Eastern Sudanese dishes are Mukhbaza , which is made of shredded wheat bread mixed with mashed bananas and honey; Selaat , which is lamb cooked over heated stones; and Gurar , which is a kind of local sausage cooked in a similar way to Selaat",
+      "where_to_try": "Look for Mukhbaza at restaurants and markets in Sudan; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "agashe",
+      "name": "Agashe",
+      "category": "Local food",
+      "description": "One of the popular dishes from western Sudan is Agashe , meat seasoned with ground peanuts and spices (mainly hot chilli), and cooked on a grill or an open flame",
+      "where_to_try": "Look for Agashe at restaurants and markets in Sudan; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "mullah",
+      "name": "mullah",
+      "category": "Local food",
+      "description": "mullah is listed as a local food in the cited cuisine reference. Recipes and ingredients vary by region and cook.",
+      "where_to_try": "Ask at local restaurants or markets; availability varies by region and season.",
+      "dietary_notes": "Ingredients and cross-contact vary by recipe and venue. Ask staff about allergens and preparation.",
+      "source_id": "wikipedia_cuisine"
+    },
+    {
+      "id": "mullah_ahmar",
+      "name": "mullah ahmar",
+      "category": "Local food",
+      "description": "mullah ahmar is listed as a local food in the cited cuisine reference. Recipes and ingredients vary by region and cook.",
+      "where_to_try": "Ask at local restaurants or markets; availability varies by region and season.",
+      "dietary_notes": "Ingredients and cross-contact vary by recipe and venue. Ask staff about allergens and preparation.",
+      "source_id": "wikipedia_cuisine"
+    },
+    {
+      "id": "asida",
+      "name": "asida",
+      "category": "Local food",
+      "description": "asida is listed as a local food in the cited cuisine reference. Recipes and ingredients vary by region and cook.",
+      "where_to_try": "Ask at local restaurants or markets; availability varies by region and season.",
+      "dietary_notes": "Ingredients and cross-contact vary by recipe and venue. Ask staff about allergens and preparation.",
+      "source_id": "wikipedia_cuisine"
+    }
+  ],
+  "phrases": [
+    {
+      "id": "phrase_hello_informal",
+      "category": "Basics",
+      "english": "Hello (informal)",
+      "translated": "سَلاَم ( salām ) , مَرْحَبًا",
+      "phonetic": "( salām )",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_peace_be_with_you_formal",
+      "category": "Basics",
+      "english": "Peace be with you. (formal)",
+      "translated": "السَّلَامُ عَلَيْكُمْ",
+      "phonetic": "( 'as-salaamu 'alaikum )",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_how_are_you",
+      "category": "Basics",
+      "english": "How are you?",
+      "translated": "كيف حالك؟ kayfa haalak? (male singular) kayfa haalik? (female singular) kayfa haalukum?",
+      "phonetic": "kayfa haalak? (male singular)",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_leave_me_alone",
+      "category": "Problems",
+      "english": "Leave me alone",
+      "translated": "اتركني / اتركيني utrukni (to a male) / utrukiini",
+      "phonetic": "utrukni",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_turn_left",
+      "category": "Transportation",
+      "english": "Turn left",
+      "translated": "لف يسار lif yassar",
+      "phonetic": "لف يسار lif yassar",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_turn_right",
+      "category": "Transportation",
+      "english": "Turn right",
+      "translated": "لف يمين lif yameen",
+      "phonetic": "لف يمين lif yameen",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_straight_ahead",
+      "category": "Transportation",
+      "english": "straight ahead",
+      "translated": "على طول Ala Tool (Egyptian) or illal amaama الى الامام; dughri (Jordan); quduman",
+      "phonetic": "general",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_wait_or_stay",
+      "category": "Transportation",
+      "english": "Wait or Stay",
+      "translated": "انتظر",
+      "phonetic": "intadhir",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_show_me",
+      "category": "Transportation",
+      "english": "Show me",
+      "translated": "ارني",
+      "phonetic": "areni",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_to_or_at_a_place",
+      "category": "Transportation",
+      "english": "to or at ( a place )",
+      "translated": "الى ilah",
+      "phonetic": "الى ilah",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_wait_one_minute",
+      "category": "Transportation",
+      "english": "Wait one minute",
+      "translated": "إنتظر دقيقه واحده intadhir daqeeqa waaheda",
+      "phonetic": "إنتظر دقيقه واحده intadhir daqeeqa waaheda",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_just_a_moment",
+      "category": "Transportation",
+      "english": "Just a moment",
+      "translated": "لحظة /laH-dha",
+      "phonetic": "لحظة /laH-dha",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    }
+  ],
+  "quizzes": [
+    {
+      "id": "sudan_country_quiz_v1",
+      "title": "Sudan Places and Phrases Quiz",
+      "difficulty": "easy",
+      "questions": [
+        {
+          "id": "sudan_q01",
+          "question": "Which destination is described this way: the national capital, which also consists of Omdurman and Khartoum North (Bahri)",
+          "options": [
+            "Khartoum",
+            "Abyei",
+            "El-Obeid",
+            "Gedaref"
+          ],
+          "correct_index": 0,
+          "explanation": "Khartoum: the national capital, which also consists of Omdurman and Khartoum North (Bahri)"
+        },
+        {
+          "id": "sudan_q02",
+          "question": "Which destination is described this way: simultaneously part of both Sudan and South Sudan until a referendum can be held in the area",
+          "options": [
+            "Gedaref",
+            "Abyei",
+            "Kassala",
+            "Nyala"
+          ],
+          "correct_index": 1,
+          "explanation": "Abyei: simultaneously part of both Sudan and South Sudan until a referendum can be held in the area"
+        },
+        {
+          "id": "sudan_q03",
+          "question": "Which destination is described this way: capital of North Kurdufan state",
+          "options": [
+            "Gedaref",
+            "Nyala",
+            "El-Obeid",
+            "Port Sudan"
+          ],
+          "correct_index": 2,
+          "explanation": "El-Obeid: capital of North Kurdufan state"
+        },
+        {
+          "id": "sudan_q04",
+          "question": "Which destination is described this way: capital of Gedaref state",
+          "options": [
+            "Kassala",
+            "Nyala",
+            "Atbara",
+            "Gedaref"
+          ],
+          "correct_index": 3,
+          "explanation": "Gedaref: capital of Gedaref state"
+        },
+        {
+          "id": "sudan_q05",
+          "question": "Which destination is described this way: Kassala is listed as a destination in the country guide. Check current local visitor information before traveling.",
+          "options": [
+            "Kassala",
+            "Nyala",
+            "Port Sudan",
+            "Atbara"
+          ],
+          "correct_index": 0,
+          "explanation": "Kassala: Kassala is listed as a destination in the country guide. Check current local visitor information before traveling."
+        },
+        {
+          "id": "sudan_q06",
+          "question": "Which destination is described this way: capital of Darfur",
+          "options": [
+            "Atbara",
+            "Nyala",
+            "Jebel Barkal",
+            "Meroë"
+          ],
+          "correct_index": 1,
+          "explanation": "Nyala: capital of Darfur"
+        },
+        {
+          "id": "sudan_q07",
+          "question": "Which destination is described this way: Sudan's main Red Sea port",
+          "options": [
+            "Atbara",
+            "Meroë",
+            "Port Sudan",
+            "Khartoum"
+          ],
+          "correct_index": 2,
+          "explanation": "Port Sudan: Sudan's main Red Sea port"
+        },
+        {
+          "id": "sudan_q08",
+          "question": "Which destination is described this way: an important railway junction and railroad manufacturing centre",
+          "options": [
+            "Jebel Barkal",
+            "Meroë",
+            "Abyei",
+            "Atbara"
+          ],
+          "correct_index": 3,
+          "explanation": "Atbara: an important railway junction and railroad manufacturing centre"
+        },
+        {
+          "id": "sudan_q09",
+          "question": "Which destination is described this way: ancient Egyptian/Kush ruins with ruins of several temples, palaces, & a few pyramids. A UNESCO World Heritage site",
+          "options": [
+            "Jebel Barkal",
+            "Meroë",
+            "Khartoum",
+            "Abyei"
+          ],
+          "correct_index": 0,
+          "explanation": "Jebel Barkal: ancient Egyptian/Kush ruins with ruins of several temples, palaces, & a few pyramids. A UNESCO World Heritage site"
+        },
+        {
+          "id": "sudan_q10",
+          "question": "Which destination is described this way: ancient Nubian royal city on the banks of the Nile, home to over 200 pyramids. A UNESCO World Heritage site",
+          "options": [
+            "Abyei",
+            "Meroë",
+            "El-Obeid",
+            "Gedaref"
+          ],
+          "correct_index": 1,
+          "explanation": "Meroë: ancient Nubian royal city on the banks of the Nile, home to over 200 pyramids. A UNESCO World Heritage site"
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "id": "fact_01",
+      "topic": "Country context",
+      "fact": "The area around the banks of the River Nile was once known as Nubia , one of the world's earliest civilisations that was the main rival of its northern neighbour, Egypt . The city of Kerma is believed to have been the capital of the first centralised Nubian state. Nubia would be annexed by Egypt in the 16th century BCE under the rule of Pharaoh Thutmose I, with its southern limits extended all"
+    },
+    {
+      "id": "fact_02",
+      "topic": "Country context",
+      "fact": "With the weakening of Egyptian control, a de facto independent Nubian state would re-emerge in Napata, becoming the Kingdom of Kush. The Kingdom of Kush would grow in strength, eventually conquering Egypt in the 8th century BCE, thus establishing the 25th Dynasty, with its rulers popularly known as the \"black pharoahs\" due to the colour of their skin that stood in contrast to the lighter-skin"
+    },
+    {
+      "id": "fact_03",
+      "topic": "Country context",
+      "fact": "Islam was introduced to the Sudan from Egypt in the 7th century by the Arabs, who called it bilal al-Sudan , meaning \"land of the Blacks\". In the 16th century, the Funj Sultanate ruled the northern quarter. After a brief period of Ottoman rule , Sudan became the scene of Mahdist uprisings resulting in British control . Sudan declared independence in 1956 as a modern republic and became the"
+    },
+    {
+      "id": "fact_04",
+      "topic": "Country context",
+      "fact": "Sudan was afflicted by civil wars for more than 40 years until South Sudan became independent in July 2011, following a referendum. When the colonial map-makers divided up Africa, they included in Sudan the predominantly Muslim people of the north (including Nubians and Arabs), who share much of their history and culture with Egyptians, and the largely Christian and Animist Bantu people of the"
+    },
+    {
+      "id": "fact_05",
+      "topic": "Country context",
+      "fact": "Sudan is as geographically diverse as it is culturally; in the north, the Nile cuts through the eastern edge of the Sahara: the Nubian desert, the site of the Ancient Kingdoms of Cush and Meroe, and the land of the Seti. Here, some modest farming and husbandry supplements the staple crop of date palms. The East and West are mountainous regions, and much of the rest of the country comprises"
+    },
+    {
+      "id": "fact_06",
+      "topic": "Country context",
+      "fact": "Along the border of Egypt with Sudan there is the strange stateless limbo of Bi'r Tawīl , which is not claimed by either state and thus legally the only piece of dry land outside Antarctica not belonging to or claimed by any state. This is politically connected to the conflict of the Hala'ib Triangle by the coast, controlled by Egypt"
+    },
+    {
+      "id": "fact_07",
+      "topic": "Country context",
+      "fact": "Sudan has nearly 600 ethnic groups. Sudanese Arabs are the largest ethnic group and other ethnic groups include Nubians, Copts and Beja"
+    }
+  ],
+  "hotels": [
+    {
+      "id": "base_khartoum",
+      "name": "Suggested base area: Khartoum",
+      "neighborhood": "Khartoum",
+      "tier": "Area suggestion, not a hotel listing",
+      "price_night": "Rates and availability vary by property; check providers directly.",
+      "description": "Khartoum is one of the guide-listed cities to consider as a base. Compare location, transport and current reviews.",
+      "tips": "Verify current prices and availability with the property or booking provider."
+    },
+    {
+      "id": "base_abyei",
+      "name": "Suggested base area: Abyei",
+      "neighborhood": "Abyei",
+      "tier": "Area suggestion, not a hotel listing",
+      "price_night": "Rates and availability vary by property; check providers directly.",
+      "description": "Abyei is one of the guide-listed cities to consider as a base. Compare location, transport and current reviews.",
+      "tips": "Verify current prices and availability with the property or booking provider."
+    },
+    {
+      "id": "base_el_obeid",
+      "name": "Suggested base area: El-Obeid",
+      "neighborhood": "El-Obeid",
+      "tier": "Area suggestion, not a hotel listing",
+      "price_night": "Rates and availability vary by property; check providers directly.",
+      "description": "El-Obeid is one of the guide-listed cities to consider as a base. Compare location, transport and current reviews.",
+      "tips": "Verify current prices and availability with the property or booking provider."
+    }
+  ],
+  "airports": [],
+  "content_sources": [
+    {
+      "id": "wikivoyage_country",
+      "title": "Wikivoyage: Sudan country guide and revision history",
+      "publisher": "Wikivoyage contributors",
+      "url": "https://en.wikivoyage.org/wiki/Sudan",
+      "history_url": "https://en.wikivoyage.org/w/index.php?title=Sudan&action=history",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "changes_made": "Selected entries and descriptions were shortened and structured into an offline guide.",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "wikivoyage_phrasebook",
+      "title": "Wikivoyage phrasebook: Arabic phrasebook",
+      "publisher": "Wikivoyage contributors",
+      "url": "https://en.wikivoyage.org/wiki/Arabic_phrasebook",
+      "history_url": "https://en.wikivoyage.org/w/index.php?title=Arabic_phrasebook&action=history",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "changes_made": "Selected phrasebook entries were shortened and structured for offline use.",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "image_khartoum",
+      "title": "Wikimedia Commons image: Khartoum.jpg",
+      "publisher": "Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:Khartoum.jpg",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "country_metadata_reference",
+      "title": "CountryInfo and pycountry reference data",
+      "publisher": "CountryInfo contributors; pycountry contributors",
+      "url": "https://github.com/porimol/countryinfo",
+      "history_url": "https://github.com/porimol/countryinfo/commits/main",
+      "license": "CountryInfo MIT; ISO reference values from pycountry",
+      "changes_made": "Country currency code, language code and timezone fields copied from packaged reference data; confirm before travel."
+    },
+    {
+      "id": "wikipedia_cuisine",
+      "title": "Wikipedia: Sudanese cuisine",
+      "publisher": "Wikipedia contributors",
+      "url": "https://en.wikipedia.org/wiki/Sudanese_cuisine",
+      "history_url": "https://en.wikipedia.org/w/index.php?title=Sudanese_cuisine&action=history",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "changes_made": "Selected local dish names were structured for the offline guide.",
+      "checked_on": "2026-12-10"
+    }
+  ]
+}

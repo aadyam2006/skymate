@@ -1,0 +1,717 @@
+{
+  "manifest": {
+    "package_id": "namibia_na_v1",
+    "destination_id": "namibia",
+    "name": "Namibia",
+    "country": "Namibia",
+    "region": null,
+    "coverage_scope": "country",
+    "version": 5,
+    "schema_version": "1.0.0",
+    "created_at": "2026-12-10T00:00:00Z",
+    "size_bytes": 126976,
+    "checksum_sha256": "1ac76d3be30783a2eab1c07d9ce4cb3f512013b566190bdc14bb28553fc9f8bb",
+    "checksum_file": "namibia_na_v1.sqlite",
+    "capabilities": {
+      "offline_fts": true,
+      "offline_maps": true,
+      "audio_phrases": false
+    },
+    "content_license": "CC BY-SA 4.0 for reused Wikivoyage text; see content_sources for attribution and history links."
+  },
+  "overview": {
+    "tagline": "Namibia: country-wide travel guide",
+    "summary": "Namibia is a country in Southern Africa , north of South Africa and west of Botswana , boasts remarkable natural attractions such as the Namib Desert, the Fish River Canyon Park , Etosha National Park and the Kalahari Desert",
+    "currency": {
+      "name": "Namibia Dollar",
+      "code": "NAD",
+      "symbol": "—",
+      "tipping_culture": "Tipping customs vary by service and region; check the bill and ask locally."
+    },
+    "language": "English, Afrikaans",
+    "timezone": "UTC+01:00",
+    "emergency_numbers": {},
+    "cultural_dos_and_donts": {
+      "dos": [
+        "Coloured is a term for people of mixed ancestry, those with a skin colour between white and black. Don't call a black person 'coloured' in Namibia, as it may imply a whitewashing of one's ethnic identity",
+        "Baster ( bastard ) is the term for the coloured people at Rehoboth . They are proud to be Basters, but don't call anyone else (particularly other coloureds) that way",
+        "Black are Namibians of solely, or mostly, African ancestry—those with darker skin, though some may have complexions similar to those of 'coloured Namibians'. It is not a derogatory term. African people in Namibia are proud to be black",
+        "White are the descendents of various European immigrants. Some have lived in Africa for centuries, others recently entered. While it is generally not problematic to call someone 'white', there is a certain undertone of 'You do not belong here'"
+      ],
+      "donts": [
+        "There is now also a sizeable Chinese community in Namibia, about 2% of the population. Namibians normally refer to anyone visibly Asian as \"Chinese\" including Japanese, Korean, Kazakh, Vietnamese, or any of the other myriad of Asian ethnicities which are not"
+      ]
+    }
+  },
+  "landmarks": [
+    {
+      "id": "windhoek",
+      "name": "Windhoek",
+      "category": "City in the country guide",
+      "neighborhood": "Namibia",
+      "description": "Namibia's capital and largest city",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Namibia",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": -22.57,
+        "lng": 17.083611
+      },
+      "image_asset": "assets/packages/guides/namibia/images/windhoek.webp",
+      "image_author": "Bries",
+      "image_license": "CC BY-SA 2.5",
+      "image_license_url": "https://creativecommons.org/licenses/by-sa/2.5",
+      "image_source_url": "https://commons.wikimedia.org/wiki/File:Windhoek-Skyline.jpg",
+      "image_credit": "Bries, CC BY-SA 2.5; “Windhoek-Skyline.jpg” — https://commons.wikimedia.org/wiki/File:Windhoek-Skyline.jpg; license: https://creativecommons.org/licenses/by-sa/2.5"
+    },
+    {
+      "id": "gobabis",
+      "name": "Gobabis",
+      "category": "City in the country guide",
+      "neighborhood": "Namibia",
+      "description": "capital of Omaheke",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Namibia",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": -22.45,
+        "lng": 18.966667
+      }
+    },
+    {
+      "id": "katima_mulilo",
+      "name": "Katima Mulilo",
+      "category": "City in the country guide",
+      "neighborhood": "Namibia",
+      "description": "capital of the Zambezi region in the Caprivi Strip",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Namibia",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": -17.503889,
+        "lng": 24.275
+      }
+    },
+    {
+      "id": "keetmanshoop",
+      "name": "Keetmanshoop",
+      "category": "City in the country guide",
+      "neighborhood": "Namibia",
+      "description": "capital of ǁKaras",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Namibia",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": -26.583333,
+        "lng": 18.133333
+      }
+    },
+    {
+      "id": "luderitz",
+      "name": "Lüderitz",
+      "category": "City in the country guide",
+      "neighborhood": "Namibia",
+      "description": "colonial-era German coastal town, with the ghost town of Kolmanskop nearby",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Namibia",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": -26.647778,
+        "lng": 15.157778
+      }
+    },
+    {
+      "id": "mariental",
+      "name": "Mariental",
+      "category": "City in the country guide",
+      "neighborhood": "Namibia",
+      "description": "the capital of Hardap",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Namibia",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": -24.633333,
+        "lng": 17.966667
+      }
+    },
+    {
+      "id": "opuwo",
+      "name": "Opuwo",
+      "category": "City in the country guide",
+      "neighborhood": "Namibia",
+      "description": "capital of Kunene Region and an ideal starting point for stocking up before venturing further into Kaokoland",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Namibia",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": -18.05,
+        "lng": 13.833333
+      }
+    },
+    {
+      "id": "rundu",
+      "name": "Rundu",
+      "category": "City in the country guide",
+      "neighborhood": "Namibia",
+      "description": "Rundu is listed as a destination in the country guide. Check current local visitor information before traveling.",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Namibia",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": -17.916667,
+        "lng": 19.766667
+      }
+    },
+    {
+      "id": "swakopmund",
+      "name": "Swakopmund",
+      "category": "City in the country guide",
+      "neighborhood": "Namibia",
+      "description": "capital of Erongo and a mecca for Namibians on holiday",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Namibia",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": -22.666667,
+        "lng": 14.533333
+      }
+    },
+    {
+      "id": "brandberg_mountains",
+      "name": "Brandberg Mountains",
+      "category": "Region in the country guide",
+      "neighborhood": "Namibia",
+      "description": "The highest mountain in Namibia at 2,573 m",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Namibia",
+        "region",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": -21.1495,
+        "lng": 14.5775
+      }
+    },
+    {
+      "id": "damaraland",
+      "name": "Damaraland",
+      "category": "Region in the country guide",
+      "neighborhood": "Namibia",
+      "description": "stunning desert landscapes",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Namibia",
+        "region",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": -22.253889,
+        "lng": 15.190833
+      }
+    },
+    {
+      "id": "etosha_national_park",
+      "name": "Etosha National Park",
+      "category": "Region in the country guide",
+      "neighborhood": "Namibia",
+      "description": "Abundant wildlife in the \"big white place\"",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Namibia",
+        "region",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": -18.785278,
+        "lng": 16.263889
+      }
+    }
+  ],
+  "foods": [
+    {
+      "id": "kapana",
+      "name": "Kapana",
+      "category": "Local food",
+      "description": "Grilled beef strips as a snack. If you don't like it spicy, say so, otherwise it will be very hot",
+      "where_to_try": "Look for Kapana at restaurants and markets in Namibia; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country",
+      "image_asset": "assets/packages/guides/namibia/images/kapana.webp",
+      "image_author": "Nendongo0",
+      "image_license": "CC BY-SA 3.0",
+      "image_license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "image_source_url": "https://commons.wikimedia.org/wiki/File:Kapana_beef.jpg",
+      "image_credit": "Nendongo0, CC BY-SA 3.0; “Kapana beef.jpg” — https://commons.wikimedia.org/wiki/File:Kapana_beef.jpg; license: https://creativecommons.org/licenses/by-sa/3.0"
+    },
+    {
+      "id": "biltong",
+      "name": "Biltong",
+      "category": "Local food",
+      "description": "and droewors: spiced and marinated dried meat, in its original form or as sausage. Perfect snack for long overland drives",
+      "where_to_try": "Look for Biltong at restaurants and markets in Namibia; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "goat_meat",
+      "name": "Goat meat",
+      "category": "Local food",
+      "description": "Stewed or grilled, very rich flavour, you pay per piece. So before you have picked your pieces you will not be told a price",
+      "where_to_try": "Look for Goat meat at restaurants and markets in Namibia; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "matangara",
+      "name": "Matangara",
+      "category": "Local food",
+      "description": "Beef (sometimes goat) tripes in a tangy sauce, can be hot. Matangara is so popular that you can buy it pre-cooked in the supermarket",
+      "where_to_try": "Look for Matangara at restaurants and markets in Namibia; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "pap",
+      "name": "pap",
+      "category": "Local food",
+      "description": "Maize or Mahangu (pearl millet) pap: Types of porridge, the national staple food. Only suitable for meals with sauce; On its own it doesn't go down well",
+      "where_to_try": "Look for pap at restaurants and markets in Namibia; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "rosterbrood",
+      "name": "Rosterbrood",
+      "category": "Local food",
+      "description": "dough rolls baked on the braai , very rich and slightly sweet. The perfect side for grilled meat",
+      "where_to_try": "Look for Rosterbrood at restaurants and markets in Namibia; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "oshifima",
+      "name": "oshifima",
+      "category": "Local food",
+      "description": "oshifima is listed as a local food in the cited cuisine reference. Recipes and ingredients vary by region and cook.",
+      "where_to_try": "Ask at local restaurants or markets; availability varies by region and season.",
+      "dietary_notes": "Ingredients and cross-contact vary by recipe and venue. Ask staff about allergens and preparation.",
+      "source_id": "sky_mate_editorial"
+    },
+    {
+      "id": "potjiekos",
+      "name": "potjiekos",
+      "category": "Local food",
+      "description": "potjiekos is listed as a local food in the cited cuisine reference. Recipes and ingredients vary by region and cook.",
+      "where_to_try": "Ask at local restaurants or markets; availability varies by region and season.",
+      "dietary_notes": "Ingredients and cross-contact vary by recipe and venue. Ask staff about allergens and preparation.",
+      "source_id": "sky_mate_editorial"
+    }
+  ],
+  "phrases": [
+    {
+      "id": "phrase_leave_me_alone",
+      "category": "Problems",
+      "english": "Leave me alone",
+      "translated": "Laat my met rus./Los my uit.",
+      "phonetic": " ... ",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_don_t_touch_me",
+      "category": "Problems",
+      "english": "Don't touch me!",
+      "translated": "Moenie aan my vat nie!/Moenie aan my raak nie",
+      "phonetic": " ... ",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_i_ll_call_the_police",
+      "category": "Problems",
+      "english": "I'll call the police",
+      "translated": "Ek sal die polisie roep/bel.",
+      "phonetic": " ... ",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_stop_thief",
+      "category": "Problems",
+      "english": "Stop! Thief!",
+      "translated": "Stop! Dief!",
+      "phonetic": " ... ",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_i_need_your_help",
+      "category": "Problems",
+      "english": "I need your help",
+      "translated": "Ek het u hulp nodig. Ek benodig u/jou hulp.",
+      "phonetic": " ... ",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_it_s_an_emergency",
+      "category": "Problems",
+      "english": "It's an emergency",
+      "translated": "Dit is 'n noodgeval.",
+      "phonetic": " ... ",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_i_m_lost",
+      "category": "Problems",
+      "english": "I'm lost",
+      "translated": "Ek is verdwaald.",
+      "phonetic": " ... ",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_i_lost_my_bag",
+      "category": "Problems",
+      "english": "I lost my bag",
+      "translated": "Ek het my sak verloor.",
+      "phonetic": " ... ",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_i_lost_my_wallet",
+      "category": "Problems",
+      "english": "I lost my wallet",
+      "translated": "Ek het my beursie verloor.",
+      "phonetic": " ... ",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_i_m_sick",
+      "category": "Problems",
+      "english": "I'm sick",
+      "translated": "Ek is siek.",
+      "phonetic": " ... ",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_i_ve_been_injured",
+      "category": "Problems",
+      "english": "I've been injured",
+      "translated": "Ek is beseer.",
+      "phonetic": " ... ",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_i_need_a_doctor",
+      "category": "Problems",
+      "english": "I need a doctor",
+      "translated": "Ek het 'n dokter nodig.",
+      "phonetic": " ... ",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    }
+  ],
+  "quizzes": [
+    {
+      "id": "namibia_country_quiz_v1",
+      "title": "Namibia Places and Phrases Quiz",
+      "difficulty": "easy",
+      "questions": [
+        {
+          "id": "namibia_q01",
+          "question": "Which destination is described this way: Namibia's capital and largest city",
+          "options": [
+            "Windhoek",
+            "Gobabis",
+            "Katima Mulilo",
+            "Keetmanshoop"
+          ],
+          "correct_index": 0,
+          "explanation": "Windhoek: Namibia's capital and largest city"
+        },
+        {
+          "id": "namibia_q02",
+          "question": "Which destination is described this way: capital of Omaheke",
+          "options": [
+            "Keetmanshoop",
+            "Gobabis",
+            "Lüderitz",
+            "Mariental"
+          ],
+          "correct_index": 1,
+          "explanation": "Gobabis: capital of Omaheke"
+        },
+        {
+          "id": "namibia_q03",
+          "question": "Which destination is described this way: capital of the Zambezi region in the Caprivi Strip",
+          "options": [
+            "Keetmanshoop",
+            "Mariental",
+            "Katima Mulilo",
+            "Opuwo"
+          ],
+          "correct_index": 2,
+          "explanation": "Katima Mulilo: capital of the Zambezi region in the Caprivi Strip"
+        },
+        {
+          "id": "namibia_q04",
+          "question": "Which destination is described this way: capital of ǁKaras",
+          "options": [
+            "Lüderitz",
+            "Mariental",
+            "Rundu",
+            "Keetmanshoop"
+          ],
+          "correct_index": 3,
+          "explanation": "Keetmanshoop: capital of ǁKaras"
+        },
+        {
+          "id": "namibia_q05",
+          "question": "Which destination is described this way: colonial-era German coastal town, with the ghost town of Kolmanskop nearby",
+          "options": [
+            "Lüderitz",
+            "Mariental",
+            "Opuwo",
+            "Rundu"
+          ],
+          "correct_index": 0,
+          "explanation": "Lüderitz: colonial-era German coastal town, with the ghost town of Kolmanskop nearby"
+        },
+        {
+          "id": "namibia_q06",
+          "question": "Which destination is described this way: the capital of Hardap",
+          "options": [
+            "Rundu",
+            "Mariental",
+            "Swakopmund",
+            "Brandberg Mountains"
+          ],
+          "correct_index": 1,
+          "explanation": "Mariental: the capital of Hardap"
+        },
+        {
+          "id": "namibia_q07",
+          "question": "Which destination is described this way: capital of Kunene Region and an ideal starting point for stocking up before venturing further into Kaokoland",
+          "options": [
+            "Rundu",
+            "Brandberg Mountains",
+            "Opuwo",
+            "Damaraland"
+          ],
+          "correct_index": 2,
+          "explanation": "Opuwo: capital of Kunene Region and an ideal starting point for stocking up before venturing further into Kaokoland"
+        },
+        {
+          "id": "namibia_q08",
+          "question": "Which destination is described this way: Rundu is listed as a destination in the country guide. Check current local visitor information before traveling.",
+          "options": [
+            "Swakopmund",
+            "Brandberg Mountains",
+            "Etosha National Park",
+            "Rundu"
+          ],
+          "correct_index": 3,
+          "explanation": "Rundu: Rundu is listed as a destination in the country guide. Check current local visitor information before traveling."
+        },
+        {
+          "id": "namibia_q09",
+          "question": "Which destination is described this way: capital of Erongo and a mecca for Namibians on holiday",
+          "options": [
+            "Swakopmund",
+            "Brandberg Mountains",
+            "Damaraland",
+            "Etosha National Park"
+          ],
+          "correct_index": 0,
+          "explanation": "Swakopmund: capital of Erongo and a mecca for Namibians on holiday"
+        },
+        {
+          "id": "namibia_q10",
+          "question": "Which destination is described this way: The highest mountain in Namibia at 2,573 m",
+          "options": [
+            "Etosha National Park",
+            "Brandberg Mountains",
+            "Windhoek",
+            "Gobabis"
+          ],
+          "correct_index": 1,
+          "explanation": "Brandberg Mountains: The highest mountain in Namibia at 2,573 m"
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "id": "fact_01",
+      "topic": "Country context",
+      "fact": "Namibia was inhabited by San people until about 1,000 years ago. If you have the rare opportunity to talk to a San (most do not speak English), do not call them Bushmen, that's considered derogatory. Due to the Bantu migration, Ovambo people and Ovaherero people moved into northern and central Namibia. In the South the Damara people established themselves; it is unclear where they came from."
+    },
+    {
+      "id": "fact_02",
+      "topic": "Country context",
+      "fact": "Namibia was colonized by Germany in the late 19th century. Colonial control was established by private interests before the German Reich itself got involved as Bismarck was rather skeptical of colonial endeavors. German business and colonial interests, among them Adolf Lüderitz, tried to co-opt local rulers into their schemes and to that end signed treaties of varying honesty and even-handedness."
+    },
+    {
+      "id": "fact_03",
+      "topic": "Country context",
+      "fact": "Conflict broke out, but the colonizers had the better weapons and backing from Berlin so the locals stood no chance. By 1884 \"Deutsch Südwestafrika\" had officially become a colony and unlike Germany's other colonies, it did attract significant settlement from the mother country, soon leading to serious debates in the Reichstag about the \"problem\" of \"mixed\" descendants of settlers and locals."
+    },
+    {
+      "id": "fact_04",
+      "topic": "Country context",
+      "fact": "During World War I , Africa also became a front but by 1915 Namibia had fallen to the Entente. It was administered by South Africa under a League of Nations mandate after World War I, and as if it were a province of South Africa after World War II. The South-West African People's Organization (SWAPO) launched a guerrilla war for independence in 1966 and gained independence in 1990. Namibia is in"
+    },
+    {
+      "id": "fact_05",
+      "topic": "Country context",
+      "fact": "Namibia shares many similarities with its neighbours, particularly with South Africa, and if you're used to travelling in the region, Namibia should be a seamless transition from the latter. However, there are some subtle differences. For example, in South Africa a black South African may choose to speak English rather than Afrikaans (as a political choice) whereas among Namibia's mixed-race"
+    },
+    {
+      "id": "fact_06",
+      "topic": "Country context",
+      "fact": "If a holiday falls on a Saturday or Sunday, many businesses will give the previous, or the following, day off, and be closed"
+    }
+  ],
+  "hotels": [
+    {
+      "id": "base_windhoek",
+      "name": "Suggested base area: Windhoek",
+      "neighborhood": "Windhoek",
+      "tier": "Area suggestion, not a hotel listing",
+      "price_night": "Rates and availability vary by property; check providers directly.",
+      "description": "Windhoek is one of the guide-listed cities to consider as a base. Compare location, transport and current reviews.",
+      "tips": "Verify current prices and availability with the property or booking provider."
+    },
+    {
+      "id": "base_gobabis",
+      "name": "Suggested base area: Gobabis",
+      "neighborhood": "Gobabis",
+      "tier": "Area suggestion, not a hotel listing",
+      "price_night": "Rates and availability vary by property; check providers directly.",
+      "description": "Gobabis is one of the guide-listed cities to consider as a base. Compare location, transport and current reviews.",
+      "tips": "Verify current prices and availability with the property or booking provider."
+    },
+    {
+      "id": "base_katima_mulilo",
+      "name": "Suggested base area: Katima Mulilo",
+      "neighborhood": "Katima Mulilo",
+      "tier": "Area suggestion, not a hotel listing",
+      "price_night": "Rates and availability vary by property; check providers directly.",
+      "description": "Katima Mulilo is one of the guide-listed cities to consider as a base. Compare location, transport and current reviews.",
+      "tips": "Verify current prices and availability with the property or booking provider."
+    }
+  ],
+  "airports": [],
+  "content_sources": [
+    {
+      "id": "wikivoyage_country",
+      "title": "Wikivoyage: Namibia country guide and revision history",
+      "publisher": "Wikivoyage contributors",
+      "url": "https://en.wikivoyage.org/wiki/Namibia",
+      "history_url": "https://en.wikivoyage.org/w/index.php?title=Namibia&action=history",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "changes_made": "Selected entries and descriptions were shortened and structured into an offline guide.",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "wikivoyage_phrasebook",
+      "title": "Wikivoyage phrasebook: Afrikaans phrasebook",
+      "publisher": "Wikivoyage contributors",
+      "url": "https://en.wikivoyage.org/wiki/Afrikaans_phrasebook",
+      "history_url": "https://en.wikivoyage.org/w/index.php?title=Afrikaans_phrasebook&action=history",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "changes_made": "Selected phrasebook entries were shortened and structured for offline use.",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "image_windhoek",
+      "title": "Wikimedia Commons image: Windhoek-Skyline.jpg",
+      "publisher": "Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:Windhoek-Skyline.jpg",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "image_kapana",
+      "title": "Wikimedia Commons image: Kapana beef.jpg",
+      "publisher": "Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:Kapana_beef.jpg",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "country_metadata_reference",
+      "title": "CountryInfo and pycountry reference data",
+      "publisher": "CountryInfo contributors; pycountry contributors",
+      "url": "https://github.com/porimol/countryinfo",
+      "history_url": "https://github.com/porimol/countryinfo/commits/main",
+      "license": "CountryInfo MIT; ISO reference values from pycountry",
+      "changes_made": "Country currency code, language code and timezone fields copied from packaged reference data; confirm before travel."
+    },
+    {
+      "id": "sky_mate_editorial",
+      "title": "SkyMate editorial food entries",
+      "publisher": "SkyMate",
+      "changes_made": "Original short food guide entries; descriptions avoid venue, price and recipe claims.",
+      "checked_on": "2026-12-10"
+    }
+  ]
+}

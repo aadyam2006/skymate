@@ -1,0 +1,746 @@
+{
+  "manifest": {
+    "package_id": "russia_ru_v1",
+    "destination_id": "russia",
+    "name": "Russia",
+    "country": "Russia",
+    "region": null,
+    "coverage_scope": "country",
+    "version": 3,
+    "schema_version": "1.0.0",
+    "created_at": "2026-12-10T00:00:00Z",
+    "size_bytes": 147456,
+    "checksum_sha256": "08d66b933f4714ead15c330c911252a5157f310d18cddffdfaf15aecb4229b4c",
+    "checksum_file": "russia_ru_v1.sqlite",
+    "capabilities": {
+      "offline_fts": true,
+      "offline_maps": true,
+      "audio_phrases": false
+    },
+    "content_license": "CC BY-SA 4.0 for reused Wikivoyage text; see content_sources for attribution and history links."
+  },
+  "overview": {
+    "tagline": "Russia: country-wide travel guide",
+    "summary": "Russia ( Russian : Россия, Rossiya ) is the world's largest country, covering more than one-eighth of the Earth's inhabited land area. Russia boasts a rich history and culture, as well as a wealth of natural attractions for those willing to head off the beaten path. Many of Russia's attractions for visitors lie in the hard-to-reach stretches of the planet's most remote lands. The best known sights are in and around the nation's principal cities of Moscow and Saint Petersburg",
+    "currency": {
+      "name": "Russian Ruble",
+      "code": "RUB",
+      "symbol": "₽",
+      "tipping_culture": "Tipping customs vary by service and region; check the bill and ask locally."
+    },
+    "language": "Russian",
+    "timezone": "UTC+03:00, UTC+04:00, UTC+06:00, UTC+07:00, UTC+08:00, UTC+09:00, UTC+10:00, UTC+11:00, UTC+12:00",
+    "emergency_numbers": {},
+    "cultural_dos_and_donts": {
+      "dos": [
+        "The ongoing Russo–Ukrainian war is an extremely controversial subject",
+        "Vladimir Putin is a highly controversial figure. While his supporters praise him for restoring Russia's status as a great power, many of his critics view him a corrupt and authoritarian leader who has eroded the freedom of opinion and expression",
+        "Many Russians believe that the state-sponsored doping scandal that led to bans on Russian athletes are at best far-fetched allegations and actually just a pretext for political pressure on Russia",
+        "The Abkhazia conflict, the Georgian–Ossetian conflict, Russia's relations with Georgia , Russia's relations with the West , and the status of ethnic Russians in the Baltics are sensitive issues in some circles"
+      ],
+      "donts": [
+        "Russian Empire — Many Russians are proud of its achievements",
+        "World War II — Every Russian family has relatives among the 25–30 million who died. Russians are very proud of the achievements and sacrifices of their soldiers. As in many other European countries, the display of Nazi symbols, or denial of the crimes",
+        "Soviet Union — Russians are both proud of the achievements of the Soviet era and ashamed of its failings. Mikhail Gorbachev is widely disliked due to his role in the collapse of the USSR",
+        "The Yeltsin years — Many Russians hold Boris Yeltsin, the first president of post-Soviet Russia, responsible for diminishing Russia's position as a major world power, and the 1990s are remembered with pain and anguish"
+      ]
+    }
+  },
+  "landmarks": [
+    {
+      "id": "moscow",
+      "name": "Moscow",
+      "category": "City in the country guide",
+      "neighborhood": "Russia",
+      "description": "(Москва) — Russia's capital, one of the world's greatest cities and the 2nd biggest in Europe by population after Istanbul , has endless attractions to offer an adventurous visitor",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Russia",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 55.75,
+        "lng": 37.616667
+      },
+      "image_asset": "assets/packages/guides/russia/images/moscow.webp",
+      "image_author": "Alex Beltyukov",
+      "image_license": "CC BY-SA 3.0",
+      "image_license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "image_source_url": "https://commons.wikimedia.org/wiki/File:Tupolev_Tu-160_overflying_Moscow_fix.jpg",
+      "image_credit": "Alex Beltyukov, CC BY-SA 3.0; “Tupolev Tu-160 overflying Moscow fix.jpg” — https://commons.wikimedia.org/wiki/File:Tupolev_Tu-160_overflying_Moscow_fix.jpg; license: https://creativecommons.org/licenses/by-sa/3.0"
+    },
+    {
+      "id": "saint_petersburg",
+      "name": "Saint Petersburg",
+      "category": "City in the country guide",
+      "neighborhood": "Russia",
+      "description": "(Санкт-Петербург) — Formerly called Leningrad, Russia's cultural and former imperial capital is home to the State Hermitage Museum, not only one of the world's finest museums, but also houses the 2nd largest art collection worldwide, while the city center is a living open-air museum in its own right, making this city one of the world's top travel destinations",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Russia",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 59.95,
+        "lng": 30.3
+      }
+    },
+    {
+      "id": "kazan",
+      "name": "Kazan",
+      "category": "City in the country guide",
+      "neighborhood": "Russia",
+      "description": "(Казань) — Referred to as the \"Third Capital of Russia\", Kazan is the most populous city in the Volga Region and the capital city of Tatarstan , one of Russia's many federal republics",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Russia",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 55.783333,
+        "lng": 49.116667
+      }
+    },
+    {
+      "id": "nizhny_novgorod",
+      "name": "Nizhny Novgorod",
+      "category": "City in the country guide",
+      "neighborhood": "Russia",
+      "description": "(Нижний Новгород) — Often overlooked despite being one of the largest cities in Russia, Nizhny Novgorod is well worth a visit for its Kremlin, the Andrey Sakharov Museum, and nearby Makaryev Monastery",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Russia",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 56.326944,
+        "lng": 44.0075
+      }
+    },
+    {
+      "id": "sochi",
+      "name": "Sochi",
+      "category": "City in the country guide",
+      "neighborhood": "Russia",
+      "description": "(Сочи) — Russia's favorite Black Sea beach resort, which was a favourite vacation spot of Stalin, was largely unknown to foreigners until it hosted the 2014 Winter Olympic Games",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Russia",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 43.585278,
+        "lng": 39.720278
+      }
+    },
+    {
+      "id": "vladivostok",
+      "name": "Vladivostok",
+      "category": "City in the country guide",
+      "neighborhood": "Russia",
+      "description": "(Владивосток) — Often called \"Russia's San Francisco \" for its hilly streets and battleships. This port city is Russia's principal hub on the Pacific, and is the terminus of the Trans-Siberian Highway and Trans-Siberian Railway",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Russia",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 43.133333,
+        "lng": 131.9
+      }
+    },
+    {
+      "id": "volgograd",
+      "name": "Volgograd",
+      "category": "City in the country guide",
+      "neighborhood": "Russia",
+      "description": "(Волгоград) — Formerly called Stalingrad, this city was the scene of perhaps the deciding battle of the European theatre of World War II, and now home to a massive war memorial, situated within Mamayev Kurgan",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Russia",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 48.7,
+        "lng": 44.516667
+      }
+    },
+    {
+      "id": "yekaterinburg",
+      "name": "Yekaterinburg",
+      "category": "City in the country guide",
+      "neighborhood": "Russia",
+      "description": "(Екатеринбург) — The center of the Urals region and one of Russia's principal cultural centers, it is a good stop on the Trans-Siberian Railway and an arrival point for visitors to the Urals , the second Russian financial center, and the place where the last Tsar and his family were executed by the Bolsheviks",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Russia",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 56.833333,
+        "lng": 60.583333
+      }
+    },
+    {
+      "id": "irkutsk",
+      "name": "Irkutsk",
+      "category": "City in the country guide",
+      "neighborhood": "Russia",
+      "description": "(Иркутск) — One of the largest cities in Siberia",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Russia",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 52.283333,
+        "lng": 104.283333
+      }
+    },
+    {
+      "id": "border_of_europe_and_asia",
+      "name": "Border of Europe and Asia",
+      "category": "Region in the country guide",
+      "neighborhood": "Russia",
+      "description": "it's clearly defined near Yekaterinburg , and a very popular stop for photo ops straddling the continents!",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Russia",
+        "region",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 56.832113,
+        "lng": 60.348417
+      }
+    },
+    {
+      "id": "golden_ring",
+      "name": "Golden Ring",
+      "category": "Region in the country guide",
+      "neighborhood": "Russia",
+      "description": "a popular loop of pretty historical cities and towns forming a ring northeast of Moscow",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Russia",
+        "region",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 56.8,
+        "lng": 39.79
+      }
+    },
+    {
+      "id": "kamchatka",
+      "name": "Kamchatka",
+      "category": "Region in the country guide",
+      "neighborhood": "Russia",
+      "description": "the region of active volcanoes, geysers, mineral springs, and bears walking in the streets",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Russia",
+        "region",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 57,
+        "lng": 160
+      }
+    }
+  ],
+  "foods": [
+    {
+      "id": "ikra",
+      "name": "Ikra",
+      "category": "Local food",
+      "description": "sturgeon or salmon caviar",
+      "where_to_try": "Look for Ikra at restaurants and markets in Russia; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "pelmeni",
+      "name": "Pelmeni",
+      "category": "Local food",
+      "description": "meat-filled dumplings, similar to pot-stickers, especially popular in Ural and Siberian regions",
+      "where_to_try": "Look for Pelmeni at restaurants and markets in Russia; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "bliny",
+      "name": "Bliny",
+      "category": "Local food",
+      "description": "white flour or buckwheat pancakes, may be thin, or thick and airy baked",
+      "where_to_try": "Look for Bliny at restaurants and markets in Russia; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "black_bread",
+      "name": "Black bread",
+      "category": "Local food",
+      "description": "rye bread, somewhat similar to one used by North American delis and not as dense as German variety",
+      "where_to_try": "Look for Black bread at restaurants and markets in Russia; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "pirozhki",
+      "name": "Pirozhki",
+      "category": "Local food",
+      "description": "small pies or buns with sweet, vegetable, or meat filling, baked or fried",
+      "where_to_try": "Look for Pirozhki at restaurants and markets in Russia; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "belyashi",
+      "name": "Belyashi",
+      "category": "Local food",
+      "description": "small fried buns filled with ground beef",
+      "where_to_try": "Look for Belyashi at restaurants and markets in Russia; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "golubtsy",
+      "name": "Golubtsy",
+      "category": "Local food",
+      "description": "cabbage rolls",
+      "where_to_try": "Look for Golubtsy at restaurants and markets in Russia; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "ikra_baklazhanaya",
+      "name": "Ikra Baklazhanaya",
+      "category": "Local food",
+      "description": "aubergine spread",
+      "where_to_try": "Look for Ikra Baklazhanaya at restaurants and markets in Russia; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "okroshka",
+      "name": "Okroshka",
+      "category": "Local food",
+      "description": "Cold soups based on kvass or sour milk",
+      "where_to_try": "Look for Okroshka at restaurants and markets in Russia; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "schi",
+      "name": "Schi",
+      "category": "Local food",
+      "description": "cabbage soup",
+      "where_to_try": "Look for Schi at restaurants and markets in Russia; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "borscht",
+      "name": "Borscht",
+      "category": "Local food",
+      "description": "beet and cabbage soup that originated in Ukraine but is also very popular in Russia and has regional varieties",
+      "where_to_try": "Look for Borscht at restaurants and markets in Russia; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "vinegret",
+      "name": "Vinegret",
+      "category": "Local food",
+      "description": "salad of boiled beets, eggs, potato, carrots, pickles and other vegetables with vinegar, mustard, vegetable oil and/or mayonnaise",
+      "where_to_try": "Look for Vinegret at restaurants and markets in Russia; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country"
+    }
+  ],
+  "phrases": [
+    {
+      "id": "phrase_a_ah",
+      "category": "Travel basics",
+      "english": "a ah",
+      "translated": "like f a ther",
+      "phonetic": " IPA : a ",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_e_yeh",
+      "category": "Travel basics",
+      "english": "e yeh",
+      "translated": "like ye sterday",
+      "phonetic": " IPA : je ",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_o_oh",
+      "category": "Travel basics",
+      "english": "o oh",
+      "translated": "like sc o re",
+      "phonetic": " IPA : o ",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_ee_kratkoe_short",
+      "category": "Travel basics",
+      "english": "й ee kratkoe (\"short и\")",
+      "translated": "like bo y",
+      "phonetic": " IPA : j ",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_no_entrance",
+      "category": "Basics",
+      "english": "NO ENTRANCE",
+      "translated": "Входа нет / Вход воспрещён",
+      "phonetic": "Входа нет / Вход воспрещён",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_entry_forbidden",
+      "category": "Basics",
+      "english": "[ENTRY] FORBIDDEN",
+      "translated": "Проход воспрещён / Проход закрыт",
+      "phonetic": "Проход воспрещён / Проход закрыт",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_please_knock_before_entering",
+      "category": "Basics",
+      "english": "PLEASE KNOCK BEFORE ENTERING",
+      "translated": "Без стука не входить",
+      "phonetic": "Без стука не входить",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_no_smoking",
+      "category": "Basics",
+      "english": "NO SMOKING",
+      "translated": "Не курить",
+      "phonetic": "Не курить",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_danger_no_entry",
+      "category": "Basics",
+      "english": "DANGER - NO ENTRY!",
+      "translated": "Не влезай - убьёт!",
+      "phonetic": "Не влезай - убьёт!",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_leave_me_alone",
+      "category": "Problems",
+      "english": "Leave me alone",
+      "translated": "Отстань.",
+      "phonetic": "aht-STAHN’!",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_don_t_touch_me",
+      "category": "Problems",
+      "english": "Don't touch me!",
+      "translated": "Не трогай меня!",
+      "phonetic": "nee-TROH-guy mee-NYAH!",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_i_ll_call_the_police",
+      "category": "Problems",
+      "english": "I'll call the police!",
+      "translated": "Я вызову полицию!",
+      "phonetic": "yah VYH-zah-voo poh-LEE-tsyh-yoo!",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    }
+  ],
+  "quizzes": [
+    {
+      "id": "russia_country_quiz_v1",
+      "title": "Russia Places and Phrases Quiz",
+      "difficulty": "easy",
+      "questions": [
+        {
+          "id": "russia_q01",
+          "question": "Which destination is described this way: (Москва) — Russia's capital, one of the world's greatest cities and the 2nd biggest in Europe by population after Istanbul , has endless attractions to offer an adventurous visitor",
+          "options": [
+            "Moscow",
+            "Saint Petersburg",
+            "Kazan",
+            "Nizhny Novgorod"
+          ],
+          "correct_index": 0,
+          "explanation": "Moscow: (Москва) — Russia's capital, one of the world's greatest cities and the 2nd biggest in Europe by population after Istanbul , has endless attractions to offer an adventurous visitor"
+        },
+        {
+          "id": "russia_q02",
+          "question": "Which destination is described this way: (Санкт-Петербург) — Formerly called Leningrad, Russia's cultural and former imperial capital is home to the State Hermitage Museum, not only one of the world's finest museums, but also houses the 2nd largest art collection worldwide, while the city center is a living open-air museum in its own right, making this city one of the world's top travel destinations",
+          "options": [
+            "Nizhny Novgorod",
+            "Saint Petersburg",
+            "Sochi",
+            "Vladivostok"
+          ],
+          "correct_index": 1,
+          "explanation": "Saint Petersburg: (Санкт-Петербург) — Formerly called Leningrad, Russia's cultural and former imperial capital is home to the State Hermitage Museum, not only one of the world's finest museums, but also houses the 2nd largest art collection worldwide, while the city center is a living open-air museum in its own right, making this city one of the world's top travel destinations"
+        },
+        {
+          "id": "russia_q03",
+          "question": "Which destination is described this way: (Казань) — Referred to as the \"Third Capital of Russia\", Kazan is the most populous city in the Volga Region and the capital city of Tatarstan , one of Russia's many federal republics",
+          "options": [
+            "Nizhny Novgorod",
+            "Vladivostok",
+            "Kazan",
+            "Volgograd"
+          ],
+          "correct_index": 2,
+          "explanation": "Kazan: (Казань) — Referred to as the \"Third Capital of Russia\", Kazan is the most populous city in the Volga Region and the capital city of Tatarstan , one of Russia's many federal republics"
+        },
+        {
+          "id": "russia_q04",
+          "question": "Which destination is described this way: (Нижний Новгород) — Often overlooked despite being one of the largest cities in Russia, Nizhny Novgorod is well worth a visit for its Kremlin, the Andrey Sakharov Museum, and nearby Makaryev Monastery",
+          "options": [
+            "Sochi",
+            "Vladivostok",
+            "Yekaterinburg",
+            "Nizhny Novgorod"
+          ],
+          "correct_index": 3,
+          "explanation": "Nizhny Novgorod: (Нижний Новгород) — Often overlooked despite being one of the largest cities in Russia, Nizhny Novgorod is well worth a visit for its Kremlin, the Andrey Sakharov Museum, and nearby Makaryev Monastery"
+        },
+        {
+          "id": "russia_q05",
+          "question": "Which destination is described this way: (Сочи) — Russia's favorite Black Sea beach resort, which was a favourite vacation spot of Stalin, was largely unknown to foreigners until it hosted the 2014 Winter Olympic Games",
+          "options": [
+            "Sochi",
+            "Vladivostok",
+            "Volgograd",
+            "Yekaterinburg"
+          ],
+          "correct_index": 0,
+          "explanation": "Sochi: (Сочи) — Russia's favorite Black Sea beach resort, which was a favourite vacation spot of Stalin, was largely unknown to foreigners until it hosted the 2014 Winter Olympic Games"
+        },
+        {
+          "id": "russia_q06",
+          "question": "Which destination is described this way: (Владивосток) — Often called \"Russia's San Francisco \" for its hilly streets and battleships. This port city is Russia's principal hub on the Pacific, and is the terminus of the Trans-Siberian Highway and Trans-Siberian Railway",
+          "options": [
+            "Yekaterinburg",
+            "Vladivostok",
+            "Irkutsk",
+            "Border of Europe and Asia"
+          ],
+          "correct_index": 1,
+          "explanation": "Vladivostok: (Владивосток) — Often called \"Russia's San Francisco \" for its hilly streets and battleships. This port city is Russia's principal hub on the Pacific, and is the terminus of the Trans-Siberian Highway and Trans-Siberian Railway"
+        },
+        {
+          "id": "russia_q07",
+          "question": "Which destination is described this way: (Волгоград) — Formerly called Stalingrad, this city was the scene of perhaps the deciding battle of the European theatre of World War II, and now home to a massive war memorial, situated within Mamayev Kurgan",
+          "options": [
+            "Yekaterinburg",
+            "Border of Europe and Asia",
+            "Volgograd",
+            "Golden Ring"
+          ],
+          "correct_index": 2,
+          "explanation": "Volgograd: (Волгоград) — Formerly called Stalingrad, this city was the scene of perhaps the deciding battle of the European theatre of World War II, and now home to a massive war memorial, situated within Mamayev Kurgan"
+        },
+        {
+          "id": "russia_q08",
+          "question": "Which destination is described this way: (Екатеринбург) — The center of the Urals region and one of Russia's principal cultural centers, it is a good stop on the Trans-Siberian Railway and an arrival point for visitors to the Urals , the second Russian financial center, and the place where the last Tsar and his family were executed by the Bolsheviks",
+          "options": [
+            "Irkutsk",
+            "Border of Europe and Asia",
+            "Kamchatka",
+            "Yekaterinburg"
+          ],
+          "correct_index": 3,
+          "explanation": "Yekaterinburg: (Екатеринбург) — The center of the Urals region and one of Russia's principal cultural centers, it is a good stop on the Trans-Siberian Railway and an arrival point for visitors to the Urals , the second Russian financial center, and the place where the last Tsar and his family were executed by the Bolsheviks"
+        },
+        {
+          "id": "russia_q09",
+          "question": "Which destination is described this way: (Иркутск) — One of the largest cities in Siberia",
+          "options": [
+            "Irkutsk",
+            "Border of Europe and Asia",
+            "Golden Ring",
+            "Kamchatka"
+          ],
+          "correct_index": 0,
+          "explanation": "Irkutsk: (Иркутск) — One of the largest cities in Siberia"
+        },
+        {
+          "id": "russia_q10",
+          "question": "Which destination is described this way: it's clearly defined near Yekaterinburg , and a very popular stop for photo ops straddling the continents!",
+          "options": [
+            "Kamchatka",
+            "Border of Europe and Asia",
+            "Moscow",
+            "Saint Petersburg"
+          ],
+          "correct_index": 1,
+          "explanation": "Border of Europe and Asia: it's clearly defined near Yekaterinburg , and a very popular stop for photo ops straddling the continents!"
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "id": "fact_01",
+      "topic": "Country context",
+      "fact": "Russia, by mind, one can't understand, Nor measure by common yardstick. She has of herself a build unique: In Russia you only believe"
+    },
+    {
+      "id": "fact_02",
+      "topic": "Country context",
+      "fact": "«Умом Россию не понять, Аршином общим не измерить: У ней особенная стать — В Россию можно только верить .», Fyodor Tyutchev, 1866"
+    },
+    {
+      "id": "fact_03",
+      "topic": "Country context",
+      "fact": "Russia was the most senior of the 15 republics of the Soviet Union , and still bears scars from its dissolution in the 1990s, with tensions with neighbours, as well as within the country itself. While the country is officially styled the Russian Federation ( Russian : Российская Федерация, Rossiskaya Federatsia ) and the federal subjects and autonomous republic have some nominal self-government,"
+    },
+    {
+      "id": "fact_04",
+      "topic": "Country context",
+      "fact": "Russian identity can be traced to the Middle Ages, its first state known as Kievan Rus and its religion rooted in Byzantine Christianity (i.e. Orthodox) that was adopted from Constantinople . However, it was not considered part of mainstream Europe until the reign of Tsar Peter the Great, who ruled from 1682 to 1725. He is credited with modernizing the country, and transforming it into a major"
+    },
+    {
+      "id": "fact_05",
+      "topic": "Country context",
+      "fact": "The Russian Empire reached its peak during the late 18th and early 19th centuries, producing many colorful and enlightened figures such as Catherine the Great, and authors Fyodor Dostoevsky and Leo Tolstoy. Nevertheless, the gulf between the authoritarian dynasty and its subjects became more apparent with each generation. While Russia proved to be at least equal to some of the great powers as"
+    },
+    {
+      "id": "fact_06",
+      "topic": "Country context",
+      "fact": "Russia entered World War I on the side of Britain and France, ostensibly to defend Serbia, with catastrophic results for the empire. Tsar Nicholas II and his wife proved to be feckless, weak, and distracted by personal tragedies and the burdens of the war. By 1917, morale was abysmal, desertion rampant, and a general call for peace omnipresent"
+    },
+    {
+      "id": "fact_07",
+      "topic": "Country context",
+      "fact": "The government proved unable to hold back the two revolutions of 1917. While the short-lived provisional government that resulted from the revolution of February 1917 tried in vain to fight on, the Bolsheviks under their leader Vladimir Lenin promised bread, peace and an end to the unfair distribution of land and wealth. By October 1917 the communist Bolsheviks had taken over Moscow and St."
+    },
+    {
+      "id": "fact_08",
+      "topic": "Country context",
+      "fact": "By 1917, Imperial Russia's governmental and social institutions were strained to the breaking point by World War I . Following a brief interim government headed by social democrat Alexander Kerensky, the Bolshevik faction of the Communist Party under Marxist Vladimir Lenin seized power, withdrew Russia from the war, and launched a purge of clerics, political dissidents, aristocrats, the"
+    }
+  ],
+  "hotels": [
+    {
+      "id": "base_moscow",
+      "name": "Suggested base area: Moscow",
+      "neighborhood": "Moscow",
+      "tier": "Area suggestion, not a hotel listing",
+      "price_night": "Rates and availability vary by property; check providers directly.",
+      "description": "Moscow is one of the guide-listed cities to consider as a base. Compare location, transport and current reviews.",
+      "tips": "Verify current prices and availability with the property or booking provider."
+    },
+    {
+      "id": "base_saint_petersburg",
+      "name": "Suggested base area: Saint Petersburg",
+      "neighborhood": "Saint Petersburg",
+      "tier": "Area suggestion, not a hotel listing",
+      "price_night": "Rates and availability vary by property; check providers directly.",
+      "description": "Saint Petersburg is one of the guide-listed cities to consider as a base. Compare location, transport and current reviews.",
+      "tips": "Verify current prices and availability with the property or booking provider."
+    },
+    {
+      "id": "base_kazan",
+      "name": "Suggested base area: Kazan",
+      "neighborhood": "Kazan",
+      "tier": "Area suggestion, not a hotel listing",
+      "price_night": "Rates and availability vary by property; check providers directly.",
+      "description": "Kazan is one of the guide-listed cities to consider as a base. Compare location, transport and current reviews.",
+      "tips": "Verify current prices and availability with the property or booking provider."
+    }
+  ],
+  "airports": [],
+  "content_sources": [
+    {
+      "id": "wikivoyage_country",
+      "title": "Wikivoyage: Russia country guide and revision history",
+      "publisher": "Wikivoyage contributors",
+      "url": "https://en.wikivoyage.org/wiki/Russia",
+      "history_url": "https://en.wikivoyage.org/w/index.php?title=Russia&action=history",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "changes_made": "Selected entries and descriptions were shortened and structured into an offline guide.",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "wikivoyage_phrasebook",
+      "title": "Wikivoyage phrasebook: Russian phrasebook",
+      "publisher": "Wikivoyage contributors",
+      "url": "https://en.wikivoyage.org/wiki/Russian_phrasebook",
+      "history_url": "https://en.wikivoyage.org/w/index.php?title=Russian_phrasebook&action=history",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "changes_made": "Selected phrasebook entries were shortened and structured for offline use.",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "image_moscow",
+      "title": "Wikimedia Commons image: Tupolev Tu-160 overflying Moscow fix.jpg",
+      "publisher": "Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:Tupolev_Tu-160_overflying_Moscow_fix.jpg",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "country_metadata_reference",
+      "title": "CountryInfo and pycountry reference data",
+      "publisher": "CountryInfo contributors; pycountry contributors",
+      "url": "https://github.com/porimol/countryinfo",
+      "history_url": "https://github.com/porimol/countryinfo/commits/main",
+      "license": "CountryInfo MIT; ISO reference values from pycountry",
+      "changes_made": "Country currency code, language code and timezone fields copied from packaged reference data; confirm before travel."
+    }
+  ]
+}

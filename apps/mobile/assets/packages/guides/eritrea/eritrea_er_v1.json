@@ -1,0 +1,730 @@
+{
+  "manifest": {
+    "package_id": "eritrea_er_v1",
+    "destination_id": "eritrea",
+    "name": "Eritrea",
+    "country": "Eritrea",
+    "region": null,
+    "coverage_scope": "country",
+    "version": 3,
+    "schema_version": "1.0.0",
+    "created_at": "2026-12-10T00:00:00Z",
+    "size_bytes": 135168,
+    "checksum_sha256": "6fa2fb6db91dfad745eaea1912c0ca18d5777e9cd2ef426d39112070b995a266",
+    "checksum_file": "eritrea_er_v1.sqlite",
+    "capabilities": {
+      "offline_fts": true,
+      "offline_maps": true,
+      "audio_phrases": false
+    },
+    "content_license": "CC BY-SA 4.0 for reused Wikivoyage text; see content_sources for attribution and history links."
+  },
+  "overview": {
+    "tagline": "Eritrea: country-wide travel guide",
+    "summary": "Eritrea is a country in East Africa . Formerly an Italian colony, the country shares a common language and culture with its large neighbour, Ethiopia , which it was once a part of until Eritrea gained its independence in 1993. It used to be Africa's youngest country until 2011, which was when South Sudan gained its independence",
+    "currency": {
+      "name": "Nakfa",
+      "code": "ERN",
+      "symbol": "—",
+      "tipping_culture": "Tipping customs vary by service and region; check the bill and ask locally."
+    },
+    "language": "Tigrinya, Arabic, English",
+    "timezone": "UTC+03:00",
+    "emergency_numbers": {},
+    "cultural_dos_and_donts": {
+      "dos": [
+        "Follow posted guidance at cultural, religious and protected sites.",
+        "Ask permission before photographing people or private places."
+      ],
+      "donts": [
+        "Do not enter sacred, protected or private areas without permission.",
+        "Check current local travel and safety guidance before setting out."
+      ]
+    }
+  },
+  "landmarks": [
+    {
+      "id": "asmara",
+      "name": "Asmara",
+      "category": "City in the country guide",
+      "neighborhood": "Eritrea",
+      "description": "(Asmera) – the capital",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Eritrea",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 15.333333,
+        "lng": 38.916667
+      },
+      "image_asset": "assets/packages/guides/eritrea/images/asmara.webp",
+      "image_author": "Jeff531",
+      "image_license": "CC BY-SA 4.0",
+      "image_license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "image_source_url": "https://commons.wikimedia.org/wiki/File:Asmara_Montage.jpg",
+      "image_credit": "Jeff531, CC BY-SA 4.0; “Asmara Montage.jpg” — https://commons.wikimedia.org/wiki/File:Asmara_Montage.jpg; license: https://creativecommons.org/licenses/by-sa/4.0"
+    },
+    {
+      "id": "keren",
+      "name": "Keren",
+      "category": "City in the country guide",
+      "neighborhood": "Eritrea",
+      "description": "Keren is listed as a destination in the country guide. Check current local visitor information before traveling.",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Eritrea",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 15.783333,
+        "lng": 38.45
+      }
+    },
+    {
+      "id": "massawa",
+      "name": "Massawa",
+      "category": "City in the country guide",
+      "neighborhood": "Eritrea",
+      "description": "(Batsi or Mitsiwa)",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Eritrea",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 15.6,
+        "lng": 39.433333
+      }
+    },
+    {
+      "id": "teseney",
+      "name": "Teseney",
+      "category": "City in the country guide",
+      "neighborhood": "Eritrea",
+      "description": "Teseney is listed as a destination in the country guide. Check current local visitor information before traveling.",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Eritrea",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 15.11,
+        "lng": 36.6575
+      }
+    },
+    {
+      "id": "senafe",
+      "name": "Senafe",
+      "category": "City in the country guide",
+      "neighborhood": "Eritrea",
+      "description": "Senafe is listed as a destination in the country guide. Check current local visitor information before traveling.",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Eritrea",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 14.7,
+        "lng": 39.416667
+      }
+    },
+    {
+      "id": "assab",
+      "name": "Assab",
+      "category": "City in the country guide",
+      "neighborhood": "Eritrea",
+      "description": "(Aseb) – Eritrea’s second-largest port and the capital of the Southern Red Sea Region. It is located very close to the Bab el-Mandeb Strait. Its strategic position between the Red Sea and the Indian Ocean makes it very important",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Eritrea",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 13.010278,
+        "lng": 42.744167
+      }
+    },
+    {
+      "id": "nakfa",
+      "name": "Nakfa",
+      "category": "City in the country guide",
+      "neighborhood": "Eritrea",
+      "description": "home to the resistance movement against Ethiopia for 30 years and namesake of the currency, it was leveled in 1983 bombing raids; surrounded by trenches and remnants of the war, there is a sizeable population but it is considerably smaller than pre-war",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Eritrea",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 16.666667,
+        "lng": 38.466667
+      }
+    },
+    {
+      "id": "dahlak_marine_national_park",
+      "name": "Dahlak Marine National Park",
+      "category": "Region in the country guide",
+      "neighborhood": "Eritrea",
+      "description": "the Red Sea's largest archipelago of which just four islands are inhabited; ruins from the early Arabic/Islamic settlers of the 8th century have been found and Ethiopian weapons and vehicles dumped into the sea during the war have created large artificial reefs great for diving",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Eritrea",
+        "region",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 15.833333,
+        "lng": 40.2
+      }
+    },
+    {
+      "id": "debre_bizen",
+      "name": "Debre Bizen",
+      "category": "Region in the country guide",
+      "neighborhood": "Eritrea",
+      "description": "is a hilltop Orthodox monastery founded in 1361; women are forbidden but men can hike to the top to enjoy beautiful scenery and visit the monastery's centuries-old library",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Eritrea",
+        "region",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 15.333333,
+        "lng": 39.083333
+      }
+    },
+    {
+      "id": "debre_sina",
+      "name": "Debre Sina",
+      "category": "Region in the country guide",
+      "neighborhood": "Eritrea",
+      "description": "is a hilltop Orthodox monastery and the site of an annual pilgrimage by thousands",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Eritrea",
+        "region",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 15.748906,
+        "lng": 38.70329
+      }
+    },
+    {
+      "id": "matara",
+      "name": "Matara",
+      "category": "Region in the country guide",
+      "neighborhood": "Eritrea",
+      "description": "ruins dating from the Aksumite Empire, partially destroyed in the 1998-2000 war with Ethiopia",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Eritrea",
+        "region",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 14.674722,
+        "lng": 39.424722
+      }
+    },
+    {
+      "id": "semenawi_bahri_national_park",
+      "name": "Semenawi Bahri National Park",
+      "category": "Region in the country guide",
+      "neighborhood": "Eritrea",
+      "description": "Semenawi Bahri National Park is listed as a destination in the country guide. Check current local visitor information before traveling.",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Eritrea",
+        "region",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 15.5992,
+        "lng": 38.9355
+      }
+    }
+  ],
+  "foods": [
+    {
+      "id": "kitcha_fit_fit",
+      "name": "Kitcha fit-fit",
+      "category": "Local food",
+      "description": "Kitcha fit-fit is listed as a local food in the cited cuisine reference. Recipes and ingredients vary by region and cook.",
+      "where_to_try": "Ask at local restaurants or markets; availability varies by region and season.",
+      "dietary_notes": "Ingredients and cross-contact vary by recipe and venue. Ask staff about allergens and preparation.",
+      "source_id": "wikipedia_cuisine",
+      "image_asset": "assets/packages/guides/eritrea/images/kitcha_fit_fit.webp",
+      "image_author": "Wikimedia Commons contributor",
+      "image_license": "CC BY-SA 2.5",
+      "image_license_url": "https://creativecommons.org/licenses/by-sa/2.5",
+      "image_source_url": "https://commons.wikimedia.org/wiki/File:Kitcha_fit_fit.png",
+      "image_credit": "Wikimedia Commons contributor, CC BY-SA 2.5; “Kitcha fit fit.png” — https://commons.wikimedia.org/wiki/File:Kitcha_fit_fit.png; license: https://creativecommons.org/licenses/by-sa/2.5"
+    },
+    {
+      "id": "berbere",
+      "name": "berbere",
+      "category": "Local food",
+      "description": "berbere is listed as a local food in the cited cuisine reference. Recipes and ingredients vary by region and cook.",
+      "where_to_try": "Ask at local restaurants or markets; availability varies by region and season.",
+      "dietary_notes": "Ingredients and cross-contact vary by recipe and venue. Ask staff about allergens and preparation.",
+      "source_id": "wikipedia_cuisine"
+    },
+    {
+      "id": "injera",
+      "name": "injera",
+      "category": "Local food",
+      "description": "injera is listed as a local food in the cited cuisine reference. Recipes and ingredients vary by region and cook.",
+      "where_to_try": "Ask at local restaurants or markets; availability varies by region and season.",
+      "dietary_notes": "Ingredients and cross-contact vary by recipe and venue. Ask staff about allergens and preparation.",
+      "source_id": "wikipedia_cuisine"
+    },
+    {
+      "id": "zigni",
+      "name": "zigni",
+      "category": "Local food",
+      "description": "zigni is listed as a local food in the cited cuisine reference. Recipes and ingredients vary by region and cook.",
+      "where_to_try": "Ask at local restaurants or markets; availability varies by region and season.",
+      "dietary_notes": "Ingredients and cross-contact vary by recipe and venue. Ask staff about allergens and preparation.",
+      "source_id": "wikipedia_cuisine"
+    },
+    {
+      "id": "dorho_tsebhi",
+      "name": "dorho tsebhi",
+      "category": "Local food",
+      "description": "dorho tsebhi is listed as a local food in the cited cuisine reference. Recipes and ingredients vary by region and cook.",
+      "where_to_try": "Ask at local restaurants or markets; availability varies by region and season.",
+      "dietary_notes": "Ingredients and cross-contact vary by recipe and venue. Ask staff about allergens and preparation.",
+      "source_id": "wikipedia_cuisine"
+    },
+    {
+      "id": "alicha",
+      "name": "alicha",
+      "category": "Local food",
+      "description": "alicha is listed as a local food in the cited cuisine reference. Recipes and ingredients vary by region and cook.",
+      "where_to_try": "Ask at local restaurants or markets; availability varies by region and season.",
+      "dietary_notes": "Ingredients and cross-contact vary by recipe and venue. Ask staff about allergens and preparation.",
+      "source_id": "wikipedia_cuisine"
+    },
+    {
+      "id": "shiro",
+      "name": "shiro",
+      "category": "Local food",
+      "description": "shiro is listed as a local food in the cited cuisine reference. Recipes and ingredients vary by region and cook.",
+      "where_to_try": "Ask at local restaurants or markets; availability varies by region and season.",
+      "dietary_notes": "Ingredients and cross-contact vary by recipe and venue. Ask staff about allergens and preparation.",
+      "source_id": "wikipedia_cuisine"
+    },
+    {
+      "id": "ga_at",
+      "name": "ga'at",
+      "category": "Local food",
+      "description": "ga'at is listed as a local food in the cited cuisine reference. Recipes and ingredients vary by region and cook.",
+      "where_to_try": "Ask at local restaurants or markets; availability varies by region and season.",
+      "dietary_notes": "Ingredients and cross-contact vary by recipe and venue. Ask staff about allergens and preparation.",
+      "source_id": "wikipedia_cuisine"
+    }
+  ],
+  "phrases": [
+    {
+      "id": "phrase_hello",
+      "category": "Basics",
+      "english": "Hello",
+      "translated": "ሰላም",
+      "phonetic": "selam",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_how_are_you",
+      "category": "Basics",
+      "english": "How are you?",
+      "translated": "ከመይ ኣለኻ/Kemay al'eka? (to men) ከመይ ኣለኺ/Kemay al'eki?",
+      "phonetic": "to women",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_fine_thank_you_dehan_iye_yekenyelay",
+      "category": "Basics",
+      "english": "Fine, thank youእየ. (Dehan-iye, yekenyelay)",
+      "translated": "መን ሽምካ/Men'shimka (for men) መን ሽምኪ/Men'shimki",
+      "phonetic": "for women",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_what_is_your_name",
+      "category": "Basics",
+      "english": "What is your name?",
+      "translated": "መን ሽምካ/Men'shimka (for men) መን ሽምኪ/Men'shimki",
+      "phonetic": "for women",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_my_name_is",
+      "category": "Basics",
+      "english": "My name is ______",
+      "translated": "ሽመይ ___ እዩ",
+      "phonetic": "Shimay ___ iyu",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_nice_to_meet_you",
+      "category": "Basics",
+      "english": "Nice to meet you",
+      "translated": "ጽቡቕ ሌላ",
+      "phonetic": "Tsubu leyla",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_please",
+      "category": "Basics",
+      "english": "Please",
+      "translated": "በጃኻ/bejakha (to men) በጃኺ/bejakhi",
+      "phonetic": "to women",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_thank_you",
+      "category": "Basics",
+      "english": "Thank you",
+      "translated": "የቐኔለይ",
+      "phonetic": "yekenyeley",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_you_re_welcome",
+      "category": "Basics",
+      "english": "You're welcome",
+      "translated": "ገንዘብካ (to men) ገንዘብኪ (to women) ( genzebka (m), genzebki (f))",
+      "phonetic": "f",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_yes",
+      "category": "Basics",
+      "english": "Yes",
+      "translated": "እወ.",
+      "phonetic": "'Eweh",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_excuse_me_getting_attention",
+      "category": "Basics",
+      "english": "Excuse me. ( getting attention )",
+      "translated": "ይቅሬታ ግበረለይ! (to men) ይቅሬታ ግበርለይ! (to women)",
+      "phonetic": " ",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_i_m_sorry",
+      "category": "Basics",
+      "english": "I'm sorry",
+      "translated": "ይቕሬታ! (to men) ኣይትሓዘለይ (to women)",
+      "phonetic": " ",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    }
+  ],
+  "quizzes": [
+    {
+      "id": "eritrea_country_quiz_v1",
+      "title": "Eritrea Places and Phrases Quiz",
+      "difficulty": "easy",
+      "questions": [
+        {
+          "id": "eritrea_q01",
+          "question": "Which destination is described this way: (Asmera) – the capital",
+          "options": [
+            "Asmara",
+            "Keren",
+            "Massawa",
+            "Teseney"
+          ],
+          "correct_index": 0,
+          "explanation": "Asmara: (Asmera) – the capital"
+        },
+        {
+          "id": "eritrea_q02",
+          "question": "Which destination is described this way: Keren is listed as a destination in the country guide. Check current local visitor information before traveling.",
+          "options": [
+            "Teseney",
+            "Keren",
+            "Senafe",
+            "Assab"
+          ],
+          "correct_index": 1,
+          "explanation": "Keren: Keren is listed as a destination in the country guide. Check current local visitor information before traveling."
+        },
+        {
+          "id": "eritrea_q03",
+          "question": "Which destination is described this way: (Batsi or Mitsiwa)",
+          "options": [
+            "Teseney",
+            "Assab",
+            "Massawa",
+            "Nakfa"
+          ],
+          "correct_index": 2,
+          "explanation": "Massawa: (Batsi or Mitsiwa)"
+        },
+        {
+          "id": "eritrea_q04",
+          "question": "Which destination is described this way: Teseney is listed as a destination in the country guide. Check current local visitor information before traveling.",
+          "options": [
+            "Senafe",
+            "Assab",
+            "Dahlak Marine National Park",
+            "Teseney"
+          ],
+          "correct_index": 3,
+          "explanation": "Teseney: Teseney is listed as a destination in the country guide. Check current local visitor information before traveling."
+        },
+        {
+          "id": "eritrea_q05",
+          "question": "Which destination is described this way: Senafe is listed as a destination in the country guide. Check current local visitor information before traveling.",
+          "options": [
+            "Senafe",
+            "Assab",
+            "Nakfa",
+            "Dahlak Marine National Park"
+          ],
+          "correct_index": 0,
+          "explanation": "Senafe: Senafe is listed as a destination in the country guide. Check current local visitor information before traveling."
+        },
+        {
+          "id": "eritrea_q06",
+          "question": "Which destination is described this way: (Aseb) – Eritrea’s second-largest port and the capital of the Southern Red Sea Region. It is located very close to the Bab el-Mandeb Strait. Its strategic position between the Red Sea and the Indian Ocean makes it very important",
+          "options": [
+            "Dahlak Marine National Park",
+            "Assab",
+            "Debre Bizen",
+            "Debre Sina"
+          ],
+          "correct_index": 1,
+          "explanation": "Assab: (Aseb) – Eritrea’s second-largest port and the capital of the Southern Red Sea Region. It is located very close to the Bab el-Mandeb Strait. Its strategic position between the Red Sea and the Indian Ocean makes it very important"
+        },
+        {
+          "id": "eritrea_q07",
+          "question": "Which destination is described this way: home to the resistance movement against Ethiopia for 30 years and namesake of the currency, it was leveled in 1983 bombing raids; surrounded by trenches and remnants of the war, there is a sizeable population but it is considerably smaller than pre-war",
+          "options": [
+            "Dahlak Marine National Park",
+            "Debre Sina",
+            "Nakfa",
+            "Matara"
+          ],
+          "correct_index": 2,
+          "explanation": "Nakfa: home to the resistance movement against Ethiopia for 30 years and namesake of the currency, it was leveled in 1983 bombing raids; surrounded by trenches and remnants of the war, there is a sizeable population but it is considerably smaller than pre-war"
+        },
+        {
+          "id": "eritrea_q08",
+          "question": "Which destination is described this way: the Red Sea's largest archipelago of which just four islands are inhabited; ruins from the early Arabic/Islamic settlers of the 8th century have been found and Ethiopian weapons and vehicles dumped into the sea during the war have created large artificial reefs great for diving",
+          "options": [
+            "Debre Bizen",
+            "Debre Sina",
+            "Semenawi Bahri National Park",
+            "Dahlak Marine National Park"
+          ],
+          "correct_index": 3,
+          "explanation": "Dahlak Marine National Park: the Red Sea's largest archipelago of which just four islands are inhabited; ruins from the early Arabic/Islamic settlers of the 8th century have been found and Ethiopian weapons and vehicles dumped into the sea during the war have created large artificial reefs great for diving"
+        },
+        {
+          "id": "eritrea_q09",
+          "question": "Which destination is described this way: is a hilltop Orthodox monastery founded in 1361; women are forbidden but men can hike to the top to enjoy beautiful scenery and visit the monastery's centuries-old library",
+          "options": [
+            "Debre Bizen",
+            "Debre Sina",
+            "Matara",
+            "Semenawi Bahri National Park"
+          ],
+          "correct_index": 0,
+          "explanation": "Debre Bizen: is a hilltop Orthodox monastery founded in 1361; women are forbidden but men can hike to the top to enjoy beautiful scenery and visit the monastery's centuries-old library"
+        },
+        {
+          "id": "eritrea_q10",
+          "question": "Which destination is described this way: is a hilltop Orthodox monastery and the site of an annual pilgrimage by thousands",
+          "options": [
+            "Semenawi Bahri National Park",
+            "Debre Sina",
+            "Asmara",
+            "Keren"
+          ],
+          "correct_index": 1,
+          "explanation": "Debre Sina: is a hilltop Orthodox monastery and the site of an annual pilgrimage by thousands"
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "id": "fact_01",
+      "topic": "Country context",
+      "fact": "The territory that is present-day Eritrea is considered to be the likely location of Punt, which had close relations with Ancient Egypt during the rule of Pharaoh Sahure and Queen Hatshepsut"
+    },
+    {
+      "id": "fact_02",
+      "topic": "Country context",
+      "fact": "South Arabian migrants settled in the highlands in the 1st millennium BC and introduced Semitic elements and Eritrea was part of the Kingdom of D'mt. From the 3rd to 7th centuries, much of the territory was part of the Kingdom of Aksum"
+    },
+    {
+      "id": "fact_03",
+      "topic": "Country context",
+      "fact": "Eritrea was conquered in 1890 by Italy, who hung onto it until World War II, when they were expelled by the British. Eritrea was awarded to Ethiopia in 1952 as part of a federation. Ethiopia's annexation of Eritrea as a province ten years later sparked a 30-year struggle for independence, which ended in 1991 with Eritrean rebels defeating Ethiopian and Ethiopian-backed forces. Independence was"
+    },
+    {
+      "id": "fact_04",
+      "topic": "Country context",
+      "fact": "Hopes were high when the new state was born but a new border war with Ethiopia erupted again in 1998 and ended only under UN auspices in December 2000. Eritrea briefly hosted a UN peacekeeping operation that monitored a 25 km-wide Temporary Security Zone on the border with Ethiopia. An international commission, organized to resolve the border dispute, posted its findings in 2002. However, final"
+    },
+    {
+      "id": "fact_05",
+      "topic": "Country context",
+      "fact": "Using the war as an excuse, Eritrea's government has degenerated into one of the most controlling dictatorships in the world, sometimes referred to as Africa's answer to North Korea. No national elections have ever been held, the People's Front for Democracy and Justice is the sole party allowed, dissidents disappear into jails, and the country comes dead last in the Press Freedom Index."
+    },
+    {
+      "id": "fact_06",
+      "topic": "Country context",
+      "fact": "In 2018, Eritrea signed a peace treaty with Ethiopia, putting an end to the war, restoring trade relations between the two countries, and finalising the demarcation of their border. Eritrea is now slowly recovering from decades of conflict, though where the future lies is anybody's guess"
+    },
+    {
+      "id": "fact_07",
+      "topic": "Country context",
+      "fact": "Hot, dry desert strip along Red Sea coast; cooler and wetter in the central highlands (up to 610 mm (24 in) of rainfall annually); semiarid in western hills and lowlands; rainfall heaviest during June-September except in the coastal desert"
+    },
+    {
+      "id": "fact_08",
+      "topic": "Country context",
+      "fact": "Bordering Ethiopia, there are north-south trending highlands, descending on the east to a coastal desert plain, on the northwest to hilly terrain and on the southwest to rolling plains. Eritrea retained the entire coastline of Ethiopia along the Red Sea upon declaring independence in 1993"
+    }
+  ],
+  "hotels": [
+    {
+      "id": "base_asmara",
+      "name": "Suggested base area: Asmara",
+      "neighborhood": "Asmara",
+      "tier": "Area suggestion, not a hotel listing",
+      "price_night": "Rates and availability vary by property; check providers directly.",
+      "description": "Asmara is one of the guide-listed cities to consider as a base. Compare location, transport and current reviews.",
+      "tips": "Verify current prices and availability with the property or booking provider."
+    },
+    {
+      "id": "base_keren",
+      "name": "Suggested base area: Keren",
+      "neighborhood": "Keren",
+      "tier": "Area suggestion, not a hotel listing",
+      "price_night": "Rates and availability vary by property; check providers directly.",
+      "description": "Keren is one of the guide-listed cities to consider as a base. Compare location, transport and current reviews.",
+      "tips": "Verify current prices and availability with the property or booking provider."
+    },
+    {
+      "id": "base_massawa",
+      "name": "Suggested base area: Massawa",
+      "neighborhood": "Massawa",
+      "tier": "Area suggestion, not a hotel listing",
+      "price_night": "Rates and availability vary by property; check providers directly.",
+      "description": "Massawa is one of the guide-listed cities to consider as a base. Compare location, transport and current reviews.",
+      "tips": "Verify current prices and availability with the property or booking provider."
+    }
+  ],
+  "airports": [],
+  "content_sources": [
+    {
+      "id": "wikivoyage_country",
+      "title": "Wikivoyage: Eritrea country guide and revision history",
+      "publisher": "Wikivoyage contributors",
+      "url": "https://en.wikivoyage.org/wiki/Eritrea",
+      "history_url": "https://en.wikivoyage.org/w/index.php?title=Eritrea&action=history",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "changes_made": "Selected entries and descriptions were shortened and structured into an offline guide.",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "wikivoyage_phrasebook",
+      "title": "Wikivoyage phrasebook: Tigrinya phrasebook",
+      "publisher": "Wikivoyage contributors",
+      "url": "https://en.wikivoyage.org/wiki/Tigrinya_phrasebook",
+      "history_url": "https://en.wikivoyage.org/w/index.php?title=Tigrinya_phrasebook&action=history",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "changes_made": "Selected phrasebook entries were shortened and structured for offline use.",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "image_asmara",
+      "title": "Wikimedia Commons image: Asmara Montage.jpg",
+      "publisher": "Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:Asmara_Montage.jpg",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "country_metadata_reference",
+      "title": "CountryInfo and pycountry reference data",
+      "publisher": "CountryInfo contributors; pycountry contributors",
+      "url": "https://github.com/porimol/countryinfo",
+      "history_url": "https://github.com/porimol/countryinfo/commits/main",
+      "license": "CountryInfo MIT; ISO reference values from pycountry",
+      "changes_made": "Country currency code, language code and timezone fields copied from packaged reference data; confirm before travel."
+    },
+    {
+      "id": "wikipedia_cuisine",
+      "title": "Wikipedia: Eritrean cuisine",
+      "publisher": "Wikipedia contributors",
+      "url": "https://en.wikipedia.org/wiki/Eritrean_cuisine",
+      "history_url": "https://en.wikipedia.org/w/index.php?title=Eritrean_cuisine&action=history",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "changes_made": "Selected local dish names were structured for the offline guide.",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "image_kitcha_fit_fit",
+      "title": "Wikimedia Commons image: Kitcha fit fit.png",
+      "publisher": "Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:Kitcha_fit_fit.png",
+      "checked_on": "2026-12-10"
+    }
+  ]
+}

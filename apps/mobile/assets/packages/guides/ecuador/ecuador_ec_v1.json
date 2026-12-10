@@ -1,0 +1,699 @@
+{
+  "manifest": {
+    "package_id": "ecuador_ec_v1",
+    "destination_id": "ecuador",
+    "name": "Ecuador",
+    "country": "Ecuador",
+    "region": null,
+    "coverage_scope": "country",
+    "version": 4,
+    "schema_version": "1.0.0",
+    "created_at": "2026-12-10T00:00:00Z",
+    "size_bytes": 122880,
+    "checksum_sha256": "4ada2d4e4e23726a6a29427efd4e5ad8f3865e9d9249e357c532f7f8b73a2f87",
+    "checksum_file": "ecuador_ec_v1.sqlite",
+    "capabilities": {
+      "offline_fts": true,
+      "offline_maps": true,
+      "audio_phrases": false
+    },
+    "content_license": "CC BY-SA 4.0 for reused Wikivoyage text; see content_sources for attribution and history links."
+  },
+  "overview": {
+    "tagline": "Ecuador: country-wide travel guide",
+    "summary": "Ecuador is a country on the Equator in northwestern South America . Several places in the country have been declared UNESCO World Heritage Sites , including the Galapagos Islands and the cities of Quito and Cuenca , which lie in the Andes that run from north to south through the country. The Ecuadorian Andes are also home to some of the highest active volcanoes such as the Cotopaxi",
+    "currency": {
+      "name": "US Dollar",
+      "code": "USD",
+      "symbol": "$",
+      "tipping_culture": "Tipping customs vary by service and region; check the bill and ask locally."
+    },
+    "language": "Spanish",
+    "timezone": "UTC−06:00, UTC−05:00",
+    "emergency_numbers": {},
+    "cultural_dos_and_donts": {
+      "dos": [
+        "Follow posted guidance at cultural, religious and protected sites.",
+        "Ask permission before photographing people or private places."
+      ],
+      "donts": [
+        "Do not enter sacred, protected or private areas without permission.",
+        "Check current local travel and safety guidance before setting out."
+      ]
+    }
+  },
+  "landmarks": [
+    {
+      "id": "quito",
+      "name": "Quito",
+      "category": "City in the country guide",
+      "neighborhood": "Ecuador",
+      "description": "the second highest capital in the world (after La Paz) and second largest city in Ecuador with a well preserved colonial center. Its weather is generally spring-like all year long and relatively unpredictable, changing rapidly",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Ecuador",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": -0.22,
+        "lng": -78.5125
+      },
+      "image_asset": "assets/packages/guides/ecuador/images/quito.webp",
+      "image_author": "Uio95",
+      "image_license": "CC0",
+      "image_license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "image_source_url": "https://commons.wikimedia.org/wiki/File:Tarjeta_ciudad_Quito.png",
+      "image_credit": "Uio95, CC0; “Tarjeta ciudad Quito.png” — https://commons.wikimedia.org/wiki/File:Tarjeta_ciudad_Quito.png; license: http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+    },
+    {
+      "id": "ambato",
+      "name": "Ambato",
+      "category": "City in the country guide",
+      "neighborhood": "Ecuador",
+      "description": "the central city of Ecuador. Special celebrations during Carnival time",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Ecuador",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": -1.242222,
+        "lng": -78.628889
+      }
+    },
+    {
+      "id": "banos",
+      "name": "Baños",
+      "category": "City in the country guide",
+      "neighborhood": "Ecuador",
+      "description": "city at the foot of the Tungurahua volcano which used to be active until a few years ago. There are also many hot spring mineral baths",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Ecuador",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": -1.396389,
+        "lng": -78.424722
+      }
+    },
+    {
+      "id": "cuenca",
+      "name": "Cuenca",
+      "category": "City in the country guide",
+      "neighborhood": "Ecuador",
+      "description": "The third largest city in Ecuador and listed as a UNESCO World Heritage Trust site",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Ecuador",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": -2.897414,
+        "lng": -79.004481
+      }
+    },
+    {
+      "id": "guayaquil",
+      "name": "Guayaquil",
+      "category": "City in the country guide",
+      "neighborhood": "Ecuador",
+      "description": "the country's largest city, with its largest port",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Ecuador",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": -2.19,
+        "lng": -79.8875
+      }
+    },
+    {
+      "id": "ibarra",
+      "name": "Ibarra",
+      "category": "City in the country guide",
+      "neighborhood": "Ecuador",
+      "description": "town of 100,000 inhabitants halfway between Quito and the northern border",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Ecuador",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 0.362778,
+        "lng": -78.13
+      }
+    },
+    {
+      "id": "loja",
+      "name": "Loja",
+      "category": "City in the country guide",
+      "neighborhood": "Ecuador",
+      "description": "the oldest colonial city",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Ecuador",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": -3.990556,
+        "lng": -79.205
+      }
+    },
+    {
+      "id": "otavalo",
+      "name": "Otavalo",
+      "category": "City in the country guide",
+      "neighborhood": "Ecuador",
+      "description": "small town one-and-a-half hours north of the capital; famous for its Saturday market of indigenous crafts and livestock",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Ecuador",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 0.233333,
+        "lng": -78.266667
+      }
+    },
+    {
+      "id": "riobamba",
+      "name": "Riobamba",
+      "category": "City in the country guide",
+      "neighborhood": "Ecuador",
+      "description": "gateway to Mount Chimborazo, Ecuador's highest peak, as well as Sangay National Park",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Ecuador",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": -1.673056,
+        "lng": -78.648333
+      }
+    },
+    {
+      "id": "baeza",
+      "name": "Baeza",
+      "category": "Region in the country guide",
+      "neighborhood": "Ecuador",
+      "description": "Gateway to the northern Oriente and up-and-coming mountain town -- still has sleepy small-town feel",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Ecuador",
+        "region",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": -0.463611,
+        "lng": -77.892778
+      }
+    },
+    {
+      "id": "canoa",
+      "name": "Canoa",
+      "category": "Region in the country guide",
+      "neighborhood": "Ecuador",
+      "description": "Small beach town",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Ecuador",
+        "region",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": -0.463,
+        "lng": -80.452
+      }
+    },
+    {
+      "id": "esmeraldas",
+      "name": "Esmeraldas",
+      "category": "Region in the country guide",
+      "neighborhood": "Ecuador",
+      "description": "A lesser visited city to the north of some of the most popular beaches in Ecuador",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Ecuador",
+        "region",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 0.95,
+        "lng": -79.666667
+      }
+    }
+  ],
+  "foods": [
+    {
+      "id": "merienda",
+      "name": "merienda",
+      "category": "Local food",
+      "description": "If you're on a budget, your best bet for a good and local meal is to order an almuerzo (lunch) or a (dinner). These normally consist of a soup, a meat main course and a dessert for $1-2",
+      "where_to_try": "Look for merienda at restaurants and markets in Ecuador; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country",
+      "image_asset": "assets/packages/guides/ecuador/images/merienda.webp",
+      "image_author": "Pipirafa",
+      "image_license": "CC BY-SA 4.0",
+      "image_license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "image_source_url": "https://commons.wikimedia.org/wiki/File:Merienda_rica.jpg",
+      "image_credit": "Pipirafa, CC BY-SA 4.0; “Merienda rica.jpg” — https://commons.wikimedia.org/wiki/File:Merienda_rica.jpg; license: https://creativecommons.org/licenses/by-sa/4.0"
+    },
+    {
+      "id": "locro_de_papa",
+      "name": "Locro de papa",
+      "category": "Local food",
+      "description": "is a famous Ecuadorian soup with avocados, potatoes and cheese",
+      "where_to_try": "Look for Locro de papa at restaurants and markets in Ecuador; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "ceviche",
+      "name": "Ceviche",
+      "category": "Local food",
+      "description": "is a common dish found on the coast. It is a cold seafood cocktail that is usually served with \"chifles,\" thin fried plantains, and popcorn",
+      "where_to_try": "Look for Ceviche at restaurants and markets in Ecuador; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "encebollado",
+      "name": "Encebollado",
+      "category": "Local food",
+      "description": "is a hearty fish soup with yuca, also found on the coast: A tomato-fish soup filled with chunks of yucca, marinated vegetables with \"chifles\" thrown in for added crunch",
+      "where_to_try": "Look for Encebollado at restaurants and markets in Ecuador; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "cuy_or_guinea_pig",
+      "name": "cuy, or guinea pig",
+      "category": "Local food",
+      "description": "In the Highlands, Ecuadorians eat . The entire animal is roasted or fried and often served skewered on a stick",
+      "where_to_try": "Look for cuy, or guinea pig at restaurants and markets in Ecuador; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "empanadas",
+      "name": "Empanadas",
+      "category": "Local food",
+      "description": "are also a common local food that are usually consumed as snacks in the afternoon. The most common varieties of this filled pastry are cheese and/or chicken",
+      "where_to_try": "Look for Empanadas at restaurants and markets in Ecuador; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "bollo",
+      "name": "Bollo",
+      "category": "Local food",
+      "description": "Made of milled sweet plantain with peanuts and albacore. This is a very typical dish in the Ecuadorian Coast",
+      "where_to_try": "Look for Bollo at restaurants and markets in Ecuador; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "bolon",
+      "name": "Bolón",
+      "category": "Local food",
+      "description": "Made of minced plantain with cheese or pork. It is eaten at breakfast with coffee. It is consumed mostly in the coast in the Manabí province",
+      "where_to_try": "Look for Bolón at restaurants and markets in Ecuador; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country"
+    }
+  ],
+  "phrases": [
+    {
+      "id": "phrase_ai_ay",
+      "category": "Travel basics",
+      "english": "ai, ay",
+      "translated": "like 'eye': baile",
+      "phonetic": "baile",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_ei_ey",
+      "category": "Travel basics",
+      "english": "ei, ey",
+      "translated": "like 'ay' in \"say\": reina, rey.",
+      "phonetic": "reina, rey",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_don_t_smoke",
+      "category": "Basics",
+      "english": "DON'T SMOKE",
+      "translated": "No fumar/fume",
+      "phonetic": "noh foo-MAHR/FOO-meh",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_leave_me_alone",
+      "category": "Problems",
+      "english": "Leave me alone",
+      "translated": "Déjame en paz.",
+      "phonetic": "DEH-hah-meh ehn PAHS",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_don_t_touch_me",
+      "category": "Problems",
+      "english": "Don't touch me!",
+      "translated": "¡No me toques!",
+      "phonetic": "noh meh TOH-kehs!",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_i_ll_call_the_police",
+      "category": "Problems",
+      "english": "I'll call the police",
+      "translated": "Llamaré a la policía.",
+      "phonetic": "yah-mah-REH ah lah poh-lee-SEE-ah",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_stop_thief",
+      "category": "Problems",
+      "english": "Stop! Thief!",
+      "translated": "¡Alto, ladrón!",
+      "phonetic": "AHL-toh, lah-DROHN!",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_i_need_help",
+      "category": "Problems",
+      "english": "I need help",
+      "translated": "Necesito ayuda.",
+      "phonetic": "neh-seh-SEE-toh ah-YOO-dah",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_it_s_an_emergency",
+      "category": "Problems",
+      "english": "It's an emergency",
+      "translated": "Es una emergencia.",
+      "phonetic": "ehs OO-nah eh-mehr-HEHN-syah",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_i_m_lost",
+      "category": "Problems",
+      "english": "I'm lost",
+      "translated": "Estoy perdido/a",
+      "phonetic": "ehs-TOY pehr-DEE-doh/dah",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_i_lost_my_purse_handbag",
+      "category": "Problems",
+      "english": "I lost my purse/handbag",
+      "translated": "Perdí mi bolsa/bolso/cartera.",
+      "phonetic": "pehr-DEE mee BOHL-sah / BOHL-soh / kahr-TEH-rah",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_i_lost_my_wallet",
+      "category": "Problems",
+      "english": "I lost my wallet",
+      "translated": "Perdí la cartera/billetera.",
+      "phonetic": "pehr-DEE lah kahr-TEH-rah / bee-yeh-TEH-rah",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    }
+  ],
+  "quizzes": [
+    {
+      "id": "ecuador_country_quiz_v1",
+      "title": "Ecuador Places and Phrases Quiz",
+      "difficulty": "easy",
+      "questions": [
+        {
+          "id": "ecuador_q01",
+          "question": "Which destination is described this way: the second highest capital in the world (after La Paz) and second largest city in Ecuador with a well preserved colonial center. Its weather is generally spring-like all year long and relatively unpredictable, changing rapidly",
+          "options": [
+            "Quito",
+            "Ambato",
+            "Baños",
+            "Cuenca"
+          ],
+          "correct_index": 0,
+          "explanation": "Quito: the second highest capital in the world (after La Paz) and second largest city in Ecuador with a well preserved colonial center. Its weather is generally spring-like all year long and relatively unpredictable, changing rapidly"
+        },
+        {
+          "id": "ecuador_q02",
+          "question": "Which destination is described this way: the central city of Ecuador. Special celebrations during Carnival time",
+          "options": [
+            "Cuenca",
+            "Ambato",
+            "Guayaquil",
+            "Ibarra"
+          ],
+          "correct_index": 1,
+          "explanation": "Ambato: the central city of Ecuador. Special celebrations during Carnival time"
+        },
+        {
+          "id": "ecuador_q03",
+          "question": "Which destination is described this way: city at the foot of the Tungurahua volcano which used to be active until a few years ago. There are also many hot spring mineral baths",
+          "options": [
+            "Cuenca",
+            "Ibarra",
+            "Baños",
+            "Loja"
+          ],
+          "correct_index": 2,
+          "explanation": "Baños: city at the foot of the Tungurahua volcano which used to be active until a few years ago. There are also many hot spring mineral baths"
+        },
+        {
+          "id": "ecuador_q04",
+          "question": "Which destination is described this way: The third largest city in Ecuador and listed as a UNESCO World Heritage Trust site",
+          "options": [
+            "Guayaquil",
+            "Ibarra",
+            "Otavalo",
+            "Cuenca"
+          ],
+          "correct_index": 3,
+          "explanation": "Cuenca: The third largest city in Ecuador and listed as a UNESCO World Heritage Trust site"
+        },
+        {
+          "id": "ecuador_q05",
+          "question": "Which destination is described this way: the country's largest city, with its largest port",
+          "options": [
+            "Guayaquil",
+            "Ibarra",
+            "Loja",
+            "Otavalo"
+          ],
+          "correct_index": 0,
+          "explanation": "Guayaquil: the country's largest city, with its largest port"
+        },
+        {
+          "id": "ecuador_q06",
+          "question": "Which destination is described this way: town of 100,000 inhabitants halfway between Quito and the northern border",
+          "options": [
+            "Otavalo",
+            "Ibarra",
+            "Riobamba",
+            "Baeza"
+          ],
+          "correct_index": 1,
+          "explanation": "Ibarra: town of 100,000 inhabitants halfway between Quito and the northern border"
+        },
+        {
+          "id": "ecuador_q07",
+          "question": "Which destination is described this way: the oldest colonial city",
+          "options": [
+            "Otavalo",
+            "Baeza",
+            "Loja",
+            "Canoa"
+          ],
+          "correct_index": 2,
+          "explanation": "Loja: the oldest colonial city"
+        },
+        {
+          "id": "ecuador_q08",
+          "question": "Which destination is described this way: small town one-and-a-half hours north of the capital; famous for its Saturday market of indigenous crafts and livestock",
+          "options": [
+            "Riobamba",
+            "Baeza",
+            "Esmeraldas",
+            "Otavalo"
+          ],
+          "correct_index": 3,
+          "explanation": "Otavalo: small town one-and-a-half hours north of the capital; famous for its Saturday market of indigenous crafts and livestock"
+        },
+        {
+          "id": "ecuador_q09",
+          "question": "Which destination is described this way: gateway to Mount Chimborazo, Ecuador's highest peak, as well as Sangay National Park",
+          "options": [
+            "Riobamba",
+            "Baeza",
+            "Canoa",
+            "Esmeraldas"
+          ],
+          "correct_index": 0,
+          "explanation": "Riobamba: gateway to Mount Chimborazo, Ecuador's highest peak, as well as Sangay National Park"
+        },
+        {
+          "id": "ecuador_q10",
+          "question": "Which destination is described this way: Gateway to the northern Oriente and up-and-coming mountain town -- still has sleepy small-town feel",
+          "options": [
+            "Esmeraldas",
+            "Baeza",
+            "Quito",
+            "Ambato"
+          ],
+          "correct_index": 1,
+          "explanation": "Baeza: Gateway to the northern Oriente and up-and-coming mountain town -- still has sleepy small-town feel"
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "id": "fact_01",
+      "topic": "Country context",
+      "fact": "La República del Ecuador (\"Republic of the Equator\") was one of three countries (the others being Colombia and Venezuela) that emerged when the Gran Colombia federation fractured in 1830. Between 1904 and 1942, Ecuador lost territories in a series of conflicts with its neighbors. A border war with Peru that flared in 1995 was resolved in 1999"
+    },
+    {
+      "id": "fact_02",
+      "topic": "Country context",
+      "fact": "Ecuador's mainstream culture is defined by its Hispanic Mestizo majority and like their ancestry, it is traditionally Spanish heritage, influenced by different degrees of Amerindian traditions with African elements"
+    },
+    {
+      "id": "fact_03",
+      "topic": "Country context",
+      "fact": "Tropical along coast, becoming cooler inland at higher elevations; tropical in Amazonian jungle lowlands. Ecuador has a total area of 283,520 km 2 and is bisected by the Equator, for which it is named"
+    },
+    {
+      "id": "fact_04",
+      "topic": "Country context",
+      "fact": "Ecuador is a major exporter of oil, bananas, flowers, seafood and artisan crafts"
+    }
+  ],
+  "hotels": [
+    {
+      "id": "base_quito",
+      "name": "Suggested base area: Quito",
+      "neighborhood": "Quito",
+      "tier": "Area suggestion, not a hotel listing",
+      "price_night": "Rates and availability vary by property; check providers directly.",
+      "description": "Quito is one of the guide-listed cities to consider as a base. Compare location, transport and current reviews.",
+      "tips": "Verify current prices and availability with the property or booking provider."
+    },
+    {
+      "id": "base_ambato",
+      "name": "Suggested base area: Ambato",
+      "neighborhood": "Ambato",
+      "tier": "Area suggestion, not a hotel listing",
+      "price_night": "Rates and availability vary by property; check providers directly.",
+      "description": "Ambato is one of the guide-listed cities to consider as a base. Compare location, transport and current reviews.",
+      "tips": "Verify current prices and availability with the property or booking provider."
+    },
+    {
+      "id": "base_banos",
+      "name": "Suggested base area: Baños",
+      "neighborhood": "Baños",
+      "tier": "Area suggestion, not a hotel listing",
+      "price_night": "Rates and availability vary by property; check providers directly.",
+      "description": "Baños is one of the guide-listed cities to consider as a base. Compare location, transport and current reviews.",
+      "tips": "Verify current prices and availability with the property or booking provider."
+    }
+  ],
+  "airports": [],
+  "content_sources": [
+    {
+      "id": "wikivoyage_country",
+      "title": "Wikivoyage: Ecuador country guide and revision history",
+      "publisher": "Wikivoyage contributors",
+      "url": "https://en.wikivoyage.org/wiki/Ecuador",
+      "history_url": "https://en.wikivoyage.org/w/index.php?title=Ecuador&action=history",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "changes_made": "Selected entries and descriptions were shortened and structured into an offline guide.",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "wikivoyage_phrasebook",
+      "title": "Wikivoyage phrasebook: Spanish phrasebook",
+      "publisher": "Wikivoyage contributors",
+      "url": "https://en.wikivoyage.org/wiki/Spanish_phrasebook",
+      "history_url": "https://en.wikivoyage.org/w/index.php?title=Spanish_phrasebook&action=history",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "changes_made": "Selected phrasebook entries were shortened and structured for offline use.",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "image_quito",
+      "title": "Wikimedia Commons image: Tarjeta ciudad Quito.png",
+      "publisher": "Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:Tarjeta_ciudad_Quito.png",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "country_metadata_reference",
+      "title": "CountryInfo and pycountry reference data",
+      "publisher": "CountryInfo contributors; pycountry contributors",
+      "url": "https://github.com/porimol/countryinfo",
+      "history_url": "https://github.com/porimol/countryinfo/commits/main",
+      "license": "CountryInfo MIT; ISO reference values from pycountry",
+      "changes_made": "Country currency code, language code and timezone fields copied from packaged reference data; confirm before travel."
+    },
+    {
+      "id": "image_merienda",
+      "title": "Wikimedia Commons image: Merienda rica.jpg",
+      "publisher": "Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:Merienda_rica.jpg",
+      "checked_on": "2026-12-10"
+    }
+  ]
+}

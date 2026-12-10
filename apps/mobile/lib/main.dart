@@ -140,7 +140,6 @@ Future<void> main() async {
   WidgetsFlutterBinding.ensureInitialized();
   await SyncQueueManager.instance.initialize();
   await OfflineDatabaseService.instance.initialize();
-  unawaited(GuidePackageService.instance.publishedPackages(refresh: true));
   runApp(const SkyMateApp());
 }
 
@@ -351,6 +350,8 @@ class _ExploreScreenState extends State<ExploreScreen> {
   }
 
   Future<Map<String, dynamic>> _loadGuide(String id) async {
+    final bundled = await GuidePackageService.instance.bundledManifest(id);
+    if (bundled != null) return bundled;
     final downloaded =
         await OfflineDatabaseService.instance.downloadedManifest(id);
     if (downloaded != null) return downloaded;
@@ -477,21 +478,19 @@ class _ExploreScreenState extends State<ExploreScreen> {
     }
 
     final localGuideIds = <String>{
+      ...publishedPackages
+          .where((package) => package['database_file'] is String)
+          .map((package) => '${package['destination_id']}'),
       ..._destinations.keys,
       ...OfflineDatabaseService.instance.downloadedDestinationIds,
     };
     for (final guideId in localGuideIds) {
-      Map<String, dynamic>? guide =
-          await OfflineDatabaseService.instance.downloadedManifest(guideId);
-      if (guide == null) {
-        final file = _destinations[guideId];
-        if (file == null) continue;
-        try {
-          guide =
-              jsonDecode(await rootBundle.loadString('assets/packages/$file'));
-        } catch (_) {
-          continue;
-        }
+      Map<String, dynamic>? guide;
+      try {
+        guide = await GuidePackageService.instance.bundledManifest(guideId) ??
+            await OfflineDatabaseService.instance.downloadedManifest(guideId);
+      } catch (_) {
+        continue;
       }
       final loadedGuide = guide;
       if (loadedGuide == null) continue;
@@ -572,26 +571,6 @@ class _ExploreScreenState extends State<ExploreScreen> {
         }
       }
     }
-    for (final entry in entries) {
-      final guideId = entry['guide_id'] as String?;
-      final package = entry['package'];
-      if (guideId == null ||
-          package is! Map ||
-          !OfflineDatabaseService.instance.hasDownloadedPackage(guideId)) {
-        continue;
-      }
-      final localGuide =
-          await OfflineDatabaseService.instance.downloadedManifest(guideId);
-      final localManifest = localGuide?['manifest'];
-      final availableVersion = package['version'];
-      final installedVersion =
-          localManifest is Map ? localManifest['version'] : null;
-      if (availableVersion is num && installedVersion is num) {
-        entry['needs_update'] = availableVersion > installedVersion;
-        entry['installed_version'] = installedVersion.toInt();
-        entry['available_version'] = availableVersion.toInt();
-      }
-    }
     return entries;
   }
 
@@ -639,56 +618,30 @@ class _ExploreScreenState extends State<ExploreScreen> {
                         final entry = results[index];
                         final guideId = entry['guide_id'] as String?;
                         final isAvailable = guideId != null &&
-                            (_destinations.containsKey(guideId) ||
-                                OfflineDatabaseService.instance
-                                    .hasDownloadedPackage(guideId));
-                        final package =
-                            entry['package'] as Map<String, dynamic>?;
-                        final isDownloadable = !isAvailable && package != null;
-                        final needsUpdate = isAvailable &&
-                            entry['needs_update'] == true &&
-                            package != null;
-                        final subtitle = needsUpdate
-                            ? 'Update available · guide and photos · about ${_packageSizeLabel(package)}'
-                            : isAvailable
+                            OfflineDatabaseService.instance
+                                .hasBundledPackage(guideId);
+                        final subtitle = isAvailable
                                 ? entry['kind'] == 'Country'
-                                    ? 'Offline city guide: ${_guideDisplayName(guideId)} · ${entry['country']}'
+                                    ? 'Included offline · ${entry['country']}'
                                     : entry['kind'] == 'Indian state' ||
                                             entry['kind'] ==
                                                 'Indian union territory'
-                                        ? 'Offline regional guide: ${entry['name']}, India'
+                                        ? 'Included offline · ${entry['name']}, India'
                                         : entry['kind'] == 'City guide'
-                                            ? 'Offline city guide · ${entry['country']}'
-                                            : 'Offline ${entry['kind']?.toString().toLowerCase()} · ${entry['country']}'
-                                : isDownloadable
-                                    ? '${entry['kind']} · Download for offline use · about ${_packageSizeLabel(package)}'
-                                    : '${entry['kind']} · Guide not published yet';
+                                            ? 'Included offline · ${entry['country']}'
+                                            : 'Included offline · ${entry['kind']?.toString().toLowerCase()} · ${entry['country']}'
+                                : '${entry['kind']} · Guide not included';
                         return ListTile(
                           leading: Icon(
                             isAvailable
                                 ? Icons.offline_pin
-                                : isDownloadable
-                                    ? Icons.download
-                                    : Icons.public,
+                                : Icons.public,
                             color: isAvailable
                                 ? const Color(0xFF83D7A2)
-                                : isDownloadable
-                                    ? const Color(0xFFB6E8C8)
-                                    : Colors.white54,
+                                : Colors.white54,
                           ),
                           title: Text('${entry['name']}'),
                           subtitle: Text(subtitle),
-                          trailing: needsUpdate
-                              ? IconButton(
-                                  tooltip: 'Update guide and photos',
-                                  icon: const Icon(Icons.system_update_alt,
-                                      color: Color(0xFF83D7A2)),
-                                  onPressed: () {
-                                    Navigator.of(dialogContext).pop();
-                                    _downloadGuide(package);
-                                  },
-                                )
-                              : null,
                           onTap: () {
                             if (isAvailable) {
                               _selectDestination(guideId);
@@ -701,14 +654,11 @@ class _ExploreScreenState extends State<ExploreScreen> {
                                     _showCatalogResult(entry, contentText);
                                 });
                               }
-                            } else if (isDownloadable) {
-                              Navigator.of(dialogContext).pop();
-                              _downloadGuide(package);
                             } else {
                               ScaffoldMessenger.of(context).showSnackBar(
                                 SnackBar(
                                   content: Text(
-                                      'The ${entry['name']} guide has not been published yet. This catalog entry does not contain guide content.'),
+                                      'The ${entry['name']} guide is not included in this app version.'),
                                 ),
                               );
                             }
@@ -718,7 +668,7 @@ class _ExploreScreenState extends State<ExploreScreen> {
                     ),
                   ),
                   const Text(
-                    'Download a published pack to save its guide and photos for offline use.',
+                    'All included country and regional guides work offline without downloading.',
                     style: TextStyle(fontSize: 11, color: Colors.white60),
                   ),
                 ],
@@ -737,19 +687,6 @@ class _ExploreScreenState extends State<ExploreScreen> {
     controller.dispose();
   }
 
-  String _guideDisplayName(String id) => switch (id) {
-        'nyc' => 'New York City',
-        'tokyo' => 'Tokyo',
-        'paris' => 'Paris',
-        'bali' => 'Bali',
-        'rome' => 'Rome',
-        'dubai' => 'Dubai',
-        'goa' => 'Goa',
-        'london' => 'London',
-        _ => OfflineDatabaseService.instance.downloadedDestinationName(id) ??
-            id.replaceAll('_', ' '),
-      };
-
   void _showCatalogResult(Map<String, dynamic> entry, String content) {
     showDialog<void>(
       context: context,
@@ -765,58 +702,6 @@ class _ExploreScreenState extends State<ExploreScreen> {
         ],
       ),
     );
-  }
-
-  String _packageSizeLabel(Map<String, dynamic> package) {
-    var bytes = (package['size_bytes'] as num?)?.toInt() ?? 0;
-    for (final asset
-        in (package['image_assets'] as List<dynamic>? ?? const [])) {
-      if (asset is Map) bytes += (asset['size_bytes'] as num?)?.toInt() ?? 0;
-    }
-    if (bytes >= 1024 * 1024) {
-      return '${(bytes / (1024 * 1024)).toStringAsFixed(1)} MB';
-    }
-    return '${(bytes / 1024).ceil()} KB';
-  }
-
-  Future<void> _downloadGuide(Map<String, dynamic> package) async {
-    final packageName = '${package['name'] ?? 'guide'}';
-    showDialog<void>(
-      context: context,
-      barrierDismissible: false,
-      builder: (context) => AlertDialog(
-        backgroundColor: const Color(0xFF13231A),
-        content: Row(
-          children: [
-            const CircularProgressIndicator(),
-            const SizedBox(width: 18),
-            Expanded(child: Text('Downloading $packageName guide and photos…')),
-          ],
-        ),
-      ),
-    );
-    try {
-      final installed = await GuidePackageService.instance.download(package);
-      await OfflineDatabaseService.instance.registerDownloadedPackage(
-        destinationId: installed.destinationId,
-        name: '${installed.manifest['manifest']?['name'] ?? packageName}',
-        version: (installed.manifest['manifest']?['version'] as num).toInt(),
-        manifestPath: installed.manifestPath,
-        databasePath: installed.databasePath,
-      );
-      if (!mounted) return;
-      Navigator.of(context, rootNavigator: true).pop();
-      _selectDestination(installed.destinationId);
-      ScaffoldMessenger.of(context).showSnackBar(
-        SnackBar(content: Text('$packageName is saved for offline use.')),
-      );
-    } catch (error) {
-      if (!mounted) return;
-      Navigator.of(context, rootNavigator: true).pop();
-      ScaffoldMessenger.of(context).showSnackBar(
-        SnackBar(content: Text('Download failed: $error')),
-      );
-    }
   }
 
   void _selectDestination(String? id) {
@@ -847,6 +732,15 @@ class _ExploreScreenState extends State<ExploreScreen> {
         final currency = overview['currency'] as Map<String, dynamic>;
         final emergencies =
             overview['emergency_numbers'] as Map<String, dynamic>;
+        final destinationName = '${manifest['name']}';
+        final countryName = '${manifest['country']}';
+        final destinationTitle = destinationName == countryName
+            ? destinationName
+            : '$destinationName, $countryName';
+        final emergencySummary = emergencies.values
+            .map((value) => value.toString().trim())
+            .where((value) => value.isNotEmpty)
+            .join(' • ');
         final landmarks =
             (guide['landmarks'] as List<dynamic>).cast<Map<String, dynamic>>();
         final foods =
@@ -868,14 +762,14 @@ class _ExploreScreenState extends State<ExploreScreen> {
                           fontWeight: FontWeight.bold,
                           letterSpacing: 1.2)),
                   const SizedBox(height: 4),
-                  Text('${manifest['name']}, ${manifest['country']}',
+                  Text(destinationTitle,
                       style: const TextStyle(
                           fontSize: 22,
                           fontWeight: FontWeight.bold,
                           color: Colors.white)),
                   const SizedBox(height: 8),
                   DropdownButtonFormField<String>(
-                    value: _destinationId,
+                    initialValue: _destinationId,
                     decoration: const InputDecoration(
                       labelText: 'Choose an offline destination',
                       border: OutlineInputBorder(),
@@ -885,10 +779,18 @@ class _ExploreScreenState extends State<ExploreScreen> {
                       ..._destinations.keys,
                       ...OfflineDatabaseService
                           .instance.downloadedDestinationIds,
+                      _destinationId,
                     }.map((id) {
                       final title = id == 'nyc'
                           ? 'New York City'
-                          : '${id[0].toUpperCase()}${id.substring(1)}';
+                          : OfflineDatabaseService.instance
+                                  .bundledDestinationName(id) ??
+                              OfflineDatabaseService.instance
+                                  .downloadedDestinationName(id) ??
+                              id.replaceAll('_', ' ').split(' ').map((word) =>
+                                  word.isEmpty
+                                      ? word
+                                      : '${word[0].toUpperCase()}${word.substring(1)}').join(' ');
                       return DropdownMenuItem(value: id, child: Text(title));
                     }).toList(),
                     onChanged: _selectDestination,
@@ -911,7 +813,8 @@ class _ExploreScreenState extends State<ExploreScreen> {
                       style:
                           const TextStyle(fontSize: 12, color: Colors.white70)),
                   const SizedBox(height: 4),
-                  Text('Emergency: ${emergencies.values.join(' • ')}',
+                  Text(
+                      'Emergency: ${emergencySummary.isEmpty ? 'Check local official guidance' : emergencySummary}',
                       style:
                           const TextStyle(fontSize: 12, color: Colors.white70)),
                   if ((overview['best_time_to_visit'] as String? ?? '')

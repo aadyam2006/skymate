@@ -1,0 +1,726 @@
+{
+  "manifest": {
+    "package_id": "angola_an_v1",
+    "destination_id": "angola",
+    "name": "Angola",
+    "country": "Angola",
+    "region": null,
+    "coverage_scope": "country",
+    "version": 3,
+    "schema_version": "1.0.0",
+    "created_at": "2026-12-10T00:00:00Z",
+    "size_bytes": 135168,
+    "checksum_sha256": "9c639df8472b2e370370c1dd5912d6b33c8fd36c42fb8edda2a50294fad93ea5",
+    "checksum_file": "angola_an_v1.sqlite",
+    "capabilities": {
+      "offline_fts": true,
+      "offline_maps": true,
+      "audio_phrases": false
+    },
+    "content_license": "CC BY-SA 4.0 for reused Wikivoyage text; see content_sources for attribution and history links."
+  },
+  "overview": {
+    "tagline": "Angola: country-wide travel guide",
+    "summary": "Angola is a beautiful nation in Central Africa endowed with lovely waterfalls, rivers, national parks, and coastlines. There is plenty to do and see",
+    "currency": {
+      "name": "Kwanza",
+      "code": "AOA",
+      "symbol": "—",
+      "tipping_culture": "Tipping customs vary by service and region; check the bill and ask locally."
+    },
+    "language": "Portuguese",
+    "timezone": "UTC+01:00",
+    "emergency_numbers": {},
+    "cultural_dos_and_donts": {
+      "dos": [
+        "Follow posted guidance at cultural, religious and protected sites.",
+        "Ask permission before photographing people or private places."
+      ],
+      "donts": [
+        "Do not enter sacred, protected or private areas without permission.",
+        "Check current local travel and safety guidance before setting out."
+      ]
+    }
+  },
+  "landmarks": [
+    {
+      "id": "luanda",
+      "name": "Luanda",
+      "category": "City in the country guide",
+      "neighborhood": "Angola",
+      "description": "the massive, overcrowded, chaotic, and incredibly expensive capital of the country, filled with nightlife and culture, a jarring mix of wealthy expats in the oil industry and the masses of destitute migrants from the rest of the country",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Angola",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": -8.815,
+        "lng": 13.23
+      },
+      "image_asset": "assets/packages/guides/angola/images/luanda.webp",
+      "image_author": "Emide Zairense",
+      "image_license": "CC BY-SA 4.0",
+      "image_license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "image_source_url": "https://commons.wikimedia.org/wiki/File:Luanda_2.jpg",
+      "image_credit": "Emide Zairense, CC BY-SA 4.0; “Luanda 2.jpg” — https://commons.wikimedia.org/wiki/File:Luanda_2.jpg; license: https://creativecommons.org/licenses/by-sa/4.0"
+    },
+    {
+      "id": "benguela",
+      "name": "Benguela",
+      "category": "City in the country guide",
+      "neighborhood": "Angola",
+      "description": "the most tourist-friendly city in one of the world's least touristy countries, with a strong Carnavale tradition, pretty oceanfront, and by the nation's best beaches",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Angola",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": -12.55,
+        "lng": 13.416667
+      }
+    },
+    {
+      "id": "cabinda",
+      "name": "Cabinda",
+      "category": "City in the country guide",
+      "neighborhood": "Angola",
+      "description": "the wealthy capital of oil-rich Cabinda Province",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Angola",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": -5.566667,
+        "lng": 12.2
+      }
+    },
+    {
+      "id": "huambo",
+      "name": "Huambo",
+      "category": "City in the country guide",
+      "neighborhood": "Angola",
+      "description": "the center of the Ovimbundu region, one of Angola's larger cities that suffered greatly during the civil war, surrounded by much natural beauty",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Angola",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": -12.774954,
+        "lng": 15.736595
+      }
+    },
+    {
+      "id": "lobito",
+      "name": "Lobito",
+      "category": "City in the country guide",
+      "neighborhood": "Angola",
+      "description": "a beachfront city, basically part of Benguela, which is the epicentre of Carnavale celebrations",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Angola",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": -12.35,
+        "lng": 13.546389
+      }
+    },
+    {
+      "id": "m_banza_kongo",
+      "name": "M'banza-Kongo",
+      "category": "City in the country guide",
+      "neighborhood": "Angola",
+      "description": "M'banza-Kongo is listed as a destination in the country guide. Check current local visitor information before traveling.",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Angola",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": -6.266667,
+        "lng": 14.25
+      }
+    },
+    {
+      "id": "lubango",
+      "name": "Lubango",
+      "category": "City in the country guide",
+      "neighborhood": "Angola",
+      "description": "a good base for exploring the mountainous escarpment in the center of southern Angola",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Angola",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": -14.916667,
+        "lng": 13.5
+      }
+    },
+    {
+      "id": "malanje",
+      "name": "Malanje",
+      "category": "City in the country guide",
+      "neighborhood": "Angola",
+      "description": "a destination owing to its proximity to tourist attractions like Kalandula Falls, Pungo Andongo, and Cangandala National Park",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Angola",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": -9.54015,
+        "lng": 16.34096
+      }
+    },
+    {
+      "id": "menongue",
+      "name": "Menongue",
+      "category": "City in the country guide",
+      "neighborhood": "Angola",
+      "description": "MISSING WIKILINK Menongue — a small city in the remote southeast, the terminus of the Moçâmedes Railway, from Namibe",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Angola",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": -14.6556,
+        "lng": 17.6842
+      }
+    },
+    {
+      "id": "namibe",
+      "name": "Namibe",
+      "category": "City in the country guide",
+      "neighborhood": "Angola",
+      "description": "MISSING WIKILINK Namibe — beachfront capital of the desert southwest, and jumping off point for exploring Iona National Park, and excursions to meet Khoisan peoples",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Angola",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": -14.6556,
+        "lng": 17.6842
+      }
+    },
+    {
+      "id": "cangandala_national_park",
+      "name": "Cangandala National Park",
+      "category": "Region in the country guide",
+      "neighborhood": "Angola",
+      "description": "Angola's most famous park, a reserve designed to protect the critically endangered Giant Sable antelope, which is the national symbol of Angola",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Angola",
+        "region",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": -9.8,
+        "lng": 16.75
+      }
+    },
+    {
+      "id": "floresta_do_maiombe",
+      "name": "Floresta do Maiombe",
+      "category": "Region in the country guide",
+      "neighborhood": "Angola",
+      "description": "a rainforest reserve in Cabinda Province with very high biodiversity and many rivers and waterfalls",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Angola",
+        "region",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country"
+    }
+  ],
+  "foods": [
+    {
+      "id": "muamba_de_galinha",
+      "name": "Muamba de galinha",
+      "category": "Local food",
+      "description": "Chicken Muamba",
+      "where_to_try": "Look for Muamba de galinha at restaurants and markets in Angola; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country",
+      "image_asset": "assets/packages/guides/angola/images/muamba_de_galinha.webp",
+      "image_author": "Adriao",
+      "image_license": "CC BY 3.0",
+      "image_license_url": "https://creativecommons.org/licenses/by/3.0",
+      "image_source_url": "https://commons.wikimedia.org/wiki/File:Muamba.jpg",
+      "image_credit": "Adriao, CC BY 3.0; “Muamba.jpg” — https://commons.wikimedia.org/wiki/File:Muamba.jpg; license: https://creativecommons.org/licenses/by/3.0"
+    },
+    {
+      "id": "mufete_de_cacusso",
+      "name": "Mufete de cacusso",
+      "category": "Local food",
+      "description": "fish rubbed with fresh lemon and pepper",
+      "where_to_try": "Look for Mufete de cacusso at restaurants and markets in Angola; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "mufete",
+      "name": "Mufete",
+      "category": "Local food",
+      "description": "grilled fish of your choice (type of fish subject to availability) with boiled sweet potatoes and a mixture of raw finely chopped onions, peppers and tomatoes. Locals like to add beans as a side dish",
+      "where_to_try": "Look for Mufete at restaurants and markets in Angola; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "pirao_ou_funge",
+      "name": "Pirão ou funge",
+      "category": "Local food",
+      "description": "polenta made of corn meal and cassava roots. It is also served as the main meal in homes during Christmas",
+      "where_to_try": "Look for Pirão ou funge at restaurants and markets in Angola; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "tropical_fruit",
+      "name": "Tropical fruit",
+      "category": "Local food",
+      "description": "in Angola is also a treat because artisan production has maintained organic methods so that rich fruit flavours, unusual to the Western palate accustomed to industrially produced tropical fruits, predominate. If, however, you are situated in Luanda and need to dine, it is recommended that you get to Ilha de Luanda, where beach-restaurants (of varying price-classes from very exclusive to rather informal) can serve",
+      "where_to_try": "Look for Tropical fruit at restaurants and markets in Angola; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "funge",
+      "name": "Funge",
+      "category": "Local food",
+      "description": "Funge is listed as a local food in the cited cuisine reference. Recipes and ingredients vary by region and cook.",
+      "where_to_try": "Ask at local restaurants or markets; availability varies by region and season.",
+      "dietary_notes": "Ingredients and cross-contact vary by recipe and venue. Ask staff about allergens and preparation.",
+      "source_id": "wikipedia_cuisine"
+    },
+    {
+      "id": "cabidela",
+      "name": "Cabidela",
+      "category": "Local food",
+      "description": "Cabidela is listed as a local food in the cited cuisine reference. Recipes and ingredients vary by region and cook.",
+      "where_to_try": "Ask at local restaurants or markets; availability varies by region and season.",
+      "dietary_notes": "Ingredients and cross-contact vary by recipe and venue. Ask staff about allergens and preparation.",
+      "source_id": "wikipedia_cuisine"
+    },
+    {
+      "id": "kald_j_a_k_itu",
+      "name": "[kaldɐjˈɾaðɐ ðɨ kɐˈβɾitu]",
+      "category": "Local food",
+      "description": "[kaldɐjˈɾaðɐ ðɨ kɐˈβɾitu] is listed as a local food in the cited cuisine reference. Recipes and ingredients vary by region and cook.",
+      "where_to_try": "Ask at local restaurants or markets; availability varies by region and season.",
+      "dietary_notes": "Ingredients and cross-contact vary by recipe and venue. Ask staff about allergens and preparation.",
+      "source_id": "wikipedia_cuisine"
+    }
+  ],
+  "phrases": [
+    {
+      "id": "phrase_a_am_an_am_an",
+      "category": "Travel basics",
+      "english": "ã, -am, -an, -âm, -ân",
+      "translated": "a nasal sound like 'um' in \"umbrella\" [uhn]",
+      "phonetic": " IPA : ɐ̃ ",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_em_en_em_en",
+      "category": "Travel basics",
+      "english": "em, -en, -êm, -ên",
+      "translated": "nasal sound like 'en' in \"end\" [ehn]",
+      "phonetic": " IPA : ẽ ",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_im_in_im_in",
+      "category": "Travel basics",
+      "english": "im, -in, -ím, -ín",
+      "translated": "nasal sound like 'ing' in \"wing\" [een]",
+      "phonetic": " IPA : ĩ ",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_om_on_om_on",
+      "category": "Travel basics",
+      "english": "om, -on, -ôm, -ôn",
+      "translated": "nasal sound like \"Ohm\" [ohn]",
+      "phonetic": " IPA : õ ",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_um_un_um_un",
+      "category": "Travel basics",
+      "english": "um, -un, -úm, -ún",
+      "translated": "nasal sound like 'um' in \"hum\" [oom]",
+      "phonetic": " IPA : ũ ",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_ae_ai",
+      "category": "Travel basics",
+      "english": "ãe, ãi",
+      "translated": "as 'ai' in \"main\" but nasalised [uhny]",
+      "phonetic": " IPA : ɐ̃j̃ ",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_ai_ai",
+      "category": "Travel basics",
+      "english": "ai, ái",
+      "translated": "like 'ie' in \"pie\" [igh]",
+      "phonetic": " IPA : aj ",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_au_au",
+      "category": "Travel basics",
+      "english": "au, áu",
+      "translated": "as 'ow' in \"cow\" [ahw]",
+      "phonetic": " IPA : aw ",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_ei_ei_ei",
+      "category": "Travel basics",
+      "english": "ei, éi, êi",
+      "translated": "as 'ay' in \"play\" [ehy]",
+      "phonetic": " IPA : ɐj ",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_eu_eu",
+      "category": "Travel basics",
+      "english": "eu, êu",
+      "translated": "as in the exclamation \"ew!\" [ihw]",
+      "phonetic": " IPA : ew ",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_oi_oi",
+      "category": "Travel basics",
+      "english": "oi, ôi",
+      "translated": "as 'oy' in \"oyster\" [ohy]",
+      "phonetic": " IPA : oj ",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_toilet_restroom",
+      "category": "Basics",
+      "english": "TOILET/RESTROOM",
+      "translated": "Casa de banho ( KAH-zuh d(ih) BUH-nyoo , /ˈka.zɐ dɨ ˈbɐ.ɲu/)",
+      "phonetic": "KAH-zuh d(ih) BUH-nyoo",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    }
+  ],
+  "quizzes": [
+    {
+      "id": "angola_country_quiz_v1",
+      "title": "Angola Places and Phrases Quiz",
+      "difficulty": "easy",
+      "questions": [
+        {
+          "id": "angola_q01",
+          "question": "Which destination is described this way: the massive, overcrowded, chaotic, and incredibly expensive capital of the country, filled with nightlife and culture, a jarring mix of wealthy expats in the oil industry and the masses of destitute migrants from the rest of the country",
+          "options": [
+            "Luanda",
+            "Benguela",
+            "Cabinda",
+            "Huambo"
+          ],
+          "correct_index": 0,
+          "explanation": "Luanda: the massive, overcrowded, chaotic, and incredibly expensive capital of the country, filled with nightlife and culture, a jarring mix of wealthy expats in the oil industry and the masses of destitute migrants from the rest of the country"
+        },
+        {
+          "id": "angola_q02",
+          "question": "Which destination is described this way: the most tourist-friendly city in one of the world's least touristy countries, with a strong Carnavale tradition, pretty oceanfront, and by the nation's best beaches",
+          "options": [
+            "Huambo",
+            "Benguela",
+            "Lobito",
+            "M'banza-Kongo"
+          ],
+          "correct_index": 1,
+          "explanation": "Benguela: the most tourist-friendly city in one of the world's least touristy countries, with a strong Carnavale tradition, pretty oceanfront, and by the nation's best beaches"
+        },
+        {
+          "id": "angola_q03",
+          "question": "Which destination is described this way: the wealthy capital of oil-rich Cabinda Province",
+          "options": [
+            "Huambo",
+            "M'banza-Kongo",
+            "Cabinda",
+            "Lubango"
+          ],
+          "correct_index": 2,
+          "explanation": "Cabinda: the wealthy capital of oil-rich Cabinda Province"
+        },
+        {
+          "id": "angola_q04",
+          "question": "Which destination is described this way: the center of the Ovimbundu region, one of Angola's larger cities that suffered greatly during the civil war, surrounded by much natural beauty",
+          "options": [
+            "Lobito",
+            "M'banza-Kongo",
+            "Malanje",
+            "Huambo"
+          ],
+          "correct_index": 3,
+          "explanation": "Huambo: the center of the Ovimbundu region, one of Angola's larger cities that suffered greatly during the civil war, surrounded by much natural beauty"
+        },
+        {
+          "id": "angola_q05",
+          "question": "Which destination is described this way: a beachfront city, basically part of Benguela, which is the epicentre of Carnavale celebrations",
+          "options": [
+            "Lobito",
+            "M'banza-Kongo",
+            "Lubango",
+            "Malanje"
+          ],
+          "correct_index": 0,
+          "explanation": "Lobito: a beachfront city, basically part of Benguela, which is the epicentre of Carnavale celebrations"
+        },
+        {
+          "id": "angola_q06",
+          "question": "Which destination is described this way: M'banza-Kongo is listed as a destination in the country guide. Check current local visitor information before traveling.",
+          "options": [
+            "Malanje",
+            "M'banza-Kongo",
+            "Menongue",
+            "Namibe"
+          ],
+          "correct_index": 1,
+          "explanation": "M'banza-Kongo: M'banza-Kongo is listed as a destination in the country guide. Check current local visitor information before traveling."
+        },
+        {
+          "id": "angola_q07",
+          "question": "Which destination is described this way: a good base for exploring the mountainous escarpment in the center of southern Angola",
+          "options": [
+            "Malanje",
+            "Namibe",
+            "Lubango",
+            "Cangandala National Park"
+          ],
+          "correct_index": 2,
+          "explanation": "Lubango: a good base for exploring the mountainous escarpment in the center of southern Angola"
+        },
+        {
+          "id": "angola_q08",
+          "question": "Which destination is described this way: a destination owing to its proximity to tourist attractions like Kalandula Falls, Pungo Andongo, and Cangandala National Park",
+          "options": [
+            "Menongue",
+            "Namibe",
+            "Floresta do Maiombe",
+            "Malanje"
+          ],
+          "correct_index": 3,
+          "explanation": "Malanje: a destination owing to its proximity to tourist attractions like Kalandula Falls, Pungo Andongo, and Cangandala National Park"
+        },
+        {
+          "id": "angola_q09",
+          "question": "Which destination is described this way: MISSING WIKILINK Menongue — a small city in the remote southeast, the terminus of the Moçâmedes Railway, from Namibe",
+          "options": [
+            "Menongue",
+            "Namibe",
+            "Cangandala National Park",
+            "Floresta do Maiombe"
+          ],
+          "correct_index": 0,
+          "explanation": "Menongue: MISSING WIKILINK Menongue — a small city in the remote southeast, the terminus of the Moçâmedes Railway, from Namibe"
+        },
+        {
+          "id": "angola_q10",
+          "question": "Which destination is described this way: MISSING WIKILINK Namibe — beachfront capital of the desert southwest, and jumping off point for exploring Iona National Park, and excursions to meet Khoisan peoples",
+          "options": [
+            "Floresta do Maiombe",
+            "Namibe",
+            "Luanda",
+            "Benguela"
+          ],
+          "correct_index": 1,
+          "explanation": "Namibe: MISSING WIKILINK Namibe — beachfront capital of the desert southwest, and jumping off point for exploring Iona National Park, and excursions to meet Khoisan peoples"
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "id": "fact_01",
+      "topic": "Country context",
+      "fact": "The people of Angola are stoics. They have a deep understanding of patience, and avoid blaming the difficulties the country faces on the fact that there was war. In fact, Angolans behave as if there was no war although it is deeply rooted in every Angolan. Music is the heart and soul of Angolans, it can be heard anywhere and they use anything as an excuse to party. The country has a wide range of"
+    },
+    {
+      "id": "fact_02",
+      "topic": "Country context",
+      "fact": "Since the end of the brutal, horrific Angolan Civil War in 2002, the Angolan government is keen on improving the country's international image and opening up Angola to the world. Tourism is still in its nascent stages and it will take some time for things to get back to normal. The country's national park system was devastated during the war, with rampant poaching leaving Angola with relatively"
+    },
+    {
+      "id": "fact_03",
+      "topic": "Country context",
+      "fact": "The country's tourism industry has been steadily growing and attracts 500,000–600,000 people each year. Angola shares borders with Namibia , Zambia , and the two Congos"
+    },
+    {
+      "id": "fact_04",
+      "topic": "Country context",
+      "fact": "Before colonial rule, northern Angola was home to the Kingdom of Kongo, and the capital of it was M'banza-Kongo . The Kingdom of Kongo also had several vassal states, including the kingdoms of Ndongo and Matamba, which would unite into a powerful entity in its own right under the rule of Queen Nzinga in the 17th century"
+    },
+    {
+      "id": "fact_05",
+      "topic": "Country context",
+      "fact": "A Portuguese explorer, Diogo Cão, first discovered the country in 1484. Sometime later, the Portuguese established a trading post at the mouth of the Congo River. The Portuguese colonialists gradually expanded their control over the region, establishing a colonial administration and exploiting Angola's resources for economic gain"
+    },
+    {
+      "id": "fact_06",
+      "topic": "Country context",
+      "fact": "As a Portuguese colony , Angola's society and economy underwent significant transformations. The Portuguese aimed to exploit the region's vast natural resources, including minerals, timber, and agricultural products. They introduced commercial farming, particularly in the fertile northern part, focusing on cash crops such as coffee, cotton, and sisal. The Portuguese even traded enslaved people"
+    },
+    {
+      "id": "fact_07",
+      "topic": "Country context",
+      "fact": "The Portuguese also forced their language, culture, and religion on the people of Angola. The official language became Portuguese, and the school system was designed to integrate Angolans into Portuguese culture. Christianity, primarily Roman Catholicism, was pushed, resulting in widespread Angolan conversion. Furthermore, the influence of Portuguese culture and religion eroded native African"
+    },
+    {
+      "id": "fact_08",
+      "topic": "Country context",
+      "fact": "As the winds of change blew over Africa in the mid-twentieth century, nationalist movements in Angola arose, demanding independence from Portuguese control. The most visible of them were the Popular Movement for Angolan Liberation (MPLA), the National Front for Angolan Liberation (FNLA), and the National Union for Total Independence of Angola (UNITA). These movements fought for independence by"
+    }
+  ],
+  "hotels": [
+    {
+      "id": "base_luanda",
+      "name": "Suggested base area: Luanda",
+      "neighborhood": "Luanda",
+      "tier": "Area suggestion, not a hotel listing",
+      "price_night": "Rates and availability vary by property; check providers directly.",
+      "description": "Luanda is one of the guide-listed cities to consider as a base. Compare location, transport and current reviews.",
+      "tips": "Verify current prices and availability with the property or booking provider."
+    },
+    {
+      "id": "base_benguela",
+      "name": "Suggested base area: Benguela",
+      "neighborhood": "Benguela",
+      "tier": "Area suggestion, not a hotel listing",
+      "price_night": "Rates and availability vary by property; check providers directly.",
+      "description": "Benguela is one of the guide-listed cities to consider as a base. Compare location, transport and current reviews.",
+      "tips": "Verify current prices and availability with the property or booking provider."
+    },
+    {
+      "id": "base_cabinda",
+      "name": "Suggested base area: Cabinda",
+      "neighborhood": "Cabinda",
+      "tier": "Area suggestion, not a hotel listing",
+      "price_night": "Rates and availability vary by property; check providers directly.",
+      "description": "Cabinda is one of the guide-listed cities to consider as a base. Compare location, transport and current reviews.",
+      "tips": "Verify current prices and availability with the property or booking provider."
+    }
+  ],
+  "airports": [],
+  "content_sources": [
+    {
+      "id": "wikivoyage_country",
+      "title": "Wikivoyage: Angola country guide and revision history",
+      "publisher": "Wikivoyage contributors",
+      "url": "https://en.wikivoyage.org/wiki/Angola",
+      "history_url": "https://en.wikivoyage.org/w/index.php?title=Angola&action=history",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "changes_made": "Selected entries and descriptions were shortened and structured into an offline guide.",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "wikivoyage_phrasebook",
+      "title": "Wikivoyage phrasebook: Portuguese phrasebook",
+      "publisher": "Wikivoyage contributors",
+      "url": "https://en.wikivoyage.org/wiki/Portuguese_phrasebook",
+      "history_url": "https://en.wikivoyage.org/w/index.php?title=Portuguese_phrasebook&action=history",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "changes_made": "Selected phrasebook entries were shortened and structured for offline use.",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "image_luanda",
+      "title": "Wikimedia Commons image: Luanda 2.jpg",
+      "publisher": "Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:Luanda_2.jpg",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "image_muamba_de_galinha",
+      "title": "Wikimedia Commons image: Muamba.jpg",
+      "publisher": "Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:Muamba.jpg",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "country_metadata_reference",
+      "title": "CountryInfo and pycountry reference data",
+      "publisher": "CountryInfo contributors; pycountry contributors",
+      "url": "https://github.com/porimol/countryinfo",
+      "history_url": "https://github.com/porimol/countryinfo/commits/main",
+      "license": "CountryInfo MIT; ISO reference values from pycountry",
+      "changes_made": "Country currency code, language code and timezone fields copied from packaged reference data; confirm before travel."
+    },
+    {
+      "id": "wikipedia_cuisine",
+      "title": "Wikipedia: Angolan cuisine",
+      "publisher": "Wikipedia contributors",
+      "url": "https://en.wikipedia.org/wiki/Angolan_cuisine",
+      "history_url": "https://en.wikipedia.org/w/index.php?title=Angolan_cuisine&action=history",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "changes_made": "Selected local dish names were structured for the offline guide.",
+      "checked_on": "2026-12-10"
+    }
+  ]
+}

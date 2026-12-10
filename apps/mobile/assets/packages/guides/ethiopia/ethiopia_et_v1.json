@@ -1,0 +1,739 @@
+{
+  "manifest": {
+    "package_id": "ethiopia_et_v1",
+    "destination_id": "ethiopia",
+    "name": "Ethiopia",
+    "country": "Ethiopia",
+    "region": null,
+    "coverage_scope": "country",
+    "version": 3,
+    "schema_version": "1.0.0",
+    "created_at": "2026-12-10T00:00:00Z",
+    "size_bytes": 126976,
+    "checksum_sha256": "94b407217474c86d6fa7e8eb6d51bf7b64d28ea34a2873ce9e6ad797c54b9791",
+    "checksum_file": "ethiopia_et_v1.sqlite",
+    "capabilities": {
+      "offline_fts": true,
+      "offline_maps": true,
+      "audio_phrases": false
+    },
+    "content_license": "CC BY-SA 4.0 for reused Wikivoyage text; see content_sources for attribution and history links."
+  },
+  "overview": {
+    "tagline": "Ethiopia: country-wide travel guide",
+    "summary": "Travelers to Ethiopia ( Amharic : ኢትዮጵያ ʾĪtyōpyā ) experience a country divided into two: in the north and east the focus is on cultural heritage, while in the south there are several national parks and lakes in the area of the East African Rift with their flora and fauna as well as the habitat of several indigenous peoples",
+    "currency": {
+      "name": "Ethiopian Birr",
+      "code": "ETB",
+      "symbol": "—",
+      "tipping_culture": "Tipping customs vary by service and region; check the bill and ask locally."
+    },
+    "language": "Amharic, Afar, Oromo, Somali, Tigrinya",
+    "timezone": "UTC+03:00",
+    "emergency_numbers": {},
+    "cultural_dos_and_donts": {
+      "dos": [
+        "18 February – 19 March 2026 ( 1447 AH )",
+        "8 February – 8 March 2027 ( 1448 AH )",
+        "28 January – 25 February 2028 ( 1449 AH )",
+        "16 January – 12 February 2029 ( 1450 AH )"
+      ],
+      "donts": [
+        "Do not enter sacred, protected or private areas without permission.",
+        "Check current local travel and safety guidance before setting out."
+      ]
+    }
+  },
+  "landmarks": [
+    {
+      "id": "addis_ababa",
+      "name": "Addis Ababa",
+      "category": "City in the country guide",
+      "neighborhood": "Ethiopia",
+      "description": "( Finfinne ) — capital of Ethiopia and one of the biggest shopping cities in Africa",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Ethiopia",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 9.03,
+        "lng": 38.74
+      },
+      "image_asset": "assets/packages/guides/ethiopia/images/addis_ababa.webp",
+      "image_author": "Sneedicture",
+      "image_license": "CC BY 4.0",
+      "image_license_url": "https://creativecommons.org/licenses/by/4.0",
+      "image_source_url": "https://commons.wikimedia.org/wiki/File:Addis_Ababa_from_the_air.jpg",
+      "image_credit": "Sneedicture, CC BY 4.0; “Addis Ababa from the air.jpg” — https://commons.wikimedia.org/wiki/File:Addis_Ababa_from_the_air.jpg; license: https://creativecommons.org/licenses/by/4.0"
+    },
+    {
+      "id": "adama",
+      "name": "Adama",
+      "category": "City in the country guide",
+      "neighborhood": "Ethiopia",
+      "description": "(formerly also known as Nazret or Nazareth ) — popular weekend destination near Addis",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Ethiopia",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 8.55,
+        "lng": 39.27
+      }
+    },
+    {
+      "id": "axum",
+      "name": "Axum",
+      "category": "City in the country guide",
+      "neighborhood": "Ethiopia",
+      "description": "( Aksum ) — home of ancient tombs and stelae fields, in the far north",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Ethiopia",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 14.13,
+        "lng": 38.72
+      }
+    },
+    {
+      "id": "bahir_dar",
+      "name": "Bahir Dar",
+      "category": "City in the country guide",
+      "neighborhood": "Ethiopia",
+      "description": "monasteries on the islands of Lake Tana and the beautiful Blue Nile Falls nearby",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Ethiopia",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 11.59,
+        "lng": 37.39
+      }
+    },
+    {
+      "id": "dire_dawa",
+      "name": "Dire Dawa",
+      "category": "City in the country guide",
+      "neighborhood": "Ethiopia",
+      "description": "the second largest city; in the east",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Ethiopia",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 9.58,
+        "lng": 41.87
+      }
+    },
+    {
+      "id": "gondar",
+      "name": "Gondar",
+      "category": "City in the country guide",
+      "neighborhood": "Ethiopia",
+      "description": "some of East Africa's only castles",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Ethiopia",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 12.6,
+        "lng": 37.47
+      }
+    },
+    {
+      "id": "harar",
+      "name": "Harar",
+      "category": "City in the country guide",
+      "neighborhood": "Ethiopia",
+      "description": "ancient walled city near Dire Dawa",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Ethiopia",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 9.31,
+        "lng": 42.13
+      }
+    },
+    {
+      "id": "lalibela",
+      "name": "Lalibela",
+      "category": "City in the country guide",
+      "neighborhood": "Ethiopia",
+      "description": "is a town in the Amhara Region of Ethiopia. Home to 11 astonishing rock-hewn churches",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Ethiopia",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 12.03,
+        "lng": 39.04
+      }
+    },
+    {
+      "id": "mekele",
+      "name": "Mekele",
+      "category": "City in the country guide",
+      "neighborhood": "Ethiopia",
+      "description": "a town in the Tigrayan Highlands in the north",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Ethiopia",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 13.48,
+        "lng": 39.47
+      }
+    },
+    {
+      "id": "wolaita_sodo",
+      "name": "Wolaita Sodo",
+      "category": "City in the country guide",
+      "neighborhood": "Ethiopia",
+      "description": "capital of South Ethiopia Regional State, on the north of Lake Abaya",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Ethiopia",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 6.855,
+        "lng": 37.780833
+      }
+    },
+    {
+      "id": "abijatta_shalla_lakes_national_park",
+      "name": "Abijatta Shalla Lakes National Park",
+      "category": "Region in the country guide",
+      "neighborhood": "Ethiopia",
+      "description": "Abijatta Shalla Lakes National Park is listed as a destination in the country guide. Check current local visitor information before traveling.",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Ethiopia",
+        "region",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 7.5,
+        "lng": 38.5
+      }
+    },
+    {
+      "id": "bale_mountains_national_park",
+      "name": "Bale Mountains National Park",
+      "category": "Region in the country guide",
+      "neighborhood": "Ethiopia",
+      "description": "Bale Mountains National Park is listed as a destination in the country guide. Check current local visitor information before traveling.",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Ethiopia",
+        "region",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 6.98,
+        "lng": 39.74
+      }
+    }
+  ],
+  "foods": [
+    {
+      "id": "wat",
+      "name": "wat",
+      "category": "Local food",
+      "description": "40-60 birr - Injera with all kinds of wat (garnishings)",
+      "where_to_try": "Look for wat at restaurants and markets in Ethiopia; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country",
+      "image_asset": "assets/packages/guides/ethiopia/images/wat.webp",
+      "image_author": "Marcin Konsek",
+      "image_license": "CC BY-SA 4.0",
+      "image_license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "image_source_url": "https://commons.wikimedia.org/wiki/File:2016_Phnom_Penh,_Wat_Langka_(39).jpg",
+      "image_credit": "Marcin Konsek, CC BY-SA 4.0; “2016 Phnom Penh, Wat Langka (39).jpg” — https://commons.wikimedia.org/wiki/File:2016_Phnom_Penh,_Wat_Langka_(39).jpg; license: https://creativecommons.org/licenses/by-sa/4.0"
+    },
+    {
+      "id": "ajwain",
+      "name": "Ajwain",
+      "category": "Local food",
+      "description": "Ajwain is listed as a local food in the cited cuisine reference. Recipes and ingredients vary by region and cook.",
+      "where_to_try": "Ask at local restaurants or markets; availability varies by region and season.",
+      "dietary_notes": "Ingredients and cross-contact vary by recipe and venue. Ask staff about allergens and preparation.",
+      "source_id": "wikipedia_cuisine"
+    },
+    {
+      "id": "radhuni",
+      "name": "radhuni",
+      "category": "Local food",
+      "description": "radhuni is listed as a local food in the cited cuisine reference. Recipes and ingredients vary by region and cook.",
+      "where_to_try": "Ask at local restaurants or markets; availability varies by region and season.",
+      "dietary_notes": "Ingredients and cross-contact vary by recipe and venue. Ask staff about allergens and preparation.",
+      "source_id": "wikipedia_cuisine"
+    },
+    {
+      "id": "korarima",
+      "name": "korarima",
+      "category": "Local food",
+      "description": "korarima is listed as a local food in the cited cuisine reference. Recipes and ingredients vary by region and cook.",
+      "where_to_try": "Ask at local restaurants or markets; availability varies by region and season.",
+      "dietary_notes": "Ingredients and cross-contact vary by recipe and venue. Ask staff about allergens and preparation.",
+      "source_id": "wikipedia_cuisine"
+    },
+    {
+      "id": "nigella",
+      "name": "nigella",
+      "category": "Local food",
+      "description": "nigella is listed as a local food in the cited cuisine reference. Recipes and ingredients vary by region and cook.",
+      "where_to_try": "Ask at local restaurants or markets; availability varies by region and season.",
+      "dietary_notes": "Ingredients and cross-contact vary by recipe and venue. Ask staff about allergens and preparation.",
+      "source_id": "wikipedia_cuisine"
+    },
+    {
+      "id": "berbere_amharic",
+      "name": "berbere ( Amharic : በርበሬ )",
+      "category": "Local food",
+      "description": "berbere ( Amharic : በርበሬ ) is listed as a local food in the cited cuisine reference. Recipes and ingredients vary by region and cook.",
+      "where_to_try": "Ask at local restaurants or markets; availability varies by region and season.",
+      "dietary_notes": "Ingredients and cross-contact vary by recipe and venue. Ask staff about allergens and preparation.",
+      "source_id": "wikipedia_cuisine"
+    },
+    {
+      "id": "berbere",
+      "name": "Berbere",
+      "category": "Local food",
+      "description": "Berbere is listed as a local food in the cited cuisine reference. Recipes and ingredients vary by region and cook.",
+      "where_to_try": "Ask at local restaurants or markets; availability varies by region and season.",
+      "dietary_notes": "Ingredients and cross-contact vary by recipe and venue. Ask staff about allergens and preparation.",
+      "source_id": "wikipedia_cuisine"
+    },
+    {
+      "id": "niter_kibbeh",
+      "name": "niter kibbeh",
+      "category": "Local food",
+      "description": "niter kibbeh is listed as a local food in the cited cuisine reference. Recipes and ingredients vary by region and cook.",
+      "where_to_try": "Ask at local restaurants or markets; availability varies by region and season.",
+      "dietary_notes": "Ingredients and cross-contact vary by recipe and venue. Ask staff about allergens and preparation.",
+      "source_id": "wikipedia_cuisine"
+    }
+  ],
+  "phrases": [
+    {
+      "id": "phrase_hello_formal",
+      "category": "Basics",
+      "english": "Hello. ( formal )",
+      "translated": "Tena yistilign.",
+      "phonetic": "ጤና ይስጥልኝ",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_hello_informal",
+      "category": "Basics",
+      "english": "Hello. ( informal )",
+      "translated": "Selam.",
+      "phonetic": "ሰላም",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_hello_informal_between_friends",
+      "category": "Basics",
+      "english": "Hello. ( informal between friends )",
+      "translated": "Hi.",
+      "phonetic": "ሃይ",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_how_are_you_respectful_to_elder",
+      "category": "Basics",
+      "english": "How are you? ( respectful to elder )",
+      "translated": "Dehina newot?",
+      "phonetic": "ደህና ነዎት?",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_how_are_you_informal_to_a_man",
+      "category": "Basics",
+      "english": "How are you ( informal, to a man )",
+      "translated": "Endemin-neh?",
+      "phonetic": "እንደምን ነህ?",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_how_are_you_informal_to_a_woman",
+      "category": "Basics",
+      "english": "How are you ( informal, to a woman )",
+      "translated": "Endemin-nesh?",
+      "phonetic": "እንደምን ነሽ?",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_fine_thank_you",
+      "category": "Basics",
+      "english": "Fine, thank you",
+      "translated": "Dehna Negn.",
+      "phonetic": "ደህና ነኝ",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_what_is_your_name_to_a_man",
+      "category": "Basics",
+      "english": "What is your name? ( to a man )",
+      "translated": "Simeh man naw?",
+      "phonetic": "ስምህ ማን ነው?",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_what_is_your_name_to_a_woman",
+      "category": "Basics",
+      "english": "What is your name? ( to a woman )",
+      "translated": "Simish man naw?",
+      "phonetic": "ስምሽ ማን ነው?",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_my_name_is",
+      "category": "Basics",
+      "english": "My name is ______",
+      "translated": "Sime ______ yibalal.",
+      "phonetic": "ስሜ _____ ይባላል",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_pleased_to_meet_you",
+      "category": "Basics",
+      "english": "Pleased to meet you",
+      "translated": "siletewaweqin dess bilognal .",
+      "phonetic": "ስለተዋወቅን ደስ ብሎኛል",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_please",
+      "category": "Basics",
+      "english": "Please",
+      "translated": "Ebakih. ( to a man )",
+      "phonetic": "to a man",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    }
+  ],
+  "quizzes": [
+    {
+      "id": "ethiopia_country_quiz_v1",
+      "title": "Ethiopia Places and Phrases Quiz",
+      "difficulty": "easy",
+      "questions": [
+        {
+          "id": "ethiopia_q01",
+          "question": "Which destination is described this way: ( Finfinne ) — capital of Ethiopia and one of the biggest shopping cities in Africa",
+          "options": [
+            "Addis Ababa",
+            "Adama",
+            "Axum",
+            "Bahir Dar"
+          ],
+          "correct_index": 0,
+          "explanation": "Addis Ababa: ( Finfinne ) — capital of Ethiopia and one of the biggest shopping cities in Africa"
+        },
+        {
+          "id": "ethiopia_q02",
+          "question": "Which destination is described this way: (formerly also known as Nazret or Nazareth ) — popular weekend destination near Addis",
+          "options": [
+            "Bahir Dar",
+            "Adama",
+            "Dire Dawa",
+            "Gondar"
+          ],
+          "correct_index": 1,
+          "explanation": "Adama: (formerly also known as Nazret or Nazareth ) — popular weekend destination near Addis"
+        },
+        {
+          "id": "ethiopia_q03",
+          "question": "Which destination is described this way: ( Aksum ) — home of ancient tombs and stelae fields, in the far north",
+          "options": [
+            "Bahir Dar",
+            "Gondar",
+            "Axum",
+            "Harar"
+          ],
+          "correct_index": 2,
+          "explanation": "Axum: ( Aksum ) — home of ancient tombs and stelae fields, in the far north"
+        },
+        {
+          "id": "ethiopia_q04",
+          "question": "Which destination is described this way: monasteries on the islands of Lake Tana and the beautiful Blue Nile Falls nearby",
+          "options": [
+            "Dire Dawa",
+            "Gondar",
+            "Lalibela",
+            "Bahir Dar"
+          ],
+          "correct_index": 3,
+          "explanation": "Bahir Dar: monasteries on the islands of Lake Tana and the beautiful Blue Nile Falls nearby"
+        },
+        {
+          "id": "ethiopia_q05",
+          "question": "Which destination is described this way: the second largest city; in the east",
+          "options": [
+            "Dire Dawa",
+            "Gondar",
+            "Harar",
+            "Lalibela"
+          ],
+          "correct_index": 0,
+          "explanation": "Dire Dawa: the second largest city; in the east"
+        },
+        {
+          "id": "ethiopia_q06",
+          "question": "Which destination is described this way: some of East Africa's only castles",
+          "options": [
+            "Lalibela",
+            "Gondar",
+            "Mekele",
+            "Wolaita Sodo"
+          ],
+          "correct_index": 1,
+          "explanation": "Gondar: some of East Africa's only castles"
+        },
+        {
+          "id": "ethiopia_q07",
+          "question": "Which destination is described this way: ancient walled city near Dire Dawa",
+          "options": [
+            "Lalibela",
+            "Wolaita Sodo",
+            "Harar",
+            "Abijatta Shalla Lakes National Park"
+          ],
+          "correct_index": 2,
+          "explanation": "Harar: ancient walled city near Dire Dawa"
+        },
+        {
+          "id": "ethiopia_q08",
+          "question": "Which destination is described this way: is a town in the Amhara Region of Ethiopia. Home to 11 astonishing rock-hewn churches",
+          "options": [
+            "Mekele",
+            "Wolaita Sodo",
+            "Bale Mountains National Park",
+            "Lalibela"
+          ],
+          "correct_index": 3,
+          "explanation": "Lalibela: is a town in the Amhara Region of Ethiopia. Home to 11 astonishing rock-hewn churches"
+        },
+        {
+          "id": "ethiopia_q09",
+          "question": "Which destination is described this way: a town in the Tigrayan Highlands in the north",
+          "options": [
+            "Mekele",
+            "Wolaita Sodo",
+            "Abijatta Shalla Lakes National Park",
+            "Bale Mountains National Park"
+          ],
+          "correct_index": 0,
+          "explanation": "Mekele: a town in the Tigrayan Highlands in the north"
+        },
+        {
+          "id": "ethiopia_q10",
+          "question": "Which destination is described this way: capital of South Ethiopia Regional State, on the north of Lake Abaya",
+          "options": [
+            "Bale Mountains National Park",
+            "Wolaita Sodo",
+            "Addis Ababa",
+            "Adama"
+          ],
+          "correct_index": 1,
+          "explanation": "Wolaita Sodo: capital of South Ethiopia Regional State, on the north of Lake Abaya"
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "id": "fact_01",
+      "topic": "Country context",
+      "fact": "Ethiopia is one of the oldest independent nations in the world, and the second Christian state (since at least AD 324, with Armenia the first, at AD 301). It has long been an intersection between the civilizations of North Africa, the Middle East and Sub-Saharan Africa. For example, Ethiopia is the place of the first Hijra (615 CE) in Islamic history, when the Christian king of Ethiopia offered"
+    },
+    {
+      "id": "fact_02",
+      "topic": "Country context",
+      "fact": "Ethiopia was historically called Abyssinia , a word related to Habesha , the native name for the inhabitants. In some countries, Ethiopia is still called by names cognate with \"Abyssinia\", eg, Turkish Habesistan , meaning land of the Habesha people. The English name \"Ethiopia\" is thought to be derived from the Greek word Αἰθιοπία (Aithiopia), from Αἰθίοψ (Aithiops) \"an Ethiopian\", derived from"
+    },
+    {
+      "id": "fact_03",
+      "topic": "Country context",
+      "fact": "Ethiopia's population is highly diverse, consisting of more than 80 ethnic groups. The largest ethnic groups are the Oromo (34% of the population), the Amhara (27%) the Somalis (6%) and the Tigrinyas (6%). The largest religious affiliations are Christian (63% of the population – comprising 44% Ethiopian Orthodox and 19% other denominations) and Muslim (34%). Ethiopia once had a large Jewish"
+    },
+    {
+      "id": "fact_04",
+      "topic": "Country context",
+      "fact": "Much of Ethiopia is a high plateau with central mountain ranges divided by the Great Rift Valley, but there are low-lying lands in the eastern and westernmost parts, with the lowest point being the Danakil Depression , 125 m (410 ft) below sea level. The highest point is Ras Dejen (Ras Dashen) in the Simien Mountains , 4,620 m (15,160 ft) above mean sea level. The geologically active Great Rift"
+    },
+    {
+      "id": "fact_05",
+      "topic": "Country context",
+      "fact": "Ethiopia is landlocked – the entire coastline along the Red Sea was lost with the de jure independence of Eritrea on 24 May 1993. The Blue Nile, the chief head stream of the Nile, rises in Lake Tana in north-west Ethiopia. Three major crops are believed to have originated in Ethiopia: coffee, grain sorghum, and castor bean"
+    },
+    {
+      "id": "fact_06",
+      "topic": "Country context",
+      "fact": "The predominant climate type is tropical monsoon, with wide topographic-induced variation. As a highland country, Ethiopia has a climate that is generally considerably cooler than other regions at similar proximity to the Equator. Most of the country's major cities are located at elevations of around 2,000–2,500 m (6,600–8,200 ft) above sea level, including historic capitals such as Gondar and"
+    },
+    {
+      "id": "fact_07",
+      "topic": "Country context",
+      "fact": "Addis Ababa , the modern capital, is situated in the foothills of Mount Entoto at an elevation of around 2,400 m (7,900 ft), and experiences a healthy and pleasant climate year-round. With fairly uniform year-round temperatures, the seasons in Addis Ababa are largely defined by rainfall, with a dry season Oct–Feb, a light rainy season Mar-May, and a heavy rainy season Jun-Sep. The average annual"
+    },
+    {
+      "id": "fact_08",
+      "topic": "Country context",
+      "fact": "The average annual temperature in Addis Ababa is 16 °C (61 °F), with daily highs averaging 20–25 °C (68–77 °F) throughout the year, and overnight lows averaging 5–10 °C (41–50 °F). A light jacket is recommended for evenings, though many Ethiopians dress conservatively and wear a light jacket even during the day"
+    }
+  ],
+  "hotels": [
+    {
+      "id": "base_addis_ababa",
+      "name": "Suggested base area: Addis Ababa",
+      "neighborhood": "Addis Ababa",
+      "tier": "Area suggestion, not a hotel listing",
+      "price_night": "Rates and availability vary by property; check providers directly.",
+      "description": "Addis Ababa is one of the guide-listed cities to consider as a base. Compare location, transport and current reviews.",
+      "tips": "Verify current prices and availability with the property or booking provider."
+    },
+    {
+      "id": "base_adama",
+      "name": "Suggested base area: Adama",
+      "neighborhood": "Adama",
+      "tier": "Area suggestion, not a hotel listing",
+      "price_night": "Rates and availability vary by property; check providers directly.",
+      "description": "Adama is one of the guide-listed cities to consider as a base. Compare location, transport and current reviews.",
+      "tips": "Verify current prices and availability with the property or booking provider."
+    },
+    {
+      "id": "base_axum",
+      "name": "Suggested base area: Axum",
+      "neighborhood": "Axum",
+      "tier": "Area suggestion, not a hotel listing",
+      "price_night": "Rates and availability vary by property; check providers directly.",
+      "description": "Axum is one of the guide-listed cities to consider as a base. Compare location, transport and current reviews.",
+      "tips": "Verify current prices and availability with the property or booking provider."
+    }
+  ],
+  "airports": [],
+  "content_sources": [
+    {
+      "id": "wikivoyage_country",
+      "title": "Wikivoyage: Ethiopia country guide and revision history",
+      "publisher": "Wikivoyage contributors",
+      "url": "https://en.wikivoyage.org/wiki/Ethiopia",
+      "history_url": "https://en.wikivoyage.org/w/index.php?title=Ethiopia&action=history",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "changes_made": "Selected entries and descriptions were shortened and structured into an offline guide.",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "wikivoyage_phrasebook",
+      "title": "Wikivoyage phrasebook: Amharic phrasebook",
+      "publisher": "Wikivoyage contributors",
+      "url": "https://en.wikivoyage.org/wiki/Amharic_phrasebook",
+      "history_url": "https://en.wikivoyage.org/w/index.php?title=Amharic_phrasebook&action=history",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "changes_made": "Selected phrasebook entries were shortened and structured for offline use.",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "image_addis_ababa",
+      "title": "Wikimedia Commons image: Addis Ababa from the air.jpg",
+      "publisher": "Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:Addis_Ababa_from_the_air.jpg",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "image_birr",
+      "title": "Wikimedia Commons image: St Brendan's, Birr - geograph.org.uk - 167188.jpg",
+      "publisher": "Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:St_Brendan%27s,_Birr_-_geograph.org.uk_-_167188.jpg",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "country_metadata_reference",
+      "title": "CountryInfo and pycountry reference data",
+      "publisher": "CountryInfo contributors; pycountry contributors",
+      "url": "https://github.com/porimol/countryinfo",
+      "history_url": "https://github.com/porimol/countryinfo/commits/main",
+      "license": "CountryInfo MIT; ISO reference values from pycountry",
+      "changes_made": "Country currency code, language code and timezone fields copied from packaged reference data; confirm before travel."
+    },
+    {
+      "id": "wikipedia_cuisine",
+      "title": "Wikipedia: Ethiopian cuisine",
+      "publisher": "Wikipedia contributors",
+      "url": "https://en.wikipedia.org/wiki/Ethiopian_cuisine",
+      "history_url": "https://en.wikipedia.org/w/index.php?title=Ethiopian_cuisine&action=history",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "changes_made": "Selected local dish names were structured for the offline guide.",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "image_wat",
+      "title": "Wikimedia Commons image: 2016 Phnom Penh, Wat Langka (39).jpg",
+      "publisher": "Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:2016_Phnom_Penh,_Wat_Langka_(39).jpg",
+      "checked_on": "2026-12-10"
+    }
+  ]
+}

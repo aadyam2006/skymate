@@ -1,0 +1,818 @@
+{
+  "manifest": {
+    "package_id": "australia_en_v1",
+    "destination_id": "australia",
+    "name": "Australia",
+    "country": "Australia",
+    "version": 3,
+    "schema_version": "1.0.0",
+    "created_at": "2026-12-09T00:00:00Z",
+    "size_bytes": 139264,
+    "checksum_sha256": "9ad7169490ba0650dfc3bbf791f71c5547a0940a4bd2ecb804196a0c99315dd0",
+    "checksum_file": "australia_en_v1.sqlite",
+    "capabilities": {
+      "offline_fts": true,
+      "offline_maps": true,
+      "audio_phrases": false
+    },
+    "coverage_scope": "country"
+  },
+  "overview": {
+    "tagline": "Harbour cities, vast landscapes, living cultures, and distinctive local food.",
+    "summary": "A country-level starter guide spanning several states and territories. Australia is exceptionally large: do not treat these places as a single short itinerary. Climate, distances, access and services vary widely; check official local guidance before travel. Aboriginal and Torres Strait Islander peoples and cultures are diverse and living. Follow Traditional Owner guidance at cultural sites.",
+    "currency": {
+      "name": "Australian dollar",
+      "code": "AUD",
+      "symbol": "A$",
+      "tipping_culture": "Tipping is not required everywhere and practices vary by venue and service. Check the bill and decide based on service; no fixed percentage is assumed."
+    },
+    "language": "English is widely used for travel, alongside hundreds of Aboriginal and Torres Strait Islander languages. This pack offers practical English and informal Australian English vocabulary; it is not a representation of Indigenous languages.",
+    "timezone": "Australia spans multiple time zones and daylight-saving arrangements vary by state and season. Check the local time for each destination.",
+    "emergency_numbers": {
+      "national_emergency": "000 (police, fire or ambulance)",
+      "mobile_alternative": "112 from a mobile phone; coverage is still required"
+    },
+    "getting_around": "Domestic flights, trains, coaches, ferries, local public transport and driving connect different regions. Distances are large and services vary. Check current operator timetables, road conditions, weather and park notices.",
+    "travel_permits": "Entry, biosecurity, driving and protected-area requirements depend on your circumstances and destination. Check Australian government and official park or Traditional Owner guidance before travel.",
+    "cultural_dos_and_donts": {
+      "dos": [
+        "Ask permission before photographing people, artworks or culturally sensitive places.",
+        "Follow signs, closures and guidance from Traditional Owners and park staff.",
+        "Check weather, fire, flood, marine and road alerts for the exact region.",
+        "Ask venues about ingredients, allergens and cross-contact.",
+        "For an emergency call 000; give the operator your location and stay on the line."
+      ],
+      "donts": [
+        "Do not assume one custom or language represents all of Australia.",
+        "Do not enter restricted cultural sites or remove natural or cultural materials.",
+        "Do not approach or feed wildlife; keep a safe distance and follow local instructions.",
+        "Do not rely on old screenshots for transport schedules, access or safety conditions.",
+        "Do not assume a dish is allergen-safe from its name alone."
+      ]
+    }
+  },
+  "landmarks": [
+    {
+      "id": "sydney_opera_house",
+      "name": "Sydney Opera House",
+      "category": "Performing arts and architectural landmark",
+      "description": "A landmark on Sydney Harbour and part of a UNESCO-listed cultural property. Public access, tours and performances follow venue schedules.",
+      "neighborhood": "Sydney, New South Wales",
+      "coordinates": {
+        "lat": -33.8568,
+        "lng": 151.2153
+      },
+      "estimated_duration_hours": 4,
+      "tips": [
+        "Check the official venue calendar for tours and performances.",
+        "Use public transport or allow extra time around major events."
+      ],
+      "tags": [
+        "Sydney",
+        "Performing arts and architectural landmark"
+      ],
+      "source_id": "unesco_australia",
+      "image_asset": "assets/packages/guides/australia/images/sydney_opera_house.webp",
+      "image_author": "No machine-readable author provided. Roybb95~commonswiki assumed (based on copyright claims).",
+      "image_license": "CC BY-SA 3.0",
+      "image_license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "image_source_url": "https://commons.wikimedia.org/wiki/File:Sydney_Opera_House_Sails.jpg",
+      "image_credit": "No machine-readable author provided. Roybb95~commonswiki assumed (based on copyright claims)., CC BY-SA 3.0; “Sydney Opera House Sails.jpg” — https://commons.wikimedia.org/wiki/File:Sydney_Opera_House_Sails.jpg; license: http://creativecommons.org/licenses/by-sa/3.0/"
+    },
+    {
+      "id": "great_barrier_reef",
+      "name": "Great Barrier Reef",
+      "category": "Marine natural area",
+      "description": "A vast coral reef system off Queensland. Reef trips depart from different coastal towns and islands, so choose an operator and departure point carefully.",
+      "neighborhood": "Queensland coast",
+      "coordinates": {
+        "lat": -18.2871,
+        "lng": 147.6992
+      },
+      "estimated_duration_hours": 4,
+      "tips": [
+        "Check marine conditions and operator safety advice.",
+        "Choose reef-safe practices and follow wildlife viewing rules."
+      ],
+      "tags": [
+        "Queensland coast",
+        "Marine natural area"
+      ],
+      "source_id": "tourism_australia_places"
+    },
+    {
+      "id": "uluru",
+      "name": "Uluru-Kata Tjuta National Park",
+      "category": "Cultural landscape and national park",
+      "description": "A living cultural landscape cared for by its Traditional Owners, the Anangu. Uluru is not to be climbed; visitors should follow park and Anangu guidance.",
+      "neighborhood": "Northern Territory",
+      "coordinates": {
+        "lat": -25.3444,
+        "lng": 131.0369
+      },
+      "estimated_duration_hours": 4,
+      "tips": [
+        "Learn the cultural protocols before visiting.",
+        "Check park notices, heat conditions and transport from your base."
+      ],
+      "tags": [
+        "Northern Territory",
+        "Cultural landscape and national park"
+      ],
+      "source_id": "unesco_australia"
+    },
+    {
+      "id": "kakadu",
+      "name": "Kakadu National Park",
+      "category": "National park and cultural landscape",
+      "description": "A large protected landscape with wetlands, escarpments and significant Aboriginal cultural places. Access can vary with season and conditions.",
+      "neighborhood": "Northern Territory",
+      "coordinates": {
+        "lat": -12.8333,
+        "lng": 132.8333
+      },
+      "estimated_duration_hours": 4,
+      "tips": [
+        "Check Kakadu access and road notices before setting out.",
+        "Use marked viewing areas and respect cultural site restrictions."
+      ],
+      "tags": [
+        "Northern Territory",
+        "National park and cultural landscape"
+      ],
+      "source_id": "unesco_australia"
+    },
+    {
+      "id": "blue_mountains",
+      "name": "Blue Mountains National Park",
+      "category": "Mountain and protected area",
+      "description": "A rugged escarpment landscape west of Sydney within the Greater Blue Mountains World Heritage Area. Trails and lookouts vary in difficulty.",
+      "neighborhood": "New South Wales",
+      "coordinates": {
+        "lat": -33.7,
+        "lng": 150.3
+      },
+      "estimated_duration_hours": 4,
+      "tips": [
+        "Check track closures and weather.",
+        "Plan return transport; do not rely on mobile coverage in remote areas."
+      ],
+      "tags": [
+        "New South Wales",
+        "Mountain and protected area"
+      ],
+      "source_id": "unesco_australia"
+    },
+    {
+      "id": "daintree",
+      "name": "Daintree Rainforest",
+      "category": "Tropical rainforest",
+      "description": "Part of the Wet Tropics of Queensland World Heritage Area, with rainforest, river and coastal environments.",
+      "neighborhood": "Far North Queensland",
+      "coordinates": {
+        "lat": -16.25,
+        "lng": 145.3167
+      },
+      "estimated_duration_hours": 4,
+      "tips": [
+        "Check ferry, road and weather conditions.",
+        "Follow local guidance around waterways and wildlife."
+      ],
+      "tags": [
+        "Far North Queensland",
+        "Tropical rainforest"
+      ],
+      "source_id": "unesco_australia"
+    },
+    {
+      "id": "kgari",
+      "name": "K’gari",
+      "category": "Island and World Heritage area",
+      "description": "A World Heritage island known for its sand landscapes, lakes and rainforest. Vehicle access and permits are regulated.",
+      "neighborhood": "Queensland",
+      "coordinates": {
+        "lat": -25.25,
+        "lng": 153.1667
+      },
+      "estimated_duration_hours": 4,
+      "tips": [
+        "Check current permits, vehicle requirements and tide or beach driving guidance.",
+        "Follow wildlife and camping rules."
+      ],
+      "tags": [
+        "Queensland",
+        "Island and World Heritage area"
+      ],
+      "source_id": "unesco_australia"
+    },
+    {
+      "id": "melbourne",
+      "name": "Melbourne laneways and central city",
+      "category": "City and cultural precinct",
+      "description": "A walkable central area known for laneways, public art, markets and varied food. Individual venues and street access change over time.",
+      "neighborhood": "Victoria",
+      "coordinates": {
+        "lat": -37.8136,
+        "lng": 144.9631
+      },
+      "estimated_duration_hours": 4,
+      "tips": [
+        "Check venue hours and accessible routes.",
+        "Use the local public transport network and confirm current service information."
+      ],
+      "tags": [
+        "Victoria",
+        "City and cultural precinct"
+      ],
+      "source_id": "tourism_australia_places"
+    },
+    {
+      "id": "kangaroo_island",
+      "name": "Kangaroo Island",
+      "category": "Island and wildlife destination",
+      "description": "An island destination with protected areas, coastal scenery and wildlife. Ferry and flight connections operate from specific departure points.",
+      "neighborhood": "South Australia",
+      "coordinates": {
+        "lat": -35.775,
+        "lng": 137.214
+      },
+      "estimated_duration_hours": 4,
+      "tips": [
+        "Confirm ferry or flight details before booking onward travel.",
+        "Keep wildlife distance and follow fire restrictions."
+      ],
+      "tags": [
+        "South Australia",
+        "Island and wildlife destination"
+      ],
+      "source_id": "tourism_australia_places"
+    },
+    {
+      "id": "cradle_mountain",
+      "name": "Cradle Mountain–Lake St Clair National Park",
+      "category": "Mountain national park",
+      "description": "A highland protected area with walking routes and alpine conditions that can change quickly.",
+      "neighborhood": "Tasmania",
+      "coordinates": {
+        "lat": -41.684,
+        "lng": 145.95
+      },
+      "estimated_duration_hours": 4,
+      "tips": [
+        "Check park alerts, weather and shuttle arrangements.",
+        "Carry suitable clothing and choose a walk within your ability."
+      ],
+      "tags": [
+        "Tasmania",
+        "Mountain national park"
+      ],
+      "source_id": "unesco_australia"
+    },
+    {
+      "id": "canberra",
+      "name": "Australian Parliament House",
+      "category": "Civic and architectural landmark",
+      "description": "Australia’s national parliament building, with public areas and visitor experiences subject to parliamentary operations.",
+      "neighborhood": "Canberra, Australian Capital Territory",
+      "coordinates": {
+        "lat": -35.3081,
+        "lng": 149.1244
+      },
+      "estimated_duration_hours": 4,
+      "tips": [
+        "Check visitor access and tour availability before visiting.",
+        "Allow time for security screening."
+      ],
+      "tags": [
+        "Canberra",
+        "Civic and architectural landmark"
+      ],
+      "source_id": "tourism_australia_places"
+    }
+  ],
+  "foods": [
+    {
+      "id": "avo_toast",
+      "name": "Smashed avocado on toast",
+      "category": "Cafe breakfast",
+      "description": "Avocado on toast with seasoning and often optional toppings; recipes vary by cafe.",
+      "where_to_try": "Cafes across the country.",
+      "dietary_notes": "Usually vegetarian; toppings may add dairy, egg, gluten or nuts.",
+      "source_id": "tourism_australia_food",
+      "image_asset": "assets/packages/guides/australia/images/avo_toast.webp",
+      "image_author": "Andy Li",
+      "image_license": "CC0",
+      "image_license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "image_source_url": "https://commons.wikimedia.org/wiki/File:Smashed_Avocado_On_Toast_(with_one_poached_egg)_-_Jonny%27s_2026-01-06.jpg",
+      "image_credit": "Andy Li, CC0; “Smashed Avocado On Toast (with one poached egg) - Jonny's 2026-01-06.jpg” — https://commons.wikimedia.org/wiki/File:Smashed_Avocado_On_Toast_(with_one_poached_egg)_-_Jonny%27s_2026-01-06.jpg; license: http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+    },
+    {
+      "id": "bacon_egg_roll",
+      "name": "Bacon and egg roll",
+      "category": "Breakfast roll",
+      "description": "Bacon and egg in a bread roll, often with sauce; local cafe versions vary.",
+      "where_to_try": "Cafes and takeaway breakfast venues.",
+      "dietary_notes": "Contains meat, egg and commonly gluten; ask about sauces and cross-contact.",
+      "source_id": "tourism_australia_food"
+    },
+    {
+      "id": "lamington",
+      "name": "Lamington",
+      "category": "Sponge cake",
+      "description": "Sponge cake coated in chocolate and coconut, sometimes filled with cream or jam.",
+      "where_to_try": "Bakeries and cafes.",
+      "dietary_notes": "Usually contains gluten, egg and dairy; check for coconut and other allergens.",
+      "source_id": "tourism_australia_food"
+    },
+    {
+      "id": "meat_pie",
+      "name": "Australian-style meat pie",
+      "category": "Savoury pastry",
+      "description": "A hand-held savoury pie with varied fillings; beef is common but recipes differ.",
+      "where_to_try": "Bakeries, cafes and sporting venues.",
+      "dietary_notes": "Often contains meat, gluten and may contain dairy; fillings vary.",
+      "source_id": "tourism_australia_food"
+    },
+    {
+      "id": "barramundi",
+      "name": "Barramundi",
+      "category": "Fish dish",
+      "description": "A popular Australian fish served in many styles; preparation and sourcing vary.",
+      "where_to_try": "Seafood restaurants, especially in northern regions.",
+      "dietary_notes": "Contains fish; ask about species, sourcing and cooking surfaces.",
+      "source_id": "tourism_australia_food"
+    },
+    {
+      "id": "vegemite",
+      "name": "Vegemite on toast",
+      "category": "Spread and snack",
+      "description": "A savoury yeast spread commonly served thinly on buttered toast.",
+      "where_to_try": "Supermarkets, cafes and accommodation kitchens.",
+      "dietary_notes": "May contain gluten depending on bread; check the product label.",
+      "source_id": "tourism_australia_food"
+    },
+    {
+      "id": "anzac_biscuit",
+      "name": "Anzac biscuit",
+      "category": "Biscuit",
+      "description": "An oat-based golden syrup biscuit associated with Anzac remembrance; recipes vary.",
+      "where_to_try": "Bakeries and supermarkets.",
+      "dietary_notes": "Often contains gluten; check ingredients and cross-contact.",
+      "source_id": "tourism_australia_food"
+    },
+    {
+      "id": "pavlova",
+      "name": "Pavlova",
+      "category": "Meringue dessert",
+      "description": "A crisp-edged meringue dessert commonly topped with cream and fruit.",
+      "where_to_try": "Bakeries and restaurants.",
+      "dietary_notes": "Usually contains egg and dairy; ask about toppings and cross-contact.",
+      "source_id": "tourism_australia_food"
+    },
+    {
+      "id": "damper",
+      "name": "Damper",
+      "category": "Bread",
+      "description": "A simple bread with historical associations with Australian bush cooking; modern recipes vary.",
+      "where_to_try": "Cafes, bakeries and some cultural or outback experiences.",
+      "dietary_notes": "Usually contains gluten; ask about dairy and preparation.",
+      "source_id": "tourism_australia_food"
+    },
+    {
+      "id": "flat_white",
+      "name": "Flat white",
+      "category": "Coffee",
+      "description": "Espresso with steamed milk and a thin layer of microfoam; cafe recipes and sizes vary.",
+      "where_to_try": "Cafes nationwide.",
+      "dietary_notes": "Usually contains dairy; ask about plant-based milk and cross-contact.",
+      "source_id": "tourism_australia_food"
+    }
+  ],
+  "phrases": [
+    {
+      "id": "au_phrase_01",
+      "category": "Travel English",
+      "english": "Hello",
+      "translated": "Hello",
+      "phonetic": "",
+      "context_tip": "A friendly everyday greeting."
+    },
+    {
+      "id": "au_phrase_02",
+      "category": "Travel English",
+      "english": "Hi, how are you?",
+      "translated": "Hi, how are you?",
+      "phonetic": "",
+      "context_tip": "A common casual greeting; a brief “Good, thanks” is a typical reply."
+    },
+    {
+      "id": "au_phrase_03",
+      "category": "Travel English",
+      "english": "Please",
+      "translated": "Please",
+      "phonetic": "",
+      "context_tip": "Use for polite requests."
+    },
+    {
+      "id": "au_phrase_04",
+      "category": "Travel English",
+      "english": "Thank you",
+      "translated": "Thank you",
+      "phonetic": "",
+      "context_tip": "A simple polite expression."
+    },
+    {
+      "id": "au_phrase_05",
+      "category": "Travel English",
+      "english": "Excuse me",
+      "translated": "Excuse me",
+      "phonetic": "",
+      "context_tip": "Use to get attention or pass politely."
+    },
+    {
+      "id": "au_phrase_06",
+      "category": "Travel English",
+      "english": "Could I see the menu, please?",
+      "translated": "Could I see the menu, please?",
+      "phonetic": "",
+      "context_tip": "Useful at a cafe or restaurant."
+    },
+    {
+      "id": "au_phrase_07",
+      "category": "Travel English",
+      "english": "Could I get the bill, please?",
+      "translated": "Could I get the bill, please?",
+      "phonetic": "",
+      "context_tip": "“Bill” is also commonly called the “check” in some places."
+    },
+    {
+      "id": "au_phrase_08",
+      "category": "Travel English",
+      "english": "Where is the nearest train station?",
+      "translated": "Where is the nearest train station?",
+      "phonetic": "",
+      "context_tip": "Ask for directions; name the specific transit service if needed."
+    },
+    {
+      "id": "au_phrase_09",
+      "category": "Travel English",
+      "english": "Does this contain nuts?",
+      "translated": "Does this contain nuts?",
+      "phonetic": "",
+      "context_tip": "For allergies, explain severity and ask staff to check ingredients and cross-contact."
+    },
+    {
+      "id": "au_phrase_10",
+      "category": "Travel English",
+      "english": "I need help",
+      "translated": "I need help",
+      "phonetic": "",
+      "context_tip": "For an emergency in Australia, call 000."
+    },
+    {
+      "id": "au_phrase_11",
+      "category": "Travel English",
+      "english": "Where is the bus stop?",
+      "translated": "Where is the bus stop?",
+      "phonetic": "",
+      "context_tip": "Check local route and stop information."
+    },
+    {
+      "id": "au_phrase_12",
+      "category": "Travel English",
+      "english": "How much does this cost?",
+      "translated": "How much does this cost?",
+      "phonetic": "",
+      "context_tip": "Ask before purchasing or booking."
+    }
+  ],
+  "quizzes": [
+    {
+      "id": "australia_travel_quiz_v1",
+      "title": "Australia Places, Food & Travel Basics",
+      "difficulty": "medium",
+      "questions": [
+        {
+          "id": "au_q01",
+          "question": "Which number connects to Australia’s national emergency services?",
+          "options": [
+            "000",
+            "911",
+            "999",
+            "111"
+          ],
+          "correct_index": 0,
+          "explanation": "Healthdirect identifies triple zero (000) as the national emergency number."
+        },
+        {
+          "id": "au_q02",
+          "question": "Which city is home to the Sydney Opera House?",
+          "options": [
+            "Perth",
+            "Sydney",
+            "Hobart",
+            "Darwin"
+          ],
+          "correct_index": 1,
+          "explanation": "The Opera House is on Sydney Harbour in New South Wales."
+        },
+        {
+          "id": "au_q03",
+          "question": "Which protected landscape is in the Northern Territory?",
+          "options": [
+            "Cradle Mountain",
+            "Blue Mountains",
+            "Uluru-Kata Tjuta National Park",
+            "K’gari"
+          ],
+          "correct_index": 2,
+          "explanation": "Uluru-Kata Tjuta National Park is in the Northern Territory."
+        },
+        {
+          "id": "au_q04",
+          "question": "What should visitors do at Uluru?",
+          "options": [
+            "Ignore signs",
+            "Climb it",
+            "Remove stones",
+            "Follow Anangu and park guidance"
+          ],
+          "correct_index": 3,
+          "explanation": "Visitors should respect Anangu cultural guidance; climbing Uluru is not permitted."
+        },
+        {
+          "id": "au_q05",
+          "question": "The Great Barrier Reef is off the coast of which state?",
+          "options": [
+            "Queensland",
+            "Victoria",
+            "Tasmania",
+            "South Australia"
+          ],
+          "correct_index": 0,
+          "explanation": "The reef lies off Queensland’s coast."
+        },
+        {
+          "id": "au_q06",
+          "question": "Which island is in South Australia?",
+          "options": [
+            "K’gari",
+            "Kangaroo Island",
+            "Rottnest Island",
+            "Lord Howe Island"
+          ],
+          "correct_index": 1,
+          "explanation": "Kangaroo Island is off the coast of South Australia."
+        },
+        {
+          "id": "au_q07",
+          "question": "What does “brekkie” mean in informal Australian English?",
+          "options": [
+            "A beach",
+            "Train station",
+            "Breakfast",
+            "A receipt"
+          ],
+          "correct_index": 2,
+          "explanation": "“Brekkie” is informal Australian English for breakfast."
+        },
+        {
+          "id": "au_q08",
+          "question": "What is a lamington?",
+          "options": [
+            "A bread roll",
+            "A seafood stew",
+            "A coffee",
+            "A chocolate-and-coconut coated sponge cake"
+          ],
+          "correct_index": 3,
+          "explanation": "Lamingtons are sponge cakes coated in chocolate and coconut, with variations."
+        },
+        {
+          "id": "au_q09",
+          "question": "What should you do before driving on K’gari?",
+          "options": [
+            "Check permits and vehicle requirements",
+            "Assume any car is suitable",
+            "Ignore tide guidance",
+            "Drive off marked areas"
+          ],
+          "correct_index": 0,
+          "explanation": "Vehicle access is regulated; check current permits and requirements."
+        },
+        {
+          "id": "au_q10",
+          "question": "Why check local weather before a Cradle Mountain walk?",
+          "options": [
+            "The park has no weather",
+            "Conditions can change quickly",
+            "It is always warm",
+            "Trails never close"
+          ],
+          "correct_index": 1,
+          "explanation": "Alpine weather can change quickly and park alerts can affect access."
+        },
+        {
+          "id": "au_q11",
+          "question": "What should you do if you have a serious emergency?",
+          "options": [
+            "Call a hotel only",
+            "Wait until the next day",
+            "Call 000 and give your location",
+            "Use an old guidebook"
+          ],
+          "correct_index": 2,
+          "explanation": "Call triple zero for serious emergencies and clearly explain your location."
+        },
+        {
+          "id": "au_q12",
+          "question": "Which phrase asks about an allergen?",
+          "options": [
+            "G’day",
+            "Where is the station?",
+            "How much is this?",
+            "Does this contain nuts?"
+          ],
+          "correct_index": 3,
+          "explanation": "Tell staff about allergy severity and ask about ingredients and cross-contact."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "id": "au_fact_01",
+      "topic": "Geography",
+      "fact": "Australia spans several climate zones; long distances separate many destinations."
+    },
+    {
+      "id": "au_fact_02",
+      "topic": "Emergency",
+      "fact": "Triple zero (000) is Australia’s national emergency number for police, fire or ambulance."
+    },
+    {
+      "id": "au_fact_03",
+      "topic": "Mobile emergency",
+      "fact": "112 can be called from a mobile phone as an alternative emergency number; mobile coverage is still needed."
+    },
+    {
+      "id": "au_fact_04",
+      "topic": "Culture",
+      "fact": "Aboriginal and Torres Strait Islander peoples have diverse living cultures and languages."
+    },
+    {
+      "id": "au_fact_05",
+      "topic": "Time",
+      "fact": "The country uses multiple time zones, and daylight-saving arrangements differ by state and season."
+    },
+    {
+      "id": "au_fact_06",
+      "topic": "Protected areas",
+      "fact": "Many natural destinations have access rules, closures or seasonal hazards."
+    },
+    {
+      "id": "au_fact_07",
+      "topic": "Food",
+      "fact": "Australian food culture reflects many communities and regional produce; menus vary widely."
+    },
+    {
+      "id": "au_fact_08",
+      "topic": "Travel planning",
+      "fact": "Check official road, weather, park, transport and marine notices for each leg of a journey."
+    }
+  ],
+  "hotels": [
+    {
+      "id": "au_area_sydney",
+      "name": "Sydney, New South Wales",
+      "neighborhood": "Sydney, New South Wales",
+      "tier": "Area guide",
+      "price_night": "Compare current rates with providers",
+      "rating": null,
+      "airport_distance": "Confirm route and journey time for the exact address",
+      "nearest_transit": "Check current local operator information",
+      "description": "Harbour city base for the Opera House, coastal walks and ferries.",
+      "tips": "Compare transport for each suburb and check venue schedules."
+    },
+    {
+      "id": "au_area_tropical_queensland",
+      "name": "Queensland reef and rainforest",
+      "neighborhood": "Queensland reef and rainforest",
+      "tier": "Area guide",
+      "price_night": "Compare current rates with providers",
+      "rating": null,
+      "airport_distance": "Confirm route and journey time for the exact address",
+      "nearest_transit": "Check current local operator information",
+      "description": "A broad region with different gateways to the Great Barrier Reef and Wet Tropics.",
+      "tips": "Choose a base and operator carefully; verify marine and road conditions."
+    },
+    {
+      "id": "au_area_red_centre",
+      "name": "Northern Territory Red Centre",
+      "neighborhood": "Northern Territory Red Centre",
+      "tier": "Area guide",
+      "price_night": "Compare current rates with providers",
+      "rating": null,
+      "airport_distance": "Confirm route and journey time for the exact address",
+      "nearest_transit": "Check current local operator information",
+      "description": "A remote region including Uluru and Kata Tjuta with strong cultural significance.",
+      "tips": "Plan distances, water, heat precautions and park rules."
+    },
+    {
+      "id": "au_area_melbourne_area",
+      "name": "Melbourne, Victoria",
+      "neighborhood": "Melbourne, Victoria",
+      "tier": "Area guide",
+      "price_night": "Compare current rates with providers",
+      "rating": null,
+      "airport_distance": "Confirm route and journey time for the exact address",
+      "nearest_transit": "Check current local operator information",
+      "description": "Urban base for laneways, museums, food and day trips.",
+      "tips": "Check local transit and seasonal event changes."
+    }
+  ],
+  "airports": [
+    {
+      "id": "au_airport_syd",
+      "name": "Sydney Kingsford Smith Airport",
+      "code": "SYD",
+      "distance_to_center": "Route and travel time vary by traffic and exact destination.",
+      "express_train": "Check current airport rail, bus and shuttle services for schedules and operating hours.",
+      "taxi_estimate": "Use authorized airport transport or licensed providers and confirm the fare and destination.",
+      "arrival_tips": "Confirm terminal and onward transport for Sydney before arrival."
+    },
+    {
+      "id": "au_airport_mel",
+      "name": "Melbourne Airport",
+      "code": "MEL",
+      "distance_to_center": "Route and travel time vary by traffic and exact destination.",
+      "express_train": "Check current airport rail, bus and shuttle services for schedules and operating hours.",
+      "taxi_estimate": "Use authorized airport transport or licensed providers and confirm the fare and destination.",
+      "arrival_tips": "Confirm terminal and onward transport for Melbourne before arrival."
+    },
+    {
+      "id": "au_airport_bne",
+      "name": "Brisbane Airport",
+      "code": "BNE",
+      "distance_to_center": "Route and travel time vary by traffic and exact destination.",
+      "express_train": "Check current airport rail, bus and shuttle services for schedules and operating hours.",
+      "taxi_estimate": "Use authorized airport transport or licensed providers and confirm the fare and destination.",
+      "arrival_tips": "Confirm terminal and onward transport for Brisbane before arrival."
+    },
+    {
+      "id": "au_airport_per",
+      "name": "Perth Airport",
+      "code": "PER",
+      "distance_to_center": "Route and travel time vary by traffic and exact destination.",
+      "express_train": "Check current airport rail, bus and shuttle services for schedules and operating hours.",
+      "taxi_estimate": "Use authorized airport transport or licensed providers and confirm the fare and destination.",
+      "arrival_tips": "Confirm terminal and onward transport for Perth before arrival."
+    }
+  ],
+  "content_sources": [
+    {
+      "id": "tourism_australia_places",
+      "title": "Tourism Australia: Places and destinations",
+      "url": "https://www.australia.com/en/places.html",
+      "checked_on": "2026-12-09"
+    },
+    {
+      "id": "tourism_australia_food",
+      "title": "Tourism Australia: Typical Aussie foods to try",
+      "url": "https://www.australia.com/en/things-to-do/food-and-drinks/typical-aussie-foods-to-try.html",
+      "checked_on": "2026-12-09"
+    },
+    {
+      "id": "unesco_australia",
+      "title": "UNESCO World Heritage Convention: Australia",
+      "url": "https://whc.unesco.org/en/statesparties/au/",
+      "checked_on": "2026-12-09"
+    },
+    {
+      "id": "healthdirect_000",
+      "title": "Healthdirect: Calling triple zero (000)",
+      "url": "https://www.healthdirect.gov.au/healthcare-and-services/emergency-and-urgent-care/calling-triple-zero",
+      "checked_on": "2026-12-09"
+    },
+    {
+      "id": "tourism_australia_states",
+      "title": "Tourism Australia: Cities, states and territories",
+      "url": "https://www.australia.com/en/facts-and-planning/about-australia/cities-states-and-territories.html",
+      "checked_on": "2026-12-09"
+    },
+    {
+      "id": "image_sydney_opera_house",
+      "title": "Wikimedia Commons image: Sydney Opera House Sails.jpg",
+      "publisher": "Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:Sydney_Opera_House_Sails.jpg",
+      "checked_on": "2026-12-09"
+    },
+    {
+      "id": "image_avo_toast",
+      "title": "Wikimedia Commons image: Smashed Avocado On Toast (with one poached egg) - Jonny's 2026-01-06.jpg",
+      "publisher": "Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:Smashed_Avocado_On_Toast_(with_one_poached_egg)_-_Jonny%27s_2026-01-06.jpg",
+      "checked_on": "2026-12-09"
+    }
+  ]
+}

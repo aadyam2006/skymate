@@ -1,0 +1,726 @@
+{
+  "manifest": {
+    "package_id": "ghana_gh_v1",
+    "destination_id": "ghana",
+    "name": "Ghana",
+    "country": "Ghana",
+    "region": null,
+    "coverage_scope": "country",
+    "version": 4,
+    "schema_version": "1.0.0",
+    "created_at": "2026-12-10T00:00:00Z",
+    "size_bytes": 126976,
+    "checksum_sha256": "314e492563d1725a3f69ab7545af6451da0504640a370da9adf28b38d5e34881",
+    "checksum_file": "ghana_gh_v1.sqlite",
+    "capabilities": {
+      "offline_fts": true,
+      "offline_maps": true,
+      "audio_phrases": false
+    },
+    "content_license": "CC BY-SA 4.0 for reused Wikivoyage text; see content_sources for attribution and history links."
+  },
+  "overview": {
+    "tagline": "Ghana: country-wide travel guide",
+    "summary": "Ghana is a country in West Africa . It's a gratifying destination for first-time visitors to West Africa (it's sometimes called \"Africa for beginners\"), owing to its good infrastructure, political stability and widespread use of English. The people are generally very helpful and welcoming. While their laid-back attitude and a lack of organised tourist sights or trips can be a little annoying, you'll quickly realise that it is one of the delights of this country",
+    "currency": {
+      "name": "Ghana Cedi",
+      "code": "GHS",
+      "symbol": "—",
+      "tipping_culture": "Tipping customs vary by service and region; check the bill and ask locally."
+    },
+    "language": "English",
+    "timezone": "UTC",
+    "emergency_numbers": {},
+    "cultural_dos_and_donts": {
+      "dos": [
+        "18 February – 19 March 2026 ( 1447 AH )",
+        "8 February – 8 March 2027 ( 1448 AH )",
+        "28 January – 25 February 2028 ( 1449 AH )",
+        "16 January – 12 February 2029 ( 1450 AH )"
+      ],
+      "donts": [
+        "Do not enter sacred, protected or private areas without permission.",
+        "Check current local travel and safety guidance before setting out."
+      ]
+    }
+  },
+  "landmarks": [
+    {
+      "id": "accra",
+      "name": "Accra",
+      "category": "City in the country guide",
+      "neighborhood": "Ghana",
+      "description": "national capital and largest city",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Ghana",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 5.55602,
+        "lng": -0.1969
+      },
+      "image_asset": "assets/packages/guides/ghana/images/accra.webp",
+      "image_author": "Guido Sohne",
+      "image_license": "CC BY-SA 2.0",
+      "image_license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+      "image_source_url": "https://commons.wikimedia.org/wiki/File:Central_accra-2.jpg",
+      "image_credit": "Guido Sohne, CC BY-SA 2.0; “Central accra-2.jpg” — https://commons.wikimedia.org/wiki/File:Central_accra-2.jpg; license: https://creativecommons.org/licenses/by-sa/2.0"
+    },
+    {
+      "id": "cape_coast",
+      "name": "Cape Coast",
+      "category": "City in the country guide",
+      "neighborhood": "Ghana",
+      "description": "the first capital of Gold Coast (the former name of Ghana), Cape Coast is home to a slave castle that is a UNESCO World Heritage site",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Ghana",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 5.1,
+        "lng": -1.25
+      }
+    },
+    {
+      "id": "koforidua",
+      "name": "Koforidua",
+      "category": "City in the country guide",
+      "neighborhood": "Ghana",
+      "description": "regional capital of the Eastern Region",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Ghana",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 6.083333,
+        "lng": -0.25
+      }
+    },
+    {
+      "id": "kumasi",
+      "name": "Kumasi",
+      "category": "City in the country guide",
+      "neighborhood": "Ghana",
+      "description": "former capital of the Ashanti Empire on the UNESCO World Heritage List for Ashanti traditional buildings, and Ghana's second-largest city",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Ghana",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 6.7,
+        "lng": -1.625
+      }
+    },
+    {
+      "id": "obuasi",
+      "name": "Obuasi",
+      "category": "City in the country guide",
+      "neighborhood": "Ghana",
+      "description": "a mining town",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Ghana",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 6.2,
+        "lng": -1.683333
+      }
+    },
+    {
+      "id": "sekondi_takoradi",
+      "name": "Sekondi-Takoradi",
+      "category": "City in the country guide",
+      "neighborhood": "Ghana",
+      "description": "also known as twin city or oil city",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Ghana",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 4.916667,
+        "lng": -1.766667
+      }
+    },
+    {
+      "id": "sunyani",
+      "name": "Sunyani",
+      "category": "City in the country guide",
+      "neighborhood": "Ghana",
+      "description": "the capital of Brong Ahafo Region",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Ghana",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 7.333333,
+        "lng": -2.333333
+      }
+    },
+    {
+      "id": "tamale",
+      "name": "Tamale",
+      "category": "City in the country guide",
+      "neighborhood": "Ghana",
+      "description": "largest city in the north, fastest-growing metropolis in Ghana and gateway to Mole National Park",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Ghana",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 9.4075,
+        "lng": -0.853333
+      }
+    },
+    {
+      "id": "tema",
+      "name": "Tema",
+      "category": "City in the country guide",
+      "neighborhood": "Ghana",
+      "description": "industrial and port city on the Greenwich Meridian",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Ghana",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 5.666667,
+        "lng": -0.016667
+      }
+    },
+    {
+      "id": "boti_falls",
+      "name": "Boti Falls",
+      "category": "Region in the country guide",
+      "neighborhood": "Ghana",
+      "description": "a spectacular waterfall in a village called Boti in the Manya Krobo district in the Eastern Region",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Ghana",
+        "region",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 6.164722,
+        "lng": -0.201389
+      }
+    },
+    {
+      "id": "prampram",
+      "name": "Prampram",
+      "category": "Region in the country guide",
+      "neighborhood": "Ghana",
+      "description": "a town near Accra , known for beaches, colonial-era fort, and the dancing pallbearers",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Ghana",
+        "region",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 5.716667,
+        "lng": 0.1
+      }
+    },
+    {
+      "id": "kakum_national_park",
+      "name": "Kakum National Park",
+      "category": "Region in the country guide",
+      "neighborhood": "Ghana",
+      "description": "rainforest area with a long canopy walk, delightful to be above the treetops, but rare to see any wildlife except birds. Monkeys, elephants and antelope are said to live in the region. There is a good little museum and a café at the park entrance",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Ghana",
+        "region",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 5.353611,
+        "lng": -1.383333
+      }
+    }
+  ],
+  "foods": [
+    {
+      "id": "akple",
+      "name": "Akple",
+      "category": "Local food",
+      "description": "Akple is listed as a local food in the cited cuisine reference. Recipes and ingredients vary by region and cook.",
+      "where_to_try": "Ask at local restaurants or markets; availability varies by region and season.",
+      "dietary_notes": "Ingredients and cross-contact vary by recipe and venue. Ask staff about allergens and preparation.",
+      "source_id": "wikipedia_cuisine"
+    },
+    {
+      "id": "ba_mi_ku_or_banku",
+      "name": "Ba mi ku or banku",
+      "category": "Local food",
+      "description": "Ba mi ku or banku is listed as a local food in the cited cuisine reference. Recipes and ingredients vary by region and cook.",
+      "where_to_try": "Ask at local restaurants or markets; availability varies by region and season.",
+      "dietary_notes": "Ingredients and cross-contact vary by recipe and venue. Ask staff about allergens and preparation.",
+      "source_id": "wikipedia_cuisine"
+    },
+    {
+      "id": "kenkey",
+      "name": "Kenkey",
+      "category": "Local food",
+      "description": "Kenkey is listed as a local food in the cited cuisine reference. Recipes and ingredients vary by region and cook.",
+      "where_to_try": "Ask at local restaurants or markets; availability varies by region and season.",
+      "dietary_notes": "Ingredients and cross-contact vary by recipe and venue. Ask staff about allergens and preparation.",
+      "source_id": "wikipedia_cuisine"
+    },
+    {
+      "id": "tuozaafi",
+      "name": "Tuozaafi",
+      "category": "Local food",
+      "description": "Tuozaafi is listed as a local food in the cited cuisine reference. Recipes and ingredients vary by region and cook.",
+      "where_to_try": "Ask at local restaurants or markets; availability varies by region and season.",
+      "dietary_notes": "Ingredients and cross-contact vary by recipe and venue. Ask staff about allergens and preparation.",
+      "source_id": "wikipedia_cuisine"
+    },
+    {
+      "id": "angwa_moo",
+      "name": "Angwa moo",
+      "category": "Local food",
+      "description": "Angwa moo is listed as a local food in the cited cuisine reference. Recipes and ingredients vary by region and cook.",
+      "where_to_try": "Ask at local restaurants or markets; availability varies by region and season.",
+      "dietary_notes": "Ingredients and cross-contact vary by recipe and venue. Ask staff about allergens and preparation.",
+      "source_id": "wikipedia_cuisine"
+    },
+    {
+      "id": "jollof_rice",
+      "name": "Jollof rice",
+      "category": "Local food",
+      "description": "Jollof rice is listed as a local food in the cited cuisine reference. Recipes and ingredients vary by region and cook.",
+      "where_to_try": "Ask at local restaurants or markets; availability varies by region and season.",
+      "dietary_notes": "Ingredients and cross-contact vary by recipe and venue. Ask staff about allergens and preparation.",
+      "source_id": "wikipedia_cuisine"
+    },
+    {
+      "id": "omo_tuo",
+      "name": "Omo tuo",
+      "category": "Local food",
+      "description": "Omo tuo is listed as a local food in the cited cuisine reference. Recipes and ingredients vary by region and cook.",
+      "where_to_try": "Ask at local restaurants or markets; availability varies by region and season.",
+      "dietary_notes": "Ingredients and cross-contact vary by recipe and venue. Ask staff about allergens and preparation.",
+      "source_id": "wikipedia_cuisine"
+    },
+    {
+      "id": "fried_rice",
+      "name": "Fried rice",
+      "category": "Local food",
+      "description": "Fried rice is listed as a local food in the cited cuisine reference. Recipes and ingredients vary by region and cook.",
+      "where_to_try": "Ask at local restaurants or markets; availability varies by region and season.",
+      "dietary_notes": "Ingredients and cross-contact vary by recipe and venue. Ask staff about allergens and preparation.",
+      "source_id": "wikipedia_cuisine"
+    }
+  ],
+  "phrases": [
+    {
+      "id": "phrase_leave_me_alone",
+      "category": "Problems",
+      "english": "Leave me alone",
+      "translated": "Firi me so",
+      "phonetic": "Firi me so",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_get_out_of_here_anger",
+      "category": "Problems",
+      "english": "Get out of here! (anger)",
+      "translated": "Firi hɔ kɔ",
+      "phonetic": "lit. Leave here and go",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_don_t_touch_me",
+      "category": "Problems",
+      "english": "Don't touch me!",
+      "translated": "Gyae me!",
+      "phonetic": "Gyae me!",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_i_ll_call_the_police",
+      "category": "Problems",
+      "english": "I'll call the police",
+      "translated": "Mεfrε polisi",
+      "phonetic": "Mεfrε polisi",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_stop_them_they_are_a_thief",
+      "category": "Problems",
+      "english": "Stop them, they are a thief!",
+      "translated": "Kye no, ɔyε korɔmfoɔ!",
+      "phonetic": "Kye no, ɔyε korɔmfoɔ!",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_i_need_your_help",
+      "category": "Problems",
+      "english": "I need your help",
+      "translated": "Mehia wo mmoa",
+      "phonetic": "Mehia wo mmoa",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_i_m_lost",
+      "category": "Problems",
+      "english": "I'm lost",
+      "translated": "Mayera",
+      "phonetic": "Mayera",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_i_ve_lost_my_bag",
+      "category": "Problems",
+      "english": "I've lost my bag",
+      "translated": "Mayera me baage",
+      "phonetic": "Mayera me baage",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_i_ve_lost_my_wallet",
+      "category": "Problems",
+      "english": "I've lost my wallet",
+      "translated": "Mayera me sika bɔtɔ",
+      "phonetic": "Mayera me sika bɔtɔ",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_i_m_sick",
+      "category": "Problems",
+      "english": "I'm sick",
+      "translated": "Meyare",
+      "phonetic": "Meyare",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_i_need_a_doctor",
+      "category": "Problems",
+      "english": "I need a doctor",
+      "translated": "Mehia dɔkota",
+      "phonetic": "Mehia dɔkota",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_can_i_use_your_phone_mobile_phone",
+      "category": "Problems",
+      "english": "Can I use your phone/mobile phone?",
+      "translated": "Mebetumi a yuso wo fon?",
+      "phonetic": "Mebetumi a yuso wo fon?",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    }
+  ],
+  "quizzes": [
+    {
+      "id": "ghana_country_quiz_v1",
+      "title": "Ghana Places and Phrases Quiz",
+      "difficulty": "easy",
+      "questions": [
+        {
+          "id": "ghana_q01",
+          "question": "Which destination is described this way: national capital and largest city",
+          "options": [
+            "Accra",
+            "Cape Coast",
+            "Koforidua",
+            "Kumasi"
+          ],
+          "correct_index": 0,
+          "explanation": "Accra: national capital and largest city"
+        },
+        {
+          "id": "ghana_q02",
+          "question": "Which destination is described this way: the first capital of Gold Coast (the former name of Ghana), Cape Coast is home to a slave castle that is a UNESCO World Heritage site",
+          "options": [
+            "Kumasi",
+            "Cape Coast",
+            "Obuasi",
+            "Sekondi-Takoradi"
+          ],
+          "correct_index": 1,
+          "explanation": "Cape Coast: the first capital of Gold Coast (the former name of Ghana), Cape Coast is home to a slave castle that is a UNESCO World Heritage site"
+        },
+        {
+          "id": "ghana_q03",
+          "question": "Which destination is described this way: regional capital of the Eastern Region",
+          "options": [
+            "Kumasi",
+            "Sekondi-Takoradi",
+            "Koforidua",
+            "Sunyani"
+          ],
+          "correct_index": 2,
+          "explanation": "Koforidua: regional capital of the Eastern Region"
+        },
+        {
+          "id": "ghana_q04",
+          "question": "Which destination is described this way: former capital of the Ashanti Empire on the UNESCO World Heritage List for Ashanti traditional buildings, and Ghana's second-largest city",
+          "options": [
+            "Obuasi",
+            "Sekondi-Takoradi",
+            "Tamale",
+            "Kumasi"
+          ],
+          "correct_index": 3,
+          "explanation": "Kumasi: former capital of the Ashanti Empire on the UNESCO World Heritage List for Ashanti traditional buildings, and Ghana's second-largest city"
+        },
+        {
+          "id": "ghana_q05",
+          "question": "Which destination is described this way: a mining town",
+          "options": [
+            "Obuasi",
+            "Sekondi-Takoradi",
+            "Sunyani",
+            "Tamale"
+          ],
+          "correct_index": 0,
+          "explanation": "Obuasi: a mining town"
+        },
+        {
+          "id": "ghana_q06",
+          "question": "Which destination is described this way: also known as twin city or oil city",
+          "options": [
+            "Tamale",
+            "Sekondi-Takoradi",
+            "Tema",
+            "Boti Falls"
+          ],
+          "correct_index": 1,
+          "explanation": "Sekondi-Takoradi: also known as twin city or oil city"
+        },
+        {
+          "id": "ghana_q07",
+          "question": "Which destination is described this way: the capital of Brong Ahafo Region",
+          "options": [
+            "Tamale",
+            "Boti Falls",
+            "Sunyani",
+            "Prampram"
+          ],
+          "correct_index": 2,
+          "explanation": "Sunyani: the capital of Brong Ahafo Region"
+        },
+        {
+          "id": "ghana_q08",
+          "question": "Which destination is described this way: largest city in the north, fastest-growing metropolis in Ghana and gateway to Mole National Park",
+          "options": [
+            "Tema",
+            "Boti Falls",
+            "Kakum National Park",
+            "Tamale"
+          ],
+          "correct_index": 3,
+          "explanation": "Tamale: largest city in the north, fastest-growing metropolis in Ghana and gateway to Mole National Park"
+        },
+        {
+          "id": "ghana_q09",
+          "question": "Which destination is described this way: industrial and port city on the Greenwich Meridian",
+          "options": [
+            "Tema",
+            "Boti Falls",
+            "Prampram",
+            "Kakum National Park"
+          ],
+          "correct_index": 0,
+          "explanation": "Tema: industrial and port city on the Greenwich Meridian"
+        },
+        {
+          "id": "ghana_q10",
+          "question": "Which destination is described this way: a spectacular waterfall in a village called Boti in the Manya Krobo district in the Eastern Region",
+          "options": [
+            "Kakum National Park",
+            "Boti Falls",
+            "Accra",
+            "Cape Coast"
+          ],
+          "correct_index": 1,
+          "explanation": "Boti Falls: a spectacular waterfall in a village called Boti in the Manya Krobo district in the Eastern Region"
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "id": "fact_01",
+      "topic": "Country context",
+      "fact": "Ghana means \"Warrior King\" and the name of the country is derived from the ancient Ghana Empire"
+    },
+    {
+      "id": "fact_02",
+      "topic": "Country context",
+      "fact": "There is archaeological evidence which shows that humans have lived in what is present day Ghana from about 1500 BC. Nonetheless, there is no proof that those early dwellers are related to the current inhabitants of the area. Oral tradition has it that many of Ghana's current ethnic groups such as the multi-ethnic Akan, the Ga and the Ewe arrived around the 13th century AD. However, the Dagombas"
+    },
+    {
+      "id": "fact_03",
+      "topic": "Country context",
+      "fact": "Early European contact by the Portuguese, who came to Ghana in the 15th century, focused on the extensive availability of gold. By 1548, the Dutch had joined them, and built forts at Komenda and Kormantsi. Other European traders joined in by the mid 17th century, largely English, Danes and Swedes. British merchants, impressed with the gold resources in the area, named it the Gold Coast, while"
+    },
+    {
+      "id": "fact_04",
+      "topic": "Country context",
+      "fact": "After the Dutch withdrew in 1874, Britain made the Gold Coast a protectorate. Following conquest by the British in 1896, until independence in March 1957, the territory of modern Ghana excluding the Volta Region (British Togoland), was known as the Gold Coast"
+    },
+    {
+      "id": "fact_05",
+      "topic": "Country context",
+      "fact": "Many wars occurred between the colonial powers and the various nation-states in the area and even under colonial rule the chiefs and people often resisted the policies of the British. Moves toward de-colonisation intensified after World War II and after an intense struggle, on March 6, 1957 elected parliamentary leader Kwame Nkrumah declared Ghana as \"free forever\". The nation thus became the"
+    },
+    {
+      "id": "fact_06",
+      "topic": "Country context",
+      "fact": "Kwame Nkrumah was a champion of pan-Africanism and his popularity was a major concern for the West. Nkrumah was overthrown by the military while he was abroad in February 1966. A series of coups from 1966 to 1981 ended with the ascension to power of the flamboyant Flight Lieutenant Jerry Rawlings in 1981. These changes resulted in the suspension of the constitution in 1981 and the banning of"
+    },
+    {
+      "id": "fact_07",
+      "topic": "Country context",
+      "fact": "Rawlings changed many old economic policies and the economy soon began to recover. A new constitution restoring multi-party politics was instigated in 1992, and Rawlings was elected as president then and again in 1996. In 2009, John Atta Mills took office as president marking the second time that power had been transferred from one legitimately elected leader to another, and securing Ghana's"
+    },
+    {
+      "id": "fact_08",
+      "topic": "Country context",
+      "fact": "Ghana is a tropical country with a hot and humid climate. Average daily temperatures range from 30°C (86°F) during the day to 24°C (75°F) at night. In northern Ghana, rainy season occurs between April and October, while in the south of the country, rainfall is experienced between April and June and the months of September and October. Southwest Ghana tends to get wetter than the rest of the"
+    }
+  ],
+  "hotels": [
+    {
+      "id": "base_accra",
+      "name": "Suggested base area: Accra",
+      "neighborhood": "Accra",
+      "tier": "Area suggestion, not a hotel listing",
+      "price_night": "Rates and availability vary by property; check providers directly.",
+      "description": "Accra is one of the guide-listed cities to consider as a base. Compare location, transport and current reviews.",
+      "tips": "Verify current prices and availability with the property or booking provider."
+    },
+    {
+      "id": "base_cape_coast",
+      "name": "Suggested base area: Cape Coast",
+      "neighborhood": "Cape Coast",
+      "tier": "Area suggestion, not a hotel listing",
+      "price_night": "Rates and availability vary by property; check providers directly.",
+      "description": "Cape Coast is one of the guide-listed cities to consider as a base. Compare location, transport and current reviews.",
+      "tips": "Verify current prices and availability with the property or booking provider."
+    },
+    {
+      "id": "base_koforidua",
+      "name": "Suggested base area: Koforidua",
+      "neighborhood": "Koforidua",
+      "tier": "Area suggestion, not a hotel listing",
+      "price_night": "Rates and availability vary by property; check providers directly.",
+      "description": "Koforidua is one of the guide-listed cities to consider as a base. Compare location, transport and current reviews.",
+      "tips": "Verify current prices and availability with the property or booking provider."
+    }
+  ],
+  "airports": [],
+  "content_sources": [
+    {
+      "id": "wikivoyage_country",
+      "title": "Wikivoyage: Ghana country guide and revision history",
+      "publisher": "Wikivoyage contributors",
+      "url": "https://en.wikivoyage.org/wiki/Ghana",
+      "history_url": "https://en.wikivoyage.org/w/index.php?title=Ghana&action=history",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "changes_made": "Selected entries and descriptions were shortened and structured into an offline guide.",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "wikivoyage_phrasebook",
+      "title": "Wikivoyage phrasebook: Twi phrasebook",
+      "publisher": "Wikivoyage contributors",
+      "url": "https://en.wikivoyage.org/wiki/Twi_phrasebook",
+      "history_url": "https://en.wikivoyage.org/w/index.php?title=Twi_phrasebook&action=history",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "changes_made": "Selected phrasebook entries were shortened and structured for offline use.",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "image_accra",
+      "title": "Wikimedia Commons image: Central accra-2.jpg",
+      "publisher": "Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:Central_accra-2.jpg",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "country_metadata_reference",
+      "title": "CountryInfo and pycountry reference data",
+      "publisher": "CountryInfo contributors; pycountry contributors",
+      "url": "https://github.com/porimol/countryinfo",
+      "history_url": "https://github.com/porimol/countryinfo/commits/main",
+      "license": "CountryInfo MIT; ISO reference values from pycountry",
+      "changes_made": "Country currency code, language code and timezone fields copied from packaged reference data; confirm before travel."
+    },
+    {
+      "id": "wikipedia_cuisine",
+      "title": "Wikipedia: Ghanaian cuisine",
+      "publisher": "Wikipedia contributors",
+      "url": "https://en.wikipedia.org/wiki/Ghanaian_cuisine",
+      "history_url": "https://en.wikipedia.org/w/index.php?title=Ghanaian_cuisine&action=history",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "changes_made": "Selected local dish names were structured for the offline guide.",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "image_ewe",
+      "title": "Wikimedia Commons image: EWE-wikimedians-logo.png",
+      "publisher": "Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:EWE-wikimedians-logo.png",
+      "checked_on": "2026-12-10"
+    }
+  ]
+}

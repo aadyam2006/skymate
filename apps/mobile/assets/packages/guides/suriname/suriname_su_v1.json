@@ -1,0 +1,755 @@
+{
+  "manifest": {
+    "package_id": "suriname_su_v1",
+    "destination_id": "suriname",
+    "name": "Suriname",
+    "country": "Suriname",
+    "region": null,
+    "coverage_scope": "country",
+    "version": 3,
+    "schema_version": "1.0.0",
+    "created_at": "2026-12-10T00:00:00Z",
+    "size_bytes": 143360,
+    "checksum_sha256": "90bf48d012a4aa7c0a81c974a4ee514bcbdb46bbb7dddc9c899966686e47c539",
+    "checksum_file": "suriname_su_v1.sqlite",
+    "capabilities": {
+      "offline_fts": true,
+      "offline_maps": true,
+      "audio_phrases": false
+    },
+    "content_license": "CC BY-SA 4.0 for reused Wikivoyage text; see content_sources for attribution and history links."
+  },
+  "overview": {
+    "tagline": "Suriname: country-wide travel guide",
+    "summary": "Suriname (pronounced \" surinam \", or something like \"SOOR-ee-nahm\" for English speakers) is a small republic on the northeast coast of South America . It prides itself on its thoroughly multi-ethnic culture, a colourful blend of indigenous (\"Amerindian\") traditions, those of its former Dutch colonisers , and especially those of the African, Javanese, and South Asian (\"Hindustani\") workers they once invited or trafficked in. It's a country with a fabulous and largely untouched Amazon Rainforest inland, slowly discovering its chances as an ecotourism destination. International visitors are steadily following Dutch travellers who have long been drawn to this friendly, tropical country to explore its spectacular nature, captivating cultural heritage and meet its ever smiling people",
+    "currency": {
+      "name": "Surinam Dollar",
+      "code": "SRD",
+      "symbol": "—",
+      "tipping_culture": "Tipping customs vary by service and region; check the bill and ask locally."
+    },
+    "language": "Dutch",
+    "timezone": "UTC−03:00",
+    "emergency_numbers": {},
+    "cultural_dos_and_donts": {
+      "dos": [
+        "Follow posted guidance at cultural, religious and protected sites.",
+        "Ask permission before photographing people or private places."
+      ],
+      "donts": [
+        "Do not enter sacred, protected or private areas without permission.",
+        "Check current local travel and safety guidance before setting out."
+      ]
+    }
+  },
+  "landmarks": [
+    {
+      "id": "paramaribo",
+      "name": "Paramaribo",
+      "category": "City in the country guide",
+      "neighborhood": "Suriname",
+      "description": "― The capital and largest city of Suriname. Half the population of the country lives in the city",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Suriname",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 5.866667,
+        "lng": -55.166667
+      },
+      "image_asset": "assets/packages/guides/suriname/images/paramaribo.webp",
+      "image_author": "LLs",
+      "image_license": "CC BY-SA 4.0",
+      "image_license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "image_source_url": "https://commons.wikimedia.org/wiki/File:Paramaribo_city_collage.png",
+      "image_credit": "LLs, CC BY-SA 4.0; “Paramaribo city collage.png” — https://commons.wikimedia.org/wiki/File:Paramaribo_city_collage.png; license: https://creativecommons.org/licenses/by-sa/4.0"
+    },
+    {
+      "id": "albina",
+      "name": "Albina",
+      "category": "City in the country guide",
+      "neighborhood": "Suriname",
+      "description": "Hub to French Guiana",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Suriname",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 5.5,
+        "lng": -54.05
+      }
+    },
+    {
+      "id": "apoera",
+      "name": "Apoera",
+      "category": "City in the country guide",
+      "neighborhood": "Suriname",
+      "description": "Indian village in West Suriname",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Suriname",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 5.183889,
+        "lng": -57.165833
+      }
+    },
+    {
+      "id": "domburg",
+      "name": "Domburg",
+      "category": "City in the country guide",
+      "neighborhood": "Suriname",
+      "description": "Sunday's meeting point for Paramaribo people",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Suriname",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 5.688056,
+        "lng": -55.0875
+      }
+    },
+    {
+      "id": "groningen",
+      "name": "Groningen",
+      "category": "City in the country guide",
+      "neighborhood": "Suriname",
+      "description": "Relaxed place on the Saramacca River",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Suriname",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 5.783333,
+        "lng": -55.466667
+      }
+    },
+    {
+      "id": "lelydorp",
+      "name": "Lelydorp",
+      "category": "City in the country guide",
+      "neighborhood": "Suriname",
+      "description": "The second largest city of Suriname",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Suriname",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 5.696667,
+        "lng": -55.216667
+      }
+    },
+    {
+      "id": "moengo",
+      "name": "Moengo",
+      "category": "City in the country guide",
+      "neighborhood": "Suriname",
+      "description": "The former bauxite mining centre",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Suriname",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 5.616667,
+        "lng": -54.4
+      }
+    },
+    {
+      "id": "nieuw_amsterdam",
+      "name": "Nieuw Amsterdam",
+      "category": "City in the country guide",
+      "neighborhood": "Suriname",
+      "description": "Best known for its fort",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Suriname",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 5.883333,
+        "lng": -55.083333
+      }
+    },
+    {
+      "id": "nieuw_nickerie",
+      "name": "Nieuw Nickerie",
+      "category": "City in the country guide",
+      "neighborhood": "Suriname",
+      "description": "Most western city protected by a sea wall",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Suriname",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 5.926111,
+        "lng": -56.973056
+      }
+    },
+    {
+      "id": "santigron",
+      "name": "Santigron",
+      "category": "City in the country guide",
+      "neighborhood": "Suriname",
+      "description": "A Maroon village along the Saramacca river",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Suriname",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 5.677222,
+        "lng": -55.340278
+      }
+    },
+    {
+      "id": "bigi_pan_nature_reserve",
+      "name": "Bigi Pan Nature Reserve",
+      "category": "Region in the country guide",
+      "neighborhood": "Suriname",
+      "description": "A large area of open water, mudflats and mangrove forest",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Suriname",
+        "region",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 5.9608,
+        "lng": -56.8649
+      }
+    },
+    {
+      "id": "brownsberg_nature_park",
+      "name": "Brownsberg Nature Park",
+      "category": "Region in the country guide",
+      "neighborhood": "Suriname",
+      "description": "A nature park close to Paramaribo",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Suriname",
+        "region",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 4.943,
+        "lng": -55.176
+      }
+    }
+  ],
+  "foods": [
+    {
+      "id": "warungs",
+      "name": "warungs'",
+      "category": "Local food",
+      "description": "Although Indonesian food might seem the appropriate name, the Indonesian people in Suriname are mostly if not all from the island of Java. And Java has its own cuisine, distinct from other styles of Indonesian food. Furthermore, the food has evolved to a more Surinamese culture and is thus very different from food you'd find in Java. Nevertheless it tastes great and you should try it. The most popular places where",
+      "where_to_try": "Look for warungs' at restaurants and markets in Suriname; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country",
+      "image_asset": "assets/packages/guides/suriname/images/warungs.webp",
+      "image_author": "Hugo van den Bos",
+      "image_license": "CC BY 2.0",
+      "image_license_url": "https://creativecommons.org/licenses/by/2.0",
+      "image_source_url": "https://commons.wikimedia.org/wiki/File:Malang_Food_Warungs.jpg",
+      "image_credit": "Hugo van den Bos, CC BY 2.0; “Malang Food Warungs.jpg” — https://commons.wikimedia.org/wiki/File:Malang_Food_Warungs.jpg; license: https://creativecommons.org/licenses/by/2.0"
+    },
+    {
+      "id": "bami",
+      "name": "Bami",
+      "category": "Local food",
+      "description": "Although Indonesian food might seem the appropriate name, the Indonesian people in Suriname are mostly if not all from the island of Java. And Java has its own cuisine, distinct from other styles of Indonesian food. Furthermore, the food has evolved to a more Surinamese culture and is thus very different from food you'd find in Java. Nevertheless it tastes great and you should try it. The most popular places where",
+      "where_to_try": "Look for Bami at restaurants and markets in Suriname; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "nasi",
+      "name": "nasi",
+      "category": "Local food",
+      "description": "Although Indonesian food might seem the appropriate name, the Indonesian people in Suriname are mostly if not all from the island of Java. And Java has its own cuisine, distinct from other styles of Indonesian food. Furthermore, the food has evolved to a more Surinamese culture and is thus very different from food you'd find in Java. Nevertheless it tastes great and you should try it. The most popular places where",
+      "where_to_try": "Look for nasi at restaurants and markets in Suriname; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "baka_bana",
+      "name": "baka bana",
+      "category": "Local food",
+      "description": "Although Indonesian food might seem the appropriate name, the Indonesian people in Suriname are mostly if not all from the island of Java. And Java has its own cuisine, distinct from other styles of Indonesian food. Furthermore, the food has evolved to a more Surinamese culture and is thus very different from food you'd find in Java. Nevertheless it tastes great and you should try it. The most popular places where",
+      "where_to_try": "Look for baka bana at restaurants and markets in Suriname; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "petjil",
+      "name": "petjil",
+      "category": "Local food",
+      "description": "Although Indonesian food might seem the appropriate name, the Indonesian people in Suriname are mostly if not all from the island of Java. And Java has its own cuisine, distinct from other styles of Indonesian food. Furthermore, the food has evolved to a more Surinamese culture and is thus very different from food you'd find in Java. Nevertheless it tastes great and you should try it. The most popular places where",
+      "where_to_try": "Look for petjil at restaurants and markets in Suriname; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "telo",
+      "name": "Telo",
+      "category": "Local food",
+      "description": "Although Indonesian food might seem the appropriate name, the Indonesian people in Suriname are mostly if not all from the island of Java. And Java has its own cuisine, distinct from other styles of Indonesian food. Furthermore, the food has evolved to a more Surinamese culture and is thus very different from food you'd find in Java. Nevertheless it tastes great and you should try it. The most popular places where",
+      "where_to_try": "Look for Telo at restaurants and markets in Suriname; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "soato",
+      "name": "soato",
+      "category": "Local food",
+      "description": "Although Indonesian food might seem the appropriate name, the Indonesian people in Suriname are mostly if not all from the island of Java. And Java has its own cuisine, distinct from other styles of Indonesian food. Furthermore, the food has evolved to a more Surinamese culture and is thus very different from food you'd find in Java. Nevertheless it tastes great and you should try it. The most popular places where",
+      "where_to_try": "Look for soato at restaurants and markets in Suriname; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "dim_sum",
+      "name": "dim sum",
+      "category": "Local food",
+      "description": "Chinese food tastes great in Suriname. Good restaurants can be found in Paramaribo . Also, try visiting the Chinese market on Sunday and many of the restaurants",
+      "where_to_try": "Look for dim sum at restaurants and markets in Suriname; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "roti",
+      "name": "roti",
+      "category": "Local food",
+      "description": "East Indian food is less spicy compared to original Indian food, but still a well appreciated meal. Very popular is , pancakes filled with chicken, potato and kouseband (long beans) prepared with masala. Bara is a fried cake of beans, like a donut, dripping from fat",
+      "where_to_try": "Look for roti at restaurants and markets in Suriname; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "kouseband",
+      "name": "kouseband",
+      "category": "Local food",
+      "description": "East Indian food is less spicy compared to original Indian food, but still a well appreciated meal. Very popular is roti , pancakes filled with chicken, potato and (long beans) prepared with masala. Bara is a fried cake of beans, like a donut, dripping from fat",
+      "where_to_try": "Look for kouseband at restaurants and markets in Suriname; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "bara",
+      "name": "Bara",
+      "category": "Local food",
+      "description": "East Indian food is less spicy compared to original Indian food, but still a well appreciated meal. Very popular is roti , pancakes filled with chicken, potato and kouseband (long beans) prepared with masala. is a fried cake of beans, like a donut, dripping from fat",
+      "where_to_try": "Look for Bara at restaurants and markets in Suriname; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "pom",
+      "name": "pom",
+      "category": "Local food",
+      "description": "This type of food can be found everywhere in Suriname, with dishes like cassava soup, (an oven dish with milled tajer-tuber and salt meat), pastei (an oven dish in puff pastry) and brownbeans or peanut soup with tom tom (dumplings of cooked bananas)",
+      "where_to_try": "Look for pom at restaurants and markets in Suriname; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country"
+    }
+  ],
+  "phrases": [
+    {
+      "id": "phrase_a_ah",
+      "category": "Travel basics",
+      "english": "a 'ah'",
+      "translated": "/ɑ/ : like 'a' in \"calm\",",
+      "phonetic": "but shorter",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_e_ay",
+      "category": "Travel basics",
+      "english": "e 'ay'",
+      "translated": "/ɛ/ə/ : like 'e' in \"pen\" or 'e' in \"the\"",
+      "phonetic": "at word endings",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_i_ee",
+      "category": "Travel basics",
+      "english": "i 'ee'",
+      "translated": "/ɪ/ : like 'i' in \"pin\"",
+      "phonetic": "/ɪ/ : like 'i' in \"pin\"",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_o_oh",
+      "category": "Travel basics",
+      "english": "o 'oh'",
+      "translated": "/ɔ/ : like 'o' in \"fork\"",
+      "phonetic": "/ɔ/ : like 'o' in \"fork\"",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_u_ueh",
+      "category": "Travel basics",
+      "english": "u 'ueh'",
+      "translated": "/ʊ/ : like 'u' in \"shut\"",
+      "phonetic": "/ʊ/ : like 'u' in \"shut\"",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_y_ghreek_suh_ay_greek_y_ihp_see_lon_ypsilon_ee_greg",
+      "category": "Travel basics",
+      "english": "y 'GHREEK-suh ay' (\"Greek Y\") / 'IHP-see-lon' (\"ypsilon\") / 'EE-greg'",
+      "translated": "/ɪ/i/ : like 'i' in \"like\" or 'ee' in \"deep\"",
+      "phonetic": "/ɪ/i/ : like 'i' in \"like\" or 'ee' in \"deep\"",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_a_aa",
+      "category": "Travel basics",
+      "english": "a, aa",
+      "translated": "/aː/ : like 'aa' in \"Afrikaans\"",
+      "phonetic": "/aː/ : like 'aa' in \"Afrikaans\"",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_e_ee",
+      "category": "Travel basics",
+      "english": "e, ee",
+      "translated": "/eː/ : like 'a' in \"day\"",
+      "phonetic": "without pronouncing the 'y'-sound at the end, something in between b e d & t ea m",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_o_oo",
+      "category": "Travel basics",
+      "english": "o, oo",
+      "translated": "/oː/ : like 'o' in \"ago\"",
+      "phonetic": "without pronouncing the 'w'-sound at the end",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_u_uu",
+      "category": "Travel basics",
+      "english": "u, uu",
+      "translated": "/yː/ : like 'ü' in German \"München\"",
+      "phonetic": "/yː/ : like 'ü' in German \"München\"",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_au_ou",
+      "category": "Travel basics",
+      "english": "au, ou",
+      "translated": "/aʊ/ : like 'ow' in \"how\"",
+      "phonetic": "/aʊ/ : like 'ow' in \"how\"",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_ei_ij_khor_tuh_ay_short_ei_lang_uh_ay_long_ij",
+      "category": "Travel basics",
+      "english": "ei, ij 'KHOR-tuh ay' (\"short ei\"), 'LANG-uh ay' (\"long ij\")",
+      "translated": "/ɛɪ/ : doesn't exist in English, but somewhat resembles the 'y' in \"my\"",
+      "phonetic": "/ɛɪ/ : doesn't exist in English, but somewhat resembles the 'y' in \"my\"",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    }
+  ],
+  "quizzes": [
+    {
+      "id": "suriname_country_quiz_v1",
+      "title": "Suriname Places and Phrases Quiz",
+      "difficulty": "easy",
+      "questions": [
+        {
+          "id": "suriname_q01",
+          "question": "Which destination is described this way: ― The capital and largest city of Suriname. Half the population of the country lives in the city",
+          "options": [
+            "Paramaribo",
+            "Albina",
+            "Apoera",
+            "Domburg"
+          ],
+          "correct_index": 0,
+          "explanation": "Paramaribo: ― The capital and largest city of Suriname. Half the population of the country lives in the city"
+        },
+        {
+          "id": "suriname_q02",
+          "question": "Which destination is described this way: Hub to French Guiana",
+          "options": [
+            "Domburg",
+            "Albina",
+            "Groningen",
+            "Lelydorp"
+          ],
+          "correct_index": 1,
+          "explanation": "Albina: Hub to French Guiana"
+        },
+        {
+          "id": "suriname_q03",
+          "question": "Which destination is described this way: Indian village in West Suriname",
+          "options": [
+            "Domburg",
+            "Lelydorp",
+            "Apoera",
+            "Moengo"
+          ],
+          "correct_index": 2,
+          "explanation": "Apoera: Indian village in West Suriname"
+        },
+        {
+          "id": "suriname_q04",
+          "question": "Which destination is described this way: Sunday's meeting point for Paramaribo people",
+          "options": [
+            "Groningen",
+            "Lelydorp",
+            "Nieuw Amsterdam",
+            "Domburg"
+          ],
+          "correct_index": 3,
+          "explanation": "Domburg: Sunday's meeting point for Paramaribo people"
+        },
+        {
+          "id": "suriname_q05",
+          "question": "Which destination is described this way: Relaxed place on the Saramacca River",
+          "options": [
+            "Groningen",
+            "Lelydorp",
+            "Moengo",
+            "Nieuw Amsterdam"
+          ],
+          "correct_index": 0,
+          "explanation": "Groningen: Relaxed place on the Saramacca River"
+        },
+        {
+          "id": "suriname_q06",
+          "question": "Which destination is described this way: The second largest city of Suriname",
+          "options": [
+            "Nieuw Amsterdam",
+            "Lelydorp",
+            "Nieuw Nickerie",
+            "Santigron"
+          ],
+          "correct_index": 1,
+          "explanation": "Lelydorp: The second largest city of Suriname"
+        },
+        {
+          "id": "suriname_q07",
+          "question": "Which destination is described this way: The former bauxite mining centre",
+          "options": [
+            "Nieuw Amsterdam",
+            "Santigron",
+            "Moengo",
+            "Bigi Pan Nature Reserve"
+          ],
+          "correct_index": 2,
+          "explanation": "Moengo: The former bauxite mining centre"
+        },
+        {
+          "id": "suriname_q08",
+          "question": "Which destination is described this way: Best known for its fort",
+          "options": [
+            "Nieuw Nickerie",
+            "Santigron",
+            "Brownsberg Nature Park",
+            "Nieuw Amsterdam"
+          ],
+          "correct_index": 3,
+          "explanation": "Nieuw Amsterdam: Best known for its fort"
+        },
+        {
+          "id": "suriname_q09",
+          "question": "Which destination is described this way: Most western city protected by a sea wall",
+          "options": [
+            "Nieuw Nickerie",
+            "Santigron",
+            "Bigi Pan Nature Reserve",
+            "Brownsberg Nature Park"
+          ],
+          "correct_index": 0,
+          "explanation": "Nieuw Nickerie: Most western city protected by a sea wall"
+        },
+        {
+          "id": "suriname_q10",
+          "question": "Which destination is described this way: A Maroon village along the Saramacca river",
+          "options": [
+            "Brownsberg Nature Park",
+            "Santigron",
+            "Paramaribo",
+            "Albina"
+          ],
+          "correct_index": 1,
+          "explanation": "Santigron: A Maroon village along the Saramacca river"
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "id": "fact_01",
+      "topic": "Country context",
+      "fact": "Dutch from the province of Zeeland in the Netherlands colonized Suriname in the 17th century but periods of British administration did not finally cease until 1816. The colony was mainly used for sugar, coffee and cocoa plantations where many African slaves were worked to death"
+    },
+    {
+      "id": "fact_02",
+      "topic": "Country context",
+      "fact": "In 1863 slavery came to an end and contract workers were recruited from British India (until 1916) and Java (until 1936). Many stayed after their contract had ended"
+    },
+    {
+      "id": "fact_03",
+      "topic": "Country context",
+      "fact": "Independence from the Netherlands was granted in 1975, whereupon many Surinamese left for the Netherlands to retain their Dutch nationality. Five years later, the civilian government was replaced by a military regime that soon declared a socialist republic characterized by a high level of government corruption and the summary executions of political opponents. It continued to rule through a"
+    },
+    {
+      "id": "fact_04",
+      "topic": "Country context",
+      "fact": "Suriname is among one of the most diverse countries in the world. In the 19th century, people from various parts of the world were brought to the country as indentured workers by the Dutch Empire . Suriname is known for its tolerance between different ethnic groups"
+    },
+    {
+      "id": "fact_05",
+      "topic": "Country context",
+      "fact": "Suriname is a religiously diverse country and is a hotspot for the world's three largest religions: Christianity, Hinduism, and Islam"
+    },
+    {
+      "id": "fact_06",
+      "topic": "Country context",
+      "fact": "Suriname has a tropical rainy climate, hot and humid. It has two rainy seasons per year. The long rainy season runs from late April to mid-August. The short rainy season runs from mid-December to mid-February. Usually it does not rain all day but there are heavy tropical showers mainly in the afternoon. The temperature is about 30°C but in the dry period from mid-August to mid-December it can"
+    },
+    {
+      "id": "fact_07",
+      "topic": "Country context",
+      "fact": "Mostly rolling hills, rising towards a maximum of around 1,000 m in the south; narrow coastal plain with mangrove swamps. Mostly tropical rain forest with a great diversity of flora and fauna that is in excellent condition, although increasingly threatened by new development, logging and gold mining. Suriname is crossed by numerous rivers. Major rivers are the Maroni (border river with French"
+    },
+    {
+      "id": "fact_08",
+      "topic": "Country context",
+      "fact": "Suriname has a vast variety of flora and fauna. Most of Suriname, about 80%, is covered with jungle. This forest is part of the largest tropical rainforest on earth, the Amazon rainforest, which is mostly on Brazilian territory. A large number of species of birds, reptiles and mammals inhabit these forests and the coast area. Leatherback turtles lay their eggs on the beach at Galibi . Other"
+    }
+  ],
+  "hotels": [
+    {
+      "id": "base_paramaribo",
+      "name": "Suggested base area: Paramaribo",
+      "neighborhood": "Paramaribo",
+      "tier": "Area suggestion, not a hotel listing",
+      "price_night": "Rates and availability vary by property; check providers directly.",
+      "description": "Paramaribo is one of the guide-listed cities to consider as a base. Compare location, transport and current reviews.",
+      "tips": "Verify current prices and availability with the property or booking provider."
+    },
+    {
+      "id": "base_albina",
+      "name": "Suggested base area: Albina",
+      "neighborhood": "Albina",
+      "tier": "Area suggestion, not a hotel listing",
+      "price_night": "Rates and availability vary by property; check providers directly.",
+      "description": "Albina is one of the guide-listed cities to consider as a base. Compare location, transport and current reviews.",
+      "tips": "Verify current prices and availability with the property or booking provider."
+    },
+    {
+      "id": "base_apoera",
+      "name": "Suggested base area: Apoera",
+      "neighborhood": "Apoera",
+      "tier": "Area suggestion, not a hotel listing",
+      "price_night": "Rates and availability vary by property; check providers directly.",
+      "description": "Apoera is one of the guide-listed cities to consider as a base. Compare location, transport and current reviews.",
+      "tips": "Verify current prices and availability with the property or booking provider."
+    }
+  ],
+  "airports": [],
+  "content_sources": [
+    {
+      "id": "wikivoyage_country",
+      "title": "Wikivoyage: Suriname country guide and revision history",
+      "publisher": "Wikivoyage contributors",
+      "url": "https://en.wikivoyage.org/wiki/Suriname",
+      "history_url": "https://en.wikivoyage.org/w/index.php?title=Suriname&action=history",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "changes_made": "Selected entries and descriptions were shortened and structured into an offline guide.",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "wikivoyage_phrasebook",
+      "title": "Wikivoyage phrasebook: Dutch phrasebook",
+      "publisher": "Wikivoyage contributors",
+      "url": "https://en.wikivoyage.org/wiki/Dutch_phrasebook",
+      "history_url": "https://en.wikivoyage.org/w/index.php?title=Dutch_phrasebook&action=history",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "changes_made": "Selected phrasebook entries were shortened and structured for offline use.",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "image_paramaribo",
+      "title": "Wikimedia Commons image: Paramaribo city collage.png",
+      "publisher": "Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:Paramaribo_city_collage.png",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "image_warungs",
+      "title": "Wikimedia Commons image: Malang Food Warungs.jpg",
+      "publisher": "Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:Malang_Food_Warungs.jpg",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "country_metadata_reference",
+      "title": "CountryInfo and pycountry reference data",
+      "publisher": "CountryInfo contributors; pycountry contributors",
+      "url": "https://github.com/porimol/countryinfo",
+      "history_url": "https://github.com/porimol/countryinfo/commits/main",
+      "license": "CountryInfo MIT; ISO reference values from pycountry",
+      "changes_made": "Country currency code, language code and timezone fields copied from packaged reference data; confirm before travel."
+    }
+  ]
+}

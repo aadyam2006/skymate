@@ -1,0 +1,833 @@
+{
+  "manifest": {
+    "package_id": "arunachal_pradesh_in_v1",
+    "destination_id": "arunachal_pradesh",
+    "name": "Arunachal Pradesh",
+    "country": "India",
+    "region": "Arunachal Pradesh",
+    "version": 1,
+    "schema_version": "1.0.0",
+    "created_at": "2026-12-09T00:00:00Z",
+    "size_bytes": 147456,
+    "checksum_sha256": "464e8c3dc048b8e85fce4e037ad74814da281c9e608ef820505c8d6d17efca6b",
+    "checksum_file": "arunachal_pradesh_in_v1.sqlite",
+    "capabilities": {
+      "offline_fts": true,
+      "offline_maps": true,
+      "audio_phrases": false
+    },
+    "coverage_scope": "subnational"
+  },
+  "overview": {
+    "tagline": "High Himalayan passes, forested valleys, monasteries, and many distinct Indigenous cultures.",
+    "summary": "Arunachal Pradesh is mountainous, culturally diverse, and spread across long travel distances. Some routes are high-altitude, weather-sensitive, or close to international borders. This guide is a starting point: verify permits, road status, weather, opening information, and local protocols before each trip.",
+    "currency": {
+      "name": "Indian rupee",
+      "code": "INR",
+      "symbol": "₹",
+      "tipping_culture": "Practices vary between venues and communities. Check the bill and use your judgment; there is no single required percentage for every setting."
+    },
+    "language": "The state is home to many Indigenous languages and communities. Arunachal Tourism notes Hindi is used as a link language in many places, but not everyone speaks Hindi or English; ask respectfully and do not assume.",
+    "timezone": "India Standard Time (IST, UTC+5:30)",
+    "emergency_numbers": {
+      "police": "112 (national emergency number)",
+      "ambulance": "112 or locally listed ambulance service; verify at destination",
+      "fire": "112 or locally listed fire service; verify at destination"
+    },
+    "getting_around": "Travel is organized around long road circuits and limited regional connections. Weather, landslides, snow, permit checks, and road closures can affect plans; add buffer days and confirm routes with local authorities or your registered operator.",
+    "travel_permits": "Indian nationals need an Inner Line Permit (ILP) for Arunachal Pradesh. Foreign nationals require the applicable Protected Area Permit (PAP) under current rules. Check official Arunachal and Government of India portals before booking; rules and application procedures can change.",
+    "cultural_dos_and_donts": {
+      "dos": [
+        "Check the current ILP or PAP requirement for your nationality and itinerary before booking transport.",
+        "Ask before photographing residents, ceremonies, homes, or community-owned cultural sites.",
+        "Follow instructions at monasteries and Indigenous cultural sites; ask where photography or entry is permitted.",
+        "Pack warm layers and rain protection, and keep schedule buffers for mountain weather and road delays.",
+        "Use a locally registered guide or operator where required and follow the route-specific advice they provide."
+      ],
+      "donts": [
+        "Do not travel toward a border area, pass, or restricted route without confirming the current permit and access rules.",
+        "Do not treat one community's language, food, or customs as representative of the entire state.",
+        "Do not assume mobile phone coverage, fuel, medical care, or restaurants are available along remote roads.",
+        "Do not drive into snow, landslide, or weather closures; follow current local notices.",
+        "Do not photograph people or sacred places without permission."
+      ]
+    }
+  },
+  "landmarks": [
+    {
+      "id": "tawang_monastery",
+      "name": "Tawang Monastery",
+      "local_name": "Gaden Namgyal Lhatse",
+      "category": "Buddhist monastery",
+      "description": "A major Monpa Buddhist monastery founded in 1680–81, central to the religious and cultural life of the Tawang region.",
+      "neighborhood": "Tawang",
+      "coordinates": {
+        "lat": 27.5861,
+        "lng": 91.8594
+      },
+      "estimated_duration_hours": 2,
+      "tips": [
+        "Observe posted visitor rules and keep quiet in prayer areas.",
+        "Check local access, weather, and permit requirements for your route to Tawang."
+      ],
+      "tags": [
+        "Tawang",
+        "Monpa",
+        "monastery",
+        "culture"
+      ]
+    },
+    {
+      "id": "sela_pass",
+      "name": "Sela Pass",
+      "category": "High mountain pass",
+      "description": "A high-altitude mountain pass on the road route toward Tawang, surrounded by Himalayan scenery and weather-sensitive road conditions.",
+      "neighborhood": "West Kameng–Tawang route",
+      "coordinates": {
+        "lat": 27.515,
+        "lng": 92.095
+      },
+      "estimated_duration_hours": 1,
+      "tips": [
+        "Confirm current road status and weather locally before attempting the pass.",
+        "At altitude, take time to acclimatize and follow medical advice; avoid strenuous activity if you feel unwell."
+      ],
+      "tags": [
+        "mountains",
+        "road trip",
+        "high altitude",
+        "Tawang"
+      ]
+    },
+    {
+      "id": "sangetsar_lake",
+      "name": "Sangetsar Lake",
+      "local_name": "Sangetser Tso",
+      "category": "High-altitude lake",
+      "description": "A lake in the Tawang region known locally as Sangetser Tso; access is route- and permit-dependent.",
+      "neighborhood": "Tawang district",
+      "coordinates": {
+        "lat": 27.694,
+        "lng": 91.823
+      },
+      "estimated_duration_hours": 2,
+      "tips": [
+        "Check the current access, permit, and road requirements with local authorities or a registered operator.",
+        "Pack warm layers; high-altitude weather can change quickly."
+      ],
+      "tags": [
+        "Tawang",
+        "lake",
+        "mountains",
+        "nature"
+      ]
+    },
+    {
+      "id": "ziro_plateau",
+      "name": "Ziro Plateau",
+      "category": "Cultural landscape",
+      "description": "A high valley with Apatani settlements, terrace paddy fields, and a distinctive local system of agriculture and water management.",
+      "neighborhood": "Ziro, Lower Subansiri district",
+      "coordinates": {
+        "lat": 27.544,
+        "lng": 93.819
+      },
+      "estimated_duration_hours": 4,
+      "tips": [
+        "Visit community spaces respectfully and ask before photographing people or homes.",
+        "Festival dates and access vary; check the official tourism calendar before planning around events."
+      ],
+      "tags": [
+        "Apatani",
+        "paddy fields",
+        "culture",
+        "valley"
+      ]
+    },
+    {
+      "id": "namdapha_national_park",
+      "name": "Namdapha National Park",
+      "category": "Biodiversity and wilderness",
+      "description": "A large protected forest landscape in Changlang district, featured on Arunachal Tourism's Miao–Namdapha circuit.",
+      "neighborhood": "Miao, Changlang district",
+      "coordinates": {
+        "lat": 27.493,
+        "lng": 96.385
+      },
+      "estimated_duration_hours": 6,
+      "tips": [
+        "Use official park and local operator guidance for entry, permits, weather, and wildlife safety.",
+        "Do not enter forest areas without authorization or a qualified local guide."
+      ],
+      "tags": [
+        "Changlang",
+        "forest",
+        "wildlife",
+        "national park"
+      ]
+    },
+    {
+      "id": "ita_fort",
+      "name": "Ita Fort",
+      "local_name": "Itafort",
+      "category": "Archaeological fort",
+      "description": "The archaeological remains of a fort in Itanagar; the city takes its name from the site, according to the state portal.",
+      "neighborhood": "Itanagar, Papum Pare district",
+      "coordinates": {
+        "lat": 27.087,
+        "lng": 93.607
+      },
+      "estimated_duration_hours": 1,
+      "tips": [
+        "Check current site access and conservation notices before visiting.",
+        "Do not climb on fragile masonry or touch archaeological features."
+      ],
+      "tags": [
+        "Itanagar",
+        "archaeology",
+        "history",
+        "fort"
+      ]
+    },
+    {
+      "id": "gorsam_chorten",
+      "name": "Gorsam Chorten",
+      "category": "Buddhist monument",
+      "description": "A Buddhist chorten in Zemithang, listed among spiritual and pilgrimage sites in Arunachal Pradesh government tourism material.",
+      "neighborhood": "Zemithang, Tawang district",
+      "coordinates": {
+        "lat": 27.735,
+        "lng": 91.75
+      },
+      "estimated_duration_hours": 1,
+      "tips": [
+        "Treat the chorten as a sacred site; follow local customs and ask before taking photographs.",
+        "Confirm route and permit requirements for travel to Zemithang."
+      ],
+      "tags": [
+        "Zemithang",
+        "Tawang",
+        "Buddhist heritage",
+        "sacred site"
+      ]
+    },
+    {
+      "id": "mechuka_valley",
+      "name": "Mechuka Valley",
+      "category": "Mountain valley and community destination",
+      "description": "A remote valley in Shi Yomi district featured on Arunachal Tourism's Aalo–Mechuka route. Travel involves long, weather-sensitive road journeys.",
+      "neighborhood": "Mechuka, Shi Yomi district",
+      "coordinates": {
+        "lat": 28.61,
+        "lng": 94.13
+      },
+      "estimated_duration_hours": 5,
+      "tips": [
+        "Allow extra days for road and weather delays and confirm conditions before departure.",
+        "Choose community-run accommodation and experiences where available, and follow local guidance."
+      ],
+      "tags": [
+        "Shi Yomi",
+        "mountains",
+        "community tourism",
+        "valley"
+      ]
+    },
+    {
+      "id": "dirang_dzong",
+      "name": "Dirang Dzong",
+      "category": "Historic fortified village",
+      "description": "A historic fortified settlement in West Kameng district, listed as a state-protected monument by Arunachal's Department of Cultural Affairs.",
+      "neighborhood": "Dirang, West Kameng district",
+      "coordinates": {
+        "lat": 27.359,
+        "lng": 92.24
+      },
+      "estimated_duration_hours": 1.5,
+      "tips": [
+        "This is a lived-in settlement; be considerate of residents and ask before photographing homes.",
+        "Check local access and respect privately occupied areas."
+      ],
+      "tags": [
+        "Dirang",
+        "West Kameng",
+        "heritage",
+        "living village"
+      ]
+    },
+    {
+      "id": "golden_pagoda_namsai",
+      "name": "Golden Pagoda, Namsai",
+      "local_name": "Kongmu Kham",
+      "category": "Buddhist temple",
+      "description": "A Buddhist temple complex in Namsai district, part of the state's mix of Buddhist and Indigenous spiritual heritage.",
+      "neighborhood": "Namsai",
+      "coordinates": {
+        "lat": 27.67,
+        "lng": 95.86
+      },
+      "estimated_duration_hours": 1.5,
+      "tips": [
+        "Follow posted visitor rules and ask before photographing worshippers or rituals.",
+        "Check festival schedules and local access information before travel."
+      ],
+      "tags": [
+        "Namsai",
+        "Buddhist heritage",
+        "temple",
+        "culture"
+      ]
+    },
+    {
+      "id": "tippi_orchid_centre",
+      "name": "Tippi Orchid Research Centre",
+      "category": "Orchid conservation and gardens",
+      "description": "An orchid research and conservation attraction near Bhalukpong, highlighted by official Arunachal visitor information for the West Kameng route.",
+      "neighborhood": "Tippi, West Kameng district",
+      "coordinates": {
+        "lat": 27.02,
+        "lng": 92.63
+      },
+      "estimated_duration_hours": 1.5,
+      "tips": [
+        "Check whether the centre is open to visitors and confirm current hours before travelling.",
+        "Do not pick flowers or remove plants."
+      ],
+      "tags": [
+        "orchids",
+        "Bhalukpong",
+        "conservation",
+        "West Kameng"
+      ]
+    }
+  ],
+  "foods": [
+    {
+      "id": "thukpa",
+      "name": "Thukpa",
+      "category": "Noodle soup",
+      "description": "A warming noodle soup served in some Arunachal visitor areas, including Tawang and other Himalayan towns; recipes vary by community and restaurant.",
+      "where_to_try": "Local eateries in Tawang, Bomdila, and larger settlements; ask what ingredients are used.",
+      "dietary_notes": "Meat and vegetarian versions exist, but stock and sauces may contain animal products. Confirm ingredients and spice level."
+    },
+    {
+      "id": "thenthuk",
+      "name": "Thenthuk",
+      "category": "Hand-pulled noodle soup",
+      "description": "A hearty soup with hand-pulled dough pieces, found in some Himalayan food settings. Availability and local preparation vary.",
+      "where_to_try": "Ask local eateries in the Tawang and West Kameng regions about availability.",
+      "dietary_notes": "Often made with meat stock; ask whether a vegetarian broth is genuinely available and check for allergens."
+    },
+    {
+      "id": "momos_arunachal",
+      "name": "Momos",
+      "category": "Dumpling",
+      "description": "Steamed or fried dumplings available in many visitor towns; fillings and sauces vary by community and vendor.",
+      "where_to_try": "Local cafés, markets, and eateries in larger settlements.",
+      "dietary_notes": "Fillings may include meat, vegetables, or cheese; ask about sauces, allergens, and shared cooking surfaces."
+    },
+    {
+      "id": "apatani_bamboo_pork",
+      "name": "Bamboo shoots with dried pork",
+      "category": "Apatani community meal",
+      "description": "An example of a traditional meal described by Arunachal Tourism in its Ziro visitor guide; it is a regional food, not a statewide dish.",
+      "where_to_try": "Only where offered by an Apatani household, community host, or local restaurant with clear cultural context.",
+      "dietary_notes": "Contains pork; bamboo shoot preparation and fermentation vary. Ask the cook about ingredients and dietary needs."
+    },
+    {
+      "id": "sticky_jhum_rice",
+      "name": "Sticky and jhum red rice",
+      "category": "Regional rice",
+      "description": "Rice varieties and preparations described in Arunachal Tourism's Khonsa route material, reflecting local food traditions in that region.",
+      "where_to_try": "Community eateries and local meals in the Khonsa and Deomali route area when available.",
+      "dietary_notes": "Usually plant-based as a staple, but accompaniments may contain meat, fish, or allergens."
+    },
+    {
+      "id": "wakdi_tuk",
+      "name": "Wakdi-tuk",
+      "category": "Khonsa regional pork dish",
+      "description": "A pork sausage prepared with local herbs and cooked in bamboo, described by Arunachal Tourism for a specific southeastern region.",
+      "where_to_try": "Ask local hosts or eateries in the Khonsa route area; availability is regional.",
+      "dietary_notes": "Contains pork. This is a regional specialty and should not be treated as representative of all Arunachal communities."
+    },
+    {
+      "id": "pehak",
+      "name": "Pehak",
+      "category": "Nacho regional condiment",
+      "description": "A fermented soybean or legume condiment described in Arunachal Tourism's Nacho food feature; recipes use regional herbs and vary.",
+      "where_to_try": "Where offered by local hosts or eateries around Nacho; ask about the ingredients and preparation.",
+      "dietary_notes": "May be fermented with different legumes and herbs; ask about soy, spice, and cross-contact."
+    },
+    {
+      "id": "ette_etting",
+      "name": "Ette / Etting",
+      "category": "Nacho regional grain dish",
+      "description": "A grain-based dish described in Arunachal Tourism's Nacho food feature, made from pounded local grains and cooked with water or milk.",
+      "where_to_try": "Ask local hosts or eateries around Nacho whether it is available.",
+      "dietary_notes": "May be cooked with milk; grain types and preparation vary. Ask the cook about allergens."
+    },
+    {
+      "id": "lukter",
+      "name": "Lukter",
+      "category": "Nacho regional meat dish",
+      "description": "A meat dish described in Arunachal Tourism's Nacho food feature, typically made with pork or beef and local herbs and spices.",
+      "where_to_try": "Where offered by local hosts or eateries around Nacho; availability varies.",
+      "dietary_notes": "Contains meat and may be spicy. Ask about the type of meat and preparation; it is a regional item, not a statewide staple."
+    }
+  ],
+  "phrases": [
+    {
+      "id": "hindi_namaste",
+      "category": "Hindi travel aid",
+      "english": "Hello / greetings",
+      "translated": "नमस्ते — Namaste",
+      "phonetic": "na-mas-tay",
+      "context_tip": "A polite Hindi greeting. Local languages vary widely across Arunachal Pradesh; this phrase is not a translation into every local language."
+    },
+    {
+      "id": "hindi_please",
+      "category": "Hindi travel aid",
+      "english": "Please",
+      "translated": "कृपया — Kripaya",
+      "phonetic": "kri-pa-yaa",
+      "context_tip": "A polite word to add to a request in Hindi."
+    },
+    {
+      "id": "hindi_thanks",
+      "category": "Hindi travel aid",
+      "english": "Thank you",
+      "translated": "धन्यवाद — Dhanyavaad",
+      "phonetic": "dhan-ya-vaad",
+      "context_tip": "Use to thank someone; a smile and local language preference matter too."
+    },
+    {
+      "id": "hindi_excuse",
+      "category": "Hindi travel aid",
+      "english": "Excuse me / Sorry",
+      "translated": "माफ़ कीजिए — Maaf kijiye",
+      "phonetic": "maaf kee-jee-yay",
+      "context_tip": "A polite way to get someone's attention or apologize in Hindi."
+    },
+    {
+      "id": "hindi_english",
+      "category": "Hindi travel aid",
+      "english": "Do you speak English?",
+      "translated": "क्या आप अंग्रेज़ी बोलते हैं? — Kya aap Angrezi bolte hain?",
+      "phonetic": "kyaa aap an-gray-zee bol-tay hain",
+      "context_tip": "Hindi may be used as a link language in some places, but not everyone speaks Hindi or English."
+    },
+    {
+      "id": "hindi_help",
+      "category": "Hindi travel aid",
+      "english": "I need help",
+      "translated": "मुझे मदद चाहिए — Mujhe madad chahiye",
+      "phonetic": "moo-jhay ma-dad chaa-hee-yay",
+      "context_tip": "For immediate danger, use India's emergency number 112 where mobile service is available."
+    },
+    {
+      "id": "hindi_understand",
+      "category": "Hindi travel aid",
+      "english": "I don't understand",
+      "translated": "मुझे समझ नहीं आया — Mujhe samajh nahin aaya",
+      "phonetic": "moo-jhay sa-majh na-heen aa-yaa",
+      "context_tip": "You can ask the person to repeat or write it down."
+    },
+    {
+      "id": "hindi_slow",
+      "category": "Hindi travel aid",
+      "english": "Please speak slowly",
+      "translated": "धीरे बोलिए, कृपया — Dheere boliye, kripaya",
+      "phonetic": "dhee-ray bo-lee-yay, kri-pa-yaa",
+      "context_tip": "Use when you need a slower explanation in Hindi."
+    },
+    {
+      "id": "hindi_washroom",
+      "category": "Hindi travel aid",
+      "english": "Where is the washroom?",
+      "translated": "शौचालय कहाँ है? — Shauchalay kahan hai?",
+      "phonetic": "show-chaa-lay ka-haan hai",
+      "context_tip": "You may also hear local English terms such as toilet or washroom."
+    },
+    {
+      "id": "hindi_how_much",
+      "category": "Hindi travel aid",
+      "english": "How much does this cost?",
+      "translated": "यह कितने का है? — Yeh kitne ka hai?",
+      "phonetic": "yay kit-nay kaa hai",
+      "context_tip": "Ask the price before ordering or buying."
+    },
+    {
+      "id": "hindi_water",
+      "category": "Hindi travel aid",
+      "english": "Where can I get drinking water?",
+      "translated": "पीने का पानी कहाँ मिलेगा? — Peene ka paani kahan milega?",
+      "phonetic": "pee-nay kaa paa-nee ka-haan mi-lay-gaa",
+      "context_tip": "Carry drinking water on long or remote journeys and refill only where safe."
+    },
+    {
+      "id": "hindi_station",
+      "category": "Hindi travel aid",
+      "english": "Where is the railway station?",
+      "translated": "रेलवे स्टेशन कहाँ है? — Railway station kahan hai?",
+      "phonetic": "rail-way stay-shun ka-haan hai",
+      "context_tip": "Confirm the station name and direction before boarding."
+    },
+    {
+      "id": "hindi_repeat",
+      "category": "Hindi travel aid",
+      "english": "Could you repeat that, please?",
+      "translated": "कृपया फिर से कहिए — Kripaya phir se kahiye",
+      "phonetic": "kri-pa-yaa phir say ka-hee-yay",
+      "context_tip": "A polite request to hear an explanation again."
+    }
+  ],
+  "quizzes": [
+    {
+      "id": "arunachal_travel_quiz_v1",
+      "title": "Arunachal Pradesh Travel Basics",
+      "difficulty": "easy",
+      "questions": [
+        {
+          "id": "ar_q01",
+          "question": "Which permit do Indian nationals need to enter Arunachal Pradesh?",
+          "options": [
+            "Inner Line Permit (ILP)",
+            "Schengen visa",
+            "No permit in any case",
+            "Protected Area Permit only"
+          ],
+          "correct_index": 0,
+          "explanation": "The official Arunachal eILP portal says an ILP is mandatory for Indian nationals. Check the current official portal before travelling."
+        },
+        {
+          "id": "ar_q02",
+          "question": "Which permit regime applies to foreign nationals visiting Arunachal Pradesh?",
+          "options": [
+            "Applicable Protected Area Permit (PAP)",
+            "Domestic eILP only",
+            "No permit is ever required",
+            "A Canadian eTA"
+          ],
+          "correct_index": 0,
+          "explanation": "Arunachal Pradesh is within India's Protected Area Permit regime; foreign visitors should confirm current rules through official Government of India channels."
+        },
+        {
+          "id": "ar_q03",
+          "question": "What emergency number is used nationally in India?",
+          "options": [
+            "112",
+            "911",
+            "999",
+            "110"
+          ],
+          "correct_index": 0,
+          "explanation": "112 is India's national emergency response number. Remote coverage may be limited."
+        },
+        {
+          "id": "ar_q04",
+          "question": "Which community is especially associated with Ziro's paddy-field cultural landscape?",
+          "options": [
+            "Apatani",
+            "Toda",
+            "Siddi",
+            "Bishnoi"
+          ],
+          "correct_index": 0,
+          "explanation": "Arunachal Tourism describes Ziro as mainly inhabited by the Apatani and notes its terrace paddy fields."
+        },
+        {
+          "id": "ar_q05",
+          "question": "Which town is home to Tawang Monastery?",
+          "options": [
+            "Tawang",
+            "Ziro",
+            "Miao",
+            "Namsai"
+          ],
+          "correct_index": 0,
+          "explanation": "Tawang Monastery is in Tawang district and is a major Monpa Buddhist institution."
+        },
+        {
+          "id": "ar_q06",
+          "question": "What is a sensible plan for travel over Sela Pass?",
+          "options": [
+            "Check road and weather conditions and allow buffer time",
+            "Assume roads are always open",
+            "Drive at night to avoid checks",
+            "Rely on an old screenshot"
+          ],
+          "correct_index": 0,
+          "explanation": "Mountain weather and road conditions can change; confirm current conditions locally before attempting the pass."
+        },
+        {
+          "id": "ar_q07",
+          "question": "Which protected forest is on the Miao–Namdapha tourism circuit?",
+          "options": [
+            "Namdapha National Park",
+            "Kaziranga National Park",
+            "Keoladeo National Park",
+            "Gir National Park"
+          ],
+          "correct_index": 0,
+          "explanation": "Namdapha is a protected landscape in Changlang district and is featured in Arunachal Tourism's Miao circuit."
+        },
+        {
+          "id": "ar_q08",
+          "question": "What does 'Namaste' mean in the Hindi phrase list?",
+          "options": [
+            "Hello / greetings",
+            "How much?",
+            "Washroom",
+            "Railway station"
+          ],
+          "correct_index": 0,
+          "explanation": "Namaste is a common polite greeting in Hindi; the state has many other languages too."
+        },
+        {
+          "id": "ar_q09",
+          "question": "Which grain and meat combination is mentioned in Arunachal tourism food material for Ziro?",
+          "options": [
+            "Bamboo shoots with dried roasted pork",
+            "Pasta with tomato sauce",
+            "Wheat noodles and beef stew",
+            "Corn tortilla with beans"
+          ],
+          "correct_index": 0,
+          "explanation": "Arunachal Tourism's Ziro guide mentions a traditional Apatani family meal of bamboo shoots and dried roasted pork."
+        },
+        {
+          "id": "ar_q10",
+          "question": "Which site is a historic fortified settlement in West Kameng district?",
+          "options": [
+            "Dirang Dzong",
+            "Ita Fort",
+            "Gandikota",
+            "Lepakshi"
+          ],
+          "correct_index": 0,
+          "explanation": "Arunachal's Department of Cultural Affairs lists Dirang Dzong as a state-protected monument."
+        },
+        {
+          "id": "ar_q11",
+          "question": "What should you do before visiting a monastery or community site?",
+          "options": [
+            "Follow local rules and ask before photographing people or rituals",
+            "Assume photography is always allowed",
+            "Enter prayer rooms during services",
+            "Touch ritual objects"
+          ],
+          "correct_index": 0,
+          "explanation": "Visitor customs vary; follow posted rules and ask permission."
+        },
+        {
+          "id": "ar_q12",
+          "question": "Why should travelers add extra days to an Arunachal road trip?",
+          "options": [
+            "Weather, landslides, snow, and road delays can disrupt travel",
+            "All attractions close every afternoon",
+            "Mobile networks always stop at state borders",
+            "The state has no road routes"
+          ],
+          "correct_index": 0,
+          "explanation": "Official tourism guidance warns about unpredictable weather and possible road delays; allow buffer time."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "id": "ar_fact_circuits",
+      "topic": "Travel planning",
+      "fact": "Arunachal Tourism publishes multiple visitor circuits spanning different districts, cultures, landscapes, and vegetation zones."
+    },
+    {
+      "id": "ar_fact_ilp",
+      "topic": "Permits",
+      "fact": "Indian nationals need an Inner Line Permit to enter Arunachal Pradesh; foreign nationals must confirm the applicable Protected Area Permit rules through official government channels."
+    },
+    {
+      "id": "ar_fact_tawang",
+      "topic": "Heritage",
+      "fact": "Tawang Monastery was founded in 1680–81, according to Arunachal Tourism."
+    },
+    {
+      "id": "ar_fact_ziro",
+      "topic": "Culture and landscape",
+      "fact": "Ziro is known for Apatani settlements and terrace paddy fields with local water-management practices."
+    },
+    {
+      "id": "ar_fact_languages",
+      "topic": "Languages",
+      "fact": "Arunachal Pradesh is home to many distinct Indigenous communities and languages; Hindi may serve as a link language in some places but should not be assumed everywhere."
+    },
+    {
+      "id": "ar_fact_food_diversity",
+      "topic": "Cuisine",
+      "fact": "Food traditions vary by community and region; tourism sources describe distinct dishes from Tawang, Ziro, Khonsa, and Nacho rather than a single statewide cuisine."
+    },
+    {
+      "id": "ar_fact_ita_fort",
+      "topic": "Archaeology",
+      "fact": "Itanagar is named after Ita Fort, whose archaeological remains are located in the city."
+    },
+    {
+      "id": "ar_fact_road_weather",
+      "topic": "Safety",
+      "fact": "Mountain weather, snow, and landslides can disrupt Arunachal travel; check current road conditions and allow schedule buffers."
+    },
+    {
+      "id": "ar_fact_112",
+      "topic": "Emergency",
+      "fact": "India's national emergency response number is 112; mobile coverage can be unreliable in remote mountain areas."
+    }
+  ],
+  "hotels": [
+    {
+      "id": "stay_tawang",
+      "name": "Stay in Tawang",
+      "neighborhood": "Tawang town",
+      "tier": "Area guide",
+      "price_night": "Compare current rates with providers",
+      "airport_distance": "Long road transfer from the nearest airports; verify current options",
+      "nearest_transit": "Check current local taxis and registered tour operators",
+      "description": "A base for the monastery, local markets, and nearby high-altitude destinations.",
+      "tips": "Book through a current official or locally registered provider and allow days for weather-related changes."
+    },
+    {
+      "id": "stay_ziro",
+      "name": "Stay in Ziro",
+      "neighborhood": "Hapoli / Old Ziro and nearby villages",
+      "tier": "Area guide",
+      "price_night": "Compare current rates with providers",
+      "airport_distance": "Long transfer from the nearest airports; verify current routes",
+      "nearest_transit": "Confirm road transfers and local transport with your accommodation",
+      "description": "Homestays and small lodgings provide access to the plateau and nearby Apatani villages.",
+      "tips": "Choose a locally run stay and ask the host about respectful visiting and photography."
+    },
+    {
+      "id": "stay_bomdila",
+      "name": "Stay in Bomdila",
+      "neighborhood": "Bomdila town",
+      "tier": "Area guide",
+      "price_night": "Compare current rates with providers",
+      "airport_distance": "Long road transfer; check route and current conditions",
+      "nearest_transit": "Check local taxis and registered operators for onward journeys",
+      "description": "A route stop on the Tezpur–Bhalukpong–Bomdila–Tawang circuit.",
+      "tips": "Confirm your route onward to Tawang and keep a weather buffer."
+    },
+    {
+      "id": "stay_mechuka",
+      "name": "Stay in Mechuka",
+      "neighborhood": "Mechuka valley",
+      "tier": "Area guide",
+      "price_night": "Compare current rates with providers",
+      "airport_distance": "Remote, long-distance road journey; verify local transport",
+      "nearest_transit": "Ask accommodation about current transfers and road conditions",
+      "description": "A remote valley destination with community-run homestays and limited services.",
+      "tips": "Reserve with a local host in advance and carry essentials for delays."
+    }
+  ],
+  "airports": [
+    {
+      "id": "hgi_hollongi",
+      "name": "Donyi Polo Airport, Hollongi (Itanagar) ",
+      "code": "HGI",
+      "distance_to_center": "Route and time to Itanagar depend on traffic and service",
+      "express_train": "No airport express train claim; check current road and flight connections with official operators.",
+      "taxi_estimate": "Use authorized airport transport or current licensed-provider estimates.",
+      "arrival_tips": "Confirm onward travel, permit checks, and accommodation pickup before arrival."
+    },
+    {
+      "id": "tez_tezpur",
+      "name": "Tezpur Airport",
+      "code": "TEZ",
+      "distance_to_center": "In Assam, outside Arunachal Pradesh; route to Bomdila and Tawang is long",
+      "express_train": "Check current air service and road connections; routes and schedules change.",
+      "taxi_estimate": "Arrange licensed transport in advance for the long mountain route.",
+      "arrival_tips": "Tezpur is a common approach for the West Kameng–Tawang circuit; confirm ILP/PAP documents and current road status."
+    },
+    {
+      "id": "dibrugarh_airport",
+      "name": "Dibrugarh Airport",
+      "code": "DIB",
+      "distance_to_center": "In Assam; onward road travel depends on your Arunachal circuit",
+      "express_train": "Check current regional flight, rail, and road options with operators.",
+      "taxi_estimate": "Use licensed transport and confirm the full itinerary before departure.",
+      "arrival_tips": "Dibrugarh can serve eastern Arunachal routes; verify permits, route access, and overnight stops."
+    }
+  ],
+  "content_sources": [
+    {
+      "id": "arunachal_tourism",
+      "title": "Arunachal Tourism official site and travel circuits",
+      "url": "https://arunachaltourism.com/",
+      "checked_on": "2026-12-09"
+    },
+    {
+      "id": "arunachal_tawang",
+      "title": "Arunachal Tourism: Tawang",
+      "url": "https://arunachaltourism.com/tawang-2/",
+      "checked_on": "2026-12-09"
+    },
+    {
+      "id": "arunachal_ziro",
+      "title": "Arunachal Tourism: Ziro",
+      "url": "https://arunachaltourism.com/ziro-3/",
+      "checked_on": "2026-12-09"
+    },
+    {
+      "id": "arunachal_itinerary",
+      "title": "Arunachal Tourism: visitor itineraries and circuits",
+      "url": "https://arunachaltourism.com/itinerary-for-arunachal-pradesh/",
+      "checked_on": "2026-12-09"
+    },
+    {
+      "id": "arunachal_ilp",
+      "title": "Government of Arunachal Pradesh: eILP information",
+      "url": "https://eilp.arunachal.gov.in/ilpInfo",
+      "checked_on": "2026-12-09"
+    },
+    {
+      "id": "arunachal_arrival",
+      "title": "Arunachal Tourism: arrival and permit formalities",
+      "url": "https://arunachaltourism.com/arrival-formalities/",
+      "checked_on": "2026-12-09"
+    },
+    {
+      "id": "mha_pap",
+      "title": "Ministry of Home Affairs: Protected Area Permit provisions",
+      "url": "https://www.mha.gov.in/files/documents/UpdationWebsite.pdf",
+      "checked_on": "2026-12-09"
+    },
+    {
+      "id": "arunachal_cultural_affairs",
+      "title": "Arunachal Department of Cultural Affairs: archaeological sites",
+      "url": "https://research.arunachal.gov.in/?page_id=178",
+      "checked_on": "2026-12-09"
+    },
+    {
+      "id": "arunachal_food_ziro",
+      "title": "Arunachal Tourism: Ziro visitor guide and regional food notes",
+      "url": "https://arunachaltourism.com/wp-content/uploads/2021/07/Top-10.pdf",
+      "checked_on": "2026-12-09"
+    },
+    {
+      "id": "arunachal_food_nacho",
+      "title": "Arunachal Tourism: Flavors of Nacho",
+      "url": "https://arunachaltourism.com/wp-content/uploads/2024/05/5-24-April-newsletter-Nacho.pdf",
+      "checked_on": "2026-12-09"
+    },
+    {
+      "id": "arunachal_food_khonsa",
+      "title": "Arunachal Tourism: Khonsa route cuisine",
+      "url": "https://arunachaltourism.com/dibrugarh-deomali-hakanjuri-khonsa/",
+      "checked_on": "2026-12-09"
+    },
+    {
+      "id": "arunachal_food_tawang",
+      "title": "Arunachal Tourism: Tezpur–Bhalukpong–Bomdila–Tawang circuit",
+      "url": "https://arunachaltourism.com/tezpur-bhalukpong-bomdila-tawang/",
+      "checked_on": "2026-12-09"
+    }
+  ]
+}

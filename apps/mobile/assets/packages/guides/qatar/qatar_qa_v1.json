@@ -1,0 +1,694 @@
+{
+  "manifest": {
+    "package_id": "qatar_qa_v1",
+    "destination_id": "qatar",
+    "name": "Qatar",
+    "country": "Qatar",
+    "region": null,
+    "coverage_scope": "country",
+    "version": 7,
+    "schema_version": "1.0.0",
+    "created_at": "2026-12-10T00:00:00Z",
+    "size_bytes": 135168,
+    "checksum_sha256": "d46d1ba3f1778c6e4fb56583a8ce2a5ef6d1728f87ec532d822fd5d7c632599e",
+    "checksum_file": "qatar_qa_v1.sqlite",
+    "capabilities": {
+      "offline_fts": true,
+      "offline_maps": true,
+      "audio_phrases": false
+    },
+    "content_license": "CC BY-SA 4.0 for reused Wikivoyage text; see content_sources for attribution and history links."
+  },
+  "overview": {
+    "tagline": "Qatar: country-wide travel guide",
+    "summary": "Qatar ( Arabic : قطر; pronounced kut-ar or cutter ) is a rich Arab state occupying a small peninsula extending into the Persian Gulf to the north of Saudi Arabia . Many come to the Middle East seeking the mystic, traditional life of the Bedouins, wandering the desert with their life's belongings on a camel's back. Although tradition is still an important part of the Qatari ethos, the country has well and truly moved into the twenty-first century with the piercing glass skyscrapers of Doha , a booming trade sector and a new-found place in international diplomacy. Qatar offers a unique blend of cultural authenticity and modern luxury, making it a major tourism hub in the region",
+    "currency": {
+      "name": "Qatari Rial",
+      "code": "QAR",
+      "symbol": "—",
+      "tipping_culture": "Tipping customs vary by service and region; check the bill and ask locally."
+    },
+    "language": "Arabic",
+    "timezone": "UTC+03:00",
+    "emergency_numbers": {},
+    "cultural_dos_and_donts": {
+      "dos": [
+        "18 February – 19 March 2026 ( 1447 AH )",
+        "8 February – 8 March 2027 ( 1448 AH )",
+        "28 January – 25 February 2028 ( 1449 AH )",
+        "16 January – 12 February 2029 ( 1450 AH )"
+      ],
+      "donts": [
+        "Do not enter sacred, protected or private areas without permission.",
+        "Check current local travel and safety guidance before setting out."
+      ]
+    }
+  },
+  "landmarks": [
+    {
+      "id": "doha",
+      "name": "Doha",
+      "category": "City in the country guide",
+      "neighborhood": "Qatar",
+      "description": "capital and main economic hub. We also cover the neighbouring cities of Al Rayyan and Lusail as part of Doha as they are effectively part of the urban area of Doha",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Qatar",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 25.286111,
+        "lng": 51.529444
+      },
+      "image_asset": "assets/packages/guides/qatar/images/doha.webp",
+      "image_author": "Francisco Anzola",
+      "image_license": "CC BY 2.0",
+      "image_license_url": "https://creativecommons.org/licenses/by/2.0",
+      "image_source_url": "https://commons.wikimedia.org/wiki/File:Doha_skyline_in_the_morning_(12544910974).jpg",
+      "image_credit": "Francisco Anzola, CC BY 2.0; “Doha skyline in the morning (12544910974).jpg” — https://commons.wikimedia.org/wiki/File:Doha_skyline_in_the_morning_(12544910974).jpg; license: https://creativecommons.org/licenses/by/2.0"
+    },
+    {
+      "id": "al_khor",
+      "name": "Al Khor",
+      "category": "City in the country guide",
+      "neighborhood": "Qatar",
+      "description": "northern city with a population of some 36,000, close to Ras Laffan LNG (liquified natural gas) terminal",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Qatar",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 25.68389,
+        "lng": 51.50583
+      }
+    },
+    {
+      "id": "al_shamal",
+      "name": "Al Shamal",
+      "category": "City in the country guide",
+      "neighborhood": "Qatar",
+      "description": "this article covers the wider area of the northern municipality of Madinat ash Shamal",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Qatar",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 26.14,
+        "lng": 51.22
+      }
+    },
+    {
+      "id": "al_shahaniyah",
+      "name": "Al Shahaniyah",
+      "category": "City in the country guide",
+      "neighborhood": "Qatar",
+      "description": "Al Shahaniyah is listed as a destination in the country guide. Check current local visitor information before traveling.",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Qatar",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 25.372222,
+        "lng": 51.204722
+      }
+    },
+    {
+      "id": "al_wakrah",
+      "name": "Al Wakrah",
+      "category": "City in the country guide",
+      "neighborhood": "Qatar",
+      "description": "Al Wakrah is listed as a destination in the country guide. Check current local visitor information before traveling.",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Qatar",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 25.18,
+        "lng": 51.61
+      }
+    },
+    {
+      "id": "dukhan",
+      "name": "Dukhan",
+      "category": "City in the country guide",
+      "neighborhood": "Qatar",
+      "description": "Dukhan is listed as a destination in the country guide. Check current local visitor information before traveling.",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Qatar",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 25.419444,
+        "lng": 50.792222
+      }
+    },
+    {
+      "id": "mesaieed",
+      "name": "Mesaieed",
+      "category": "City in the country guide",
+      "neighborhood": "Qatar",
+      "description": "industrial town south of Doha, and 25 km south of Wakra, with recreational activities on the coast, including the sand dunes of Khor Al Udeid (the Inland Sea)",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Qatar",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 24.98,
+        "lng": 51.55
+      }
+    },
+    {
+      "id": "umm_salal_mohammed",
+      "name": "Umm Salal Mohammed",
+      "category": "City in the country guide",
+      "neighborhood": "Qatar",
+      "description": "Umm Salal Mohammed is listed as a destination in the country guide. Check current local visitor information before traveling.",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Qatar",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 25.416667,
+        "lng": 51.4
+      }
+    },
+    {
+      "id": "zubarah",
+      "name": "Zubarah",
+      "category": "Region in the country guide",
+      "neighborhood": "Qatar",
+      "description": "the ruins of a deserted city and a fort built in 1938 by Sheikh Abdu'llah bin Qasim Al-Thani",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Qatar",
+        "region",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "middle_east",
+      "name": "Middle East",
+      "category": "Sight in the country guide",
+      "neighborhood": "Qatar",
+      "description": "For a comparatively small peninsula in the Middle East , there is quite a lot to see in Qatar",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Qatar",
+        "sight",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "al_shahaniya",
+      "name": "Al Shahaniya",
+      "category": "Sight in the country guide",
+      "neighborhood": "Qatar",
+      "description": "The National Museum is housed in an impressive \"desert rose stone\" shaped building. There are a number of other museums across the country that specialise in history. The Sheikh Faisal Bin Qassim Al Thani Museum in Al Shahaniya is the Sheikh's collection of relics, artefacts and art from Qatar, the Middle East and around the world",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Qatar",
+        "sight",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country"
+    }
+  ],
+  "foods": [
+    {
+      "id": "machboos",
+      "name": "machboos",
+      "category": "Local food",
+      "description": "machboos is listed as a local food in the cited cuisine reference. Recipes and ingredients vary by region and cook.",
+      "where_to_try": "Ask at local restaurants or markets; availability varies by region and season.",
+      "dietary_notes": "Ingredients and cross-contact vary by recipe and venue. Ask staff about allergens and preparation.",
+      "source_id": "sky_mate_editorial"
+    },
+    {
+      "id": "harees",
+      "name": "harees",
+      "category": "Local food",
+      "description": "harees is listed as a local food in the cited cuisine reference. Recipes and ingredients vary by region and cook.",
+      "where_to_try": "Ask at local restaurants or markets; availability varies by region and season.",
+      "dietary_notes": "Ingredients and cross-contact vary by recipe and venue. Ask staff about allergens and preparation.",
+      "source_id": "sky_mate_editorial"
+    },
+    {
+      "id": "luqaimat",
+      "name": "luqaimat",
+      "category": "Local food",
+      "description": "luqaimat is listed as a local food in the cited cuisine reference. Recipes and ingredients vary by region and cook.",
+      "where_to_try": "Ask at local restaurants or markets; availability varies by region and season.",
+      "dietary_notes": "Ingredients and cross-contact vary by recipe and venue. Ask staff about allergens and preparation.",
+      "source_id": "sky_mate_editorial"
+    },
+    {
+      "id": "balaleet",
+      "name": "balaleet",
+      "category": "Local food",
+      "description": "balaleet is listed as a local food in the cited cuisine reference. Recipes and ingredients vary by region and cook.",
+      "where_to_try": "Ask at local restaurants or markets; availability varies by region and season.",
+      "dietary_notes": "Ingredients and cross-contact vary by recipe and venue. Ask staff about allergens and preparation.",
+      "source_id": "sky_mate_editorial"
+    },
+    {
+      "id": "thareed",
+      "name": "thareed",
+      "category": "Local food",
+      "description": "thareed is listed as a local food in the cited cuisine reference. Recipes and ingredients vary by region and cook.",
+      "where_to_try": "Ask at local restaurants or markets; availability varies by region and season.",
+      "dietary_notes": "Ingredients and cross-contact vary by recipe and venue. Ask staff about allergens and preparation.",
+      "source_id": "sky_mate_editorial"
+    },
+    {
+      "id": "madrouba",
+      "name": "madrouba",
+      "category": "Local food",
+      "description": "madrouba is listed as a local food in the cited cuisine reference. Recipes and ingredients vary by region and cook.",
+      "where_to_try": "Ask at local restaurants or markets; availability varies by region and season.",
+      "dietary_notes": "Ingredients and cross-contact vary by recipe and venue. Ask staff about allergens and preparation.",
+      "source_id": "sky_mate_editorial"
+    },
+    {
+      "id": "chebab",
+      "name": "chebab",
+      "category": "Local food",
+      "description": "chebab is listed as a local food in the cited cuisine reference. Recipes and ingredients vary by region and cook.",
+      "where_to_try": "Ask at local restaurants or markets; availability varies by region and season.",
+      "dietary_notes": "Ingredients and cross-contact vary by recipe and venue. Ask staff about allergens and preparation.",
+      "source_id": "sky_mate_editorial"
+    },
+    {
+      "id": "khubz_regag",
+      "name": "khubz regag",
+      "category": "Local food",
+      "description": "khubz regag is listed as a local food in the cited cuisine reference. Recipes and ingredients vary by region and cook.",
+      "where_to_try": "Ask at local restaurants or markets; availability varies by region and season.",
+      "dietary_notes": "Ingredients and cross-contact vary by recipe and venue. Ask staff about allergens and preparation.",
+      "source_id": "sky_mate_editorial"
+    }
+  ],
+  "phrases": [
+    {
+      "id": "phrase_hello_informal",
+      "category": "Basics",
+      "english": "Hello (informal)",
+      "translated": "سَلاَم ( salām ) , مَرْحَبًا",
+      "phonetic": "( salām )",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_peace_be_with_you_formal",
+      "category": "Basics",
+      "english": "Peace be with you. (formal)",
+      "translated": "السَّلَامُ عَلَيْكُمْ",
+      "phonetic": "( 'as-salaamu 'alaikum )",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_how_are_you",
+      "category": "Basics",
+      "english": "How are you?",
+      "translated": "كيف حالك؟ kayfa haalak? (male singular) kayfa haalik? (female singular) kayfa haalukum?",
+      "phonetic": "kayfa haalak? (male singular)",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_leave_me_alone",
+      "category": "Problems",
+      "english": "Leave me alone",
+      "translated": "اتركني / اتركيني utrukni (to a male) / utrukiini",
+      "phonetic": "utrukni",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_turn_left",
+      "category": "Transportation",
+      "english": "Turn left",
+      "translated": "لف يسار lif yassar",
+      "phonetic": "لف يسار lif yassar",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_turn_right",
+      "category": "Transportation",
+      "english": "Turn right",
+      "translated": "لف يمين lif yameen",
+      "phonetic": "لف يمين lif yameen",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_straight_ahead",
+      "category": "Transportation",
+      "english": "straight ahead",
+      "translated": "على طول Ala Tool (Egyptian) or illal amaama الى الامام; dughri (Jordan); quduman",
+      "phonetic": "general",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_wait_or_stay",
+      "category": "Transportation",
+      "english": "Wait or Stay",
+      "translated": "انتظر",
+      "phonetic": "intadhir",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_show_me",
+      "category": "Transportation",
+      "english": "Show me",
+      "translated": "ارني",
+      "phonetic": "areni",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_to_or_at_a_place",
+      "category": "Transportation",
+      "english": "to or at ( a place )",
+      "translated": "الى ilah",
+      "phonetic": "الى ilah",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_wait_one_minute",
+      "category": "Transportation",
+      "english": "Wait one minute",
+      "translated": "إنتظر دقيقه واحده intadhir daqeeqa waaheda",
+      "phonetic": "إنتظر دقيقه واحده intadhir daqeeqa waaheda",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_just_a_moment",
+      "category": "Transportation",
+      "english": "Just a moment",
+      "translated": "لحظة /laH-dha",
+      "phonetic": "لحظة /laH-dha",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    }
+  ],
+  "quizzes": [
+    {
+      "id": "qatar_country_quiz_v1",
+      "title": "Qatar Places and Phrases Quiz",
+      "difficulty": "easy",
+      "questions": [
+        {
+          "id": "qatar_q01",
+          "question": "Which destination is described this way: capital and main economic hub. We also cover the neighbouring cities of Al Rayyan and Lusail as part of Doha as they are effectively part of the urban area of Doha",
+          "options": [
+            "Doha",
+            "Al Khor",
+            "Al Shamal",
+            "Al Shahaniyah"
+          ],
+          "correct_index": 0,
+          "explanation": "Doha: capital and main economic hub. We also cover the neighbouring cities of Al Rayyan and Lusail as part of Doha as they are effectively part of the urban area of Doha"
+        },
+        {
+          "id": "qatar_q02",
+          "question": "Which destination is described this way: northern city with a population of some 36,000, close to Ras Laffan LNG (liquified natural gas) terminal",
+          "options": [
+            "Al Shahaniyah",
+            "Al Khor",
+            "Al Wakrah",
+            "Dukhan"
+          ],
+          "correct_index": 1,
+          "explanation": "Al Khor: northern city with a population of some 36,000, close to Ras Laffan LNG (liquified natural gas) terminal"
+        },
+        {
+          "id": "qatar_q03",
+          "question": "Which destination is described this way: this article covers the wider area of the northern municipality of Madinat ash Shamal",
+          "options": [
+            "Al Shahaniyah",
+            "Dukhan",
+            "Al Shamal",
+            "Mesaieed"
+          ],
+          "correct_index": 2,
+          "explanation": "Al Shamal: this article covers the wider area of the northern municipality of Madinat ash Shamal"
+        },
+        {
+          "id": "qatar_q04",
+          "question": "Which destination is described this way: Al Shahaniyah is listed as a destination in the country guide. Check current local visitor information before traveling.",
+          "options": [
+            "Al Wakrah",
+            "Dukhan",
+            "Umm Salal Mohammed",
+            "Al Shahaniyah"
+          ],
+          "correct_index": 3,
+          "explanation": "Al Shahaniyah: Al Shahaniyah is listed as a destination in the country guide. Check current local visitor information before traveling."
+        },
+        {
+          "id": "qatar_q05",
+          "question": "Which destination is described this way: Al Wakrah is listed as a destination in the country guide. Check current local visitor information before traveling.",
+          "options": [
+            "Al Wakrah",
+            "Dukhan",
+            "Mesaieed",
+            "Umm Salal Mohammed"
+          ],
+          "correct_index": 0,
+          "explanation": "Al Wakrah: Al Wakrah is listed as a destination in the country guide. Check current local visitor information before traveling."
+        },
+        {
+          "id": "qatar_q06",
+          "question": "Which destination is described this way: Dukhan is listed as a destination in the country guide. Check current local visitor information before traveling.",
+          "options": [
+            "Umm Salal Mohammed",
+            "Dukhan",
+            "Zubarah",
+            "Middle East"
+          ],
+          "correct_index": 1,
+          "explanation": "Dukhan: Dukhan is listed as a destination in the country guide. Check current local visitor information before traveling."
+        },
+        {
+          "id": "qatar_q07",
+          "question": "Which destination is described this way: industrial town south of Doha, and 25 km south of Wakra, with recreational activities on the coast, including the sand dunes of Khor Al Udeid (the Inland Sea)",
+          "options": [
+            "Umm Salal Mohammed",
+            "Middle East",
+            "Mesaieed",
+            "Al Shahaniya"
+          ],
+          "correct_index": 2,
+          "explanation": "Mesaieed: industrial town south of Doha, and 25 km south of Wakra, with recreational activities on the coast, including the sand dunes of Khor Al Udeid (the Inland Sea)"
+        },
+        {
+          "id": "qatar_q08",
+          "question": "Which destination is described this way: Umm Salal Mohammed is listed as a destination in the country guide. Check current local visitor information before traveling.",
+          "options": [
+            "Zubarah",
+            "Middle East",
+            "Doha",
+            "Umm Salal Mohammed"
+          ],
+          "correct_index": 3,
+          "explanation": "Umm Salal Mohammed: Umm Salal Mohammed is listed as a destination in the country guide. Check current local visitor information before traveling."
+        },
+        {
+          "id": "qatar_q09",
+          "question": "Which destination is described this way: the ruins of a deserted city and a fort built in 1938 by Sheikh Abdu'llah bin Qasim Al-Thani",
+          "options": [
+            "Zubarah",
+            "Middle East",
+            "Al Shahaniya",
+            "Doha"
+          ],
+          "correct_index": 0,
+          "explanation": "Zubarah: the ruins of a deserted city and a fort built in 1938 by Sheikh Abdu'llah bin Qasim Al-Thani"
+        },
+        {
+          "id": "qatar_q10",
+          "question": "Which destination is described this way: For a comparatively small peninsula in the Middle East , there is quite a lot to see in Qatar",
+          "options": [
+            "Doha",
+            "Middle East",
+            "Al Khor",
+            "Al Shamal"
+          ],
+          "correct_index": 1,
+          "explanation": "Middle East: For a comparatively small peninsula in the Middle East , there is quite a lot to see in Qatar"
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "id": "fact_01",
+      "topic": "Country context",
+      "fact": "Qatar has the world's third-largest natural-gas reserves, behind only Russia and Iran. Its oil reserves are similar in size to those of the United States of America but will last much longer because its production levels are only one-sixth the rate of that country. Its strategic position has also led to the explosive growth of its flag carrier Qatar Airways, which has turned Doha into one of the"
+    },
+    {
+      "id": "fact_02",
+      "topic": "Country context",
+      "fact": "Because its Al Jazeera TV satellite networks broadcast throughout the globe in Arabic and English, Qatar is hugely influential despite its relatively small size"
+    },
+    {
+      "id": "fact_03",
+      "topic": "Country context",
+      "fact": "There is evidence that shows the Qatar peninsula had been inhabited by Bedouin and Canaanite tribes from as early as 4000 BCE. While the museum houses a variety of artifacts including spearheads and pieces of pottery, there is little left of the structures that may have once existed. The Al-Jassassiya rock carvings north of Doha give some idea of how these tribes may have lived. More recently,"
+    },
+    {
+      "id": "fact_04",
+      "topic": "Country context",
+      "fact": "Emerging out of ancient history, Qatar was dominated by various Western and Eastern empires. The Ormus used the peninsula as a trading post and military port, until the Portuguese were able to extend their rule over the region. Neighbouring Bahrain eventually annexed the peninsula, until rebel movements and British intervention again made Qatar independent. Under pressure, Qatar became a part of"
+    },
+    {
+      "id": "fact_05",
+      "topic": "Country context",
+      "fact": "Since the accession of Sheikh Hamad bin Khalifa Al Thani to the throne in 1995 after deposing his father in a coup, Qatar has transformed itself from a poor British protectorate noted mainly for its pearling industry into an independent state with significant oil and natural gas revenues, which enable Qatar to have the highest GDP per capita in the world. Qatar has become deeply involved in world"
+    },
+    {
+      "id": "fact_06",
+      "topic": "Country context",
+      "fact": "Qatar's population can be broadly divided into three different groups. Qatari culture is largely based on the traditional Islamic Bedouin culture, and you will often see Qataris walking around in the traditional clothing. Men wear white clothing known as the thobe, while women wear black clothing known as the abaya. Today, Qatari citizens only comprise about 10% of the population. Slavery was"
+    },
+    {
+      "id": "fact_07",
+      "topic": "Country context",
+      "fact": "Compared to its main rival the United Arab Emirates, Qatar is somewhat more conservative, though it is generally more liberal that the other Arab Gulf states. While the Doha metropolitan area is modern and cosmopolitan, and is increasingly emerging as a rival to Dubai and Abu Dhabi , locals continue to live a more traditional lifestyle in the smaller towns and rural areas, and expect behavior in"
+    },
+    {
+      "id": "fact_08",
+      "topic": "Country context",
+      "fact": "Qatar is a peninsula that juts into the Persian Gulf. Most of the country consists of low barren plain covered with dunes. In the southeast of Qatar lies the Khor al Adaid, an area with sand dunes and an inlet from the Persian Gulf"
+    }
+  ],
+  "hotels": [
+    {
+      "id": "base_doha",
+      "name": "Suggested base area: Doha",
+      "neighborhood": "Doha",
+      "tier": "Area suggestion, not a hotel listing",
+      "price_night": "Rates and availability vary by property; check providers directly.",
+      "description": "Doha is one of the guide-listed cities to consider as a base. Compare location, transport and current reviews.",
+      "tips": "Verify current prices and availability with the property or booking provider."
+    },
+    {
+      "id": "base_al_khor",
+      "name": "Suggested base area: Al Khor",
+      "neighborhood": "Al Khor",
+      "tier": "Area suggestion, not a hotel listing",
+      "price_night": "Rates and availability vary by property; check providers directly.",
+      "description": "Al Khor is one of the guide-listed cities to consider as a base. Compare location, transport and current reviews.",
+      "tips": "Verify current prices and availability with the property or booking provider."
+    },
+    {
+      "id": "base_al_shamal",
+      "name": "Suggested base area: Al Shamal",
+      "neighborhood": "Al Shamal",
+      "tier": "Area suggestion, not a hotel listing",
+      "price_night": "Rates and availability vary by property; check providers directly.",
+      "description": "Al Shamal is one of the guide-listed cities to consider as a base. Compare location, transport and current reviews.",
+      "tips": "Verify current prices and availability with the property or booking provider."
+    }
+  ],
+  "airports": [],
+  "content_sources": [
+    {
+      "id": "wikivoyage_country",
+      "title": "Wikivoyage: Qatar country guide and revision history",
+      "publisher": "Wikivoyage contributors",
+      "url": "https://en.wikivoyage.org/wiki/Qatar",
+      "history_url": "https://en.wikivoyage.org/w/index.php?title=Qatar&action=history",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "changes_made": "Selected entries and descriptions were shortened and structured into an offline guide.",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "wikivoyage_phrasebook",
+      "title": "Wikivoyage phrasebook: Arabic phrasebook",
+      "publisher": "Wikivoyage contributors",
+      "url": "https://en.wikivoyage.org/wiki/Arabic_phrasebook",
+      "history_url": "https://en.wikivoyage.org/w/index.php?title=Arabic_phrasebook&action=history",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "changes_made": "Selected phrasebook entries were shortened and structured for offline use.",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "image_doha",
+      "title": "Wikimedia Commons image: Doha skyline in the morning (12544910974).jpg",
+      "publisher": "Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:Doha_skyline_in_the_morning_(12544910974).jpg",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "country_metadata_reference",
+      "title": "CountryInfo and pycountry reference data",
+      "publisher": "CountryInfo contributors; pycountry contributors",
+      "url": "https://github.com/porimol/countryinfo",
+      "history_url": "https://github.com/porimol/countryinfo/commits/main",
+      "license": "CountryInfo MIT; ISO reference values from pycountry",
+      "changes_made": "Country currency code, language code and timezone fields copied from packaged reference data; confirm before travel."
+    },
+    {
+      "id": "wikipedia_cuisine",
+      "title": "Wikipedia: Qatari cuisine",
+      "publisher": "Wikipedia contributors",
+      "url": "https://en.wikipedia.org/wiki/Qatari_cuisine",
+      "history_url": "https://en.wikipedia.org/w/index.php?title=Qatari_cuisine&action=history",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "changes_made": "Selected local dish names were structured for the offline guide.",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "sky_mate_editorial",
+      "title": "SkyMate editorial food entries",
+      "publisher": "SkyMate",
+      "changes_made": "Original short food guide entries; descriptions avoid venue, price and recipe claims.",
+      "checked_on": "2026-12-10"
+    }
+  ]
+}

@@ -1,0 +1,827 @@
+{
+  "manifest": {
+    "package_id": "latvia_lv_v1",
+    "destination_id": "latvia",
+    "name": "Latvia",
+    "country": "Latvia",
+    "version": 3,
+    "schema_version": "1.0.0",
+    "created_at": "2026-12-10T00:00:00Z",
+    "size_bytes": 122880,
+    "checksum_sha256": "804bb81ade3c686114d51979bb25de4c613c42023ce017217decaf822ba84d6f",
+    "checksum_file": "latvia_lv_v1.sqlite",
+    "coverage_scope": "country",
+    "capabilities": {
+      "offline_fts": true,
+      "offline_maps": true,
+      "audio_phrases": false
+    }
+  },
+  "overview": {
+    "tagline": "Art Nouveau Riga, Baltic beaches and forested river valleys.",
+    "summary": "Country-level starter guide to Latvia, from Riga to the Baltic coast, Gauja valley and Latgale. Regional travel and seasonal access vary; check current transport, weather and museum information. Latvian is the official language; Russian and other languages are spoken in some communities.",
+    "currency": {
+      "name": "Euro",
+      "code": "EUR",
+      "symbol": "€",
+      "tipping_culture": "Tipping is optional; service is generally included. A small tip for good service is discretionary."
+    },
+    "language": "Latvian is the official language. Russian and other languages are also spoken in some communities. Phrases use standard Latvian.",
+    "timezone": "Eastern European Time with seasonal daylight saving.",
+    "emergency_numbers": {
+      "national_emergency": "112 (Police, fire and rescue)",
+      "note": "Use for emergencies requiring immediate help."
+    },
+    "getting_around": "Rail and buses connect Riga with regional cities; local buses, ferries and seasonal services vary. Check current operator schedules.",
+    "travel_permits": "Entry rules depend on nationality; check current Latvian and Schengen guidance. Follow park, coastal and museum access notices.",
+    "cultural_dos_and_donts": {
+      "dos": [
+        "Check seasonal transport before visiting rural regions.",
+        "Use marked nature trails and protect coastal dunes.",
+        "Ask about ingredients in regional dishes.",
+        "Respect local residents and cultural events."
+      ],
+      "donts": [
+        "Do not enter fragile dunes or wetland habitats off marked routes.",
+        "Do not rely on old bus or museum schedules.",
+        "Do not assume Russian is understood by every Latvian speaker."
+      ]
+    }
+  },
+  "landmarks": [
+    {
+      "id": "lv_riga_old_town",
+      "name": "Riga Old Town",
+      "category": "Historic centre",
+      "description": "Medieval streets and squares at the heart of Latvia’s capital.",
+      "neighborhood": "Riga",
+      "coordinates": {
+        "lat": 56.949,
+        "lng": 24.105
+      },
+      "estimated_duration_hours": 3,
+      "tips": [
+        "Check current transport and site opening information.",
+        "Respect marked paths and protected natural areas."
+      ],
+      "tags": [
+        "Riga",
+        "Historic centre"
+      ],
+      "source_id": "tourism",
+      "image_asset": "assets/packages/guides/latvia/images/lv_riga_old_town.webp",
+      "image_author": "Ymblanter",
+      "image_license": "CC BY-SA 4.0",
+      "image_license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "image_source_url": "https://commons.wikimedia.org/wiki/File:Old_city_of_Riga_from_M%C5%ABkusalas_iela.jpg",
+      "image_credit": "Ymblanter, CC BY-SA 4.0; “Old city of Riga from Mūkusalas iela.jpg” — https://commons.wikimedia.org/wiki/File:Old_city_of_Riga_from_M%C5%ABkusalas_iela.jpg; license: https://creativecommons.org/licenses/by-sa/4.0"
+    },
+    {
+      "id": "lv_riga_art_nouveau",
+      "name": "Riga Art Nouveau district",
+      "category": "Architecture",
+      "description": "Residential streets with richly decorated Art Nouveau façades.",
+      "neighborhood": "Riga",
+      "coordinates": {
+        "lat": 56.96,
+        "lng": 24.112
+      },
+      "estimated_duration_hours": 3,
+      "tips": [
+        "Check current transport and site opening information.",
+        "Respect marked paths and protected natural areas."
+      ],
+      "tags": [
+        "Riga",
+        "Architecture"
+      ],
+      "source_id": "tourism"
+    },
+    {
+      "id": "lv_rundale",
+      "name": "Rundāle Palace",
+      "category": "Baroque palace",
+      "description": "Baroque palace and gardens in southern Latvia.",
+      "neighborhood": "Zemgale",
+      "coordinates": {
+        "lat": 56.414,
+        "lng": 24.024
+      },
+      "estimated_duration_hours": 3,
+      "tips": [
+        "Check current transport and site opening information.",
+        "Respect marked paths and protected natural areas."
+      ],
+      "tags": [
+        "Zemgale",
+        "Baroque palace"
+      ],
+      "source_id": "tourism"
+    },
+    {
+      "id": "lv_sigulda",
+      "name": "Sigulda and Turaida",
+      "category": "Castle and river valley",
+      "description": "Castle ruins, Turaida Museum Reserve and Gauja valley viewpoints.",
+      "neighborhood": "Vidzeme",
+      "coordinates": {
+        "lat": 57.153,
+        "lng": 24.859
+      },
+      "estimated_duration_hours": 3,
+      "tips": [
+        "Check current transport and site opening information.",
+        "Respect marked paths and protected natural areas."
+      ],
+      "tags": [
+        "Vidzeme",
+        "Castle and river valley"
+      ],
+      "source_id": "tourism"
+    },
+    {
+      "id": "lv_gauja",
+      "name": "Gauja National Park",
+      "category": "National park",
+      "description": "Latvia’s largest national park includes forests, sandstone cliffs and river landscapes.",
+      "neighborhood": "Vidzeme",
+      "coordinates": {
+        "lat": 57.25,
+        "lng": 25
+      },
+      "estimated_duration_hours": 3,
+      "tips": [
+        "Check current transport and site opening information.",
+        "Respect marked paths and protected natural areas."
+      ],
+      "tags": [
+        "Vidzeme",
+        "National park"
+      ],
+      "source_id": "tourism"
+    },
+    {
+      "id": "lv_cesis",
+      "name": "Cēsis old town and castle",
+      "category": "Historic town",
+      "description": "Medieval castle complex and walkable town in the Gauja region.",
+      "neighborhood": "Vidzeme",
+      "coordinates": {
+        "lat": 57.312,
+        "lng": 25.272
+      },
+      "estimated_duration_hours": 3,
+      "tips": [
+        "Check current transport and site opening information.",
+        "Respect marked paths and protected natural areas."
+      ],
+      "tags": [
+        "Vidzeme",
+        "Historic town"
+      ],
+      "source_id": "tourism"
+    },
+    {
+      "id": "lv_jurmala",
+      "name": "Jūrmala",
+      "category": "Seaside resort",
+      "description": "Baltic resort town with long beaches, pine forest and wooden architecture.",
+      "neighborhood": "Riga region",
+      "coordinates": {
+        "lat": 56.968,
+        "lng": 23.77
+      },
+      "estimated_duration_hours": 3,
+      "tips": [
+        "Check current transport and site opening information.",
+        "Respect marked paths and protected natural areas."
+      ],
+      "tags": [
+        "Riga region",
+        "Seaside resort"
+      ],
+      "source_id": "tourism"
+    },
+    {
+      "id": "lv_cape_kolqa",
+      "name": "Cape Kolka",
+      "category": "Coastal headland",
+      "description": "Remote coastal point where the Baltic Sea and Gulf of Riga meet.",
+      "neighborhood": "Kurzeme",
+      "coordinates": {
+        "lat": 57.758,
+        "lng": 22.6
+      },
+      "estimated_duration_hours": 3,
+      "tips": [
+        "Check current transport and site opening information.",
+        "Respect marked paths and protected natural areas."
+      ],
+      "tags": [
+        "Kurzeme",
+        "Coastal headland"
+      ],
+      "source_id": "tourism"
+    },
+    {
+      "id": "lv_daugavpils",
+      "name": "Daugavpils Fortress",
+      "category": "Historic fortress",
+      "description": "Nineteenth-century fortress complex in Latvia’s second-largest city.",
+      "neighborhood": "Latgale",
+      "coordinates": {
+        "lat": 55.875,
+        "lng": 26.535
+      },
+      "estimated_duration_hours": 3,
+      "tips": [
+        "Check current transport and site opening information.",
+        "Respect marked paths and protected natural areas."
+      ],
+      "tags": [
+        "Latgale",
+        "Historic fortress"
+      ],
+      "source_id": "tourism"
+    },
+    {
+      "id": "lv_latgale_lakes",
+      "name": "Latgale lake district",
+      "category": "Lake region",
+      "description": "Eastern region known for lakes, small towns and distinctive cultural traditions.",
+      "neighborhood": "Latgale",
+      "coordinates": {
+        "lat": 56,
+        "lng": 27
+      },
+      "estimated_duration_hours": 3,
+      "tips": [
+        "Check current transport and site opening information.",
+        "Respect marked paths and protected natural areas."
+      ],
+      "tags": [
+        "Latgale",
+        "Lake region"
+      ],
+      "source_id": "tourism"
+    },
+    {
+      "id": "lv_liepaja",
+      "name": "Liepāja seaside and Karosta",
+      "category": "Coastal city",
+      "description": "West-coast city combining a beach, music heritage and the Karosta district.",
+      "neighborhood": "Kurzeme",
+      "coordinates": {
+        "lat": 56.505,
+        "lng": 21.01
+      },
+      "estimated_duration_hours": 3,
+      "tips": [
+        "Check current transport and site opening information.",
+        "Respect marked paths and protected natural areas."
+      ],
+      "tags": [
+        "Kurzeme",
+        "Coastal city"
+      ],
+      "source_id": "tourism"
+    },
+    {
+      "id": "lv_kuldiga",
+      "name": "Kuldīga old town",
+      "category": "Historic town",
+      "description": "Historic town with a well-known waterfall on the Venta River.",
+      "neighborhood": "Kurzeme",
+      "coordinates": {
+        "lat": 56.968,
+        "lng": 21.969
+      },
+      "estimated_duration_hours": 3,
+      "tips": [
+        "Check current transport and site opening information.",
+        "Respect marked paths and protected natural areas."
+      ],
+      "tags": [
+        "Kurzeme",
+        "Historic town"
+      ],
+      "source_id": "tourism"
+    }
+  ],
+  "foods": [
+    {
+      "id": "lv_grey_peas",
+      "name": "Grey peas with bacon",
+      "category": "Main dish",
+      "description": "Grey peas cooked until tender and served with bacon, smoked pork and onions.",
+      "where_to_try": "Traditional restaurants and seasonal menus",
+      "dietary_notes": "Usually contains pork; ask about stock and cross-contact.",
+      "source_id": "food",
+      "image_asset": "assets/packages/guides/latvia/images/lv_grey_peas.webp",
+      "image_author": "JIP",
+      "image_license": "CC BY-SA 4.0",
+      "image_license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "image_source_url": "https://commons.wikimedia.org/wiki/File:Grey_peas_at_restaurant_Milda_in_Riga.jpg",
+      "image_credit": "JIP, CC BY-SA 4.0; “Grey peas at restaurant Milda in Riga.jpg” — https://commons.wikimedia.org/wiki/File:Grey_peas_at_restaurant_Milda_in_Riga.jpg; license: https://creativecommons.org/licenses/by-sa/4.0"
+    },
+    {
+      "id": "lv_sklandrausi",
+      "name": "Sklandrausis",
+      "category": "Savory pastry",
+      "description": "Carrot and potato-filled rye pastry associated with Kurzeme.",
+      "where_to_try": "Kurzeme bakeries and cultural events",
+      "dietary_notes": "Contains rye/gluten; filling and toppings vary.",
+      "source_id": "food"
+    },
+    {
+      "id": "lv_rye_bread",
+      "name": "Latvian rye bread",
+      "category": "Bread",
+      "description": "Dense sourdough rye bread with strong regional baking traditions.",
+      "where_to_try": "Bakeries and markets",
+      "dietary_notes": "Contains rye and gluten.",
+      "source_id": "food"
+    },
+    {
+      "id": "lv_smoked_fish",
+      "name": "Smoked Baltic fish",
+      "category": "Fish",
+      "description": "Smoked herring, flounder and other fish are found along the coast.",
+      "where_to_try": "Coastal markets and smokehouses",
+      "dietary_notes": "Contains fish; ask about preparation.",
+      "source_id": "food"
+    },
+    {
+      "id": "lv_bukstinputra",
+      "name": "Bukstiņputra",
+      "category": "Potato and barley porridge",
+      "description": "Hearty potato-barley porridge associated with Latvian regional cuisine.",
+      "where_to_try": "Country inns and traditional restaurants",
+      "dietary_notes": "May contain dairy or pork; ask about ingredients.",
+      "source_id": "food"
+    },
+    {
+      "id": "lv_black_pudding",
+      "name": "Putraimdesa",
+      "category": "Sausage",
+      "description": "Latvian black pudding served in some traditional and seasonal meals.",
+      "where_to_try": "Traditional restaurants",
+      "dietary_notes": "Contains blood and meat; ask about grains.",
+      "source_id": "food"
+    },
+    {
+      "id": "lv_potato_pancakes",
+      "name": "Potato pancakes",
+      "category": "Main dish",
+      "description": "Grated-potato pancakes served with varied savory or dairy toppings.",
+      "where_to_try": "Cafés and home-style restaurants",
+      "dietary_notes": "May contain egg, wheat or dairy.",
+      "source_id": "food"
+    },
+    {
+      "id": "lv_rye_trifle",
+      "name": "Rye bread dessert",
+      "category": "Dessert",
+      "description": "Layered rye bread dessert commonly served with whipped cream.",
+      "where_to_try": "Cafés and restaurants",
+      "dietary_notes": "Usually contains gluten and dairy.",
+      "source_id": "food"
+    },
+    {
+      "id": "lv_herring",
+      "name": "Herring with cottage cheese",
+      "category": "Fish dish",
+      "description": "Potato and herring combinations are served with cottage cheese in some traditional meals.",
+      "where_to_try": "Traditional restaurants",
+      "dietary_notes": "Contains fish and dairy.",
+      "source_id": "food"
+    },
+    {
+      "id": "lv_honey",
+      "name": "Latvian honey",
+      "category": "Sweet",
+      "description": "Local honey varieties are sold at markets and used with tea and bread.",
+      "where_to_try": "Farm shops and markets",
+      "dietary_notes": "Avoid for infants under 12 months; varieties differ.",
+      "source_id": "food"
+    }
+  ],
+  "phrases": [
+    {
+      "id": "lv_phrase_01",
+      "category": "Latvian",
+      "english": "Hello",
+      "translated": "Sveiki",
+      "phonetic": "",
+      "context_tip": "Common greeting."
+    },
+    {
+      "id": "lv_phrase_02",
+      "category": "Latvian",
+      "english": "Good morning",
+      "translated": "Labrīt",
+      "phonetic": "",
+      "context_tip": "Morning greeting."
+    },
+    {
+      "id": "lv_phrase_03",
+      "category": "Latvian",
+      "english": "Goodbye",
+      "translated": "Uz redzēšanos",
+      "phonetic": "",
+      "context_tip": "Polite farewell."
+    },
+    {
+      "id": "lv_phrase_04",
+      "category": "Latvian",
+      "english": "Thank you",
+      "translated": "Paldies",
+      "phonetic": "",
+      "context_tip": "Common thanks."
+    },
+    {
+      "id": "lv_phrase_05",
+      "category": "Latvian",
+      "english": "Please / here you are",
+      "translated": "Lūdzu",
+      "phonetic": "",
+      "context_tip": "Meaning depends on context."
+    },
+    {
+      "id": "lv_phrase_06",
+      "category": "Latvian",
+      "english": "Excuse me",
+      "translated": "Atvainojiet",
+      "phonetic": "",
+      "context_tip": "Polite way to get attention."
+    },
+    {
+      "id": "lv_phrase_07",
+      "category": "Latvian",
+      "english": "Do you speak English?",
+      "translated": "Vai jūs runājat angliski?",
+      "phonetic": "",
+      "context_tip": "Formal question; availability varies."
+    },
+    {
+      "id": "lv_phrase_08",
+      "category": "Latvian",
+      "english": "Where is the station?",
+      "translated": "Kur ir stacija?",
+      "phonetic": "",
+      "context_tip": "Ask for directions."
+    },
+    {
+      "id": "lv_phrase_09",
+      "category": "Latvian",
+      "english": "Where is the toilet?",
+      "translated": "Kur ir tualete?",
+      "phonetic": "",
+      "context_tip": "Useful at a venue."
+    },
+    {
+      "id": "lv_phrase_10",
+      "category": "Latvian",
+      "english": "Could I have the menu?",
+      "translated": "Vai es varētu saņemt ēdienkarti?",
+      "phonetic": "",
+      "context_tip": "Polite restaurant request."
+    },
+    {
+      "id": "lv_phrase_11",
+      "category": "Latvian",
+      "english": "Does this contain nuts?",
+      "translated": "Vai tas satur riekstus?",
+      "phonetic": "",
+      "context_tip": "Name allergy and ask about cross-contact."
+    },
+    {
+      "id": "lv_phrase_12",
+      "category": "Latvian",
+      "english": "I need help",
+      "translated": "Man vajag palīdzību",
+      "phonetic": "",
+      "context_tip": "Call 112 for emergencies."
+    }
+  ],
+  "facts": [
+    {
+      "id": "lv_fact_01",
+      "topic": "Geography",
+      "fact": "Latvia has a Baltic coastline, forests, lakes and river valleys."
+    },
+    {
+      "id": "lv_fact_02",
+      "topic": "Language",
+      "fact": "Latvian is the official language."
+    },
+    {
+      "id": "lv_fact_03",
+      "topic": "Currency",
+      "fact": "Latvia uses the euro."
+    },
+    {
+      "id": "lv_fact_04",
+      "topic": "Emergency",
+      "fact": "112 is the emergency number."
+    },
+    {
+      "id": "lv_fact_05",
+      "topic": "Food",
+      "fact": "Rye, potatoes, fish and seasonal forest products feature in local cuisine."
+    },
+    {
+      "id": "lv_fact_06",
+      "topic": "Coast",
+      "fact": "Protect dunes and follow local beach notices."
+    },
+    {
+      "id": "lv_fact_07",
+      "topic": "Regions",
+      "fact": "Latvia’s food and traditions differ among Kurzeme, Vidzeme, Zemgale and Latgale."
+    },
+    {
+      "id": "lv_fact_08",
+      "topic": "Nature",
+      "fact": "Use marked paths in national parks and protected areas."
+    }
+  ],
+  "hotels": [
+    {
+      "id": "lv_area_1",
+      "name": "Riga and central Latvia",
+      "neighborhood": "Riga and central Latvia",
+      "tier": "Area guide",
+      "price_night": "Compare current rates with providers",
+      "rating": null,
+      "airport_distance": "Confirm route and journey time for the exact address",
+      "nearest_transit": "Check current local operator information",
+      "description": "Capital culture with rail and bus day trips.",
+      "tips": "Check regional service and venue hours."
+    },
+    {
+      "id": "lv_area_2",
+      "name": "Gauja and Vidzeme",
+      "neighborhood": "Gauja and Vidzeme",
+      "tier": "Area guide",
+      "price_night": "Compare current rates with providers",
+      "rating": null,
+      "airport_distance": "Confirm route and journey time for the exact address",
+      "nearest_transit": "Check current local operator information",
+      "description": "Castle towns, river landscapes and hiking.",
+      "tips": "Check trail and seasonal access."
+    },
+    {
+      "id": "lv_area_3",
+      "name": "Kurzeme coast",
+      "neighborhood": "Kurzeme coast",
+      "tier": "Area guide",
+      "price_night": "Compare current rates with providers",
+      "rating": null,
+      "airport_distance": "Confirm route and journey time for the exact address",
+      "nearest_transit": "Check current local operator information",
+      "description": "Seaside towns, fishing heritage and dunes.",
+      "tips": "Check weather and coastal transport."
+    },
+    {
+      "id": "lv_area_4",
+      "name": "Latgale",
+      "neighborhood": "Latgale",
+      "tier": "Area guide",
+      "price_night": "Compare current rates with providers",
+      "rating": null,
+      "airport_distance": "Confirm route and journey time for the exact address",
+      "nearest_transit": "Check current local operator information",
+      "description": "Lakes, regional food and cultural sites.",
+      "tips": "Plan regional bus connections."
+    }
+  ],
+  "airports": [
+    {
+      "id": "lv_air_rix",
+      "name": "Riga Airport",
+      "code": "RIX",
+      "distance_to_center": "Route to Riga centre varies by traffic.",
+      "express_train": "Check current airport bus and taxi details.",
+      "taxi_estimate": "Use official ranks or licensed providers; confirm fare and destination.",
+      "arrival_tips": "Verify bus stop and ticketing."
+    },
+    {
+      "id": "lv_air_lpx",
+      "name": "Liepāja International Airport",
+      "code": "LPX",
+      "distance_to_center": "Confirm current commercial service and route.",
+      "express_train": "Check current local transport.",
+      "taxi_estimate": "Use official ranks or licensed providers; confirm fare and destination.",
+      "arrival_tips": "Verify whether scheduled flights are operating."
+    },
+    {
+      "id": "lv_air_dgp",
+      "name": "Daugavpils Airport",
+      "code": "DGP",
+      "distance_to_center": "Check current airport status and service availability.",
+      "express_train": "Verify transport locally.",
+      "taxi_estimate": "Use official ranks or licensed providers; confirm fare and destination.",
+      "arrival_tips": "Do not assume regular passenger service."
+    }
+  ],
+  "content_sources": [
+    {
+      "id": "tourism",
+      "title": "Latvia Travel: Day trips from Riga",
+      "url": "https://www.latvia.travel/en/day-trips-riga",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "food",
+      "title": "Latvia Travel: Latvian national cuisine",
+      "url": "https://www.latvia.travel/en/latvian-national-cuisine",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "flavours",
+      "title": "Latvia Travel: Flavours of Latvia",
+      "url": "https://www.latvia.travel/en/flavours-latvia",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "unesco",
+      "title": "UNESCO: Latvia",
+      "url": "https://whc.unesco.org/en/statesparties/lv/",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "emergency",
+      "title": "Latvia emergency number 112",
+      "url": "https://www.vugd.gov.lv/en",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "image_lv_riga_old_town",
+      "title": "Wikimedia Commons image: Old city of Riga from Mūkusalas iela.jpg",
+      "publisher": "Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:Old_city_of_Riga_from_M%C5%ABkusalas_iela.jpg",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "image_lv_grey_peas",
+      "title": "Wikimedia Commons image: Grey peas at restaurant Milda in Riga.jpg",
+      "publisher": "Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:Grey_peas_at_restaurant_Milda_in_Riga.jpg",
+      "checked_on": "2026-12-10"
+    }
+  ],
+  "quizzes": [
+    {
+      "id": "latvia_travel_quiz_v1",
+      "title": "Latvia Places, Food & Travel Basics",
+      "difficulty": "medium",
+      "questions": [
+        {
+          "id": "lv_q01",
+          "question": "What is Latvia’s emergency number?",
+          "options": [
+            "112",
+            "911",
+            "999",
+            "110"
+          ],
+          "correct_index": 0,
+          "explanation": "112 is the emergency number."
+        },
+        {
+          "id": "lv_q02",
+          "question": "Which city is Latvia’s capital?",
+          "options": [
+            "Daugavpils",
+            "Riga",
+            "Liepāja",
+            "Cēsis"
+          ],
+          "correct_index": 1,
+          "explanation": "Riga is the capital."
+        },
+        {
+          "id": "lv_q03",
+          "question": "What are grey peas commonly served with?",
+          "options": [
+            "Salmon soup",
+            "Chocolate",
+            "Bacon and onions",
+            "Cream buns"
+          ],
+          "correct_index": 2,
+          "explanation": "The dish is commonly served with bacon and onions."
+        },
+        {
+          "id": "lv_q04",
+          "question": "Where is sklandrausis associated with?",
+          "options": [
+            "Estonia",
+            "Riga only",
+            "Latgale only",
+            "Kurzeme"
+          ],
+          "correct_index": 3,
+          "explanation": "It is a Kurzeme specialty."
+        },
+        {
+          "id": "lv_q05",
+          "question": "What does “Paldies” mean?",
+          "options": [
+            "Thank you",
+            "Goodbye",
+            "Station",
+            "Help"
+          ],
+          "correct_index": 0,
+          "explanation": "Paldies means thank you."
+        },
+        {
+          "id": "lv_q06",
+          "question": "What should visitors protect on the coast?",
+          "options": [
+            "Cycle lanes",
+            "Dunes and marked habitats",
+            "Palace furniture",
+            "Nothing"
+          ],
+          "correct_index": 1,
+          "explanation": "Coastal dunes are fragile."
+        },
+        {
+          "id": "lv_q07",
+          "question": "Which river valley is known for castles and trails?",
+          "options": [
+            "Venta only",
+            "Daugava only",
+            "Gauja",
+            "Lielupe only"
+          ],
+          "correct_index": 2,
+          "explanation": "Gauja valley has castles and nature routes."
+        },
+        {
+          "id": "lv_q08",
+          "question": "What is sklandrausis?",
+          "options": [
+            "Sausage",
+            "Smoked fish",
+            "Cheese",
+            "Rye pastry with carrot and potato"
+          ],
+          "correct_index": 3,
+          "explanation": "It is a regional rye pastry."
+        },
+        {
+          "id": "lv_q09",
+          "question": "Which city has Art Nouveau architecture?",
+          "options": [
+            "Riga",
+            "Tartu",
+            "Kaunas",
+            "Vilnius"
+          ],
+          "correct_index": 0,
+          "explanation": "Riga is noted for Art Nouveau architecture."
+        },
+        {
+          "id": "lv_q10",
+          "question": "What currency is used in Latvia?",
+          "options": [
+            "Lats",
+            "Euro",
+            "Krona",
+            "Zloty"
+          ],
+          "correct_index": 1,
+          "explanation": "Latvia uses the euro."
+        },
+        {
+          "id": "lv_q11",
+          "question": "What should you check for rural trips?",
+          "options": [
+            "Nothing",
+            "Only old maps",
+            "Current bus and seasonal schedules",
+            "Metro timetable"
+          ],
+          "correct_index": 2,
+          "explanation": "Regional transport frequency varies."
+        },
+        {
+          "id": "lv_q12",
+          "question": "What does “Lūdzu” commonly mean?",
+          "options": [
+            "Sorry",
+            "Good morning",
+            "Station",
+            "Please / here you are"
+          ],
+          "correct_index": 3,
+          "explanation": "Meaning depends on context."
+        }
+      ]
+    }
+  ]
+}

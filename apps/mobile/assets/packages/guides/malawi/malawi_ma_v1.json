@@ -1,0 +1,711 @@
+{
+  "manifest": {
+    "package_id": "malawi_ma_v1",
+    "destination_id": "malawi",
+    "name": "Malawi",
+    "country": "Malawi",
+    "region": null,
+    "coverage_scope": "country",
+    "version": 5,
+    "schema_version": "1.0.0",
+    "created_at": "2026-12-10T00:00:00Z",
+    "size_bytes": 139264,
+    "checksum_sha256": "54ec3e238d583697ddc1a51d2fa7e4382beebf4427829051d154d82ec4bf4855",
+    "checksum_file": "malawi_ma_v1.sqlite",
+    "capabilities": {
+      "offline_fts": true,
+      "offline_maps": true,
+      "audio_phrases": false
+    },
+    "content_license": "CC BY-SA 4.0 for reused Wikivoyage text; see content_sources for attribution and history links."
+  },
+  "overview": {
+    "tagline": "Malawi: country-wide travel guide",
+    "summary": "Malawi (Chichewa: Malaŵi , Chitumbuka: Malaŵi ) is a small, landlocked country in Africa whose eastern border mostly follows Lake Malawi , the third largest lake on the continent. It's described as the \"Warm Heart of Africa\", referring to the friendliness of the people",
+    "currency": {
+      "name": "Malawi Kwacha",
+      "code": "MWK",
+      "symbol": "—",
+      "tipping_culture": "Tipping customs vary by service and region; check the bill and ask locally."
+    },
+    "language": "English, Chichewa",
+    "timezone": "UTC+02:00",
+    "emergency_numbers": {},
+    "cultural_dos_and_donts": {
+      "dos": [
+        "Follow posted guidance at cultural, religious and protected sites.",
+        "Ask permission before photographing people or private places."
+      ],
+      "donts": [
+        "Do not enter sacred, protected or private areas without permission.",
+        "Check current local travel and safety guidance before setting out."
+      ]
+    }
+  },
+  "landmarks": [
+    {
+      "id": "lilongwe",
+      "name": "Lilongwe",
+      "category": "City in the country guide",
+      "neighborhood": "Malawi",
+      "description": "political capital of Malawi and the seat of government",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Malawi",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": -13.986389,
+        "lng": 33.768056
+      },
+      "image_asset": "assets/packages/guides/malawi/images/lilongwe.webp",
+      "image_author": "Brian Dell",
+      "image_license": "Public domain",
+      "image_license_url": "https://commons.wikimedia.org/wiki/File:Lilongwe_Area_2.jpg",
+      "image_source_url": "https://commons.wikimedia.org/wiki/File:Lilongwe_Area_2.jpg",
+      "image_credit": "Brian Dell, Public domain; “Lilongwe Area 2.jpg” — https://commons.wikimedia.org/wiki/File:Lilongwe_Area_2.jpg; license: https://commons.wikimedia.org/wiki/File:Lilongwe_Area_2.jpg"
+    },
+    {
+      "id": "blantyre",
+      "name": "Blantyre",
+      "category": "City in the country guide",
+      "neighborhood": "Malawi",
+      "description": "economic capital and largest city with an interesting downtown, decent nightlife and music, a range of hotels from the elegant to resthouses, and a vibrant street and market culture",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Malawi",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": -15.786111,
+        "lng": 35.005833
+      }
+    },
+    {
+      "id": "mzuzu",
+      "name": "Mzuzu",
+      "category": "City in the country guide",
+      "neighborhood": "Malawi",
+      "description": "the largest town in the North of Malawi. For most it's just a stop for cash and internet en route to or from Nkhata Bay or further south, and the Tanzanian border",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Malawi",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": -11.45,
+        "lng": 34.033333
+      }
+    },
+    {
+      "id": "karonga",
+      "name": "Karonga",
+      "category": "City in the country guide",
+      "neighborhood": "Malawi",
+      "description": "charming town not far from the intriguing Misuku Hills and a short distance from Lake Malawi and growing quickly since the 2009 opening of a uranium mine",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Malawi",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": -9.933333,
+        "lng": 33.933333
+      }
+    },
+    {
+      "id": "mangochi",
+      "name": "Mangochi",
+      "category": "City in the country guide",
+      "neighborhood": "Malawi",
+      "description": "medium-sized town, formerly known as Fort Johnston, and a jumping-off point for the resorts and hostels up the coast of Lake Malawi, on the way to peninsular Cape Maclear",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Malawi",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": -14.472222,
+        "lng": 35.263889
+      }
+    },
+    {
+      "id": "nkhotakota",
+      "name": "Nkhotakota",
+      "category": "City in the country guide",
+      "neighborhood": "Malawi",
+      "description": "on the shores of Lake Malawi in the Central Region, is where the explorer David Livingston sat down with the Swahili Arab slave traders to attempt to negotiate an end to the slave trade. Nkhotakota was a slave entrepôt, from which slaves were ferried across Lake Malawi to the eastern shore to resume their travel over land to what is now the Tanzanian coast. Nkhotakota is a compact and fascinating town, old in its",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Malawi",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": -12.916667,
+        "lng": 34.3
+      }
+    },
+    {
+      "id": "zomba",
+      "name": "Zomba",
+      "category": "City in the country guide",
+      "neighborhood": "Malawi",
+      "description": "old colonial capital of Malawi noted for its British colonial architecture, the University of Malawi, and the remarkable Zomba Plateau which rises immediately west of the city",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Malawi",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": -15.385957,
+        "lng": 35.318801
+      }
+    },
+    {
+      "id": "cape_maclear",
+      "name": "Cape Maclear",
+      "category": "Region in the country guide",
+      "neighborhood": "Malawi",
+      "description": "laid back fishing village on the tip of a peninsula jutting out into the southern portion of Lake Malawi. The Cape has excellent, sandy beaches and crystal-clear water perfect for swimming, and is a favourite among backpackers, boaters, and sunseekers. This area, however, is known for having a high level of schistosomiasis and visitors should be well informed",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Malawi",
+        "region",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": -14.016667,
+        "lng": 34.85
+      }
+    },
+    {
+      "id": "likoma",
+      "name": "Likoma",
+      "category": "Region in the country guide",
+      "neighborhood": "Malawi",
+      "description": "and Chizumulu Islands - great aquatic life and a back door to Mozambique . These islands are only reachable to tourists by private boat or the public ferry which only runs 1-2 times each week and is the sole means by which locals can ship supplies to and from the islands; Thus, if you take the ferry to or from Nkhata Bay, purchase a deck or cabin ticket unless you want to be fully immersed in the typical way of life",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Malawi",
+        "region",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": -12.066667,
+        "lng": 34.733333
+      }
+    },
+    {
+      "id": "mua",
+      "name": "Mua",
+      "category": "Region in the country guide",
+      "neighborhood": "Malawi",
+      "description": "Mua is a village in the Dedza District of Malawi, close to the Dedza Plateau",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Malawi",
+        "region",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": -14.283611,
+        "lng": 34.510833
+      }
+    },
+    {
+      "id": "zomba_plateau",
+      "name": "Zomba Plateau",
+      "category": "Region in the country guide",
+      "neighborhood": "Malawi",
+      "description": "also called the Zomba Massif, is a mountain of the Shire Highlands in southern Malawi",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Malawi",
+        "region",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": -15.385957,
+        "lng": 35.318801
+      }
+    },
+    {
+      "id": "monkey_bay",
+      "name": "Monkey Bay",
+      "category": "Region in the country guide",
+      "neighborhood": "Malawi",
+      "description": "a popular large village as you head up the Lake Road from Mangochi toward Cape Maclear",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Malawi",
+        "region",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": -14.083333,
+        "lng": 34.916667
+      }
+    }
+  ],
+  "foods": [
+    {
+      "id": "nsima_sima",
+      "name": "Nsima/sima",
+      "category": "Local food",
+      "description": "with three relishes: rape and peanut (top left), cabbage (bottom left) and kapenta (bottom right)",
+      "where_to_try": "Look for Nsima/sima at restaurants and markets in Malawi; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country",
+      "image_asset": "assets/packages/guides/malawi/images/nsima_sima.webp",
+      "image_author": "Vicmwafu",
+      "image_license": "CC BY-SA 4.0",
+      "image_license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "image_source_url": "https://commons.wikimedia.org/wiki/File:Nsima.JPG",
+      "image_credit": "Vicmwafu, CC BY-SA 4.0; “Nsima.JPG” — https://commons.wikimedia.org/wiki/File:Nsima.JPG; license: https://creativecommons.org/licenses/by-sa/4.0"
+    },
+    {
+      "id": "kapenta",
+      "name": "kapenta",
+      "category": "Local food",
+      "description": "Nsima/sima with three relishes: rape and peanut (top left), cabbage (bottom left) and (bottom right)",
+      "where_to_try": "Look for kapenta at restaurants and markets in Malawi; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "relishes",
+      "name": "relishes",
+      "category": "Local food",
+      "description": "Traditional Malawian food revolves around one staple, maize , served in one form, nsima/sima (n'SEE-ma/SEE-ma). Nsima/Sima is basically a type of thick porridge, rolled into balls with your right hand and dipped into a variety of stews known as . Those who can afford them eat relishes of beef, chicken or fish, but the many who can't make do with beans, tiny dried fish ( usipa ), pumpkin leaves ( chibwabwa ) and",
+      "where_to_try": "Look for relishes at restaurants and markets in Malawi; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "usipa",
+      "name": "usipa",
+      "category": "Local food",
+      "description": "Traditional Malawian food revolves around one staple, maize , served in one form, nsima/sima (n'SEE-ma/SEE-ma). Nsima/Sima is basically a type of thick porridge, rolled into balls with your right hand and dipped into a variety of stews known as relishes . Those who can afford them eat relishes of beef, chicken or fish, but the many who can't make do with beans, tiny dried fish ( ), pumpkin leaves ( chibwabwa ) and",
+      "where_to_try": "Look for usipa at restaurants and markets in Malawi; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "chibwabwa",
+      "name": "chibwabwa",
+      "category": "Local food",
+      "description": "Traditional Malawian food revolves around one staple, maize , served in one form, nsima/sima (n'SEE-ma/SEE-ma). Nsima/Sima is basically a type of thick porridge, rolled into balls with your right hand and dipped into a variety of stews known as relishes . Those who can afford them eat relishes of beef, chicken or fish, but the many who can't make do with beans, tiny dried fish ( usipa ), pumpkin leaves ( ) and other",
+      "where_to_try": "Look for chibwabwa at restaurants and markets in Malawi; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "hygiene",
+      "name": "hygiene",
+      "category": "Local food",
+      "description": "Finally, in terms of outside the major cities, you are unlikely to find a proper washroom with running water. You will probably be given a bowl of water, a piece of soap, and a (damp) towel. Therefore, some travellers bring small bottles of anti-bacterial hand soap with them",
+      "where_to_try": "Look for hygiene at restaurants and markets in Malawi; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "nsima",
+      "name": "nsima",
+      "category": "Local food",
+      "description": "nsima is listed as a local food in the cited cuisine reference. Recipes and ingredients vary by region and cook.",
+      "where_to_try": "Ask at local restaurants or markets; availability varies by region and season.",
+      "dietary_notes": "Ingredients and cross-contact vary by recipe and venue. Ask staff about allergens and preparation.",
+      "source_id": "sky_mate_editorial"
+    },
+    {
+      "id": "chambo",
+      "name": "chambo",
+      "category": "Local food",
+      "description": "chambo is listed as a local food in the cited cuisine reference. Recipes and ingredients vary by region and cook.",
+      "where_to_try": "Ask at local restaurants or markets; availability varies by region and season.",
+      "dietary_notes": "Ingredients and cross-contact vary by recipe and venue. Ask staff about allergens and preparation.",
+      "source_id": "sky_mate_editorial"
+    }
+  ],
+  "phrases": [
+    {
+      "id": "phrase_c_ch",
+      "category": "Travel basics",
+      "english": "c, ch",
+      "translated": "like 'ch' in \"chip\"",
+      "phonetic": "without aspiration",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_hello",
+      "category": "Basics",
+      "english": "Hello",
+      "translated": "Moni",
+      "phonetic": "Moni",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_sir_or_mister",
+      "category": "Basics",
+      "english": "Sir (or) Mister",
+      "translated": "Abambo",
+      "phonetic": "Abambo",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_how_are_you",
+      "category": "Basics",
+      "english": "How are you?",
+      "translated": "Muli bwanji?",
+      "phonetic": "Muli bwanji?",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_fine_thank_you_and_you",
+      "category": "Basics",
+      "english": "Fine, thank you. (And you?)",
+      "translated": "Ndili bwino.",
+      "phonetic": "Kaya inu? [or] Kaya anzathu?",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_what_is_your_name",
+      "category": "Basics",
+      "english": "What is your name?",
+      "translated": "Dzina lanu ndani?/Dzina lanu ndi yani?",
+      "phonetic": "Dzina lanu ndani?/Dzina lanu ndi yani?",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_my_name_is",
+      "category": "Basics",
+      "english": "My name is ______",
+      "translated": "Dzina langa ndi ______",
+      "phonetic": "Dzina langa ndi ______",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_please",
+      "category": "Basics",
+      "english": "Please",
+      "translated": "Chonde",
+      "phonetic": "Chonde",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_thank_you",
+      "category": "Basics",
+      "english": "Thank you",
+      "translated": "Zikomo.",
+      "phonetic": "very common - ends most conversations",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_yes",
+      "category": "Basics",
+      "english": "Yes",
+      "translated": "Ee / Eya / Inde",
+      "phonetic": "can also mean \"indeed\"",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_truly_or_really",
+      "category": "Basics",
+      "english": "Truly (or) Really",
+      "translated": "Ndithu",
+      "phonetic": "Ndithu",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_thanks",
+      "category": "Basics",
+      "english": "Thanks",
+      "translated": "Zikomo",
+      "phonetic": "Zikomo",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    }
+  ],
+  "quizzes": [
+    {
+      "id": "malawi_country_quiz_v1",
+      "title": "Malawi Places and Phrases Quiz",
+      "difficulty": "easy",
+      "questions": [
+        {
+          "id": "malawi_q01",
+          "question": "Which destination is described this way: political capital of Malawi and the seat of government",
+          "options": [
+            "Lilongwe",
+            "Blantyre",
+            "Mzuzu",
+            "Karonga"
+          ],
+          "correct_index": 0,
+          "explanation": "Lilongwe: political capital of Malawi and the seat of government"
+        },
+        {
+          "id": "malawi_q02",
+          "question": "Which destination is described this way: economic capital and largest city with an interesting downtown, decent nightlife and music, a range of hotels from the elegant to resthouses, and a vibrant street and market culture",
+          "options": [
+            "Karonga",
+            "Blantyre",
+            "Mangochi",
+            "Nkhotakota"
+          ],
+          "correct_index": 1,
+          "explanation": "Blantyre: economic capital and largest city with an interesting downtown, decent nightlife and music, a range of hotels from the elegant to resthouses, and a vibrant street and market culture"
+        },
+        {
+          "id": "malawi_q03",
+          "question": "Which destination is described this way: the largest town in the North of Malawi. For most it's just a stop for cash and internet en route to or from Nkhata Bay or further south, and the Tanzanian border",
+          "options": [
+            "Karonga",
+            "Nkhotakota",
+            "Mzuzu",
+            "Zomba"
+          ],
+          "correct_index": 2,
+          "explanation": "Mzuzu: the largest town in the North of Malawi. For most it's just a stop for cash and internet en route to or from Nkhata Bay or further south, and the Tanzanian border"
+        },
+        {
+          "id": "malawi_q04",
+          "question": "Which destination is described this way: charming town not far from the intriguing Misuku Hills and a short distance from Lake Malawi and growing quickly since the 2009 opening of a uranium mine",
+          "options": [
+            "Mangochi",
+            "Nkhotakota",
+            "Cape Maclear",
+            "Karonga"
+          ],
+          "correct_index": 3,
+          "explanation": "Karonga: charming town not far from the intriguing Misuku Hills and a short distance from Lake Malawi and growing quickly since the 2009 opening of a uranium mine"
+        },
+        {
+          "id": "malawi_q05",
+          "question": "Which destination is described this way: medium-sized town, formerly known as Fort Johnston, and a jumping-off point for the resorts and hostels up the coast of Lake Malawi, on the way to peninsular Cape Maclear",
+          "options": [
+            "Mangochi",
+            "Nkhotakota",
+            "Zomba",
+            "Cape Maclear"
+          ],
+          "correct_index": 0,
+          "explanation": "Mangochi: medium-sized town, formerly known as Fort Johnston, and a jumping-off point for the resorts and hostels up the coast of Lake Malawi, on the way to peninsular Cape Maclear"
+        },
+        {
+          "id": "malawi_q06",
+          "question": "Which destination is described this way: on the shores of Lake Malawi in the Central Region, is where the explorer David Livingston sat down with the Swahili Arab slave traders to attempt to negotiate an end to the slave trade. Nkhotakota was a slave entrepôt, from which slaves were ferried across Lake Malawi to the eastern shore to resume their travel over land to what is now the Tanzanian coast. Nkhotakota is a compact and fascinating town, old in its",
+          "options": [
+            "Cape Maclear",
+            "Nkhotakota",
+            "Likoma",
+            "Mua"
+          ],
+          "correct_index": 1,
+          "explanation": "Nkhotakota: on the shores of Lake Malawi in the Central Region, is where the explorer David Livingston sat down with the Swahili Arab slave traders to attempt to negotiate an end to the slave trade. Nkhotakota was a slave entrepôt, from which slaves were ferried across Lake Malawi to the eastern shore to resume their travel over land to what is now the Tanzanian coast. Nkhotakota is a compact and fascinating town, old in its"
+        },
+        {
+          "id": "malawi_q07",
+          "question": "Which destination is described this way: old colonial capital of Malawi noted for its British colonial architecture, the University of Malawi, and the remarkable Zomba Plateau which rises immediately west of the city",
+          "options": [
+            "Cape Maclear",
+            "Mua",
+            "Zomba",
+            "Zomba Plateau"
+          ],
+          "correct_index": 2,
+          "explanation": "Zomba: old colonial capital of Malawi noted for its British colonial architecture, the University of Malawi, and the remarkable Zomba Plateau which rises immediately west of the city"
+        },
+        {
+          "id": "malawi_q08",
+          "question": "Which destination is described this way: laid back fishing village on the tip of a peninsula jutting out into the southern portion of Lake Malawi. The Cape has excellent, sandy beaches and crystal-clear water perfect for swimming, and is a favourite among backpackers, boaters, and sunseekers. This area, however, is known for having a high level of schistosomiasis and visitors should be well informed",
+          "options": [
+            "Likoma",
+            "Mua",
+            "Monkey Bay",
+            "Cape Maclear"
+          ],
+          "correct_index": 3,
+          "explanation": "Cape Maclear: laid back fishing village on the tip of a peninsula jutting out into the southern portion of Lake Malawi. The Cape has excellent, sandy beaches and crystal-clear water perfect for swimming, and is a favourite among backpackers, boaters, and sunseekers. This area, however, is known for having a high level of schistosomiasis and visitors should be well informed"
+        },
+        {
+          "id": "malawi_q09",
+          "question": "Which destination is described this way: and Chizumulu Islands - great aquatic life and a back door to Mozambique . These islands are only reachable to tourists by private boat or the public ferry which only runs 1-2 times each week and is the sole means by which locals can ship supplies to and from the islands; Thus, if you take the ferry to or from Nkhata Bay, purchase a deck or cabin ticket unless you want to be fully immersed in the typical way of life",
+          "options": [
+            "Likoma",
+            "Mua",
+            "Zomba Plateau",
+            "Monkey Bay"
+          ],
+          "correct_index": 0,
+          "explanation": "Likoma: and Chizumulu Islands - great aquatic life and a back door to Mozambique . These islands are only reachable to tourists by private boat or the public ferry which only runs 1-2 times each week and is the sole means by which locals can ship supplies to and from the islands; Thus, if you take the ferry to or from Nkhata Bay, purchase a deck or cabin ticket unless you want to be fully immersed in the typical way of life"
+        },
+        {
+          "id": "malawi_q10",
+          "question": "Which destination is described this way: Mua is a village in the Dedza District of Malawi, close to the Dedza Plateau",
+          "options": [
+            "Monkey Bay",
+            "Mua",
+            "Lilongwe",
+            "Blantyre"
+          ],
+          "correct_index": 1,
+          "explanation": "Mua: Mua is a village in the Dedza District of Malawi, close to the Dedza Plateau"
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "id": "fact_01",
+      "topic": "Country context",
+      "fact": "At the end of the 15th century, the Maravi Empire existed on the southwestern shores of Lake Malawi as a kingdom by the Chewa people. The slave trade was introduced in the 19th century when the Swahili-Arabs moved into the area to obtain slaves and ivory. One of the first Europeans to visit Malawi was Dr. David Livingstone, a Scottish missionary and explorer who was credited with a leading role"
+    },
+    {
+      "id": "fact_02",
+      "topic": "Country context",
+      "fact": "Established in 1891, the British protectorate of Nyasaland became the independent nation of Malawi on 6 July 1964. After three decades of one-party rule by Hastings Banda, the country held multi-party elections in 1994 under a provisional constitution, which took full effect the following year. National multi-party elections in 1999 and 2004 elected president Bingu wa Mutharika. When he died in"
+    },
+    {
+      "id": "fact_03",
+      "topic": "Country context",
+      "fact": "Much of Malawi is plateau, often reaching to 1,000 m (3,000 ft), and the temperature in these highlands is moderate, with the hottest period occurring during the autumn rainy season and the coolest and chilliest in winter. The hottest region in the country is the lower Shire River Valley well south of Blantyre. Temperatures along scenic Lake Malawi are generally warm, but with a cooling breeze,"
+    },
+    {
+      "id": "fact_04",
+      "topic": "Country context",
+      "fact": "Malawi's people are its greatest asset - friendly, welcoming, colourful and vibrant. It is impossible to visit and not to become engaged with the people, but there are now opportunities to spend time in real villages (including staying overnight) for a first-hand experience of the cultures, traditions and daily life. This is an option pretty much everywhere in Malawi, and one well worth taking"
+    },
+    {
+      "id": "fact_05",
+      "topic": "Country context",
+      "fact": "There's also much to see of Malawi's history, beginning with the pre-history remains of the Karonga district and the Stone Age rock paintings near Dedza. The Cultural & Museum Centre at Karonga is well worth a visit. Elsewhere, the colonial period is preserved in buildings dating from the David Livingstone era and the defeat of the Arab slave trade is well documented in the museums of Blantyre."
+    }
+  ],
+  "hotels": [
+    {
+      "id": "base_lilongwe",
+      "name": "Suggested base area: Lilongwe",
+      "neighborhood": "Lilongwe",
+      "tier": "Area suggestion, not a hotel listing",
+      "price_night": "Rates and availability vary by property; check providers directly.",
+      "description": "Lilongwe is one of the guide-listed cities to consider as a base. Compare location, transport and current reviews.",
+      "tips": "Verify current prices and availability with the property or booking provider."
+    },
+    {
+      "id": "base_blantyre",
+      "name": "Suggested base area: Blantyre",
+      "neighborhood": "Blantyre",
+      "tier": "Area suggestion, not a hotel listing",
+      "price_night": "Rates and availability vary by property; check providers directly.",
+      "description": "Blantyre is one of the guide-listed cities to consider as a base. Compare location, transport and current reviews.",
+      "tips": "Verify current prices and availability with the property or booking provider."
+    },
+    {
+      "id": "base_mzuzu",
+      "name": "Suggested base area: Mzuzu",
+      "neighborhood": "Mzuzu",
+      "tier": "Area suggestion, not a hotel listing",
+      "price_night": "Rates and availability vary by property; check providers directly.",
+      "description": "Mzuzu is one of the guide-listed cities to consider as a base. Compare location, transport and current reviews.",
+      "tips": "Verify current prices and availability with the property or booking provider."
+    }
+  ],
+  "airports": [],
+  "content_sources": [
+    {
+      "id": "wikivoyage_country",
+      "title": "Wikivoyage: Malawi country guide and revision history",
+      "publisher": "Wikivoyage contributors",
+      "url": "https://en.wikivoyage.org/wiki/Malawi",
+      "history_url": "https://en.wikivoyage.org/w/index.php?title=Malawi&action=history",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "changes_made": "Selected entries and descriptions were shortened and structured into an offline guide.",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "wikivoyage_phrasebook",
+      "title": "Wikivoyage phrasebook: Nyanja phrasebook",
+      "publisher": "Wikivoyage contributors",
+      "url": "https://en.wikivoyage.org/wiki/Nyanja_phrasebook",
+      "history_url": "https://en.wikivoyage.org/w/index.php?title=Nyanja_phrasebook&action=history",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "changes_made": "Selected phrasebook entries were shortened and structured for offline use.",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "image_lilongwe",
+      "title": "Wikimedia Commons image: Lilongwe Area 2.jpg",
+      "publisher": "Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:Lilongwe_Area_2.jpg",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "image_nsima_sima",
+      "title": "Wikimedia Commons image: Nsima.JPG",
+      "publisher": "Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:Nsima.JPG",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "country_metadata_reference",
+      "title": "CountryInfo and pycountry reference data",
+      "publisher": "CountryInfo contributors; pycountry contributors",
+      "url": "https://github.com/porimol/countryinfo",
+      "history_url": "https://github.com/porimol/countryinfo/commits/main",
+      "license": "CountryInfo MIT; ISO reference values from pycountry",
+      "changes_made": "Country currency code, language code and timezone fields copied from packaged reference data; confirm before travel."
+    },
+    {
+      "id": "sky_mate_editorial",
+      "title": "SkyMate editorial food entries",
+      "publisher": "SkyMate",
+      "changes_made": "Original short food guide entries; descriptions avoid venue, price and recipe claims.",
+      "checked_on": "2026-12-10"
+    }
+  ]
+}

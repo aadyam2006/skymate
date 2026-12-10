@@ -1,0 +1,734 @@
+{
+  "manifest": {
+    "package_id": "saudi_arabia_sa_v1",
+    "destination_id": "saudi_arabia",
+    "name": "Saudi Arabia",
+    "country": "Saudi Arabia",
+    "region": null,
+    "coverage_scope": "country",
+    "version": 3,
+    "schema_version": "1.0.0",
+    "created_at": "2026-12-10T00:00:00Z",
+    "size_bytes": 131072,
+    "checksum_sha256": "e2130e2a63776158bc35c63e8baee90c98c5d3eb029d5738e2e4fb3910c56752",
+    "checksum_file": "saudi_arabia_sa_v1.sqlite",
+    "capabilities": {
+      "offline_fts": true,
+      "offline_maps": true,
+      "audio_phrases": false
+    },
+    "content_license": "CC BY-SA 4.0 for reused Wikivoyage text; see content_sources for attribution and history links."
+  },
+  "overview": {
+    "tagline": "Saudi Arabia: country-wide travel guide",
+    "summary": "Saudi Arabia ( Arabic : السعودية, as-Suʿūdīyah ) is the quintessential Arab kingdom. Vast deserts, scorching heat, immense oil wealth, camel races, glitzy shopping malls, traditional souq markets – you can find every Arabian cliche you can think of and then some here. A deeply conservative country that was entirely closed off to (non-pilgrimage) tourism for decades, the government did a drastic policy U-turn in 2019 and has been trying to open up the country to the world and shed the country's straight-laced image, with mixed success",
+    "currency": {
+      "name": "Saudi Riyal",
+      "code": "SAR",
+      "symbol": "﷼",
+      "tipping_culture": "Tipping customs vary by service and region; check the bill and ask locally."
+    },
+    "language": "Arabic",
+    "timezone": "UTC+03:00",
+    "emergency_numbers": {},
+    "cultural_dos_and_donts": {
+      "dos": [
+        "Families — The basic unit of Saudi life, families consist of women accompanied by their mahram (legal male guardians) – father, brother, husband, uncle, nephew – and children",
+        "Single men (bachelors) — Men not accompanied by their families. Despite common use of the word \"bachelor\", it is irrelevant whether the man is married or not; a husband will dine in the bachelor section at lunch when he is alone and in the family section at",
+        "Single women — Women not accompanied by their families. Most of the facilities for families will admit single women, but they are not supposed to be allowed in the men's section. It is against the law for a woman to be accompanied anywhere by a man who is not",
+        "Be mindful of your personal appearance"
+      ],
+      "donts": [
+        "Saudis are indirect communicators . They are tempered by the need to save face, and they will avoid saying anything that could be construed as judgemental or negative. One's point is expressed in a roundabout way",
+        "Honor (saving face) is an important part of Saudi culture. You can be prosecuted for disparaging someone's honor, i.e., insulting, humiliating, making fun of, embarrassing, or making defamatory statements about someone in public or on social media. If you",
+        "Arab culture is very tribal, and family honor is very important to Saudis. Do not speak badly about someone's family member",
+        "Saudis respect their elders . Try not to do anything that would make an older person or an authority figure feel challenged, insulted, or embarrassed. Always address an older person respectfully"
+      ]
+    }
+  },
+  "landmarks": [
+    {
+      "id": "riyadh",
+      "name": "Riyadh",
+      "category": "City in the country guide",
+      "neighborhood": "Saudi Arabia",
+      "description": "( الرياض ) — the capital of and the largest city in the Kingdom",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Saudi Arabia",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 24.638333,
+        "lng": 46.715
+      },
+      "image_asset": "assets/packages/guides/saudi_arabia/images/riyadh.webp",
+      "image_author": "Hamza A. Durrani",
+      "image_license": "CC BY-SA 4.0",
+      "image_license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "image_source_url": "https://commons.wikimedia.org/wiki/File:Iskan_Riyadh.jpg",
+      "image_credit": "Hamza A. Durrani, CC BY-SA 4.0; “Iskan Riyadh.jpg” — https://commons.wikimedia.org/wiki/File:Iskan_Riyadh.jpg; license: https://creativecommons.org/licenses/by-sa/4.0"
+    },
+    {
+      "id": "abha",
+      "name": "Abha",
+      "category": "City in the country guide",
+      "neighborhood": "Saudi Arabia",
+      "description": "( أَبْهَا ) — a summer tourist mountain resort city in the southwest near the Yemeni border",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Saudi Arabia",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 18.216667,
+        "lng": 42.5
+      }
+    },
+    {
+      "id": "dhahran",
+      "name": "Dhahran",
+      "category": "City in the country guide",
+      "neighborhood": "Saudi Arabia",
+      "description": "( الظهران ) — the home of Saudi Aramco, the world's largest petroleum company",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Saudi Arabia",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 26.266667,
+        "lng": 50.15
+      }
+    },
+    {
+      "id": "jeddah",
+      "name": "Jeddah",
+      "category": "City in the country guide",
+      "neighborhood": "Saudi Arabia",
+      "description": "( جِدَّة ) — a large metropolitan city on the Red Sea, known for its distinctive coral houses in the old town",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Saudi Arabia",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 21.529167,
+        "lng": 39.161111
+      }
+    },
+    {
+      "id": "jubail",
+      "name": "Jubail",
+      "category": "City in the country guide",
+      "neighborhood": "Saudi Arabia",
+      "description": "( الجبيل ) — the largest industrial city in the kingdom. It contains two main sections: Jubail Industrial city (which is a run by the Royal Commission) and the old Jubail city",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Saudi Arabia",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 27,
+        "lng": 49.666667
+      }
+    },
+    {
+      "id": "mecca",
+      "name": "Mecca",
+      "category": "City in the country guide",
+      "neighborhood": "Saudi Arabia",
+      "description": "( مكة ) — the holiest city in Islam and commonly visited as part of the Hajj pilgrimage; off-limits to non-Muslims",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Saudi Arabia",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 21.4225,
+        "lng": 39.826111
+      }
+    },
+    {
+      "id": "medina",
+      "name": "Medina",
+      "category": "City in the country guide",
+      "neighborhood": "Saudi Arabia",
+      "description": "( المدينة ) — the resting place of the Prophet Muhammad, and the second holiest city in Islam",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Saudi Arabia",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 24.47,
+        "lng": 39.61
+      }
+    },
+    {
+      "id": "najran",
+      "name": "Najran",
+      "category": "City in the country guide",
+      "neighborhood": "Saudi Arabia",
+      "description": "( نجران ) — a Yemeni-influenced city with a remarkable fortress",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Saudi Arabia",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 17.4917,
+        "lng": 44.1322
+      }
+    },
+    {
+      "id": "ta_if",
+      "name": "Ta'if",
+      "category": "City in the country guide",
+      "neighborhood": "Saudi Arabia",
+      "description": "( اَلطَّائِفُ‎ ) — the unofficial summer capital of the Kingdom",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Saudi Arabia",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 21.266667,
+        "lng": 40.416667
+      }
+    },
+    {
+      "id": "empty_quarter",
+      "name": "Empty Quarter",
+      "category": "Region in the country guide",
+      "neighborhood": "Saudi Arabia",
+      "description": "( Rub' al Khali ) — one of the largest sand deserts on earth",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Saudi Arabia",
+        "region",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 20,
+        "lng": 50
+      }
+    },
+    {
+      "id": "hajj",
+      "name": "Hajj",
+      "category": "Region in the country guide",
+      "neighborhood": "Saudi Arabia",
+      "description": "the Muslim pilgrimage to Mecca",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Saudi Arabia",
+        "region",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 21.4225,
+        "lng": 39.826167
+      }
+    },
+    {
+      "id": "hegra",
+      "name": "Hegra",
+      "category": "Region in the country guide",
+      "neighborhood": "Saudi Arabia",
+      "description": "( Madain Saleh ) — Ruined Nabataean city similar to Petra , a UNESCO World Heritage Site",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Saudi Arabia",
+        "region",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 26.814167,
+        "lng": 37.9475
+      }
+    }
+  ],
+  "foods": [
+    {
+      "id": "mandi",
+      "name": "Mandi",
+      "category": "Local food",
+      "description": "Chicken or mutton cooked with rice in a pot suspended above a fire. Most popular in the south near the Yemeni border",
+      "where_to_try": "Look for Mandi at restaurants and markets in Saudi Arabia; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country",
+      "image_asset": "assets/packages/guides/saudi_arabia/images/mandi.webp",
+      "image_author": "Gannu03",
+      "image_license": "CC BY-SA 4.0",
+      "image_license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "image_source_url": "https://commons.wikimedia.org/wiki/File:Mandi_town_2.jpg",
+      "image_credit": "Gannu03, CC BY-SA 4.0; “Mandi town 2.jpg” — https://commons.wikimedia.org/wiki/File:Mandi_town_2.jpg; license: https://creativecommons.org/licenses/by-sa/4.0"
+    },
+    {
+      "id": "kabsa",
+      "name": "Kabsa",
+      "category": "Local food",
+      "description": "the national dish of Saudi Arabia, made with basmati rice, meat, vegetables and spices. It is usually topped with meat",
+      "where_to_try": "Look for Kabsa at restaurants and markets in Saudi Arabia; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "al_baik",
+      "name": "Al-Baik",
+      "category": "Local food",
+      "description": "fried chicken, in Jeddah, Mecca, Medina, Taif and Riyadh",
+      "where_to_try": "Look for Al-Baik at restaurants and markets in Saudi Arabia; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "baak",
+      "name": "Baak",
+      "category": "Local food",
+      "description": "Pizza (thin crust and quite good), fried chicken, lasagna, sandwiches",
+      "where_to_try": "Look for Baak at restaurants and markets in Saudi Arabia; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "hamburgini",
+      "name": "Hamburgini",
+      "category": "Local food",
+      "description": "Popular Saudi-owned Burger chain",
+      "where_to_try": "Look for Hamburgini at restaurants and markets in Saudi Arabia; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "house_of_donuts",
+      "name": "House of Donuts",
+      "category": "Local food",
+      "description": "\"The Finest American Pastries\", a chain started by Saudi students who studied in America",
+      "where_to_try": "Look for House of Donuts at restaurants and markets in Saudi Arabia; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "abo_zaed",
+      "name": "Abo Zaed",
+      "category": "Local food",
+      "description": "Saudi traditional food",
+      "where_to_try": "Look for Abo Zaed at restaurants and markets in Saudi Arabia; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "mata",
+      "name": "mata",
+      "category": "Local food",
+      "description": "mata is listed as a local food in the cited cuisine reference. Recipes and ingredients vary by region and cook.",
+      "where_to_try": "Ask at local restaurants or markets; availability varies by region and season.",
+      "dietary_notes": "Ingredients and cross-contact vary by recipe and venue. Ask staff about allergens and preparation.",
+      "source_id": "wikipedia_cuisine"
+    }
+  ],
+  "phrases": [
+    {
+      "id": "phrase_hello_informal",
+      "category": "Basics",
+      "english": "Hello (informal)",
+      "translated": "سَلاَم ( salām ) , مَرْحَبًا",
+      "phonetic": "( salām )",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_peace_be_with_you_formal",
+      "category": "Basics",
+      "english": "Peace be with you. (formal)",
+      "translated": "السَّلَامُ عَلَيْكُمْ",
+      "phonetic": "( 'as-salaamu 'alaikum )",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_how_are_you",
+      "category": "Basics",
+      "english": "How are you?",
+      "translated": "كيف حالك؟ kayfa haalak? (male singular) kayfa haalik? (female singular) kayfa haalukum?",
+      "phonetic": "kayfa haalak? (male singular)",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_leave_me_alone",
+      "category": "Problems",
+      "english": "Leave me alone",
+      "translated": "اتركني / اتركيني utrukni (to a male) / utrukiini",
+      "phonetic": "utrukni",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_turn_left",
+      "category": "Transportation",
+      "english": "Turn left",
+      "translated": "لف يسار lif yassar",
+      "phonetic": "لف يسار lif yassar",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_turn_right",
+      "category": "Transportation",
+      "english": "Turn right",
+      "translated": "لف يمين lif yameen",
+      "phonetic": "لف يمين lif yameen",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_straight_ahead",
+      "category": "Transportation",
+      "english": "straight ahead",
+      "translated": "على طول Ala Tool (Egyptian) or illal amaama الى الامام; dughri (Jordan); quduman",
+      "phonetic": "general",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_wait_or_stay",
+      "category": "Transportation",
+      "english": "Wait or Stay",
+      "translated": "انتظر",
+      "phonetic": "intadhir",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_show_me",
+      "category": "Transportation",
+      "english": "Show me",
+      "translated": "ارني",
+      "phonetic": "areni",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_to_or_at_a_place",
+      "category": "Transportation",
+      "english": "to or at ( a place )",
+      "translated": "الى ilah",
+      "phonetic": "الى ilah",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_wait_one_minute",
+      "category": "Transportation",
+      "english": "Wait one minute",
+      "translated": "إنتظر دقيقه واحده intadhir daqeeqa waaheda",
+      "phonetic": "إنتظر دقيقه واحده intadhir daqeeqa waaheda",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_just_a_moment",
+      "category": "Transportation",
+      "english": "Just a moment",
+      "translated": "لحظة /laH-dha",
+      "phonetic": "لحظة /laH-dha",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    }
+  ],
+  "quizzes": [
+    {
+      "id": "saudi_arabia_country_quiz_v1",
+      "title": "Saudi Arabia Places and Phrases Quiz",
+      "difficulty": "easy",
+      "questions": [
+        {
+          "id": "saudi_arabia_q01",
+          "question": "Which destination is described this way: ( الرياض ) — the capital of and the largest city in the Kingdom",
+          "options": [
+            "Riyadh",
+            "Abha",
+            "Dhahran",
+            "Jeddah"
+          ],
+          "correct_index": 0,
+          "explanation": "Riyadh: ( الرياض ) — the capital of and the largest city in the Kingdom"
+        },
+        {
+          "id": "saudi_arabia_q02",
+          "question": "Which destination is described this way: ( أَبْهَا ) — a summer tourist mountain resort city in the southwest near the Yemeni border",
+          "options": [
+            "Jeddah",
+            "Abha",
+            "Jubail",
+            "Mecca"
+          ],
+          "correct_index": 1,
+          "explanation": "Abha: ( أَبْهَا ) — a summer tourist mountain resort city in the southwest near the Yemeni border"
+        },
+        {
+          "id": "saudi_arabia_q03",
+          "question": "Which destination is described this way: ( الظهران ) — the home of Saudi Aramco, the world's largest petroleum company",
+          "options": [
+            "Jeddah",
+            "Mecca",
+            "Dhahran",
+            "Medina"
+          ],
+          "correct_index": 2,
+          "explanation": "Dhahran: ( الظهران ) — the home of Saudi Aramco, the world's largest petroleum company"
+        },
+        {
+          "id": "saudi_arabia_q04",
+          "question": "Which destination is described this way: ( جِدَّة ) — a large metropolitan city on the Red Sea, known for its distinctive coral houses in the old town",
+          "options": [
+            "Jubail",
+            "Mecca",
+            "Najran",
+            "Jeddah"
+          ],
+          "correct_index": 3,
+          "explanation": "Jeddah: ( جِدَّة ) — a large metropolitan city on the Red Sea, known for its distinctive coral houses in the old town"
+        },
+        {
+          "id": "saudi_arabia_q05",
+          "question": "Which destination is described this way: ( الجبيل ) — the largest industrial city in the kingdom. It contains two main sections: Jubail Industrial city (which is a run by the Royal Commission) and the old Jubail city",
+          "options": [
+            "Jubail",
+            "Mecca",
+            "Medina",
+            "Najran"
+          ],
+          "correct_index": 0,
+          "explanation": "Jubail: ( الجبيل ) — the largest industrial city in the kingdom. It contains two main sections: Jubail Industrial city (which is a run by the Royal Commission) and the old Jubail city"
+        },
+        {
+          "id": "saudi_arabia_q06",
+          "question": "Which destination is described this way: ( مكة ) — the holiest city in Islam and commonly visited as part of the Hajj pilgrimage; off-limits to non-Muslims",
+          "options": [
+            "Najran",
+            "Mecca",
+            "Ta'if",
+            "Empty Quarter"
+          ],
+          "correct_index": 1,
+          "explanation": "Mecca: ( مكة ) — the holiest city in Islam and commonly visited as part of the Hajj pilgrimage; off-limits to non-Muslims"
+        },
+        {
+          "id": "saudi_arabia_q07",
+          "question": "Which destination is described this way: ( المدينة ) — the resting place of the Prophet Muhammad, and the second holiest city in Islam",
+          "options": [
+            "Najran",
+            "Empty Quarter",
+            "Medina",
+            "Hajj"
+          ],
+          "correct_index": 2,
+          "explanation": "Medina: ( المدينة ) — the resting place of the Prophet Muhammad, and the second holiest city in Islam"
+        },
+        {
+          "id": "saudi_arabia_q08",
+          "question": "Which destination is described this way: ( نجران ) — a Yemeni-influenced city with a remarkable fortress",
+          "options": [
+            "Ta'if",
+            "Empty Quarter",
+            "Hegra",
+            "Najran"
+          ],
+          "correct_index": 3,
+          "explanation": "Najran: ( نجران ) — a Yemeni-influenced city with a remarkable fortress"
+        },
+        {
+          "id": "saudi_arabia_q09",
+          "question": "Which destination is described this way: ( اَلطَّائِفُ‎ ) — the unofficial summer capital of the Kingdom",
+          "options": [
+            "Ta'if",
+            "Empty Quarter",
+            "Hajj",
+            "Hegra"
+          ],
+          "correct_index": 0,
+          "explanation": "Ta'if: ( اَلطَّائِفُ‎ ) — the unofficial summer capital of the Kingdom"
+        },
+        {
+          "id": "saudi_arabia_q10",
+          "question": "Which destination is described this way: ( Rub' al Khali ) — one of the largest sand deserts on earth",
+          "options": [
+            "Hegra",
+            "Empty Quarter",
+            "Riyadh",
+            "Abha"
+          ],
+          "correct_index": 1,
+          "explanation": "Empty Quarter: ( Rub' al Khali ) — one of the largest sand deserts on earth"
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "id": "fact_01",
+      "topic": "Country context",
+      "fact": "Saudi Arabia is officially known as the Kingdom of Saudi Arabia ( المملكة العربية السعودية , al-Mamlakah al-ʿArabīyah as-Suʿūdīyah ). The country takes its name from the House of Saud, the ruling royal family that has dominated the country's political landscape for more than three centuries. One of the world's few remaining absolute monarchs, the King of Saudi Arabia wields enormous political"
+    },
+    {
+      "id": "fact_02",
+      "topic": "Country context",
+      "fact": "The first Saudi state was founded by Muhammad bin Saud Al Muqrin in 1727, in the town of Diriyah , today on the northwest outskirts of the capital Riyadh . In 1744, Muhammad bin Saud formed a political alliance with Muhammad ibn Abd al-Wahhab, the founder of the Wahhabi school of Sunni Islam, in which Wahhabi Islam was made the state religion, in exchange for the religious endorsement of the Saud"
+    },
+    {
+      "id": "fact_03",
+      "topic": "Country context",
+      "fact": "The Saud family were sheikhs of Nejd, the area around Riyadh, but were driven out by a neighboring dynasty, hiding with their relatives, the emirs of Kuwait. Then in 1902, young Abd al-Aziz Ibn Saud and a few dozen lads rode out to raid their home territory. As it turned out, the invaders had been ruling badly, so many locals joined them. They not only re-captured Riyadh, but also much of the"
+    },
+    {
+      "id": "fact_04",
+      "topic": "Country context",
+      "fact": "After that, Abdul Aziz spent the next 30 years trying to unify the Arabian Peninsula. The area united under him became known as Saudi Arabia"
+    },
+    {
+      "id": "fact_05",
+      "topic": "Country context",
+      "fact": "In the 1930s, the discovery of oil transformed the country, and Saudi Arabia became a key U.S. ally in the Middle East in 1933. Saudi Arabia's oil wealth was instrumental to the Allied victory in World War II , as the Saudis were able to keep the American military well-stocked with fuel. Following Iraq's invasion of Kuwait in 1990, Saudi Arabia accepted the Kuwaiti royal family and 400,000"
+    },
+    {
+      "id": "fact_06",
+      "topic": "Country context",
+      "fact": "Relations with neighboring Iran have been tense ever since the Islamic Revolution of 1979, due in part to historical tensions between Sunni and Shia Muslims, with Saudi Arabia often seen as the unofficial leader of the Sunni world, and Iran often seen as the unofficial leader of the Shia world. Both countries have often supported opposing sides in various proxy wars in the Middle East, most"
+    },
+    {
+      "id": "fact_07",
+      "topic": "Country context",
+      "fact": "After decades of stagnation under ossified octogenarian kings, the Saudi political scene underwent an earthquake in 2017 when Crown Prince Mohammed bin Salman (\"MBS\"), only 32 years old at the time, became the country's de facto ruler and started shaking things up. On one hand, societal mores loosened up with the religious police put on a tight leash, women allowed to drive, cinemas allowed to"
+    },
+    {
+      "id": "fact_08",
+      "topic": "Country context",
+      "fact": "In 2023, Saudi Arabia agreed to restore diplomatic relations with Iran in a landmark deal brokered by China. This rapprochement has raised hopes that the numerous proxy wars between Saudi Arabia and Iran in the Middle East may be contained"
+    }
+  ],
+  "hotels": [
+    {
+      "id": "base_riyadh",
+      "name": "Suggested base area: Riyadh",
+      "neighborhood": "Riyadh",
+      "tier": "Area suggestion, not a hotel listing",
+      "price_night": "Rates and availability vary by property; check providers directly.",
+      "description": "Riyadh is one of the guide-listed cities to consider as a base. Compare location, transport and current reviews.",
+      "tips": "Verify current prices and availability with the property or booking provider."
+    },
+    {
+      "id": "base_abha",
+      "name": "Suggested base area: Abha",
+      "neighborhood": "Abha",
+      "tier": "Area suggestion, not a hotel listing",
+      "price_night": "Rates and availability vary by property; check providers directly.",
+      "description": "Abha is one of the guide-listed cities to consider as a base. Compare location, transport and current reviews.",
+      "tips": "Verify current prices and availability with the property or booking provider."
+    },
+    {
+      "id": "base_dhahran",
+      "name": "Suggested base area: Dhahran",
+      "neighborhood": "Dhahran",
+      "tier": "Area suggestion, not a hotel listing",
+      "price_night": "Rates and availability vary by property; check providers directly.",
+      "description": "Dhahran is one of the guide-listed cities to consider as a base. Compare location, transport and current reviews.",
+      "tips": "Verify current prices and availability with the property or booking provider."
+    }
+  ],
+  "airports": [],
+  "content_sources": [
+    {
+      "id": "wikivoyage_country",
+      "title": "Wikivoyage: Saudi Arabia country guide and revision history",
+      "publisher": "Wikivoyage contributors",
+      "url": "https://en.wikivoyage.org/wiki/Saudi_Arabia",
+      "history_url": "https://en.wikivoyage.org/w/index.php?title=Saudi_Arabia&action=history",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "changes_made": "Selected entries and descriptions were shortened and structured into an offline guide.",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "wikivoyage_phrasebook",
+      "title": "Wikivoyage phrasebook: Arabic phrasebook",
+      "publisher": "Wikivoyage contributors",
+      "url": "https://en.wikivoyage.org/wiki/Arabic_phrasebook",
+      "history_url": "https://en.wikivoyage.org/w/index.php?title=Arabic_phrasebook&action=history",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "changes_made": "Selected phrasebook entries were shortened and structured for offline use.",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "image_riyadh",
+      "title": "Wikimedia Commons image: Iskan Riyadh.jpg",
+      "publisher": "Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:Iskan_Riyadh.jpg",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "image_mandi",
+      "title": "Wikimedia Commons image: Mandi town 2.jpg",
+      "publisher": "Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:Mandi_town_2.jpg",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "country_metadata_reference",
+      "title": "CountryInfo and pycountry reference data",
+      "publisher": "CountryInfo contributors; pycountry contributors",
+      "url": "https://github.com/porimol/countryinfo",
+      "history_url": "https://github.com/porimol/countryinfo/commits/main",
+      "license": "CountryInfo MIT; ISO reference values from pycountry",
+      "changes_made": "Country currency code, language code and timezone fields copied from packaged reference data; confirm before travel."
+    },
+    {
+      "id": "wikipedia_cuisine",
+      "title": "Wikipedia: Saudi Arabian cuisine",
+      "publisher": "Wikipedia contributors",
+      "url": "https://en.wikipedia.org/wiki/Saudi_Arabian_cuisine",
+      "history_url": "https://en.wikipedia.org/w/index.php?title=Saudi_Arabian_cuisine&action=history",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "changes_made": "Selected local dish names were structured for the offline guide.",
+      "checked_on": "2026-12-10"
+    }
+  ]
+}

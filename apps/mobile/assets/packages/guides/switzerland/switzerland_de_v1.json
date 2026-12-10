@@ -1,0 +1,842 @@
+{
+  "manifest": {
+    "package_id": "switzerland_de_v1",
+    "destination_id": "switzerland",
+    "name": "Switzerland",
+    "country": "Switzerland",
+    "version": 3,
+    "schema_version": "1.0.0",
+    "created_at": "2026-12-10T00:00:00Z",
+    "size_bytes": 126976,
+    "checksum_sha256": "38c11bd1c74157e6030fd88a01c5262b2acf61d5ad7eda71a0ad99561e1fa9a6",
+    "checksum_file": "switzerland_de_v1.sqlite",
+    "coverage_scope": "country",
+    "capabilities": {
+      "offline_fts": true,
+      "offline_maps": true,
+      "audio_phrases": false
+    }
+  },
+  "overview": {
+    "tagline": "Four language regions, precise rail travel and high Alpine landscapes.",
+    "summary": "Country-level starter guide to Switzerland, spanning German-, French- and Italian-speaking regions and the Alps. Switzerland is multilingual and regional experiences vary; check local language, transport and weather. Mountain conditions can change rapidly. Check trail, lift and rail notices, and plan connections with current Swiss Federal Railways information.",
+    "currency": {
+      "name": "Swiss franc",
+      "code": "CHF",
+      "symbol": "CHF",
+      "tipping_culture": "Service is generally included; tipping is optional. Rounding up for good service is discretionary."
+    },
+    "language": "German, French, Italian and Romansh are national languages, with regional use varying. This phrase guide uses standard Swiss German; use local language greetings where appropriate.",
+    "timezone": "Central European Time with seasonal daylight saving.",
+    "emergency_numbers": {
+      "national_emergency": "112 general; 117 police; 118 fire; 144 ambulance",
+      "note": "112 is the general emergency number."
+    },
+    "getting_around": "Rail and public transit connect cities and mountain regions. Check SBB schedules, platform changes, reservation rules and seasonal mountain services.",
+    "travel_permits": "Entry requirements depend on nationality; check current Swiss and Schengen guidance. Mountain routes, cable cars and attractions may close seasonally or for weather.",
+    "cultural_dos_and_donts": {
+      "dos": [
+        "Check local language and transit information by region.",
+        "Check mountain weather, trail and cable-car status.",
+        "Use marked routes and pack out waste.",
+        "Ask about allergens; cheese and nut products are common."
+      ],
+      "donts": [
+        "Do not leave marked trails in Alpine terrain.",
+        "Do not assume all regions use the same language.",
+        "Do not rely on old rail or mountain-service schedules."
+      ]
+    }
+  },
+  "landmarks": [
+    {
+      "id": "ch_bern",
+      "name": "Old City of Bern",
+      "category": "UNESCO historic city",
+      "description": "Arcaded streets and medieval urban plan in the Swiss capital.",
+      "neighborhood": "Bern",
+      "coordinates": {
+        "lat": 46.948,
+        "lng": 7.447
+      },
+      "estimated_duration_hours": 4,
+      "tips": [
+        "Check current transport, weather and seasonal opening information.",
+        "Respect protected Alpine routes and local visitor rules."
+      ],
+      "tags": [
+        "Bern",
+        "UNESCO historic city"
+      ],
+      "source_id": "unesco",
+      "image_asset": "assets/packages/guides/switzerland/images/ch_bern.webp",
+      "image_author": "Geri340",
+      "image_license": "CC BY-SA 3.0",
+      "image_license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "image_source_url": "https://commons.wikimedia.org/wiki/File:Bern_in_Winter_02.JPG",
+      "image_credit": "Geri340, CC BY-SA 3.0; “Bern in Winter 02.JPG” — https://commons.wikimedia.org/wiki/File:Bern_in_Winter_02.JPG; license: https://creativecommons.org/licenses/by-sa/3.0"
+    },
+    {
+      "id": "ch_zurich",
+      "name": "Zurich old town and lakefront",
+      "category": "City and lake",
+      "description": "Historic lanes, museums and a lakefront in Switzerland’s largest city.",
+      "neighborhood": "Zurich",
+      "coordinates": {
+        "lat": 47.376,
+        "lng": 8.541
+      },
+      "estimated_duration_hours": 4,
+      "tips": [
+        "Check current transport, weather and seasonal opening information.",
+        "Respect protected Alpine routes and local visitor rules."
+      ],
+      "tags": [
+        "Zurich",
+        "City and lake"
+      ],
+      "source_id": "tourism"
+    },
+    {
+      "id": "ch_lucerne",
+      "name": "Lucerne and Chapel Bridge",
+      "category": "Historic city",
+      "description": "Lakeside city with a medieval wooden bridge and mountain connections.",
+      "neighborhood": "Lucerne",
+      "coordinates": {
+        "lat": 47.05,
+        "lng": 8.309
+      },
+      "estimated_duration_hours": 4,
+      "tips": [
+        "Check current transport, weather and seasonal opening information.",
+        "Respect protected Alpine routes and local visitor rules."
+      ],
+      "tags": [
+        "Lucerne",
+        "Historic city"
+      ],
+      "source_id": "tourism"
+    },
+    {
+      "id": "ch_jungfrau_aletsch",
+      "name": "Swiss Alps Jungfrau-Aletsch",
+      "category": "UNESCO Alpine landscape",
+      "description": "High Alpine landscape with glaciers, peaks and protected natural areas.",
+      "neighborhood": "Valais / Bern",
+      "coordinates": {
+        "lat": 46.55,
+        "lng": 8
+      },
+      "estimated_duration_hours": 4,
+      "tips": [
+        "Check current transport, weather and seasonal opening information.",
+        "Respect protected Alpine routes and local visitor rules."
+      ],
+      "tags": [
+        "Valais / Bern",
+        "UNESCO Alpine landscape"
+      ],
+      "source_id": "unesco"
+    },
+    {
+      "id": "ch_zermatt",
+      "name": "Zermatt and Matterhorn views",
+      "category": "Alpine village",
+      "description": "Car-free mountain village and gateway to high Alpine routes and viewpoints.",
+      "neighborhood": "Valais",
+      "coordinates": {
+        "lat": 46.02,
+        "lng": 7.75
+      },
+      "estimated_duration_hours": 4,
+      "tips": [
+        "Check current transport, weather and seasonal opening information.",
+        "Respect protected Alpine routes and local visitor rules."
+      ],
+      "tags": [
+        "Valais",
+        "Alpine village"
+      ],
+      "source_id": "tourism"
+    },
+    {
+      "id": "ch_geneva",
+      "name": "Geneva lakefront",
+      "category": "City and lake",
+      "description": "French-speaking city on Lake Geneva with international institutions and museums.",
+      "neighborhood": "Geneva",
+      "coordinates": {
+        "lat": 46.204,
+        "lng": 6.143
+      },
+      "estimated_duration_hours": 4,
+      "tips": [
+        "Check current transport, weather and seasonal opening information.",
+        "Respect protected Alpine routes and local visitor rules."
+      ],
+      "tags": [
+        "Geneva",
+        "City and lake"
+      ],
+      "source_id": "tourism"
+    },
+    {
+      "id": "ch_lavaux",
+      "name": "Lavaux Vineyard Terraces",
+      "category": "UNESCO cultural landscape",
+      "description": "Terraced vineyards above Lake Geneva, shaped by centuries of cultivation.",
+      "neighborhood": "Vaud",
+      "coordinates": {
+        "lat": 46.493,
+        "lng": 6.747
+      },
+      "estimated_duration_hours": 4,
+      "tips": [
+        "Check current transport, weather and seasonal opening information.",
+        "Respect protected Alpine routes and local visitor rules."
+      ],
+      "tags": [
+        "Vaud",
+        "UNESCO cultural landscape"
+      ],
+      "source_id": "unesco"
+    },
+    {
+      "id": "ch_lugano",
+      "name": "Lugano",
+      "category": "Lakeside city",
+      "description": "Italian-speaking city with lakeside promenades and nearby mountain trails.",
+      "neighborhood": "Ticino",
+      "coordinates": {
+        "lat": 46.003,
+        "lng": 8.952
+      },
+      "estimated_duration_hours": 4,
+      "tips": [
+        "Check current transport, weather and seasonal opening information.",
+        "Respect protected Alpine routes and local visitor rules."
+      ],
+      "tags": [
+        "Ticino",
+        "Lakeside city"
+      ],
+      "source_id": "tourism"
+    },
+    {
+      "id": "ch_st_gallen",
+      "name": "Abbey of St Gall",
+      "category": "UNESCO abbey",
+      "description": "Historic abbey complex with a renowned library and cathedral.",
+      "neighborhood": "St Gallen",
+      "coordinates": {
+        "lat": 47.423,
+        "lng": 9.377
+      },
+      "estimated_duration_hours": 4,
+      "tips": [
+        "Check current transport, weather and seasonal opening information.",
+        "Respect protected Alpine routes and local visitor rules."
+      ],
+      "tags": [
+        "St Gallen",
+        "UNESCO abbey"
+      ],
+      "source_id": "unesco"
+    },
+    {
+      "id": "ch_bellinzona",
+      "name": "Castles of Bellinzona",
+      "category": "UNESCO fortifications",
+      "description": "Three medieval castles and defensive walls above the Ticino city.",
+      "neighborhood": "Ticino",
+      "coordinates": {
+        "lat": 46.195,
+        "lng": 9.024
+      },
+      "estimated_duration_hours": 4,
+      "tips": [
+        "Check current transport, weather and seasonal opening information.",
+        "Respect protected Alpine routes and local visitor rules."
+      ],
+      "tags": [
+        "Ticino",
+        "UNESCO fortifications"
+      ],
+      "source_id": "unesco"
+    },
+    {
+      "id": "ch_rhine_falls",
+      "name": "Rhine Falls",
+      "category": "Waterfall",
+      "description": "Large waterfall near Schaffhausen with viewing points and boat services in season.",
+      "neighborhood": "Schaffhausen",
+      "coordinates": {
+        "lat": 47.677,
+        "lng": 8.615
+      },
+      "estimated_duration_hours": 4,
+      "tips": [
+        "Check current transport, weather and seasonal opening information.",
+        "Respect protected Alpine routes and local visitor rules."
+      ],
+      "tags": [
+        "Schaffhausen",
+        "Waterfall"
+      ],
+      "source_id": "tourism"
+    },
+    {
+      "id": "ch_la_chaux_de_fonds",
+      "name": "La Chaux-de-Fonds",
+      "category": "UNESCO watchmaking town",
+      "description": "Urban landscape shaped by the Swiss watchmaking industry.",
+      "neighborhood": "Neuchâtel",
+      "coordinates": {
+        "lat": 47.104,
+        "lng": 6.826
+      },
+      "estimated_duration_hours": 4,
+      "tips": [
+        "Check current transport, weather and seasonal opening information.",
+        "Respect protected Alpine routes and local visitor rules."
+      ],
+      "tags": [
+        "Neuchâtel",
+        "UNESCO watchmaking town"
+      ],
+      "source_id": "unesco"
+    }
+  ],
+  "foods": [
+    {
+      "id": "ch_fondue",
+      "name": "Cheese fondue",
+      "category": "Main dish",
+      "description": "Melted cheese shared from a pot and eaten with bread.",
+      "where_to_try": "Mountain restaurants and city eateries",
+      "dietary_notes": "Contains dairy; often includes alcohol. Ask about ingredients.",
+      "source_id": "food",
+      "image_asset": "assets/packages/guides/switzerland/images/ch_fondue.webp",
+      "image_author": "EquatorialSky at English Wikipedia",
+      "image_license": "Public domain",
+      "image_license_url": "https://commons.wikimedia.org/wiki/File:Full_cheese_fondue_set_-_in_Switzerland.JPG",
+      "image_source_url": "https://commons.wikimedia.org/wiki/File:Full_cheese_fondue_set_-_in_Switzerland.JPG",
+      "image_credit": "EquatorialSky at English Wikipedia, Public domain; “Full cheese fondue set - in Switzerland.JPG” — https://commons.wikimedia.org/wiki/File:Full_cheese_fondue_set_-_in_Switzerland.JPG; license: https://commons.wikimedia.org/wiki/File:Full_cheese_fondue_set_-_in_Switzerland.JPG"
+    },
+    {
+      "id": "ch_raclette",
+      "name": "Raclette",
+      "category": "Cheese dish",
+      "description": "Melted raclette cheese served with potatoes and accompaniments.",
+      "where_to_try": "Alpine restaurants",
+      "dietary_notes": "Contains dairy; sides vary.",
+      "source_id": "food"
+    },
+    {
+      "id": "ch_rosti",
+      "name": "Rösti",
+      "category": "Potato dish",
+      "description": "Crisp grated-potato cake with regional variations and toppings.",
+      "where_to_try": "Restaurants across Switzerland",
+      "dietary_notes": "Often dairy; toppings may include meat or egg.",
+      "source_id": "food"
+    },
+    {
+      "id": "ch_geschnetzeltes",
+      "name": "Zürcher Geschnetzeltes",
+      "category": "Meat dish",
+      "description": "Sliced veal in a creamy sauce, commonly served with rösti.",
+      "where_to_try": "Zurich restaurants",
+      "dietary_notes": "Contains veal and dairy; sauces vary.",
+      "source_id": "food"
+    },
+    {
+      "id": "ch_aelplermagronen",
+      "name": "Älplermagronen",
+      "category": "Pasta dish",
+      "description": "Alpine macaroni with potatoes, cheese, cream and often fried onions.",
+      "where_to_try": "Mountain inns",
+      "dietary_notes": "Contains wheat and dairy.",
+      "source_id": "food"
+    },
+    {
+      "id": "ch_bundner_nusstorte",
+      "name": "Bündner Nusstorte",
+      "category": "Pastry",
+      "description": "Caramelized walnut tart associated with Graubünden.",
+      "where_to_try": "Bakeries in Graubünden",
+      "dietary_notes": "Contains walnuts, wheat and dairy.",
+      "source_id": "food"
+    },
+    {
+      "id": "ch_basler_laeckerli",
+      "name": "Basler Läckerli",
+      "category": "Spiced biscuit",
+      "description": "Chewy Basel biscuit with honey, spices, candied peel and icing.",
+      "where_to_try": "Basel bakeries",
+      "dietary_notes": "Contains wheat, honey and often nuts.",
+      "source_id": "food"
+    },
+    {
+      "id": "ch_chocolate",
+      "name": "Swiss chocolate",
+      "category": "Confectionery",
+      "description": "Chocolate made by Swiss producers in many styles and recipes.",
+      "where_to_try": "Chocolate shops and grocery stores",
+      "dietary_notes": "Allergens may include dairy, nuts and soy; check labels.",
+      "source_id": "food"
+    },
+    {
+      "id": "ch_polenta_ticinese",
+      "name": "Polenta ticinese",
+      "category": "Polenta dish",
+      "description": "Cornmeal dish associated with Italian-speaking Ticino, served with regional accompaniments.",
+      "where_to_try": "Ticino grotto restaurants",
+      "dietary_notes": "Usually corn-based; toppings and stock vary.",
+      "source_id": "food"
+    },
+    {
+      "id": "ch_birchermuesli",
+      "name": "Birchermüesli",
+      "category": "Breakfast",
+      "description": "Oats, fruit and dairy mixture associated with Swiss physician Maximilian Bircher-Benner.",
+      "where_to_try": "Cafés and hotel breakfasts",
+      "dietary_notes": "May contain oats, dairy and nuts.",
+      "source_id": "food"
+    }
+  ],
+  "phrases": [
+    {
+      "id": "ch_phrase_01",
+      "category": "Swiss Standard German",
+      "english": "Hello",
+      "translated": "Grüezi",
+      "phonetic": "",
+      "context_tip": "Common Swiss German greeting; greetings vary by region."
+    },
+    {
+      "id": "ch_phrase_02",
+      "category": "Swiss Standard German",
+      "english": "Good morning",
+      "translated": "Guten Morgen",
+      "phonetic": "",
+      "context_tip": "Morning greeting."
+    },
+    {
+      "id": "ch_phrase_03",
+      "category": "Swiss Standard German",
+      "english": "Goodbye",
+      "translated": "Auf Wiedersehen",
+      "phonetic": "",
+      "context_tip": "Polite farewell."
+    },
+    {
+      "id": "ch_phrase_04",
+      "category": "Swiss Standard German",
+      "english": "Thank you",
+      "translated": "Danke",
+      "phonetic": "",
+      "context_tip": "Common thanks."
+    },
+    {
+      "id": "ch_phrase_05",
+      "category": "Swiss Standard German",
+      "english": "Please / here you are",
+      "translated": "Bitte",
+      "phonetic": "",
+      "context_tip": "Meaning depends on context."
+    },
+    {
+      "id": "ch_phrase_06",
+      "category": "Swiss Standard German",
+      "english": "Excuse me",
+      "translated": "Entschuldigung",
+      "phonetic": "",
+      "context_tip": "Get attention or apologize."
+    },
+    {
+      "id": "ch_phrase_07",
+      "category": "Swiss Standard German",
+      "english": "Do you speak English?",
+      "translated": "Sprechen Sie Englisch?",
+      "phonetic": "",
+      "context_tip": "Formal question; availability varies."
+    },
+    {
+      "id": "ch_phrase_08",
+      "category": "Swiss Standard German",
+      "english": "Where is the station?",
+      "translated": "Wo ist der Bahnhof?",
+      "phonetic": "",
+      "context_tip": "Useful for directions."
+    },
+    {
+      "id": "ch_phrase_09",
+      "category": "Swiss Standard German",
+      "english": "Where is the toilet?",
+      "translated": "Wo ist die Toilette?",
+      "phonetic": "",
+      "context_tip": "Useful at a venue."
+    },
+    {
+      "id": "ch_phrase_10",
+      "category": "Swiss Standard German",
+      "english": "Could I have the menu?",
+      "translated": "Kann ich bitte die Speisekarte haben?",
+      "phonetic": "",
+      "context_tip": "Polite restaurant request."
+    },
+    {
+      "id": "ch_phrase_11",
+      "category": "Swiss Standard German",
+      "english": "Does this contain nuts?",
+      "translated": "Enthält das Nüsse?",
+      "phonetic": "",
+      "context_tip": "Name allergy and ask about cross-contact."
+    },
+    {
+      "id": "ch_phrase_12",
+      "category": "Swiss Standard German",
+      "english": "I need help",
+      "translated": "Ich brauche Hilfe",
+      "phonetic": "",
+      "context_tip": "Call 112 for emergencies."
+    }
+  ],
+  "facts": [
+    {
+      "id": "ch_fact_01",
+      "topic": "Languages",
+      "fact": "German, French, Italian and Romansh are national languages; regional usage differs."
+    },
+    {
+      "id": "ch_fact_02",
+      "topic": "Currency",
+      "fact": "Switzerland uses the Swiss franc (CHF)."
+    },
+    {
+      "id": "ch_fact_03",
+      "topic": "Emergency",
+      "fact": "112 is the general emergency number."
+    },
+    {
+      "id": "ch_fact_04",
+      "topic": "Geography",
+      "fact": "Switzerland includes Alpine, plateau and southern lake regions."
+    },
+    {
+      "id": "ch_fact_05",
+      "topic": "Transport",
+      "fact": "Rail and public transit link cities and many mountain gateways."
+    },
+    {
+      "id": "ch_fact_06",
+      "topic": "Safety",
+      "fact": "Mountain weather and trail conditions can change rapidly."
+    },
+    {
+      "id": "ch_fact_07",
+      "topic": "Food",
+      "fact": "Swiss cuisine reflects German-, French- and Italian-speaking regions."
+    },
+    {
+      "id": "ch_fact_08",
+      "topic": "Heritage",
+      "fact": "Swiss UNESCO sites include Bern, Lavaux vineyards and Alpine landscapes."
+    }
+  ],
+  "hotels": [
+    {
+      "id": "ch_area_1",
+      "name": "Zurich and northeast Switzerland",
+      "neighborhood": "Zurich and northeast Switzerland",
+      "tier": "Area guide",
+      "price_night": "Compare current rates with providers",
+      "rating": null,
+      "airport_distance": "Confirm route and journey time for the exact address",
+      "nearest_transit": "Check current local operator information",
+      "description": "City museums, lake routes and rail connections.",
+      "tips": "Check current rail and lake-boat schedules."
+    },
+    {
+      "id": "ch_area_2",
+      "name": "Lucerne and central Switzerland",
+      "neighborhood": "Lucerne and central Switzerland",
+      "tier": "Area guide",
+      "price_night": "Compare current rates with providers",
+      "rating": null,
+      "airport_distance": "Confirm route and journey time for the exact address",
+      "nearest_transit": "Check current local operator information",
+      "description": "Lake and mountain gateways with short rail connections.",
+      "tips": "Check mountain transport and weather."
+    },
+    {
+      "id": "ch_area_3",
+      "name": "Geneva and Lake Geneva",
+      "neighborhood": "Geneva and Lake Geneva",
+      "tier": "Area guide",
+      "price_night": "Compare current rates with providers",
+      "rating": null,
+      "airport_distance": "Confirm route and journey time for the exact address",
+      "nearest_transit": "Check current local operator information",
+      "description": "French-speaking urban and lakeside region.",
+      "tips": "Confirm language and transport details locally."
+    },
+    {
+      "id": "ch_area_4",
+      "name": "Ticino and southern Switzerland",
+      "neighborhood": "Ticino and southern Switzerland",
+      "tier": "Area guide",
+      "price_night": "Compare current rates with providers",
+      "rating": null,
+      "airport_distance": "Confirm route and journey time for the exact address",
+      "nearest_transit": "Check current local operator information",
+      "description": "Italian-speaking lakeside cities and mountain valleys.",
+      "tips": "Check seasonal mountain service and local notices."
+    }
+  ],
+  "airports": [
+    {
+      "id": "ch_air_zrh",
+      "name": "Zurich Airport",
+      "code": "ZRH",
+      "distance_to_center": "Direct rail to Zurich and other cities; confirm route.",
+      "express_train": "Check current SBB train schedules.",
+      "taxi_estimate": "Use official ranks or licensed providers; confirm fare and destination.",
+      "arrival_tips": "Confirm platform and onward connection."
+    },
+    {
+      "id": "ch_air_gva",
+      "name": "Geneva Airport",
+      "code": "GVA",
+      "distance_to_center": "Rail and bus connect Geneva; confirm service.",
+      "express_train": "Check current airport rail and bus information.",
+      "taxi_estimate": "Use official ranks or licensed providers; confirm fare and destination.",
+      "arrival_tips": "Verify train direction and ticket."
+    },
+    {
+      "id": "ch_air_bsl",
+      "name": "EuroAirport Basel-Mulhouse-Freiburg",
+      "code": "BSL",
+      "distance_to_center": "Cross-border airport; destination and border exit affect onward route.",
+      "express_train": "Check current bus and rail transfer details.",
+      "taxi_estimate": "Use official ranks or licensed providers; confirm fare and destination.",
+      "arrival_tips": "Confirm whether you need the Swiss or French sector exit."
+    },
+    {
+      "id": "ch_air_lug",
+      "name": "Lugano Airport",
+      "code": "LUG",
+      "distance_to_center": "Limited scheduled service; verify status before relying on it.",
+      "express_train": "Check current local bus and rail connections.",
+      "taxi_estimate": "Use official ranks or licensed providers; confirm fare and destination.",
+      "arrival_tips": "Confirm current commercial flights and transport."
+    }
+  ],
+  "content_sources": [
+    {
+      "id": "tourism",
+      "title": "Switzerland Tourism: Destinations",
+      "url": "https://www.myswitzerland.com/en-gb/destinations/",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "food",
+      "title": "Switzerland Tourism: Typical Swiss food",
+      "url": "https://www.myswitzerland.com/en-us/planning/about-switzerland/custom-and-tradition/typical-food-old/",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "attractions",
+      "title": "Switzerland Tourism: Top attractions",
+      "url": "https://www.myswitzerland.com/en-us/destinations/attractions/top-attractions/",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "unesco",
+      "title": "UNESCO: Switzerland",
+      "url": "https://whc.unesco.org/en/statesparties/ch/",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "rail",
+      "title": "Swiss Federal Railways",
+      "url": "https://www.sbb.ch/en",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "emergency",
+      "title": "Swiss emergency numbers",
+      "url": "https://www.ch.ch/en/safety-and-justice/police/emergency-numbers/",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "image_ch_bern",
+      "title": "Wikimedia Commons image: Bern in Winter 02.JPG",
+      "publisher": "Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:Bern_in_Winter_02.JPG",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "image_ch_fondue",
+      "title": "Wikimedia Commons image: Full cheese fondue set - in Switzerland.JPG",
+      "publisher": "Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:Full_cheese_fondue_set_-_in_Switzerland.JPG",
+      "checked_on": "2026-12-10"
+    }
+  ],
+  "quizzes": [
+    {
+      "id": "switzerland_travel_quiz_v1",
+      "title": "Switzerland Places, Food & Travel Basics",
+      "difficulty": "medium",
+      "questions": [
+        {
+          "id": "ch_q01",
+          "question": "What is Switzerland’s general emergency number?",
+          "options": [
+            "112",
+            "911",
+            "999",
+            "111"
+          ],
+          "correct_index": 0,
+          "explanation": "112 is the general emergency number."
+        },
+        {
+          "id": "ch_q02",
+          "question": "What currency does Switzerland use?",
+          "options": [
+            "Euro",
+            "Swiss franc",
+            "Austrian schilling",
+            "Czech koruna"
+          ],
+          "correct_index": 1,
+          "explanation": "Switzerland uses CHF."
+        },
+        {
+          "id": "ch_q03",
+          "question": "Which languages are national languages?",
+          "options": [
+            "French and Italian only",
+            "German only",
+            "German, French, Italian and Romansh",
+            "English and German"
+          ],
+          "correct_index": 2,
+          "explanation": "Switzerland has four national languages."
+        },
+        {
+          "id": "ch_q04",
+          "question": "What does “Danke” mean?",
+          "options": [
+            "Help",
+            "Goodbye",
+            "Station",
+            "Thank you"
+          ],
+          "correct_index": 3,
+          "explanation": "Danke means thank you in German."
+        },
+        {
+          "id": "ch_q05",
+          "question": "What is rösti made from?",
+          "options": [
+            "Potatoes",
+            "Cheese only",
+            "Rice",
+            "Fish"
+          ],
+          "correct_index": 0,
+          "explanation": "Rösti is a grated-potato dish."
+        },
+        {
+          "id": "ch_q06",
+          "question": "What should hikers check before Alpine travel?",
+          "options": [
+            "Only hotel hours",
+            "Current weather and route conditions",
+            "Nothing",
+            "An old forecast"
+          ],
+          "correct_index": 1,
+          "explanation": "Mountain conditions change quickly."
+        },
+        {
+          "id": "ch_q07",
+          "question": "Where is the Old City of Bern?",
+          "options": [
+            "In Germany",
+            "In Austria",
+            "In Switzerland",
+            "In France"
+          ],
+          "correct_index": 2,
+          "explanation": "Bern’s Old City is a Swiss UNESCO site."
+        },
+        {
+          "id": "ch_q08",
+          "question": "What is cheese fondue?",
+          "options": [
+            "Sweet tart",
+            "Cold soup",
+            "Potato cake",
+            "Melted cheese shared from a pot"
+          ],
+          "correct_index": 3,
+          "explanation": "Fondue is melted cheese eaten with bread."
+        },
+        {
+          "id": "ch_q09",
+          "question": "Which region is associated with polenta ticinese?",
+          "options": [
+            "Ticino",
+            "Zurich",
+            "Bern",
+            "Basel"
+          ],
+          "correct_index": 0,
+          "explanation": "Ticino is the Italian-speaking southern region."
+        },
+        {
+          "id": "ch_q10",
+          "question": "What does “Bitte” often mean?",
+          "options": [
+            "Good morning",
+            "Please / here you are",
+            "Station",
+            "Sorry"
+          ],
+          "correct_index": 1,
+          "explanation": "Meaning depends on context."
+        },
+        {
+          "id": "ch_q11",
+          "question": "Why check rail schedules before trips?",
+          "options": [
+            "No reservations exist",
+            "All trains run every minute",
+            "Connections and mountain services vary",
+            "Rail is unavailable"
+          ],
+          "correct_index": 2,
+          "explanation": "Use current operator information."
+        },
+        {
+          "id": "ch_q12",
+          "question": "What should visitors know about Swiss language regions?",
+          "options": [
+            "Languages do not affect travel",
+            "Every region uses the same dialect",
+            "Only English is spoken",
+            "Language changes by region"
+          ],
+          "correct_index": 3,
+          "explanation": "Use local information for the region you visit."
+        }
+      ]
+    }
+  ]
+}

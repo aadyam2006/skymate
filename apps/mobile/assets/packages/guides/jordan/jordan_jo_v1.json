@@ -1,0 +1,717 @@
+{
+  "manifest": {
+    "package_id": "jordan_jo_v1",
+    "destination_id": "jordan",
+    "name": "Jordan",
+    "country": "Jordan",
+    "region": null,
+    "coverage_scope": "country",
+    "version": 5,
+    "schema_version": "1.0.0",
+    "created_at": "2026-12-10T00:00:00Z",
+    "size_bytes": 135168,
+    "checksum_sha256": "9c4b6ac204bf9fff923849ef4dbe8440ce5acb4aaf7605fca7b6c808311038ef",
+    "checksum_file": "jordan_jo_v1.sqlite",
+    "capabilities": {
+      "offline_fts": true,
+      "offline_maps": true,
+      "audio_phrases": false
+    },
+    "content_license": "CC BY-SA 4.0 for reused Wikivoyage text; see content_sources for attribution and history links."
+  },
+  "overview": {
+    "tagline": "Jordan: country-wide travel guide",
+    "summary": "Jordan (Arabic: الأردنّ, al-Urdunn ) is an Arab kingdom in the Middle East , at the crossroads of Asia, Africa and Europe. It has been repeatedly called an \"oasis of stability\" in the Middle East. Since the 1940s, millions have immigrated to Jordan for a better life. With an extensive collection of tourist attractions, ranging from biblical sites to seaside sites, there is a lot to see and do in Jordan",
+    "currency": {
+      "name": "Jordanian Dinar",
+      "code": "JOD",
+      "symbol": "—",
+      "tipping_culture": "Tipping customs vary by service and region; check the bill and ask locally."
+    },
+    "language": "Arabic",
+    "timezone": "UTC+03:00",
+    "emergency_numbers": {},
+    "cultural_dos_and_donts": {
+      "dos": [
+        "The Jordanian royal family is highly popular and enjoys strong support. They are protected by lese-majesté laws; therefore, it is illegal to publicly criticise, shame, or insult them. This being said, the monarchy has a rather forgiving approach to those",
+        "Avoid discussing Israel. Like their counterparts in the Arab world, many Jordanians express feelings of hatred, anger, and bitterness towards Israel. Jordan has a large Palestinian population, many of whom are refugees",
+        "During Ramadan, you should avoid smoking, drinking, eating, or chewing in public",
+        "Try not to discuss religion from an agnostic or atheistic point of view; even highly educated Jordanians may be puzzled by the suggestion that you might not believe in God"
+      ],
+      "donts": [
+        "Religious conversion is highly controversial in Jordan. Jordanian Muslims who have converted to other faiths are ostracised by society",
+        "The use of illicit substances is a very taboo topic in Jordan. Cannabis, in all forms, is illegal. Your guide may tolerate you talking about it, but it will definitely make them uncomfortable",
+        "Alcohol is tolerated, but only in a relatively small number of bars/restaurants. If you order beer, it will be non-alcoholic beer unless you're at a specific restaurant that serves alcohol. Don't talk about getting intoxicated in public",
+        "Cigarettes are everywhere in Jordan. It's a place where there are still \"smoking\" and \"non-smoking\" areas in restaurants"
+      ]
+    }
+  },
+  "landmarks": [
+    {
+      "id": "amman",
+      "name": "Amman",
+      "category": "City in the country guide",
+      "neighborhood": "Jordan",
+      "description": "(Arabic: عَمَّان ) — the country's economic, political, and cultural centre",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Jordan",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 31.95,
+        "lng": 35.933333
+      },
+      "image_asset": "assets/packages/guides/jordan/images/amman.webp",
+      "image_author": "Freedom's Falcon , Hassan Bushnaq, David Bjorgen , yeowatzup",
+      "image_license": "CC BY-SA 4.0",
+      "image_license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "image_source_url": "https://commons.wikimedia.org/wiki/File:AMMAN_2.jpg",
+      "image_credit": "Freedom's Falcon , Hassan Bushnaq, David Bjorgen , yeowatzup, CC BY-SA 4.0; “AMMAN 2.jpg” — https://commons.wikimedia.org/wiki/File:AMMAN_2.jpg; license: https://creativecommons.org/licenses/by-sa/4.0"
+    },
+    {
+      "id": "aqaba",
+      "name": "Aqaba",
+      "category": "City in the country guide",
+      "neighborhood": "Jordan",
+      "description": "located on the Gulf of Aqaba (Eilat), with links to the Sinai and the Red Sea",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Jordan",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 29.532222,
+        "lng": 35.006111
+      }
+    },
+    {
+      "id": "irbid",
+      "name": "Irbid",
+      "category": "City in the country guide",
+      "neighborhood": "Jordan",
+      "description": "second largest metropolitan area in the north of the kingdom",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Jordan",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 32.555556,
+        "lng": 35.85
+      }
+    },
+    {
+      "id": "jerash",
+      "name": "Jerash",
+      "category": "City in the country guide",
+      "neighborhood": "Jordan",
+      "description": "one of the largest Roman ruins in the Middle East",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Jordan",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 32.272281,
+        "lng": 35.891397
+      }
+    },
+    {
+      "id": "kerak",
+      "name": "Kerak",
+      "category": "City in the country guide",
+      "neighborhood": "Jordan",
+      "description": "site of a once-mighty Crusader castle",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Jordan",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 31.180556,
+        "lng": 35.701389
+      }
+    },
+    {
+      "id": "madaba",
+      "name": "Madaba",
+      "category": "City in the country guide",
+      "neighborhood": "Jordan",
+      "description": "known for its mosaic map of Jerusalem and the Holy Land",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Jordan",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 31.716667,
+        "lng": 35.8
+      }
+    },
+    {
+      "id": "salt",
+      "name": "Salt",
+      "category": "City in the country guide",
+      "neighborhood": "Jordan",
+      "description": "ancient town which was once the capital of Jordan",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Jordan",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 32.039167,
+        "lng": 35.727222
+      }
+    },
+    {
+      "id": "ajlun",
+      "name": "Ajlun",
+      "category": "Region in the country guide",
+      "neighborhood": "Jordan",
+      "description": "Castle — impressive ruins of a 12th-century castle",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Jordan",
+        "region",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 32.3325,
+        "lng": 35.751667
+      }
+    },
+    {
+      "id": "azraq_wetland_reserves",
+      "name": "Azraq Wetland Reserves",
+      "category": "Region in the country guide",
+      "neighborhood": "Jordan",
+      "description": "oasis in the desert, an illustration of how water brings life even at places like a desert",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Jordan",
+        "region",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 31.82909,
+        "lng": 36.83857
+      }
+    },
+    {
+      "id": "dana_nature_reserve",
+      "name": "Dana Nature Reserve",
+      "category": "Region in the country guide",
+      "neighborhood": "Jordan",
+      "description": "stay in a traditional village and enjoy unforgettable hiking in an offshoot of the Great Rift",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Jordan",
+        "region",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 30.6875,
+        "lng": 35.575278
+      }
+    },
+    {
+      "id": "dead_sea",
+      "name": "Dead Sea",
+      "category": "Region in the country guide",
+      "neighborhood": "Jordan",
+      "description": "the lowest point on earth and the most saline sea",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Jordan",
+        "region",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 31.5207,
+        "lng": 35.4845
+      }
+    },
+    {
+      "id": "petra",
+      "name": "Petra",
+      "category": "Region in the country guide",
+      "neighborhood": "Jordan",
+      "description": "Jordan's top attraction, an ancient city carved out of sandstone and one of the new 7 Wonders of the World",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Jordan",
+        "region",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 30.328889,
+        "lng": 35.440278
+      }
+    }
+  ],
+  "foods": [
+    {
+      "id": "al_kalha",
+      "name": "Al kalha",
+      "category": "Local food",
+      "description": "falafel and homous restaurant",
+      "where_to_try": "Look for Al kalha at restaurants and markets in Jordan; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "al_daya_a_and_reem",
+      "name": "Al-Daya'a and Reem",
+      "category": "Local food",
+      "description": "places to get shawerma sandwiches and dishes",
+      "where_to_try": "Look for Al-Daya'a and Reem at restaurants and markets in Jordan; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "khobez",
+      "name": "khobez",
+      "category": "Local food",
+      "description": "Jordanian cuisine is quite similar to fare served elsewhere in the region. The daily staple being , a large, flat bread sold in bakeries across the country for a few hundred fils. Delicious when freshly baked",
+      "where_to_try": "Look for khobez at restaurants and markets in Jordan; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "labaneh",
+      "name": "labaneh",
+      "category": "Local food",
+      "description": "For breakfast, the traditional breakfast is usually fried eggs, , cheese, zaatar and olive oil along with bread and a cup of tea. Falafel and hummus are eaten on the weekends by some and more often by others. There's no convention for when you should or should not eat any type of food. It's up to you. This is the most popular breakfast. Manousheh and pastries come in as the second most popular breakfast item. All of",
+      "where_to_try": "Look for labaneh at restaurants and markets in Jordan; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "zaatar",
+      "name": "zaatar",
+      "category": "Local food",
+      "description": "For breakfast, the traditional breakfast is usually fried eggs, labaneh , cheese, and olive oil along with bread and a cup of tea. Falafel and hummus are eaten on the weekends by some and more often by others. There's no convention for when you should or should not eat any type of food. It's up to you. This is the most popular breakfast. Manousheh and pastries come in as the second most popular breakfast item. All",
+      "where_to_try": "Look for zaatar at restaurants and markets in Jordan; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "mansaf",
+      "name": "mansaf",
+      "category": "Local food",
+      "description": "The national dish of Jordan is the , prepared with jameed, a sun-dried yogurt. Grumpygourmet.com describes the mansaf as \"an enormous platter layered with crêpe-like traditional \"shraak\" bread, mounds of glistening rice and chunks of lamb that have been cooked in a unique sauce made from reconstituted jameed and spices, sprinkled with golden pine nuts.\" In actuality more people use fried almonds instead of pine nuts",
+      "where_to_try": "Look for mansaf at restaurants and markets in Jordan; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "mezza",
+      "name": "mezza",
+      "category": "Local food",
+      "description": "Levantine-style are served in \"Lebanese-style\" - which is typical to Jordanian style - restaurants around the country, and you can easily find international fast food chains. Some local businesses such ate",
+      "where_to_try": "Look for mezza at restaurants and markets in Jordan; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "maqluba",
+      "name": "maqluba",
+      "category": "Local food",
+      "description": "maqluba is listed as a local food in the cited cuisine reference. Recipes and ingredients vary by region and cook.",
+      "where_to_try": "Ask at local restaurants or markets; availability varies by region and season.",
+      "dietary_notes": "Ingredients and cross-contact vary by recipe and venue. Ask staff about allergens and preparation.",
+      "source_id": "sky_mate_editorial"
+    }
+  ],
+  "phrases": [
+    {
+      "id": "phrase_leave_me_alone",
+      "category": "Problems",
+      "english": "Leave me alone",
+      "translated": "‏سيبني / ‏اتركني لحالي",
+      "phonetic": "sibni laHalli/itrikni",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_don_t_touch_me",
+      "category": "Problems",
+      "english": "Don't touch me!",
+      "translated": "تلمسنيش",
+      "phonetic": "'talmisnish",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_stop_thief",
+      "category": "Problems",
+      "english": "Stop! Thief!",
+      "translated": "وقف يا حرامي",
+      "phonetic": "waqif ya Haarami",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_i_need_your_help",
+      "category": "Problems",
+      "english": "I need your help",
+      "translated": "بحتاج مساعدتك ( baHtaj musa3adtak ) - When addressing a man ( baHtaj musaa3adtik ) - When addressing a woman",
+      "phonetic": "baHtaj musa3adtak",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_1_000",
+      "category": "Problems",
+      "english": "1,000",
+      "translated": "١٬٠٠٠",
+      "phonetic": "elf",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_2_000",
+      "category": "Problems",
+      "english": "2,000",
+      "translated": "٢٬٠٠٠ ( elfeyn ) - Literally \"two [one] thousands\"",
+      "phonetic": "elfeyn",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_1_000_000",
+      "category": "Problems",
+      "english": "1,000,000",
+      "translated": "١٬٠٠٠٬٠٠٠",
+      "phonetic": "milyon",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_number_train_bus_etc",
+      "category": "Problems",
+      "english": "number _____ ( train, bus, etc. )",
+      "translated": "رقم _____",
+      "phonetic": "raqam",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_this_week",
+      "category": "Problems",
+      "english": "this week",
+      "translated": "هذا الاسبوع",
+      "phonetic": "had al-usbu3",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_last_week",
+      "category": "Problems",
+      "english": "last week",
+      "translated": "الأسبوع الماضي\\ قبل أسبوع",
+      "phonetic": "gabel usbu3",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_next_week",
+      "category": "Problems",
+      "english": "next week",
+      "translated": "الأسبوع الجاي\\ بعد أسبوع",
+      "phonetic": "ba3ad uusbuu'a",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_how_much_is_a_ticket_to",
+      "category": "Transportation",
+      "english": "How much is a ticket to _____?",
+      "translated": "قديش تزكرة ل...؟",
+      "phonetic": "qaddesh [tazkara] la____",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    }
+  ],
+  "quizzes": [
+    {
+      "id": "jordan_country_quiz_v1",
+      "title": "Jordan Places and Phrases Quiz",
+      "difficulty": "easy",
+      "questions": [
+        {
+          "id": "jordan_q01",
+          "question": "Which destination is described this way: (Arabic: عَمَّان ) — the country's economic, political, and cultural centre",
+          "options": [
+            "Amman",
+            "Aqaba",
+            "Irbid",
+            "Jerash"
+          ],
+          "correct_index": 0,
+          "explanation": "Amman: (Arabic: عَمَّان ) — the country's economic, political, and cultural centre"
+        },
+        {
+          "id": "jordan_q02",
+          "question": "Which destination is described this way: located on the Gulf of Aqaba (Eilat), with links to the Sinai and the Red Sea",
+          "options": [
+            "Jerash",
+            "Aqaba",
+            "Kerak",
+            "Madaba"
+          ],
+          "correct_index": 1,
+          "explanation": "Aqaba: located on the Gulf of Aqaba (Eilat), with links to the Sinai and the Red Sea"
+        },
+        {
+          "id": "jordan_q03",
+          "question": "Which destination is described this way: second largest metropolitan area in the north of the kingdom",
+          "options": [
+            "Jerash",
+            "Madaba",
+            "Irbid",
+            "Salt"
+          ],
+          "correct_index": 2,
+          "explanation": "Irbid: second largest metropolitan area in the north of the kingdom"
+        },
+        {
+          "id": "jordan_q04",
+          "question": "Which destination is described this way: one of the largest Roman ruins in the Middle East",
+          "options": [
+            "Kerak",
+            "Madaba",
+            "Ajlun",
+            "Jerash"
+          ],
+          "correct_index": 3,
+          "explanation": "Jerash: one of the largest Roman ruins in the Middle East"
+        },
+        {
+          "id": "jordan_q05",
+          "question": "Which destination is described this way: site of a once-mighty Crusader castle",
+          "options": [
+            "Kerak",
+            "Madaba",
+            "Salt",
+            "Ajlun"
+          ],
+          "correct_index": 0,
+          "explanation": "Kerak: site of a once-mighty Crusader castle"
+        },
+        {
+          "id": "jordan_q06",
+          "question": "Which destination is described this way: known for its mosaic map of Jerusalem and the Holy Land",
+          "options": [
+            "Ajlun",
+            "Madaba",
+            "Azraq Wetland Reserves",
+            "Dana Nature Reserve"
+          ],
+          "correct_index": 1,
+          "explanation": "Madaba: known for its mosaic map of Jerusalem and the Holy Land"
+        },
+        {
+          "id": "jordan_q07",
+          "question": "Which destination is described this way: ancient town which was once the capital of Jordan",
+          "options": [
+            "Ajlun",
+            "Dana Nature Reserve",
+            "Salt",
+            "Dead Sea"
+          ],
+          "correct_index": 2,
+          "explanation": "Salt: ancient town which was once the capital of Jordan"
+        },
+        {
+          "id": "jordan_q08",
+          "question": "Which destination is described this way: Castle — impressive ruins of a 12th-century castle",
+          "options": [
+            "Azraq Wetland Reserves",
+            "Dana Nature Reserve",
+            "Petra",
+            "Ajlun"
+          ],
+          "correct_index": 3,
+          "explanation": "Ajlun: Castle — impressive ruins of a 12th-century castle"
+        },
+        {
+          "id": "jordan_q09",
+          "question": "Which destination is described this way: oasis in the desert, an illustration of how water brings life even at places like a desert",
+          "options": [
+            "Azraq Wetland Reserves",
+            "Dana Nature Reserve",
+            "Dead Sea",
+            "Petra"
+          ],
+          "correct_index": 0,
+          "explanation": "Azraq Wetland Reserves: oasis in the desert, an illustration of how water brings life even at places like a desert"
+        },
+        {
+          "id": "jordan_q10",
+          "question": "Which destination is described this way: stay in a traditional village and enjoy unforgettable hiking in an offshoot of the Great Rift",
+          "options": [
+            "Petra",
+            "Dana Nature Reserve",
+            "Amman",
+            "Aqaba"
+          ],
+          "correct_index": 1,
+          "explanation": "Dana Nature Reserve: stay in a traditional village and enjoy unforgettable hiking in an offshoot of the Great Rift"
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "id": "fact_01",
+      "topic": "Country context",
+      "fact": "In antiquity, the area of what is now Jordan was home to ancient kingdoms. Among them were Ammon, Edom and Moab. It was part of the Persian Empire and the Roman Empire"
+    },
+    {
+      "id": "fact_02",
+      "topic": "Country context",
+      "fact": "Jordan was also home to civilizations such as the Nabataean Kingdom. Its rock art and architecture can be found in a few places across the country"
+    },
+    {
+      "id": "fact_03",
+      "topic": "Country context",
+      "fact": "Before World War I, the entire Levant was part of the Ottoman Empire . In 1916, during World War I , the Arab Revolt was launched against the Ottomans. It was led by Sharif Hussein, assisted by British intelligence officer T. E. Lawrence (aka Lawrence of Arabia). The revolt was successful in gaining control of most of the Hejaz and the Levant. However, it failed to gain international recognition"
+    },
+    {
+      "id": "fact_04",
+      "topic": "Country context",
+      "fact": "In 1922, the Council of the League of Nations recognized Transjordan as a state under the British Mandate for Palestine, and the Trans-Jordan memorandum clarified that the territories east of the Jordan River were excluded from provisions that allowed Jewish settlement in the Mandate. The Treaty of London, signed by the British Government and the Emir of Transjordan in March 1946, recognised the"
+    },
+    {
+      "id": "fact_05",
+      "topic": "Country context",
+      "fact": "In 1948 Jordan joined other Arab states in attacking the fledgling state of Israel. The Jordanian Army, armed and trained by the British, was almost the only Arab force that had any success in that endeavor. Following the war, Jordan occupied the West Bank including East Jerusalem and many Muslim, Christian and Jewish Holy Sites and declared that the annexation was a \"temporary, practical"
+    },
+    {
+      "id": "fact_06",
+      "topic": "Country context",
+      "fact": "In 1968, an attack by Israeli forces on the headquarters of the Palestine Liberation Organization in Karameh was met by resistance by a joint Jordanian-PLO force. In the aftermath of the resulting 15-hour battle, the Jordanian government permitted the Palestinians to take credit for Israeli casualties. Following the Battle of Karameh there was an upsurge of support for Palestinian paramilitary"
+    },
+    {
+      "id": "fact_07",
+      "topic": "Country context",
+      "fact": "The Israel-Jordan Treaty of Peace was signed in 1994. In 1999, Abdullah II ascended the throne upon the death of his father Hussein. Jordan's economy has improved since then. Abdullah II has been credited with increasing foreign investment, improving public-private partnerships and providing the foundation for Aqaba's free-trade zone and Jordan's flourishing information and communication"
+    },
+    {
+      "id": "fact_08",
+      "topic": "Country context",
+      "fact": "The Arab Spring began sweeping the Arab world in 2011, with large-scale protests erupting and demands for economic and political reforms. In Jordan, Abdullah II responded to protests by replacing his prime minister and introducing various reforms, thereby satisfying the people sufficiently to avoid the civil conflict, regime change or chaos that broke out in some other Arab countries"
+    }
+  ],
+  "hotels": [
+    {
+      "id": "base_amman",
+      "name": "Suggested base area: Amman",
+      "neighborhood": "Amman",
+      "tier": "Area suggestion, not a hotel listing",
+      "price_night": "Rates and availability vary by property; check providers directly.",
+      "description": "Amman is one of the guide-listed cities to consider as a base. Compare location, transport and current reviews.",
+      "tips": "Verify current prices and availability with the property or booking provider."
+    },
+    {
+      "id": "base_aqaba",
+      "name": "Suggested base area: Aqaba",
+      "neighborhood": "Aqaba",
+      "tier": "Area suggestion, not a hotel listing",
+      "price_night": "Rates and availability vary by property; check providers directly.",
+      "description": "Aqaba is one of the guide-listed cities to consider as a base. Compare location, transport and current reviews.",
+      "tips": "Verify current prices and availability with the property or booking provider."
+    },
+    {
+      "id": "base_irbid",
+      "name": "Suggested base area: Irbid",
+      "neighborhood": "Irbid",
+      "tier": "Area suggestion, not a hotel listing",
+      "price_night": "Rates and availability vary by property; check providers directly.",
+      "description": "Irbid is one of the guide-listed cities to consider as a base. Compare location, transport and current reviews.",
+      "tips": "Verify current prices and availability with the property or booking provider."
+    }
+  ],
+  "airports": [],
+  "content_sources": [
+    {
+      "id": "wikivoyage_country",
+      "title": "Wikivoyage: Jordan country guide and revision history",
+      "publisher": "Wikivoyage contributors",
+      "url": "https://en.wikivoyage.org/wiki/Jordan",
+      "history_url": "https://en.wikivoyage.org/w/index.php?title=Jordan&action=history",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "changes_made": "Selected entries and descriptions were shortened and structured into an offline guide.",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "wikivoyage_phrasebook",
+      "title": "Wikivoyage phrasebook: Jordanian Arabic phrasebook",
+      "publisher": "Wikivoyage contributors",
+      "url": "https://en.wikivoyage.org/wiki/Jordanian_Arabic_phrasebook",
+      "history_url": "https://en.wikivoyage.org/w/index.php?title=Jordanian_Arabic_phrasebook&action=history",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "changes_made": "Selected phrasebook entries were shortened and structured for offline use.",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "image_amman",
+      "title": "Wikimedia Commons image: AMMAN 2.jpg",
+      "publisher": "Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:AMMAN_2.jpg",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "country_metadata_reference",
+      "title": "CountryInfo and pycountry reference data",
+      "publisher": "CountryInfo contributors; pycountry contributors",
+      "url": "https://github.com/porimol/countryinfo",
+      "history_url": "https://github.com/porimol/countryinfo/commits/main",
+      "license": "CountryInfo MIT; ISO reference values from pycountry",
+      "changes_made": "Country currency code, language code and timezone fields copied from packaged reference data; confirm before travel."
+    },
+    {
+      "id": "sky_mate_editorial",
+      "title": "SkyMate editorial food entries",
+      "publisher": "SkyMate",
+      "changes_made": "Original short food guide entries; descriptions avoid venue, price and recipe claims.",
+      "checked_on": "2026-12-10"
+    }
+  ]
+}

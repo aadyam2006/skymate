@@ -1,0 +1,869 @@
+{
+  "manifest": {
+    "package_id": "sweden_sv_v1",
+    "destination_id": "sweden",
+    "name": "Sweden",
+    "country": "Sweden",
+    "version": 3,
+    "schema_version": "1.0.0",
+    "created_at": "2026-12-10T00:00:00Z",
+    "size_bytes": 139264,
+    "checksum_sha256": "e1f0c6ad1eb7ac6431f49f8e0bf5b4d369fcc9979802f0cd093b6af99c8efdbb",
+    "checksum_file": "sweden_sv_v1.sqlite",
+    "coverage_scope": "country",
+    "capabilities": {
+      "offline_fts": true,
+      "offline_maps": true,
+      "audio_phrases": false
+    }
+  },
+  "overview": {
+    "tagline": "Archipelago cities, deep forests, northern lights and fika.",
+    "summary": "A country-level starter guide to Sweden, spanning southern cities, Baltic islands and the far north. Sweden is geographically large and seasons vary sharply by region; check current transport, weather, daylight and access guidance. Sweden has a national Sámi minority and Indigenous Sámi communities, especially in Sápmi in the north; approach Sámi culture respectfully and use Sámi-led sources and experiences.",
+    "currency": {
+      "name": "Swedish krona",
+      "code": "SEK",
+      "symbol": "kr",
+      "tipping_culture": "Tipping is optional; service is generally included. A small extra amount for notably good service is discretionary."
+    },
+    "language": "Swedish is the main language. Swedish is one of five national minority languages; Finnish, Meänkieli, Romani Chib, Yiddish and Sámi languages have protected status. English is widely used in many visitor settings, but do not assume everywhere.",
+    "timezone": "Sweden uses Central European Time and observes daylight saving seasonally.",
+    "emergency_numbers": {
+      "national_emergency": "112 (Police, fire, ambulance and urgent rescue)",
+      "note": "Call 112 for emergencies requiring immediate help; use non-emergency police channels for non-urgent matters."
+    },
+    "getting_around": "Rail and bus connect major cities; ferries serve islands and coastal routes. Long distances, seasonal timetables and winter conditions can affect journeys. Confirm schedules with operators and use marked trails in nature areas.",
+    "travel_permits": "Entry rules depend on nationality and itinerary; check current Swedish and Schengen guidance. Nature reserves, museums and seasonal attractions may have specific access and booking rules.",
+    "cultural_dos_and_donts": {
+      "dos": [
+        "Check weather, daylight and local access before outdoor trips.",
+        "Use marked trails and follow right-to-roam responsibilities; leave no trace and respect private homes.",
+        "Ask before photographing people, especially in cultural or sensitive settings.",
+        "Ask restaurants about allergens and cross-contact; recipes vary.",
+        "Treat Sámi communities, reindeer herding and cultural sites respectfully; seek Sámi-led guidance."
+      ],
+      "donts": [
+        "Do not disturb reindeer or enter herding areas without permission.",
+        "Do not pick protected plants or leave litter in nature.",
+        "Do not assume right of public access permits entering gardens, crops or buildings.",
+        "Do not rely on old timetables, northern-light forecasts or seasonal opening details.",
+        "Do not treat Sámi culture as a tourist prop; ask consent and follow local guidance."
+      ]
+    }
+  },
+  "landmarks": [
+    {
+      "id": "stockholm_gamla_stan",
+      "name": "Gamla Stan",
+      "category": "Historic old town",
+      "description": "Stockholm’s medieval island core has narrow lanes, public squares and historic buildings.",
+      "neighborhood": "Stockholm",
+      "coordinates": {
+        "lat": 59.325,
+        "lng": 18.071
+      },
+      "estimated_duration_hours": 2,
+      "tips": [
+        "Stay aware of cyclists and crowds in narrow lanes.",
+        "Check museum and palace hours before visiting."
+      ],
+      "tags": [
+        "Stockholm",
+        "Historic old town"
+      ],
+      "source_id": "visitsweden",
+      "image_asset": "assets/packages/guides/sweden/images/stockholm_gamla_stan.webp",
+      "image_author": "Csisc",
+      "image_license": "CC BY-SA 4.0",
+      "image_license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "image_source_url": "https://commons.wikimedia.org/wiki/File:Gamla_stan_2019_01.jpg",
+      "image_credit": "Csisc, CC BY-SA 4.0; “Gamla stan 2019 01.jpg” — https://commons.wikimedia.org/wiki/File:Gamla_stan_2019_01.jpg; license: https://creativecommons.org/licenses/by-sa/4.0"
+    },
+    {
+      "id": "vasa_museum",
+      "name": "Vasa Museum",
+      "category": "Maritime museum",
+      "description": "A museum built around the preserved 17th-century warship Vasa, raised from Stockholm harbour.",
+      "neighborhood": "Djurgården, Stockholm",
+      "coordinates": {
+        "lat": 59.328,
+        "lng": 18.091
+      },
+      "estimated_duration_hours": 2,
+      "tips": [
+        "Check timed entry and current opening details.",
+        "Allow time for the exhibitions beyond the ship itself."
+      ],
+      "tags": [
+        "Djurgården, Stockholm",
+        "Maritime museum"
+      ],
+      "source_id": "visitsweden"
+    },
+    {
+      "id": "drottningholm",
+      "name": "Royal Domain of Drottningholm",
+      "category": "UNESCO royal estate",
+      "description": "A royal residence and cultural landscape on Lake Mälaren, inscribed on the UNESCO World Heritage List.",
+      "neighborhood": "Lovön, Stockholm County",
+      "coordinates": {
+        "lat": 59.32,
+        "lng": 17.886
+      },
+      "estimated_duration_hours": 3,
+      "tips": [
+        "Check seasonal access to the palace, gardens and theatre.",
+        "Use official transport and visitor information."
+      ],
+      "tags": [
+        "Lovön, Stockholm County",
+        "UNESCO royal estate"
+      ],
+      "source_id": "unesco"
+    },
+    {
+      "id": "gothenburg_archipelago",
+      "name": "Gothenburg archipelago",
+      "category": "Coastal islands",
+      "description": "A west-coast island landscape reached by public ferries, with walking routes and small communities.",
+      "neighborhood": "Gothenburg, Västra Götaland",
+      "coordinates": {
+        "lat": 57.689,
+        "lng": 11.65
+      },
+      "estimated_duration_hours": 5,
+      "tips": [
+        "Check ferry schedules and weather before setting out.",
+        "Respect residents and leave no trace."
+      ],
+      "tags": [
+        "Gothenburg, Västra Götaland",
+        "Coastal islands"
+      ],
+      "source_id": "visitsweden"
+    },
+    {
+      "id": "visby_gotland",
+      "name": "Visby and Gotland",
+      "category": "Medieval town and island",
+      "description": "The walled Hanseatic town of Visby is a UNESCO World Heritage site on the Baltic island of Gotland.",
+      "neighborhood": "Gotland",
+      "coordinates": {
+        "lat": 57.64,
+        "lng": 18.296
+      },
+      "estimated_duration_hours": 4,
+      "tips": [
+        "Book island transport during busy seasons.",
+        "Use marked paths near fragile coastal formations."
+      ],
+      "tags": [
+        "Gotland",
+        "Medieval town and island"
+      ],
+      "source_id": "unesco"
+    },
+    {
+      "id": "abisko",
+      "name": "Abisko National Park",
+      "category": "Mountain national park",
+      "description": "A protected mountain landscape in Swedish Lapland known for hiking and Arctic conditions.",
+      "neighborhood": "Norrbotten County",
+      "coordinates": {
+        "lat": 68.358,
+        "lng": 18.781
+      },
+      "estimated_duration_hours": 6,
+      "tips": [
+        "Weather can change quickly; check park and trail notices.",
+        "Plan transport and daylight carefully in every season."
+      ],
+      "tags": [
+        "Norrbotten County",
+        "Mountain national park"
+      ],
+      "source_id": "abisko"
+    },
+    {
+      "id": "falun_copper_mine",
+      "name": "Falun Great Copper Mountain",
+      "category": "Mining heritage",
+      "description": "Historic mining landscape and settlement recognized by UNESCO for its role in Swedish industry.",
+      "neighborhood": "Falun, Dalarna",
+      "coordinates": {
+        "lat": 60.603,
+        "lng": 15.635
+      },
+      "estimated_duration_hours": 3,
+      "tips": [
+        "Use official guided-tour and safety information.",
+        "Check opening schedules ahead of travel."
+      ],
+      "tags": [
+        "Falun, Dalarna",
+        "Mining heritage"
+      ],
+      "source_id": "unesco"
+    },
+    {
+      "id": "high_coast",
+      "name": "High Coast",
+      "category": "Coastal natural landscape",
+      "description": "A landscape shaped by post-glacial land uplift and part of the UNESCO High Coast/Kvarken Archipelago property.",
+      "neighborhood": "Västernorrland County",
+      "coordinates": {
+        "lat": 62.8,
+        "lng": 18.3
+      },
+      "estimated_duration_hours": 5,
+      "tips": [
+        "Choose trails suited to your ability and current conditions.",
+        "Check local access and weather advisories."
+      ],
+      "tags": [
+        "Västernorrland County",
+        "Coastal natural landscape"
+      ],
+      "source_id": "unesco"
+    },
+    {
+      "id": "tanum_rock_carvings",
+      "name": "Rock Carvings in Tanum",
+      "category": "Archaeological landscape",
+      "description": "Bronze Age rock carvings across a landscape in Bohuslän, protected as a UNESCO World Heritage property.",
+      "neighborhood": "Tanum, Västra Götaland",
+      "coordinates": {
+        "lat": 58.7,
+        "lng": 11.33
+      },
+      "estimated_duration_hours": 3,
+      "tips": [
+        "Do not touch or climb on the carvings.",
+        "Follow site paths and seasonal visitor guidance."
+      ],
+      "tags": [
+        "Tanum, Västra Götaland",
+        "Archaeological landscape"
+      ],
+      "source_id": "unesco"
+    },
+    {
+      "id": "kiruna",
+      "name": "Kiruna and the Arctic north",
+      "category": "Northern city",
+      "description": "A northern Swedish city and gateway to mountain, winter and Sámi-region experiences.",
+      "neighborhood": "Norrbotten County",
+      "coordinates": {
+        "lat": 67.855,
+        "lng": 20.225
+      },
+      "estimated_duration_hours": 3,
+      "tips": [
+        "Confirm local transport and attraction status; the town is undergoing relocation.",
+        "Ask permission and follow guidance around reindeer and cultural sites."
+      ],
+      "tags": [
+        "Norrbotten County",
+        "Northern city"
+      ],
+      "source_id": "visitsweden"
+    },
+    {
+      "id": "stockholm_archipelago",
+      "name": "Stockholm archipelago",
+      "category": "Island landscape",
+      "description": "Thousands of islands and skerries extend east of Stockholm, with ferry connections varying by island and season.",
+      "neighborhood": "Stockholm County",
+      "coordinates": {
+        "lat": 59.4,
+        "lng": 18.6
+      },
+      "estimated_duration_hours": 6,
+      "tips": [
+        "Check the correct ferry operator, route and return schedule.",
+        "Pack for exposed, changeable coastal weather."
+      ],
+      "tags": [
+        "Stockholm County",
+        "Island landscape"
+      ],
+      "source_id": "visitsweden"
+    },
+    {
+      "id": "skansen",
+      "name": "Skansen open-air museum",
+      "category": "Museum and park",
+      "description": "An open-air museum on Djurgården presenting historic buildings and cultural exhibits from across Sweden.",
+      "neighborhood": "Stockholm",
+      "coordinates": {
+        "lat": 59.326,
+        "lng": 18.102
+      },
+      "estimated_duration_hours": 4,
+      "tips": [
+        "Check seasonal activities, animal areas and opening times.",
+        "Treat exhibits and animals respectfully."
+      ],
+      "tags": [
+        "Stockholm",
+        "Museum and park"
+      ],
+      "source_id": "visitsweden"
+    }
+  ],
+  "foods": [
+    {
+      "id": "meatballs",
+      "name": "Swedish meatballs (köttbullar)",
+      "category": "Main dish",
+      "description": "Small seasoned meatballs often served with potatoes, cream sauce, lingonberries and sometimes pickled cucumber.",
+      "where_to_try": "Restaurants and home-style menus nationwide",
+      "dietary_notes": "Usually contains meat; sauces may contain dairy, wheat or other allergens. Recipes vary.",
+      "source_id": "swedish_food",
+      "image_asset": "assets/packages/guides/sweden/images/meatballs.webp",
+      "image_author": "روتانا",
+      "image_license": "CC BY 4.0",
+      "image_license_url": "https://creativecommons.org/licenses/by/4.0",
+      "image_source_url": "https://commons.wikimedia.org/wiki/File:Lamb_Meatballs_and_Rice.jpg",
+      "image_credit": "روتانا, CC BY 4.0; “Lamb Meatballs and Rice.jpg” — https://commons.wikimedia.org/wiki/File:Lamb_Meatballs_and_Rice.jpg; license: https://creativecommons.org/licenses/by/4.0"
+    },
+    {
+      "id": "pickled_herring",
+      "name": "Pickled herring (sill)",
+      "category": "Fish dish",
+      "description": "Herring preserved in a range of marinades, commonly served at festive meals with potatoes or crispbread.",
+      "where_to_try": "Fish counters and traditional restaurants",
+      "dietary_notes": "Contains fish; marinades and sides vary. Ask about allergens.",
+      "source_id": "swedish_food"
+    },
+    {
+      "id": "gravlax",
+      "name": "Gravlax",
+      "category": "Cured fish",
+      "description": "Cured salmon commonly served with dill mustard sauce and bread or potatoes.",
+      "where_to_try": "Restaurants, markets and smörgåsbord menus",
+      "dietary_notes": "Contains fish; sauces may contain mustard. Not suitable for people avoiding raw or cured fish.",
+      "source_id": "swedish_food"
+    },
+    {
+      "id": "kanelbulle",
+      "name": "Cinnamon bun (kanelbulle)",
+      "category": "Pastry",
+      "description": "Yeasted sweet bun flavored with cinnamon, often enjoyed during fika.",
+      "where_to_try": "Cafés and bakeries nationwide",
+      "dietary_notes": "Usually contains wheat, dairy and sometimes egg; ask about ingredients.",
+      "source_id": "swedish_food"
+    },
+    {
+      "id": "semla",
+      "name": "Semla",
+      "category": "Seasonal pastry",
+      "description": "Cardamom bun filled with almond paste and whipped cream, traditionally associated with the pre-Lenten season.",
+      "where_to_try": "Bakeries in season; availability varies",
+      "dietary_notes": "Usually contains wheat, dairy and almond; confirm allergens.",
+      "source_id": "swedish_food"
+    },
+    {
+      "id": "pea_soup",
+      "name": "Pea soup (ärtsoppa)",
+      "category": "Soup",
+      "description": "Traditional yellow pea soup often served with mustard; recipes and accompaniments vary.",
+      "where_to_try": "Lunch restaurants, especially on Thursdays",
+      "dietary_notes": "May contain pork and mustard; ask about stock and ingredients.",
+      "source_id": "swedish_food"
+    },
+    {
+      "id": "toast_skagen",
+      "name": "Toast Skagen",
+      "category": "Seafood starter",
+      "description": "Toast topped with a creamy shrimp mixture, often with dill and roe.",
+      "where_to_try": "Restaurants, especially in coastal cities",
+      "dietary_notes": "Contains shellfish and often dairy, egg and gluten.",
+      "source_id": "swedish_food"
+    },
+    {
+      "id": "vasterbotten_pie",
+      "name": "Västerbotten cheese pie",
+      "category": "Savory pie",
+      "description": "A rich cheese tart made with Västerbotten cheese, served as a meal or celebration dish.",
+      "where_to_try": "Restaurants and grocery delis",
+      "dietary_notes": "Usually contains dairy, egg and wheat.",
+      "source_id": "swedish_food"
+    },
+    {
+      "id": "crispbread",
+      "name": "Swedish crispbread (knäckebröd)",
+      "category": "Bread",
+      "description": "Thin, crisp bread made from rye or other grains and served with toppings.",
+      "where_to_try": "Bakeries and grocery stores nationwide",
+      "dietary_notes": "Often contains rye or wheat; gluten-free versions may be available.",
+      "source_id": "swedish_food"
+    },
+    {
+      "id": "princess_cake",
+      "name": "Princess cake (prinsesstårta)",
+      "category": "Cake",
+      "description": "Layered sponge cake with cream and jam, traditionally covered with green marzipan.",
+      "where_to_try": "Cafés and bakeries",
+      "dietary_notes": "Usually contains dairy, egg, wheat and almond.",
+      "source_id": "swedish_food"
+    },
+    {
+      "id": "renskav",
+      "name": "Reindeer sauté (renskav)",
+      "category": "Sámi-associated dish",
+      "description": "Thinly sliced reindeer meat cooked as a regional northern dish; culinary traditions and preparation are diverse.",
+      "where_to_try": "Some northern restaurants and Sámi-led food experiences",
+      "dietary_notes": "Contains reindeer meat; availability and preparation vary. Respect Sámi context and ask providers about provenance.",
+      "source_id": "swedish_food"
+    },
+    {
+      "id": "cloudberries",
+      "name": "Cloudberries (hjortron)",
+      "category": "Berry",
+      "description": "Golden wild berries served fresh or preserved, often with cream or in desserts.",
+      "where_to_try": "Seasonal menus and northern-region markets",
+      "dietary_notes": "Availability is seasonal; do not harvest in protected areas or without checking local rules.",
+      "source_id": "swedish_food"
+    }
+  ],
+  "phrases": [
+    {
+      "id": "sv_phrase_01",
+      "category": "Swedish",
+      "english": "Hello",
+      "translated": "Hej",
+      "phonetic": "",
+      "context_tip": "Everyday greeting."
+    },
+    {
+      "id": "sv_phrase_02",
+      "category": "Swedish",
+      "english": "Good morning",
+      "translated": "God morgon",
+      "phonetic": "",
+      "context_tip": "Common morning greeting."
+    },
+    {
+      "id": "sv_phrase_03",
+      "category": "Swedish",
+      "english": "Goodbye",
+      "translated": "Hej då",
+      "phonetic": "",
+      "context_tip": "Common informal farewell."
+    },
+    {
+      "id": "sv_phrase_04",
+      "category": "Swedish",
+      "english": "Thank you",
+      "translated": "Tack",
+      "phonetic": "",
+      "context_tip": "Polite everyday thanks."
+    },
+    {
+      "id": "sv_phrase_05",
+      "category": "Swedish",
+      "english": "Thank you very much",
+      "translated": "Tack så mycket",
+      "phonetic": "",
+      "context_tip": "Warm, polite thanks."
+    },
+    {
+      "id": "sv_phrase_06",
+      "category": "Swedish",
+      "english": "Please / here you are",
+      "translated": "Varsågod",
+      "phonetic": "",
+      "context_tip": "Meaning depends on context; also used when offering something."
+    },
+    {
+      "id": "sv_phrase_07",
+      "category": "Swedish",
+      "english": "Excuse me",
+      "translated": "Ursäkta",
+      "phonetic": "",
+      "context_tip": "To get attention or apologize."
+    },
+    {
+      "id": "sv_phrase_08",
+      "category": "Swedish",
+      "english": "Do you speak English?",
+      "translated": "Talar du engelska?",
+      "phonetic": "",
+      "context_tip": "Polite singular; English availability varies."
+    },
+    {
+      "id": "sv_phrase_09",
+      "category": "Swedish",
+      "english": "Where is the station?",
+      "translated": "Var ligger stationen?",
+      "phonetic": "",
+      "context_tip": "Useful for asking directions."
+    },
+    {
+      "id": "sv_phrase_10",
+      "category": "Swedish",
+      "english": "Where is the toilet?",
+      "translated": "Var ligger toaletten?",
+      "phonetic": "",
+      "context_tip": "Polite request for directions."
+    },
+    {
+      "id": "sv_phrase_11",
+      "category": "Swedish",
+      "english": "Could I have the menu, please?",
+      "translated": "Kan jag få menyn, tack?",
+      "phonetic": "",
+      "context_tip": "Useful in a restaurant."
+    },
+    {
+      "id": "sv_phrase_12",
+      "category": "Swedish",
+      "english": "I am allergic to…",
+      "translated": "Jag är allergisk mot…",
+      "phonetic": "",
+      "context_tip": "Name the allergen and ask about cross-contact."
+    }
+  ],
+  "facts": [
+    {
+      "id": "sv_fact_geography",
+      "topic": "Geography",
+      "fact": "Sweden stretches from temperate southern landscapes to Arctic regions in the north; distances and seasonal daylight vary widely."
+    },
+    {
+      "id": "sv_fact_language",
+      "topic": "Language",
+      "fact": "Swedish is the main language; Sámi languages and several other minority languages have protected status."
+    },
+    {
+      "id": "sv_fact_currency",
+      "topic": "Money",
+      "fact": "Sweden uses the Swedish krona (SEK). Card acceptance is common but check payment options and keep a backup."
+    },
+    {
+      "id": "sv_fact_emergency",
+      "topic": "Emergency",
+      "fact": "112 is the emergency number for urgent police, fire, ambulance and rescue assistance."
+    },
+    {
+      "id": "sv_fact_nature",
+      "topic": "Right of public access",
+      "fact": "Allemansrätten allows responsible access to much nature, paired with duties to respect people, wildlife, land and local restrictions."
+    },
+    {
+      "id": "sv_fact_sami",
+      "topic": "Sámi communities",
+      "fact": "Sámi are an Indigenous people with communities across Sápmi, including northern Sweden; Sámi languages and traditions are diverse."
+    },
+    {
+      "id": "sv_fact_seasonality",
+      "topic": "Seasons",
+      "fact": "Daylight, weather and opening schedules can change dramatically between seasons and regions."
+    },
+    {
+      "id": "sv_fact_fika",
+      "topic": "Fika",
+      "fact": "Fika is a social coffee or refreshment break; cinnamon buns are a familiar accompaniment, though customs vary."
+    }
+  ],
+  "hotels": [
+    {
+      "id": "sv_area_stockholm",
+      "name": "Stockholm and nearby islands",
+      "neighborhood": "Stockholm",
+      "tier": "Area guide",
+      "price_night": "Compare current rates with providers",
+      "rating": null,
+      "airport_distance": "Confirm route and journey time for the exact address",
+      "nearest_transit": "Check current local operator information",
+      "description": "Urban base for museums, historic districts and archipelago connections.",
+      "tips": "Compare neighbourhoods and reserve timed-entry attractions as needed."
+    },
+    {
+      "id": "sv_area_west",
+      "name": "Gothenburg and the west coast",
+      "neighborhood": "Västra Götaland",
+      "tier": "Area guide",
+      "price_night": "Compare current rates with providers",
+      "rating": null,
+      "airport_distance": "Confirm route and journey time for the exact address",
+      "nearest_transit": "Check current ferry and transit information",
+      "description": "City and coastal base for seafood, islands and west-coast routes.",
+      "tips": "Check ferry timetables and seasonal lodging availability."
+    },
+    {
+      "id": "sv_area_gotland",
+      "name": "Gotland and Visby",
+      "neighborhood": "Gotland",
+      "tier": "Area guide",
+      "price_night": "Compare current rates with providers",
+      "rating": null,
+      "airport_distance": "Confirm ferry or flight route and journey time",
+      "nearest_transit": "Check current island transport information",
+      "description": "Island stay for medieval Visby, beaches and rural landscapes.",
+      "tips": "Book transport early for peak season and verify local opening schedules."
+    },
+    {
+      "id": "sv_area_north",
+      "name": "Kiruna, Abisko and the north",
+      "neighborhood": "Norrbotten",
+      "tier": "Area guide",
+      "price_night": "Compare current rates with providers",
+      "rating": null,
+      "airport_distance": "Confirm route and journey time for the exact address",
+      "nearest_transit": "Check current regional rail, bus and transfer details",
+      "description": "Northern base for mountain landscapes and seasonal Arctic experiences.",
+      "tips": "Plan for weather, daylight and long distances; check current community and Sámi-led guidance."
+    }
+  ],
+  "airports": [
+    {
+      "id": "sv_airport_arn",
+      "name": "Stockholm Arlanda Airport",
+      "code": "ARN",
+      "distance_to_center": "About 40 km north of central Stockholm; confirm route and journey time.",
+      "express_train": "Check current rail and airport express services, schedules and fares.",
+      "taxi_estimate": "Use official airport taxi ranks or licensed providers; confirm fare and destination.",
+      "arrival_tips": "Confirm terminal, rail service status and onward connection before travel."
+    },
+    {
+      "id": "sv_airport_got",
+      "name": "Göteborg Landvetter Airport",
+      "code": "GOT",
+      "distance_to_center": "About 25 km east of Gothenburg; journey time varies.",
+      "express_train": "Check current airport coach and public transport services.",
+      "taxi_estimate": "Use official airport taxi ranks or licensed providers; confirm fare and destination.",
+      "arrival_tips": "Confirm the current coach stop, ticketing and schedule."
+    },
+    {
+      "id": "sv_airport_mmx",
+      "name": "Malmö Airport",
+      "code": "MMX",
+      "distance_to_center": "Roughly 30 km east of Malmö; confirm route and journey time.",
+      "express_train": "Check current coach connections and rail transfer options.",
+      "taxi_estimate": "Use official airport taxi ranks or licensed providers; confirm fare and destination.",
+      "arrival_tips": "Compare connections to Malmö and regional destinations."
+    },
+    {
+      "id": "sv_airport_lla",
+      "name": "Luleå Airport",
+      "code": "LLA",
+      "distance_to_center": "A short drive from Luleå centre; confirm route and journey time.",
+      "express_train": "Check current local bus and airport transport information.",
+      "taxi_estimate": "Use official airport taxi ranks or licensed providers; confirm fare and destination.",
+      "arrival_tips": "For onward Arctic-region travel, confirm regional transfer schedules in advance."
+    }
+  ],
+  "content_sources": [
+    {
+      "id": "visitsweden",
+      "title": "Visit Sweden: Where to go",
+      "url": "https://visitsweden.com/where-to-go/",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "unesco",
+      "title": "UNESCO World Heritage Convention: Sweden",
+      "url": "https://whc.unesco.org/en/statesparties/se",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "sos_alarm",
+      "title": "SOS Alarm: Important numbers and 112",
+      "url": "https://www.sosalarm.se/en/our-important-mission/frequently-asked-questions-and-answers/for-private-individuals/112--good-to-know-before-you-call/",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "swedish_food",
+      "title": "Visit Sweden: Swedish food culture",
+      "url": "https://visitsweden.com/what-to-do/food-drink/swedish-food-culture/",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "swedish_food_local",
+      "title": "Visit Sweden: Local legends and Swedish food",
+      "url": "https://visitsweden.com/what-to-do/food-drink/swedish-kitchen/local-legends/",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "sweden_airports",
+      "title": "Visit Sweden: Getting to and from Sweden’s airports",
+      "url": "https://visitsweden.com/about-sweden/getting-and-airports/",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "abisko",
+      "title": "Swedish Environmental Protection Agency: National parks",
+      "url": "https://www.naturvardsverket.se/amnesomraden/skyddad-natur/olika-former-av-naturskydd/hitta-till-nationalparkerna/",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "image_stockholm_gamla_stan",
+      "title": "Wikimedia Commons image: Gamla stan 2019 01.jpg",
+      "publisher": "Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:Gamla_stan_2019_01.jpg",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "image_meatballs",
+      "title": "Wikimedia Commons image: Lamb Meatballs and Rice.jpg",
+      "publisher": "Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:Lamb_Meatballs_and_Rice.jpg",
+      "checked_on": "2026-12-10"
+    }
+  ],
+  "quizzes": [
+    {
+      "id": "sweden_travel_quiz_v1",
+      "title": "Sweden Places, Food & Travel Basics",
+      "difficulty": "medium",
+      "questions": [
+        {
+          "id": "sv_q01",
+          "question": "What is Sweden’s emergency number?",
+          "options": [
+            "112",
+            "911",
+            "999",
+            "110"
+          ],
+          "correct_index": 0,
+          "explanation": "SOS Alarm identifies 112 for emergencies."
+        },
+        {
+          "id": "sv_q02",
+          "question": "Which island is home to the UNESCO-listed town of Visby?",
+          "options": [
+            "Öland",
+            "Gotland",
+            "Vättern",
+            "Hisingen"
+          ],
+          "correct_index": 1,
+          "explanation": "Visby is the Hanseatic town on Gotland."
+        },
+        {
+          "id": "sv_q03",
+          "question": "What is Sweden’s currency?",
+          "options": [
+            "Danish krone",
+            "Euro",
+            "Swedish krona",
+            "Norwegian krone"
+          ],
+          "correct_index": 2,
+          "explanation": "The currency is SEK, the Swedish krona."
+        },
+        {
+          "id": "sv_q04",
+          "question": "What should hikers do before a northern mountain trip?",
+          "options": [
+            "Feed wildlife",
+            "Ignore daylight",
+            "Leave marked trails",
+            "Check current weather and trail notices"
+          ],
+          "correct_index": 3,
+          "explanation": "Weather and daylight vary; check official conditions."
+        },
+        {
+          "id": "sv_q05",
+          "question": "What does “Tack” mean?",
+          "options": [
+            "Thank you",
+            "Good night",
+            "Station",
+            "Help"
+          ],
+          "correct_index": 0,
+          "explanation": "Tack is a common Swedish expression of thanks."
+        },
+        {
+          "id": "sv_q06",
+          "question": "Which treat is commonly associated with fika?",
+          "options": [
+            "Sushi roll",
+            "Cinnamon bun",
+            "Taco",
+            "Croissant only"
+          ],
+          "correct_index": 1,
+          "explanation": "Cinnamon buns are a familiar fika accompaniment."
+        },
+        {
+          "id": "sv_q07",
+          "question": "What is a key responsibility under right of public access?",
+          "options": [
+            "Leave litter",
+            "Enter homes",
+            "Respect people, land and wildlife",
+            "Ignore restrictions"
+          ],
+          "correct_index": 2,
+          "explanation": "Access comes with responsibilities and local rules."
+        },
+        {
+          "id": "sv_q08",
+          "question": "Which city is Sweden’s west-coast hub?",
+          "options": [
+            "Falun",
+            "Uppsala",
+            "Kiruna",
+            "Gothenburg"
+          ],
+          "correct_index": 3,
+          "explanation": "Gothenburg is a major west-coast city."
+        },
+        {
+          "id": "sv_q09",
+          "question": "What should visitors know about Sámi culture?",
+          "options": [
+            "Seek respectful, Sámi-led information",
+            "Treat it as a costume show",
+            "Approach reindeer freely",
+            "Photograph anyone without asking"
+          ],
+          "correct_index": 0,
+          "explanation": "Sámi communities and traditions are diverse; follow local guidance."
+        },
+        {
+          "id": "sv_q10",
+          "question": "What is gravlax?",
+          "options": [
+            "Pea soup",
+            "Cured salmon",
+            "Sweet bun",
+            "Cheese pie"
+          ],
+          "correct_index": 1,
+          "explanation": "Gravlax is cured salmon, often served with dill sauce."
+        },
+        {
+          "id": "sv_q11",
+          "question": "Why plan ferry schedules for island visits?",
+          "options": [
+            "All islands have bridges",
+            "Ferries never run",
+            "Services and timetables vary by route and season",
+            "Tickets are never needed"
+          ],
+          "correct_index": 2,
+          "explanation": "Island connections and schedules vary; check the operator."
+        },
+        {
+          "id": "sv_q12",
+          "question": "Which site is known for the Vasa ship?",
+          "options": [
+            "Falun Mine",
+            "Skansen",
+            "Abisko",
+            "Vasa Museum"
+          ],
+          "correct_index": 3,
+          "explanation": "The Vasa Museum displays the preserved 17th-century ship."
+        }
+      ]
+    }
+  ]
+}

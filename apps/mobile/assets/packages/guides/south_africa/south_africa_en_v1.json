@@ -1,0 +1,835 @@
+{
+  "manifest": {
+    "package_id": "south_africa_en_v1",
+    "destination_id": "south_africa",
+    "name": "South Africa",
+    "country": "South Africa",
+    "version": 3,
+    "schema_version": "1.0.0",
+    "created_at": "2026-12-09T00:00:00Z",
+    "size_bytes": 143360,
+    "checksum_sha256": "8293f0b2dc424849fb45b54554809c4a48cc1987b5187f11294337edc1b52eba",
+    "checksum_file": "south_africa_en_v1.sqlite",
+    "capabilities": {
+      "offline_fts": true,
+      "offline_maps": true,
+      "audio_phrases": false
+    },
+    "coverage_scope": "country"
+  },
+  "overview": {
+    "tagline": "Coastal cities, wildlife parks, layered history, and remarkable cultural diversity.",
+    "summary": "A country-level starter guide spanning the Western Cape, Gauteng, Limpopo, Mpumalanga, KwaZulu-Natal and the Drakensberg. Distances are large, landscapes and local languages vary, and park access can change with weather or conservation needs. Check official operators and current local guidance before each trip.",
+    "currency": {
+      "name": "South African rand",
+      "code": "ZAR",
+      "symbol": "R",
+      "tipping_culture": "Tipping custom varies by service and venue. Check the bill for a service charge and use your judgment; this guide does not prescribe a universal percentage."
+    },
+    "language": "South Africa has 12 official languages, including English and South African Sign Language. This pack uses practical English phrases plus a few isiZulu greetings; they are examples, not a substitute for the country's language diversity.",
+    "timezone": "South Africa Standard Time (UTC+2); confirm local time for your itinerary.",
+    "emergency_numbers": {
+      "mobile_emergency": "112 (emergency call from a mobile phone)",
+      "police": "10111 (South African Police Service)",
+      "ambulance": "10177 (ambulance service)"
+    },
+    "getting_around": "South Africa has domestic flights, intercity buses and rail on selected routes, urban transport, rental cars and licensed taxi or ride services. Check current operator schedules and route conditions. For national parks, use the official park authority's access and road notices.",
+    "travel_permits": "Entry rules depend on nationality, passport and trip details; check current South African government and airline guidance. National parks, heritage sites and protected landscapes may require advance bookings or have seasonal closures; verify with the responsible authority.",
+    "cultural_dos_and_donts": {
+      "dos": [
+        "Greet people politely; local language preferences differ across provinces and communities.",
+        "Ask permission before photographing people, ceremonies or private property.",
+        "Use park-authorized roads and follow wildlife, fire and conservation instructions.",
+        "Check current road, weather and safety information for the specific route and destination.",
+        "Ask about ingredients and cross-contact if you have a food allergy or dietary restriction.",
+        "Use 112 from a mobile phone or the relevant emergency number and give your location clearly."
+      ],
+      "donts": [
+        "Do not assume one language, custom or cuisine represents every community in the country.",
+        "Do not feed, approach or leave a vehicle near wildlife except where park staff explicitly direct you.",
+        "Do not leave marked trails or cross barriers at heritage and conservation sites.",
+        "Do not use old screenshots for park access, opening times, entry fees or route conditions.",
+        "Do not assume a dish is vegetarian or allergy-safe based on its name alone.",
+        "Do not photograph people or sensitive sites without permission."
+      ]
+    }
+  },
+  "landmarks": [
+    {
+      "id": "table_mountain",
+      "name": "Table Mountain National Park",
+      "category": "Mountain and protected area",
+      "description": "A Cape Town landmark within the Cape Floral Region Protected Areas World Heritage property.",
+      "neighborhood": "Cape Town, Western Cape",
+      "coordinates": {
+        "lat": -33.9628,
+        "lng": 18.4098
+      },
+      "estimated_duration_hours": 4,
+      "tips": [
+        "Check SANParks and cableway notices for weather, route and service changes before travelling.",
+        "If hiking, choose a route suitable for your experience and check current trail guidance."
+      ],
+      "tags": [
+        "Cape Town",
+        "Table Mountain",
+        "Cape Floral Region",
+        "UNESCO"
+      ],
+      "source_id": "sa_tourism",
+      "image_asset": "assets/packages/guides/south_africa/images/table_mountain.webp",
+      "image_author": "Hilton Teper",
+      "image_license": "CC BY-SA 3.0",
+      "image_license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "image_source_url": "https://commons.wikimedia.org/wiki/File:P1000280_Table_Mountain_from_slopes_of_Lion%27s_Head.jpg",
+      "image_credit": "Hilton Teper, CC BY-SA 3.0; “P1000280 Table Mountain from slopes of Lion's Head.jpg” — https://commons.wikimedia.org/wiki/File:P1000280_Table_Mountain_from_slopes_of_Lion%27s_Head.jpg; license: https://creativecommons.org/licenses/by-sa/3.0"
+    },
+    {
+      "id": "robben_island",
+      "name": "Robben Island",
+      "category": "Historic island and museum",
+      "description": "A UNESCO World Heritage island off Cape Town associated with South Africa's political history and the former prison where Nelson Mandela was held.",
+      "neighborhood": "Table Bay, Western Cape",
+      "coordinates": {
+        "lat": -33.8076,
+        "lng": 18.3663
+      },
+      "estimated_duration_hours": 4,
+      "tips": [
+        "Ferry and museum visits depend on weather and operational conditions; confirm departures with the official museum.",
+        "Allow for the ferry journey and arrive according to your ticket instructions."
+      ],
+      "tags": [
+        "Cape Town",
+        "history",
+        "museum",
+        "UNESCO"
+      ],
+      "source_id": "unesco_sa"
+    },
+    {
+      "id": "kruger_national_park",
+      "name": "Kruger National Park",
+      "category": "National park and wildlife reserve",
+      "description": "A major SANParks-managed protected area in the Lowveld, with wildlife, cultural heritage and archaeological sites.",
+      "neighborhood": "Limpopo and Mpumalanga",
+      "coordinates": {
+        "lat": -24.9944,
+        "lng": 31.5927
+      },
+      "estimated_duration_hours": 8,
+      "tips": [
+        "Review current SANParks gate, booking and road information before arrival.",
+        "Stay in your vehicle except in designated areas and obey speed and wildlife rules."
+      ],
+      "tags": [
+        "Kruger",
+        "wildlife",
+        "national park",
+        "SANParks"
+      ],
+      "source_id": "sanparks_kruger"
+    },
+    {
+      "id": "garden_route",
+      "name": "Garden Route",
+      "category": "Coastal travel region",
+      "description": "A southern coastal travel region highlighted by the South African Government, with towns and landscapes along the Western and Eastern Cape coast.",
+      "neighborhood": "Western Cape and Eastern Cape",
+      "coordinates": {
+        "lat": -33.95,
+        "lng": 22.45
+      },
+      "estimated_duration_hours": 8,
+      "tips": [
+        "This is a long-distance route, not a single attraction; plan driving stages and overnight stops.",
+        "Check weather, road conditions and park or reserve notices for each stop."
+      ],
+      "tags": [
+        "Western Cape",
+        "Eastern Cape",
+        "coast",
+        "road trip"
+      ],
+      "source_id": "sa_tourism"
+    },
+    {
+      "id": "maloti_drakeberg",
+      "name": "Maloti-Drakensberg Park",
+      "category": "Mountain protected landscape",
+      "description": "A transboundary mountain landscape inscribed on UNESCO's World Heritage List for its natural and cultural values.",
+      "neighborhood": "KwaZulu-Natal and Lesotho border region",
+      "coordinates": {
+        "lat": -29.25,
+        "lng": 29.42
+      },
+      "estimated_duration_hours": 6,
+      "tips": [
+        "Check current trail permits, weather and access with the park or reserve authority.",
+        "Mountain weather changes quickly; use marked routes and appropriate equipment."
+      ],
+      "tags": [
+        "Drakensberg",
+        "mountains",
+        "hiking",
+        "UNESCO"
+      ],
+      "source_id": "unesco_sa"
+    },
+    {
+      "id": "cradle_of_humankind",
+      "name": "Fossil Hominid Sites of South Africa",
+      "category": "Palaeontological heritage site",
+      "description": "A UNESCO-listed set of fossil hominid localities in South Africa; visitor experiences are managed at individual sites and interpretation centres.",
+      "neighborhood": "Gauteng and North West",
+      "coordinates": {
+        "lat": -25.96,
+        "lng": 27.72
+      },
+      "estimated_duration_hours": 4,
+      "tips": [
+        "Confirm which visitor site you plan to visit and check its current ticket and opening information.",
+        "Follow museum and excavation-site conservation rules."
+      ],
+      "tags": [
+        "Gauteng",
+        "human origins",
+        "fossils",
+        "UNESCO"
+      ],
+      "source_id": "unesco_sa"
+    },
+    {
+      "id": "isimangaliso_wetland_park",
+      "name": "iSimangaliso Wetland Park",
+      "category": "Wetland and coastal protected area",
+      "description": "A UNESCO-listed protected landscape on KwaZulu-Natal's coast with wetlands, coastal ecosystems and several managed visitor areas.",
+      "neighborhood": "KwaZulu-Natal",
+      "coordinates": {
+        "lat": -28.35,
+        "lng": 32.4
+      },
+      "estimated_duration_hours": 6,
+      "tips": [
+        "The park includes multiple areas; check the official authority's access points, fees and current notices.",
+        "Follow wildlife, beach, marine and conservation guidance at each site."
+      ],
+      "tags": [
+        "KwaZulu-Natal",
+        "wetland",
+        "coast",
+        "UNESCO"
+      ],
+      "source_id": "unesco_sa"
+    },
+    {
+      "id": "mapungubwe_cultural_landscape",
+      "name": "Mapungubwe Cultural Landscape",
+      "category": "Archaeological and cultural landscape",
+      "description": "A UNESCO-listed cultural landscape in Limpopo associated with an important pre-colonial African kingdom and archaeological remains.",
+      "neighborhood": "Limpopo",
+      "coordinates": {
+        "lat": -22.19,
+        "lng": 29.24
+      },
+      "estimated_duration_hours": 5,
+      "tips": [
+        "Check SANParks or the site authority for current access, guided visit and road information.",
+        "Respect archaeological boundaries and avoid handling artefacts."
+      ],
+      "tags": [
+        "Limpopo",
+        "archaeology",
+        "cultural landscape",
+        "UNESCO"
+      ],
+      "source_id": "unesco_sa"
+    },
+    {
+      "id": "kirstenbosch",
+      "name": "Kirstenbosch National Botanical Garden",
+      "category": "Botanical garden",
+      "description": "A botanical garden on the eastern slopes of Table Mountain, within the Cape Floral Region setting.",
+      "neighborhood": "Newlands, Cape Town",
+      "coordinates": {
+        "lat": -33.988,
+        "lng": 18.432
+      },
+      "estimated_duration_hours": 3,
+      "tips": [
+        "Check garden opening, event and trail information with the National Botanical Garden authority.",
+        "Stay on paths and avoid collecting plants or seeds."
+      ],
+      "tags": [
+        "Cape Town",
+        "botanical garden",
+        "fynbos",
+        "plants"
+      ],
+      "source_id": "sa_tourism"
+    },
+    {
+      "id": "blyde_river_canyon",
+      "name": "Blyde River Canyon Nature Reserve",
+      "category": "Canyon and nature reserve",
+      "description": "A large escarpment landscape in Mpumalanga with viewpoints and nature reserve areas along the Panorama Route.",
+      "neighborhood": "Mpumalanga",
+      "coordinates": {
+        "lat": -24.594,
+        "lng": 30.812
+      },
+      "estimated_duration_hours": 5,
+      "tips": [
+        "Check current reserve access, weather and road conditions before driving the Panorama Route.",
+        "Use signed viewpoints and do not cross safety barriers."
+      ],
+      "tags": [
+        "Mpumalanga",
+        "canyon",
+        "Panorama Route",
+        "nature"
+      ],
+      "source_id": "sa_tourism"
+    }
+  ],
+  "foods": [
+    {
+      "id": "bobotie",
+      "name": "Bobotie",
+      "category": "Cape Malay baked dish",
+      "description": "A Cape Malay dish of spiced minced meat with a baked egg topping; recipes and accompaniments vary.",
+      "where_to_try": "Cape Malay restaurants and South African kitchens, particularly in the Western Cape.",
+      "dietary_notes": "Usually contains meat, egg and may contain dairy, bread or nuts. Ask about ingredients and cross-contact.",
+      "source_id": "sa_food_embassy",
+      "image_asset": "assets/packages/guides/south_africa/images/bobotie.webp",
+      "image_author": "cherrylet",
+      "image_license": "CC BY 2.0",
+      "image_license_url": "https://creativecommons.org/licenses/by/2.0",
+      "image_source_url": "https://commons.wikimedia.org/wiki/File:Bobotie-01.jpg",
+      "image_credit": "cherrylet, CC BY 2.0; “Bobotie-01.jpg” — https://commons.wikimedia.org/wiki/File:Bobotie-01.jpg; license: https://creativecommons.org/licenses/by/2.0"
+    },
+    {
+      "id": "bunny_chow",
+      "name": "Bunny chow",
+      "category": "Durban curry and bread",
+      "description": "A hollowed-out loaf or bread portion filled with curry; the filling can be meat or vegetable and spice varies.",
+      "where_to_try": "Durban and KwaZulu-Natal curry shops and restaurants.",
+      "dietary_notes": "Contains wheat bread; filling may contain meat, dairy, peanuts or other allergens. Confirm spice and ingredients.",
+      "source_id": "sa_food_tourism"
+    },
+    {
+      "id": "biltong",
+      "name": "Biltong",
+      "category": "Dried meat snack",
+      "description": "Seasoned, air-dried meat sold in different cuts and spice styles.",
+      "where_to_try": "Butchers, markets and food shops; ask which meat and seasoning are used.",
+      "dietary_notes": "Typically meat-based; seasonings and cross-contact vary. Check labels for allergens and dietary needs.",
+      "source_id": "sa_food_embassy"
+    },
+    {
+      "id": "boerewors",
+      "name": "Boerewors",
+      "category": "Fresh sausage",
+      "description": "A seasoned sausage commonly cooked at a braai; recipes and meat blends differ by producer.",
+      "where_to_try": "Butchers, markets and braai venues.",
+      "dietary_notes": "Contains meat and may contain gluten, soy or other seasonings; check the producer's ingredient information.",
+      "source_id": "sa_food_embassy"
+    },
+    {
+      "id": "pap",
+      "name": "Pap (maize meal porridge)",
+      "category": "Maize staple",
+      "description": "A maize-meal staple served in different textures with stews, vegetables or braai foods.",
+      "where_to_try": "Traditional restaurants, braai venues and community food markets.",
+      "dietary_notes": "Often prepared from maize meal and water, but accompaniments and shared cookware can add other ingredients; ask the kitchen.",
+      "source_id": "sa_food_embassy"
+    },
+    {
+      "id": "umngqusho",
+      "name": "Umngqusho",
+      "category": "Samp and beans",
+      "description": "A Xhosa-associated dish of samp and beans, prepared in varied home and regional styles.",
+      "where_to_try": "South African home-style kitchens and restaurants serving regional food.",
+      "dietary_notes": "May be cooked with meat, stock, butter or other additions; confirm ingredients and preparation.",
+      "source_id": "sa_food_dhet"
+    },
+    {
+      "id": "koeksisters",
+      "name": "Koeksisters",
+      "category": "Syrup pastry",
+      "description": "A plaited fried dough pastry soaked in syrup; recipes differ, including Cape Malay koesister variants.",
+      "where_to_try": "Bakeries and markets; ask which regional style is sold.",
+      "dietary_notes": "Usually contains wheat and may contain egg or dairy; confirm ingredients and shared fryer use.",
+      "source_id": "sa_food_embassy"
+    },
+    {
+      "id": "melktert",
+      "name": "Melktert (milk tart)",
+      "category": "Custard tart",
+      "description": "A South African tart with a milk-based filling, commonly dusted with cinnamon; crusts and recipes vary.",
+      "where_to_try": "Bakeries, cafes and home-style restaurants.",
+      "dietary_notes": "Contains dairy and commonly wheat; may contain egg. Confirm allergens with the bakery.",
+      "source_id": "sa_food_embassy"
+    },
+    {
+      "id": "potjiekos",
+      "name": "Potjiekos",
+      "category": "Slow-cooked stew",
+      "description": "A slow-cooked stew made in a cast-iron pot with combinations of meat and vegetables that vary by cook.",
+      "where_to_try": "Restaurants and outdoor cooking venues offering regional South African food.",
+      "dietary_notes": "Often contains meat and may include stock, gluten or other ingredients; ask about the exact recipe.",
+      "source_id": "sa_food_embassy"
+    },
+    {
+      "id": "cape_malay_curry",
+      "name": "Cape Malay curry",
+      "category": "Regional curry",
+      "description": "A Western Cape curry tradition with aromatic spices; ingredients, heat and accompaniments vary between kitchens.",
+      "where_to_try": "Cape Malay restaurants and home-style kitchens in the Western Cape.",
+      "dietary_notes": "May contain meat, dairy, nuts or other allergens; confirm ingredients and spice level.",
+      "source_id": "sa_food_embassy"
+    }
+  ],
+  "phrases": [
+    {
+      "id": "za_phrase_01",
+      "category": "Greetings · isiZulu",
+      "english": "Hello (to one person)",
+      "translated": "Sawubona",
+      "phonetic": "sah-woo-BOH-nah",
+      "context_tip": "A common isiZulu greeting; language choice varies by region and conversation."
+    },
+    {
+      "id": "za_phrase_02",
+      "category": "Greetings · isiZulu",
+      "english": "Hello (to more than one person)",
+      "translated": "Sanibonani",
+      "phonetic": "sah-nee-boh-NAH-nee",
+      "context_tip": "Common isiZulu plural greeting; use local cues and preferences."
+    },
+    {
+      "id": "za_phrase_03",
+      "category": "Polite basics · isiZulu",
+      "english": "Thank you",
+      "translated": "Ngiyabonga",
+      "phonetic": "ngee-yah-BOH-ngah",
+      "context_tip": "A common isiZulu expression of thanks; other local languages use different forms."
+    },
+    {
+      "id": "za_phrase_04",
+      "category": "Polite basics · isiZulu",
+      "english": "Please",
+      "translated": "Ngiyacela",
+      "phonetic": "ngee-yah-KEH-lah",
+      "context_tip": "A common isiZulu polite request; phrasing depends on context."
+    },
+    {
+      "id": "za_phrase_05",
+      "category": "Polite basics · isiZulu",
+      "english": "Excuse me / sorry",
+      "translated": "Uxolo",
+      "phonetic": "oo-KHOH-loh",
+      "context_tip": "A useful isiZulu apology or attention-getter; pronunciation is approximate."
+    },
+    {
+      "id": "za_phrase_06",
+      "category": "Getting around · English",
+      "english": "Could you help me, please?",
+      "translated": "Could you help me, please?",
+      "phonetic": "kud yoo help mee pleez",
+      "context_tip": "English is one of South Africa's official languages; local language preferences differ."
+    },
+    {
+      "id": "za_phrase_07",
+      "category": "Getting around · English",
+      "english": "Where is the nearest taxi rank?",
+      "translated": "Where is the nearest taxi rank?",
+      "phonetic": "wair iz thuh NEER-ist TAK-see rank",
+      "context_tip": "Ask a trusted local or your accommodation which transport stop is appropriate for your route."
+    },
+    {
+      "id": "za_phrase_08",
+      "category": "Shopping · English",
+      "english": "How much does this cost?",
+      "translated": "How much does this cost?",
+      "phonetic": "how much duz this kost",
+      "context_tip": "Confirm the amount in rand before paying."
+    },
+    {
+      "id": "za_phrase_09",
+      "category": "Dining · English",
+      "english": "Could I see the menu, please?",
+      "translated": "Could I see the menu, please?",
+      "phonetic": "kud eye see thuh MEN-yoo pleez",
+      "context_tip": "Useful in restaurants and cafes."
+    },
+    {
+      "id": "za_phrase_10",
+      "category": "Dining · English",
+      "english": "I have a food allergy to…",
+      "translated": "I have a food allergy to…",
+      "phonetic": "eye hav uh food AL-er-jee too",
+      "context_tip": "Name the allergen and ask about preparation and shared cooking surfaces."
+    },
+    {
+      "id": "za_phrase_11",
+      "category": "Dining · English",
+      "english": "Is this dish spicy?",
+      "translated": "Is this dish spicy?",
+      "phonetic": "iz this dish SPY-see",
+      "context_tip": "Recipes vary; ask before ordering if you are sensitive to chili."
+    },
+    {
+      "id": "za_phrase_12",
+      "category": "Safety · English",
+      "english": "Please call an ambulance",
+      "translated": "Please call an ambulance",
+      "phonetic": "pleez kawl an AM-byoo-lens",
+      "context_tip": "For medical emergencies call 10177, or call 112 from a mobile phone."
+    }
+  ],
+  "quizzes": [
+    {
+      "id": "south_africa_travel_quiz_v1",
+      "title": "South Africa Places, Food & Travel Basics",
+      "difficulty": "medium",
+      "questions": [
+        {
+          "id": "za_q01",
+          "question": "How many official languages does South Africa have, including South African Sign Language?",
+          "options": [
+            "12",
+            "8",
+            "11",
+            "4"
+          ],
+          "correct_index": 0,
+          "explanation": "South Africa's government lists 12 official languages, including South African Sign Language."
+        },
+        {
+          "id": "za_q02",
+          "question": "Which mobile number is listed for emergencies in South Africa?",
+          "options": [
+            "911",
+            "112",
+            "999",
+            "101"
+          ],
+          "correct_index": 1,
+          "explanation": "South African government and police sources list 112 for emergency calls from mobile phones."
+        },
+        {
+          "id": "za_q03",
+          "question": "Where is Robben Island located?",
+          "options": [
+            "In the Drakensberg",
+            "Near Kruger",
+            "Off Cape Town",
+            "Along the Garden Route"
+          ],
+          "correct_index": 2,
+          "explanation": "Robben Island is off Cape Town in Table Bay and is listed by UNESCO."
+        },
+        {
+          "id": "za_q04",
+          "question": "Which organization manages Kruger National Park?",
+          "options": [
+            "The City of Cape Town",
+            "UNESCO directly",
+            "South African Tourism only",
+            "SANParks"
+          ],
+          "correct_index": 3,
+          "explanation": "Kruger National Park is managed by South African National Parks (SANParks)."
+        },
+        {
+          "id": "za_q05",
+          "question": "Which food is a Durban curry served in a hollowed-out loaf or bread portion?",
+          "options": [
+            "Bunny chow",
+            "Melktert",
+            "Biltong",
+            "Umngqusho"
+          ],
+          "correct_index": 0,
+          "explanation": "Bunny chow is associated with Durban and consists of bread filled with curry."
+        },
+        {
+          "id": "za_q06",
+          "question": "What is bobotie commonly topped with?",
+          "options": [
+            "Mango sticky rice",
+            "A baked egg layer",
+            "A seaweed wrapper",
+            "Only tomato sauce"
+          ],
+          "correct_index": 1,
+          "explanation": "A common Cape Malay bobotie style has a baked egg topping; recipes vary."
+        },
+        {
+          "id": "za_q07",
+          "question": "Which park is part of the Maloti-Drakensberg World Heritage landscape?",
+          "options": [
+            "A desert oasis",
+            "A city aquarium",
+            "A mountain protected landscape",
+            "A Cape Town market"
+          ],
+          "correct_index": 2,
+          "explanation": "Maloti-Drakensberg is a UNESCO-listed mountain landscape in the border region."
+        },
+        {
+          "id": "za_q08",
+          "question": "What should visitors do before hiking in a protected area?",
+          "options": [
+            "Assume every route is open",
+            "Ignore park notices",
+            "Leave marked paths",
+            "Check current access, weather and trail guidance"
+          ],
+          "correct_index": 3,
+          "explanation": "Access and conditions can change; check current notices and follow marked routes."
+        },
+        {
+          "id": "za_q09",
+          "question": "Which dish is a maize-meal staple?",
+          "options": [
+            "Pap",
+            "Biltong",
+            "Melktert",
+            "Bobotie"
+          ],
+          "correct_index": 0,
+          "explanation": "Pap is a maize-meal staple commonly served with stews or braai foods."
+        },
+        {
+          "id": "za_q10",
+          "question": "Which number is listed for the South African Police Service emergency line?",
+          "options": [
+            "10177",
+            "10111",
+            "1122",
+            "1672"
+          ],
+          "correct_index": 1,
+          "explanation": "SAPS lists 10111 for police emergencies; 112 is available from mobile phones."
+        },
+        {
+          "id": "za_q11",
+          "question": "What is a braai?",
+          "options": [
+            "A historic island",
+            "A mountain pass",
+            "A South African-style barbecue gathering",
+            "A type of taxi"
+          ],
+          "correct_index": 2,
+          "explanation": "A braai is an outdoor barbecue tradition and shared meal event."
+        },
+        {
+          "id": "za_q12",
+          "question": "Why should a guide avoid describing one phrase list as covering all of South Africa?",
+          "options": [
+            "No phrases are spoken",
+            "English is not used anywhere",
+            "All provinces use the same greeting",
+            "The country has many official languages and local usage varies"
+          ],
+          "correct_index": 3,
+          "explanation": "South Africa has 12 official languages; this pack includes English and a small set of isiZulu phrases only."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "id": "za_fact_01",
+      "topic": "Languages",
+      "fact": "South Africa has 12 official languages, including South African Sign Language."
+    },
+    {
+      "id": "za_fact_02",
+      "topic": "Heritage",
+      "fact": "UNESCO lists 12 World Heritage properties in South Africa, including Robben Island and Mapungubwe Cultural Landscape."
+    },
+    {
+      "id": "za_fact_03",
+      "topic": "Nature",
+      "fact": "The Cape Floral Region Protected Areas are recognized by UNESCO for their exceptional plant diversity."
+    },
+    {
+      "id": "za_fact_04",
+      "topic": "Nature",
+      "fact": "South Africa's protected places range from Kruger wildlife landscapes to the Drakensberg mountains and coastal wetlands."
+    },
+    {
+      "id": "za_fact_05",
+      "topic": "Food",
+      "fact": "South African cuisine reflects a range of regional and cultural traditions, including Cape Malay and KwaZulu-Natal foodways."
+    },
+    {
+      "id": "za_fact_06",
+      "topic": "Food",
+      "fact": "Pap is a maize-meal staple often served with stews or braai foods."
+    },
+    {
+      "id": "za_fact_07",
+      "topic": "Travel",
+      "fact": "South African police list 10111, ambulance 10177 and mobile emergency calls 112."
+    },
+    {
+      "id": "za_fact_08",
+      "topic": "Heritage",
+      "fact": "The Maloti-Drakensberg Park is a transboundary World Heritage landscape shared by South Africa and Lesotho."
+    }
+  ],
+  "hotels": [
+    {
+      "id": "za_stay_cape_town",
+      "name": "City Bowl / central Cape Town area guide",
+      "neighborhood": "Cape Town, Western Cape",
+      "tier": "Area guide",
+      "price_night": "Compare current rates with providers",
+      "rating": null,
+      "airport_distance": "Confirm route and journey time for the address and travel time",
+      "nearest_transit": "Check current MyCiTi and other local transport services",
+      "description": "An area guide for central city access, museums, waterfront connections and Table Mountain routes.",
+      "tips": "Compare the exact property location with your planned activities; verify access and rates directly."
+    },
+    {
+      "id": "za_stay_joburg",
+      "name": "Rosebank / central Johannesburg area guide",
+      "neighborhood": "Johannesburg, Gauteng",
+      "tier": "Area guide",
+      "price_night": "Compare current rates with providers",
+      "rating": null,
+      "airport_distance": "Confirm current Gautrain, road and transfer routes",
+      "nearest_transit": "Check current Gautrain and local transport service information",
+      "description": "An area guide for central Johannesburg connections and city attractions.",
+      "tips": "Plan route and transport between neighborhoods; check the property's location and access information."
+    },
+    {
+      "id": "za_stay_durban",
+      "name": "Umhlanga / Durban area guide",
+      "neighborhood": "KwaZulu-Natal",
+      "tier": "Area guide",
+      "price_night": "Compare current rates with providers",
+      "rating": null,
+      "airport_distance": "Confirm current route and journey time",
+      "nearest_transit": "Check current local transit and airport transfer services",
+      "description": "A broad area guide for Durban and nearby coastal destinations.",
+      "tips": "Durban and its surrounding coast cover a wide area; match your stay to your itinerary."
+    },
+    {
+      "id": "za_stay_kruger",
+      "name": "Kruger gateway area guide",
+      "neighborhood": "Mpumalanga / Limpopo",
+      "tier": "Area guide",
+      "price_night": "Compare current rates with providers",
+      "rating": null,
+      "airport_distance": "Depends on park gate and accommodation; confirm with SANParks or the property",
+      "nearest_transit": "Check current SANParks access and licensed transfer options",
+      "description": "An area guide for planning accommodation near a chosen Kruger National Park entrance.",
+      "tips": "Use official SANParks booking and gate information; stay locations and drive times vary greatly."
+    }
+  ],
+  "airports": [
+    {
+      "id": "za_airport_jnb",
+      "name": "O. R. Tambo International Airport",
+      "code": "JNB",
+      "distance_to_center": "Route and journey time vary by traffic and destination.",
+      "express_train": "Check current Gautrain schedules and airport station information before travel.",
+      "taxi_estimate": "Use authorized airport transport or licensed providers and confirm the fare and destination.",
+      "arrival_tips": "Confirm terminal, transit operating hours and your onward route before setting out."
+    },
+    {
+      "id": "za_airport_cpt",
+      "name": "Cape Town International Airport",
+      "code": "CPT",
+      "distance_to_center": "Travel time depends on traffic and destination.",
+      "express_train": "Check current airport shuttle, bus and licensed transfer information; service availability may change.",
+      "taxi_estimate": "Use authorized airport transport or a licensed provider; confirm the fare before departure.",
+      "arrival_tips": "Identify your exact destination and choose an authorized transport option."
+    },
+    {
+      "id": "za_airport_dur",
+      "name": "King Shaka International Airport",
+      "code": "DUR",
+      "distance_to_center": "Travel time varies by route and destination in the greater Durban area.",
+      "express_train": "Check current airport bus and transfer operator information.",
+      "taxi_estimate": "Use authorized airport transport or a licensed provider and confirm the fare first.",
+      "arrival_tips": "Durban and Umhlanga are separate destinations; confirm where your accommodation is located."
+    }
+  ],
+  "content_sources": [
+    {
+      "id": "unesco_sa",
+      "title": "UNESCO: South Africa World Heritage Convention page",
+      "url": "https://whc.unesco.org/en/statesparties/za/",
+      "checked_on": "2026-12-09"
+    },
+    {
+      "id": "sa_tourism",
+      "title": "South African Government: Tourism",
+      "url": "https://www.gov.za/about-sa/tourism",
+      "checked_on": "2026-12-09"
+    },
+    {
+      "id": "sanparks_kruger",
+      "title": "SANParks: Kruger National Park",
+      "url": "https://www.sanparks.org/parks/kruger",
+      "checked_on": "2026-12-09"
+    },
+    {
+      "id": "sa_emergency",
+      "title": "South African Police Service: Tourist safety contacts",
+      "url": "https://www.saps.gov.za/alert/safety_tips_tourist.php",
+      "checked_on": "2026-12-09"
+    },
+    {
+      "id": "sa_languages",
+      "title": "South African Government: People of South Africa",
+      "url": "https://www.gov.za/about-sa/south-africas-people",
+      "checked_on": "2026-12-09"
+    },
+    {
+      "id": "sa_food_embassy",
+      "title": "South African Embassy to the Netherlands: Food and Drink",
+      "url": "https://zuidafrika.nl/arts-culture/food-drink/",
+      "checked_on": "2026-12-09"
+    },
+    {
+      "id": "sa_food_tourism",
+      "title": "South African Tourism: South African food slang",
+      "url": "https://www.southafrica.net/gl/en/trade/welcome/tip/south-african-food-slang",
+      "checked_on": "2026-12-09"
+    },
+    {
+      "id": "sa_food_dhet",
+      "title": "South African Department of Higher Education and Training: Nutrition and Menu Planning syllabus",
+      "url": "https://www.dhet.gov.za/Revised%20Report%20191%20Nated%20Syllabus/Services/2025-2026/N4%20Nutrition%20and%20Menu%20Planning.pdf",
+      "checked_on": "2026-12-09"
+    },
+    {
+      "id": "sa_isiZulu",
+      "title": "South African Department of Basic Education: isiZulu curriculum examples",
+      "url": "https://www.education.gov.za/Portals/0/CD/National%20Curriculum%20Statements%20and%20Vocational/CAPS%20SAL%20IsiZulu%20FP.pdf",
+      "checked_on": "2026-12-09"
+    },
+    {
+      "id": "image_table_mountain",
+      "title": "Wikimedia Commons image: P1000280 Table Mountain from slopes of Lion's Head.jpg",
+      "publisher": "Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:P1000280_Table_Mountain_from_slopes_of_Lion%27s_Head.jpg",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "image_bobotie",
+      "title": "Wikimedia Commons image: Bobotie-01.jpg",
+      "publisher": "Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:Bobotie-01.jpg",
+      "checked_on": "2026-12-10"
+    }
+  ]
+}

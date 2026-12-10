@@ -1,0 +1,827 @@
+{
+  "manifest": {
+    "package_id": "czechia_cs_v1",
+    "destination_id": "czechia",
+    "name": "Czechia",
+    "country": "Czechia",
+    "version": 3,
+    "schema_version": "1.0.0",
+    "created_at": "2026-12-10T00:00:00Z",
+    "size_bytes": 122880,
+    "checksum_sha256": "70b2d8a002d7eb9a7cbf1ed513af1b3c0d5db562e0dfb561b0bca0e023b2f888",
+    "checksum_file": "czechia_cs_v1.sqlite",
+    "coverage_scope": "country",
+    "capabilities": {
+      "offline_fts": true,
+      "offline_maps": true,
+      "audio_phrases": false
+    }
+  },
+  "overview": {
+    "tagline": "Prague’s historic lanes, spa towns and a country rich in castles.",
+    "summary": "Country-level starter guide to Czechia, from Prague and Bohemia to Moravia and Silesia. Rail and bus networks connect cities, but regional schedules vary. Check current attraction hours, mountain weather and local transport. Czechia is the country’s short English name; Czech Republic is also widely used.",
+    "currency": {
+      "name": "Czech koruna",
+      "code": "CZK",
+      "symbol": "Kč",
+      "tipping_culture": "Tipping is customary in restaurants but discretionary; check the bill and local practice."
+    },
+    "language": "Czech is the official language. English is used in many visitor settings but availability varies. Phrases use standard Czech.",
+    "timezone": "Central European Time with seasonal daylight saving.",
+    "emergency_numbers": {
+      "national_emergency": "112 (general); 155 ambulance; 150 fire; 158 police",
+      "note": "112 is the general emergency number."
+    },
+    "getting_around": "Rail and buses connect cities and towns. Check operator schedules, ticket rules and seasonal trail conditions.",
+    "travel_permits": "Entry requirements depend on nationality; check current Czech and Schengen guidance. Popular attractions may require advance tickets.",
+    "cultural_dos_and_donts": {
+      "dos": [
+        "Validate or activate public transport tickets where required.",
+        "Ask before photographing people or private property.",
+        "Check current trail and weather guidance for outdoor trips.",
+        "Ask about allergens; dumplings, sauces and pastries vary."
+      ],
+      "donts": [
+        "Do not assume every ticket is valid without validation.",
+        "Do not climb on protected monuments.",
+        "Do not rely on old regional transport schedules."
+      ]
+    }
+  },
+  "landmarks": [
+    {
+      "id": "cz_prague",
+      "name": "Historic Centre of Prague",
+      "category": "UNESCO historic centre",
+      "description": "Medieval streets, squares and landmarks in the capital’s UNESCO-listed centre.",
+      "neighborhood": "Prague",
+      "coordinates": {
+        "lat": 50.087,
+        "lng": 14.421
+      },
+      "estimated_duration_hours": 3,
+      "tips": [
+        "Check current access, opening and transport information.",
+        "Respect heritage sites and marked nature trails."
+      ],
+      "tags": [
+        "Prague",
+        "UNESCO historic centre"
+      ],
+      "source_id": "unesco",
+      "image_asset": "assets/packages/guides/czechia/images/cz_prague.webp",
+      "image_author": "Jorge Franganillo",
+      "image_license": "CC BY 2.0",
+      "image_license_url": "https://creativecommons.org/licenses/by/2.0",
+      "image_source_url": "https://commons.wikimedia.org/wiki/File:Prague_-_50175672531.jpg",
+      "image_credit": "Jorge Franganillo, CC BY 2.0; “Prague - 50175672531.jpg” — https://commons.wikimedia.org/wiki/File:Prague_-_50175672531.jpg; license: https://creativecommons.org/licenses/by/2.0"
+    },
+    {
+      "id": "cz_cesky_krumlov",
+      "name": "Český Krumlov",
+      "category": "UNESCO historic town",
+      "description": "Historic town and castle setting in South Bohemia.",
+      "neighborhood": "South Bohemia",
+      "coordinates": {
+        "lat": 48.812,
+        "lng": 14.316
+      },
+      "estimated_duration_hours": 3,
+      "tips": [
+        "Check current access, opening and transport information.",
+        "Respect heritage sites and marked nature trails."
+      ],
+      "tags": [
+        "South Bohemia",
+        "UNESCO historic town"
+      ],
+      "source_id": "unesco"
+    },
+    {
+      "id": "cz_kutna_hora",
+      "name": "Kutná Hora",
+      "category": "UNESCO historic town",
+      "description": "Historic silver-mining town with St Barbara’s Church and Sedlec Cathedral.",
+      "neighborhood": "Central Bohemia",
+      "coordinates": {
+        "lat": 49.948,
+        "lng": 15.268
+      },
+      "estimated_duration_hours": 3,
+      "tips": [
+        "Check current access, opening and transport information.",
+        "Respect heritage sites and marked nature trails."
+      ],
+      "tags": [
+        "Central Bohemia",
+        "UNESCO historic town"
+      ],
+      "source_id": "unesco"
+    },
+    {
+      "id": "cz_brno",
+      "name": "Brno and Villa Tugendhat",
+      "category": "City and modernist architecture",
+      "description": "Moravian city with a UNESCO-listed modernist villa and historic centre.",
+      "neighborhood": "South Moravia",
+      "coordinates": {
+        "lat": 49.195,
+        "lng": 16.608
+      },
+      "estimated_duration_hours": 3,
+      "tips": [
+        "Check current access, opening and transport information.",
+        "Respect heritage sites and marked nature trails."
+      ],
+      "tags": [
+        "South Moravia",
+        "City and modernist architecture"
+      ],
+      "source_id": "unesco"
+    },
+    {
+      "id": "cz_olomouc",
+      "name": "Olomouc Holy Trinity Column",
+      "category": "UNESCO monument",
+      "description": "Baroque column on the main square of a university city.",
+      "neighborhood": "Moravia",
+      "coordinates": {
+        "lat": 49.594,
+        "lng": 17.251
+      },
+      "estimated_duration_hours": 3,
+      "tips": [
+        "Check current access, opening and transport information.",
+        "Respect heritage sites and marked nature trails."
+      ],
+      "tags": [
+        "Moravia",
+        "UNESCO monument"
+      ],
+      "source_id": "unesco"
+    },
+    {
+      "id": "cz_karlovy_vary",
+      "name": "Karlovy Vary",
+      "category": "Spa town",
+      "description": "Historic spa town with colonnades and thermal springs.",
+      "neighborhood": "West Bohemia",
+      "coordinates": {
+        "lat": 50.231,
+        "lng": 12.872
+      },
+      "estimated_duration_hours": 3,
+      "tips": [
+        "Check current access, opening and transport information.",
+        "Respect heritage sites and marked nature trails."
+      ],
+      "tags": [
+        "West Bohemia",
+        "Spa town"
+      ],
+      "source_id": "tourism"
+    },
+    {
+      "id": "cz_lednice_valtice",
+      "name": "Lednice-Valtice Cultural Landscape",
+      "category": "UNESCO landscape",
+      "description": "Palaces, gardens and parkland in South Moravia.",
+      "neighborhood": "South Moravia",
+      "coordinates": {
+        "lat": 48.8,
+        "lng": 16.8
+      },
+      "estimated_duration_hours": 3,
+      "tips": [
+        "Check current access, opening and transport information.",
+        "Respect heritage sites and marked nature trails."
+      ],
+      "tags": [
+        "South Moravia",
+        "UNESCO landscape"
+      ],
+      "source_id": "unesco"
+    },
+    {
+      "id": "cz_telc",
+      "name": "Telč",
+      "category": "UNESCO historic town",
+      "description": "Renaissance square and historic centre in the Czech Highlands.",
+      "neighborhood": "Vysočina",
+      "coordinates": {
+        "lat": 49.184,
+        "lng": 15.452
+      },
+      "estimated_duration_hours": 3,
+      "tips": [
+        "Check current access, opening and transport information.",
+        "Respect heritage sites and marked nature trails."
+      ],
+      "tags": [
+        "Vysočina",
+        "UNESCO historic town"
+      ],
+      "source_id": "unesco"
+    },
+    {
+      "id": "cz_plzen",
+      "name": "Plzeň",
+      "category": "City and brewery heritage",
+      "description": "West Bohemian city with a historic centre and brewing heritage.",
+      "neighborhood": "Plzeň Region",
+      "coordinates": {
+        "lat": 49.738,
+        "lng": 13.373
+      },
+      "estimated_duration_hours": 3,
+      "tips": [
+        "Check current access, opening and transport information.",
+        "Respect heritage sites and marked nature trails."
+      ],
+      "tags": [
+        "Plzeň Region",
+        "City and brewery heritage"
+      ],
+      "source_id": "tourism"
+    },
+    {
+      "id": "cz_bohemian_switzerland",
+      "name": "Bohemian Switzerland",
+      "category": "National park",
+      "description": "Sandstone formations and forests in a northern protected landscape.",
+      "neighborhood": "Ústí nad Labem Region",
+      "coordinates": {
+        "lat": 50.88,
+        "lng": 14.35
+      },
+      "estimated_duration_hours": 3,
+      "tips": [
+        "Check current access, opening and transport information.",
+        "Respect heritage sites and marked nature trails."
+      ],
+      "tags": [
+        "Ústí nad Labem Region",
+        "National park"
+      ],
+      "source_id": "tourism"
+    },
+    {
+      "id": "cz_trebic",
+      "name": "Třebíč Jewish Quarter",
+      "category": "UNESCO heritage",
+      "description": "Jewish Quarter and St Procopius’ Basilica form a UNESCO-listed complex.",
+      "neighborhood": "Vysočina",
+      "coordinates": {
+        "lat": 49.215,
+        "lng": 15.881
+      },
+      "estimated_duration_hours": 3,
+      "tips": [
+        "Check current access, opening and transport information.",
+        "Respect heritage sites and marked nature trails."
+      ],
+      "tags": [
+        "Vysočina",
+        "UNESCO heritage"
+      ],
+      "source_id": "unesco"
+    },
+    {
+      "id": "cz_ceske_budejovice",
+      "name": "České Budějovice",
+      "category": "Historic city",
+      "description": "South Bohemian city with an expansive central square and regional connections.",
+      "neighborhood": "South Bohemia",
+      "coordinates": {
+        "lat": 48.975,
+        "lng": 14.481
+      },
+      "estimated_duration_hours": 3,
+      "tips": [
+        "Check current access, opening and transport information.",
+        "Respect heritage sites and marked nature trails."
+      ],
+      "tags": [
+        "South Bohemia",
+        "Historic city"
+      ],
+      "source_id": "tourism"
+    }
+  ],
+  "foods": [
+    {
+      "id": "cz_svickova",
+      "name": "Svíčková na smetaně",
+      "category": "Main dish",
+      "description": "Beef with a creamy vegetable sauce, usually served with bread dumplings.",
+      "where_to_try": "Traditional restaurants",
+      "dietary_notes": "Usually contains dairy, wheat and meat.",
+      "source_id": "food",
+      "image_asset": "assets/packages/guides/czechia/images/cz_svickova.webp",
+      "image_author": "Matyáš Havel",
+      "image_license": "CC BY-SA 3.0",
+      "image_license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "image_source_url": "https://commons.wikimedia.org/wiki/File:Sv%C3%AD%C4%8Dkov%C3%A1_na_smetan%C4%9B.JPG",
+      "image_credit": "Matyáš Havel, CC BY-SA 3.0; “Svíčková na smetaně.JPG” — https://commons.wikimedia.org/wiki/File:Sv%C3%AD%C4%8Dkov%C3%A1_na_smetan%C4%9B.JPG; license: https://creativecommons.org/licenses/by-sa/3.0"
+    },
+    {
+      "id": "cz_gulas",
+      "name": "Czech guláš",
+      "category": "Stew",
+      "description": "Paprika-seasoned meat stew commonly served with dumplings or bread.",
+      "where_to_try": "Pubs and traditional restaurants",
+      "dietary_notes": "Usually contains meat; ask about wheat and stock.",
+      "source_id": "food"
+    },
+    {
+      "id": "cz_knedliky",
+      "name": "Knedlíky",
+      "category": "Dumpling",
+      "description": "Boiled bread or potato dumplings served with sauces and stews.",
+      "where_to_try": "Traditional restaurants",
+      "dietary_notes": "May contain wheat, egg and dairy.",
+      "source_id": "food"
+    },
+    {
+      "id": "cz_bramboracka",
+      "name": "Bramboračka",
+      "category": "Soup",
+      "description": "Potato soup with vegetables, mushrooms and herbs.",
+      "where_to_try": "Restaurants and mountain huts",
+      "dietary_notes": "May contain celery, dairy or wheat.",
+      "source_id": "food"
+    },
+    {
+      "id": "cz_kolache",
+      "name": "Koláče",
+      "category": "Pastry",
+      "description": "Round pastries with fillings such as poppy seed, fruit or curd cheese.",
+      "where_to_try": "Bakeries and markets",
+      "dietary_notes": "May contain wheat, dairy, egg and nuts.",
+      "source_id": "food"
+    },
+    {
+      "id": "cz_trdelnik",
+      "name": "Trdelník",
+      "category": "Sweet pastry",
+      "description": "Rolled pastry baked over heat and coated with sugar; tourist-area versions vary.",
+      "where_to_try": "Street stalls and bakeries",
+      "dietary_notes": "Contains wheat; toppings may contain dairy or nuts.",
+      "source_id": "food"
+    },
+    {
+      "id": "cz_bramboraky",
+      "name": "Bramboráky",
+      "category": "Potato pancakes",
+      "description": "Crisp potato pancakes seasoned with garlic and marjoram.",
+      "where_to_try": "Pubs and markets",
+      "dietary_notes": "May contain egg and wheat; ask about frying oil.",
+      "source_id": "food"
+    },
+    {
+      "id": "cz_smazeny_syr",
+      "name": "Smažený sýr",
+      "category": "Fried cheese",
+      "description": "Breaded and fried cheese, often served with potatoes or tartar sauce.",
+      "where_to_try": "Casual restaurants",
+      "dietary_notes": "Contains dairy and wheat; sauce may contain egg.",
+      "source_id": "food"
+    },
+    {
+      "id": "cz_kulajda",
+      "name": "Kulajda",
+      "category": "Soup",
+      "description": "Creamy soup with mushrooms, potato, dill and often a poached egg.",
+      "where_to_try": "South Bohemian restaurants",
+      "dietary_notes": "Contains dairy and egg.",
+      "source_id": "food"
+    },
+    {
+      "id": "cz_moravian_wine",
+      "name": "Moravian wine",
+      "category": "Regional drink",
+      "description": "South Moravia is known for vineyards and wine-producing areas.",
+      "where_to_try": "Wine cellars and regional restaurants",
+      "dietary_notes": "Alcoholic; availability and tasting rules vary.",
+      "source_id": "food"
+    }
+  ],
+  "phrases": [
+    {
+      "id": "cs_phrase_01",
+      "category": "Czech",
+      "english": "Hello",
+      "translated": "Dobrý den",
+      "phonetic": "",
+      "context_tip": "Polite daytime greeting."
+    },
+    {
+      "id": "cs_phrase_02",
+      "category": "Czech",
+      "english": "Hi",
+      "translated": "Ahoj",
+      "phonetic": "",
+      "context_tip": "Informal greeting."
+    },
+    {
+      "id": "cs_phrase_03",
+      "category": "Czech",
+      "english": "Goodbye",
+      "translated": "Na shledanou",
+      "phonetic": "",
+      "context_tip": "Polite farewell."
+    },
+    {
+      "id": "cs_phrase_04",
+      "category": "Czech",
+      "english": "Thank you",
+      "translated": "Děkuji",
+      "phonetic": "",
+      "context_tip": "Common thanks."
+    },
+    {
+      "id": "cs_phrase_05",
+      "category": "Czech",
+      "english": "Please / here you are",
+      "translated": "Prosím",
+      "phonetic": "",
+      "context_tip": "Meaning depends on context."
+    },
+    {
+      "id": "cs_phrase_06",
+      "category": "Czech",
+      "english": "Excuse me",
+      "translated": "Promiňte",
+      "phonetic": "",
+      "context_tip": "Polite way to get attention."
+    },
+    {
+      "id": "cs_phrase_07",
+      "category": "Czech",
+      "english": "Do you speak English?",
+      "translated": "Mluvíte anglicky?",
+      "phonetic": "",
+      "context_tip": "Polite question; availability varies."
+    },
+    {
+      "id": "cs_phrase_08",
+      "category": "Czech",
+      "english": "Where is the station?",
+      "translated": "Kde je nádraží?",
+      "phonetic": "",
+      "context_tip": "Useful for directions."
+    },
+    {
+      "id": "cs_phrase_09",
+      "category": "Czech",
+      "english": "Where is the toilet?",
+      "translated": "Kde je toaleta?",
+      "phonetic": "",
+      "context_tip": "Useful at a venue."
+    },
+    {
+      "id": "cs_phrase_10",
+      "category": "Czech",
+      "english": "Could I have the menu?",
+      "translated": "Můžu dostat jídelní lístek?",
+      "phonetic": "",
+      "context_tip": "Polite restaurant request."
+    },
+    {
+      "id": "cs_phrase_11",
+      "category": "Czech",
+      "english": "Does this contain nuts?",
+      "translated": "Obsahuje to ořechy?",
+      "phonetic": "",
+      "context_tip": "Name allergy and ask about cross-contact."
+    },
+    {
+      "id": "cs_phrase_12",
+      "category": "Czech",
+      "english": "I need help",
+      "translated": "Potřebuji pomoc",
+      "phonetic": "",
+      "context_tip": "Call 112 for emergencies."
+    }
+  ],
+  "facts": [
+    {
+      "id": "cs_fact_01",
+      "topic": "Name",
+      "fact": "Czechia is the country’s short English name; Czech Republic is also widely used."
+    },
+    {
+      "id": "cs_fact_02",
+      "topic": "Language",
+      "fact": "Czech is the official language."
+    },
+    {
+      "id": "cs_fact_03",
+      "topic": "Currency",
+      "fact": "Czechia uses the Czech koruna (CZK), not the euro."
+    },
+    {
+      "id": "cs_fact_04",
+      "topic": "Emergency",
+      "fact": "112 is the general emergency number."
+    },
+    {
+      "id": "cs_fact_05",
+      "topic": "Transport",
+      "fact": "Rail and bus networks connect major cities and many towns."
+    },
+    {
+      "id": "cs_fact_06",
+      "topic": "Heritage",
+      "fact": "Czechia has UNESCO-listed historic centres, spa towns and cultural landscapes."
+    },
+    {
+      "id": "cs_fact_07",
+      "topic": "Food",
+      "fact": "Bread dumplings and creamy sauces are common in Czech dishes."
+    },
+    {
+      "id": "cs_fact_08",
+      "topic": "Wine",
+      "fact": "South Moravia is a major Czech wine-producing region."
+    }
+  ],
+  "hotels": [
+    {
+      "id": "cz_area_1",
+      "name": "Prague and Central Bohemia",
+      "neighborhood": "Prague and Central Bohemia",
+      "tier": "Area guide",
+      "price_night": "Compare current rates with providers",
+      "rating": null,
+      "airport_distance": "Confirm route and journey time for the exact address",
+      "nearest_transit": "Check current local operator information",
+      "description": "Capital base for museums, castles and rail-linked trips.",
+      "tips": "Check reservations and transit ticket rules."
+    },
+    {
+      "id": "cz_area_2",
+      "name": "South Bohemia",
+      "neighborhood": "South Bohemia",
+      "tier": "Area guide",
+      "price_night": "Compare current rates with providers",
+      "rating": null,
+      "airport_distance": "Confirm route and journey time for the exact address",
+      "nearest_transit": "Check current local operator information",
+      "description": "Historic towns, lakes and countryside.",
+      "tips": "Plan regional bus and rail connections."
+    },
+    {
+      "id": "cz_area_3",
+      "name": "West Bohemia",
+      "neighborhood": "West Bohemia",
+      "tier": "Area guide",
+      "price_night": "Compare current rates with providers",
+      "rating": null,
+      "airport_distance": "Confirm route and journey time for the exact address",
+      "nearest_transit": "Check current local operator information",
+      "description": "Spa towns and forested mountain areas.",
+      "tips": "Check seasonal trail and spa access."
+    },
+    {
+      "id": "cz_area_4",
+      "name": "Moravia and Silesia",
+      "neighborhood": "Moravia and Silesia",
+      "tier": "Area guide",
+      "price_night": "Compare current rates with providers",
+      "rating": null,
+      "airport_distance": "Confirm route and journey time for the exact address",
+      "nearest_transit": "Check current local operator information",
+      "description": "Brno, wine regions and eastern cities.",
+      "tips": "Check intercity rail and local opening times."
+    }
+  ],
+  "airports": [
+    {
+      "id": "cz_air_prg",
+      "name": "Václav Havel Airport Prague",
+      "code": "PRG",
+      "distance_to_center": "Connected to Prague by bus and transit; confirm route.",
+      "express_train": "Check current airport bus and transit schedules.",
+      "taxi_estimate": "Use official ranks or licensed providers; confirm fare and destination.",
+      "arrival_tips": "Confirm city-bound bus and transfer."
+    },
+    {
+      "id": "cz_air_brq",
+      "name": "Brno–Tuřany Airport",
+      "code": "BRQ",
+      "distance_to_center": "Journey to Brno centre varies.",
+      "express_train": "Check current bus and transfer information.",
+      "taxi_estimate": "Use official ranks or licensed providers; confirm fare and destination.",
+      "arrival_tips": "Verify schedule and service."
+    },
+    {
+      "id": "cz_air_osr",
+      "name": "Ostrava Leoš Janáček Airport",
+      "code": "OSR",
+      "distance_to_center": "Serves the Moravian-Silesian region; confirm route.",
+      "express_train": "Check current rail and bus connections.",
+      "taxi_estimate": "Use official ranks or licensed providers; confirm fare and destination.",
+      "arrival_tips": "Verify current passenger services."
+    }
+  ],
+  "content_sources": [
+    {
+      "id": "tourism",
+      "title": "VisitCzechia: Cities to explore",
+      "url": "https://www.visitczechia.com/en-us/things-to-do/places/landmarks/cities",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "prague",
+      "title": "VisitCzechia: Prague",
+      "url": "https://www.visitczechia.com/en-us/destinations/prague",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "food",
+      "title": "VisitCzechia: Czech cuisine",
+      "url": "https://www.visitczechia.com/en-us/things-to-do/places/gastronomic-tourism/czech-cuisine-and-regional-products/g-czech-cuisine",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "unesco",
+      "title": "UNESCO: Czechia",
+      "url": "https://whc.unesco.org/en/statesparties/CZ/",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "emergency",
+      "title": "Czech Fire Rescue Service: Emergency numbers",
+      "url": "https://www.hzscr.cz/hasicien/article/emergency-numbers.aspx",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "image_cz_prague",
+      "title": "Wikimedia Commons image: Prague - 50175672531.jpg",
+      "publisher": "Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:Prague_-_50175672531.jpg",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "image_cz_svickova",
+      "title": "Wikimedia Commons image: Svíčková na smetaně.JPG",
+      "publisher": "Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:Sv%C3%AD%C4%8Dkov%C3%A1_na_smetan%C4%9B.JPG",
+      "checked_on": "2026-12-10"
+    }
+  ],
+  "quizzes": [
+    {
+      "id": "czechia_travel_quiz_v1",
+      "title": "Czechia Places, Food & Travel Basics",
+      "difficulty": "medium",
+      "questions": [
+        {
+          "id": "cs_q01",
+          "question": "What is Czechia’s general emergency number?",
+          "options": [
+            "112",
+            "911",
+            "999",
+            "111"
+          ],
+          "correct_index": 0,
+          "explanation": "112 is the general emergency number."
+        },
+        {
+          "id": "cs_q02",
+          "question": "Which city is Czechia’s capital?",
+          "options": [
+            "Brno",
+            "Prague",
+            "Plzeň",
+            "Olomouc"
+          ],
+          "correct_index": 1,
+          "explanation": "Prague is the capital."
+        },
+        {
+          "id": "cs_q03",
+          "question": "What is svíčková?",
+          "options": [
+            "Fried cheese",
+            "Potato soup",
+            "Beef with creamy vegetable sauce",
+            "Sweet pastry"
+          ],
+          "correct_index": 2,
+          "explanation": "It is a beef dish with cream sauce and dumplings."
+        },
+        {
+          "id": "cs_q04",
+          "question": "Which town is known for a UNESCO historic centre in South Bohemia?",
+          "options": [
+            "Liberec",
+            "Ostrava",
+            "Zlín",
+            "Český Krumlov"
+          ],
+          "correct_index": 3,
+          "explanation": "Český Krumlov is a UNESCO-listed historic town."
+        },
+        {
+          "id": "cs_q05",
+          "question": "What does “Děkuji” mean?",
+          "options": [
+            "Thank you",
+            "Goodbye",
+            "Station",
+            "Help"
+          ],
+          "correct_index": 0,
+          "explanation": "Děkuji means thank you."
+        },
+        {
+          "id": "cs_q06",
+          "question": "What should you do before a national-park hike?",
+          "options": [
+            "Ignore notices",
+            "Check current trail and weather information",
+            "Leave marked routes",
+            "Use only an old map"
+          ],
+          "correct_index": 1,
+          "explanation": "Trail and weather conditions vary."
+        },
+        {
+          "id": "cs_q07",
+          "question": "Where is Villa Tugendhat?",
+          "options": [
+            "Karlovy Vary",
+            "Prague",
+            "Brno",
+            "Kutná Hora"
+          ],
+          "correct_index": 2,
+          "explanation": "The modernist villa is in Brno."
+        },
+        {
+          "id": "cs_q08",
+          "question": "What are knedlíky?",
+          "options": [
+            "Wine",
+            "Soup",
+            "Cheese",
+            "Dumplings"
+          ],
+          "correct_index": 3,
+          "explanation": "Bread or potato dumplings accompany many dishes."
+        },
+        {
+          "id": "cs_q09",
+          "question": "Which region is known for vineyards?",
+          "options": [
+            "South Moravia",
+            "North Bohemia",
+            "Prague",
+            "Silesian coast"
+          ],
+          "correct_index": 0,
+          "explanation": "South Moravia has vineyard areas."
+        },
+        {
+          "id": "cs_q10",
+          "question": "What is Karlovy Vary known for?",
+          "options": [
+            "Coastal beaches",
+            "Spa springs and colonnades",
+            "Fjords",
+            "Desert dunes"
+          ],
+          "correct_index": 1,
+          "explanation": "It is a historic spa town."
+        },
+        {
+          "id": "cs_q11",
+          "question": "What does “Prosím” often mean?",
+          "options": [
+            "Station",
+            "Good morning",
+            "Please / here you are",
+            "Sorry"
+          ],
+          "correct_index": 2,
+          "explanation": "Meaning depends on context."
+        },
+        {
+          "id": "cs_q12",
+          "question": "Why check local transit tickets?",
+          "options": [
+            "All rides are free",
+            "Tickets never need validation",
+            "Only taxis use tickets",
+            "Validation and ticket rules may apply"
+          ],
+          "correct_index": 3,
+          "explanation": "Follow the operator’s current ticket instructions."
+        }
+      ]
+    }
+  ]
+}

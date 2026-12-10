@@ -1,0 +1,715 @@
+{
+  "manifest": {
+    "package_id": "paraguay_pa_v1",
+    "destination_id": "paraguay",
+    "name": "Paraguay",
+    "country": "Paraguay",
+    "region": null,
+    "coverage_scope": "country",
+    "version": 3,
+    "schema_version": "1.0.0",
+    "created_at": "2026-12-10T00:00:00Z",
+    "size_bytes": 135168,
+    "checksum_sha256": "819212ef54259e9fa0a70e02b92f933ac58e7d883bdcee2a3f115dc7e122238a",
+    "checksum_file": "paraguay_pa_v1.sqlite",
+    "capabilities": {
+      "offline_fts": true,
+      "offline_maps": true,
+      "audio_phrases": false
+    },
+    "content_license": "CC BY-SA 4.0 for reused Wikivoyage text; see content_sources for attribution and history links."
+  },
+  "overview": {
+    "tagline": "Paraguay: country-wide travel guide",
+    "summary": "Paraguay is a country of big rivers, green landscapes, folklore and a rich indigenous culture in central South America . It's relatively small compared to its neighbors, with an area of 406,752 km 2 : about the same size as Germany. Paraguay is lacking in world-famous attractions, and tourist-oriented establishments are few and far between. But those visitors who do come will be rewarded with a great experience of South America: colonial history, ruins of missions, vast wilderness, and a strong mix of European and indigenous cultures",
+    "currency": {
+      "name": "Guarani",
+      "code": "PYG",
+      "symbol": "—",
+      "tipping_culture": "Tipping customs vary by service and region; check the bill and ask locally."
+    },
+    "language": "Spanish, Guarani",
+    "timezone": "UTC−04:00",
+    "emergency_numbers": {},
+    "cultural_dos_and_donts": {
+      "dos": [
+        "Follow posted guidance at cultural, religious and protected sites.",
+        "Ask permission before photographing people or private places."
+      ],
+      "donts": [
+        "Do not enter sacred, protected or private areas without permission.",
+        "Check current local travel and safety guidance before setting out."
+      ]
+    }
+  },
+  "landmarks": [
+    {
+      "id": "asuncion",
+      "name": "Asunción",
+      "category": "City in the country guide",
+      "neighborhood": "Paraguay",
+      "description": "the capital and largest city of Paraguay, situated right on the Argentina-Paraguay border. Almost 40% of the population call this city home and the city is brimming with colonial-era buildings, museums, botanical gardens, and religious sites",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Paraguay",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": -25.28,
+        "lng": -57.634444
+      },
+      "image_asset": "assets/packages/guides/paraguay/images/asuncion.webp",
+      "image_author": "Anonymous Unknown author",
+      "image_license": "CC BY-SA 4.0",
+      "image_license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "image_source_url": "https://commons.wikimedia.org/wiki/File:Asunci%C3%B3n_Paraguay.jpg",
+      "image_credit": "Anonymous Unknown author, CC BY-SA 4.0; “Asunción Paraguay.jpg” — https://commons.wikimedia.org/wiki/File:Asunci%C3%B3n_Paraguay.jpg; license: https://creativecommons.org/licenses/by-sa/4.0"
+    },
+    {
+      "id": "aregua",
+      "name": "Areguá",
+      "category": "City in the country guide",
+      "neighborhood": "Paraguay",
+      "description": "Areguá is listed as a destination in the country guide. Check current local visitor information before traveling.",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Paraguay",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": -25.3,
+        "lng": -57.416944
+      }
+    },
+    {
+      "id": "ciudad_del_este",
+      "name": "Ciudad del Este",
+      "category": "City in the country guide",
+      "neighborhood": "Paraguay",
+      "description": "this busy border city is also Paraguay's gateway to the Iguazu Falls",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Paraguay",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": -25.516667,
+        "lng": -54.616667
+      }
+    },
+    {
+      "id": "concepcion",
+      "name": "Concepción",
+      "category": "City in the country guide",
+      "neighborhood": "Paraguay",
+      "description": "Concepción is listed as a destination in the country guide. Check current local visitor information before traveling.",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Paraguay",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": -23.4025,
+        "lng": -57.441389
+      }
+    },
+    {
+      "id": "encarnacion",
+      "name": "Encarnación",
+      "category": "City in the country guide",
+      "neighborhood": "Paraguay",
+      "description": "and its Jesuit Missions of La Santisima Trinidad de Parana and Jesus de Tavarangue",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Paraguay",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": -27.333333,
+        "lng": -55.866667
+      }
+    },
+    {
+      "id": "filadelfia",
+      "name": "Filadelfia",
+      "category": "City in the country guide",
+      "neighborhood": "Paraguay",
+      "description": "the departmental seat of Boquerón, founded as a Mennonite colony",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Paraguay",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": -22.333333,
+        "lng": -60.016667
+      }
+    },
+    {
+      "id": "pilar",
+      "name": "Pilar",
+      "category": "City in the country guide",
+      "neighborhood": "Paraguay",
+      "description": "Pilar is listed as a destination in the country guide. Check current local visitor information before traveling.",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Paraguay",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": -26.856944,
+        "lng": -58.303889
+      }
+    },
+    {
+      "id": "villeta",
+      "name": "Villeta",
+      "category": "City in the country guide",
+      "neighborhood": "Paraguay",
+      "description": "Villeta is listed as a destination in the country guide. Check current local visitor information before traveling.",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Paraguay",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": -25.51,
+        "lng": -57.56
+      }
+    },
+    {
+      "id": "new_australia",
+      "name": "New Australia",
+      "category": "Region in the country guide",
+      "neighborhood": "Paraguay",
+      "description": "(New London) – a late 19th century Australian socialist settlement in the southern part of the country. It was renamed to Nueva Londres in 1957. It is famous with tourists for its yearly Fiesta del Tujú on December 25th",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Paraguay",
+        "region",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": -25.4045,
+        "lng": -56.5493
+      }
+    },
+    {
+      "id": "san_bernardino",
+      "name": "San Bernardino",
+      "category": "Region in the country guide",
+      "neighborhood": "Paraguay",
+      "description": "the liveliest resort town of Paraguay, east of the capital",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Paraguay",
+        "region",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": -25.310556,
+        "lng": -57.296111
+      }
+    },
+    {
+      "id": "trinidad",
+      "name": "Trinidad",
+      "category": "Region in the country guide",
+      "neighborhood": "Paraguay",
+      "description": "a small village near Encarnación famous for the Jesuit ruins Santísima of Trinidad de Paraná, the only UNESCO World Heritage Site in Paraguay",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Paraguay",
+        "region",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": -27.12,
+        "lng": -55.78
+      }
+    },
+    {
+      "id": "along_the_paraguay_river",
+      "name": "Along the Paraguay River",
+      "category": "Region in the country guide",
+      "neighborhood": "Paraguay",
+      "description": "Along the Paraguay River is listed as a destination in the country guide. Check current local visitor information before traveling.",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Paraguay",
+        "region",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country"
+    }
+  ],
+  "foods": [
+    {
+      "id": "chipa_a",
+      "name": "Chipa-a",
+      "category": "Local food",
+      "description": "bread baked in an outdoor oven or \"tatacua\", usually made out of mandioca (manioc) flour. Mandioca is often substituted for potatoes. Mandioca, or Mandi´o in Guarani is similar to a potato, and is normally eaten boiled but can be fried. It is eaten almost everyday by Paraguayans, and many have it growing on their land",
+      "where_to_try": "Look for Chipa-a at restaurants and markets in Paraguay; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country",
+      "image_asset": "assets/packages/guides/paraguay/images/chipa_a.webp",
+      "image_author": "Overkill53",
+      "image_license": "CC BY-SA 4.0",
+      "image_license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "image_source_url": "https://commons.wikimedia.org/wiki/File:Chipa_r%C3%A1pida_paraguay.png",
+      "image_credit": "Overkill53, CC BY-SA 4.0; “Chipa rápida paraguay.png” — https://commons.wikimedia.org/wiki/File:Chipa_r%C3%A1pida_paraguay.png; license: https://creativecommons.org/licenses/by-sa/4.0"
+    },
+    {
+      "id": "mbeju",
+      "name": "Mbeju",
+      "category": "Local food",
+      "description": "is a mandioca starch and Paraguayan cheese based flatbread",
+      "where_to_try": "Look for Mbeju at restaurants and markets in Paraguay; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "pastel_madi_o",
+      "name": "Pastel madi'o",
+      "category": "Local food",
+      "description": "is a manioc pastry stuffed with \"So'o ku'í\" or minced meat",
+      "where_to_try": "Look for Pastel madi'o at restaurants and markets in Paraguay; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "sopa_paraguaya",
+      "name": "Sopa Paraguaya",
+      "category": "Local food",
+      "description": "is a form of corn bread are two of the most well known. Sopa means soup, so it is an unusual experience to be actually eating a solid soup, probably the only one in the world",
+      "where_to_try": "Look for Sopa Paraguaya at restaurants and markets in Paraguay; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "payagua_mascada",
+      "name": "Payagua mascada",
+      "category": "Local food",
+      "description": "Guarani for chewing gum for dogs but has nothing to do with that",
+      "where_to_try": "Look for Payagua mascada at restaurants and markets in Paraguay; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "sopa_so_o",
+      "name": "Sopa So'o",
+      "category": "Local food",
+      "description": "Try Sopa So'o if you get the chance, which is Paraguayan cornbread with bits of pieces of meat often marinated with garlic and lime",
+      "where_to_try": "Look for Sopa So'o at restaurants and markets in Paraguay; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "pira_caldo",
+      "name": "Pira caldo",
+      "category": "Local food",
+      "description": "is a soup consisting of catfish, tomatoes, fat and spices",
+      "where_to_try": "Look for Pira caldo at restaurants and markets in Paraguay; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "empanadas",
+      "name": "empanadas",
+      "category": "Local food",
+      "description": "Also highly popular are empanadas (meat/egg stuffed in a pastry and baked) and milanesa (breaded and fried chicken/beef/fish): these are considered fast food, and are also found in other countries in the region. If you order a hamburger at a restaurant, expect it to come topped with a fried egg",
+      "where_to_try": "Look for empanadas at restaurants and markets in Paraguay; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country"
+    }
+  ],
+  "phrases": [
+    {
+      "id": "phrase_ai_ay",
+      "category": "Travel basics",
+      "english": "ai, ay",
+      "translated": "like 'eye': baile",
+      "phonetic": "baile",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_ei_ey",
+      "category": "Travel basics",
+      "english": "ei, ey",
+      "translated": "like 'ay' in \"say\": reina, rey.",
+      "phonetic": "reina, rey",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_don_t_smoke",
+      "category": "Basics",
+      "english": "DON'T SMOKE",
+      "translated": "No fumar/fume",
+      "phonetic": "noh foo-MAHR/FOO-meh",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_leave_me_alone",
+      "category": "Problems",
+      "english": "Leave me alone",
+      "translated": "Déjame en paz.",
+      "phonetic": "DEH-hah-meh ehn PAHS",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_don_t_touch_me",
+      "category": "Problems",
+      "english": "Don't touch me!",
+      "translated": "¡No me toques!",
+      "phonetic": "noh meh TOH-kehs!",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_i_ll_call_the_police",
+      "category": "Problems",
+      "english": "I'll call the police",
+      "translated": "Llamaré a la policía.",
+      "phonetic": "yah-mah-REH ah lah poh-lee-SEE-ah",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_stop_thief",
+      "category": "Problems",
+      "english": "Stop! Thief!",
+      "translated": "¡Alto, ladrón!",
+      "phonetic": "AHL-toh, lah-DROHN!",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_i_need_help",
+      "category": "Problems",
+      "english": "I need help",
+      "translated": "Necesito ayuda.",
+      "phonetic": "neh-seh-SEE-toh ah-YOO-dah",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_it_s_an_emergency",
+      "category": "Problems",
+      "english": "It's an emergency",
+      "translated": "Es una emergencia.",
+      "phonetic": "ehs OO-nah eh-mehr-HEHN-syah",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_i_m_lost",
+      "category": "Problems",
+      "english": "I'm lost",
+      "translated": "Estoy perdido/a",
+      "phonetic": "ehs-TOY pehr-DEE-doh/dah",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_i_lost_my_purse_handbag",
+      "category": "Problems",
+      "english": "I lost my purse/handbag",
+      "translated": "Perdí mi bolsa/bolso/cartera.",
+      "phonetic": "pehr-DEE mee BOHL-sah / BOHL-soh / kahr-TEH-rah",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_i_lost_my_wallet",
+      "category": "Problems",
+      "english": "I lost my wallet",
+      "translated": "Perdí la cartera/billetera.",
+      "phonetic": "pehr-DEE lah kahr-TEH-rah / bee-yeh-TEH-rah",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    }
+  ],
+  "quizzes": [
+    {
+      "id": "paraguay_country_quiz_v1",
+      "title": "Paraguay Places and Phrases Quiz",
+      "difficulty": "easy",
+      "questions": [
+        {
+          "id": "paraguay_q01",
+          "question": "Which destination is described this way: the capital and largest city of Paraguay, situated right on the Argentina-Paraguay border. Almost 40% of the population call this city home and the city is brimming with colonial-era buildings, museums, botanical gardens, and religious sites",
+          "options": [
+            "Asunción",
+            "Areguá",
+            "Ciudad del Este",
+            "Concepción"
+          ],
+          "correct_index": 0,
+          "explanation": "Asunción: the capital and largest city of Paraguay, situated right on the Argentina-Paraguay border. Almost 40% of the population call this city home and the city is brimming with colonial-era buildings, museums, botanical gardens, and religious sites"
+        },
+        {
+          "id": "paraguay_q02",
+          "question": "Which destination is described this way: Areguá is listed as a destination in the country guide. Check current local visitor information before traveling.",
+          "options": [
+            "Concepción",
+            "Areguá",
+            "Encarnación",
+            "Filadelfia"
+          ],
+          "correct_index": 1,
+          "explanation": "Areguá: Areguá is listed as a destination in the country guide. Check current local visitor information before traveling."
+        },
+        {
+          "id": "paraguay_q03",
+          "question": "Which destination is described this way: this busy border city is also Paraguay's gateway to the Iguazu Falls",
+          "options": [
+            "Concepción",
+            "Filadelfia",
+            "Ciudad del Este",
+            "Pilar"
+          ],
+          "correct_index": 2,
+          "explanation": "Ciudad del Este: this busy border city is also Paraguay's gateway to the Iguazu Falls"
+        },
+        {
+          "id": "paraguay_q04",
+          "question": "Which destination is described this way: Concepción is listed as a destination in the country guide. Check current local visitor information before traveling.",
+          "options": [
+            "Encarnación",
+            "Filadelfia",
+            "Villeta",
+            "Concepción"
+          ],
+          "correct_index": 3,
+          "explanation": "Concepción: Concepción is listed as a destination in the country guide. Check current local visitor information before traveling."
+        },
+        {
+          "id": "paraguay_q05",
+          "question": "Which destination is described this way: and its Jesuit Missions of La Santisima Trinidad de Parana and Jesus de Tavarangue",
+          "options": [
+            "Encarnación",
+            "Filadelfia",
+            "Pilar",
+            "Villeta"
+          ],
+          "correct_index": 0,
+          "explanation": "Encarnación: and its Jesuit Missions of La Santisima Trinidad de Parana and Jesus de Tavarangue"
+        },
+        {
+          "id": "paraguay_q06",
+          "question": "Which destination is described this way: the departmental seat of Boquerón, founded as a Mennonite colony",
+          "options": [
+            "Villeta",
+            "Filadelfia",
+            "New Australia",
+            "San Bernardino"
+          ],
+          "correct_index": 1,
+          "explanation": "Filadelfia: the departmental seat of Boquerón, founded as a Mennonite colony"
+        },
+        {
+          "id": "paraguay_q07",
+          "question": "Which destination is described this way: Pilar is listed as a destination in the country guide. Check current local visitor information before traveling.",
+          "options": [
+            "Villeta",
+            "San Bernardino",
+            "Pilar",
+            "Trinidad"
+          ],
+          "correct_index": 2,
+          "explanation": "Pilar: Pilar is listed as a destination in the country guide. Check current local visitor information before traveling."
+        },
+        {
+          "id": "paraguay_q08",
+          "question": "Which destination is described this way: Villeta is listed as a destination in the country guide. Check current local visitor information before traveling.",
+          "options": [
+            "New Australia",
+            "San Bernardino",
+            "Along the Paraguay River",
+            "Villeta"
+          ],
+          "correct_index": 3,
+          "explanation": "Villeta: Villeta is listed as a destination in the country guide. Check current local visitor information before traveling."
+        },
+        {
+          "id": "paraguay_q09",
+          "question": "Which destination is described this way: (New London) – a late 19th century Australian socialist settlement in the southern part of the country. It was renamed to Nueva Londres in 1957. It is famous with tourists for its yearly Fiesta del Tujú on December 25th",
+          "options": [
+            "New Australia",
+            "San Bernardino",
+            "Trinidad",
+            "Along the Paraguay River"
+          ],
+          "correct_index": 0,
+          "explanation": "New Australia: (New London) – a late 19th century Australian socialist settlement in the southern part of the country. It was renamed to Nueva Londres in 1957. It is famous with tourists for its yearly Fiesta del Tujú on December 25th"
+        },
+        {
+          "id": "paraguay_q10",
+          "question": "Which destination is described this way: the liveliest resort town of Paraguay, east of the capital",
+          "options": [
+            "Along the Paraguay River",
+            "San Bernardino",
+            "Asunción",
+            "Areguá"
+          ],
+          "correct_index": 1,
+          "explanation": "San Bernardino: the liveliest resort town of Paraguay, east of the capital"
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "id": "fact_01",
+      "topic": "Country context",
+      "fact": "Paraguay is often overlooked as a travel destination, even though it has been experiencing a steady increase in tourist arrivals. The majority of tourists visiting Paraguay in 2022 came from neighbouring Argentina, accounting for 76% of all visitors. Brazilians often come over to Paraguayan border towns to shop for imported goods"
+    },
+    {
+      "id": "fact_02",
+      "topic": "Country context",
+      "fact": "Although the country is one of South America's breadbaskets, Paraguay has historically not been a wealthy country; a quarter of the population lives below the poverty line and there's an incredibly wide gap between the rich and the poor. Decades of political instability, as well as a young and largely unskilled work force have stunted prospects of growth and development"
+    },
+    {
+      "id": "fact_03",
+      "topic": "Country context",
+      "fact": "Most Paraguayans, save the upper class, may not have a lot of material wealth and possessions, but they strive to be happy and content with what they have. Tranquility (known as tranquilo pa ) is one value Paraguayans cherish the most. Nature is the heart and soul of most Paraguayans; they find absolute solace and contentment in it"
+    },
+    {
+      "id": "fact_04",
+      "topic": "Country context",
+      "fact": "A major producer of beef, so do not be surprised to find cattle eating grass just a few centimetres from the highways, especially in the Chaco region and Misiones Department. Paraguay is the world's fifth largest exporter of soya beans, so expect to see hundreds of square kilometres of soya plantations especially in the southeast, east and northeast regions"
+    },
+    {
+      "id": "fact_05",
+      "topic": "Country context",
+      "fact": "The Guaraní were the most significant indigenous group inhabiting what is now Eastern Paraguay, living as semi-nomadic hunters who also practised subsistence agriculture. The Chaco region was home to other groups of indigenous tribes such as the Guaycurú and Payaguá, who survived by hunting, gathering and fishing"
+    },
+    {
+      "id": "fact_06",
+      "topic": "Country context",
+      "fact": "In the 16th century Paraguay, formerly called \"The Giant Province of the Indies\", was born as a result of the encounter of Spanish conquerors with the native indigenous groups. The Spaniards started the colonization period which lasted for three centuries. Since the foundation of Asunción in 1537, Paraguay has managed to keep a lot of its indigenous character and identity. Nowadays, the mestizos"
+    },
+    {
+      "id": "fact_07",
+      "topic": "Country context",
+      "fact": "In the past, Franciscan and Jesuit missions mingled with the Guaranis' dream of Yvy maraë´y , a land without evil, and produced singular societies. The ruins of the Jesuit Missions of La Santisima Trinidad de Parana and Jesus de Tavarangue, UNESCO World Heritage sites , and several villages throughout the country, are witnesses to that peaceful past. On 15 May 1811, a revolution ended the Spanish"
+    },
+    {
+      "id": "fact_08",
+      "topic": "Country context",
+      "fact": "Shortly after independence came the paranoid dictatorship of Gaspar Rodríguez de Francia (1814–1840) who, convinced of plots to kill him, declared that the buildings in Asunción had to be low enough so that he could see who was on the roof while riding his horse and that at every street corner he should be able to see in all four directions so that would-be assassins would have nowhere to hide."
+    }
+  ],
+  "hotels": [
+    {
+      "id": "base_asuncion",
+      "name": "Suggested base area: Asunción",
+      "neighborhood": "Asunción",
+      "tier": "Area suggestion, not a hotel listing",
+      "price_night": "Rates and availability vary by property; check providers directly.",
+      "description": "Asunción is one of the guide-listed cities to consider as a base. Compare location, transport and current reviews.",
+      "tips": "Verify current prices and availability with the property or booking provider."
+    },
+    {
+      "id": "base_aregua",
+      "name": "Suggested base area: Areguá",
+      "neighborhood": "Areguá",
+      "tier": "Area suggestion, not a hotel listing",
+      "price_night": "Rates and availability vary by property; check providers directly.",
+      "description": "Areguá is one of the guide-listed cities to consider as a base. Compare location, transport and current reviews.",
+      "tips": "Verify current prices and availability with the property or booking provider."
+    },
+    {
+      "id": "base_ciudad_del_este",
+      "name": "Suggested base area: Ciudad del Este",
+      "neighborhood": "Ciudad del Este",
+      "tier": "Area suggestion, not a hotel listing",
+      "price_night": "Rates and availability vary by property; check providers directly.",
+      "description": "Ciudad del Este is one of the guide-listed cities to consider as a base. Compare location, transport and current reviews.",
+      "tips": "Verify current prices and availability with the property or booking provider."
+    }
+  ],
+  "airports": [],
+  "content_sources": [
+    {
+      "id": "wikivoyage_country",
+      "title": "Wikivoyage: Paraguay country guide and revision history",
+      "publisher": "Wikivoyage contributors",
+      "url": "https://en.wikivoyage.org/wiki/Paraguay",
+      "history_url": "https://en.wikivoyage.org/w/index.php?title=Paraguay&action=history",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "changes_made": "Selected entries and descriptions were shortened and structured into an offline guide.",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "wikivoyage_phrasebook",
+      "title": "Wikivoyage phrasebook: Spanish phrasebook",
+      "publisher": "Wikivoyage contributors",
+      "url": "https://en.wikivoyage.org/wiki/Spanish_phrasebook",
+      "history_url": "https://en.wikivoyage.org/w/index.php?title=Spanish_phrasebook&action=history",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "changes_made": "Selected phrasebook entries were shortened and structured for offline use.",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "image_asuncion",
+      "title": "Wikimedia Commons image: Asunción Paraguay.jpg",
+      "publisher": "Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:Asunci%C3%B3n_Paraguay.jpg",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "image_chipa_a",
+      "title": "Wikimedia Commons image: Chipa rápida paraguay.png",
+      "publisher": "Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:Chipa_r%C3%A1pida_paraguay.png",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "country_metadata_reference",
+      "title": "CountryInfo and pycountry reference data",
+      "publisher": "CountryInfo contributors; pycountry contributors",
+      "url": "https://github.com/porimol/countryinfo",
+      "history_url": "https://github.com/porimol/countryinfo/commits/main",
+      "license": "CountryInfo MIT; ISO reference values from pycountry",
+      "changes_made": "Country currency code, language code and timezone fields copied from packaged reference data; confirm before travel."
+    }
+  ]
+}

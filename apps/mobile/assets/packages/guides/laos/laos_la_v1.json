@@ -1,0 +1,757 @@
+{
+  "manifest": {
+    "package_id": "laos_la_v1",
+    "destination_id": "laos",
+    "name": "Laos",
+    "country": "Laos",
+    "region": null,
+    "coverage_scope": "country",
+    "version": 3,
+    "schema_version": "1.0.0",
+    "created_at": "2026-12-10T00:00:00Z",
+    "size_bytes": 143360,
+    "checksum_sha256": "37d94b416cd65efa8e177254701f013305ae265707d308a9ea97b0e3f8c146ab",
+    "checksum_file": "laos_la_v1.sqlite",
+    "capabilities": {
+      "offline_fts": true,
+      "offline_maps": true,
+      "audio_phrases": false
+    },
+    "content_license": "CC BY-SA 4.0 for reused Wikivoyage text; see content_sources for attribution and history links."
+  },
+  "overview": {
+    "tagline": "Laos: country-wide travel guide",
+    "summary": "Laos (ເມືອງລາວ mư̄ang lāo or ປະເທດລາວ pa thēt lāo ) is the only landlocked nation in Southeast Asia . Laos is rich in both the diversity of its people and its landscapes",
+    "currency": {
+      "name": "Lao Kip",
+      "code": "LAK",
+      "symbol": "—",
+      "tipping_culture": "Tipping customs vary by service and region; check the bill and ask locally."
+    },
+    "language": "Lao",
+    "timezone": "UTC+07:00",
+    "emergency_numbers": {},
+    "cultural_dos_and_donts": {
+      "dos": [
+        "Do not touch a monk if you are a woman. Monks are forbidden from touching women",
+        "Offer your seat to monks on public transport. Not doing so is considered extremely disrespectful",
+        "Do not offer a monk money; it is considered disrespectful. Monks are not allowed to accept, or even touch money. You should only offer food to a monk, and only in the morning, as monks are not allowed to eat after noon. If you want to donate money, go to a",
+        "Do not take a photograph of a monk unless they've given permission"
+      ],
+      "donts": [
+        "If you are a woman, do not give anything directly to a monk. Put down what you want to give to a monk to let him pick it up, or give it to a man to pass to the monk on your behalf",
+        "Do not sit above a monk. Sit below them or kneel before them"
+      ]
+    }
+  },
+  "landmarks": [
+    {
+      "id": "vientiane",
+      "name": "Vientiane",
+      "category": "City in the country guide",
+      "neighborhood": "Laos",
+      "description": "the increasingly busy capital on the banks of the Mekong River",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Laos",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 17.98,
+        "lng": 102.63
+      },
+      "image_asset": "assets/packages/guides/laos/images/vientiane.webp",
+      "image_author": "Wikimedia Commons contributor",
+      "image_license": "CC BY-SA 3.0",
+      "image_license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "image_source_url": "https://commons.wikimedia.org/wiki/File:Vientiane-pha_that_luang.jpg",
+      "image_credit": "Wikimedia Commons contributor, CC BY-SA 3.0; “Vientiane-pha that luang.jpg” — https://commons.wikimedia.org/wiki/File:Vientiane-pha_that_luang.jpg; license: http://creativecommons.org/licenses/by-sa/3.0/"
+    },
+    {
+      "id": "huay_xai",
+      "name": "Huay Xai",
+      "category": "City in the country guide",
+      "neighborhood": "Laos",
+      "description": "in the north, on the Mekong and the border with Thailand",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Laos",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 20.276389,
+        "lng": 100.413056
+      }
+    },
+    {
+      "id": "luang_namtha",
+      "name": "Luang Namtha",
+      "category": "City in the country guide",
+      "neighborhood": "Laos",
+      "description": "capital of the north, known for its trekking",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Laos",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 20.95,
+        "lng": 101.4
+      }
+    },
+    {
+      "id": "luang_prabang",
+      "name": "Luang Prabang",
+      "category": "City in the country guide",
+      "neighborhood": "Laos",
+      "description": "a UNESCO World Heritage City known for its numerous temples, colonial era architecture, and vibrant night market",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Laos",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 19.89,
+        "lng": 102.134722
+      }
+    },
+    {
+      "id": "muang_xay",
+      "name": "Muang Xay",
+      "category": "City in the country guide",
+      "neighborhood": "Laos",
+      "description": "also known as Oudomxay, the capital of the multi-ethnic province of Oudomxay",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Laos",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 20.7,
+        "lng": 101.816667
+      }
+    },
+    {
+      "id": "pakbeng",
+      "name": "Pakbeng",
+      "category": "City in the country guide",
+      "neighborhood": "Laos",
+      "description": "halfway point on the overnight slow boat between Huay Xai and Luang Prabang",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Laos",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 19.8939,
+        "lng": 101.1359
+      }
+    },
+    {
+      "id": "pakse",
+      "name": "Pakse",
+      "category": "City in the country guide",
+      "neighborhood": "Laos",
+      "description": "gateway to the Wat Phu ruins and the \"four thousand islands\" (Si Phan Don)",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Laos",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 15.116667,
+        "lng": 105.783333
+      }
+    },
+    {
+      "id": "savannakhet",
+      "name": "Savannakhet",
+      "category": "City in the country guide",
+      "neighborhood": "Laos",
+      "description": "in the south on the Mekong, connected by bridge to Mukdahan in Thailand",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Laos",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 16.55,
+        "lng": 104.75
+      }
+    },
+    {
+      "id": "tha_khaek",
+      "name": "Tha Khaek",
+      "category": "City in the country guide",
+      "neighborhood": "Laos",
+      "description": "a popular base for exploring Phou Hin Boun National Park including the famous Konglor Cave",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Laos",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 17.4,
+        "lng": 104.8
+      }
+    },
+    {
+      "id": "ban_nalan_trail",
+      "name": "Ban Nalan Trail",
+      "category": "Region in the country guide",
+      "neighborhood": "Laos",
+      "description": "a two-day ecotourism trek in the north of Laos",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Laos",
+        "region",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 21.05,
+        "lng": 101.56444
+      }
+    },
+    {
+      "id": "bolaven_plateau",
+      "name": "Bolaven Plateau",
+      "category": "Region in the country guide",
+      "neighborhood": "Laos",
+      "description": "highland with waterfalls, jungles and farmland",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Laos",
+        "region",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 15.11,
+        "lng": 106.44
+      }
+    },
+    {
+      "id": "champasak",
+      "name": "Champasak",
+      "category": "Region in the country guide",
+      "neighborhood": "Laos",
+      "description": "Wat Phu is a UNESCO World Heritage Site with Angkor-style Khmer temples",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Laos",
+        "region",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 14.8825,
+        "lng": 105.8425
+      }
+    }
+  ],
+  "foods": [
+    {
+      "id": "tam_mak_hung",
+      "name": "tam mak hung",
+      "category": "Local food",
+      "description": "Lao-style tam mak hung green papaya salad",
+      "where_to_try": "Look for tam mak hung at restaurants and markets in Laos; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country",
+      "image_asset": "assets/packages/guides/laos/images/tam_mak_hung.webp",
+      "image_author": "Takeaway",
+      "image_license": "CC BY-SA 3.0",
+      "image_license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "image_source_url": "https://commons.wikimedia.org/wiki/File:2013_Tam_Lao.jpg",
+      "image_credit": "Takeaway, CC BY-SA 3.0; “2013 Tam Lao.jpg” — https://commons.wikimedia.org/wiki/File:2013_Tam_Lao.jpg; license: https://creativecommons.org/licenses/by-sa/3.0"
+    },
+    {
+      "id": "laap_neua",
+      "name": "laap neua",
+      "category": "Local food",
+      "description": "Minty, chilli-laden goodness: laap neua beef salad",
+      "where_to_try": "Look for laap neua at restaurants and markets in Laos; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "sai_oua",
+      "name": "sai oua",
+      "category": "Local food",
+      "description": "Grilled sai oua sausage with a chilli-garlic-fish sauce dip",
+      "where_to_try": "Look for sai oua at restaurants and markets in Laos; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "khao_chi_pate",
+      "name": "Khao chi pâté",
+      "category": "Local food",
+      "description": "Lao-style banh mi",
+      "where_to_try": "Look for Khao chi pâté at restaurants and markets in Laos; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "tam_maak_hung",
+      "name": "Tam maak hung",
+      "category": "Local food",
+      "description": "Clockwise from top right: papaya salad, sticky rice in a tip khao basket and fresh lettuce leaves",
+      "where_to_try": "Look for Tam maak hung at restaurants and markets in Laos; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "tip_khao",
+      "name": "tip khao",
+      "category": "Local food",
+      "description": "Clockwise from top right: Tam maak hung papaya salad, sticky rice in a basket and fresh lettuce leaves",
+      "where_to_try": "Look for tip khao at restaurants and markets in Laos; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "sticky_rice",
+      "name": "sticky rice",
+      "category": "Local food",
+      "description": "Rice is the staple carbohydrate. The standard kind is (ເຂົ້າໜຽວ khao niaow ), eaten by hand from small baskets called tip khao . Using your right hand, never your left, pinch off a bit, roll into flat disk, dip or wrap and munch away. Sticky rice is so important culturally that it's the standard offering to monks and the Lao even call themselves \"children of sticky rice\" ( luk khao niaow )",
+      "where_to_try": "Look for sticky rice at restaurants and markets in Laos; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "khao_niaow",
+      "name": "khao niaow",
+      "category": "Local food",
+      "description": "Rice is the staple carbohydrate. The standard kind is sticky rice (ເຂົ້າໜຽວ ), eaten by hand from small baskets called tip khao . Using your right hand, never your left, pinch off a bit, roll into flat disk, dip or wrap and munch away. Sticky rice is so important culturally that it's the standard offering to monks and the Lao even call themselves \"children of sticky rice\" ( luk khao niaow )",
+      "where_to_try": "Look for khao niaow at restaurants and markets in Laos; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "luk_khao_niaow",
+      "name": "luk khao niaow",
+      "category": "Local food",
+      "description": "Rice is the staple carbohydrate. The standard kind is sticky rice (ເຂົ້າໜຽວ khao niaow ), eaten by hand from small baskets called tip khao . Using your right hand, never your left, pinch off a bit, roll into flat disk, dip or wrap and munch away. Sticky rice is so important culturally that it's the standard offering to monks and the Lao even call themselves \"children of sticky rice\" ( )",
+      "where_to_try": "Look for luk khao niaow at restaurants and markets in Laos; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "laap",
+      "name": "laap",
+      "category": "Local food",
+      "description": "The national dish is (ລາບ, also larb ), a \"salad\" of minced meat or fish mixed with herbs, spices, lime juice and, more often than not, blistering amounts of chili. Unlike Thai larb , the Lao version can use raw meat ( dip ) instead of cooked meat ( suk ), and if prepared with seafood makes a tasty, if spicy, carpaccio",
+      "where_to_try": "Look for laap at restaurants and markets in Laos; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "larb",
+      "name": "larb",
+      "category": "Local food",
+      "description": "The national dish is laap (ລາບ, also ), a \"salad\" of minced meat or fish mixed with herbs, spices, lime juice and, more often than not, blistering amounts of chili. Unlike Thai larb , the Lao version can use raw meat ( dip ) instead of cooked meat ( suk ), and if prepared with seafood makes a tasty, if spicy, carpaccio",
+      "where_to_try": "Look for larb at restaurants and markets in Laos; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "dip",
+      "name": "dip",
+      "category": "Local food",
+      "description": "The national dish is laap (ລາບ, also larb ), a \"salad\" of minced meat or fish mixed with herbs, spices, lime juice and, more often than not, blistering amounts of chili. Unlike Thai larb , the Lao version can use raw meat ( ) instead of cooked meat ( suk ), and if prepared with seafood makes a tasty, if spicy, carpaccio",
+      "where_to_try": "Look for dip at restaurants and markets in Laos; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country"
+    }
+  ],
+  "phrases": [
+    {
+      "id": "phrase_hello",
+      "category": "Basics",
+      "english": "Hello",
+      "translated": "ສະບາຍດີ",
+      "phonetic": "Sa-bai-Dee",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_how_are_you",
+      "category": "Basics",
+      "english": "How are you?",
+      "translated": "ສະບາຍດີບໍ່",
+      "phonetic": "Sa-bai-Dee Baw?",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_fine_thank_you",
+      "category": "Basics",
+      "english": "Fine, thank you",
+      "translated": "ດີຂອບໃຈ",
+      "phonetic": "Dee, Kup-Jai",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_please",
+      "category": "Basics",
+      "english": "Please",
+      "translated": "ກະລຸນາ",
+      "phonetic": "Kawlunaa",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_thank_you",
+      "category": "Basics",
+      "english": "Thank you",
+      "translated": "ຂອບໃຈ",
+      "phonetic": "Khawp Jai",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_go_to_sleep",
+      "category": "Basics",
+      "english": "Go to sleep",
+      "translated": "ໄປນອນ",
+      "phonetic": "Bpai Náwn",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_stop_thief",
+      "category": "Problems",
+      "english": "Stop! Thief!",
+      "translated": "Stop! Thief!",
+      "phonetic": "Yud! Kee Luck",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_can_you_help_me",
+      "category": "Problems",
+      "english": "Can you help me?",
+      "translated": "I need your help.",
+      "phonetic": "'Suay khoy dai boh'",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_it_s_an_emergency",
+      "category": "Problems",
+      "english": "It's an emergency",
+      "translated": "ສຸກເສີນ.",
+      "phonetic": "souk sern",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_i_need_a_doctor",
+      "category": "Problems",
+      "english": "I need a doctor",
+      "translated": "I need a doctor.",
+      "phonetic": "Khoy tong kan Maw",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_may_i_talk_to_khoy_lom_num",
+      "category": "Problems",
+      "english": "May I talk to _______? ( Khoy lom num _______? )",
+      "translated": "koi boh kow jai",
+      "phonetic": "koi boh kow jai",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_i_don_t_understand",
+      "category": "Problems",
+      "english": "I don't understand",
+      "translated": "koi boh kow jai",
+      "phonetic": "koi boh kow jai",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    }
+  ],
+  "quizzes": [
+    {
+      "id": "laos_country_quiz_v1",
+      "title": "Laos Places and Phrases Quiz",
+      "difficulty": "easy",
+      "questions": [
+        {
+          "id": "laos_q01",
+          "question": "Which destination is described this way: the increasingly busy capital on the banks of the Mekong River",
+          "options": [
+            "Vientiane",
+            "Huay Xai",
+            "Luang Namtha",
+            "Luang Prabang"
+          ],
+          "correct_index": 0,
+          "explanation": "Vientiane: the increasingly busy capital on the banks of the Mekong River"
+        },
+        {
+          "id": "laos_q02",
+          "question": "Which destination is described this way: in the north, on the Mekong and the border with Thailand",
+          "options": [
+            "Luang Prabang",
+            "Huay Xai",
+            "Muang Xay",
+            "Pakbeng"
+          ],
+          "correct_index": 1,
+          "explanation": "Huay Xai: in the north, on the Mekong and the border with Thailand"
+        },
+        {
+          "id": "laos_q03",
+          "question": "Which destination is described this way: capital of the north, known for its trekking",
+          "options": [
+            "Luang Prabang",
+            "Pakbeng",
+            "Luang Namtha",
+            "Pakse"
+          ],
+          "correct_index": 2,
+          "explanation": "Luang Namtha: capital of the north, known for its trekking"
+        },
+        {
+          "id": "laos_q04",
+          "question": "Which destination is described this way: a UNESCO World Heritage City known for its numerous temples, colonial era architecture, and vibrant night market",
+          "options": [
+            "Muang Xay",
+            "Pakbeng",
+            "Savannakhet",
+            "Luang Prabang"
+          ],
+          "correct_index": 3,
+          "explanation": "Luang Prabang: a UNESCO World Heritage City known for its numerous temples, colonial era architecture, and vibrant night market"
+        },
+        {
+          "id": "laos_q05",
+          "question": "Which destination is described this way: also known as Oudomxay, the capital of the multi-ethnic province of Oudomxay",
+          "options": [
+            "Muang Xay",
+            "Pakbeng",
+            "Pakse",
+            "Savannakhet"
+          ],
+          "correct_index": 0,
+          "explanation": "Muang Xay: also known as Oudomxay, the capital of the multi-ethnic province of Oudomxay"
+        },
+        {
+          "id": "laos_q06",
+          "question": "Which destination is described this way: halfway point on the overnight slow boat between Huay Xai and Luang Prabang",
+          "options": [
+            "Savannakhet",
+            "Pakbeng",
+            "Tha Khaek",
+            "Ban Nalan Trail"
+          ],
+          "correct_index": 1,
+          "explanation": "Pakbeng: halfway point on the overnight slow boat between Huay Xai and Luang Prabang"
+        },
+        {
+          "id": "laos_q07",
+          "question": "Which destination is described this way: gateway to the Wat Phu ruins and the \"four thousand islands\" (Si Phan Don)",
+          "options": [
+            "Savannakhet",
+            "Ban Nalan Trail",
+            "Pakse",
+            "Bolaven Plateau"
+          ],
+          "correct_index": 2,
+          "explanation": "Pakse: gateway to the Wat Phu ruins and the \"four thousand islands\" (Si Phan Don)"
+        },
+        {
+          "id": "laos_q08",
+          "question": "Which destination is described this way: in the south on the Mekong, connected by bridge to Mukdahan in Thailand",
+          "options": [
+            "Tha Khaek",
+            "Ban Nalan Trail",
+            "Champasak",
+            "Savannakhet"
+          ],
+          "correct_index": 3,
+          "explanation": "Savannakhet: in the south on the Mekong, connected by bridge to Mukdahan in Thailand"
+        },
+        {
+          "id": "laos_q09",
+          "question": "Which destination is described this way: a popular base for exploring Phou Hin Boun National Park including the famous Konglor Cave",
+          "options": [
+            "Tha Khaek",
+            "Ban Nalan Trail",
+            "Bolaven Plateau",
+            "Champasak"
+          ],
+          "correct_index": 0,
+          "explanation": "Tha Khaek: a popular base for exploring Phou Hin Boun National Park including the famous Konglor Cave"
+        },
+        {
+          "id": "laos_q10",
+          "question": "Which destination is described this way: a two-day ecotourism trek in the north of Laos",
+          "options": [
+            "Champasak",
+            "Ban Nalan Trail",
+            "Vientiane",
+            "Huay Xai"
+          ],
+          "correct_index": 1,
+          "explanation": "Ban Nalan Trail: a two-day ecotourism trek in the north of Laos"
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "id": "fact_01",
+      "topic": "Country context",
+      "fact": "The people call themselves Lao and the language is Lao, so where did that \"s\" come from? The answer seems to be a mistranslation from French: somebody read royaume des Laos (\"kingdom of the Lao people\") as royaume de Laos (\"kingdom of Laos\"), and the name stuck. The official name, however, is Lao PDR and, should you have any incoming mail, using it will increase the odds of it passing the censors"
+    },
+    {
+      "id": "fact_02",
+      "topic": "Country context",
+      "fact": "The Lao People's Democratic Republic (ສາທາລະນະລັດ ປະຊາທິປະໄຕ ປະຊາຊົນລາວ) ( Lao PDR ) is the only landlocked country in Southeast Asia, and the most sparsely populated. Once the center of the powerful kingdom of Lan Xang, Laos was reduced to a vassal state of Siam (modern-day Thailand) by the end of the 18th century. It was freed from Siamese fiefdom in 1893 upon becoming a French protectorate and"
+    },
+    {
+      "id": "fact_03",
+      "topic": "Country context",
+      "fact": "An adjective often applied to Laos is \"forgotten\", but travelers lured by the prospect of visiting an untouched \"Shangri-la\" are likely to be disappointed. The country now draws five million visitors per year, nearly as many as the Philippines , and Chinese-led investment is rapidly transforming swathes of the country. But while backpackers may crowd a few tourist hubs like Luang Prabang and Vang"
+    },
+    {
+      "id": "fact_04",
+      "topic": "Country context",
+      "fact": "Squeezed between vastly larger neighbours, the modern Lao state was created as an entity in 1353, when warlord Fa Ngum declared himself the king of Lan Xang (\"Million Elephants\"). Initially a Khmer vassal state, the kingdom emerged as one of the more powerful ones in Southeast Asia by the early 15th century after fending off a Vietnamese invasion and asserting control over a large part of the"
+    },
+    {
+      "id": "fact_05",
+      "topic": "Country context",
+      "fact": "The area east of the Mekong, however, was soon wrenched back from Siam by the French in 1893, who wanted a buffer state to protect Vietnam. The three Laotian states were reunified as a single territory in 1907. In contrast to Vietnam, Laos remained a backwater of French Indochina and did not see much investment and Western influence with the exception of infrastructure projects mostly"
+    },
+    {
+      "id": "fact_06",
+      "topic": "Country context",
+      "fact": "In 1975, after the fall of Saigon, the Communist Pathet Lao took control of Vientiane and ended a six-century-old monarchy. Interestingly, one of the leaders of the Pathet Lao was Souphanouvong, who was prince of Laos. Most of the royal family was arrested and sent to reeducation camps and died by the 1980s. Some remnants of the royals managed to escape to France and establish a"
+    },
+    {
+      "id": "fact_07",
+      "topic": "Country context",
+      "fact": "Due to its landlocked location and difficult terrain, Laos has long been deeply impoverished due to the difficulty of building infrastructure. However, in the 21st century, Laos has developed a close relationship with China , who have invested substantially in infrastructure projects in the country. This improvement in infrastructure has led to tremendous economic growth, with more than 80% of"
+    },
+    {
+      "id": "fact_08",
+      "topic": "Country context",
+      "fact": "Despite being just one hour by air from the hustle and bustle of Bangkok , life in Laos has continued in much the same way it has for hundreds of years, although things have been changing since the 1990s. In the mid-1990s the government reversed its stance on tourism, and then declared 1998 \"Visit Laos Year\". Since then, tourist numbers in Laos have been on a steep upward trend"
+    }
+  ],
+  "hotels": [
+    {
+      "id": "base_vientiane",
+      "name": "Suggested base area: Vientiane",
+      "neighborhood": "Vientiane",
+      "tier": "Area suggestion, not a hotel listing",
+      "price_night": "Rates and availability vary by property; check providers directly.",
+      "description": "Vientiane is one of the guide-listed cities to consider as a base. Compare location, transport and current reviews.",
+      "tips": "Verify current prices and availability with the property or booking provider."
+    },
+    {
+      "id": "base_huay_xai",
+      "name": "Suggested base area: Huay Xai",
+      "neighborhood": "Huay Xai",
+      "tier": "Area suggestion, not a hotel listing",
+      "price_night": "Rates and availability vary by property; check providers directly.",
+      "description": "Huay Xai is one of the guide-listed cities to consider as a base. Compare location, transport and current reviews.",
+      "tips": "Verify current prices and availability with the property or booking provider."
+    },
+    {
+      "id": "base_luang_namtha",
+      "name": "Suggested base area: Luang Namtha",
+      "neighborhood": "Luang Namtha",
+      "tier": "Area suggestion, not a hotel listing",
+      "price_night": "Rates and availability vary by property; check providers directly.",
+      "description": "Luang Namtha is one of the guide-listed cities to consider as a base. Compare location, transport and current reviews.",
+      "tips": "Verify current prices and availability with the property or booking provider."
+    }
+  ],
+  "airports": [],
+  "content_sources": [
+    {
+      "id": "wikivoyage_country",
+      "title": "Wikivoyage: Laos country guide and revision history",
+      "publisher": "Wikivoyage contributors",
+      "url": "https://en.wikivoyage.org/wiki/Laos",
+      "history_url": "https://en.wikivoyage.org/w/index.php?title=Laos&action=history",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "changes_made": "Selected entries and descriptions were shortened and structured into an offline guide.",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "wikivoyage_phrasebook",
+      "title": "Wikivoyage phrasebook: Lao phrasebook",
+      "publisher": "Wikivoyage contributors",
+      "url": "https://en.wikivoyage.org/wiki/Lao_phrasebook",
+      "history_url": "https://en.wikivoyage.org/w/index.php?title=Lao_phrasebook&action=history",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "changes_made": "Selected phrasebook entries were shortened and structured for offline use.",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "image_vientiane",
+      "title": "Wikimedia Commons image: Vientiane-pha that luang.jpg",
+      "publisher": "Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:Vientiane-pha_that_luang.jpg",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "image_tam_mak_hung",
+      "title": "Wikimedia Commons image: 2013 Tam Lao.jpg",
+      "publisher": "Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:2013_Tam_Lao.jpg",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "country_metadata_reference",
+      "title": "CountryInfo and pycountry reference data",
+      "publisher": "CountryInfo contributors; pycountry contributors",
+      "url": "https://github.com/porimol/countryinfo",
+      "history_url": "https://github.com/porimol/countryinfo/commits/main",
+      "license": "CountryInfo MIT; ISO reference values from pycountry",
+      "changes_made": "Country currency code, language code and timezone fields copied from packaged reference data; confirm before travel."
+    }
+  ]
+}

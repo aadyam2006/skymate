@@ -1,0 +1,727 @@
+{
+  "manifest": {
+    "package_id": "slovenia_sl_v1",
+    "destination_id": "slovenia",
+    "name": "Slovenia",
+    "country": "Slovenia",
+    "region": null,
+    "coverage_scope": "country",
+    "version": 3,
+    "schema_version": "1.0.0",
+    "created_at": "2026-12-10T00:00:00Z",
+    "size_bytes": 131072,
+    "checksum_sha256": "85afe14badeb247c64abf09160a0c79b87cd289e56d6fa7abf748529d4530e1e",
+    "checksum_file": "slovenia_sl_v1.sqlite",
+    "capabilities": {
+      "offline_fts": true,
+      "offline_maps": true,
+      "audio_phrases": false
+    },
+    "content_license": "CC BY-SA 4.0 for reused Wikivoyage text; see content_sources for attribution and history links."
+  },
+  "overview": {
+    "tagline": "Slovenia: country-wide travel guide",
+    "summary": "Slovenia ( Slovenian : Slovenija ) is a country in central Europe that lies in the eastern Alps , at the northern end of the Adriatic Sea. It is sometimes considered to be a Balkan country. Despite its small size, Slovenia has a surprising variety of terrain, ranging from the beaches of the Mediterranean to the peaks of the Julian Alps and the rolling hills of the south. Slovenia is also home to some of the finest scenery in the \"New Europe\". The transition from socialism to the European common market economy has gone well and serves as a model for other nations on the same track to follow",
+    "currency": {
+      "name": "Euro",
+      "code": "EUR",
+      "symbol": "€",
+      "tipping_culture": "Tipping customs vary by service and region; check the bill and ask locally."
+    },
+    "language": "Slovenian",
+    "timezone": "UTC+01:00",
+    "emergency_numbers": {},
+    "cultural_dos_and_donts": {
+      "dos": [
+        "If you are invited to dinner at someone's home, bring a bottle of good wine. It's expected to give a compliment to a cook. Do it before you are asked if you liked the meal!",
+        "Slovenians generally wear slippers at home, so take your shoes off when you enter. They will offer you slippers or insist you keep the shoes on. They'll normally be very gracious, knowing that you are a visitor and don't know all of their customs, but try not",
+        "It's normal to shake hands when introduced to someone. Don't try to make a kiss when introduced, though in the younger generation, kissing and hugging is not uncommon between friends",
+        "The Slovenian Alps (especially the highest peak Triglav, named after a Slavic god) are a national symbol. Slovenia is the only country to have its highest peak on the national flag"
+      ],
+      "donts": [
+        "It's common to greet people with Dober dan (Good day) when you meet in the mountains, and to say Srečno (Good luck) when you depart. There is a strong spirit of camaraderie in the mountains",
+        "It's also polite to say Dober dan to people passing by in small towns and villages"
+      ]
+    }
+  },
+  "landmarks": [
+    {
+      "id": "ljubljana",
+      "name": "Ljubljana",
+      "category": "City in the country guide",
+      "neighborhood": "Slovenia",
+      "description": "The picturesque capital",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Slovenia",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 46.051389,
+        "lng": 14.506111
+      },
+      "image_asset": "assets/packages/guides/slovenia/images/ljubljana.webp",
+      "image_author": "See info on Wikimedia",
+      "image_license": "CC BY-SA 3.0",
+      "image_license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "image_source_url": "https://commons.wikimedia.org/wiki/File:Ljubljana_Montage_2.png",
+      "image_credit": "See info on Wikimedia, CC BY-SA 3.0; “Ljubljana Montage 2.png” — https://commons.wikimedia.org/wiki/File:Ljubljana_Montage_2.png; license: https://creativecommons.org/licenses/by-sa/3.0"
+    },
+    {
+      "id": "bled",
+      "name": "Bled",
+      "category": "City in the country guide",
+      "neighborhood": "Slovenia",
+      "description": "A romantic mountain lake complete with its own castle and island",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Slovenia",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 46.368333,
+        "lng": 14.114722
+      }
+    },
+    {
+      "id": "celje",
+      "name": "Celje",
+      "category": "City in the country guide",
+      "neighborhood": "Slovenia",
+      "description": "One of Slovenia's oldest cities",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Slovenia",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 46.229092,
+        "lng": 15.264129
+      }
+    },
+    {
+      "id": "koper_capodistria",
+      "name": "Koper/Capodistria",
+      "category": "City in the country guide",
+      "neighborhood": "Slovenia",
+      "description": "A lovely Venetian city, largest on Slovenian coastline",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Slovenia",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 45.547543,
+        "lng": 13.730657
+      }
+    },
+    {
+      "id": "maribor",
+      "name": "Maribor",
+      "category": "City in the country guide",
+      "neighborhood": "Slovenia",
+      "description": "Slovenia's second largest city",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Slovenia",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 46.55,
+        "lng": 15.633333
+      }
+    },
+    {
+      "id": "nova_gorica",
+      "name": "Nova Gorica",
+      "category": "City in the country guide",
+      "neighborhood": "Slovenia",
+      "description": "The city on the border with Italy",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Slovenia",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 45.966667,
+        "lng": 13.65
+      }
+    },
+    {
+      "id": "piran_pirano",
+      "name": "Piran/Pirano",
+      "category": "City in the country guide",
+      "neighborhood": "Slovenia",
+      "description": "A gorgeous Venetian port",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Slovenia",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 45.527108,
+        "lng": 13.568531
+      }
+    },
+    {
+      "id": "postojna",
+      "name": "Postojna",
+      "category": "City in the country guide",
+      "neighborhood": "Slovenia",
+      "description": "The site of the gigantic Postojna caves",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Slovenia",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 45.77435,
+        "lng": 14.21528
+      }
+    },
+    {
+      "id": "ptuj",
+      "name": "Ptuj",
+      "category": "City in the country guide",
+      "neighborhood": "Slovenia",
+      "description": "One of Slovenia's oldest cities",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Slovenia",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 46.418611,
+        "lng": 15.871389
+      }
+    },
+    {
+      "id": "skocjan_caves",
+      "name": "Škocjan Caves",
+      "category": "Region in the country guide",
+      "neighborhood": "Slovenia",
+      "description": "Less commercial than Postojna but similarly impressive, a UNESCO World Heritage Site",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Slovenia",
+        "region",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 45.665,
+        "lng": 13.99472
+      }
+    },
+    {
+      "id": "triglav_national_park",
+      "name": "Triglav National Park",
+      "category": "Region in the country guide",
+      "neighborhood": "Slovenia",
+      "description": "Home to national symbol Mt. Triglav and mythical golden chamois Zlatorog",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Slovenia",
+        "region",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 46.3831,
+        "lng": 13.8497
+      }
+    },
+    {
+      "id": "soca_valley",
+      "name": "Soča Valley",
+      "category": "Region in the country guide",
+      "neighborhood": "Slovenia",
+      "description": "Soča river, with its emerald colour, is one of the most beautiful European Alpine rivers",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Slovenia",
+        "region",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 45.994444,
+        "lng": 13.641389
+      }
+    }
+  ],
+  "foods": [
+    {
+      "id": "kraski_prsut",
+      "name": "Kraški pršut",
+      "category": "Local food",
+      "description": "Air-dried ham, similar to but not the same as Italian prosciutto",
+      "where_to_try": "Look for Kraški pršut at restaurants and markets in Slovenia; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country",
+      "image_asset": "assets/packages/guides/slovenia/images/kraski_prsut.webp",
+      "image_author": "Shabicht",
+      "image_license": "CC BY-SA 4.0",
+      "image_license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "image_source_url": "https://commons.wikimedia.org/wiki/File:Kra%C5%A1ki_pr%C5%A1ut_ZGO.jpg",
+      "image_credit": "Shabicht, CC BY-SA 4.0; “Kraški pršut ZGO.jpg” — https://commons.wikimedia.org/wiki/File:Kra%C5%A1ki_pr%C5%A1ut_ZGO.jpg; license: https://creativecommons.org/licenses/by-sa/4.0"
+    },
+    {
+      "id": "struklji",
+      "name": "štruklji",
+      "category": "Local food",
+      "description": "Dumplings which Slovenians prepare in 70 different ways stuffed with sweet fillings, meat or vegetables",
+      "where_to_try": "Look for štruklji at restaurants and markets in Slovenia; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "zganci",
+      "name": "žganci",
+      "category": "Local food",
+      "description": "a type of porridge, usually from buckwheat, served with milk and pig cracklings",
+      "where_to_try": "Look for žganci at restaurants and markets in Slovenia; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "zlikrofi",
+      "name": "žlikrofi",
+      "category": "Local food",
+      "description": "Potato dumplings similar to gnocchi, specialty of the Idrija region",
+      "where_to_try": "Look for žlikrofi at restaurants and markets in Slovenia; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "jota",
+      "name": "jota",
+      "category": "Local food",
+      "description": "A type of soup made of beans, sauerkraut, potatoes, bacon, spare ribs, and the main seasoning is garlic",
+      "where_to_try": "Look for jota at restaurants and markets in Slovenia; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "potica",
+      "name": "potica",
+      "category": "Local food",
+      "description": "A type of nut roll for holiday occasions also prepared with the widest variety of fillings",
+      "where_to_try": "Look for potica at restaurants and markets in Slovenia; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "prekmurska_gibanica",
+      "name": "prekmurska gibanica",
+      "category": "Local food",
+      "description": "A very heavy cakelike pastry of poppy seeds, walnuts, apples, raisins, cheese etc",
+      "where_to_try": "Look for prekmurska gibanica at restaurants and markets in Slovenia; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "aleluja",
+      "name": "aleluja",
+      "category": "Local food",
+      "description": "aleluja is listed as a local food in the cited cuisine reference. Recipes and ingredients vary by region and cook.",
+      "where_to_try": "Ask at local restaurants or markets; availability varies by region and season.",
+      "dietary_notes": "Ingredients and cross-contact vary by recipe and venue. Ask staff about allergens and preparation.",
+      "source_id": "wikipedia_cuisine"
+    }
+  ],
+  "phrases": [
+    {
+      "id": "phrase_odprto_ohd_pehr_toh",
+      "category": "Basics",
+      "english": "ODPRTO [ohd-PEHR-toh]",
+      "translated": "Open",
+      "phonetic": "Open",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_zaprto_zah_pehr_toh",
+      "category": "Basics",
+      "english": "ZAPRTO [zah-PEHR-toh]",
+      "translated": "Closed",
+      "phonetic": "Closed",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_vhod_vuh_hoht",
+      "category": "Basics",
+      "english": "VHOD [VUH-hoht]",
+      "translated": "Entrance",
+      "phonetic": "Entrance",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_izhod_ihz_hoht",
+      "category": "Basics",
+      "english": "IZHOD [IHZ-hoht]",
+      "translated": "Exit",
+      "phonetic": "Exit",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_potisni_poh_tees_nih",
+      "category": "Basics",
+      "english": "POTISNI [poh-TEES-nih]",
+      "translated": "Push",
+      "phonetic": "Push",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_vleci_vleh_tsih",
+      "category": "Basics",
+      "english": "VLECI [VLEH-tsih]",
+      "translated": "Pull",
+      "phonetic": "Pull",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_stranisce_strah_neesh_cheh",
+      "category": "Basics",
+      "english": "STRANIŠČE [strah-NEESH-cheh]",
+      "translated": "Toilet",
+      "phonetic": "Toilet",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_moski_mohsh_kih",
+      "category": "Basics",
+      "english": "MOŠKI [MOHSH-kih]",
+      "translated": "Men",
+      "phonetic": "Men",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_zenske_zhens_keh",
+      "category": "Basics",
+      "english": "ŽENSKE [ZHENS-keh]",
+      "translated": "Women",
+      "phonetic": "Women",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_prepovedano_preh_poh_veh_dah_noh",
+      "category": "Basics",
+      "english": "PREPOVEDANO [preh-poh-VEH-dah-noh]",
+      "translated": "Forbidden/ Prohibited",
+      "phonetic": "Forbidden/ Prohibited",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_leave_me_alone",
+      "category": "Problems",
+      "english": "Leave me alone",
+      "translated": "Pustite me pri miru.",
+      "phonetic": "POOS-tee-teh meh pree MEE-roo",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_don_t_touch_me",
+      "category": "Problems",
+      "english": "Don't touch me!",
+      "translated": "Ne dotikajte se me!",
+      "phonetic": "nah doh-TEE-kahj-teh seh meh!",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    }
+  ],
+  "quizzes": [
+    {
+      "id": "slovenia_country_quiz_v1",
+      "title": "Slovenia Places and Phrases Quiz",
+      "difficulty": "easy",
+      "questions": [
+        {
+          "id": "slovenia_q01",
+          "question": "Which destination is described this way: The picturesque capital",
+          "options": [
+            "Ljubljana",
+            "Bled",
+            "Celje",
+            "Koper/Capodistria"
+          ],
+          "correct_index": 0,
+          "explanation": "Ljubljana: The picturesque capital"
+        },
+        {
+          "id": "slovenia_q02",
+          "question": "Which destination is described this way: A romantic mountain lake complete with its own castle and island",
+          "options": [
+            "Koper/Capodistria",
+            "Bled",
+            "Maribor",
+            "Nova Gorica"
+          ],
+          "correct_index": 1,
+          "explanation": "Bled: A romantic mountain lake complete with its own castle and island"
+        },
+        {
+          "id": "slovenia_q03",
+          "question": "Which destination is described this way: One of Slovenia's oldest cities",
+          "options": [
+            "Koper/Capodistria",
+            "Nova Gorica",
+            "Celje",
+            "Piran/Pirano"
+          ],
+          "correct_index": 2,
+          "explanation": "Celje: One of Slovenia's oldest cities"
+        },
+        {
+          "id": "slovenia_q04",
+          "question": "Which destination is described this way: A lovely Venetian city, largest on Slovenian coastline",
+          "options": [
+            "Maribor",
+            "Nova Gorica",
+            "Postojna",
+            "Koper/Capodistria"
+          ],
+          "correct_index": 3,
+          "explanation": "Koper/Capodistria: A lovely Venetian city, largest on Slovenian coastline"
+        },
+        {
+          "id": "slovenia_q05",
+          "question": "Which destination is described this way: Slovenia's second largest city",
+          "options": [
+            "Maribor",
+            "Nova Gorica",
+            "Piran/Pirano",
+            "Postojna"
+          ],
+          "correct_index": 0,
+          "explanation": "Maribor: Slovenia's second largest city"
+        },
+        {
+          "id": "slovenia_q06",
+          "question": "Which destination is described this way: The city on the border with Italy",
+          "options": [
+            "Postojna",
+            "Nova Gorica",
+            "Ptuj",
+            "Škocjan Caves"
+          ],
+          "correct_index": 1,
+          "explanation": "Nova Gorica: The city on the border with Italy"
+        },
+        {
+          "id": "slovenia_q07",
+          "question": "Which destination is described this way: A gorgeous Venetian port",
+          "options": [
+            "Postojna",
+            "Škocjan Caves",
+            "Piran/Pirano",
+            "Triglav National Park"
+          ],
+          "correct_index": 2,
+          "explanation": "Piran/Pirano: A gorgeous Venetian port"
+        },
+        {
+          "id": "slovenia_q08",
+          "question": "Which destination is described this way: The site of the gigantic Postojna caves",
+          "options": [
+            "Ptuj",
+            "Škocjan Caves",
+            "Soča Valley",
+            "Postojna"
+          ],
+          "correct_index": 3,
+          "explanation": "Postojna: The site of the gigantic Postojna caves"
+        },
+        {
+          "id": "slovenia_q09",
+          "question": "Which destination is described this way: One of Slovenia's oldest cities",
+          "options": [
+            "Ptuj",
+            "Škocjan Caves",
+            "Triglav National Park",
+            "Soča Valley"
+          ],
+          "correct_index": 0,
+          "explanation": "Ptuj: One of Slovenia's oldest cities"
+        },
+        {
+          "id": "slovenia_q10",
+          "question": "Which destination is described this way: Less commercial than Postojna but similarly impressive, a UNESCO World Heritage Site",
+          "options": [
+            "Soča Valley",
+            "Škocjan Caves",
+            "Ljubljana",
+            "Bled"
+          ],
+          "correct_index": 1,
+          "explanation": "Škocjan Caves: Less commercial than Postojna but similarly impressive, a UNESCO World Heritage Site"
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "id": "fact_01",
+      "topic": "Country context",
+      "fact": "Slavic ancestors of Slovenians came from eastern parts of Europe and inhabited territory north of present Slovenian territory in the 6th century AD. They established a state called Caranthania ( Karantanija in Slovene), which was an early example of parliamentary democracy in Europe. The ruler ( knez in Slovene) was elected by popular vote. The Caranthanians were later defeated by Bavarians and"
+    },
+    {
+      "id": "fact_02",
+      "topic": "Country context",
+      "fact": "After World War II, Slovenia became a republic in the reestablished Yugoslavia, which made small territorial gains from Italy. Although communist, Yugoslavia left the Soviet bloc in 1948"
+    },
+    {
+      "id": "fact_03",
+      "topic": "Country context",
+      "fact": "Slovenia was already more economically advanced than nations behind the Iron Curtain prior to European integration. Dissatisfied with the exercise of power in Belgrade, the Slovenes gained their independence in 1991 with minimal bloodshed. Following independence and the transition to democracy, Slovenia experienced rapid economic growth, and is today widely regarded as having advanced to"
+    },
+    {
+      "id": "fact_04",
+      "topic": "Country context",
+      "fact": "Without a doubt Slovenia's most misunderstood export, industrial band Laibach (also the German name of Ljubljana) and their Neue Slowenische Kunst (NSK) collective emerged from the coal mining town of Trbovlje to smash their first sledgehammer in 1980 and, despite the best efforts of the state they skewered, went on to outlast Yugoslavia and are still going strong. Using totalitarian imagery"
+    },
+    {
+      "id": "fact_05",
+      "topic": "Country context",
+      "fact": "Slovenia lies at the tripoint of the Germanic, Latin, and Slavic cultures, and Slovenes are fiercely proud of their culture. Two names you will run into over and over again are national poet France Prešeren (1800-1849), who penned (among other things) the Slovenian national anthem, and the architect Jože Plečnik (1872-1957), credited with Ljubljana's iconic Tromostovje bridges and, seemingly,"
+    },
+    {
+      "id": "fact_06",
+      "topic": "Country context",
+      "fact": "Mediterranean climate on the coast, mountain climate in the Alps with mild summers and freezing winters and continental climate with hot summers and freezing winters in the plateaus and valleys to the east"
+    },
+    {
+      "id": "fact_07",
+      "topic": "Country context",
+      "fact": "A short coastal strip on the Adriatic, an Alpine mountain region adjacent to Italy and Austria, mixed mountain and valleys with numerous rivers to the east and Pannonian Basin in northeast. Central Ljubljana valley with Ljubljana marshes in the southern part. In the southwest there is the Karst ( Kras in Slovene, Carso in Italian) (where the name for karst topography as a whole actually comes"
+    }
+  ],
+  "hotels": [
+    {
+      "id": "base_ljubljana",
+      "name": "Suggested base area: Ljubljana",
+      "neighborhood": "Ljubljana",
+      "tier": "Area suggestion, not a hotel listing",
+      "price_night": "Rates and availability vary by property; check providers directly.",
+      "description": "Ljubljana is one of the guide-listed cities to consider as a base. Compare location, transport and current reviews.",
+      "tips": "Verify current prices and availability with the property or booking provider."
+    },
+    {
+      "id": "base_bled",
+      "name": "Suggested base area: Bled",
+      "neighborhood": "Bled",
+      "tier": "Area suggestion, not a hotel listing",
+      "price_night": "Rates and availability vary by property; check providers directly.",
+      "description": "Bled is one of the guide-listed cities to consider as a base. Compare location, transport and current reviews.",
+      "tips": "Verify current prices and availability with the property or booking provider."
+    },
+    {
+      "id": "base_celje",
+      "name": "Suggested base area: Celje",
+      "neighborhood": "Celje",
+      "tier": "Area suggestion, not a hotel listing",
+      "price_night": "Rates and availability vary by property; check providers directly.",
+      "description": "Celje is one of the guide-listed cities to consider as a base. Compare location, transport and current reviews.",
+      "tips": "Verify current prices and availability with the property or booking provider."
+    }
+  ],
+  "airports": [],
+  "content_sources": [
+    {
+      "id": "wikivoyage_country",
+      "title": "Wikivoyage: Slovenia country guide and revision history",
+      "publisher": "Wikivoyage contributors",
+      "url": "https://en.wikivoyage.org/wiki/Slovenia",
+      "history_url": "https://en.wikivoyage.org/w/index.php?title=Slovenia&action=history",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "changes_made": "Selected entries and descriptions were shortened and structured into an offline guide.",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "wikivoyage_phrasebook",
+      "title": "Wikivoyage phrasebook: Slovenian phrasebook",
+      "publisher": "Wikivoyage contributors",
+      "url": "https://en.wikivoyage.org/wiki/Slovenian_phrasebook",
+      "history_url": "https://en.wikivoyage.org/w/index.php?title=Slovenian_phrasebook&action=history",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "changes_made": "Selected phrasebook entries were shortened and structured for offline use.",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "image_ljubljana",
+      "title": "Wikimedia Commons image: Ljubljana Montage 2.png",
+      "publisher": "Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:Ljubljana_Montage_2.png",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "image_kraski_prsut",
+      "title": "Wikimedia Commons image: Kraški pršut ZGO.jpg",
+      "publisher": "Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:Kra%C5%A1ki_pr%C5%A1ut_ZGO.jpg",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "country_metadata_reference",
+      "title": "CountryInfo and pycountry reference data",
+      "publisher": "CountryInfo contributors; pycountry contributors",
+      "url": "https://github.com/porimol/countryinfo",
+      "history_url": "https://github.com/porimol/countryinfo/commits/main",
+      "license": "CountryInfo MIT; ISO reference values from pycountry",
+      "changes_made": "Country currency code, language code and timezone fields copied from packaged reference data; confirm before travel."
+    },
+    {
+      "id": "wikipedia_cuisine",
+      "title": "Wikipedia: Slovenian cuisine",
+      "publisher": "Wikipedia contributors",
+      "url": "https://en.wikipedia.org/wiki/Slovenian_cuisine",
+      "history_url": "https://en.wikipedia.org/w/index.php?title=Slovenian_cuisine&action=history",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "changes_made": "Selected local dish names were structured for the offline guide.",
+      "checked_on": "2026-12-10"
+    }
+  ]
+}

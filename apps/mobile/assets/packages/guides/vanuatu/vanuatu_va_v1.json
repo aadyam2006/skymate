@@ -1,0 +1,624 @@
+{
+  "manifest": {
+    "package_id": "vanuatu_va_v1",
+    "destination_id": "vanuatu",
+    "name": "Vanuatu",
+    "country": "Vanuatu",
+    "region": null,
+    "coverage_scope": "country",
+    "version": 3,
+    "schema_version": "1.0.0",
+    "created_at": "2026-12-10T00:00:00Z",
+    "size_bytes": 151552,
+    "checksum_sha256": "6977e98131200c6564b3fcfce76f09c95d237eb99241501bd7a68229eb4cb45e",
+    "checksum_file": "vanuatu_va_v1.sqlite",
+    "capabilities": {
+      "offline_fts": true,
+      "offline_maps": true,
+      "audio_phrases": false
+    },
+    "content_license": "CC BY-SA 4.0 for reused Wikivoyage text; see content_sources for attribution and history links."
+  },
+  "overview": {
+    "tagline": "Vanuatu: country-wide travel guide",
+    "summary": "Vanuatu (previously known as the New Hebrides Islands ) is an archipelago nation in the southwest Pacific Ocean. The archipelago more than 80 islands includes deserted sand beaches, remote beauty, tribal communities and world-class deep-sea diving",
+    "currency": {
+      "name": "Vatu",
+      "code": "VUV",
+      "symbol": "—",
+      "tipping_culture": "Tipping customs vary by service and region; check the bill and ask locally."
+    },
+    "language": "Bislama, English, French",
+    "timezone": "UTC+11:00",
+    "emergency_numbers": {},
+    "cultural_dos_and_donts": {
+      "dos": [
+        "In Vanuatu, the display of anger, displeasure or irritability at a person or situation will reduce the recipient to a stony silence with a lack of co-operation or empathy to your point of view. Please be patient as it is a waste of time complaining. It will",
+        "Don't ask a question with the answer built into it. Locals will always agree in order not to contradict you. \"Is this the road to X?\" will generate a Yes. Try: \"Where is the road to X..?\", and you might get a different answer",
+        "Direct eye contact or raised voice level contact may be interpreted as intimidation. A local person's voice level combined with body language may be directly opposite to Europeans. He or she may nod agreement with everything you say in order not to offend you",
+        "If you're in a bus and people on the footpath are turning their backs to you, don't be offended: they're simply letting the driver know that they don't require him to stop. There are few bus stops in Vanuatu, and those that exist don't get much use"
+      ],
+      "donts": [
+        "If you see men or women holding hands, it's not what you may think. Men hold hands with other men, or women with women, because there is no sexual connotation attached to it. However, you will very rarely see a man holding a woman's hand in public because"
+      ]
+    }
+  },
+  "landmarks": [
+    {
+      "id": "epi_island",
+      "name": "Epi Island",
+      "category": "Region in the country guide",
+      "neighborhood": "Vanuatu",
+      "description": "Epi Island is listed as a destination in the country guide. Check current local visitor information before traveling.",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Vanuatu",
+        "region",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": -16.7225,
+        "lng": 168.231389
+      },
+      "image_asset": "assets/packages/guides/vanuatu/images/epi_island.webp",
+      "image_author": "edited by M.Minderhoud",
+      "image_license": "Public domain",
+      "image_license_url": "https://commons.wikimedia.org/wiki/File:Vanuatu_-_Epi.PNG",
+      "image_source_url": "https://commons.wikimedia.org/wiki/File:Vanuatu_-_Epi.PNG",
+      "image_credit": "edited by M.Minderhoud, Public domain; “Vanuatu - Epi.PNG” — https://commons.wikimedia.org/wiki/File:Vanuatu_-_Epi.PNG; license: https://commons.wikimedia.org/wiki/File:Vanuatu_-_Epi.PNG"
+    },
+    {
+      "id": "espiritu_santo",
+      "name": "Espiritu Santo",
+      "category": "Region in the country guide",
+      "neighborhood": "Vanuatu",
+      "description": "Vanuatu's biggest island, and popular with divers. It boasts shipwrecks for scuba diving, delightful beaches, coconut plantations, jungle and traditional villages where young men still engage in age-old rituals to celebrate their coming of age, and where women are provided with special places to stay for the time they menstruate. Champagne Beach can compete with any other beach in the South Pacific, and is therefore",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Vanuatu",
+        "region",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": -15.416667,
+        "lng": 166.9
+      }
+    },
+    {
+      "id": "malekula",
+      "name": "Malekula",
+      "category": "Region in the country guide",
+      "neighborhood": "Vanuatu",
+      "description": "A good place to dive into the divers' cultural traditions of indigenous peoples of Vanuatu. This is a place where stories of cannibals and spirit caves come to life and a good chance to watch the ritual kastom dances of the locals, in this case, the Small Nambas and Big Nambas people",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Vanuatu",
+        "region",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "bank_islands",
+      "name": "Bank Islands",
+      "category": "Sight in the country guide",
+      "neighborhood": "Vanuatu",
+      "description": "The many islands rimmed with perfect sandy beaches offer lovely Pacific views. The Bank Islands boast great beaches combined with rugged terrain. On the largest of the Banks Islands, Gaua , you'll find the Siri Waterfall , which gets its water from the country's biggest crater lake: Lake Letas . Head to the island of Tanna to see Mount Yasur, the world's most accessible active volcano. A tourist favourite, Tanna is",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Vanuatu",
+        "sight",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "tanna",
+      "name": "Tanna",
+      "category": "Sight in the country guide",
+      "neighborhood": "Vanuatu",
+      "description": "The many islands rimmed with perfect sandy beaches offer lovely Pacific views. The Bank Islands boast great beaches combined with rugged terrain. On the largest of the Banks Islands, Gaua , you'll find the Siri Waterfall , which gets its water from the country's biggest crater lake: Lake Letas . Head to the island of Tanna to see Mount Yasur, the world's most accessible active volcano. A tourist favourite, Tanna is",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Vanuatu",
+        "sight",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "efate",
+      "name": "Efate",
+      "category": "Sight in the country guide",
+      "neighborhood": "Vanuatu",
+      "description": "is the place where most visitors begin their encounter with Vanuatu and home to the country's friendly little capital, Port Vila . It strives to bring the best of the archipelago together and is the go-to place for fine wining and dining",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Vanuatu",
+        "sight",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "port_vila",
+      "name": "Port Vila",
+      "category": "Sight in the country guide",
+      "neighborhood": "Vanuatu",
+      "description": "Efate is the place where most visitors begin their encounter with Vanuatu and home to the country's friendly little capital, Port Vila . It strives to bring the best of the archipelago together and is the go-to place for fine wining and dining",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Vanuatu",
+        "sight",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "pentecost",
+      "name": "Pentecost",
+      "category": "Sight in the country guide",
+      "neighborhood": "Vanuatu",
+      "description": "Other places well worth visiting include Aoba Island (known for the crater lakes on top of the large volcano that defines the islands) and Pentecost (the spiritual birthplace of bungee jumping). Last but not least, the active volcanoes, lava lakes and local villagers' artwork are a good reason to stay in one of the traditional style bungalows on Ambrym",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Vanuatu",
+        "sight",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "luganville",
+      "name": "Luganville",
+      "category": "City in the country guide",
+      "neighborhood": "Vanuatu",
+      "description": "(Santo) - Vanuatu's second city and main port, the few travellers who make it here are mostly scuba diving enthusiasts",
+      "tips": [
+        "Check current local access, transport and opening details before setting out."
+      ],
+      "tags": [
+        "Vanuatu",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "torba",
+      "name": "Torba",
+      "category": "Region in the country guide",
+      "neighborhood": "Vanuatu",
+      "description": "Torres Islands and Banks Islands",
+      "tips": [
+        "Check current local access, transport and opening details before setting out."
+      ],
+      "tags": [
+        "Vanuatu",
+        "region",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country"
+    }
+  ],
+  "foods": [
+    {
+      "id": "lap_lap",
+      "name": "Lap lap",
+      "category": "Local food",
+      "description": "Vanuatu's national dish is a steamed root vegetable cake called lap lap . Essentially this is shaved into the middle of a banana leaf with island cabbage and sometimes a chicken wing on top. This is all wrapped up into a flat package and then cooked in hot stones underground till it all melts together into a cake. The best place to buy some is at food markets, where they cost about 200 VT",
+      "where_to_try": "Look for Lap lap at restaurants and markets in Vanuatu; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country",
+      "image_asset": "assets/packages/guides/vanuatu/images/lap_lap.webp",
+      "image_author": "Texas A&M University-Commerce Marketing Communications Photography",
+      "image_license": "CC BY 2.0",
+      "image_license_url": "https://creativecommons.org/licenses/by/2.0",
+      "image_source_url": "https://commons.wikimedia.org/wiki/File:David_Lap-9717_(15597789667).jpg",
+      "image_credit": "Texas A&M University-Commerce Marketing Communications Photography, CC BY 2.0; “David Lap-9717 (15597789667).jpg” — https://commons.wikimedia.org/wiki/File:David_Lap-9717_(15597789667).jpg; license: https://creativecommons.org/licenses/by/2.0"
+    },
+    {
+      "id": "tuluk",
+      "name": "Tuluk",
+      "category": "Local food",
+      "description": "is a variation of lap lap with the cake rolled into a cylinder with meat in the middle. It tastes a lot like a sausage roll. You can find these again in the market, served from foam boxes to keep them warm",
+      "where_to_try": "Look for Tuluk at restaurants and markets in Vanuatu; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "simboro",
+      "name": "Simboro",
+      "category": "Local food",
+      "description": "is the vegetarian version of this, flavored with coconut milk and wrapped in edible taro leaves",
+      "where_to_try": "Look for Simboro at restaurants and markets in Vanuatu; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "bunya",
+      "name": "Bunya",
+      "category": "Local food",
+      "description": "is a feast dish prepared by wrapping fish or meat with vegetables and coconut milk in a bundle of banana leaves, then steaming it with hot stones for several hours",
+      "where_to_try": "Look for Bunya at restaurants and markets in Vanuatu; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "steak",
+      "name": "Steak",
+      "category": "Local food",
+      "description": "Vanuatu's meat is renowned in the Melanesian region. At the airports, you will see signs reminding you to pack the 25 kg of meat permitted to other nearby island nations. The reason the meat tastes so good is that the livestock are naturally reared, with no feedlots or other mass production methods used in some Western countries. This results in a steak that is very good indeed",
+      "where_to_try": "Look for Steak at restaurants and markets in Vanuatu; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "tropical_fruits",
+      "name": "Tropical fruits",
+      "category": "Local food",
+      "description": "are cheap, delicious and can be picked up at roadside stands and markets. In addition to the usual bananas, pineapples and papayas, look out for local fruit like ambarella ( naus ), Pacific lychees ( nandao ), dragon plums ( nakatambol ) and Vanuatu raspberries ( frombwas , from the French framboise ). The last of these is related to but not the same as a Western raspberry, being smaller, seedless and tarter in taste",
+      "where_to_try": "Look for Tropical fruits at restaurants and markets in Vanuatu; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "coconut_crabs",
+      "name": "Coconut crabs",
+      "category": "Local food",
+      "description": "are the world's largest terrestrial crab, with a \"wingspan\" up to 1 meter wide, whose claws are supposedly strong enough to crush coconuts. It has been declining in numbers so rapidly that it is now a protected species in most areas, and there is a minimum legal size of 9 cm for the carapace (body)",
+      "where_to_try": "Look for Coconut crabs at restaurants and markets in Vanuatu; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "flying_fox",
+      "name": "flying fox",
+      "category": "Local food",
+      "description": "Last and probably least, flying fox , a type of giant fruit bat, is available in some restaurants, most commonly in a French-style red wine stew called civet de roussette . It's bony and the taste can charitably described as gamey",
+      "where_to_try": "Look for flying fox at restaurants and markets in Vanuatu; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country"
+    }
+  ],
+  "phrases": [
+    {
+      "id": "phrase_c_candle",
+      "category": "Travel basics",
+      "english": "c (candle)",
+      "translated": "k",
+      "phonetic": "kandel",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_q_queen",
+      "category": "Travel basics",
+      "english": "q (queen)",
+      "translated": "kw",
+      "phonetic": "kwin",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_x_x_ray",
+      "category": "Travel basics",
+      "english": "x (x-ray)",
+      "translated": "eks",
+      "phonetic": "eksre",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_z_zero",
+      "category": "Travel basics",
+      "english": "z (zero)",
+      "translated": "s",
+      "phonetic": "sero",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_i_me",
+      "category": "Travel basics",
+      "english": "I/me",
+      "translated": "mi",
+      "phonetic": "mi",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_you_singular",
+      "category": "Travel basics",
+      "english": "you (singular)",
+      "translated": "yu",
+      "phonetic": "yu",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_he_she_it",
+      "category": "Travel basics",
+      "english": "he/she/it",
+      "translated": "em/hem",
+      "phonetic": "em/hem",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_inclusive_we_two_three_more",
+      "category": "Travel basics",
+      "english": "inclusive we (two, three, more)",
+      "translated": "yumitu, yumitru, yumi",
+      "phonetic": "yumitu, yumitru, yumi",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_exclusive_we_two_three_more",
+      "category": "Travel basics",
+      "english": "exclusive we (two, three, more)",
+      "translated": "mitufala, mitrifala, mifala",
+      "phonetic": "mitufala, mitrifala, mifala",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_you_two_three_more",
+      "category": "Travel basics",
+      "english": "you (two, three, more)",
+      "translated": "yutufala, yutrifala, yufala",
+      "phonetic": "yutufala, yutrifala, yufala",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_they_two_three_more",
+      "category": "Travel basics",
+      "english": "they (two, three, more)",
+      "translated": "tufala/tugeta, trifala/trigeta, ol/olgeta",
+      "phonetic": "tufala/tugeta, trifala/trigeta, ol/olgeta",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_leave_me_alone",
+      "category": "Problems",
+      "english": "Leave me alone",
+      "translated": "Yu lego mi. / Livim mi",
+      "phonetic": "Yu lego mi",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    }
+  ],
+  "quizzes": [
+    {
+      "id": "vanuatu_country_quiz_v1",
+      "title": "Vanuatu Places and Phrases Quiz",
+      "difficulty": "easy",
+      "questions": [
+        {
+          "id": "vanuatu_q01",
+          "question": "Which destination is described this way: Epi Island is listed as a destination in the country guide. Check current local visitor information before traveling.",
+          "options": [
+            "Epi Island",
+            "Espiritu Santo",
+            "Malekula",
+            "Bank Islands"
+          ],
+          "correct_index": 0,
+          "explanation": "Epi Island: Epi Island is listed as a destination in the country guide. Check current local visitor information before traveling."
+        },
+        {
+          "id": "vanuatu_q02",
+          "question": "Which destination is described this way: Vanuatu's biggest island, and popular with divers. It boasts shipwrecks for scuba diving, delightful beaches, coconut plantations, jungle and traditional villages where young men still engage in age-old rituals to celebrate their coming of age, and where women are provided with special places to stay for the time they menstruate. Champagne Beach can compete with any other beach in the South Pacific, and is therefore",
+          "options": [
+            "Bank Islands",
+            "Espiritu Santo",
+            "Tanna",
+            "Efate"
+          ],
+          "correct_index": 1,
+          "explanation": "Espiritu Santo: Vanuatu's biggest island, and popular with divers. It boasts shipwrecks for scuba diving, delightful beaches, coconut plantations, jungle and traditional villages where young men still engage in age-old rituals to celebrate their coming of age, and where women are provided with special places to stay for the time they menstruate. Champagne Beach can compete with any other beach in the South Pacific, and is therefore"
+        },
+        {
+          "id": "vanuatu_q03",
+          "question": "Which destination is described this way: A good place to dive into the divers' cultural traditions of indigenous peoples of Vanuatu. This is a place where stories of cannibals and spirit caves come to life and a good chance to watch the ritual kastom dances of the locals, in this case, the Small Nambas and Big Nambas people",
+          "options": [
+            "Bank Islands",
+            "Efate",
+            "Malekula",
+            "Port Vila"
+          ],
+          "correct_index": 2,
+          "explanation": "Malekula: A good place to dive into the divers' cultural traditions of indigenous peoples of Vanuatu. This is a place where stories of cannibals and spirit caves come to life and a good chance to watch the ritual kastom dances of the locals, in this case, the Small Nambas and Big Nambas people"
+        },
+        {
+          "id": "vanuatu_q04",
+          "question": "Which destination is described this way: The many islands rimmed with perfect sandy beaches offer lovely Pacific views. The Bank Islands boast great beaches combined with rugged terrain. On the largest of the Banks Islands, Gaua , you'll find the Siri Waterfall , which gets its water from the country's biggest crater lake: Lake Letas . Head to the island of Tanna to see Mount Yasur, the world's most accessible active volcano. A tourist favourite, Tanna is",
+          "options": [
+            "Tanna",
+            "Efate",
+            "Pentecost",
+            "Bank Islands"
+          ],
+          "correct_index": 3,
+          "explanation": "Bank Islands: The many islands rimmed with perfect sandy beaches offer lovely Pacific views. The Bank Islands boast great beaches combined with rugged terrain. On the largest of the Banks Islands, Gaua , you'll find the Siri Waterfall , which gets its water from the country's biggest crater lake: Lake Letas . Head to the island of Tanna to see Mount Yasur, the world's most accessible active volcano. A tourist favourite, Tanna is"
+        },
+        {
+          "id": "vanuatu_q05",
+          "question": "Which destination is described this way: The many islands rimmed with perfect sandy beaches offer lovely Pacific views. The Bank Islands boast great beaches combined with rugged terrain. On the largest of the Banks Islands, Gaua , you'll find the Siri Waterfall , which gets its water from the country's biggest crater lake: Lake Letas . Head to the island of Tanna to see Mount Yasur, the world's most accessible active volcano. A tourist favourite, Tanna is",
+          "options": [
+            "Tanna",
+            "Efate",
+            "Port Vila",
+            "Pentecost"
+          ],
+          "correct_index": 0,
+          "explanation": "Tanna: The many islands rimmed with perfect sandy beaches offer lovely Pacific views. The Bank Islands boast great beaches combined with rugged terrain. On the largest of the Banks Islands, Gaua , you'll find the Siri Waterfall , which gets its water from the country's biggest crater lake: Lake Letas . Head to the island of Tanna to see Mount Yasur, the world's most accessible active volcano. A tourist favourite, Tanna is"
+        },
+        {
+          "id": "vanuatu_q06",
+          "question": "Which destination is described this way: is the place where most visitors begin their encounter with Vanuatu and home to the country's friendly little capital, Port Vila . It strives to bring the best of the archipelago together and is the go-to place for fine wining and dining",
+          "options": [
+            "Pentecost",
+            "Efate",
+            "Epi Island",
+            "Espiritu Santo"
+          ],
+          "correct_index": 1,
+          "explanation": "Efate: is the place where most visitors begin their encounter with Vanuatu and home to the country's friendly little capital, Port Vila . It strives to bring the best of the archipelago together and is the go-to place for fine wining and dining"
+        },
+        {
+          "id": "vanuatu_q07",
+          "question": "Which destination is described this way: Efate is the place where most visitors begin their encounter with Vanuatu and home to the country's friendly little capital, Port Vila . It strives to bring the best of the archipelago together and is the go-to place for fine wining and dining",
+          "options": [
+            "Pentecost",
+            "Espiritu Santo",
+            "Port Vila",
+            "Malekula"
+          ],
+          "correct_index": 2,
+          "explanation": "Port Vila: Efate is the place where most visitors begin their encounter with Vanuatu and home to the country's friendly little capital, Port Vila . It strives to bring the best of the archipelago together and is the go-to place for fine wining and dining"
+        },
+        {
+          "id": "vanuatu_q08",
+          "question": "Which destination is described this way: Other places well worth visiting include Aoba Island (known for the crater lakes on top of the large volcano that defines the islands) and Pentecost (the spiritual birthplace of bungee jumping). Last but not least, the active volcanoes, lava lakes and local villagers' artwork are a good reason to stay in one of the traditional style bungalows on Ambrym",
+          "options": [
+            "Epi Island",
+            "Espiritu Santo",
+            "Bank Islands",
+            "Pentecost"
+          ],
+          "correct_index": 3,
+          "explanation": "Pentecost: Other places well worth visiting include Aoba Island (known for the crater lakes on top of the large volcano that defines the islands) and Pentecost (the spiritual birthplace of bungee jumping). Last but not least, the active volcanoes, lava lakes and local villagers' artwork are a good reason to stay in one of the traditional style bungalows on Ambrym"
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "id": "fact_01",
+      "topic": "Country context",
+      "fact": "Vanuatu is one of the smallest of five independent Melanesian countries in the southwest Pacific. The archipelago of 83 or so islands includes deserted sand beaches, remote beauty, tribal communities and world-class deep-sea diving. While a poor, developing country where the majority of the population still lives off subsistence farming, it was famously declared the world's happiest country in"
+    },
+    {
+      "id": "fact_02",
+      "topic": "Country context",
+      "fact": "The prehistory of Vanuatu is obscure; archaeological evidence supports the commonly held theory that peoples speaking Austronesian languages first came to the islands some 4,000 years ago. Pottery fragments have been found dating back to 1300–1100 BC"
+    },
+    {
+      "id": "fact_03",
+      "topic": "Country context",
+      "fact": "The first island in the Vanuatu group discovered by Europeans was Espiritu Santo, when in 1606 the Portuguese explorer Pedro Fernandes de Queirós working for the Spanish crown, spied what he thought was a southern continent. Europeans did not return until 1768. In 1774, Captain Cook named the islands the New Hebrides , a name that lasted until independence"
+    },
+    {
+      "id": "fact_04",
+      "topic": "Country context",
+      "fact": "During the 1860s, planters in Australia, Fiji, New Caledonia, and the Samoa Islands, in need of labourers, instigated a long-term indentured labor trade called \"blackbirding\": essentially slavery. At the height of the labor trade, more than one-half the adult male population of several of the islands worked abroad. Fragmentary evidence indicates that the current population of Vanuatu is much"
+    },
+    {
+      "id": "fact_05",
+      "topic": "Country context",
+      "fact": "The British and French agreed in 1906 to an Anglo-French Condominium , popularly known as the \"Pandemonium\" because of absurd duplication and confusion this entailed: there were two police forces with their own laws, including road laws, two health services, two education systems, two currencies, and two prison systems"
+    },
+    {
+      "id": "fact_06",
+      "topic": "Country context",
+      "fact": "Challenges to this form of government began in the early 1940s. The arrival of some 50,000 Americans during World War II, with their informal demeanor, relative wealth and at least comparatively equal African-American soldiers was instrumental in undermining the colonial regime and the rise of nationalism in the islands. The belief in a mythical messianic figure named John Frum was the basis for"
+    },
+    {
+      "id": "fact_07",
+      "topic": "Country context",
+      "fact": "In 1980, amidst the brief Coconut War, the islands became independent as the Republic of Vanuatu . During the 1990s Vanuatu experienced political instability which eventually resulted in a more decentralized government. The Vanuatu Mobile Force, the police's armed wing, attempted a coup in 1996 because of a pay dispute, briefly holding the president and deputy prime minister hostage but releasing"
+    },
+    {
+      "id": "fact_08",
+      "topic": "Country context",
+      "fact": "Vanuatu sustained extensive damage due to Cyclone Pam in March 2015. While the island of Espiritu Santo was unscathed, destruction on many outer islands was severe. Port Vila was also hit hard by an earthquake in December 2024"
+    }
+  ],
+  "hotels": [
+    {
+      "id": "base_epi_island",
+      "name": "Suggested base area: Epi Island",
+      "neighborhood": "Epi Island",
+      "tier": "Area suggestion, not a hotel listing",
+      "price_night": "Rates and availability vary by property; check providers directly.",
+      "description": "Epi Island is one of the guide-listed cities to consider as a base. Compare location, transport and current reviews.",
+      "tips": "Verify current prices and availability with the property or booking provider."
+    },
+    {
+      "id": "base_espiritu_santo",
+      "name": "Suggested base area: Espiritu Santo",
+      "neighborhood": "Espiritu Santo",
+      "tier": "Area suggestion, not a hotel listing",
+      "price_night": "Rates and availability vary by property; check providers directly.",
+      "description": "Espiritu Santo is one of the guide-listed cities to consider as a base. Compare location, transport and current reviews.",
+      "tips": "Verify current prices and availability with the property or booking provider."
+    },
+    {
+      "id": "base_malekula",
+      "name": "Suggested base area: Malekula",
+      "neighborhood": "Malekula",
+      "tier": "Area suggestion, not a hotel listing",
+      "price_night": "Rates and availability vary by property; check providers directly.",
+      "description": "Malekula is one of the guide-listed cities to consider as a base. Compare location, transport and current reviews.",
+      "tips": "Verify current prices and availability with the property or booking provider."
+    }
+  ],
+  "airports": [],
+  "content_sources": [
+    {
+      "id": "wikivoyage_country",
+      "title": "Wikivoyage: Vanuatu country guide and revision history",
+      "publisher": "Wikivoyage contributors",
+      "url": "https://en.wikivoyage.org/wiki/Vanuatu",
+      "history_url": "https://en.wikivoyage.org/w/index.php?title=Vanuatu&action=history",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "changes_made": "Selected entries and descriptions were shortened and structured into an offline guide.",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "wikivoyage_phrasebook",
+      "title": "Wikivoyage phrasebook: Bislama phrasebook",
+      "publisher": "Wikivoyage contributors",
+      "url": "https://en.wikivoyage.org/wiki/Bislama_phrasebook",
+      "history_url": "https://en.wikivoyage.org/w/index.php?title=Bislama_phrasebook&action=history",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "changes_made": "Selected phrasebook entries were shortened and structured for offline use.",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "image_epi_island",
+      "title": "Wikimedia Commons image: Vanuatu - Epi.PNG",
+      "publisher": "Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:Vanuatu_-_Epi.PNG",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "image_lap_lap",
+      "title": "Wikimedia Commons image: David Lap-9717 (15597789667).jpg",
+      "publisher": "Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:David_Lap-9717_(15597789667).jpg",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "country_metadata_reference",
+      "title": "CountryInfo and pycountry reference data",
+      "publisher": "CountryInfo contributors; pycountry contributors",
+      "url": "https://github.com/porimol/countryinfo",
+      "history_url": "https://github.com/porimol/countryinfo/commits/main",
+      "license": "CountryInfo MIT; ISO reference values from pycountry",
+      "changes_made": "Country currency code, language code and timezone fields copied from packaged reference data; confirm before travel."
+    }
+  ]
+}

@@ -1,0 +1,734 @@
+{
+  "manifest": {
+    "package_id": "libya_li_v1",
+    "destination_id": "libya",
+    "name": "Libya",
+    "country": "Libya",
+    "region": null,
+    "coverage_scope": "country",
+    "version": 3,
+    "schema_version": "1.0.0",
+    "created_at": "2026-12-10T00:00:00Z",
+    "size_bytes": 131072,
+    "checksum_sha256": "ed687416a4cf4d6ffe064e5514da77556d50ca46385934da50ebf40de7696a97",
+    "checksum_file": "libya_li_v1.sqlite",
+    "capabilities": {
+      "offline_fts": true,
+      "offline_maps": true,
+      "audio_phrases": false
+    },
+    "content_license": "CC BY-SA 4.0 for reused Wikivoyage text; see content_sources for attribution and history links."
+  },
+  "overview": {
+    "tagline": "Libya: country-wide travel guide",
+    "summary": "Libya ( Arabic : ‏ليبيا, Lībiyā ) is a country in the Maghreb region of North Africa and a part of the Arab world. Although the country is rich in history and culture and has great tourism potential, the country has been in the news for all the wrong reasons since the 1960s. Since the 2010s, the country has been in a state of flux and is rather dangerous to travel to",
+    "currency": {
+      "name": "Libyan Dinar",
+      "code": "LYD",
+      "symbol": "—",
+      "tipping_culture": "Tipping customs vary by service and region; check the bill and ask locally."
+    },
+    "language": "Arabic",
+    "timezone": "UTC+01:00",
+    "emergency_numbers": {},
+    "cultural_dos_and_donts": {
+      "dos": [
+        "18 February – 19 March 2026 ( 1447 AH )",
+        "8 February – 8 March 2027 ( 1448 AH )",
+        "28 January – 25 February 2028 ( 1449 AH )",
+        "16 January – 12 February 2029 ( 1450 AH )"
+      ],
+      "donts": [
+        "Libyans are not known for being punctual, which can be very surprising to visitors from countries where punctuality is highly valued. Lateness does not imply rudeness or a lack of interest; people have a casual approach to time",
+        "If you've been invited to a Libyan home, you will often be showered with tea, coffee, and snacks. Refusing any of these would offend your hosts and it could get them to think that you do not appreciate them or their hospitality",
+        "You'll often be encouraged by your hosts to take second helpings ad infinitum. If so, take it as a form of respect as it may leave a good impression on your hosts",
+        "Utensils are not used when eating. People tend to eat with their right hands. As is the case in many Muslim-majority countries, the left hand is considered unclean"
+      ]
+    }
+  },
+  "landmarks": [
+    {
+      "id": "tripoli",
+      "name": "Tripoli",
+      "category": "City in the country guide",
+      "neighborhood": "Libya",
+      "description": "(طرابلس) — the capital and largest city of Libya. The traveller's main entry point",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Libya",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 32.8875,
+        "lng": 13.1875
+      },
+      "image_asset": "assets/packages/guides/libya/images/tripoli.webp",
+      "image_author": "HussinAiad",
+      "image_license": "CC BY-SA 4.0",
+      "image_license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "image_source_url": "https://commons.wikimedia.org/wiki/File:LIBYA-Tripoli.jpg",
+      "image_credit": "HussinAiad, CC BY-SA 4.0; “LIBYA-Tripoli.jpg” — https://commons.wikimedia.org/wiki/File:LIBYA-Tripoli.jpg; license: https://creativecommons.org/licenses/by-sa/4.0"
+    },
+    {
+      "id": "benghazi",
+      "name": "Benghazi",
+      "category": "City in the country guide",
+      "neighborhood": "Libya",
+      "description": "(بنغازي) — the largest city of Cyrenaica and the second largest of the country",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Libya",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 32.116667,
+        "lng": 20.066667
+      }
+    },
+    {
+      "id": "ghadamis",
+      "name": "Ghadamis",
+      "category": "City in the country guide",
+      "neighborhood": "Libya",
+      "description": "(غدامس) — an oasis town with a large Berber population. The old part of the town is a UNESCO World Heritage Site",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Libya",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 30.133333,
+        "lng": 9.5
+      }
+    },
+    {
+      "id": "sabha",
+      "name": "Sabha",
+      "category": "City in the country guide",
+      "neighborhood": "Libya",
+      "description": "(سبها) — an oasis city approximately 640 km (400 mi) south of Tripoli",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Libya",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 27.033333,
+        "lng": 14.433333
+      }
+    },
+    {
+      "id": "shahhat",
+      "name": "Shahhat",
+      "category": "City in the country guide",
+      "neighborhood": "Libya",
+      "description": "(شحات) — Ancient city of Cyrene, a World Heritage site , is nearby",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Libya",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 32.827778,
+        "lng": 21.862222
+      }
+    },
+    {
+      "id": "sirte",
+      "name": "Sirte",
+      "category": "City in the country guide",
+      "neighborhood": "Libya",
+      "description": "(سِرْت) — the birthplace of Muammar Gaddafi, Libya's longtime ruler",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Libya",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 31.2,
+        "lng": 16.6
+      }
+    },
+    {
+      "id": "tobruk",
+      "name": "Tobruk",
+      "category": "City in the country guide",
+      "neighborhood": "Libya",
+      "description": "(طبرق) — harbour town with World War II cemeteries",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Libya",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 32.083333,
+        "lng": 23.95
+      }
+    },
+    {
+      "id": "zuwara",
+      "name": "Zuwara",
+      "category": "City in the country guide",
+      "neighborhood": "Libya",
+      "description": "(زوارة) — a port city in the northwest not far from the Tunisian border",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Libya",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 32.933333,
+        "lng": 12.083333
+      }
+    },
+    {
+      "id": "misrata",
+      "name": "Misrata",
+      "category": "City in the country guide",
+      "neighborhood": "Libya",
+      "description": "(مصراتة) — Libya's commercial hub",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Libya",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 32.377778,
+        "lng": 15.090139
+      }
+    },
+    {
+      "id": "gaberoun",
+      "name": "Gaberoun",
+      "category": "Region in the country guide",
+      "neighborhood": "Libya",
+      "description": "small former Bedouin village on a wonderful oasis, around 150 km west of Sabha",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Libya",
+        "region",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 26.803056,
+        "lng": 13.535278
+      }
+    },
+    {
+      "id": "ghat",
+      "name": "Ghat",
+      "category": "Region in the country guide",
+      "neighborhood": "Libya",
+      "description": "an ancient settlement in the south west with prehistoric rock paintings and very challenging desert trekking",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Libya",
+        "region",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 24.961111,
+        "lng": 10.175
+      }
+    },
+    {
+      "id": "leptis_magna",
+      "name": "Leptis Magna",
+      "category": "Region in the country guide",
+      "neighborhood": "Libya",
+      "description": "extensive Roman ruins",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Libya",
+        "region",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 32.638332,
+        "lng": 14.290496
+      }
+    }
+  ],
+  "foods": [
+    {
+      "id": "lemon_juice",
+      "name": "lemon juice",
+      "category": "Local food",
+      "description": "lemon juice is listed as a local food in the cited cuisine reference. Recipes and ingredients vary by region and cook.",
+      "where_to_try": "Ask at local restaurants or markets; availability varies by region and season.",
+      "dietary_notes": "Ingredients and cross-contact vary by recipe and venue. Ask staff about allergens and preparation.",
+      "source_id": "wikipedia_cuisine",
+      "image_asset": "assets/packages/guides/libya/images/lemon_juice.webp",
+      "image_author": "André Karwath aka Aka",
+      "image_license": "CC BY-SA 2.5",
+      "image_license_url": "https://creativecommons.org/licenses/by-sa/2.5",
+      "image_source_url": "https://commons.wikimedia.org/wiki/File:Lemon.jpg",
+      "image_credit": "André Karwath aka Aka, CC BY-SA 2.5; “Lemon.jpg” — https://commons.wikimedia.org/wiki/File:Lemon.jpg; license: https://creativecommons.org/licenses/by-sa/2.5"
+    },
+    {
+      "id": "lamb_and_mutton",
+      "name": "lamb and mutton",
+      "category": "Local food",
+      "description": "lamb and mutton is listed as a local food in the cited cuisine reference. Recipes and ingredients vary by region and cook.",
+      "where_to_try": "Ask at local restaurants or markets; availability varies by region and season.",
+      "dietary_notes": "Ingredients and cross-contact vary by recipe and venue. Ask staff about allergens and preparation.",
+      "source_id": "wikipedia_cuisine"
+    },
+    {
+      "id": "squid",
+      "name": "squid",
+      "category": "Local food",
+      "description": "squid is listed as a local food in the cited cuisine reference. Recipes and ingredients vary by region and cook.",
+      "where_to_try": "Ask at local restaurants or markets; availability varies by region and season.",
+      "dietary_notes": "Ingredients and cross-contact vary by recipe and venue. Ask staff about allergens and preparation.",
+      "source_id": "wikipedia_cuisine"
+    },
+    {
+      "id": "oranges",
+      "name": "oranges",
+      "category": "Local food",
+      "description": "oranges is listed as a local food in the cited cuisine reference. Recipes and ingredients vary by region and cook.",
+      "where_to_try": "Ask at local restaurants or markets; availability varies by region and season.",
+      "dietary_notes": "Ingredients and cross-contact vary by recipe and venue. Ask staff about allergens and preparation.",
+      "source_id": "wikipedia_cuisine"
+    },
+    {
+      "id": "hazelnuts",
+      "name": "hazelnuts",
+      "category": "Local food",
+      "description": "hazelnuts is listed as a local food in the cited cuisine reference. Recipes and ingredients vary by region and cook.",
+      "where_to_try": "Ask at local restaurants or markets; availability varies by region and season.",
+      "dietary_notes": "Ingredients and cross-contact vary by recipe and venue. Ask staff about allergens and preparation.",
+      "source_id": "wikipedia_cuisine"
+    },
+    {
+      "id": "shwaya",
+      "name": "Shwaya",
+      "category": "Local food",
+      "description": "Shwaya is listed as a local food in the cited cuisine reference. Recipes and ingredients vary by region and cook.",
+      "where_to_try": "Ask at local restaurants or markets; availability varies by region and season.",
+      "dietary_notes": "Ingredients and cross-contact vary by recipe and venue. Ask staff about allergens and preparation.",
+      "source_id": "wikipedia_cuisine"
+    },
+    {
+      "id": "bourdeem",
+      "name": "bourdeem",
+      "category": "Local food",
+      "description": "bourdeem is listed as a local food in the cited cuisine reference. Recipes and ingredients vary by region and cook.",
+      "where_to_try": "Ask at local restaurants or markets; availability varies by region and season.",
+      "dietary_notes": "Ingredients and cross-contact vary by recipe and venue. Ask staff about allergens and preparation.",
+      "source_id": "wikipedia_cuisine"
+    },
+    {
+      "id": "kebab",
+      "name": "Kebab",
+      "category": "Local food",
+      "description": "Kebab is listed as a local food in the cited cuisine reference. Recipes and ingredients vary by region and cook.",
+      "where_to_try": "Ask at local restaurants or markets; availability varies by region and season.",
+      "dietary_notes": "Ingredients and cross-contact vary by recipe and venue. Ask staff about allergens and preparation.",
+      "source_id": "wikipedia_cuisine"
+    }
+  ],
+  "phrases": [
+    {
+      "id": "phrase_hello_informal",
+      "category": "Basics",
+      "english": "Hello (informal)",
+      "translated": "سَلاَم ( salām ) , مَرْحَبًا",
+      "phonetic": "( salām )",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_peace_be_with_you_formal",
+      "category": "Basics",
+      "english": "Peace be with you. (formal)",
+      "translated": "السَّلَامُ عَلَيْكُمْ",
+      "phonetic": "( 'as-salaamu 'alaikum )",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_how_are_you",
+      "category": "Basics",
+      "english": "How are you?",
+      "translated": "كيف حالك؟ kayfa haalak? (male singular) kayfa haalik? (female singular) kayfa haalukum?",
+      "phonetic": "kayfa haalak? (male singular)",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_leave_me_alone",
+      "category": "Problems",
+      "english": "Leave me alone",
+      "translated": "اتركني / اتركيني utrukni (to a male) / utrukiini",
+      "phonetic": "utrukni",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_turn_left",
+      "category": "Transportation",
+      "english": "Turn left",
+      "translated": "لف يسار lif yassar",
+      "phonetic": "لف يسار lif yassar",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_turn_right",
+      "category": "Transportation",
+      "english": "Turn right",
+      "translated": "لف يمين lif yameen",
+      "phonetic": "لف يمين lif yameen",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_straight_ahead",
+      "category": "Transportation",
+      "english": "straight ahead",
+      "translated": "على طول Ala Tool (Egyptian) or illal amaama الى الامام; dughri (Jordan); quduman",
+      "phonetic": "general",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_wait_or_stay",
+      "category": "Transportation",
+      "english": "Wait or Stay",
+      "translated": "انتظر",
+      "phonetic": "intadhir",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_show_me",
+      "category": "Transportation",
+      "english": "Show me",
+      "translated": "ارني",
+      "phonetic": "areni",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_to_or_at_a_place",
+      "category": "Transportation",
+      "english": "to or at ( a place )",
+      "translated": "الى ilah",
+      "phonetic": "الى ilah",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_wait_one_minute",
+      "category": "Transportation",
+      "english": "Wait one minute",
+      "translated": "إنتظر دقيقه واحده intadhir daqeeqa waaheda",
+      "phonetic": "إنتظر دقيقه واحده intadhir daqeeqa waaheda",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_just_a_moment",
+      "category": "Transportation",
+      "english": "Just a moment",
+      "translated": "لحظة /laH-dha",
+      "phonetic": "لحظة /laH-dha",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    }
+  ],
+  "quizzes": [
+    {
+      "id": "libya_country_quiz_v1",
+      "title": "Libya Places and Phrases Quiz",
+      "difficulty": "easy",
+      "questions": [
+        {
+          "id": "libya_q01",
+          "question": "Which destination is described this way: (طرابلس) — the capital and largest city of Libya. The traveller's main entry point",
+          "options": [
+            "Tripoli",
+            "Benghazi",
+            "Ghadamis",
+            "Sabha"
+          ],
+          "correct_index": 0,
+          "explanation": "Tripoli: (طرابلس) — the capital and largest city of Libya. The traveller's main entry point"
+        },
+        {
+          "id": "libya_q02",
+          "question": "Which destination is described this way: (بنغازي) — the largest city of Cyrenaica and the second largest of the country",
+          "options": [
+            "Sabha",
+            "Benghazi",
+            "Shahhat",
+            "Sirte"
+          ],
+          "correct_index": 1,
+          "explanation": "Benghazi: (بنغازي) — the largest city of Cyrenaica and the second largest of the country"
+        },
+        {
+          "id": "libya_q03",
+          "question": "Which destination is described this way: (غدامس) — an oasis town with a large Berber population. The old part of the town is a UNESCO World Heritage Site",
+          "options": [
+            "Sabha",
+            "Sirte",
+            "Ghadamis",
+            "Tobruk"
+          ],
+          "correct_index": 2,
+          "explanation": "Ghadamis: (غدامس) — an oasis town with a large Berber population. The old part of the town is a UNESCO World Heritage Site"
+        },
+        {
+          "id": "libya_q04",
+          "question": "Which destination is described this way: (سبها) — an oasis city approximately 640 km (400 mi) south of Tripoli",
+          "options": [
+            "Shahhat",
+            "Sirte",
+            "Zuwara",
+            "Sabha"
+          ],
+          "correct_index": 3,
+          "explanation": "Sabha: (سبها) — an oasis city approximately 640 km (400 mi) south of Tripoli"
+        },
+        {
+          "id": "libya_q05",
+          "question": "Which destination is described this way: (شحات) — Ancient city of Cyrene, a World Heritage site , is nearby",
+          "options": [
+            "Shahhat",
+            "Sirte",
+            "Tobruk",
+            "Zuwara"
+          ],
+          "correct_index": 0,
+          "explanation": "Shahhat: (شحات) — Ancient city of Cyrene, a World Heritage site , is nearby"
+        },
+        {
+          "id": "libya_q06",
+          "question": "Which destination is described this way: (سِرْت) — the birthplace of Muammar Gaddafi, Libya's longtime ruler",
+          "options": [
+            "Zuwara",
+            "Sirte",
+            "Misrata",
+            "Gaberoun"
+          ],
+          "correct_index": 1,
+          "explanation": "Sirte: (سِرْت) — the birthplace of Muammar Gaddafi, Libya's longtime ruler"
+        },
+        {
+          "id": "libya_q07",
+          "question": "Which destination is described this way: (طبرق) — harbour town with World War II cemeteries",
+          "options": [
+            "Zuwara",
+            "Gaberoun",
+            "Tobruk",
+            "Ghat"
+          ],
+          "correct_index": 2,
+          "explanation": "Tobruk: (طبرق) — harbour town with World War II cemeteries"
+        },
+        {
+          "id": "libya_q08",
+          "question": "Which destination is described this way: (زوارة) — a port city in the northwest not far from the Tunisian border",
+          "options": [
+            "Misrata",
+            "Gaberoun",
+            "Leptis Magna",
+            "Zuwara"
+          ],
+          "correct_index": 3,
+          "explanation": "Zuwara: (زوارة) — a port city in the northwest not far from the Tunisian border"
+        },
+        {
+          "id": "libya_q09",
+          "question": "Which destination is described this way: (مصراتة) — Libya's commercial hub",
+          "options": [
+            "Misrata",
+            "Gaberoun",
+            "Ghat",
+            "Leptis Magna"
+          ],
+          "correct_index": 0,
+          "explanation": "Misrata: (مصراتة) — Libya's commercial hub"
+        },
+        {
+          "id": "libya_q10",
+          "question": "Which destination is described this way: small former Bedouin village on a wonderful oasis, around 150 km west of Sabha",
+          "options": [
+            "Leptis Magna",
+            "Gaberoun",
+            "Tripoli",
+            "Benghazi"
+          ],
+          "correct_index": 1,
+          "explanation": "Gaberoun: small former Bedouin village on a wonderful oasis, around 150 km west of Sabha"
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "id": "fact_01",
+      "topic": "Country context",
+      "fact": "Libya is officially known as the State of Libya ( Arabic : دولة ليبيا; Dawlat Libiya )"
+    },
+    {
+      "id": "fact_02",
+      "topic": "Country context",
+      "fact": "Until 2011, the country was known as the Great Socialist People's Libyan Arab Jamahiriya ( Arabic : الجماهيرية العربية الليبية الشعبية الإشتراكية العظمى; al-Jamāhīrīyah al-'Arabīyah al-Lībīyah ash-Sha'bīyah al-Ishtirākīyah al-'Uẓmá )"
+    },
+    {
+      "id": "fact_03",
+      "topic": "Country context",
+      "fact": "Libya is Africa's 4th largest country, covering nearly 1,800,000 square kilometres (690,000 sq mi) of land (similar to Alaska ). While the country's northern parts are densely populated, the southern parts are barren, poorly developed, and virtually uninhabited. In all, Libya has some 7 million inhabitants, making it one of the most sparsely populated countries in the world"
+    },
+    {
+      "id": "fact_04",
+      "topic": "Country context",
+      "fact": "Archaeological evidence indicates that from as early as 8,000 BC, the coastal plain of Ancient Libya was inhabited by a Neolithic people, the Berbers, who were skilled in the domestication of cattle and the cultivation of crops. Later, the area known in modern times as Libya was also occupied by a series of other peoples, with the Phoenicians, Carthaginians, Greeks, Persian Empire, Romans,"
+    },
+    {
+      "id": "fact_05",
+      "topic": "Country context",
+      "fact": "From 1912 to 1927, the territory of Libya was known as Italian North Africa. From 1927 to 1934, the territory was split into two colonies, Italian Cyrenaica and Italian Tripolitania, run by Italian governors. During the Italian colonial period, between 20% and 50% of the Libyan population died in the struggle for independence, and some 150,000 Italians settled in Libya, constituting roughly"
+    },
+    {
+      "id": "fact_06",
+      "topic": "Country context",
+      "fact": "In 1934, Italy adopted the name \"Libya\" (used by the Greeks for all of North Africa, except Egypt) as the name of the colony (made up of the three provinces of Cyrenaica, Tripolitania and Fezzan). King Idris I, Emir of Cyrenaica, led Libyan resistance to Italian occupation between the two world wars. Following Allied victories against the Italians and Germans, Tripolitania and Cyrenaica were"
+    },
+    {
+      "id": "fact_07",
+      "topic": "Country context",
+      "fact": "After gaining independence from Italy in the 1950s, Libya became a constitutional monarchy headed by King Idris. Under his reign, Libya espoused a pro-Western foreign policy and forged close ties with the United States and the United Kingdom . Libya's first-ever university was established in Tripoli , and Libya became a member state of the United Nations and the Arab League"
+    },
+    {
+      "id": "fact_08",
+      "topic": "Country context",
+      "fact": "The discovery of large oil reserves in 1959 brought considerable wealth to the country and enabled Libya to transition to a wealthy country from one of the world's poorest countries. However, much of the oil wealth fell into the hands of Idris' inner circle, which strengthened negative sentiments towards the Libyan monarchy"
+    }
+  ],
+  "hotels": [
+    {
+      "id": "base_tripoli",
+      "name": "Suggested base area: Tripoli",
+      "neighborhood": "Tripoli",
+      "tier": "Area suggestion, not a hotel listing",
+      "price_night": "Rates and availability vary by property; check providers directly.",
+      "description": "Tripoli is one of the guide-listed cities to consider as a base. Compare location, transport and current reviews.",
+      "tips": "Verify current prices and availability with the property or booking provider."
+    },
+    {
+      "id": "base_benghazi",
+      "name": "Suggested base area: Benghazi",
+      "neighborhood": "Benghazi",
+      "tier": "Area suggestion, not a hotel listing",
+      "price_night": "Rates and availability vary by property; check providers directly.",
+      "description": "Benghazi is one of the guide-listed cities to consider as a base. Compare location, transport and current reviews.",
+      "tips": "Verify current prices and availability with the property or booking provider."
+    },
+    {
+      "id": "base_ghadamis",
+      "name": "Suggested base area: Ghadamis",
+      "neighborhood": "Ghadamis",
+      "tier": "Area suggestion, not a hotel listing",
+      "price_night": "Rates and availability vary by property; check providers directly.",
+      "description": "Ghadamis is one of the guide-listed cities to consider as a base. Compare location, transport and current reviews.",
+      "tips": "Verify current prices and availability with the property or booking provider."
+    }
+  ],
+  "airports": [],
+  "content_sources": [
+    {
+      "id": "wikivoyage_country",
+      "title": "Wikivoyage: Libya country guide and revision history",
+      "publisher": "Wikivoyage contributors",
+      "url": "https://en.wikivoyage.org/wiki/Libya",
+      "history_url": "https://en.wikivoyage.org/w/index.php?title=Libya&action=history",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "changes_made": "Selected entries and descriptions were shortened and structured into an offline guide.",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "wikivoyage_phrasebook",
+      "title": "Wikivoyage phrasebook: Arabic phrasebook",
+      "publisher": "Wikivoyage contributors",
+      "url": "https://en.wikivoyage.org/wiki/Arabic_phrasebook",
+      "history_url": "https://en.wikivoyage.org/w/index.php?title=Arabic_phrasebook&action=history",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "changes_made": "Selected phrasebook entries were shortened and structured for offline use.",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "image_tripoli",
+      "title": "Wikimedia Commons image: LIBYA-Tripoli.jpg",
+      "publisher": "Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:LIBYA-Tripoli.jpg",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "country_metadata_reference",
+      "title": "CountryInfo and pycountry reference data",
+      "publisher": "CountryInfo contributors; pycountry contributors",
+      "url": "https://github.com/porimol/countryinfo",
+      "history_url": "https://github.com/porimol/countryinfo/commits/main",
+      "license": "CountryInfo MIT; ISO reference values from pycountry",
+      "changes_made": "Country currency code, language code and timezone fields copied from packaged reference data; confirm before travel."
+    },
+    {
+      "id": "wikipedia_cuisine",
+      "title": "Wikipedia: Libyan cuisine",
+      "publisher": "Wikipedia contributors",
+      "url": "https://en.wikipedia.org/wiki/Libyan_cuisine",
+      "history_url": "https://en.wikipedia.org/w/index.php?title=Libyan_cuisine&action=history",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "changes_made": "Selected local dish names were structured for the offline guide.",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "image_lemon_juice",
+      "title": "Wikimedia Commons image: Lemon.jpg",
+      "publisher": "Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:Lemon.jpg",
+      "checked_on": "2026-12-10"
+    }
+  ]
+}

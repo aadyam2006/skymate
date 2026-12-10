@@ -1,0 +1,810 @@
+{
+  "manifest": {
+    "package_id": "andhra_pradesh_in_v1",
+    "destination_id": "andhra_pradesh",
+    "name": "Andhra Pradesh",
+    "country": "India",
+    "region": "Andhra Pradesh",
+    "version": 1,
+    "schema_version": "1.0.0",
+    "created_at": "2026-12-09T00:00:00Z",
+    "size_bytes": 143360,
+    "checksum_sha256": "ac2c5b142b50c824b6608bb6a19cfff1c6488087b25270d0485dcaafe372acff",
+    "checksum_file": "andhra_pradesh_in_v1.sqlite",
+    "capabilities": {
+      "offline_fts": true,
+      "offline_maps": true,
+      "audio_phrases": false
+    },
+    "coverage_scope": "subnational"
+  },
+  "overview": {
+    "tagline": "A coastal state of temple towns, Eastern Ghats scenery, historic forts, caves, and a varied Telugu food culture.",
+    "summary": "This starter guide covers destinations across Andhra Pradesh, from the Bay of Bengal coast to hill country and historic sites. Distances are substantial and access can vary by season. For pilgrimage sites, follow the managing institution's current visitor rules; for caves and outdoor areas, check local conditions before setting out.",
+    "currency": {
+      "name": "Indian rupee",
+      "code": "INR",
+      "symbol": "₹",
+      "tipping_culture": "Tipping practices vary by venue and service. Check the bill for a service charge and use your judgment; there is no single fixed percentage for every setting."
+    },
+    "language": "Telugu is widely spoken; English and other languages are used in some visitor-facing settings. Language availability varies by location.",
+    "timezone": "India Standard Time (IST, UTC+5:30)",
+    "emergency_numbers": {
+      "police": "112 (national emergency number)",
+      "ambulance": "108 (state ambulance service; availability may vary)",
+      "fire": "101"
+    },
+    "getting_around": "Plan intercity travel around the state's rail and road connections. Check current train, bus, road, and pilgrimage transport information with official operators; journey times can change with traffic and service conditions.",
+    "cultural_dos_and_donts": {
+      "dos": [
+        "At temples and active religious sites, follow posted entry, dress, photography, and queue instructions.",
+        "Ask before photographing worshippers, ceremonies, or private property.",
+        "Carry water and sun protection for outdoor visits, and check heat and weather alerts.",
+        "At Tirumala, book through official TTD channels and follow the current rules for the specific darshan or seva you booked.",
+        "Use Telugu greetings such as Namaskāram and Dayachēsi where appropriate; accept that English availability varies."
+      ],
+      "donts": [
+        "Do not approach temple areas through touts or unofficial booking links.",
+        "Do not assume all temple rules are identical; check the specific site's current notices.",
+        "Do not enter caves, forts, or trails beyond marked or permitted areas.",
+        "Do not leave litter at beaches, hill areas, caves, or heritage sites.",
+        "Do not rely on old ticket prices, opening times, or road-condition information."
+      ]
+    }
+  },
+  "landmarks": [
+    {
+      "id": "tirumala_venkateswara_temple",
+      "name": "Sri Venkateswara Temple, Tirumala",
+      "local_name": "శ్రీ వేంకటేశ్వర స్వామి వారి ఆలయం",
+      "category": "Pilgrimage site",
+      "description": "A major Hindu pilgrimage temple administered by Tirumala Tirupati Devasthanams (TTD) in the Tirumala hills above Tirupati.",
+      "neighborhood": "Tirumala, Tirupati district",
+      "coordinates": {
+        "lat": 13.6833,
+        "lng": 79.347
+      },
+      "estimated_duration_hours": 4,
+      "tips": [
+        "Use the official TTD website for darshan, seva, accommodation, and visitor rules; book well ahead when possible.",
+        "Dress and other requirements depend on the service booked. Read the current rules for your specific visit before travelling."
+      ],
+      "tags": [
+        "Tirupati",
+        "temple",
+        "pilgrimage",
+        "TTD"
+      ]
+    },
+    {
+      "id": "borra_caves",
+      "name": "Borra Caves",
+      "local_name": "Borra Guhalu",
+      "category": "Limestone caves",
+      "description": "A cave system in the Eastern Ghats, included among the tourist attractions promoted by Andhra Pradesh Tourism.",
+      "neighborhood": "Ananthagiri, Alluri Sitharama Raju district",
+      "coordinates": {
+        "lat": 18.2833,
+        "lng": 83.0399
+      },
+      "estimated_duration_hours": 2,
+      "tips": [
+        "Check current opening, lighting, access, and transport information with the site or tourism operator.",
+        "Cave steps may be uneven; wear secure footwear and follow barriers and staff instructions."
+      ],
+      "tags": [
+        "Araku",
+        "caves",
+        "Eastern Ghats",
+        "nature"
+      ]
+    },
+    {
+      "id": "araku_valley",
+      "name": "Araku Valley",
+      "category": "Hill destination",
+      "description": "A hill region in the Eastern Ghats, visited for its scenery, local communities, and nearby attractions such as Borra Caves.",
+      "neighborhood": "Alluri Sitharama Raju district",
+      "coordinates": {
+        "lat": 18.3273,
+        "lng": 82.8765
+      },
+      "estimated_duration_hours": 5,
+      "tips": [
+        "Check weather and road conditions before the journey; travel time depends on route and traffic.",
+        "Ask before photographing people or visiting community and cultural sites."
+      ],
+      "tags": [
+        "Eastern Ghats",
+        "hills",
+        "coffee",
+        "nature"
+      ]
+    },
+    {
+      "id": "rushikonda_beach",
+      "name": "Rushikonda Beach",
+      "category": "Coastal beach",
+      "description": "A beach north of central Visakhapatnam listed among destinations on the Andhra Pradesh Tourism Corporation site.",
+      "neighborhood": "Visakhapatnam",
+      "coordinates": {
+        "lat": 17.7829,
+        "lng": 83.3852
+      },
+      "estimated_duration_hours": 2,
+      "tips": [
+        "Check local surf, weather, lifeguard, and swimming guidance before entering the water.",
+        "Follow marked beach rules and avoid swimming when conditions are unsafe."
+      ],
+      "tags": [
+        "Visakhapatnam",
+        "beach",
+        "coast"
+      ]
+    },
+    {
+      "id": "gandikota_fort",
+      "name": "Gandikota Fort and Penna Gorge",
+      "category": "Historic fort and landscape",
+      "description": "A historic hilltop fort in YSR (Kadapa) district overlooking a gorge formed by the Penna River and Erramala hills.",
+      "neighborhood": "Gandikota, YSR (Kadapa) district",
+      "coordinates": {
+        "lat": 14.811,
+        "lng": 78.285
+      },
+      "estimated_duration_hours": 3,
+      "tips": [
+        "The site includes uneven terrain and exposed viewpoints; stay behind barriers and avoid cliff edges.",
+        "Plan road transport and water in advance; check local access and weather."
+      ],
+      "tags": [
+        "fort",
+        "gorge",
+        "Kadapa",
+        "heritage"
+      ]
+    },
+    {
+      "id": "lepakshi_veera_bhadra",
+      "name": "Veerabhadra Temple, Lepakshi",
+      "local_name": "లేపాక్షి వీరభద్ర స్వామి ఆలయం",
+      "category": "Temple architecture",
+      "description": "A historic temple complex in Lepakshi noted for its sculpted pillars, painted ceilings, and Vijayanagara-period architecture.",
+      "neighborhood": "Lepakshi, Sri Sathya Sai district",
+      "coordinates": {
+        "lat": 13.802,
+        "lng": 77.607
+      },
+      "estimated_duration_hours": 2,
+      "tips": [
+        "Treat this as an active religious and heritage site; follow local rules for dress, photography, and worship areas.",
+        "The location is rural; plan transport and return travel before arriving."
+      ],
+      "tags": [
+        "Lepakshi",
+        "temple",
+        "architecture",
+        "heritage"
+      ]
+    },
+    {
+      "id": "amaravati_stupa",
+      "name": "Amaravati Mahachaitya archaeological site",
+      "local_name": "అమరావతి మహాచైత్యం",
+      "category": "Buddhist archaeological site",
+      "description": "The remains of an important Buddhist stupa site at Amaravati, documented among the Archaeological Survey of India's protected monuments and sites.",
+      "neighborhood": "Amaravati, Palnadu district",
+      "coordinates": {
+        "lat": 16.5723,
+        "lng": 80.359
+      },
+      "estimated_duration_hours": 1.5,
+      "tips": [
+        "Check the Archaeological Survey of India or local museum notices for current site access.",
+        "Do not touch, climb on, or remove archaeological material."
+      ],
+      "tags": [
+        "Amaravati",
+        "Buddhist heritage",
+        "archaeology"
+      ]
+    },
+    {
+      "id": "undavalli_caves",
+      "name": "Undavalli Caves",
+      "local_name": "ఉండవల్లి గుహలు",
+      "category": "Rock-cut caves",
+      "description": "A rock-cut cave complex near Vijayawada, included among Andhra Pradesh sites appearing in Archaeological Survey of India monument resources.",
+      "neighborhood": "Undavalli, near Vijayawada",
+      "coordinates": {
+        "lat": 16.495,
+        "lng": 80.587
+      },
+      "estimated_duration_hours": 1.5,
+      "tips": [
+        "Check current access and visitor hours with the local or ASI authority.",
+        "Use care on steps and uneven surfaces, and do not touch carvings."
+      ],
+      "tags": [
+        "Vijayawada",
+        "caves",
+        "archaeology",
+        "heritage"
+      ]
+    },
+    {
+      "id": "horsley_hills",
+      "name": "Horsley Hills",
+      "category": "Hill station",
+      "description": "A hill destination promoted by Andhra Pradesh Tourism, with cooler upland scenery compared with the surrounding plains.",
+      "neighborhood": "Annamayya district",
+      "coordinates": {
+        "lat": 13.6567,
+        "lng": 78.399
+      },
+      "estimated_duration_hours": 3,
+      "tips": [
+        "Check road, weather, and accommodation conditions before travel.",
+        "Stay on marked paths and follow local instructions around viewpoints."
+      ],
+      "tags": [
+        "hills",
+        "nature",
+        "Andhra Pradesh"
+      ]
+    },
+    {
+      "id": "konaseema_godavari_delta",
+      "name": "Konaseema and the Godavari delta",
+      "category": "River and cultural landscape",
+      "description": "A delta region associated with river scenery, local cuisine, villages, and waterways in the Godavari district area.",
+      "neighborhood": "Konaseema district",
+      "coordinates": {
+        "lat": 16.65,
+        "lng": 82
+      },
+      "estimated_duration_hours": 4,
+      "tips": [
+        "Boat operations and river conditions are local and time-sensitive; use authorized operators and check current conditions.",
+        "Ask permission before photographing residents, homes, or cultural events."
+      ],
+      "tags": [
+        "Godavari",
+        "delta",
+        "coast",
+        "food"
+      ]
+    },
+    {
+      "id": "srisailam_temple",
+      "name": "Srisailam and Mallikarjuna Temple",
+      "local_name": "శ్రీశైలం మల్లికార్జున స్వామి దేవస్థానం",
+      "category": "Pilgrimage and forest landscape",
+      "description": "A pilgrimage town and temple area in the Nallamala region. Travel involves a long intercity route; road and local access should be checked before departure.",
+      "neighborhood": "Srisailam, Nandyal district",
+      "coordinates": {
+        "lat": 16.074,
+        "lng": 78.868
+      },
+      "estimated_duration_hours": 4,
+      "tips": [
+        "Check the temple's current visitor information and the local administration's road notices.",
+        "The surrounding forest is protected habitat; follow restrictions and do not feed wildlife."
+      ],
+      "tags": [
+        "temple",
+        "Nallamala",
+        "pilgrimage",
+        "forest"
+      ]
+    }
+  ],
+  "foods": [
+    {
+      "id": "andhra_pulihora",
+      "name": "Pulihora",
+      "category": "Rice dish",
+      "description": "Tangy rice seasoned with tamarind and spices; recipes and accompaniments vary by household and region.",
+      "where_to_try": "Local Andhra meals restaurants, temple meal services where offered, and community eateries.",
+      "dietary_notes": "Often vegetarian, but ingredients vary; ask about nuts, sesame, and preparation oils."
+    },
+    {
+      "id": "pesarattu",
+      "name": "Pesarattu",
+      "local_name": "పెసరట్టు",
+      "category": "Breakfast",
+      "description": "A savory green gram crepe commonly served with chutney or an upma filling.",
+      "where_to_try": "Breakfast tiffin restaurants and local eateries across Andhra Pradesh.",
+      "dietary_notes": "Often made from green gram; accompaniments may contain peanuts, sesame, dairy, or other allergens."
+    },
+    {
+      "id": "gongura_pachadi",
+      "name": "Gongura pachadi",
+      "category": "Chutney",
+      "description": "A tangy sorrel-leaf relish associated with Andhra cuisine; heat level and recipes differ.",
+      "where_to_try": "Andhra meals restaurants and regional home-style menus.",
+      "dietary_notes": "Usually plant-based, but tempering and kitchen practices vary. Ask about chili and allergens."
+    },
+    {
+      "id": "royyala_iguru",
+      "name": "Royyala iguru",
+      "category": "Seafood curry",
+      "description": "A thick prawn curry highlighted in Andhra Pradesh Tourism's Konaseema food guide.",
+      "where_to_try": "Seafood restaurants in coastal and Godavari delta areas; ask about the day's catch.",
+      "dietary_notes": "Contains shellfish and may be spicy; confirm allergens and preparation."
+    },
+    {
+      "id": "chepala_pulusu",
+      "name": "Chepala pulusu",
+      "category": "Fish curry",
+      "description": "A fish curry with a tangy gravy, described in Andhra Pradesh Tourism's Konaseema brochure.",
+      "where_to_try": "Coastal and Godavari-region restaurants; recipes vary by fish and household.",
+      "dietary_notes": "Contains fish; check for bones, spice level, and cross-contact."
+    },
+    {
+      "id": "pootharekulu",
+      "name": "Pootharekulu",
+      "local_name": "పూతరేకులు",
+      "category": "Sweet",
+      "description": "Very thin rice-paper-like sweet layers rolled with sugar and often ghee, associated with Athreyapuram in the Godavari region.",
+      "where_to_try": "Sweet shops and producers in Athreyapuram and nearby towns.",
+      "dietary_notes": "May contain dairy, nuts, or other fillings; confirm ingredients with the maker."
+    },
+    {
+      "id": "madatha_kaja",
+      "name": "Madatha kaja",
+      "category": "Sweet",
+      "description": "A layered, syrup-soaked pastry sweet associated with the Godavari region and local sweet-making traditions.",
+      "where_to_try": "Sweet shops in the Godavari region; recipes and shapes vary.",
+      "dietary_notes": "Often contains wheat and sugar syrup; check for ghee, dairy, and shared equipment."
+    },
+    {
+      "id": "kunda_biryani",
+      "name": "Kunda biryani",
+      "category": "Rice dish",
+      "description": "A pot-cooked biryani style mentioned in Andhra Pradesh Tourism's Konaseema food guide; meat, seasoning, and preparation vary by restaurant.",
+      "where_to_try": "Restaurants around Ravulapalem and the Godavari region; ask what varieties are available.",
+      "dietary_notes": "May contain meat, dairy, and spices; confirm meat type, allergens, and preparation."
+    },
+    {
+      "id": "andhra_pesarattu_upma",
+      "name": "Andhra tiffin: dosa, upma, and idli",
+      "category": "Breakfast",
+      "description": "Common tiffin dishes including dosa, upma, and idli are listed among regional favorites in Andhra Pradesh Tourism material.",
+      "where_to_try": "Tiffin counters and breakfast restaurants across the state.",
+      "dietary_notes": "Recipes differ; dosa and idli batter may ferment, and chutneys may contain peanuts or sesame. Ask about ingredients."
+    }
+  ],
+  "phrases": [
+    {
+      "id": "telugu_namaskaram",
+      "category": "Greeting",
+      "english": "Hello / greetings",
+      "translated": "నమస్కారం — Namaskāram",
+      "phonetic": "na-mas-KAA-ram",
+      "context_tip": "A polite general greeting in Telugu."
+    },
+    {
+      "id": "telugu_dayachesi",
+      "category": "Courtesy",
+      "english": "Please",
+      "translated": "దయచేసి — Dayachēsi",
+      "phonetic": "da-ya-CHAY-si",
+      "context_tip": "Use before a request."
+    },
+    {
+      "id": "telugu_dhanyavadalu",
+      "category": "Courtesy",
+      "english": "Thank you",
+      "translated": "ధన్యవాదాలు — Dhanyavādālu",
+      "phonetic": "dhan-ya-VAA-daa-lu",
+      "context_tip": "A polite expression of thanks."
+    },
+    {
+      "id": "telugu_kshaminchandi",
+      "category": "Courtesy",
+      "english": "Excuse me / Sorry",
+      "translated": "క్షమించండి — Kṣaminchaṇḍi",
+      "phonetic": "ksha-min-chan-di",
+      "context_tip": "A respectful way to apologize or get someone's attention."
+    },
+    {
+      "id": "telugu_english",
+      "category": "Communication",
+      "english": "Do you speak English?",
+      "translated": "మీరు ఇంగ్లీష్ మాట్లాడతారా? — Mīru English māṭlāḍatārā?",
+      "phonetic": "mee-ru ING-lish maat-LAA-daa-raa",
+      "context_tip": "Use politely; English availability varies by place and person."
+    },
+    {
+      "id": "telugu_help",
+      "category": "Emergency",
+      "english": "Please help me",
+      "translated": "దయచేసి నాకు సహాయం చేయండి — Dayachēsi nāku sahāyaṁ chēyaṇḍi",
+      "phonetic": "da-ya-CHAY-si naa-ku sa-HAA-yam CHAY-yan-di",
+      "context_tip": "For an emergency in India, call 112 where available; explain your location clearly."
+    },
+    {
+      "id": "telugu_understand",
+      "category": "Communication",
+      "english": "I don't understand",
+      "translated": "నాకు అర్థం కాలేదు — Nāku arthaṁ kālēdu",
+      "phonetic": "naa-ku AR-tham KAA-lay-du",
+      "context_tip": "You can ask the speaker to repeat or write it down."
+    },
+    {
+      "id": "telugu_slowly",
+      "category": "Communication",
+      "english": "Please speak slowly",
+      "translated": "దయచేసి నెమ్మదిగా మాట్లాడండి — Dayachēsi nemmadigā māṭlāḍaṇḍi",
+      "phonetic": "da-ya-CHAY-si nem-ma-di-GAA maat-LAA-dan-di",
+      "context_tip": "A polite request when learning or listening in Telugu."
+    },
+    {
+      "id": "telugu_toilet",
+      "category": "Getting around",
+      "english": "Where is the washroom?",
+      "translated": "బాత్రూమ్ ఎక్కడ ఉంది? — Bāthrūm ekkaḍa undi?",
+      "phonetic": "BAATH-room ek-KA-da UN-di",
+      "context_tip": "Bathroom is commonly understood; local terms may vary."
+    },
+    {
+      "id": "telugu_how_much",
+      "category": "Shopping",
+      "english": "How much is this?",
+      "translated": "ఇది ఎంత? — Idi entha?",
+      "phonetic": "i-di EN-tha",
+      "context_tip": "Ask the price before ordering or buying."
+    },
+    {
+      "id": "telugu_water",
+      "category": "Dining",
+      "english": "Please give me water",
+      "translated": "దయచేసి నాకు నీళ్లు ఇవ్వండి — Dayachēsi nāku nīḷḷu ivvaṇḍi",
+      "phonetic": "da-ya-CHAY-si naa-ku NEEL-lu iv-VAN-di",
+      "context_tip": "Specify bottled or filtered water if that matters to you."
+    },
+    {
+      "id": "telugu_station",
+      "category": "Getting around",
+      "english": "Where is the railway station?",
+      "translated": "రైల్వే స్టేషన్ ఎక్కడ ఉంది? — Railway station ekkaḍa undi?",
+      "phonetic": "RAIL-way STAY-shan ek-KA-da UN-di",
+      "context_tip": "You can substitute bus stand for a bus terminal."
+    },
+    {
+      "id": "telugu_bill",
+      "category": "Dining",
+      "english": "The bill, please",
+      "translated": "బిల్లు ఇవ్వండి, దయచేసి — Billu ivvaṇḍi, dayachēsi",
+      "phonetic": "BIL-lu iv-VAN-di da-ya-CHAY-si",
+      "context_tip": "Use at a restaurant when you are ready to pay."
+    }
+  ],
+  "quizzes": [
+    {
+      "id": "andhra_pradesh_travel_quiz_v1",
+      "title": "Andhra Pradesh Travel Basics",
+      "difficulty": "easy",
+      "questions": [
+        {
+          "id": "ap_q01",
+          "question": "Which language is widely spoken in Andhra Pradesh?",
+          "options": [
+            "Telugu",
+            "Gujarati",
+            "Punjabi",
+            "Kashmiri"
+          ],
+          "correct_index": 0,
+          "explanation": "Telugu is widely spoken in Andhra Pradesh."
+        },
+        {
+          "id": "ap_q02",
+          "question": "What is the currency used in Andhra Pradesh?",
+          "options": [
+            "Indian rupee",
+            "Euro",
+            "Canadian dollar",
+            "Japanese yen"
+          ],
+          "correct_index": 0,
+          "explanation": "Andhra Pradesh uses India's currency, the Indian rupee (INR)."
+        },
+        {
+          "id": "ap_q03",
+          "question": "Which emergency number is promoted by the Andhra Pradesh State Disaster Management Authority?",
+          "options": [
+            "112",
+            "999",
+            "911 only",
+            "110"
+          ],
+          "correct_index": 0,
+          "explanation": "The state disaster authority lists India's national emergency number 112."
+        },
+        {
+          "id": "ap_q04",
+          "question": "Which cave attraction is promoted by Andhra Pradesh Tourism near Araku?",
+          "options": [
+            "Borra Caves",
+            "Ajanta Caves",
+            "Elephanta Caves",
+            "Badami Caves"
+          ],
+          "correct_index": 0,
+          "explanation": "Borra Caves are listed among Andhra Pradesh Tourism's attractions in the Araku region."
+        },
+        {
+          "id": "ap_q05",
+          "question": "Which temple town is administered by Tirumala Tirupati Devasthanams?",
+          "options": [
+            "Tirumala",
+            "Lepakshi",
+            "Amaravati",
+            "Gandikota"
+          ],
+          "correct_index": 0,
+          "explanation": "TTD administers the Sri Venkateswara temple at Tirumala and pilgrimage services around Tirupati."
+        },
+        {
+          "id": "ap_q06",
+          "question": "What should visitors do before a Tirumala darshan or seva?",
+          "options": [
+            "Check current rules and book through official TTD channels",
+            "Use an unofficial tout",
+            "Assume all visits have the same requirements",
+            "Ignore the booking confirmation"
+          ],
+          "correct_index": 0,
+          "explanation": "TTD instructions vary by darshan or seva type; use the official site and current guidance."
+        },
+        {
+          "id": "ap_q07",
+          "question": "What is Gandikota known for in the YSR (Kadapa) district guide?",
+          "options": [
+            "A historic fort overlooking the Penna River gorge",
+            "A coastal coral reef",
+            "A tea estate in the Himalayas",
+            "A desert salt lake"
+          ],
+          "correct_index": 0,
+          "explanation": "The district government describes Gandikota fort and the gorge of the Penna River."
+        },
+        {
+          "id": "ap_q08",
+          "question": "Which beach is listed by Andhra Pradesh Tourism Corporation?",
+          "options": [
+            "Rushikonda Beach",
+            "Juhu Beach",
+            "Marina Beach",
+            "Kovalam Beach"
+          ],
+          "correct_index": 0,
+          "explanation": "Rushikonda Beach is listed among APTDC tourist attractions near Visakhapatnam."
+        },
+        {
+          "id": "ap_q09",
+          "question": "What is pesarattu?",
+          "options": [
+            "A savory green gram crepe",
+            "A coconut pudding",
+            "A smoked fish stew",
+            "A wheat pastry"
+          ],
+          "correct_index": 0,
+          "explanation": "Pesarattu is a green gram-based savory crepe served as a tiffin dish."
+        },
+        {
+          "id": "ap_q10",
+          "question": "Which sweet is associated with Athreyapuram in the Godavari region?",
+          "options": [
+            "Pootharekulu",
+            "Mysore pak",
+            "Sandesh",
+            "Dhokla"
+          ],
+          "correct_index": 0,
+          "explanation": "Andhra Pradesh Tourism material identifies pootharekulu with Athreyapuram."
+        },
+        {
+          "id": "ap_q11",
+          "question": "Which site is a protected Buddhist archaeological site at Amaravati?",
+          "options": [
+            "Amaravati Mahachaitya",
+            "Gandikota Fort",
+            "Rushikonda Beach",
+            "Horsley Hills"
+          ],
+          "correct_index": 0,
+          "explanation": "The Amaravati stupa site appears in Archaeological Survey of India monument resources."
+        },
+        {
+          "id": "ap_q12",
+          "question": "What should you check before entering a cave or hiking area?",
+          "options": [
+            "Current access, weather, and local safety instructions",
+            "Only last year's travel blog",
+            "Whether mobile data is fast",
+            "Nothing; conditions never change"
+          ],
+          "correct_index": 0,
+          "explanation": "Access and conditions can change, so check local or official site notices before travelling."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "id": "ap_fact_language",
+      "topic": "Language",
+      "fact": "Telugu is widely spoken in Andhra Pradesh; English availability varies by location."
+    },
+    {
+      "id": "ap_fact_borra",
+      "topic": "Nature",
+      "fact": "Borra Caves and Araku destinations are featured by Andhra Pradesh Tourism Corporation."
+    },
+    {
+      "id": "ap_fact_gandikota",
+      "topic": "Heritage",
+      "fact": "Gandikota Fort overlooks the Penna River gorge in YSR (Kadapa) district."
+    },
+    {
+      "id": "ap_fact_tirumala",
+      "topic": "Pilgrimage",
+      "fact": "Tirumala Tirupati Devasthanams publishes official darshan, seva, accommodation, and visitor guidance."
+    },
+    {
+      "id": "ap_fact_emergency",
+      "topic": "Safety",
+      "fact": "The Andhra Pradesh State Disaster Management Authority lists 112 as the national emergency number; some emergency services also list state-specific contacts."
+    },
+    {
+      "id": "ap_fact_food",
+      "topic": "Cuisine",
+      "fact": "Andhra Pradesh cuisine varies by region; official tourism material highlights Konaseema seafood, pesarattu, and sweets including pootharekulu."
+    },
+    {
+      "id": "ap_fact_amaravati",
+      "topic": "Archaeology",
+      "fact": "The Archaeological Survey of India lists Amaravati's ruined Buddhist stupa and remains among protected monument resources."
+    },
+    {
+      "id": "ap_fact_horsley",
+      "topic": "Landscape",
+      "fact": "Horsley Hills is listed among Andhra Pradesh Tourism Corporation's tourist attractions."
+    }
+  ],
+  "hotels": [
+    {
+      "id": "stay_visakhapatnam",
+      "name": "Stay in Visakhapatnam",
+      "neighborhood": "Beach Road / central Visakhapatnam",
+      "tier": "Area guide",
+      "price_night": "Compare current rates with providers",
+      "airport_distance": "Route and time vary by property and traffic",
+      "nearest_transit": "Check local bus, rail, and app-based transport for the exact address",
+      "description": "A useful base for the city waterfront, museums, and routes toward nearby beaches and hill destinations.",
+      "tips": "Check the exact address and onward transport before booking; beach access can be seasonal or restricted."
+    },
+    {
+      "id": "stay_tirupati",
+      "name": "Stay in Tirupati",
+      "neighborhood": "Tirupati city",
+      "tier": "Area guide",
+      "price_night": "Compare current rates with providers",
+      "airport_distance": "Route and time vary by property and service",
+      "nearest_transit": "Check current rail, bus, and TTD transport information for your itinerary",
+      "description": "A practical base for pilgrimage travel to Tirumala and nearby temples.",
+      "tips": "For temple-related accommodation and transport, use official TTD channels and confirm your darshan plan."
+    },
+    {
+      "id": "stay_araku",
+      "name": "Stay in Araku Valley",
+      "neighborhood": "Araku Valley",
+      "tier": "Area guide",
+      "price_night": "Compare current rates with providers",
+      "airport_distance": "Long road or rail journey; verify current options",
+      "nearest_transit": "Confirm current train, bus, and resort transfers",
+      "description": "A base for exploring the Eastern Ghats, Borra Caves, and surrounding landscapes.",
+      "tips": "Book ahead during busy dates and check road and weather conditions before travel."
+    },
+    {
+      "id": "stay_vijayawada",
+      "name": "Stay in Vijayawada",
+      "neighborhood": "Vijayawada city",
+      "tier": "Area guide",
+      "price_night": "Compare current rates with providers",
+      "airport_distance": "Route and time depend on address and traffic",
+      "nearest_transit": "Check current railway, bus, and local transport links",
+      "description": "A major city base for travel around the Krishna River region and nearby heritage sites.",
+      "tips": "Choose accommodation by your onward train or road itinerary and verify access on the travel date."
+    }
+  ],
+  "airports": [
+    {
+      "id": "vtz_visakhapatnam",
+      "name": "Visakhapatnam International Airport",
+      "code": "VTZ",
+      "distance_to_center": "Within the wider Visakhapatnam area; route and time vary by destination",
+      "express_train": "No airport express train claim; check current city transport and rail connections with official operators.",
+      "taxi_estimate": "Use marked airport taxi services or current licensed-provider estimates.",
+      "arrival_tips": "Confirm the route to your hotel and onward connections, especially for Araku or coastal destinations."
+    },
+    {
+      "id": "vij_vijayawada",
+      "name": "Vijayawada International Airport",
+      "code": "VGA",
+      "distance_to_center": "Near Gannavaram; exact journey depends on destination and traffic",
+      "express_train": "Check current bus, taxi, and rail connections; schedules and services change.",
+      "taxi_estimate": "Use marked airport taxi services and confirm current fare terms.",
+      "arrival_tips": "Allow extra travel time for city traffic and confirm your onward transport."
+    },
+    {
+      "id": "tiru_tirupati",
+      "name": "Tirupati Airport",
+      "code": "TIR",
+      "distance_to_center": "Route and journey time vary by destination",
+      "express_train": "Check current rail and road connections for Tirupati and Tirumala.",
+      "taxi_estimate": "Use authorized airport transport and check current fare conditions.",
+      "arrival_tips": "If travelling for darshan, align arrival with the current TTD booking and transport instructions."
+    }
+  ],
+  "content_sources": [
+    {
+      "id": "ap_tourism",
+      "title": "Andhra Pradesh Tourism Corporation",
+      "url": "https://tourism.ap.gov.in/",
+      "checked_on": "2026-12-09"
+    },
+    {
+      "id": "ap_konaseema_brochure",
+      "title": "Andhra Pradesh Tourism: Konaseema brochure and food guide",
+      "url": "https://tourism.ap.gov.in/assets/img/Brochures/Konaseema%20Brochure.pdf",
+      "checked_on": "2026-12-09"
+    },
+    {
+      "id": "kadapa_gandikota",
+      "title": "YSR (Kadapa) district government: Gandikota",
+      "url": "https://kadapa.ap.gov.in/tourist-place/gandikota/",
+      "checked_on": "2026-12-09"
+    },
+    {
+      "id": "ttd_dress",
+      "title": "Tirumala Tirupati Devasthanams: dress code",
+      "url": "https://www.tirumala.org/DressCode.aspx",
+      "checked_on": "2026-12-09"
+    },
+    {
+      "id": "ttd_dos",
+      "title": "Tirumala Tirupati Devasthanams: visitor dos and don'ts",
+      "url": "https://www.tirumala.org/Dos_Donot.aspx",
+      "checked_on": "2026-12-09"
+    },
+    {
+      "id": "ap_emergency",
+      "title": "Andhra Pradesh State Disaster Management Authority",
+      "url": "https://apsdmagis.ap.gov.in/reservoirs/individual-risk.html",
+      "checked_on": "2026-12-09"
+    },
+    {
+      "id": "asi_monuments",
+      "title": "Archaeological Survey of India: monuments and sites",
+      "url": "https://asi.nic.in/pages/Monuments",
+      "checked_on": "2026-12-09"
+    },
+    {
+      "id": "telugu_phrases",
+      "title": "Government of India Ek Bharat Shreshtha Bharat: Telugu phrase handout",
+      "url": "https://ekbharat.gov.in/images/InstituteActivities/Documents/45826/Translation%20of%20commonly%20used%20Phrases%20in%20Telugu.pdf",
+      "checked_on": "2026-12-09"
+    },
+    {
+      "id": "telugu_basics",
+      "title": "Telugu basic phrases and transliteration reference",
+      "url": "https://www.omniglot.com/language/phrases/telugu.php",
+      "checked_on": "2026-12-09"
+    }
+  ]
+}

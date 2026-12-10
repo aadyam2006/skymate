@@ -1,0 +1,818 @@
+{
+  "manifest": {
+    "package_id": "portugal_pt_v1",
+    "destination_id": "portugal",
+    "name": "Portugal",
+    "country": "Portugal",
+    "version": 3,
+    "schema_version": "1.0.0",
+    "created_at": "2026-12-09T00:00:00Z",
+    "size_bytes": 135168,
+    "checksum_sha256": "c2338ecae11f33de22b2a110d9cdd00ede333af5318c4d410d4cffa23ce7043d",
+    "checksum_file": "portugal_pt_v1.sqlite",
+    "capabilities": {
+      "offline_fts": true,
+      "offline_maps": true,
+      "audio_phrases": false
+    },
+    "coverage_scope": "country"
+  },
+  "overview": {
+    "tagline": "Historic cities, Atlantic coastlines, regional food and island landscapes.",
+    "summary": "A country-level starter guide across mainland Portugal, Madeira and the Azores. The island regions are far from the mainland and need separate travel planning. Opening hours, transit, sea conditions and access can change; check official local information before travel. Portuguese is the main language. This guide uses European Portuguese phrases and flags regional variation where relevant.",
+    "currency": {
+      "name": "Euro",
+      "code": "EUR",
+      "symbol": "€",
+      "tipping_culture": "Tipping is discretionary and practices vary by venue and service. Check whether a service charge is already included; there is no universal percentage."
+    },
+    "language": "Portuguese is the national language. This phrase set uses European Portuguese; pronunciation and vocabulary differ from Brazilian Portuguese and regional varieties. English is understood in many visitor settings, but do not assume everywhere.",
+    "timezone": "Mainland Portugal and Madeira use Western European Time with seasonal daylight saving; the Azores use a separate time zone. Confirm local time for each destination.",
+    "emergency_numbers": {
+      "national_emergency": "112 (ambulance, fire or police)",
+      "note": "112 is the EU-wide emergency number; calls are free and available around the clock."
+    },
+    "getting_around": "Mainland rail, buses, urban transit, ferries and domestic flights connect destinations; Madeira and the Azores require separate island transport planning. Check current operator schedules, service alerts and accessibility information.",
+    "travel_permits": "Entry requirements depend on nationality and trip details. Check current Portuguese and Schengen guidance. Protected areas, monuments and island activities may have local access rules or closures.",
+    "cultural_dos_and_donts": {
+      "dos": [
+        "Greet politely and use “por favor” and “obrigado/obrigada” as appropriate.",
+        "Ask permission before photographing people, religious services or private property.",
+        "Respect quiet and safety rules at historic, religious and coastal sites.",
+        "Ask restaurants about ingredients, allergens and cross-contact.",
+        "For a serious emergency call 112 and give the operator your location."
+      ],
+      "donts": [
+        "Do not assume Portuguese from Portugal and Brazilian Portuguese are identical in pronunciation or vocabulary.",
+        "Do not walk on fragile dune vegetation or cross marked coastal safety barriers.",
+        "Do not enter churches or religious services in beachwear.",
+        "Do not rely on old screenshots for transit, ferry, opening or sea-condition information.",
+        "Do not assume a dish is allergy-safe based only on its name."
+      ]
+    }
+  },
+  "landmarks": [
+    {
+      "id": "belem",
+      "name": "Belém Tower",
+      "category": "Historic monument",
+      "description": "A riverside fortification in Belém and part of a UNESCO-listed Lisbon heritage property.",
+      "neighborhood": "Lisbon, Lisboa",
+      "coordinates": {
+        "lat": 38.6916,
+        "lng": -9.216
+      },
+      "estimated_duration_hours": 3,
+      "tips": [
+        "Check current access and opening information; respect conservation barriers.",
+        "Check current official access, transport and opening details before visiting."
+      ],
+      "tags": [
+        "Lisbon",
+        "Historic monument"
+      ],
+      "source_id": "unesco_portugal",
+      "image_asset": "assets/packages/guides/portugal/images/belem.webp",
+      "image_author": "Alvesgaspar",
+      "image_license": "CC BY-SA 3.0",
+      "image_license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "image_source_url": "https://commons.wikimedia.org/wiki/File:Torre_Bel%C3%A9m_April_2009-4a.jpg",
+      "image_credit": "Alvesgaspar, CC BY-SA 3.0; “Torre Belém April 2009-4a.jpg” — https://commons.wikimedia.org/wiki/File:Torre_Bel%C3%A9m_April_2009-4a.jpg; license: https://creativecommons.org/licenses/by-sa/3.0"
+    },
+    {
+      "id": "jeronimos",
+      "name": "Jerónimos Monastery",
+      "category": "Monastery and heritage site",
+      "description": "A major Manueline-era monument in Belém, recognized as part of a UNESCO World Heritage property.",
+      "neighborhood": "Belém, Lisbon",
+      "coordinates": {
+        "lat": 38.6979,
+        "lng": -9.2066
+      },
+      "estimated_duration_hours": 3,
+      "tips": [
+        "Check the official visitor schedule and dress respectfully.",
+        "Check current official access, transport and opening details before visiting."
+      ],
+      "tags": [
+        "Belém",
+        "Monastery and heritage site"
+      ],
+      "source_id": "unesco_portugal"
+    },
+    {
+      "id": "sintra",
+      "name": "Sintra Cultural Landscape",
+      "category": "Historic town and cultural landscape",
+      "description": "A cultural landscape of palaces, gardens and historic buildings in the hills northwest of Lisbon.",
+      "neighborhood": "Sintra, Lisboa Region",
+      "coordinates": {
+        "lat": 38.7982,
+        "lng": -9.389
+      },
+      "estimated_duration_hours": 3,
+      "tips": [
+        "Plan transport between sites and check timed entry availability.",
+        "Check current official access, transport and opening details before visiting."
+      ],
+      "tags": [
+        "Sintra",
+        "Historic town and cultural landscape"
+      ],
+      "source_id": "unesco_portugal"
+    },
+    {
+      "id": "porto",
+      "name": "Porto historic centre and Ribeira",
+      "category": "Historic city district",
+      "description": "A riverside historic district along the Douro, with steep lanes, bridges and varied visitor routes.",
+      "neighborhood": "Porto, Norte",
+      "coordinates": {
+        "lat": 41.1413,
+        "lng": -8.6139
+      },
+      "estimated_duration_hours": 3,
+      "tips": [
+        "Wear comfortable shoes on steep cobbles; check riverfront access and transit.",
+        "Check current official access, transport and opening details before visiting."
+      ],
+      "tags": [
+        "Porto",
+        "Historic city district"
+      ],
+      "source_id": "visit_portugal"
+    },
+    {
+      "id": "douro",
+      "name": "Alto Douro Wine Region",
+      "category": "Cultural landscape and wine region",
+      "description": "A terraced river valley and historic wine-producing landscape. Travel options include rail, road and river excursions.",
+      "neighborhood": "Douro Valley, Norte",
+      "coordinates": {
+        "lat": 41.15,
+        "lng": -7.55
+      },
+      "estimated_duration_hours": 3,
+      "tips": [
+        "Check seasonal operator schedules and book tastings with responsible hosts.",
+        "Check current official access, transport and opening details before visiting."
+      ],
+      "tags": [
+        "Douro Valley",
+        "Cultural landscape and wine region"
+      ],
+      "source_id": "unesco_portugal"
+    },
+    {
+      "id": "coimbra",
+      "name": "University of Coimbra",
+      "category": "University and heritage site",
+      "description": "A historic university complex with notable libraries and courtyards; some areas require timed tickets.",
+      "neighborhood": "Coimbra, Centro",
+      "coordinates": {
+        "lat": 40.2075,
+        "lng": -8.4254
+      },
+      "estimated_duration_hours": 3,
+      "tips": [
+        "Check visitor access for academic spaces and library tours.",
+        "Check current official access, transport and opening details before visiting."
+      ],
+      "tags": [
+        "Coimbra",
+        "University and heritage site"
+      ],
+      "source_id": "unesco_portugal"
+    },
+    {
+      "id": "evora",
+      "name": "Évora historic centre",
+      "category": "Historic city",
+      "description": "A walled Alentejo city with Roman, medieval and later architecture.",
+      "neighborhood": "Évora, Alentejo",
+      "coordinates": {
+        "lat": 38.5714,
+        "lng": -7.9135
+      },
+      "estimated_duration_hours": 3,
+      "tips": [
+        "Plan for sun and limited shade in warmer months; check monument opening times.",
+        "Check current official access, transport and opening details before visiting."
+      ],
+      "tags": [
+        "Évora",
+        "Historic city"
+      ],
+      "source_id": "unesco_portugal"
+    },
+    {
+      "id": "algarve",
+      "name": "Ria Formosa Natural Park",
+      "category": "Coastal wetland and protected area",
+      "description": "A lagoon and barrier-island system with walking, boat and wildlife experiences.",
+      "neighborhood": "Algarve",
+      "coordinates": {
+        "lat": 37.03,
+        "lng": -7.83
+      },
+      "estimated_duration_hours": 3,
+      "tips": [
+        "Follow protected-area rules and check tide, heat and boat conditions.",
+        "Check current official access, transport and opening details before visiting."
+      ],
+      "tags": [
+        "Algarve",
+        "Coastal wetland and protected area"
+      ],
+      "source_id": "visit_portugal"
+    },
+    {
+      "id": "madeira",
+      "name": "Laurisilva of Madeira",
+      "category": "Forest World Heritage area",
+      "description": "A protected laurel forest ecosystem on Madeira. Levada and mountain paths have variable conditions and closures.",
+      "neighborhood": "Madeira",
+      "coordinates": {
+        "lat": 32.76,
+        "lng": -17
+      },
+      "estimated_duration_hours": 3,
+      "tips": [
+        "Check official trail alerts, weather and route suitability before hiking.",
+        "Check current official access, transport and opening details before visiting."
+      ],
+      "tags": [
+        "Madeira",
+        "Forest World Heritage area"
+      ],
+      "source_id": "unesco_portugal"
+    },
+    {
+      "id": "azores",
+      "name": "Sete Cidades caldera lakes",
+      "category": "Volcanic landscape",
+      "description": "A volcanic caldera landscape with lakes and viewpoints on São Miguel island.",
+      "neighborhood": "São Miguel, Azores",
+      "coordinates": {
+        "lat": 37.86,
+        "lng": -25.79
+      },
+      "estimated_duration_hours": 3,
+      "tips": [
+        "Check weather, trail access and local driving conditions.",
+        "Check current official access, transport and opening details before visiting."
+      ],
+      "tags": [
+        "São Miguel",
+        "Volcanic landscape"
+      ],
+      "source_id": "visit_portugal"
+    },
+    {
+      "id": "nazare",
+      "name": "Nazaré coast and Sítio viewpoint",
+      "category": "Coastal town and viewpoint",
+      "description": "A coastal town with a high viewpoint and powerful Atlantic surf conditions at particular times.",
+      "neighborhood": "Nazaré, Centro",
+      "coordinates": {
+        "lat": 39.6029,
+        "lng": -9.0704
+      },
+      "estimated_duration_hours": 3,
+      "tips": [
+        "Keep within marked safe areas and follow beach and surf safety advice.",
+        "Check current official access, transport and opening details before visiting."
+      ],
+      "tags": [
+        "Nazaré",
+        "Coastal town and viewpoint"
+      ],
+      "source_id": "visit_portugal"
+    }
+  ],
+  "foods": [
+    {
+      "id": "pastel_nata",
+      "name": "Pastel de nata",
+      "category": "Custard pastry",
+      "description": "A small flaky pastry filled with baked custard, often served warm.",
+      "where_to_try": "Bakeries nationwide; regional recipes vary.",
+      "dietary_notes": "Usually contains gluten, egg and dairy.",
+      "source_id": "visit_portugal_food",
+      "image_asset": "assets/packages/guides/portugal/images/pastel_nata.webp",
+      "image_author": "Photo Claude TRUONG-NGOC",
+      "image_license": "CC BY-SA 3.0",
+      "image_license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "image_source_url": "https://commons.wikimedia.org/wiki/File:Pastel_de_nata_septembre_2015.jpg",
+      "image_credit": "Photo Claude TRUONG-NGOC, CC BY-SA 3.0; “Pastel de nata septembre 2015.jpg” — https://commons.wikimedia.org/wiki/File:Pastel_de_nata_septembre_2015.jpg; license: https://creativecommons.org/licenses/by-sa/3.0"
+    },
+    {
+      "id": "bacalhau_bras",
+      "name": "Bacalhau à Brás",
+      "category": "Cod dish",
+      "description": "Salted cod cooked with thin potato strips and egg; recipes and garnish vary.",
+      "where_to_try": "Restaurants serving Portuguese cuisine.",
+      "dietary_notes": "Contains fish and egg; may contain gluten depending on preparation.",
+      "source_id": "visit_portugal_food"
+    },
+    {
+      "id": "sardinhas",
+      "name": "Grilled sardines",
+      "category": "Seafood",
+      "description": "Fresh sardines grilled and served with seasonal sides, especially at coastal venues.",
+      "where_to_try": "Seafood restaurants and seasonal festivals.",
+      "dietary_notes": "Contains fish; ask about grilling surfaces and cross-contact.",
+      "source_id": "visit_portugal_food"
+    },
+    {
+      "id": "caldo_verde",
+      "name": "Caldo verde",
+      "category": "Soup",
+      "description": "A soup commonly made with potato, leafy greens and sometimes sausage.",
+      "where_to_try": "Taverns and restaurants; recipes vary by region.",
+      "dietary_notes": "May contain meat; ask about stock and ingredients.",
+      "source_id": "visit_portugal_food"
+    },
+    {
+      "id": "francesinha",
+      "name": "Francesinha",
+      "category": "Sandwich",
+      "description": "A layered sandwich associated with Porto, often topped with melted cheese and sauce.",
+      "where_to_try": "Porto restaurants.",
+      "dietary_notes": "Often contains several meats, gluten, dairy and egg; confirm ingredients.",
+      "source_id": "visit_portugal_food"
+    },
+    {
+      "id": "carne_porco_alentejana",
+      "name": "Carne de porco à Alentejana",
+      "category": "Pork and clam dish",
+      "description": "A regional dish combining pork and clams with potatoes; recipes vary.",
+      "where_to_try": "Alentejo restaurants and Portuguese menus.",
+      "dietary_notes": "Contains pork and shellfish; ask about preparation.",
+      "source_id": "visit_portugal_food"
+    },
+    {
+      "id": "queijo_serra",
+      "name": "Queijo da Serra",
+      "category": "Cheese",
+      "description": "A sheep’s milk cheese associated with Serra da Estrela; texture and maturation vary.",
+      "where_to_try": "Cheese shops and regional menus.",
+      "dietary_notes": "Contains dairy; some versions use animal rennet.",
+      "source_id": "visit_portugal_food"
+    },
+    {
+      "id": "ovos_moles",
+      "name": "Ovos moles de Aveiro",
+      "category": "Regional sweet",
+      "description": "A regional confection with egg-yolk filling, traditionally shaped in thin wafer shells.",
+      "where_to_try": "Aveiro pastry shops.",
+      "dietary_notes": "Contains egg and may contain gluten.",
+      "source_id": "visit_portugal_food"
+    },
+    {
+      "id": "pastel_bacalhau",
+      "name": "Pastel de bacalhau",
+      "category": "Cod cake",
+      "description": "A fried snack made with cod and potato, with recipe variations.",
+      "where_to_try": "Cafes and snack counters.",
+      "dietary_notes": "Contains fish; may contain egg and gluten, and fryer cross-contact.",
+      "source_id": "visit_portugal_food"
+    },
+    {
+      "id": "port_wine",
+      "name": "Port wine",
+      "category": "Fortified wine",
+      "description": "A fortified wine associated with the Douro region and matured in different styles.",
+      "where_to_try": "Licensed restaurants and producers; check age rules.",
+      "dietary_notes": "Contains alcohol; some products may contain sulfites.",
+      "source_id": "visit_portugal_food"
+    }
+  ],
+  "phrases": [
+    {
+      "id": "pt_phrase_01",
+      "category": "European Portuguese",
+      "english": "Hello",
+      "translated": "Olá",
+      "phonetic": "",
+      "context_tip": "Everyday greeting."
+    },
+    {
+      "id": "pt_phrase_02",
+      "category": "European Portuguese",
+      "english": "Good morning",
+      "translated": "Bom dia",
+      "phonetic": "",
+      "context_tip": "Use in the morning."
+    },
+    {
+      "id": "pt_phrase_03",
+      "category": "European Portuguese",
+      "english": "Good afternoon",
+      "translated": "Boa tarde",
+      "phonetic": "",
+      "context_tip": "Common afternoon greeting."
+    },
+    {
+      "id": "pt_phrase_04",
+      "category": "European Portuguese",
+      "english": "Good evening",
+      "translated": "Boa noite",
+      "phonetic": "",
+      "context_tip": "Used in the evening and at night."
+    },
+    {
+      "id": "pt_phrase_05",
+      "category": "European Portuguese",
+      "english": "Please",
+      "translated": "Por favor",
+      "phonetic": "",
+      "context_tip": "Polite request; usable across genders."
+    },
+    {
+      "id": "pt_phrase_06",
+      "category": "European Portuguese",
+      "english": "Thank you (said by a man)",
+      "translated": "Obrigado",
+      "phonetic": "",
+      "context_tip": "Traditional masculine form used by a male speaker."
+    },
+    {
+      "id": "pt_phrase_07",
+      "category": "European Portuguese",
+      "english": "Thank you (said by a woman)",
+      "translated": "Obrigada",
+      "phonetic": "",
+      "context_tip": "Traditional feminine form used by a female speaker."
+    },
+    {
+      "id": "pt_phrase_08",
+      "category": "European Portuguese",
+      "english": "Excuse me",
+      "translated": "Com licença",
+      "phonetic": "",
+      "context_tip": "Use to get attention or pass politely."
+    },
+    {
+      "id": "pt_phrase_09",
+      "category": "European Portuguese",
+      "english": "Do you speak English?",
+      "translated": "Fala inglês?",
+      "phonetic": "",
+      "context_tip": "Polite singular form; English ability varies."
+    },
+    {
+      "id": "pt_phrase_10",
+      "category": "European Portuguese",
+      "english": "Could I see the menu, please?",
+      "translated": "Posso ver o menu, por favor?",
+      "phonetic": "",
+      "context_tip": "Useful at a restaurant."
+    },
+    {
+      "id": "pt_phrase_11",
+      "category": "European Portuguese",
+      "english": "Does this contain nuts?",
+      "translated": "Isto contém frutos secos?",
+      "phonetic": "",
+      "context_tip": "Allergy vocabulary can vary; explain the allergy clearly and ask about cross-contact."
+    },
+    {
+      "id": "pt_phrase_12",
+      "category": "European Portuguese",
+      "english": "Where is the train station?",
+      "translated": "Onde fica a estação de comboios?",
+      "phonetic": "",
+      "context_tip": "European Portuguese commonly uses “comboio” for train."
+    }
+  ],
+  "quizzes": [
+    {
+      "id": "portugal_travel_quiz_v1",
+      "title": "Portugal Places, Food & Travel Basics",
+      "difficulty": "medium",
+      "questions": [
+        {
+          "id": "pt_q01",
+          "question": "What is Portugal’s emergency number?",
+          "options": [
+            "112",
+            "911",
+            "999",
+            "111"
+          ],
+          "correct_index": 0,
+          "explanation": "Portugal’s government lists 112 as the free, 24-hour emergency number."
+        },
+        {
+          "id": "pt_q02",
+          "question": "Which city is associated with the Francesinha?",
+          "options": [
+            "Faro",
+            "Porto",
+            "Évora",
+            "Funchal"
+          ],
+          "correct_index": 1,
+          "explanation": "Francesinha is a Porto-associated sandwich."
+        },
+        {
+          "id": "pt_q03",
+          "question": "Where is the Alto Douro Wine Region?",
+          "options": [
+            "In the Algarve",
+            "On Madeira",
+            "Along the Douro in northern Portugal",
+            "On São Miguel"
+          ],
+          "correct_index": 2,
+          "explanation": "The Alto Douro is a cultural landscape in the north of Portugal."
+        },
+        {
+          "id": "pt_q04",
+          "question": "Which pastry is filled with baked custard?",
+          "options": [
+            "Queijo da Serra",
+            "Ovos moles",
+            "Pastel de bacalhau",
+            "Pastel de nata"
+          ],
+          "correct_index": 3,
+          "explanation": "Pastel de nata is a custard tart."
+        },
+        {
+          "id": "pt_q05",
+          "question": "What is bacalhau à Brás commonly made with?",
+          "options": [
+            "Salted cod, potato and egg",
+            "Lamb and mint",
+            "Rice and beans",
+            "Clams and pork only"
+          ],
+          "correct_index": 0,
+          "explanation": "A common version combines salted cod, thin potato and egg."
+        },
+        {
+          "id": "pt_q06",
+          "question": "Which island is home to Sete Cidades?",
+          "options": [
+            "Madeira",
+            "São Miguel in the Azores",
+            "Porto Santo",
+            "Berlenga"
+          ],
+          "correct_index": 1,
+          "explanation": "Sete Cidades is on São Miguel in the Azores."
+        },
+        {
+          "id": "pt_q07",
+          "question": "Which phrase means “good morning”?",
+          "options": [
+            "Por favor",
+            "Boa noite",
+            "Bom dia",
+            "Com licença"
+          ],
+          "correct_index": 2,
+          "explanation": "Bom dia is a common morning greeting."
+        },
+        {
+          "id": "pt_q08",
+          "question": "What does “comboio” mean in European Portuguese?",
+          "options": [
+            "Airport",
+            "Bus",
+            "Boat",
+            "Train"
+          ],
+          "correct_index": 3,
+          "explanation": "Comboio is the European Portuguese word for train."
+        },
+        {
+          "id": "pt_q09",
+          "question": "What should visitors do near Nazaré’s surf areas?",
+          "options": [
+            "Follow beach safety signs",
+            "Enter restricted water",
+            "Ignore lifeguards",
+            "Walk beyond barriers"
+          ],
+          "correct_index": 0,
+          "explanation": "Atlantic surf conditions can be powerful; follow local safety directions."
+        },
+        {
+          "id": "pt_q10",
+          "question": "What is hābitual?",
+          "options": [
+            "Trust old screenshots",
+            "Check official access and schedules",
+            "Assume every island is nearby",
+            "Skip safety notices"
+          ],
+          "correct_index": 1,
+          "explanation": "Current local information is important for transport and access."
+        },
+        {
+          "id": "pt_q11",
+          "question": "What is Ovos moles associated with?",
+          "options": [
+            "Madeira",
+            "Lisbon only",
+            "Aveiro",
+            "Alentejo"
+          ],
+          "correct_index": 2,
+          "explanation": "Ovos moles is a regional sweet from Aveiro."
+        },
+        {
+          "id": "pt_q12",
+          "question": "Who should you ask about allergy cross-contact?",
+          "options": [
+            "No one",
+            "A landmark guide",
+            "A transit driver",
+            "Restaurant staff"
+          ],
+          "correct_index": 3,
+          "explanation": "Ask the venue directly and explain your allergy clearly."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "id": "pt_fact_01",
+      "topic": "Emergency",
+      "fact": "112 is Portugal’s 24-hour emergency number and calls are free."
+    },
+    {
+      "id": "pt_fact_02",
+      "topic": "Language",
+      "fact": "This phrase list is European Portuguese; pronunciation differs across Portuguese-speaking regions."
+    },
+    {
+      "id": "pt_fact_03",
+      "topic": "Regions",
+      "fact": "Portugal includes mainland regions, Madeira and the Azores; islands need separate trip planning."
+    },
+    {
+      "id": "pt_fact_04",
+      "topic": "Heritage",
+      "fact": "Portugal’s official tourism sources highlight historic cities and UNESCO-recognized cultural landscapes."
+    },
+    {
+      "id": "pt_fact_05",
+      "topic": "Food",
+      "fact": "Portuguese menus feature regional seafood, pastries, cheeses and dishes; ingredients vary."
+    },
+    {
+      "id": "pt_fact_06",
+      "topic": "Coast",
+      "fact": "Atlantic sea and surf conditions can be strong; follow local beach safety guidance."
+    },
+    {
+      "id": "pt_fact_07",
+      "topic": "Transport",
+      "fact": "Rail, buses and urban transit vary by region; island connections require separate planning."
+    },
+    {
+      "id": "pt_fact_08",
+      "topic": "Currency",
+      "fact": "Portugal uses the euro; card acceptance and cash needs vary by venue."
+    }
+  ],
+  "hotels": [
+    {
+      "id": "pt_area_lisbon",
+      "name": "Lisbon / Lisboa",
+      "neighborhood": "Lisbon / Lisboa",
+      "tier": "Area guide",
+      "price_night": "Compare current rates with providers",
+      "rating": null,
+      "airport_distance": "Confirm route and journey time for the exact address",
+      "nearest_transit": "Check current local operator information",
+      "description": "Urban base for historic districts, riverfront sites and day trips to Sintra.",
+      "tips": "Check local transit, timed monument entry and hill routes."
+    },
+    {
+      "id": "pt_area_porto",
+      "name": "Porto and the North",
+      "neighborhood": "Porto and the North",
+      "tier": "Area guide",
+      "price_night": "Compare current rates with providers",
+      "rating": null,
+      "airport_distance": "Confirm route and journey time for the exact address",
+      "nearest_transit": "Check current local operator information",
+      "description": "Base for Porto, Douro Valley and northern heritage destinations.",
+      "tips": "Check current rail, river cruise and winery schedules."
+    },
+    {
+      "id": "pt_area_algarve",
+      "name": "Algarve",
+      "neighborhood": "Algarve",
+      "tier": "Area guide",
+      "price_night": "Compare current rates with providers",
+      "rating": null,
+      "airport_distance": "Confirm route and journey time for the exact address",
+      "nearest_transit": "Check current local operator information",
+      "description": "Southern coastal area with towns, beaches and protected lagoons.",
+      "tips": "Check sea conditions, sun exposure and seasonal transit."
+    },
+    {
+      "id": "pt_area_madeira_azores",
+      "name": "Madeira and the Azores",
+      "neighborhood": "Madeira and the Azores",
+      "tier": "Area guide",
+      "price_night": "Compare current rates with providers",
+      "rating": null,
+      "airport_distance": "Confirm route and journey time for the exact address",
+      "nearest_transit": "Check current local operator information",
+      "description": "Atlantic island regions with distinct flights, local transport and outdoor conditions.",
+      "tips": "Plan island connections separately and check trail/weather alerts."
+    }
+  ],
+  "airports": [
+    {
+      "id": "pt_airport_lis",
+      "name": "Humberto Delgado Airport",
+      "code": "LIS",
+      "distance_to_center": "Route and journey time vary by traffic and exact destination.",
+      "express_train": "Check current airport bus, metro, rail and shuttle schedules where available.",
+      "taxi_estimate": "Use official airport taxi ranks or licensed providers; confirm the fare and destination.",
+      "arrival_tips": "Confirm terminal and onward transport for Lisbon before arrival."
+    },
+    {
+      "id": "pt_airport_opo",
+      "name": "Francisco Sá Carneiro Airport",
+      "code": "OPO",
+      "distance_to_center": "Route and journey time vary by traffic and exact destination.",
+      "express_train": "Check current airport bus, metro, rail and shuttle schedules where available.",
+      "taxi_estimate": "Use official airport taxi ranks or licensed providers; confirm the fare and destination.",
+      "arrival_tips": "Confirm terminal and onward transport for Porto before arrival."
+    },
+    {
+      "id": "pt_airport_fao",
+      "name": "Faro Airport",
+      "code": "FAO",
+      "distance_to_center": "Route and journey time vary by traffic and exact destination.",
+      "express_train": "Check current airport bus, metro, rail and shuttle schedules where available.",
+      "taxi_estimate": "Use official airport taxi ranks or licensed providers; confirm the fare and destination.",
+      "arrival_tips": "Confirm terminal and onward transport for Algarve before arrival."
+    },
+    {
+      "id": "pt_airport_fnc",
+      "name": "Madeira Airport",
+      "code": "FNC",
+      "distance_to_center": "Route and journey time vary by traffic and exact destination.",
+      "express_train": "Check current airport bus, metro, rail and shuttle schedules where available.",
+      "taxi_estimate": "Use official airport taxi ranks or licensed providers; confirm the fare and destination.",
+      "arrival_tips": "Confirm terminal and onward transport for Funchal before arrival."
+    }
+  ],
+  "content_sources": [
+    {
+      "id": "visit_portugal",
+      "title": "Turismo de Portugal: Destinations",
+      "url": "https://www.visitportugal.com/en/destinos",
+      "checked_on": "2026-12-09"
+    },
+    {
+      "id": "visit_portugal_food",
+      "title": "Turismo de Portugal: The Portuguese menu",
+      "url": "https://www.visitportugal.com/en/content/the-portuguese-menu-fish-coriander-and-fantasy",
+      "checked_on": "2026-12-09"
+    },
+    {
+      "id": "visit_portugal_taste",
+      "title": "Turismo de Portugal: Taste Portugal",
+      "url": "https://www.visitportugal.com/en/content/taste-portugal",
+      "checked_on": "2026-12-09"
+    },
+    {
+      "id": "unesco_portugal",
+      "title": "UNESCO World Heritage Convention: Portugal",
+      "url": "https://whc.unesco.org/en/statesparties/pt",
+      "checked_on": "2026-12-09"
+    },
+    {
+      "id": "portugal_emergency",
+      "title": "Portuguese Government: Useful contacts / emergency 112",
+      "url": "https://www.gov.pt/linhas-uteis",
+      "checked_on": "2026-12-09"
+    },
+    {
+      "id": "image_belem",
+      "title": "Wikimedia Commons image: Torre Belém April 2009-4a.jpg",
+      "publisher": "Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:Torre_Bel%C3%A9m_April_2009-4a.jpg",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "image_pastel_nata",
+      "title": "Wikimedia Commons image: Pastel de nata septembre 2015.jpg",
+      "publisher": "Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:Pastel_de_nata_septembre_2015.jpg",
+      "checked_on": "2026-12-10"
+    }
+  ]
+}

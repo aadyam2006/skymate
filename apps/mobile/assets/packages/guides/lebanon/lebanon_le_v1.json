@@ -1,0 +1,739 @@
+{
+  "manifest": {
+    "package_id": "lebanon_le_v1",
+    "destination_id": "lebanon",
+    "name": "Lebanon",
+    "country": "Lebanon",
+    "region": null,
+    "coverage_scope": "country",
+    "version": 3,
+    "schema_version": "1.0.0",
+    "created_at": "2026-12-10T00:00:00Z",
+    "size_bytes": 155648,
+    "checksum_sha256": "1bda9d64336a00709284acb5c6e5fa4cc46ab814f2faee8dda959135948d3126",
+    "checksum_file": "lebanon_le_v1.sqlite",
+    "capabilities": {
+      "offline_fts": true,
+      "offline_maps": true,
+      "audio_phrases": false
+    },
+    "content_license": "CC BY-SA 4.0 for reused Wikivoyage text; see content_sources for attribution and history links."
+  },
+  "overview": {
+    "tagline": "Lebanon: country-wide travel guide",
+    "summary": "Lebanon ( Arabic : لبنان , French : Liban ) is a country in the Middle East , on the Mediterranean Sea. Rich in diversity and history, Lebanon has hosted the Roman Empire, the Crusades, the Ottoman Empire, and was, for a period of time, controlled by France . The majority of Lebanese are Arabs, as are most of the Palestinians and Syrians living there, but there are also small communities of Assyrians, Armenians and Kurds. Lebanese cuisine is among the most famous of all Middle Eastern cuisines",
+    "currency": {
+      "name": "Lebanese Pound",
+      "code": "LBP",
+      "symbol": "—",
+      "tipping_culture": "Tipping customs vary by service and region; check the bill and ask locally."
+    },
+    "language": "Arabic, French",
+    "timezone": "UTC+02:00",
+    "emergency_numbers": {},
+    "cultural_dos_and_donts": {
+      "dos": [
+        "The Lebanese are indirect communicators . They are tempered by the need to save face and they will avoid saying anything that could be construed as critical, judgmental, or offensive. This said, the Lebanese value transparency and openness and they take words",
+        "The Lebanese value sincerity and openness . Expect a Lebanese person to do exactly what they say they will do. To them, their word is their bond. Don't say something if you don't mean it. Don't say \"next time\" if there isn't going to be a \"next time\"",
+        "The Lebanese respect their elders . You are expected to act politely around someone older than you, and it would be seen as rude if you attempt to challenge someone older than you",
+        "Never beckon a Lebanese person directly , even if they have done something wrong in your opinion. The Lebanese are quite sensitive to being beckoned directly, and it is considered very rude manners"
+      ],
+      "donts": [
+        "If a Lebanese person asks you for a favour, try to follow through with it . It's completely normal for the Lebanese to try to help each other out as much as possible. Being reluctant to accept favours is considered extremely rude"
+      ]
+    }
+  },
+  "landmarks": [
+    {
+      "id": "beirut",
+      "name": "Beirut",
+      "category": "City in the country guide",
+      "neighborhood": "Lebanon",
+      "description": "( بيروت / Beyrouth ) — the cosmopolitan capital city, and largest city in the country, with a mash-up of all the country’s religious sects, as well as historic Franco-Mediterranean architecture, serving as a major luxury shopping centre, a free press, and possessing the liveliest nightlife scene in the Arab world",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Lebanon",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 33.886944,
+        "lng": 35.513056
+      },
+      "image_asset": "assets/packages/guides/lebanon/images/beirut.webp",
+      "image_author": "Vyacheslav Argenberg",
+      "image_license": "CC BY 4.0",
+      "image_license_url": "https://creativecommons.org/licenses/by/4.0",
+      "image_source_url": "https://commons.wikimedia.org/wiki/File:Central_Beirut,_Lebanon.jpg",
+      "image_credit": "Vyacheslav Argenberg, CC BY 4.0; “Central Beirut, Lebanon.jpg” — https://commons.wikimedia.org/wiki/File:Central_Beirut,_Lebanon.jpg; license: https://creativecommons.org/licenses/by/4.0"
+    },
+    {
+      "id": "tripoli",
+      "name": "Tripoli",
+      "category": "City in the country guide",
+      "neighborhood": "Lebanon",
+      "description": "( طرابلس / Tripoli or Trípol ) — the second-largest city in the country and the ‘capital of the North’, this port city was heavily built by the Islamic Mamluk dynasty, holding the second highest amount of Mamluk architecture after Cairo, giving the city a ‘medieval Islamic feel’. It is also home to the major Crusader site of “Citadel of Raymond de Saint-Gilles”. The city was deeply scarred and almost completely",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Lebanon",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 34.436667,
+        "lng": 35.834444
+      }
+    },
+    {
+      "id": "sidon",
+      "name": "Sidon",
+      "category": "City in the country guide",
+      "neighborhood": "Lebanon",
+      "description": "( صيدا / Sidon or Sayette ) (Romanised as Saida in English) — The third-largest city in the country. The city is known for its beautiful view of the Mediterranean, as well as being home to a lot of historic Crusader and Ottoman architecture, including the “Khan al-Franj” (“Caravanserai of the French”) caravanserai (Ottoman guest house). It is also home to plenty of other medieval remains, as well as a fascinating",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Lebanon",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 33.560556,
+        "lng": 35.375833
+      }
+    },
+    {
+      "id": "tyre",
+      "name": "Tyre",
+      "category": "City in the country guide",
+      "neighborhood": "Lebanon",
+      "description": "( صور / Tyr )(Romanised as Sour in English) - a medium-sized, ancient city, famed for its strong Phoenician heritage, with many Phoenician sites and a rich history of being a Phoenician cultural centre. The city is also famed for its beautiful coastline, with wide expanses of sandy beaches that saw a mass-scale construction boom of luxury resorts during the “Golden Age” years of the 1960s and early-1970s. It is home",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Lebanon",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 33.266667,
+        "lng": 35.2
+      }
+    },
+    {
+      "id": "byblos",
+      "name": "Byblos",
+      "category": "City in the country guide",
+      "neighborhood": "Lebanon",
+      "description": "( جبيل/Byblos or Gibelet ) (Romanised as Joubeil in English) — one of the oldest continually-inhabited cities in the world, believed to have been first occupied between 8800 and 7000 BC, this historic city is home to dozens of historic Phoenician, Roman, Crusader and Ottoman remains, Crusader castles and culturally rich museums. It is also home to a beautiful harbour and a souk",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Lebanon",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 34.116667,
+        "lng": 35.65
+      }
+    },
+    {
+      "id": "jounieh",
+      "name": "Jounieh",
+      "category": "City in the country guide",
+      "neighborhood": "Lebanon",
+      "description": "known for its seaside resorts and nightclubs",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Lebanon",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 33.969722,
+        "lng": 35.615556
+      }
+    },
+    {
+      "id": "jezzine",
+      "name": "Jezzine",
+      "category": "City in the country guide",
+      "neighborhood": "Lebanon",
+      "description": "main summer resort and tourist destination of South Lebanon",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Lebanon",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 33.54,
+        "lng": 35.583611
+      }
+    },
+    {
+      "id": "zahle",
+      "name": "Zahle",
+      "category": "City in the country guide",
+      "neighborhood": "Lebanon",
+      "description": "capital of Bekaa Valley",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Lebanon",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 33.843889,
+        "lng": 35.907222
+      }
+    },
+    {
+      "id": "jeita",
+      "name": "Jeita",
+      "category": "Region in the country guide",
+      "neighborhood": "Lebanon",
+      "description": "known for its grotto with spectacular caves",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Lebanon",
+        "region",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 33.951111,
+        "lng": 35.645556
+      }
+    },
+    {
+      "id": "kadisha_valley",
+      "name": "Kadisha Valley",
+      "category": "Region in the country guide",
+      "neighborhood": "Lebanon",
+      "description": "visit the home of the (now deceased) Lebanese poet Khalil Gibran",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Lebanon",
+        "region",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "deir_el_qamar",
+      "name": "Deir el Qamar",
+      "category": "Region in the country guide",
+      "neighborhood": "Lebanon",
+      "description": "traditional village in Chouf district",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Lebanon",
+        "region",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 33.7,
+        "lng": 35.566667
+      }
+    },
+    {
+      "id": "baalbek",
+      "name": "Baalbek",
+      "category": "Region in the country guide",
+      "neighborhood": "Lebanon",
+      "description": "a Phoenician and Roman archaeological site",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Lebanon",
+        "region",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 34.006111,
+        "lng": 36.208611
+      }
+    }
+  ],
+  "foods": [
+    {
+      "id": "tabouleh",
+      "name": "tabouleh",
+      "category": "Local food",
+      "description": "Lebanon fosters exquisite cuisine ranging from a mezza of vegetarian dishes such as , fattoush , and waraq ainab to delicious dips like hommos and moutabal",
+      "where_to_try": "Look for tabouleh at restaurants and markets in Lebanon; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "fattoush",
+      "name": "fattoush",
+      "category": "Local food",
+      "description": "Lebanon fosters exquisite cuisine ranging from a mezza of vegetarian dishes such as tabouleh , , and waraq ainab to delicious dips like hommos and moutabal",
+      "where_to_try": "Look for fattoush at restaurants and markets in Lebanon; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "waraq_ainab",
+      "name": "waraq ainab",
+      "category": "Local food",
+      "description": "Lebanon fosters exquisite cuisine ranging from a mezza of vegetarian dishes such as tabouleh , fattoush , and to delicious dips like hommos and moutabal",
+      "where_to_try": "Look for waraq ainab at restaurants and markets in Lebanon; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "hommos",
+      "name": "hommos",
+      "category": "Local food",
+      "description": "Lebanon fosters exquisite cuisine ranging from a mezza of vegetarian dishes such as tabouleh , fattoush , and waraq ainab to delicious dips like and moutabal",
+      "where_to_try": "Look for hommos at restaurants and markets in Lebanon; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "moutabal",
+      "name": "moutabal",
+      "category": "Local food",
+      "description": "Lebanon fosters exquisite cuisine ranging from a mezza of vegetarian dishes such as tabouleh , fattoush , and waraq ainab to delicious dips like hommos and",
+      "where_to_try": "Look for moutabal at restaurants and markets in Lebanon; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "shish_tawouq",
+      "name": "shish tawouq",
+      "category": "Local food",
+      "description": "Must haves include Lebanese barbeque such as (barbequed chicken) – usually consumed with garlic, lahm mashwiye (barbequed meat), and kafta (barbequed seasoned minced meat)",
+      "where_to_try": "Look for shish tawouq at restaurants and markets in Lebanon; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "lahm_mashwiye",
+      "name": "lahm mashwiye",
+      "category": "Local food",
+      "description": "Must haves include Lebanese barbeque such as shish tawouq (barbequed chicken) – usually consumed with garlic, (barbequed meat), and kafta (barbequed seasoned minced meat)",
+      "where_to_try": "Look for lahm mashwiye at restaurants and markets in Lebanon; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "kafta",
+      "name": "kafta",
+      "category": "Local food",
+      "description": "Must haves include Lebanese barbeque such as shish tawouq (barbequed chicken) – usually consumed with garlic, lahm mashwiye (barbequed meat), and (barbequed seasoned minced meat)",
+      "where_to_try": "Look for kafta at restaurants and markets in Lebanon; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "shawarma",
+      "name": "shawarma",
+      "category": "Local food",
+      "description": "Lebanese \"fast food\" is also available as sandwiches offered in roadside shops, such as sandwiches (known in other countries as doner - or gyros in Greece). Shawarma is rolled in Lebanese thin bread. Various barbequed meat sandwiches are also available, and even things such as lamb or chicken spleen, brains, lamb bone marrow or lamb testicles can be served as sandwiches",
+      "where_to_try": "Look for shawarma at restaurants and markets in Lebanon; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "doner",
+      "name": "doner",
+      "category": "Local food",
+      "description": "Lebanese \"fast food\" is also available as sandwiches offered in roadside shops, such as shawarma sandwiches (known in other countries as - or gyros in Greece). Shawarma is rolled in Lebanese thin bread. Various barbequed meat sandwiches are also available, and even things such as lamb or chicken spleen, brains, lamb bone marrow or lamb testicles can be served as sandwiches",
+      "where_to_try": "Look for doner at restaurants and markets in Lebanon; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "gyros",
+      "name": "gyros",
+      "category": "Local food",
+      "description": "Lebanese \"fast food\" is also available as sandwiches offered in roadside shops, such as shawarma sandwiches (known in other countries as doner - or in Greece). Shawarma is rolled in Lebanese thin bread. Various barbequed meat sandwiches are also available, and even things such as lamb or chicken spleen, brains, lamb bone marrow or lamb testicles can be served as sandwiches",
+      "where_to_try": "Look for gyros at restaurants and markets in Lebanon; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "manaeesh",
+      "name": "manaeesh",
+      "category": "Local food",
+      "description": "Breakfast usually consists of which look like folded pizza, the most common toppings being zaatar (a mixture of thyme, olive oil, sesame seeds), jebneh (cheese), or minced meat (this version is more properly referred to as lahm bi ajin )",
+      "where_to_try": "Look for manaeesh at restaurants and markets in Lebanon; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country"
+    }
+  ],
+  "phrases": [
+    {
+      "id": "phrase_hello",
+      "category": "Travel basics",
+      "english": "Hello",
+      "translated": "mar7aba",
+      "phonetic": "mar7aba",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_how_are_you",
+      "category": "Travel basics",
+      "english": "How are you?",
+      "translated": "kifak (male), kifik",
+      "phonetic": "female",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_i_m_fine",
+      "category": "Travel basics",
+      "english": "(I'm) fine",
+      "translated": "Mni7 (Male) - Mni7a (Female)",
+      "phonetic": "Lebanese people also say l 7amdella, literally: \"thank God\"",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_well_health",
+      "category": "Travel basics",
+      "english": "Well (health)",
+      "translated": "bikher, tamem",
+      "phonetic": "bikher, tamem",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_and_you",
+      "category": "Travel basics",
+      "english": "And you?",
+      "translated": "w enta (male), w enté",
+      "phonetic": "female",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_what_is_your_name",
+      "category": "Travel basics",
+      "english": "What is your name?",
+      "translated": "shoo esmak? (m), shoo esmik?",
+      "phonetic": "f",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_my_name_is",
+      "category": "Travel basics",
+      "english": "My name is ______",
+      "translated": "esmé ______",
+      "phonetic": "esmé ______",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_nice_to_meet_you",
+      "category": "Travel basics",
+      "english": "Nice to meet you",
+      "translated": "Tsharrafna",
+      "phonetic": "Tsharrafna",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_how_old_are_you",
+      "category": "Travel basics",
+      "english": "How old are you?",
+      "translated": "addé 3omrak? (m) addé 3omrik?",
+      "phonetic": "f",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_thank_you",
+      "category": "Travel basics",
+      "english": "Thank you",
+      "translated": "shookran (Arabic) yeslamo (Arabic) merci (French) they also use the English expression but pronounce it \"tank you, sank you, or tanx\"",
+      "phonetic": "French",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_you_re_welcome",
+      "category": "Travel basics",
+      "english": "You're welcome",
+      "translated": "tekram (male) tekramé",
+      "phonetic": "female",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_welcome_welcoming_someone",
+      "category": "Travel basics",
+      "english": "Welcome (welcoming someone)",
+      "translated": "ahla w sahla",
+      "phonetic": "it will be enough to say just \"ahla\"",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    }
+  ],
+  "quizzes": [
+    {
+      "id": "lebanon_country_quiz_v1",
+      "title": "Lebanon Places and Phrases Quiz",
+      "difficulty": "easy",
+      "questions": [
+        {
+          "id": "lebanon_q01",
+          "question": "Which destination is described this way: ( بيروت / Beyrouth ) — the cosmopolitan capital city, and largest city in the country, with a mash-up of all the country’s religious sects, as well as historic Franco-Mediterranean architecture, serving as a major luxury shopping centre, a free press, and possessing the liveliest nightlife scene in the Arab world",
+          "options": [
+            "Beirut",
+            "Tripoli",
+            "Sidon",
+            "Tyre"
+          ],
+          "correct_index": 0,
+          "explanation": "Beirut: ( بيروت / Beyrouth ) — the cosmopolitan capital city, and largest city in the country, with a mash-up of all the country’s religious sects, as well as historic Franco-Mediterranean architecture, serving as a major luxury shopping centre, a free press, and possessing the liveliest nightlife scene in the Arab world"
+        },
+        {
+          "id": "lebanon_q02",
+          "question": "Which destination is described this way: ( طرابلس / Tripoli or Trípol ) — the second-largest city in the country and the ‘capital of the North’, this port city was heavily built by the Islamic Mamluk dynasty, holding the second highest amount of Mamluk architecture after Cairo, giving the city a ‘medieval Islamic feel’. It is also home to the major Crusader site of “Citadel of Raymond de Saint-Gilles”. The city was deeply scarred and almost completely",
+          "options": [
+            "Tyre",
+            "Tripoli",
+            "Byblos",
+            "Jounieh"
+          ],
+          "correct_index": 1,
+          "explanation": "Tripoli: ( طرابلس / Tripoli or Trípol ) — the second-largest city in the country and the ‘capital of the North’, this port city was heavily built by the Islamic Mamluk dynasty, holding the second highest amount of Mamluk architecture after Cairo, giving the city a ‘medieval Islamic feel’. It is also home to the major Crusader site of “Citadel of Raymond de Saint-Gilles”. The city was deeply scarred and almost completely"
+        },
+        {
+          "id": "lebanon_q03",
+          "question": "Which destination is described this way: ( صيدا / Sidon or Sayette ) (Romanised as Saida in English) — The third-largest city in the country. The city is known for its beautiful view of the Mediterranean, as well as being home to a lot of historic Crusader and Ottoman architecture, including the “Khan al-Franj” (“Caravanserai of the French”) caravanserai (Ottoman guest house). It is also home to plenty of other medieval remains, as well as a fascinating",
+          "options": [
+            "Tyre",
+            "Jounieh",
+            "Sidon",
+            "Jezzine"
+          ],
+          "correct_index": 2,
+          "explanation": "Sidon: ( صيدا / Sidon or Sayette ) (Romanised as Saida in English) — The third-largest city in the country. The city is known for its beautiful view of the Mediterranean, as well as being home to a lot of historic Crusader and Ottoman architecture, including the “Khan al-Franj” (“Caravanserai of the French”) caravanserai (Ottoman guest house). It is also home to plenty of other medieval remains, as well as a fascinating"
+        },
+        {
+          "id": "lebanon_q04",
+          "question": "Which destination is described this way: ( صور / Tyr )(Romanised as Sour in English) - a medium-sized, ancient city, famed for its strong Phoenician heritage, with many Phoenician sites and a rich history of being a Phoenician cultural centre. The city is also famed for its beautiful coastline, with wide expanses of sandy beaches that saw a mass-scale construction boom of luxury resorts during the “Golden Age” years of the 1960s and early-1970s. It is home",
+          "options": [
+            "Byblos",
+            "Jounieh",
+            "Zahle",
+            "Tyre"
+          ],
+          "correct_index": 3,
+          "explanation": "Tyre: ( صور / Tyr )(Romanised as Sour in English) - a medium-sized, ancient city, famed for its strong Phoenician heritage, with many Phoenician sites and a rich history of being a Phoenician cultural centre. The city is also famed for its beautiful coastline, with wide expanses of sandy beaches that saw a mass-scale construction boom of luxury resorts during the “Golden Age” years of the 1960s and early-1970s. It is home"
+        },
+        {
+          "id": "lebanon_q05",
+          "question": "Which destination is described this way: ( جبيل/Byblos or Gibelet ) (Romanised as Joubeil in English) — one of the oldest continually-inhabited cities in the world, believed to have been first occupied between 8800 and 7000 BC, this historic city is home to dozens of historic Phoenician, Roman, Crusader and Ottoman remains, Crusader castles and culturally rich museums. It is also home to a beautiful harbour and a souk",
+          "options": [
+            "Byblos",
+            "Jounieh",
+            "Jezzine",
+            "Zahle"
+          ],
+          "correct_index": 0,
+          "explanation": "Byblos: ( جبيل/Byblos or Gibelet ) (Romanised as Joubeil in English) — one of the oldest continually-inhabited cities in the world, believed to have been first occupied between 8800 and 7000 BC, this historic city is home to dozens of historic Phoenician, Roman, Crusader and Ottoman remains, Crusader castles and culturally rich museums. It is also home to a beautiful harbour and a souk"
+        },
+        {
+          "id": "lebanon_q06",
+          "question": "Which destination is described this way: known for its seaside resorts and nightclubs",
+          "options": [
+            "Zahle",
+            "Jounieh",
+            "Jeita",
+            "Kadisha Valley"
+          ],
+          "correct_index": 1,
+          "explanation": "Jounieh: known for its seaside resorts and nightclubs"
+        },
+        {
+          "id": "lebanon_q07",
+          "question": "Which destination is described this way: main summer resort and tourist destination of South Lebanon",
+          "options": [
+            "Zahle",
+            "Kadisha Valley",
+            "Jezzine",
+            "Deir el Qamar"
+          ],
+          "correct_index": 2,
+          "explanation": "Jezzine: main summer resort and tourist destination of South Lebanon"
+        },
+        {
+          "id": "lebanon_q08",
+          "question": "Which destination is described this way: capital of Bekaa Valley",
+          "options": [
+            "Jeita",
+            "Kadisha Valley",
+            "Baalbek",
+            "Zahle"
+          ],
+          "correct_index": 3,
+          "explanation": "Zahle: capital of Bekaa Valley"
+        },
+        {
+          "id": "lebanon_q09",
+          "question": "Which destination is described this way: known for its grotto with spectacular caves",
+          "options": [
+            "Jeita",
+            "Kadisha Valley",
+            "Deir el Qamar",
+            "Baalbek"
+          ],
+          "correct_index": 0,
+          "explanation": "Jeita: known for its grotto with spectacular caves"
+        },
+        {
+          "id": "lebanon_q10",
+          "question": "Which destination is described this way: visit the home of the (now deceased) Lebanese poet Khalil Gibran",
+          "options": [
+            "Baalbek",
+            "Kadisha Valley",
+            "Beirut",
+            "Tripoli"
+          ],
+          "correct_index": 1,
+          "explanation": "Kadisha Valley: visit the home of the (now deceased) Lebanese poet Khalil Gibran"
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "id": "fact_01",
+      "topic": "Country context",
+      "fact": "The Republic of Lebanon is marked by two mountain ridges that run parallel to the Mediterranean coastline. The Mount Lebanon ridge is close to the sea, and is cut across from north to south by transverse valleys and canyons. The landscape is mostly mountainous and sometimes very rugged, with steep cliffs and gradients. Streams are frequent and provide ample resources for cultivation and natural"
+    },
+    {
+      "id": "fact_02",
+      "topic": "Country context",
+      "fact": "The Anti-Lebanon runs parallel east of the Mount Lebanon ridge, and forms part of the border with Syria"
+    },
+    {
+      "id": "fact_03",
+      "topic": "Country context",
+      "fact": "The Bekaa valley, with ample flatlands traversed by the Orontes (Nahr al-Aasi) and Litani rivers, runs between the two ridges"
+    },
+    {
+      "id": "fact_04",
+      "topic": "Country context",
+      "fact": "Lebanon has a long and complex history since the Neolithic age. The most important Phoenicians cities ( Byblos and Tyre among others) were founded here and have been thriving since then. The area was under the sphere of influence of Egyptian, Mesopotomian, and Persian ancient civilizations. Lebanon has a rich heritage of Hellenistic and Roman monuments, including among others the temples of"
+    },
+    {
+      "id": "fact_05",
+      "topic": "Country context",
+      "fact": "Four centuries of Ottoman rule (1516–1918) with significant degrees of autonomous rule were ended with the creation of the French Mandate after World War I. Lebanon became independent in 1943. For a period of time, Lebanon was referred to as the \"Switzerland of the Middle East\". Under a free-market economy, Lebanon enjoyed three decades of prosperity and many moved to Lebanon in search of a"
+    },
+    {
+      "id": "fact_06",
+      "topic": "Country context",
+      "fact": "Three decades of growth were crippled by a long civil war (1975–1990), which ended with a power-sharing agreement and a complicated process of reconciliation and reconstruction. The civil war forced many Lebanese people to move abroad"
+    },
+    {
+      "id": "fact_07",
+      "topic": "Country context",
+      "fact": "Political tensions and regional conflicts with Hezbollah (such as the July 2006 war and the ongoing civil war in Syria) have affected the country, which remains nevertheless resilient"
+    },
+    {
+      "id": "fact_08",
+      "topic": "Country context",
+      "fact": "The people of Lebanon comprise a wide variety of ethnic groups, religions and denominations, with the two main groups split between Christian (Maronite, Greek Orthodox, Greek-Catholic Melkites, Armenians, Protestant, Syriac Christians) and Muslim (Shi'a, Sunni, Alawites), and Druzes. The Maronites are a branch of Eastern Catholicism; they celebrate their liturgy according to the Eastern"
+    }
+  ],
+  "hotels": [
+    {
+      "id": "base_beirut",
+      "name": "Suggested base area: Beirut",
+      "neighborhood": "Beirut",
+      "tier": "Area suggestion, not a hotel listing",
+      "price_night": "Rates and availability vary by property; check providers directly.",
+      "description": "Beirut is one of the guide-listed cities to consider as a base. Compare location, transport and current reviews.",
+      "tips": "Verify current prices and availability with the property or booking provider."
+    },
+    {
+      "id": "base_tripoli",
+      "name": "Suggested base area: Tripoli",
+      "neighborhood": "Tripoli",
+      "tier": "Area suggestion, not a hotel listing",
+      "price_night": "Rates and availability vary by property; check providers directly.",
+      "description": "Tripoli is one of the guide-listed cities to consider as a base. Compare location, transport and current reviews.",
+      "tips": "Verify current prices and availability with the property or booking provider."
+    },
+    {
+      "id": "base_sidon",
+      "name": "Suggested base area: Sidon",
+      "neighborhood": "Sidon",
+      "tier": "Area suggestion, not a hotel listing",
+      "price_night": "Rates and availability vary by property; check providers directly.",
+      "description": "Sidon is one of the guide-listed cities to consider as a base. Compare location, transport and current reviews.",
+      "tips": "Verify current prices and availability with the property or booking provider."
+    }
+  ],
+  "airports": [],
+  "content_sources": [
+    {
+      "id": "wikivoyage_country",
+      "title": "Wikivoyage: Lebanon country guide and revision history",
+      "publisher": "Wikivoyage contributors",
+      "url": "https://en.wikivoyage.org/wiki/Lebanon",
+      "history_url": "https://en.wikivoyage.org/w/index.php?title=Lebanon&action=history",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "changes_made": "Selected entries and descriptions were shortened and structured into an offline guide.",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "wikivoyage_phrasebook",
+      "title": "Wikivoyage phrasebook: Lebanese Arabic phrasebook",
+      "publisher": "Wikivoyage contributors",
+      "url": "https://en.wikivoyage.org/wiki/Lebanese_Arabic_phrasebook",
+      "history_url": "https://en.wikivoyage.org/w/index.php?title=Lebanese_Arabic_phrasebook&action=history",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "changes_made": "Selected phrasebook entries were shortened and structured for offline use.",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "image_beirut",
+      "title": "Wikimedia Commons image: Central Beirut, Lebanon.jpg",
+      "publisher": "Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:Central_Beirut,_Lebanon.jpg",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "country_metadata_reference",
+      "title": "CountryInfo and pycountry reference data",
+      "publisher": "CountryInfo contributors; pycountry contributors",
+      "url": "https://github.com/porimol/countryinfo",
+      "history_url": "https://github.com/porimol/countryinfo/commits/main",
+      "license": "CountryInfo MIT; ISO reference values from pycountry",
+      "changes_made": "Country currency code, language code and timezone fields copied from packaged reference data; confirm before travel."
+    }
+  ]
+}

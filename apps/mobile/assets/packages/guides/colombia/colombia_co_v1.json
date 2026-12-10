@@ -1,0 +1,742 @@
+{
+  "manifest": {
+    "package_id": "colombia_co_v1",
+    "destination_id": "colombia",
+    "name": "Colombia",
+    "country": "Colombia",
+    "region": null,
+    "coverage_scope": "country",
+    "version": 3,
+    "schema_version": "1.0.0",
+    "created_at": "2026-12-10T00:00:00Z",
+    "size_bytes": 163840,
+    "checksum_sha256": "37679154730764bf89d4cc92d9786d820f9ce8d6b927bbbdcb41e4f590f4b750",
+    "checksum_file": "colombia_co_v1.sqlite",
+    "capabilities": {
+      "offline_fts": true,
+      "offline_maps": true,
+      "audio_phrases": false
+    },
+    "content_license": "CC BY-SA 4.0 for reused Wikivoyage text; see content_sources for attribution and history links."
+  },
+  "overview": {
+    "tagline": "Colombia: country-wide travel guide",
+    "summary": "Colombia occupies the northwest corner of South America. It has an area twice that of France, with long coasts on the Caribbean and the Pacific Oceans, mountainous regions, and Amazon jungle areas inland. The ethnic groups and cultures are diverse",
+    "currency": {
+      "name": "Colombian Peso",
+      "code": "COP",
+      "symbol": "—",
+      "tipping_culture": "Tipping customs vary by service and region; check the bill and ask locally."
+    },
+    "language": "Spanish",
+    "timezone": "UTC−05:00",
+    "emergency_numbers": {},
+    "cultural_dos_and_donts": {
+      "dos": [
+        "Follow posted guidance at cultural, religious and protected sites.",
+        "Ask permission before photographing people or private places."
+      ],
+      "donts": [
+        "Do not enter sacred, protected or private areas without permission.",
+        "Check current local travel and safety guidance before setting out."
+      ]
+    }
+  },
+  "landmarks": [
+    {
+      "id": "bogota",
+      "name": "Bogotá",
+      "category": "City in the country guide",
+      "neighborhood": "Colombia",
+      "description": "the capital, a cosmopolitan city 3 km (two miles) high, with some eight million people sprawling outwards from Andean mountains, where you'll find excellent museums, world-class dining, and most everything one wants from a big city",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Colombia",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 4.60971,
+        "lng": -74.08175
+      },
+      "image_asset": "assets/packages/guides/colombia/images/bogota.webp",
+      "image_author": "Ferferic",
+      "image_license": "CC BY 4.0",
+      "image_license_url": "https://creativecommons.org/licenses/by/4.0",
+      "image_source_url": "https://commons.wikimedia.org/wiki/File:La_vegetaci%C3%B3n_de_Bogot%C3%A1.jpg",
+      "image_credit": "Ferferic, CC BY 4.0; “La vegetación de Bogotá.jpg” — https://commons.wikimedia.org/wiki/File:La_vegetaci%C3%B3n_de_Bogot%C3%A1.jpg; license: https://creativecommons.org/licenses/by/4.0"
+    },
+    {
+      "id": "barranquilla",
+      "name": "Barranquilla",
+      "category": "City in the country guide",
+      "neighborhood": "Colombia",
+      "description": "the Gold Port and fourth largest city in the nation isn't necessarily that exciting most of the year, but its carnival is the second biggest in the world after Rio de Janeiro 's, and is an amazing cultural experience and one hell of a party!",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Colombia",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 10.983333,
+        "lng": -74.801944
+      }
+    },
+    {
+      "id": "cali",
+      "name": "Cali",
+      "category": "City in the country guide",
+      "neighborhood": "Colombia",
+      "description": "Colombia's third largest city, renowned as the salsa capital of Latin America",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Colombia",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 3.44,
+        "lng": -76.519722
+      }
+    },
+    {
+      "id": "cartagena",
+      "name": "Cartagena",
+      "category": "City in the country guide",
+      "neighborhood": "Colombia",
+      "description": "the Heroic City, Capital of the Bolívar department, is Colombia's tourist city par excellence. The colonial architecture and the skyscrapers can be seen together in this city that offers a unique experience of festivals, historic attractions, restaurants, and hotels",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Colombia",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 10.423611,
+        "lng": -75.525278
+      }
+    },
+    {
+      "id": "manizales",
+      "name": "Manizales",
+      "category": "City in the country guide",
+      "neighborhood": "Colombia",
+      "description": "the center of the Zona Cafetera offers the opportunity to visit Los Nevados National Park and to live the coffee plantation experience",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Colombia",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 5.0675,
+        "lng": -75.51
+      }
+    },
+    {
+      "id": "medellin",
+      "name": "Medellín",
+      "category": "City in the country guide",
+      "neighborhood": "Colombia",
+      "description": "the City of Eternal Spring and capital of the Antioquia department is famous for having a large textile industry, which produces top-quality clothing that is sent all over the world. It's also the birthplace of master painter Fernando Botero, so it houses the great majority of his works",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Colombia",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 6.2502,
+        "lng": -75.567585
+      }
+    },
+    {
+      "id": "pereira",
+      "name": "Pereira",
+      "category": "City in the country guide",
+      "neighborhood": "Colombia",
+      "description": "the lovely city, capital of the Risaralda department, and major city of the coffee region – modern, commercial, and touristic. The famous \"naked Bolívar\" monument and the Matecaña Zoo are here. Very near to Santa Rosa hot water springs and the National Park of \"Los Nevados\"",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Colombia",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 4.814444,
+        "lng": -75.694722
+      }
+    },
+    {
+      "id": "popayan",
+      "name": "Popayán",
+      "category": "City in the country guide",
+      "neighborhood": "Colombia",
+      "description": "this beautiful, white-washed city is Colombia's religious center. Home to the second largest Easter festival in the world (after Seville, Spain), this town has contributed more Colombian presidents than any other. Bordered by the Puracé National Park and gateway to the archeological sites of San Agustín and Tierra Dentro in nearby Huilla",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Colombia",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 2.454167,
+        "lng": -76.609167
+      }
+    },
+    {
+      "id": "santa_marta",
+      "name": "Santa Marta",
+      "category": "City in the country guide",
+      "neighborhood": "Colombia",
+      "description": "a popular base for adventure tourism in the beautiful areas surrounding, and unique in the sense that it offers you beautiful beaches one day, and the next one a walk to the foothill of a snowy mountain, the Sierra Nevada de Santa Marta, the highest in the country",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Colombia",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 11.236111,
+        "lng": -74.201667
+      }
+    },
+    {
+      "id": "amacayacu_national_park",
+      "name": "Amacayacu National Park",
+      "category": "Region in the country guide",
+      "neighborhood": "Colombia",
+      "description": "Far, far from civilization in the Amazon rainforest, a huge national park explorable via boat, full of strange monkey-infested islands and pink dolphins",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Colombia",
+        "region",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": -3.483333,
+        "lng": -70.2
+      }
+    },
+    {
+      "id": "catedral_de_sal",
+      "name": "Catedral de Sal",
+      "category": "Region in the country guide",
+      "neighborhood": "Colombia",
+      "description": "A colossal church built underground in a former salt mine, with passages lined with exquisite sculptures, and a radiant cross rising over the altar of the cavernous nave",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Colombia",
+        "region",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 5.024722,
+        "lng": -74.001389
+      }
+    },
+    {
+      "id": "ciudad_perdida_de_teyuni",
+      "name": "Ciudad Perdida de Teyuni",
+      "category": "Region in the country guide",
+      "neighborhood": "Colombia",
+      "description": "A pre-Columbian city located in the Colombian jungle close to Santa Marta . Built between the eighth and the fourteenth century by the Tayrona Indians. Nowadays only stone circular shaped terraces covered by jungle remain",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Colombia",
+        "region",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 11.037997,
+        "lng": -73.925192
+      }
+    }
+  ],
+  "foods": [
+    {
+      "id": "papas_saladas",
+      "name": "papas saladas",
+      "category": "Local food",
+      "description": "Pre-Columbian civilizations cultivated about 200 varieties of potatoes, and they remain popular today. Try the local preparations like (salted potatoes) or papas chorriadas (stewed potatoes). Most meals feature some kind of meat with rice, potatoes, and avocados. In the coastal areas, the rice is usually flavored with coconut",
+      "where_to_try": "Look for papas saladas at restaurants and markets in Colombia; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "papas_chorriadas",
+      "name": "papas chorriadas",
+      "category": "Local food",
+      "description": "Pre-Columbian civilizations cultivated about 200 varieties of potatoes, and they remain popular today. Try the local preparations like papas saladas (salted potatoes) or (stewed potatoes). Most meals feature some kind of meat with rice, potatoes, and avocados. In the coastal areas, the rice is usually flavored with coconut",
+      "where_to_try": "Look for papas chorriadas at restaurants and markets in Colombia; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "changua",
+      "name": "changua",
+      "category": "Local food",
+      "description": "Both restaurants and family meals often feature soup, and, in the mountain areas, you may even be served a milk-based soup called for breakfast",
+      "where_to_try": "Look for changua at restaurants and markets in Colombia; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "empanadas",
+      "name": "empanadas",
+      "category": "Local food",
+      "description": "Colombian food is not nearly as spicy as Mexican food. Some foods with the same name are quite different. For example, , made with potato and meat wrapped in a yellow crust, are delicious and entirely different from their Mexican and Argentinian counterparts",
+      "where_to_try": "Look for empanadas at restaurants and markets in Colombia; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "bunuelos",
+      "name": "buñuelos",
+      "category": "Local food",
+      "description": "In many areas of Colombia, it is common to have (deep fried corn flour balls with cheese in the dough) and arepas (rather thick corn tortillas, often made with cheese and served with butter) with scrambled eggs for breakfast. Bogotá and the central region have its own breakfast delicacy of tamales : maize and chopped pork or chicken with vegetables and eggs, steamed in plantain leaves, often served with homemade hot",
+      "where_to_try": "Look for buñuelos at restaurants and markets in Colombia; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "arepas",
+      "name": "arepas",
+      "category": "Local food",
+      "description": "In many areas of Colombia, it is common to have buñuelos (deep fried corn flour balls with cheese in the dough) and (rather thick corn tortillas, often made with cheese and served with butter) with scrambled eggs for breakfast. Bogotá and the central region have its own breakfast delicacy of tamales : maize and chopped pork or chicken with vegetables and eggs, steamed in plantain leaves, often served with homemade",
+      "where_to_try": "Look for arepas at restaurants and markets in Colombia; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "tamales",
+      "name": "tamales",
+      "category": "Local food",
+      "description": "In many areas of Colombia, it is common to have buñuelos (deep fried corn flour balls with cheese in the dough) and arepas (rather thick corn tortillas, often made with cheese and served with butter) with scrambled eggs for breakfast. Bogotá and the central region have its own breakfast delicacy of : maize and chopped pork or chicken with vegetables and eggs, steamed in plantain leaves, often served with homemade",
+      "where_to_try": "Look for tamales at restaurants and markets in Colombia; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "sancocho_de_gallina",
+      "name": "sancocho de gallina",
+      "category": "Local food",
+      "description": "For lunch, especially on Sundays, you should try a (rich chicken soup, served with part of the chicken itself, rice and vegetables or salad). Sancocho is widespread throughout the country, with countless regional variants. On the coast it features fish, and is highly recommended. Another soup, served in Bogotá and the periphery, is Ajiaco (chicken soup made with three different kinds of potato, vegetables and herbs",
+      "where_to_try": "Look for sancocho de gallina at restaurants and markets in Colombia; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "ajiaco",
+      "name": "Ajiaco",
+      "category": "Local food",
+      "description": "For lunch, especially on Sundays, you should try a sancocho de gallina (rich chicken soup, served with part of the chicken itself, rice and vegetables or salad). Sancocho is widespread throughout the country, with countless regional variants. On the coast it features fish, and is highly recommended. Another soup, served in Bogotá and the periphery, is (chicken soup made with three different kinds of potato,",
+      "where_to_try": "Look for Ajiaco at restaurants and markets in Colombia; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "guasca",
+      "name": "guasca",
+      "category": "Local food",
+      "description": "For lunch, especially on Sundays, you should try a sancocho de gallina (rich chicken soup, served with part of the chicken itself, rice and vegetables or salad). Sancocho is widespread throughout the country, with countless regional variants. On the coast it features fish, and is highly recommended. Another soup, served in Bogotá and the periphery, is Ajiaco (chicken soup made with three different kinds of potato,",
+      "where_to_try": "Look for guasca at restaurants and markets in Colombia; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "bandeja_paisa",
+      "name": "Bandeja paisa",
+      "category": "Local food",
+      "description": "was almost the official national dish of Colombia. However, the tourism industry pushes it as such. The name translates roughly as \"the peasant's plate\". This filling dish includes rice, beans, fried plantain, arepa (corn bread), fried egg, chorizo sausage, chicharrón (pork crackling) with the meat still attached. It's a very fatty dish, but you can leave what you don't like, and if you're lucky enough, you could",
+      "where_to_try": "Look for Bandeja paisa at restaurants and markets in Colombia; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "arepa",
+      "name": "arepa",
+      "category": "Local food",
+      "description": "Bandeja paisa was almost the official national dish of Colombia. However, the tourism industry pushes it as such. The name translates roughly as \"the peasant's plate\". This filling dish includes rice, beans, fried plantain, (corn bread), fried egg, chorizo sausage, chicharrón (pork crackling) with the meat still attached. It's a very fatty dish, but you can leave what you don't like, and if you're lucky enough, you",
+      "where_to_try": "Look for arepa at restaurants and markets in Colombia; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country"
+    }
+  ],
+  "phrases": [
+    {
+      "id": "phrase_ai_ay",
+      "category": "Travel basics",
+      "english": "ai, ay",
+      "translated": "like 'eye': baile",
+      "phonetic": "baile",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_ei_ey",
+      "category": "Travel basics",
+      "english": "ei, ey",
+      "translated": "like 'ay' in \"say\": reina, rey.",
+      "phonetic": "reina, rey",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_don_t_smoke",
+      "category": "Basics",
+      "english": "DON'T SMOKE",
+      "translated": "No fumar/fume",
+      "phonetic": "noh foo-MAHR/FOO-meh",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_leave_me_alone",
+      "category": "Problems",
+      "english": "Leave me alone",
+      "translated": "Déjame en paz.",
+      "phonetic": "DEH-hah-meh ehn PAHS",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_don_t_touch_me",
+      "category": "Problems",
+      "english": "Don't touch me!",
+      "translated": "¡No me toques!",
+      "phonetic": "noh meh TOH-kehs!",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_i_ll_call_the_police",
+      "category": "Problems",
+      "english": "I'll call the police",
+      "translated": "Llamaré a la policía.",
+      "phonetic": "yah-mah-REH ah lah poh-lee-SEE-ah",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_stop_thief",
+      "category": "Problems",
+      "english": "Stop! Thief!",
+      "translated": "¡Alto, ladrón!",
+      "phonetic": "AHL-toh, lah-DROHN!",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_i_need_help",
+      "category": "Problems",
+      "english": "I need help",
+      "translated": "Necesito ayuda.",
+      "phonetic": "neh-seh-SEE-toh ah-YOO-dah",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_it_s_an_emergency",
+      "category": "Problems",
+      "english": "It's an emergency",
+      "translated": "Es una emergencia.",
+      "phonetic": "ehs OO-nah eh-mehr-HEHN-syah",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_i_m_lost",
+      "category": "Problems",
+      "english": "I'm lost",
+      "translated": "Estoy perdido/a",
+      "phonetic": "ehs-TOY pehr-DEE-doh/dah",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_i_lost_my_purse_handbag",
+      "category": "Problems",
+      "english": "I lost my purse/handbag",
+      "translated": "Perdí mi bolsa/bolso/cartera.",
+      "phonetic": "pehr-DEE mee BOHL-sah / BOHL-soh / kahr-TEH-rah",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_i_lost_my_wallet",
+      "category": "Problems",
+      "english": "I lost my wallet",
+      "translated": "Perdí la cartera/billetera.",
+      "phonetic": "pehr-DEE lah kahr-TEH-rah / bee-yeh-TEH-rah",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    }
+  ],
+  "quizzes": [
+    {
+      "id": "colombia_country_quiz_v1",
+      "title": "Colombia Places and Phrases Quiz",
+      "difficulty": "easy",
+      "questions": [
+        {
+          "id": "colombia_q01",
+          "question": "Which destination is described this way: the capital, a cosmopolitan city 3 km (two miles) high, with some eight million people sprawling outwards from Andean mountains, where you'll find excellent museums, world-class dining, and most everything one wants from a big city",
+          "options": [
+            "Bogotá",
+            "Barranquilla",
+            "Cali",
+            "Cartagena"
+          ],
+          "correct_index": 0,
+          "explanation": "Bogotá: the capital, a cosmopolitan city 3 km (two miles) high, with some eight million people sprawling outwards from Andean mountains, where you'll find excellent museums, world-class dining, and most everything one wants from a big city"
+        },
+        {
+          "id": "colombia_q02",
+          "question": "Which destination is described this way: the Gold Port and fourth largest city in the nation isn't necessarily that exciting most of the year, but its carnival is the second biggest in the world after Rio de Janeiro 's, and is an amazing cultural experience and one hell of a party!",
+          "options": [
+            "Cartagena",
+            "Barranquilla",
+            "Manizales",
+            "Medellín"
+          ],
+          "correct_index": 1,
+          "explanation": "Barranquilla: the Gold Port and fourth largest city in the nation isn't necessarily that exciting most of the year, but its carnival is the second biggest in the world after Rio de Janeiro 's, and is an amazing cultural experience and one hell of a party!"
+        },
+        {
+          "id": "colombia_q03",
+          "question": "Which destination is described this way: Colombia's third largest city, renowned as the salsa capital of Latin America",
+          "options": [
+            "Cartagena",
+            "Medellín",
+            "Cali",
+            "Pereira"
+          ],
+          "correct_index": 2,
+          "explanation": "Cali: Colombia's third largest city, renowned as the salsa capital of Latin America"
+        },
+        {
+          "id": "colombia_q04",
+          "question": "Which destination is described this way: the Heroic City, Capital of the Bolívar department, is Colombia's tourist city par excellence. The colonial architecture and the skyscrapers can be seen together in this city that offers a unique experience of festivals, historic attractions, restaurants, and hotels",
+          "options": [
+            "Manizales",
+            "Medellín",
+            "Popayán",
+            "Cartagena"
+          ],
+          "correct_index": 3,
+          "explanation": "Cartagena: the Heroic City, Capital of the Bolívar department, is Colombia's tourist city par excellence. The colonial architecture and the skyscrapers can be seen together in this city that offers a unique experience of festivals, historic attractions, restaurants, and hotels"
+        },
+        {
+          "id": "colombia_q05",
+          "question": "Which destination is described this way: the center of the Zona Cafetera offers the opportunity to visit Los Nevados National Park and to live the coffee plantation experience",
+          "options": [
+            "Manizales",
+            "Medellín",
+            "Pereira",
+            "Popayán"
+          ],
+          "correct_index": 0,
+          "explanation": "Manizales: the center of the Zona Cafetera offers the opportunity to visit Los Nevados National Park and to live the coffee plantation experience"
+        },
+        {
+          "id": "colombia_q06",
+          "question": "Which destination is described this way: the City of Eternal Spring and capital of the Antioquia department is famous for having a large textile industry, which produces top-quality clothing that is sent all over the world. It's also the birthplace of master painter Fernando Botero, so it houses the great majority of his works",
+          "options": [
+            "Popayán",
+            "Medellín",
+            "Santa Marta",
+            "Amacayacu National Park"
+          ],
+          "correct_index": 1,
+          "explanation": "Medellín: the City of Eternal Spring and capital of the Antioquia department is famous for having a large textile industry, which produces top-quality clothing that is sent all over the world. It's also the birthplace of master painter Fernando Botero, so it houses the great majority of his works"
+        },
+        {
+          "id": "colombia_q07",
+          "question": "Which destination is described this way: the lovely city, capital of the Risaralda department, and major city of the coffee region – modern, commercial, and touristic. The famous \"naked Bolívar\" monument and the Matecaña Zoo are here. Very near to Santa Rosa hot water springs and the National Park of \"Los Nevados\"",
+          "options": [
+            "Popayán",
+            "Amacayacu National Park",
+            "Pereira",
+            "Catedral de Sal"
+          ],
+          "correct_index": 2,
+          "explanation": "Pereira: the lovely city, capital of the Risaralda department, and major city of the coffee region – modern, commercial, and touristic. The famous \"naked Bolívar\" monument and the Matecaña Zoo are here. Very near to Santa Rosa hot water springs and the National Park of \"Los Nevados\""
+        },
+        {
+          "id": "colombia_q08",
+          "question": "Which destination is described this way: this beautiful, white-washed city is Colombia's religious center. Home to the second largest Easter festival in the world (after Seville, Spain), this town has contributed more Colombian presidents than any other. Bordered by the Puracé National Park and gateway to the archeological sites of San Agustín and Tierra Dentro in nearby Huilla",
+          "options": [
+            "Santa Marta",
+            "Amacayacu National Park",
+            "Ciudad Perdida de Teyuni",
+            "Popayán"
+          ],
+          "correct_index": 3,
+          "explanation": "Popayán: this beautiful, white-washed city is Colombia's religious center. Home to the second largest Easter festival in the world (after Seville, Spain), this town has contributed more Colombian presidents than any other. Bordered by the Puracé National Park and gateway to the archeological sites of San Agustín and Tierra Dentro in nearby Huilla"
+        },
+        {
+          "id": "colombia_q09",
+          "question": "Which destination is described this way: a popular base for adventure tourism in the beautiful areas surrounding, and unique in the sense that it offers you beautiful beaches one day, and the next one a walk to the foothill of a snowy mountain, the Sierra Nevada de Santa Marta, the highest in the country",
+          "options": [
+            "Santa Marta",
+            "Amacayacu National Park",
+            "Catedral de Sal",
+            "Ciudad Perdida de Teyuni"
+          ],
+          "correct_index": 0,
+          "explanation": "Santa Marta: a popular base for adventure tourism in the beautiful areas surrounding, and unique in the sense that it offers you beautiful beaches one day, and the next one a walk to the foothill of a snowy mountain, the Sierra Nevada de Santa Marta, the highest in the country"
+        },
+        {
+          "id": "colombia_q10",
+          "question": "Which destination is described this way: Far, far from civilization in the Amazon rainforest, a huge national park explorable via boat, full of strange monkey-infested islands and pink dolphins",
+          "options": [
+            "Ciudad Perdida de Teyuni",
+            "Amacayacu National Park",
+            "Bogotá",
+            "Barranquilla"
+          ],
+          "correct_index": 1,
+          "explanation": "Amacayacu National Park: Far, far from civilization in the Amazon rainforest, a huge national park explorable via boat, full of strange monkey-infested islands and pink dolphins"
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "id": "fact_01",
+      "topic": "Country context",
+      "fact": "Colombia is the only country in South America with coastlines on both the North Pacific Ocean and Caribbean Sea, and it has the second-most biodiversity in the world. Lying to the south of Panama , Colombia controls the land access between Central and South America. With Panama to the north, Colombia is surrounded by Venezuela to the east, Brazil to the southeast, and Ecuador and Peru to the"
+    },
+    {
+      "id": "fact_02",
+      "topic": "Country context",
+      "fact": "Traveling in Colombia is definitely worthwhile. From Bogotá, with a temperate climate 2,600 m (8,530 ft) above sea level and at a constant temperature of 19°C, a drive of one or two hours north, south, east or west can take you to landscapes which are as diverse as they are beautiful. To historic city centres and towns, modern and energetic party cities, oriental plains which stretch out far"
+    },
+    {
+      "id": "fact_03",
+      "topic": "Country context",
+      "fact": "Take your pick, really. Colombia is an equatorial country with amazing variance in altitude, so it's going to be whatever temperature you like best all year long somewhere! The climate is tropical along the coast, eastern plains, and Amazon; cold in the highlands with periodic droughts. Lacking the usual seasons, Colombians normally refer to rainy seasons as winter—but the differences in terrain"
+    },
+    {
+      "id": "fact_04",
+      "topic": "Country context",
+      "fact": "The one downside to all this climactic diversity, though, is that you'll have to bring a fair amount of different clothes if you plan to travel extensively. Cities in the center like Bogotá and those to the north in Boyacá can reach temperatures below 0°C, so bring a coat. Some mountains are also covered in snow year-long. Cities along the Caribbean coast like Cartagena , Barranquilla , and Santa"
+    },
+    {
+      "id": "fact_05",
+      "topic": "Country context",
+      "fact": "Flat coastal lowlands, central highlands, high Andes Mountains, eastern lowland plains, dense Amazonian jungles, and coastal shorelines and islands"
+    },
+    {
+      "id": "fact_06",
+      "topic": "Country context",
+      "fact": "Natural hazards : highlands subject to volcanic eruptions; occasional earthquakes. A volcanic disaster occurred in Armero, 1985. 25,000 people were buried by lahars (volcanic mudflows) that the Nevado del Ruiz produced"
+    },
+    {
+      "id": "fact_07",
+      "topic": "Country context",
+      "fact": "Highest point : Pico Cristobal Colon 5,775 m (18,950 ft) of the Sierra Nevada de Santa Marta. The mountain is part of the world's highest coastal range. Nearby Pico Simon Bolivar has the same elevation"
+    },
+    {
+      "id": "fact_08",
+      "topic": "Country context",
+      "fact": "Coastal areas : With coastline on the Caribbean Sea as well as the Pacific Ocean, Colombia has a sandy beaches (like in Santa Marta as well as rocky shorelines. Additionally, the country has islands in the Caribbean and in the Pacific"
+    }
+  ],
+  "hotels": [
+    {
+      "id": "base_bogota",
+      "name": "Suggested base area: Bogotá",
+      "neighborhood": "Bogotá",
+      "tier": "Area suggestion, not a hotel listing",
+      "price_night": "Rates and availability vary by property; check providers directly.",
+      "description": "Bogotá is one of the guide-listed cities to consider as a base. Compare location, transport and current reviews.",
+      "tips": "Verify current prices and availability with the property or booking provider."
+    },
+    {
+      "id": "base_barranquilla",
+      "name": "Suggested base area: Barranquilla",
+      "neighborhood": "Barranquilla",
+      "tier": "Area suggestion, not a hotel listing",
+      "price_night": "Rates and availability vary by property; check providers directly.",
+      "description": "Barranquilla is one of the guide-listed cities to consider as a base. Compare location, transport and current reviews.",
+      "tips": "Verify current prices and availability with the property or booking provider."
+    },
+    {
+      "id": "base_cali",
+      "name": "Suggested base area: Cali",
+      "neighborhood": "Cali",
+      "tier": "Area suggestion, not a hotel listing",
+      "price_night": "Rates and availability vary by property; check providers directly.",
+      "description": "Cali is one of the guide-listed cities to consider as a base. Compare location, transport and current reviews.",
+      "tips": "Verify current prices and availability with the property or booking provider."
+    }
+  ],
+  "airports": [],
+  "content_sources": [
+    {
+      "id": "wikivoyage_country",
+      "title": "Wikivoyage: Colombia country guide and revision history",
+      "publisher": "Wikivoyage contributors",
+      "url": "https://en.wikivoyage.org/wiki/Colombia",
+      "history_url": "https://en.wikivoyage.org/w/index.php?title=Colombia&action=history",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "changes_made": "Selected entries and descriptions were shortened and structured into an offline guide.",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "wikivoyage_phrasebook",
+      "title": "Wikivoyage phrasebook: Spanish phrasebook",
+      "publisher": "Wikivoyage contributors",
+      "url": "https://en.wikivoyage.org/wiki/Spanish_phrasebook",
+      "history_url": "https://en.wikivoyage.org/w/index.php?title=Spanish_phrasebook&action=history",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "changes_made": "Selected phrasebook entries were shortened and structured for offline use.",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "image_bogota",
+      "title": "Wikimedia Commons image: La vegetación de Bogotá.jpg",
+      "publisher": "Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:La_vegetaci%C3%B3n_de_Bogot%C3%A1.jpg",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "country_metadata_reference",
+      "title": "CountryInfo and pycountry reference data",
+      "publisher": "CountryInfo contributors; pycountry contributors",
+      "url": "https://github.com/porimol/countryinfo",
+      "history_url": "https://github.com/porimol/countryinfo/commits/main",
+      "license": "CountryInfo MIT; ISO reference values from pycountry",
+      "changes_made": "Country currency code, language code and timezone fields copied from packaged reference data; confirm before travel."
+    }
+  ]
+}

@@ -1,0 +1,836 @@
+{
+  "manifest": {
+    "package_id": "norway_no_v1",
+    "destination_id": "norway",
+    "name": "Norway",
+    "country": "Norway",
+    "version": 3,
+    "schema_version": "1.0.0",
+    "created_at": "2026-12-10T00:00:00Z",
+    "size_bytes": 122880,
+    "checksum_sha256": "e89e7786097ac32fb7c608056972b1db7f6e1fdc7a804a5b13c158092dc9b315",
+    "checksum_file": "norway_no_v1.sqlite",
+    "coverage_scope": "country",
+    "capabilities": {
+      "offline_fts": true,
+      "offline_maps": true,
+      "audio_phrases": false
+    }
+  },
+  "overview": {
+    "tagline": "Fjord cities, mountain routes and Arctic coastal communities.",
+    "summary": "Country-level starter guide to mainland Norway, from Oslo and western fjords to northern Norway. Long distances, ferries, weather and seasons affect travel. Svalbard has separate Arctic conditions and is not detailed here. Respect Sámi communities and seek Sámi-led sources for Sámi experiences.",
+    "currency": {
+      "name": "Norwegian krone",
+      "code": "NOK",
+      "symbol": "kr",
+      "tipping_culture": "Tipping is optional; service is generally included."
+    },
+    "language": "Norwegian has Bokmål and Nynorsk written standards. Sámi languages are official in designated areas. Phrases use common Bokmål.",
+    "timezone": "Central European Time with seasonal daylight saving.",
+    "emergency_numbers": {
+      "national_emergency": "112 Police; 110 Fire; 113 Ambulance",
+      "note": "Call the relevant number for urgent emergencies."
+    },
+    "getting_around": "Rail, bus, coastal ferries and boats connect regions. Mountain roads and trails are affected by weather and season; check official operator and road notices.",
+    "travel_permits": "Entry rules depend on nationality; check current Norwegian and Schengen guidance. Follow official road, trail, park and fjord safety information.",
+    "cultural_dos_and_donts": {
+      "dos": [
+        "Check weather, trail and road conditions before outdoor trips.",
+        "Use marked paths and carry suitable clothing.",
+        "Respect private property and leave no trace.",
+        "Seek Sámi-led sources and follow local cultural guidance."
+      ],
+      "donts": [
+        "Do not assume a marked route is safe in poor weather.",
+        "Do not disturb wildlife or reindeer.",
+        "Do not rely on old ferry, road or seasonal schedules."
+      ]
+    }
+  },
+  "landmarks": [
+    {
+      "id": "no_oslo",
+      "name": "Oslo",
+      "category": "Capital city",
+      "description": "Capital with museums, waterfront public spaces and transit connections.",
+      "neighborhood": "Oslo",
+      "coordinates": {
+        "lat": 59.913,
+        "lng": 10.752
+      },
+      "estimated_duration_hours": 4,
+      "tips": [
+        "Check current weather, route, transport and seasonal access.",
+        "Use marked paths and follow local safety notices."
+      ],
+      "tags": [
+        "Oslo",
+        "Capital city"
+      ],
+      "source_id": "tourism",
+      "image_asset": "assets/packages/guides/norway/images/no_oslo.webp",
+      "image_author": "Jørn Eriksson",
+      "image_license": "CC BY 2.0",
+      "image_license_url": "https://creativecommons.org/licenses/by/2.0",
+      "image_source_url": "https://commons.wikimedia.org/wiki/File:Oslo_at_night.jpg",
+      "image_credit": "Jørn Eriksson, CC BY 2.0; “Oslo at night.jpg” — https://commons.wikimedia.org/wiki/File:Oslo_at_night.jpg; license: https://creativecommons.org/licenses/by/2.0"
+    },
+    {
+      "id": "no_bryggen",
+      "name": "Bryggen",
+      "category": "UNESCO wharf",
+      "description": "Historic wooden commercial buildings on Bergen’s harbour.",
+      "neighborhood": "Bergen",
+      "coordinates": {
+        "lat": 60.397,
+        "lng": 5.324
+      },
+      "estimated_duration_hours": 4,
+      "tips": [
+        "Check current weather, route, transport and seasonal access.",
+        "Use marked paths and follow local safety notices."
+      ],
+      "tags": [
+        "Bergen",
+        "UNESCO wharf"
+      ],
+      "source_id": "unesco"
+    },
+    {
+      "id": "no_geirangerfjord",
+      "name": "Geirangerfjord",
+      "category": "Fjord landscape",
+      "description": "Western fjord with villages, viewpoints and seasonal boat routes.",
+      "neighborhood": "Møre og Romsdal",
+      "coordinates": {
+        "lat": 62.1,
+        "lng": 7.2
+      },
+      "estimated_duration_hours": 4,
+      "tips": [
+        "Check current weather, route, transport and seasonal access.",
+        "Use marked paths and follow local safety notices."
+      ],
+      "tags": [
+        "Møre og Romsdal",
+        "Fjord landscape"
+      ],
+      "source_id": "unesco"
+    },
+    {
+      "id": "no_naeroyfjord",
+      "name": "Nærøyfjord",
+      "category": "UNESCO fjord",
+      "description": "Narrow branch of Sognefjord within the West Norwegian Fjords property.",
+      "neighborhood": "Vestland",
+      "coordinates": {
+        "lat": 60.95,
+        "lng": 6.85
+      },
+      "estimated_duration_hours": 4,
+      "tips": [
+        "Check current weather, route, transport and seasonal access.",
+        "Use marked paths and follow local safety notices."
+      ],
+      "tags": [
+        "Vestland",
+        "UNESCO fjord"
+      ],
+      "source_id": "unesco"
+    },
+    {
+      "id": "no_lofoten",
+      "name": "Lofoten Islands",
+      "category": "Arctic island region",
+      "description": "Fishing villages, beaches and mountain scenery in northern Norway.",
+      "neighborhood": "Nordland",
+      "coordinates": {
+        "lat": 68.2,
+        "lng": 13.8
+      },
+      "estimated_duration_hours": 4,
+      "tips": [
+        "Check current weather, route, transport and seasonal access.",
+        "Use marked paths and follow local safety notices."
+      ],
+      "tags": [
+        "Nordland",
+        "Arctic island region"
+      ],
+      "source_id": "tourism"
+    },
+    {
+      "id": "no_tromso",
+      "name": "Tromsø",
+      "category": "Arctic city",
+      "description": "Northern city and base for seasonal coastal and Arctic activities.",
+      "neighborhood": "Troms",
+      "coordinates": {
+        "lat": 69.649,
+        "lng": 18.956
+      },
+      "estimated_duration_hours": 4,
+      "tips": [
+        "Check current weather, route, transport and seasonal access.",
+        "Use marked paths and follow local safety notices."
+      ],
+      "tags": [
+        "Troms",
+        "Arctic city"
+      ],
+      "source_id": "tourism"
+    },
+    {
+      "id": "no_nidaros",
+      "name": "Nidaros Cathedral",
+      "category": "Medieval cathedral",
+      "description": "Gothic cathedral in Trondheim associated with St. Olav.",
+      "neighborhood": "Trøndelag",
+      "coordinates": {
+        "lat": 63.427,
+        "lng": 10.396
+      },
+      "estimated_duration_hours": 4,
+      "tips": [
+        "Check current weather, route, transport and seasonal access.",
+        "Use marked paths and follow local safety notices."
+      ],
+      "tags": [
+        "Trøndelag",
+        "Medieval cathedral"
+      ],
+      "source_id": "tourism"
+    },
+    {
+      "id": "no_preikestolen",
+      "name": "Preikestolen",
+      "category": "Hiking viewpoint",
+      "description": "Cliff-top viewpoint above Lysefjord reached by a demanding marked hike.",
+      "neighborhood": "Rogaland",
+      "coordinates": {
+        "lat": 58.986,
+        "lng": 6.19
+      },
+      "estimated_duration_hours": 4,
+      "tips": [
+        "Check current weather, route, transport and seasonal access.",
+        "Use marked paths and follow local safety notices."
+      ],
+      "tags": [
+        "Rogaland",
+        "Hiking viewpoint"
+      ],
+      "source_id": "tourism"
+    },
+    {
+      "id": "no_alta",
+      "name": "Rock Art of Alta",
+      "category": "UNESCO archaeological site",
+      "description": "Prehistoric rock carvings and painted sites in northern Norway.",
+      "neighborhood": "Finnmark",
+      "coordinates": {
+        "lat": 69.945,
+        "lng": 23.19
+      },
+      "estimated_duration_hours": 4,
+      "tips": [
+        "Check current weather, route, transport and seasonal access.",
+        "Use marked paths and follow local safety notices."
+      ],
+      "tags": [
+        "Finnmark",
+        "UNESCO archaeological site"
+      ],
+      "source_id": "unesco"
+    },
+    {
+      "id": "no_roros",
+      "name": "Røros Mining Town",
+      "category": "UNESCO historic town",
+      "description": "Historic mining settlement with preserved wooden architecture.",
+      "neighborhood": "Trøndelag",
+      "coordinates": {
+        "lat": 62.574,
+        "lng": 11.384
+      },
+      "estimated_duration_hours": 4,
+      "tips": [
+        "Check current weather, route, transport and seasonal access.",
+        "Use marked paths and follow local safety notices."
+      ],
+      "tags": [
+        "Trøndelag",
+        "UNESCO historic town"
+      ],
+      "source_id": "unesco"
+    },
+    {
+      "id": "no_flam",
+      "name": "Flåm and Aurlandsfjord",
+      "category": "Fjord village",
+      "description": "Village and transport hub for fjord and mountain journeys.",
+      "neighborhood": "Vestland",
+      "coordinates": {
+        "lat": 60.863,
+        "lng": 7.114
+      },
+      "estimated_duration_hours": 4,
+      "tips": [
+        "Check current weather, route, transport and seasonal access.",
+        "Use marked paths and follow local safety notices."
+      ],
+      "tags": [
+        "Vestland",
+        "Fjord village"
+      ],
+      "source_id": "tourism"
+    },
+    {
+      "id": "no_stavanger",
+      "name": "Stavanger old town",
+      "category": "Historic city",
+      "description": "Coastal city and gateway to nearby fjords and hiking areas.",
+      "neighborhood": "Rogaland",
+      "coordinates": {
+        "lat": 58.97,
+        "lng": 5.734
+      },
+      "estimated_duration_hours": 4,
+      "tips": [
+        "Check current weather, route, transport and seasonal access.",
+        "Use marked paths and follow local safety notices."
+      ],
+      "tags": [
+        "Rogaland",
+        "Historic city"
+      ],
+      "source_id": "tourism"
+    }
+  ],
+  "foods": [
+    {
+      "id": "no_brunost",
+      "name": "Brunost",
+      "category": "Cheese",
+      "description": "Sweet brown whey cheese, sliced onto bread or waffles.",
+      "where_to_try": "Cafés and grocery stores",
+      "dietary_notes": "Contains dairy; varieties may use cow or goat milk.",
+      "source_id": "food",
+      "image_asset": "assets/packages/guides/norway/images/no_brunost.webp",
+      "image_author": "Wikimedia Commons contributor",
+      "image_license": "CC BY-SA 3.0",
+      "image_license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "image_source_url": "https://commons.wikimedia.org/wiki/File:Brunost.jpg",
+      "image_credit": "Wikimedia Commons contributor, CC BY-SA 3.0; “Brunost.jpg” — https://commons.wikimedia.org/wiki/File:Brunost.jpg; license: http://creativecommons.org/licenses/by-sa/3.0/"
+    },
+    {
+      "id": "no_vafler",
+      "name": "Norwegian waffles",
+      "category": "Pastry",
+      "description": "Soft heart-shaped waffles served with toppings such as brown cheese or jam.",
+      "where_to_try": "Cafés and mountain lodges",
+      "dietary_notes": "Often contains wheat, egg and dairy.",
+      "source_id": "food"
+    },
+    {
+      "id": "no_skrei",
+      "name": "Skrei",
+      "category": "Seasonal fish",
+      "description": "Seasonal migratory Atlantic cod prepared in regional ways.",
+      "where_to_try": "Northern coastal restaurants",
+      "dietary_notes": "Contains fish; availability is seasonal.",
+      "source_id": "food"
+    },
+    {
+      "id": "no_salmon",
+      "name": "Norwegian salmon",
+      "category": "Fish",
+      "description": "Salmon served fresh, smoked or cured in many dishes.",
+      "where_to_try": "Markets and restaurants",
+      "dietary_notes": "Contains fish; preparation varies.",
+      "source_id": "food"
+    },
+    {
+      "id": "no_farikal",
+      "name": "Fårikål",
+      "category": "Lamb stew",
+      "description": "Slow-cooked lamb and cabbage, a traditional Norwegian dish.",
+      "where_to_try": "Home-style restaurants",
+      "dietary_notes": "Contains lamb; stock and accompaniments vary.",
+      "source_id": "food"
+    },
+    {
+      "id": "no_raspeballer",
+      "name": "Raspeballer",
+      "category": "Potato dumpling",
+      "description": "Regional potato dumplings served with varied accompaniments.",
+      "where_to_try": "Traditional restaurants",
+      "dietary_notes": "May contain wheat and meat or dairy sides.",
+      "source_id": "food"
+    },
+    {
+      "id": "no_fenalar",
+      "name": "Fenalår",
+      "category": "Cured meat",
+      "description": "Salted and dried leg of lamb.",
+      "where_to_try": "Delis and regional food shops",
+      "dietary_notes": "Contains lamb.",
+      "source_id": "food"
+    },
+    {
+      "id": "no_lefse",
+      "name": "Lefse",
+      "category": "Flatbread",
+      "description": "Soft flatbread with regional styles and sweet or savory fillings.",
+      "where_to_try": "Bakeries and markets",
+      "dietary_notes": "Ingredients vary; may contain wheat or dairy.",
+      "source_id": "food"
+    },
+    {
+      "id": "no_fish_soup",
+      "name": "Bergen fish soup",
+      "category": "Soup",
+      "description": "Creamy fish soup associated with Bergen, with local variations.",
+      "where_to_try": "Bergen restaurants",
+      "dietary_notes": "Contains fish and usually dairy.",
+      "source_id": "food"
+    },
+    {
+      "id": "no_multer",
+      "name": "Cloudberries",
+      "category": "Berry dessert",
+      "description": "Golden Arctic berries served fresh or preserved, often with cream.",
+      "where_to_try": "Seasonal northern menus",
+      "dietary_notes": "Seasonal; desserts may contain dairy.",
+      "source_id": "food"
+    }
+  ],
+  "phrases": [
+    {
+      "id": "no_phrase_01",
+      "category": "Norwegian Bokmål",
+      "english": "Hello",
+      "translated": "Hei",
+      "phonetic": "",
+      "context_tip": "Common greeting."
+    },
+    {
+      "id": "no_phrase_02",
+      "category": "Norwegian Bokmål",
+      "english": "Good morning",
+      "translated": "God morgen",
+      "phonetic": "",
+      "context_tip": "Morning greeting."
+    },
+    {
+      "id": "no_phrase_03",
+      "category": "Norwegian Bokmål",
+      "english": "Goodbye",
+      "translated": "Ha det",
+      "phonetic": "",
+      "context_tip": "Informal farewell."
+    },
+    {
+      "id": "no_phrase_04",
+      "category": "Norwegian Bokmål",
+      "english": "Thank you",
+      "translated": "Takk",
+      "phonetic": "",
+      "context_tip": "Common thanks."
+    },
+    {
+      "id": "no_phrase_05",
+      "category": "Norwegian Bokmål",
+      "english": "Please / you’re welcome",
+      "translated": "Vær så snill / bare hyggelig",
+      "phonetic": "",
+      "context_tip": "Wording depends on context."
+    },
+    {
+      "id": "no_phrase_06",
+      "category": "Norwegian Bokmål",
+      "english": "Excuse me",
+      "translated": "Unnskyld",
+      "phonetic": "",
+      "context_tip": "Get attention or apologize."
+    },
+    {
+      "id": "no_phrase_07",
+      "category": "Norwegian Bokmål",
+      "english": "Do you speak English?",
+      "translated": "Snakker du engelsk?",
+      "phonetic": "",
+      "context_tip": "Availability varies."
+    },
+    {
+      "id": "no_phrase_08",
+      "category": "Norwegian Bokmål",
+      "english": "Where is the station?",
+      "translated": "Hvor er stasjonen?",
+      "phonetic": "",
+      "context_tip": "Ask for directions."
+    },
+    {
+      "id": "no_phrase_09",
+      "category": "Norwegian Bokmål",
+      "english": "Where is the toilet?",
+      "translated": "Hvor er toalettet?",
+      "phonetic": "",
+      "context_tip": "Useful at a venue."
+    },
+    {
+      "id": "no_phrase_10",
+      "category": "Norwegian Bokmål",
+      "english": "Could I have the menu?",
+      "translated": "Kan jeg få menyen?",
+      "phonetic": "",
+      "context_tip": "Restaurant request."
+    },
+    {
+      "id": "no_phrase_11",
+      "category": "Norwegian Bokmål",
+      "english": "Does this contain nuts?",
+      "translated": "Inneholder dette nøtter?",
+      "phonetic": "",
+      "context_tip": "Name allergy and ask about cross-contact."
+    },
+    {
+      "id": "no_phrase_12",
+      "category": "Norwegian Bokmål",
+      "english": "I need help",
+      "translated": "Jeg trenger hjelp",
+      "phonetic": "",
+      "context_tip": "Call the relevant emergency number."
+    }
+  ],
+  "facts": [
+    {
+      "id": "no_fact_01",
+      "topic": "Geography",
+      "fact": "Norway spans southern cities, fjords and Arctic regions; travel distances are long."
+    },
+    {
+      "id": "no_fact_02",
+      "topic": "Emergency",
+      "fact": "112 is police, 110 fire and 113 ambulance."
+    },
+    {
+      "id": "no_fact_03",
+      "topic": "Language",
+      "fact": "Norwegian uses Bokmål and Nynorsk standards; Sámi languages are official in designated areas."
+    },
+    {
+      "id": "no_fact_04",
+      "topic": "Currency",
+      "fact": "Norway uses NOK."
+    },
+    {
+      "id": "no_fact_05",
+      "topic": "Fjords",
+      "fact": "Fjord journeys can combine ferries, buses, trains and seasonal roads."
+    },
+    {
+      "id": "no_fact_06",
+      "topic": "Safety",
+      "fact": "Mountain weather and trail conditions can change quickly."
+    },
+    {
+      "id": "no_fact_07",
+      "topic": "Food",
+      "fact": "Seafood, cured foods and regional dishes vary by season."
+    },
+    {
+      "id": "no_fact_08",
+      "topic": "Sámi",
+      "fact": "Sámi are Indigenous peoples of Sápmi with diverse communities and traditions."
+    }
+  ],
+  "hotels": [
+    {
+      "id": "no_area_1",
+      "name": "Oslo and East Norway",
+      "neighborhood": "Oslo and East Norway",
+      "tier": "Area guide",
+      "price_night": "Compare current rates with providers",
+      "rating": null,
+      "airport_distance": "Confirm route and journey time for the exact address",
+      "nearest_transit": "Check current local operator information",
+      "description": "Capital museums and eastern rail connections.",
+      "tips": "Check venue and transit notices."
+    },
+    {
+      "id": "no_area_2",
+      "name": "Bergen and Fjord Norway",
+      "neighborhood": "Bergen and Fjord Norway",
+      "tier": "Area guide",
+      "price_night": "Compare current rates with providers",
+      "rating": null,
+      "airport_distance": "Confirm route and journey time for the exact address",
+      "nearest_transit": "Check current local operator information",
+      "description": "Harbour heritage and western fjord gateways.",
+      "tips": "Book seasonal ferry connections."
+    },
+    {
+      "id": "no_area_3",
+      "name": "Lofoten and the North",
+      "neighborhood": "Lofoten and the North",
+      "tier": "Area guide",
+      "price_night": "Compare current rates with providers",
+      "rating": null,
+      "airport_distance": "Confirm route and journey time for the exact address",
+      "nearest_transit": "Check current local operator information",
+      "description": "Arctic islands and coastal communities.",
+      "tips": "Plan long distances and weather."
+    },
+    {
+      "id": "no_area_4",
+      "name": "Trondheim and Trøndelag",
+      "neighborhood": "Trondheim and Trøndelag",
+      "tier": "Area guide",
+      "price_night": "Compare current rates with providers",
+      "rating": null,
+      "airport_distance": "Confirm route and journey time for the exact address",
+      "nearest_transit": "Check current local operator information",
+      "description": "Historic city and inland routes.",
+      "tips": "Verify seasonal transit and attraction schedules."
+    }
+  ],
+  "airports": [
+    {
+      "id": "no_air_osl",
+      "name": "Oslo Airport",
+      "code": "OSL",
+      "distance_to_center": "Rail links Oslo; confirm journey time.",
+      "express_train": "Check current rail schedules.",
+      "taxi_estimate": "Use official ranks or licensed providers; confirm fare and destination.",
+      "arrival_tips": "Confirm terminal and city-bound service."
+    },
+    {
+      "id": "no_air_bgo",
+      "name": "Bergen Airport",
+      "code": "BGO",
+      "distance_to_center": "Route time varies by mode.",
+      "express_train": "Check current light rail and coach information.",
+      "taxi_estimate": "Use official ranks or licensed providers; confirm fare and destination.",
+      "arrival_tips": "Confirm city-bound route."
+    },
+    {
+      "id": "no_air_tos",
+      "name": "Tromsø Airport",
+      "code": "TOS",
+      "distance_to_center": "Near the city; confirm route and conditions.",
+      "express_train": "Check current local bus schedule.",
+      "taxi_estimate": "Use official ranks or licensed providers; confirm fare and destination.",
+      "arrival_tips": "Check winter conditions and transit."
+    },
+    {
+      "id": "no_air_trd",
+      "name": "Trondheim Airport",
+      "code": "TRD",
+      "distance_to_center": "Outside city centre; confirm route.",
+      "express_train": "Check current rail and airport bus.",
+      "taxi_estimate": "Use official ranks or licensed providers; confirm fare and destination.",
+      "arrival_tips": "Verify onward transport."
+    }
+  ],
+  "content_sources": [
+    {
+      "id": "tourism",
+      "title": "Visit Norway: Places to go",
+      "url": "https://www.visitnorway.com/places-to-go/",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "food",
+      "title": "Visit Norway: Norwegian cuisine",
+      "url": "https://www.visitnorway.com/things-to-do/food-and-drink/cuisine/",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "unesco",
+      "title": "UNESCO: Norway",
+      "url": "https://whc.unesco.org/en/statesparties/no/",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "emergency",
+      "title": "Norwegian Police: Emergency numbers",
+      "url": "https://www.politiet.no/en/english/contact-the-police/emergency-numbers/",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "roads",
+      "title": "Norwegian Public Roads Administration",
+      "url": "https://www.vegvesen.no/en/traffic-information/",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "image_no_oslo",
+      "title": "Wikimedia Commons image: Oslo at night.jpg",
+      "publisher": "Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:Oslo_at_night.jpg",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "image_no_brunost",
+      "title": "Wikimedia Commons image: Brunost.jpg",
+      "publisher": "Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:Brunost.jpg",
+      "checked_on": "2026-12-10"
+    }
+  ],
+  "quizzes": [
+    {
+      "id": "norway_travel_quiz_v1",
+      "title": "Norway Places, Food & Travel Basics",
+      "difficulty": "medium",
+      "questions": [
+        {
+          "id": "no_q01",
+          "question": "What number reaches Norwegian police?",
+          "options": [
+            "112",
+            "911",
+            "999",
+            "111"
+          ],
+          "correct_index": 0,
+          "explanation": "112 reaches police; 110 is fire and 113 ambulance."
+        },
+        {
+          "id": "no_q02",
+          "question": "Which city is Norway’s capital?",
+          "options": [
+            "Bergen",
+            "Oslo",
+            "Tromsø",
+            "Trondheim"
+          ],
+          "correct_index": 1,
+          "explanation": "Oslo is the capital."
+        },
+        {
+          "id": "no_q03",
+          "question": "What is brunost?",
+          "options": [
+            "Berry",
+            "Fish soup",
+            "Sweet brown whey cheese",
+            "Dumpling"
+          ],
+          "correct_index": 2,
+          "explanation": "Brunost is a sweet brown cheese."
+        },
+        {
+          "id": "no_q04",
+          "question": "What should hikers check before a mountain trip?",
+          "options": [
+            "Photos online",
+            "Only an old forecast",
+            "Nothing",
+            "Current weather and route conditions"
+          ],
+          "correct_index": 3,
+          "explanation": "Mountain conditions can change quickly."
+        },
+        {
+          "id": "no_q05",
+          "question": "Where is Bryggen?",
+          "options": [
+            "Bergen",
+            "Oslo",
+            "Alta",
+            "Røros"
+          ],
+          "correct_index": 0,
+          "explanation": "Bryggen is the historic wharf in Bergen."
+        },
+        {
+          "id": "no_q06",
+          "question": "What does “Takk” mean?",
+          "options": [
+            "Goodbye",
+            "Thank you",
+            "Station",
+            "Excuse me"
+          ],
+          "correct_index": 1,
+          "explanation": "Takk means thank you."
+        },
+        {
+          "id": "no_q07",
+          "question": "Are northern lights guaranteed?",
+          "options": [
+            "Only in summer",
+            "Yes, every night",
+            "No, they are a natural phenomenon",
+            "They are city lights"
+          ],
+          "correct_index": 2,
+          "explanation": "Aurora sightings depend on conditions."
+        },
+        {
+          "id": "no_q08",
+          "question": "What is fårikål?",
+          "options": [
+            "Cod",
+            "Cheese",
+            "Flatbread",
+            "Lamb and cabbage stew"
+          ],
+          "correct_index": 3,
+          "explanation": "Fårikål is a traditional stew."
+        },
+        {
+          "id": "no_q09",
+          "question": "How should visitors approach Sámi culture?",
+          "options": [
+            "Use Sámi-led sources and local guidance",
+            "Photograph without asking",
+            "Treat traditions as costumes",
+            "Disturb reindeer"
+          ],
+          "correct_index": 0,
+          "explanation": "Respect community guidance."
+        },
+        {
+          "id": "no_q10",
+          "question": "What does “Ha det” mean?",
+          "options": [
+            "Please",
+            "Goodbye",
+            "Station",
+            "Thank you"
+          ],
+          "correct_index": 1,
+          "explanation": "Ha det is a common farewell."
+        },
+        {
+          "id": "no_q11",
+          "question": "Why plan fjord ferry connections?",
+          "options": [
+            "No ferries operate",
+            "Ferries run every minute",
+            "Routes and schedules vary",
+            "All fjords have roads"
+          ],
+          "correct_index": 2,
+          "explanation": "Ferries are part of many journeys."
+        },
+        {
+          "id": "no_q12",
+          "question": "What should you do at Alta rock art?",
+          "options": [
+            "Leave marked routes",
+            "Climb the panels",
+            "Make rubbings",
+            "Stay on paths and do not touch carvings"
+          ],
+          "correct_index": 3,
+          "explanation": "The protected carvings are fragile."
+        }
+      ]
+    }
+  ]
+}

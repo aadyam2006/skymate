@@ -1,0 +1,871 @@
+{
+  "manifest": {
+    "package_id": "spain_es_v1",
+    "destination_id": "spain",
+    "name": "Spain",
+    "country": "Spain",
+    "version": 3,
+    "schema_version": "1.0.0",
+    "created_at": "2026-12-10T00:00:00Z",
+    "size_bytes": 131072,
+    "checksum_sha256": "fe6f7faf38377bcc28941b4f2210750ee4284152fac2f4d30dd436bbb10a3ee0",
+    "checksum_file": "spain_es_v1.sqlite",
+    "capabilities": {
+      "offline_fts": true,
+      "offline_maps": true,
+      "audio_phrases": false
+    },
+    "coverage_scope": "country"
+  },
+  "overview": {
+    "tagline": "Historic cities, mountain and island landscapes, and richly varied regional traditions.",
+    "summary": "This country-level guide samples destinations and dishes across Spain. Spain has 17 autonomous communities and two autonomous cities; local culture, language, food and access rules vary. Check official attraction tickets, transport, trail conditions and regional guidance before each trip.",
+    "currency": {
+      "name": "Euro",
+      "code": "EUR",
+      "symbol": "€",
+      "tipping_culture": "Tipping is discretionary and customs vary by venue and region. Check the bill for service charges; there is no fixed percentage required everywhere."
+    },
+    "language": "Spanish (Castilian) is official throughout Spain. Catalan, Galician, Basque and Valencian are co-official in their respective autonomous regions. This phrase list is Castilian Spanish; use local language forms where appropriate.",
+    "timezone": "Mainland Spain and the Balearic Islands generally use Central European Time (UTC+1) and summer time (UTC+2); the Canary Islands are one hour behind. Confirm local time for travel.",
+    "emergency_numbers": {
+      "national_emergency": "112 (free, nationwide; health, fire, police and other emergencies)"
+    },
+    "getting_around": "Spain has high-speed rail, regional rail, buses, metros and domestic flights. Check current operator timetables, stations and fares; island and rural trips may need extra planning.",
+    "travel_permits": "Entry and visa requirements depend on nationality, passport and trip length; check current Spanish government and Schengen guidance before booking. Popular venues and protected natural areas can require timed tickets, permits or guided entry.",
+    "cultural_dos_and_donts": {
+      "dos": [
+        "Use a polite greeting when entering a small shop or asking for help.",
+        "Check local languages and cultural customs in the autonomous region you visit.",
+        "Book timed-entry attractions and popular park tours through official channels.",
+        "Ask before photographing people, religious services or private property.",
+        "Plan for regional schedules, long distances and local transport connections."
+      ],
+      "donts": [
+        "Do not assume every region uses the same language or customs.",
+        "Do not enter closed trails or protected areas outside the posted rules.",
+        "Do not rely on old ticket prices, transit screenshots or opening hours.",
+        "Do not treat every tapas bar as offering the same portion size or ordering custom.",
+        "Do not leave valuables unattended in crowded areas; follow current local advice."
+      ]
+    }
+  },
+  "landmarks": [
+    {
+      "id": "alhambra",
+      "name": "Alhambra",
+      "category": "Palace and historic complex",
+      "description": "A palace and garden complex in Granada and one of Spain’s best-known heritage sites.",
+      "neighborhood": "Granada, Andalusia",
+      "coordinates": {
+        "lat": 37.1761,
+        "lng": -3.5881
+      },
+      "estimated_duration_hours": 3,
+      "tips": [
+        "Book through the official Alhambra ticket portal; capacity and access rules apply.",
+        "Wear comfortable shoes for a large complex with uneven surfaces."
+      ],
+      "tags": [
+        "Granada",
+        "palace and historic complex",
+        "Spain"
+      ],
+      "source_id": "spain_top_sights",
+      "image_asset": "assets/packages/guides/spain/images/alhambra.webp",
+      "image_author": "Jebulon",
+      "image_license": "CC0",
+      "image_license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "image_source_url": "https://commons.wikimedia.org/wiki/File:Alhambra_detail.jpg",
+      "image_credit": "Jebulon, CC0; “Alhambra detail.jpg” — https://commons.wikimedia.org/wiki/File:Alhambra_detail.jpg; license: http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+    },
+    {
+      "id": "sagrada_familia",
+      "name": "Basilica of the Sagrada Família",
+      "category": "Basilica and architectural landmark",
+      "description": "Antoni Gaudí’s major basilica, a defining landmark in Barcelona.",
+      "neighborhood": "Barcelona, Catalonia",
+      "coordinates": {
+        "lat": 41.4036,
+        "lng": 2.1744
+      },
+      "estimated_duration_hours": 3,
+      "tips": [
+        "Reserve tickets through the basilica’s official site and check current entry times.",
+        "Dress respectfully; this is an active place of worship."
+      ],
+      "tags": [
+        "Barcelona",
+        "basilica and architectural landmark",
+        "Spain"
+      ],
+      "source_id": "spain_top_sights"
+    },
+    {
+      "id": "cordoba_mosque_cathedral",
+      "name": "Mosque-Cathedral of Córdoba",
+      "category": "Historic religious complex",
+      "description": "A layered historic monument with a celebrated interior of columns and arches.",
+      "neighborhood": "Córdoba, Andalusia",
+      "coordinates": {
+        "lat": 37.879,
+        "lng": -4.7794
+      },
+      "estimated_duration_hours": 3,
+      "tips": [
+        "Check current admission and visiting times with the monument operator.",
+        "Follow visitor guidance in areas used for worship."
+      ],
+      "tags": [
+        "Córdoba",
+        "historic religious complex",
+        "Spain"
+      ],
+      "source_id": "spain_top_sights"
+    },
+    {
+      "id": "santiago_old_town",
+      "name": "Santiago de Compostela Old Town",
+      "category": "Historic centre and pilgrimage destination",
+      "description": "The historic destination and cathedral city at the end of the Camino de Santiago.",
+      "neighborhood": "Galicia",
+      "coordinates": {
+        "lat": 42.8806,
+        "lng": -8.5457
+      },
+      "estimated_duration_hours": 3,
+      "tips": [
+        "The old town is walkable but often busy; plan time around services and pilgrimage events.",
+        "Ask before photographing worshippers or ceremonies."
+      ],
+      "tags": [
+        "Galicia",
+        "historic centre and pilgrimage destination",
+        "Spain"
+      ],
+      "source_id": "spain_santiago"
+    },
+    {
+      "id": "donana",
+      "name": "Doñana National Park",
+      "category": "Wetland and protected area",
+      "description": "A protected wetland landscape spanning parts of Huelva and Seville provinces, with dunes, marshes and wildlife.",
+      "neighborhood": "Andalusia",
+      "coordinates": {
+        "lat": 37,
+        "lng": -6.45
+      },
+      "estimated_duration_hours": 3,
+      "tips": [
+        "Some areas require authorized guided visits; check current park access.",
+        "Do not approach wildlife or leave marked routes."
+      ],
+      "tags": [
+        "Andalusia",
+        "wetland and protected area",
+        "Spain"
+      ],
+      "source_id": "spain_donana"
+    },
+    {
+      "id": "teide",
+      "name": "Teide National Park",
+      "category": "Volcanic national park",
+      "description": "A volcanic landscape on Tenerife centered on Mount Teide, Spain’s highest peak.",
+      "neighborhood": "Tenerife, Canary Islands",
+      "coordinates": {
+        "lat": 28.2723,
+        "lng": -16.6425
+      },
+      "estimated_duration_hours": 3,
+      "tips": [
+        "Check park and summit permit requirements before travel.",
+        "Altitude and weather can affect visitors; carry water and sun protection."
+      ],
+      "tags": [
+        "Tenerife",
+        "volcanic national park",
+        "Spain"
+      ],
+      "source_id": "spain_teide"
+    },
+    {
+      "id": "prado_museum",
+      "name": "Museo Nacional del Prado",
+      "category": "Art museum",
+      "description": "A major art museum on Madrid’s Paseo del Prado, home to collections spanning several European schools.",
+      "neighborhood": "Madrid",
+      "coordinates": {
+        "lat": 40.4138,
+        "lng": -3.6921
+      },
+      "estimated_duration_hours": 3,
+      "tips": [
+        "Check the museum’s official website for current hours, timed tickets and free-entry windows.",
+        "Plan a focused visit; the collection is extensive."
+      ],
+      "tags": [
+        "Madrid",
+        "art museum",
+        "Spain"
+      ],
+      "source_id": "spain_prado"
+    },
+    {
+      "id": "valencia_city_arts",
+      "name": "City of Arts and Sciences",
+      "category": "Science and culture complex",
+      "description": "A contemporary complex of cultural and scientific venues in Valencia.",
+      "neighborhood": "Valencia, Valencian Community",
+      "coordinates": {
+        "lat": 39.454,
+        "lng": -0.35
+      },
+      "estimated_duration_hours": 3,
+      "tips": [
+        "Each venue can have separate tickets and opening schedules.",
+        "Check transport and current entry information before visiting."
+      ],
+      "tags": [
+        "Valencia",
+        "science and culture complex",
+        "Spain"
+      ],
+      "source_id": "spain_city_arts"
+    },
+    {
+      "id": "toledo_old_town",
+      "name": "Historic Centre of Toledo",
+      "category": "Historic city and UNESCO site",
+      "description": "A hilltop historic centre shaped by centuries of Christian, Jewish and Muslim heritage.",
+      "neighborhood": "Toledo, Castile-La Mancha",
+      "coordinates": {
+        "lat": 39.8628,
+        "lng": -4.0273
+      },
+      "estimated_duration_hours": 3,
+      "tips": [
+        "Steep streets and steps are common; wear supportive shoes.",
+        "Allow time for the walk between the station, old town and viewpoints."
+      ],
+      "tags": [
+        "Toledo",
+        "historic city and unesco site",
+        "Spain"
+      ],
+      "source_id": "spain_toledo"
+    },
+    {
+      "id": "picos_europa",
+      "name": "Picos de Europa National Park",
+      "category": "Mountain national park",
+      "description": "A mountain landscape in northern Spain with marked trails, valleys and high peaks.",
+      "neighborhood": "Asturias, Cantabria and Castile and León",
+      "coordinates": {
+        "lat": 43.187,
+        "lng": -4.82
+      },
+      "estimated_duration_hours": 3,
+      "tips": [
+        "Check trail closures, weather, transport and seasonal access locally.",
+        "Carry layers and follow park safety guidance."
+      ],
+      "tags": [
+        "Asturias",
+        "mountain national park",
+        "Spain"
+      ],
+      "source_id": "spain_picos"
+    }
+  ],
+  "foods": [
+    {
+      "id": "paella_valenciana",
+      "name": "Paella valenciana",
+      "category": "Rice dish",
+      "description": "A Valencian rice dish with a specific local tradition; recipes and restaurant versions vary.",
+      "where_to_try": "Valencia and the surrounding region; ask whether it is made to a traditional recipe.",
+      "dietary_notes": "May contain meat, beans or other ingredients; confirm allergens and cross-contact.",
+      "source_id": "spain_food",
+      "image_asset": "assets/packages/guides/spain/images/paella_valenciana.webp",
+      "image_author": "Juan Emilio Prades Bel",
+      "image_license": "CC BY-SA 4.0",
+      "image_license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "image_source_url": "https://commons.wikimedia.org/wiki/File:Arroz_de_paella.jpg",
+      "image_credit": "Juan Emilio Prades Bel, CC BY-SA 4.0; “Arroz de paella.jpg” — https://commons.wikimedia.org/wiki/File:Arroz_de_paella.jpg; license: https://creativecommons.org/licenses/by-sa/4.0"
+    },
+    {
+      "id": "tortilla_patatas",
+      "name": "Tortilla de patatas",
+      "category": "Potato omelette",
+      "description": "A potato-and-egg omelette found in bars and homes across Spain; onion is a matter of preference and recipe.",
+      "where_to_try": "Bars and cafés nationwide.",
+      "dietary_notes": "Contains egg and often may include onion; check ingredients.",
+      "source_id": "spain_food"
+    },
+    {
+      "id": "gazpacho",
+      "name": "Gazpacho",
+      "category": "Cold soup",
+      "description": "A chilled tomato and vegetable soup associated with Andalusia and warm-weather meals.",
+      "where_to_try": "Andalusia and restaurants around Spain in season.",
+      "dietary_notes": "May contain bread; ask about gluten and allergens.",
+      "source_id": "spain_food"
+    },
+    {
+      "id": "cocido_madrileno",
+      "name": "Cocido madrileño",
+      "category": "Stew",
+      "description": "A Madrid-style chickpea stew served in courses, with broth and different meats and vegetables.",
+      "where_to_try": "Traditional restaurants in Madrid; some serve it on selected days.",
+      "dietary_notes": "Usually includes meat; confirm ingredients and portion style.",
+      "source_id": "spain_food"
+    },
+    {
+      "id": "pulpo_a_feira",
+      "name": "Pulpo á feira",
+      "category": "Galician seafood",
+      "description": "Galician-style octopus commonly served with paprika, olive oil and potatoes.",
+      "where_to_try": "Galicia, including Santiago markets and restaurants.",
+      "dietary_notes": "Contains molluscs; verify seafood handling and allergens.",
+      "source_id": "spain_santiago"
+    },
+    {
+      "id": "pintxos",
+      "name": "Pintxos",
+      "category": "Basque bar food",
+      "description": "Small prepared bites associated with Basque Country bars; ingredients and serving customs vary by venue.",
+      "where_to_try": "San Sebastián and other Basque towns.",
+      "dietary_notes": "Ask staff about ingredients; items may contain fish, dairy, gluten or nuts.",
+      "source_id": "spain_food_regions"
+    },
+    {
+      "id": "fabada",
+      "name": "Fabada asturiana",
+      "category": "Bean stew",
+      "description": "A rich Asturian bean stew traditionally made with white beans and cured meats.",
+      "where_to_try": "Asturias; recipes and serving sizes differ.",
+      "dietary_notes": "Contains meat and may contain pork; confirm ingredients.",
+      "source_id": "spain_asturias_food"
+    },
+    {
+      "id": "jamon_iberico",
+      "name": "Jamón ibérico",
+      "category": "Cured ham",
+      "description": "Cured ham produced from Iberian pigs, with labels and quality categories that depend on production.",
+      "where_to_try": "Specialist shops and restaurants; check the label and provenance.",
+      "dietary_notes": "Pork product; may not suit dietary or religious requirements.",
+      "source_id": "spain_food"
+    },
+    {
+      "id": "churros_chocolate",
+      "name": "Churros con chocolate",
+      "category": "Fried pastry and drink",
+      "description": "Fried dough sticks often dipped in thick hot chocolate, commonly eaten at breakfast or as a snack.",
+      "where_to_try": "Churrerías and cafés in many cities.",
+      "dietary_notes": "Contains wheat and may be fried in shared oil; chocolate may contain dairy.",
+      "source_id": "spain_food"
+    },
+    {
+      "id": "tarta_santiago",
+      "name": "Tarta de Santiago",
+      "category": "Almond cake",
+      "description": "A Galician almond cake associated with Santiago de Compostela.",
+      "where_to_try": "Bakeries and cafés in Galicia.",
+      "dietary_notes": "Contains almonds and eggs; confirm allergens and cross-contact.",
+      "source_id": "spain_santiago"
+    }
+  ],
+  "phrases": [
+    {
+      "id": "hola",
+      "category": "Greeting",
+      "english": "Hello",
+      "translated": "Hola",
+      "phonetic": "OH-lah",
+      "context_tip": "A friendly greeting in Spanish/Castilian."
+    },
+    {
+      "id": "buenos_dias",
+      "category": "Greeting",
+      "english": "Good morning",
+      "translated": "Buenos días",
+      "phonetic": "BWEH-nos DEE-as",
+      "context_tip": "A polite morning greeting."
+    },
+    {
+      "id": "buenas_tardes",
+      "category": "Greeting",
+      "english": "Good afternoon",
+      "translated": "Buenas tardes",
+      "phonetic": "BWEH-nas TAR-des",
+      "context_tip": "A polite afternoon greeting."
+    },
+    {
+      "id": "por_favor",
+      "category": "Courtesy",
+      "english": "Please",
+      "translated": "Por favor",
+      "phonetic": "por fah-VOR",
+      "context_tip": "Add to a request to sound polite."
+    },
+    {
+      "id": "gracias",
+      "category": "Courtesy",
+      "english": "Thank you",
+      "translated": "Gracias",
+      "phonetic": "GRAH-see-as",
+      "context_tip": "A useful everyday expression."
+    },
+    {
+      "id": "disculpe",
+      "category": "Courtesy",
+      "english": "Excuse me / sorry",
+      "translated": "Disculpe",
+      "phonetic": "dees-KOOL-peh",
+      "context_tip": "Formal singular; “perdona” is an informal alternative."
+    },
+    {
+      "id": "ingles",
+      "category": "Communication",
+      "english": "Do you speak English?",
+      "translated": "¿Habla inglés?",
+      "phonetic": "AH-blah een-GLES",
+      "context_tip": "English ability varies; ask politely."
+    },
+    {
+      "id": "ayuda",
+      "category": "Emergency",
+      "english": "I need help",
+      "translated": "Necesito ayuda",
+      "phonetic": "neh-seh-SEE-toh ah-YOO-dah",
+      "context_tip": "For an emergency anywhere in Spain, call 112."
+    },
+    {
+      "id": "no_entiendo",
+      "category": "Communication",
+      "english": "I do not understand",
+      "translated": "No entiendo",
+      "phonetic": "noh en-tee-EN-doh",
+      "context_tip": "A translation app can help with regional terms."
+    },
+    {
+      "id": "bano",
+      "category": "Directions",
+      "english": "Where is the bathroom?",
+      "translated": "¿Dónde está el baño?",
+      "phonetic": "DON-deh es-TAH el BAH-nyoh",
+      "context_tip": "A useful question in public places."
+    },
+    {
+      "id": "cuanto_cuesta",
+      "category": "Shopping",
+      "english": "How much does it cost?",
+      "translated": "¿Cuánto cuesta?",
+      "phonetic": "KWAN-toh KWES-tah",
+      "context_tip": "Confirm whether a price is per item, person or service."
+    },
+    {
+      "id": "agua_por_favor",
+      "category": "Essentials",
+      "english": "Water, please",
+      "translated": "Agua, por favor",
+      "phonetic": "AH-gwah por fah-VOR",
+      "context_tip": "Ask for tap or bottled water if you have a preference."
+    }
+  ],
+  "quizzes": [
+    {
+      "id": "spain_travel_quiz_v1",
+      "title": "Spain Travel Basics",
+      "difficulty": "easy",
+      "questions": [
+        {
+          "id": "es_q01",
+          "question": "What is Spain’s general emergency number?",
+          "options": [
+            "112",
+            "999",
+            "061",
+            "911"
+          ],
+          "correct_index": 0,
+          "explanation": "Spain uses the free 112 number nationwide for emergencies."
+        },
+        {
+          "id": "es_q02",
+          "question": "In which city is the Alhambra?",
+          "options": [
+            "Seville",
+            "Granada",
+            "Toledo",
+            "Madrid"
+          ],
+          "correct_index": 1,
+          "explanation": "The Alhambra is in Granada, Andalusia."
+        },
+        {
+          "id": "es_q03",
+          "question": "Which region is paella valenciana associated with?",
+          "options": [
+            "Galicia",
+            "Catalonia",
+            "Valencia",
+            "Asturias"
+          ],
+          "correct_index": 2,
+          "explanation": "Paella valenciana is associated with Valencia."
+        },
+        {
+          "id": "es_q04",
+          "question": "Where is Teide National Park?",
+          "options": [
+            "Mallorca",
+            "Bilbao",
+            "Granada",
+            "Tenerife"
+          ],
+          "correct_index": 3,
+          "explanation": "Teide National Park is on Tenerife in the Canary Islands."
+        },
+        {
+          "id": "es_q05",
+          "question": "What are co-official languages in some autonomous regions?",
+          "options": [
+            "Catalan, Galician, Basque and Valencian",
+            "Only English",
+            "Only Portuguese",
+            "None"
+          ],
+          "correct_index": 0,
+          "explanation": "Spanish is official nationwide; several other languages are co-official in their regions."
+        },
+        {
+          "id": "es_q06",
+          "question": "Which dish is a Galician specialty?",
+          "options": [
+            "Fabada",
+            "Pulpo á feira",
+            "Gazpacho",
+            "Paella valenciana"
+          ],
+          "correct_index": 1,
+          "explanation": "Pulpo á feira is associated with Galicia."
+        },
+        {
+          "id": "es_q07",
+          "question": "What is a sensible step before visiting a popular monument?",
+          "options": [
+            "Assume walk-ins are guaranteed",
+            "Use a reseller only",
+            "Check official ticket and entry information",
+            "Ignore opening hours"
+          ],
+          "correct_index": 2,
+          "explanation": "Entry rules and ticket availability can change; use the venue’s official information."
+        },
+        {
+          "id": "es_q08",
+          "question": "What is pintxos?",
+          "options": [
+            "A mountain pass",
+            "A train ticket",
+            "A cold soup",
+            "Small bar bites associated with Basque Country"
+          ],
+          "correct_index": 3,
+          "explanation": "Pintxos are small bites associated with Basque bar culture."
+        },
+        {
+          "id": "es_q09",
+          "question": "What should hikers do before a mountain trail?",
+          "options": [
+            "Check weather, closures and route conditions",
+            "Leave marked paths",
+            "Rely on an old screenshot",
+            "Ignore park signs"
+          ],
+          "correct_index": 0,
+          "explanation": "Conditions and access can change in mountain areas."
+        },
+        {
+          "id": "es_q10",
+          "question": "Which city is a common base for Santiago Cathedral and the Camino?",
+          "options": [
+            "Valencia",
+            "Santiago de Compostela",
+            "Málaga",
+            "Zaragoza"
+          ],
+          "correct_index": 1,
+          "explanation": "Santiago de Compostela is the historic destination of the Camino de Santiago."
+        },
+        {
+          "id": "es_q11",
+          "question": "What does “gracias” mean?",
+          "options": [
+            "Please",
+            "Bathroom",
+            "Thank you",
+            "Station"
+          ],
+          "correct_index": 2,
+          "explanation": "Gracias means thank you."
+        },
+        {
+          "id": "es_q12",
+          "question": "What is tortilla de patatas?",
+          "options": [
+            "Bean stew",
+            "Fish stew",
+            "Almond cake",
+            "Potato omelette"
+          ],
+          "correct_index": 3,
+          "explanation": "It is a potato-and-egg omelette; ingredients vary by recipe."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "id": "es_fact_01",
+      "topic": "Languages",
+      "fact": "Spanish is official across Spain; Catalan, Galician, Basque and Valencian are co-official in their respective regions."
+    },
+    {
+      "id": "es_fact_02",
+      "topic": "Administration",
+      "fact": "Spain is made up of 17 autonomous communities and two autonomous cities."
+    },
+    {
+      "id": "es_fact_03",
+      "topic": "Emergency",
+      "fact": "112 is the general free emergency number throughout Spain."
+    },
+    {
+      "id": "es_fact_04",
+      "topic": "Cuisine",
+      "fact": "Spanish cuisine varies by region, including Valencian paella, Galician seafood and Asturian fabada."
+    },
+    {
+      "id": "es_fact_05",
+      "topic": "Nature",
+      "fact": "Spain’s protected landscapes include volcanic parks, wetlands and mountain ranges."
+    },
+    {
+      "id": "es_fact_06",
+      "topic": "Transport",
+      "fact": "High-speed trains connect several major cities; route, ticket and journey time depend on the operator."
+    },
+    {
+      "id": "es_fact_07",
+      "topic": "Heritage",
+      "fact": "Spain’s official tourism guide highlights the Alhambra, Sagrada Família, Córdoba Mosque-Cathedral and Santiago Cathedral."
+    },
+    {
+      "id": "es_fact_08",
+      "topic": "Food culture",
+      "fact": "Tapas range from simple small bites to more elaborate dishes; offerings depend on the bar and region."
+    }
+  ],
+  "hotels": [
+    {
+      "id": "es_stay_1",
+      "name": "Centro / Retiro",
+      "neighborhood": "Madrid",
+      "tier": "Area guide",
+      "price_night": "Compare current rates with providers",
+      "airport_distance": "Varies by city; confirm current route and journey time",
+      "nearest_transit": "Check current official city transit and local connections",
+      "description": "Central base for museums, historic districts and transport.",
+      "tips": "Compare transit access and your planned neighborhoods before booking."
+    },
+    {
+      "id": "es_stay_2",
+      "name": "Eixample / Gothic Quarter access",
+      "neighborhood": "Barcelona",
+      "tier": "Area guide",
+      "price_night": "Compare current rates with providers",
+      "airport_distance": "Varies by city; confirm current route and journey time",
+      "nearest_transit": "Check current official city transit and local connections",
+      "description": "Central areas with access to architecture, markets and city transit.",
+      "tips": "Check the specific street and late-night noise before choosing."
+    },
+    {
+      "id": "es_stay_3",
+      "name": "Ciutat Vella",
+      "neighborhood": "Valencia",
+      "tier": "Area guide",
+      "price_night": "Compare current rates with providers",
+      "airport_distance": "Varies by city; confirm current route and journey time",
+      "nearest_transit": "Check current official city transit and local connections",
+      "description": "A walkable base near historic sights, restaurants and city transit.",
+      "tips": "Check seasonal events and local transport schedules."
+    },
+    {
+      "id": "es_stay_4",
+      "name": "Old Town / Santa Cruz",
+      "neighborhood": "Seville",
+      "tier": "Area guide",
+      "price_night": "Compare current rates with providers",
+      "airport_distance": "Varies by city; confirm current route and journey time",
+      "nearest_transit": "Check current official city transit and local connections",
+      "description": "A central base for the Alcázar, Cathedral and historic quarters.",
+      "tips": "Consider heat and walking distance when planning summer activities."
+    }
+  ],
+  "airports": [
+    {
+      "id": "mad_barajas",
+      "name": "Adolfo Suárez Madrid–Barajas Airport",
+      "code": "MAD",
+      "distance_to_center": "Journey time depends on terminal, route and city traffic.",
+      "express_train": "Metro, rail, bus and road options serve the airport; verify current operator routes and fares.",
+      "taxi_estimate": "Use official airport taxi ranks or licensed ride services.",
+      "arrival_tips": "Confirm terminal and allow time for immigration and onward travel."
+    },
+    {
+      "id": "bcn_el_prat",
+      "name": "Barcelona–El Prat Airport",
+      "code": "BCN",
+      "distance_to_center": "Journey time varies by terminal and transport mode.",
+      "express_train": "Train, metro, bus and road connections are available; check current service and terminal links.",
+      "taxi_estimate": "Use official taxi ranks or licensed providers.",
+      "arrival_tips": "Check whether your flight uses Terminal 1 or 2 before selecting a transport stop."
+    },
+    {
+      "id": "agp_malaga",
+      "name": "Málaga–Costa del Sol Airport",
+      "code": "AGP",
+      "distance_to_center": "Journey time depends on destination along the Costa del Sol.",
+      "express_train": "Commuter rail and bus options serve nearby destinations; check live operator schedules.",
+      "taxi_estimate": "Use official ranks or licensed providers and confirm the destination.",
+      "arrival_tips": "For onward travel beyond Málaga city, compare rail, bus and transfer options in advance."
+    }
+  ],
+  "content_sources": [
+    {
+      "id": "spain_top_sights",
+      "title": "Spain.info: Essential monuments",
+      "url": "https://www.spain.info/en/top/essential-sights/",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "spain_santiago",
+      "title": "Spain.info: Santiago de Compostela",
+      "url": "https://www.spain.info/en/destination/santiago-compostela/",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "spain_donana",
+      "title": "Spain.info: Doñana National Park",
+      "url": "https://www.spain.info/en/nature/donana-national-park/",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "spain_teide",
+      "title": "Spain.info: Teide National Park",
+      "url": "https://www.spain.info/en/nature/teide-national-park/",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "spain_madrid",
+      "title": "Spain.info: Madrid",
+      "url": "https://www.spain.info/en/destination/madrid/",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "spain_valencia",
+      "title": "Spain.info: Valencia",
+      "url": "https://www.spain.info/en/destination/valencia/",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "spain_nature",
+      "title": "Spain.info: Nature and national parks",
+      "url": "https://www.spain.info/en/nature/",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "spain_food",
+      "title": "Spain.info: Traditional Spanish dishes",
+      "url": "https://www.spain.info/en/discover-spain/dishes-traditional-cuisine-spain/",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "spain_food_regions",
+      "title": "Spain.info: Regional cuisine",
+      "url": "https://www.spain.info/en/query/regional-cuisine-spain/",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "spain_languages",
+      "title": "Spain.info: Society and languages",
+      "url": "https://www.spain.info/en/discover-spain/facts-spain-society-population/",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "spain_safety",
+      "title": "Spain.info: Safety information",
+      "url": "https://www.spain.info/en/travel-tips/safety/",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "spain_emergency",
+      "title": "Spain Government: Emergency number 112",
+      "url": "https://administracion.gob.es/en/tu-espacio-europeo/derechos-obligaciones/ciudadanos/asistencia-sanitaria/numeros-urgencia",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "spain_transport",
+      "title": "Spain.info: Getting around Spain",
+      "url": "https://www.spain.info/en/getting-around/",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "spain_prado",
+      "title": "Spain.info: Prado Museum",
+      "url": "https://www.spain.info/en/places-of-interest/prado-museum/",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "spain_toledo",
+      "title": "Spain.info: Toledo",
+      "url": "https://www.spain.info/en/destination/toledo/",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "spain_city_arts",
+      "title": "Spain.info: City of Arts and Sciences",
+      "url": "https://www.spain.info/en/places-of-interest/city-arts-sciences/",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "spain_picos",
+      "title": "Spain.info: Picos de Europa National Park",
+      "url": "https://www.spain.info/en/nature/picos-europa-national-park/",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "spain_asturias_food",
+      "title": "Spain.info: Asturias regional cuisine",
+      "url": "https://www.spain.info/en/gastronomy/asturias-cuisine/",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "image_alhambra",
+      "title": "Wikimedia Commons image: Alhambra detail.jpg",
+      "publisher": "Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:Alhambra_detail.jpg",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "image_paella_valenciana",
+      "title": "Wikimedia Commons image: Arroz de paella.jpg",
+      "publisher": "Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:Arroz_de_paella.jpg",
+      "checked_on": "2026-12-10"
+    }
+  ]
+}

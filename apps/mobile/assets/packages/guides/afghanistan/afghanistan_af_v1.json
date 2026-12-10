@@ -1,0 +1,759 @@
+{
+  "manifest": {
+    "package_id": "afghanistan_af_v1",
+    "destination_id": "afghanistan",
+    "name": "Afghanistan",
+    "country": "Afghanistan",
+    "region": null,
+    "coverage_scope": "country",
+    "version": 3,
+    "schema_version": "1.0.0",
+    "created_at": "2026-12-10T00:00:00Z",
+    "size_bytes": 143360,
+    "checksum_sha256": "0b181a3e06d12b80f37ce685271cd1a866a4b09e2d39dd2a2a9e511fcc4d450e",
+    "checksum_file": "afghanistan_af_v1.sqlite",
+    "capabilities": {
+      "offline_fts": true,
+      "offline_maps": true,
+      "audio_phrases": false
+    },
+    "content_license": "CC BY-SA 4.0 for reused Wikivoyage text; see content_sources for attribution and history links."
+  },
+  "overview": {
+    "tagline": "Afghanistan: country-wide travel guide",
+    "summary": "Afghanistan is a landlocked country at the crossroads of Central and South Asia. The country shares borders with Uzbekistan , Turkmenistan , Tajikistan , Iran , Pakistan , China , and the disputed Kashmir territory",
+    "currency": {
+      "name": "Afghani",
+      "code": "AFN",
+      "symbol": "—",
+      "tipping_culture": "Tipping customs vary by service and region; check the bill and ask locally."
+    },
+    "language": "Pushto, Uzbek, Turkmen, Persian",
+    "timezone": "UTC+04:30",
+    "emergency_numbers": {},
+    "cultural_dos_and_donts": {
+      "dos": [
+        "18 February – 19 March 2026 ( 1447 AH )",
+        "8 February – 8 March 2027 ( 1448 AH )",
+        "28 January – 25 February 2028 ( 1449 AH )",
+        "16 January – 12 February 2029 ( 1450 AH )"
+      ],
+      "donts": [
+        "Remember to remove your shoes when entering a religious building",
+        "Dress modestly and appropriately; not doing so is considered disrespectful",
+        "If at all possible, try not to schedule meetings during Ramadan. The workday is shortened, and since Muslims fast, they will not be able to offer you tea, which is a sign of hospitality. Meetings are also not scheduled during prayers. Also refer to travelling",
+        "Mosques are generally off-limits to non-Muslims so it is always better to inquire with someone before entering"
+      ]
+    }
+  },
+  "landmarks": [
+    {
+      "id": "kabul",
+      "name": "Kabul",
+      "category": "City in the country guide",
+      "neighborhood": "Afghanistan",
+      "description": "in the east, the capital and largest city",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Afghanistan",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 34.532778,
+        "lng": 69.165833
+      },
+      "image_asset": "assets/packages/guides/afghanistan/images/kabul.webp",
+      "image_author": "Sven Dirks, Wien",
+      "image_license": "CC BY-SA 3.0",
+      "image_license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "image_source_url": "https://commons.wikimedia.org/wiki/File:Kabul_TV_Hill_view.jpg",
+      "image_credit": "Sven Dirks, Wien, CC BY-SA 3.0; “Kabul TV Hill view.jpg” — https://commons.wikimedia.org/wiki/File:Kabul_TV_Hill_view.jpg; license: https://creativecommons.org/licenses/by-sa/3.0"
+    },
+    {
+      "id": "balkh",
+      "name": "Balkh",
+      "category": "City in the country guide",
+      "neighborhood": "Afghanistan",
+      "description": "once one of the greatest cities in the region and capital of ancient Bactria . Although much of it lies in ruins, the remaining architectural and cultural elements are little changed since Alexander the Great set foot there",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Afghanistan",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 36.758056,
+        "lng": 66.898889
+      }
+    },
+    {
+      "id": "bamiyan",
+      "name": "Bamiyan",
+      "category": "City in the country guide",
+      "neighborhood": "Afghanistan",
+      "description": "the remains of the Buddhas. Once considered one of the wonders of the world, these tall stone carvings were destroyed by the Taliban in a notorious act of cultural vandalism",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Afghanistan",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 34.816667,
+        "lng": 67.816667
+      }
+    },
+    {
+      "id": "ghazni",
+      "name": "Ghazni",
+      "category": "City in the country guide",
+      "neighborhood": "Afghanistan",
+      "description": "in the south-east, between Kabul and Kandahar",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Afghanistan",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 33.549167,
+        "lng": 68.423333
+      }
+    },
+    {
+      "id": "herat",
+      "name": "Herat",
+      "category": "City in the country guide",
+      "neighborhood": "Afghanistan",
+      "description": "in the west, gateway to Iran, has a strong Persian influence and several interesting historical sites",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Afghanistan",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 34.341944,
+        "lng": 62.203056
+      }
+    },
+    {
+      "id": "jalalabad",
+      "name": "Jalalabad",
+      "category": "City in the country guide",
+      "neighborhood": "Afghanistan",
+      "description": "in the east, between Kabul and the Khyber Pass",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Afghanistan",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 34.430278,
+        "lng": 70.452778
+      }
+    },
+    {
+      "id": "kandahar",
+      "name": "Kandahar",
+      "category": "City in the country guide",
+      "neighborhood": "Afghanistan",
+      "description": "a very conservative city in the south. Known as the home of the Taliban",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Afghanistan",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 31.62068,
+        "lng": 65.71588
+      }
+    },
+    {
+      "id": "kunduz",
+      "name": "Kunduz",
+      "category": "City in the country guide",
+      "neighborhood": "Afghanistan",
+      "description": "a major city in the northeast, and crossing point to Tajikistan",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Afghanistan",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 36.728889,
+        "lng": 68.856944
+      }
+    },
+    {
+      "id": "mazar_e_sharif",
+      "name": "Mazar-e Sharif",
+      "category": "City in the country guide",
+      "neighborhood": "Afghanistan",
+      "description": "home to the impressively tiled Blue Mosque, and the staging point for trips into Uzbekistan. Ethnically diverse, Mazar is considered the most liberal city in the country after Kabul",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Afghanistan",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 36.7,
+        "lng": 67.116667
+      }
+    },
+    {
+      "id": "band_e_amir_national_park",
+      "name": "Band-e Amir National Park",
+      "category": "Region in the country guide",
+      "neighborhood": "Afghanistan",
+      "description": "5 stunningly turquoise lakes in a remote and beautiful setting not far from Bamiyan",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Afghanistan",
+        "region",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 34.839722,
+        "lng": 67.230833
+      }
+    },
+    {
+      "id": "khyber_pass",
+      "name": "Khyber Pass",
+      "category": "Region in the country guide",
+      "neighborhood": "Afghanistan",
+      "description": "the gateway to India and historic route of invasion and trade",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Afghanistan",
+        "region",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 34.11,
+        "lng": 71.111667
+      }
+    },
+    {
+      "id": "minaret_of_jam",
+      "name": "Minaret of Jam",
+      "category": "Region in the country guide",
+      "neighborhood": "Afghanistan",
+      "description": "well off the beaten path but some say worth the journey – possible as a roundtrip from Herat or when traversing the Central Route from Herat to Kabul",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Afghanistan",
+        "region",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 34.396386,
+        "lng": 64.515888
+      }
+    }
+  ],
+  "foods": [
+    {
+      "id": "naan",
+      "name": "Naan",
+      "category": "Local food",
+      "description": "Literally \"bread\". Thin, long and oval shaped, its mainly a white/whole wheat blend. Topped with poppy seeds, sesame seeds, nigella seeds, or some combination of these. Upon request, customers may be able to get all white flour and a helping of oil, which makes it rich and delicious",
+      "where_to_try": "Look for Naan at restaurants and markets in Afghanistan; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country",
+      "image_asset": "assets/packages/guides/afghanistan/images/naan.webp",
+      "image_author": "OpenCage",
+      "image_license": "CC BY-SA 2.5",
+      "image_license_url": "https://creativecommons.org/licenses/by-sa/2.5",
+      "image_source_url": "https://commons.wikimedia.org/wiki/File:Naan_shiva.jpg",
+      "image_credit": "OpenCage, CC BY-SA 2.5; “Naan shiva.jpg” — https://commons.wikimedia.org/wiki/File:Naan_shiva.jpg; license: https://creativecommons.org/licenses/by-sa/2.5"
+    },
+    {
+      "id": "obi_non",
+      "name": "Obi Non",
+      "category": "Local food",
+      "description": "Uzbek-style bread. Shaped like a disc and thicker than naan. Usually made with white flour",
+      "where_to_try": "Look for Obi Non at restaurants and markets in Afghanistan; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "lavash",
+      "name": "Lavash",
+      "category": "Local food",
+      "description": "Very thin bread. Similar to the lavash elsewhere. Usually used as plating for meats and stews",
+      "where_to_try": "Look for Lavash at restaurants and markets in Afghanistan; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "kabuli_pulao",
+      "name": "Kabuli Pulao",
+      "category": "Local food",
+      "description": "or Kabuli Palaw, Qabili Palaw, Qabili Palau or simply Palau",
+      "where_to_try": "Look for Kabuli Pulao at restaurants and markets in Afghanistan; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "chalao",
+      "name": "Chalao",
+      "category": "Local food",
+      "description": "White rice. Extra long grains such as Basmati is required. First parboiled, then drained, and finally baked in an oven with some oil, butter, and salt. This method creates a fluffy rice with each grain separated, unlike Chinese or Japanese rice. Chalao is served mainly with qormas (korma; stews or casseroles)",
+      "where_to_try": "Look for Chalao at restaurants and markets in Afghanistan; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "palao",
+      "name": "Palao",
+      "category": "Local food",
+      "description": "Cooked the same as chalao, but either meat & stock, qorma, herbs, or a combination are blended in before the baking process. This creates elaborate colors, flavors, and aromas for which some rices are named after. Caramelized sugar is also sometimes used to give the rice a rich brown color",
+      "where_to_try": "Look for Palao at restaurants and markets in Afghanistan; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "yakhni_palao",
+      "name": "Yakhni Palao",
+      "category": "Local food",
+      "description": "Meat & stock added. Creates a brown rice",
+      "where_to_try": "Look for Yakhni Palao at restaurants and markets in Afghanistan; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "zamarod_palao",
+      "name": "Zamarod Palao",
+      "category": "Local food",
+      "description": "Spinach qorma mixed in before the baking process, hence 'zamarod' or emerald",
+      "where_to_try": "Look for Zamarod Palao at restaurants and markets in Afghanistan; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "qorma_palao",
+      "name": "Qorma Palao",
+      "category": "Local food",
+      "description": "Qorm'eh Albokhara wa Dalnakhod mixed in before the baking process",
+      "where_to_try": "Look for Qorma Palao at restaurants and markets in Afghanistan; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "bore_palao",
+      "name": "Bore Palao",
+      "category": "Local food",
+      "description": "Qorm'eh Lawand added. Creates a yellow rice",
+      "where_to_try": "Look for Bore Palao at restaurants and markets in Afghanistan; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "bonjan_e_roomi_palao",
+      "name": "Bonjan-e-Roomi Palao",
+      "category": "Local food",
+      "description": "Qorm'eh Bonjan-e-Roomi (tomato qorma) added at baking process. Creates a red rice",
+      "where_to_try": "Look for Bonjan-e-Roomi Palao at restaurants and markets in Afghanistan; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "serkah_palao",
+      "name": "Serkah Palao",
+      "category": "Local food",
+      "description": "Similar to yakhni palao, but with vinegar and other spices",
+      "where_to_try": "Look for Serkah Palao at restaurants and markets in Afghanistan; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country"
+    }
+  ],
+  "phrases": [
+    {
+      "id": "phrase_how_are_you",
+      "category": "Travel basics",
+      "english": "How are you?",
+      "translated": "Chi hal dari?",
+      "phonetic": "چي حال داري؟",
+      "context_tip": "Use a polite tone; see the linked phrasebook for context."
+    },
+    {
+      "id": "phrase_fine_thank_you",
+      "category": "Travel basics",
+      "english": "Fine, thank you",
+      "translated": "Khob, tashakor.",
+      "phonetic": "خوب تشكر",
+      "context_tip": "Use a polite tone; see the linked phrasebook for context."
+    },
+    {
+      "id": "phrase_what_is_your_name",
+      "category": "Travel basics",
+      "english": "What is your name?",
+      "translated": "Nametan chist ?",
+      "phonetic": "نامتان چيست؟",
+      "context_tip": "Use a polite tone; see the linked phrasebook for context."
+    },
+    {
+      "id": "phrase_my_name_is",
+      "category": "Travel basics",
+      "english": "My name is _____",
+      "translated": "Naame ma _____ ast.",
+      "phonetic": "نام من _____ است",
+      "context_tip": "Use a polite tone; see the linked phrasebook for context."
+    },
+    {
+      "id": "phrase_nice_to_meet_you",
+      "category": "Travel basics",
+      "english": "Nice to meet you",
+      "translated": "Khoshaal Shodom az mulaqat e shuma.",
+      "phonetic": "خشحال شدم از ملاقات شما",
+      "context_tip": "Use a polite tone; see the linked phrasebook for context."
+    },
+    {
+      "id": "phrase_thank_you",
+      "category": "Travel basics",
+      "english": "Thank you",
+      "translated": "Tashakor .",
+      "phonetic": "تشكر",
+      "context_tip": "Use a polite tone; see the linked phrasebook for context."
+    },
+    {
+      "id": "phrase_you_re_welcome",
+      "category": "Travel basics",
+      "english": "You're welcome",
+      "translated": "Qabele tashakor nest.",
+      "phonetic": "قابل تشکرنيست",
+      "context_tip": "Use a polite tone; see the linked phrasebook for context."
+    },
+    {
+      "id": "phrase_excuse_me_getting_attention",
+      "category": "Travel basics",
+      "english": "Excuse me. ( getting attention )",
+      "translated": "Bebakhshin .",
+      "phonetic": "بيبخشين",
+      "context_tip": "Use a polite tone; see the linked phrasebook for context."
+    },
+    {
+      "id": "phrase_excuse_me_begging_pardon",
+      "category": "Travel basics",
+      "english": "Excuse me. ( begging pardon )",
+      "translated": "Mebakhshen? .",
+      "phonetic": "ميبخشين",
+      "context_tip": "Use a polite tone; see the linked phrasebook for context."
+    },
+    {
+      "id": "phrase_i_m_sorry",
+      "category": "Travel basics",
+      "english": "I'm sorry",
+      "translated": "Mazrat Mekhwaham .",
+      "phonetic": "محذرت ميخواەم",
+      "context_tip": "Use a polite tone; see the linked phrasebook for context."
+    },
+    {
+      "id": "phrase_good_night_informal",
+      "category": "Travel basics",
+      "english": "Good Night ( informal )",
+      "translated": "Shab ba khayr .",
+      "phonetic": "",
+      "context_tip": "Use a polite tone; see the linked phrasebook for context."
+    },
+    {
+      "id": "phrase_i_can_t_speak_dari_well",
+      "category": "Travel basics",
+      "english": "I can't speak dari well",
+      "translated": "Ma dorost dari yad nadaraom ..",
+      "phonetic": "[من درست درى ياد ندارم ]",
+      "context_tip": "Use a polite tone; see the linked phrasebook for context."
+    }
+  ],
+  "quizzes": [
+    {
+      "id": "afghanistan_country_quiz_v1",
+      "title": "Afghanistan Places and Phrases Quiz",
+      "difficulty": "easy",
+      "questions": [
+        {
+          "id": "afghanistan_q01",
+          "question": "Which destination is described this way: in the east, the capital and largest city",
+          "options": [
+            "Kabul",
+            "Balkh",
+            "Bamiyan",
+            "Ghazni"
+          ],
+          "correct_index": 0,
+          "explanation": "Kabul: in the east, the capital and largest city"
+        },
+        {
+          "id": "afghanistan_q02",
+          "question": "Which destination is described this way: once one of the greatest cities in the region and capital of ancient Bactria . Although much of it lies in ruins, the remaining architectural and cultural elements are little changed since Alexander the Great set foot there",
+          "options": [
+            "Ghazni",
+            "Balkh",
+            "Herat",
+            "Jalalabad"
+          ],
+          "correct_index": 1,
+          "explanation": "Balkh: once one of the greatest cities in the region and capital of ancient Bactria . Although much of it lies in ruins, the remaining architectural and cultural elements are little changed since Alexander the Great set foot there"
+        },
+        {
+          "id": "afghanistan_q03",
+          "question": "Which destination is described this way: the remains of the Buddhas. Once considered one of the wonders of the world, these tall stone carvings were destroyed by the Taliban in a notorious act of cultural vandalism",
+          "options": [
+            "Ghazni",
+            "Jalalabad",
+            "Bamiyan",
+            "Kandahar"
+          ],
+          "correct_index": 2,
+          "explanation": "Bamiyan: the remains of the Buddhas. Once considered one of the wonders of the world, these tall stone carvings were destroyed by the Taliban in a notorious act of cultural vandalism"
+        },
+        {
+          "id": "afghanistan_q04",
+          "question": "Which destination is described this way: in the south-east, between Kabul and Kandahar",
+          "options": [
+            "Herat",
+            "Jalalabad",
+            "Kunduz",
+            "Ghazni"
+          ],
+          "correct_index": 3,
+          "explanation": "Ghazni: in the south-east, between Kabul and Kandahar"
+        },
+        {
+          "id": "afghanistan_q05",
+          "question": "Which destination is described this way: in the west, gateway to Iran, has a strong Persian influence and several interesting historical sites",
+          "options": [
+            "Herat",
+            "Jalalabad",
+            "Kandahar",
+            "Kunduz"
+          ],
+          "correct_index": 0,
+          "explanation": "Herat: in the west, gateway to Iran, has a strong Persian influence and several interesting historical sites"
+        },
+        {
+          "id": "afghanistan_q06",
+          "question": "Which destination is described this way: in the east, between Kabul and the Khyber Pass",
+          "options": [
+            "Kunduz",
+            "Jalalabad",
+            "Mazar-e Sharif",
+            "Band-e Amir National Park"
+          ],
+          "correct_index": 1,
+          "explanation": "Jalalabad: in the east, between Kabul and the Khyber Pass"
+        },
+        {
+          "id": "afghanistan_q07",
+          "question": "Which destination is described this way: a very conservative city in the south. Known as the home of the Taliban",
+          "options": [
+            "Kunduz",
+            "Band-e Amir National Park",
+            "Kandahar",
+            "Khyber Pass"
+          ],
+          "correct_index": 2,
+          "explanation": "Kandahar: a very conservative city in the south. Known as the home of the Taliban"
+        },
+        {
+          "id": "afghanistan_q08",
+          "question": "Which destination is described this way: a major city in the northeast, and crossing point to Tajikistan",
+          "options": [
+            "Mazar-e Sharif",
+            "Band-e Amir National Park",
+            "Minaret of Jam",
+            "Kunduz"
+          ],
+          "correct_index": 3,
+          "explanation": "Kunduz: a major city in the northeast, and crossing point to Tajikistan"
+        },
+        {
+          "id": "afghanistan_q09",
+          "question": "Which destination is described this way: home to the impressively tiled Blue Mosque, and the staging point for trips into Uzbekistan. Ethnically diverse, Mazar is considered the most liberal city in the country after Kabul",
+          "options": [
+            "Mazar-e Sharif",
+            "Band-e Amir National Park",
+            "Khyber Pass",
+            "Minaret of Jam"
+          ],
+          "correct_index": 0,
+          "explanation": "Mazar-e Sharif: home to the impressively tiled Blue Mosque, and the staging point for trips into Uzbekistan. Ethnically diverse, Mazar is considered the most liberal city in the country after Kabul"
+        },
+        {
+          "id": "afghanistan_q10",
+          "question": "Which destination is described this way: 5 stunningly turquoise lakes in a remote and beautiful setting not far from Bamiyan",
+          "options": [
+            "Minaret of Jam",
+            "Band-e Amir National Park",
+            "Kabul",
+            "Balkh"
+          ],
+          "correct_index": 1,
+          "explanation": "Band-e Amir National Park: 5 stunningly turquoise lakes in a remote and beautiful setting not far from Bamiyan"
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "id": "fact_01",
+      "topic": "Country context",
+      "fact": "Afghanistan has been in the news since the late 1970s for all the wrong reasons. While visiting has not been advisable for many years, it has much to offer the intrepid traveller. However, even the more adventurous tourists should consider looking elsewhere for thrill-seeking"
+    },
+    {
+      "id": "fact_02",
+      "topic": "Country context",
+      "fact": "Afghanistan borders Persia , Central Asia and South Asia , and various Silk Road routes cross it to connect those regions. It has been described as \"the crossroads of Asia\" and has history of trade going back to before 2000 BCE"
+    },
+    {
+      "id": "fact_03",
+      "topic": "Country context",
+      "fact": "Human presence in the fertile river valleys dates back tens of thousands of years. By the Bronze Age, around 3000 BCE, farming communities grew into early urban centres like Mundigak near Kandahar, connected to the Indus Valley Civilization . During the Vedic period (c. 1500–500 BCE), early Indo-Aryan tribes inhabited the Kabul River Valley, known in ancient Sanskrit texts as the Kubha . The"
+    },
+    {
+      "id": "fact_04",
+      "topic": "Country context",
+      "fact": "The country has a long history of conflict – raiding and banditry, battles between tribes, and resistance against invaders including several Persian and [[South Asian history |Indian]] Empires, Alexander the Great , the Arabs during the Islamic Golden Age , the Mongol Empire in the 13th century, and the British Empire in the 19th. Its recent history is no exception: the Soviet Union invaded late"
+    },
+    {
+      "id": "fact_05",
+      "topic": "Country context",
+      "fact": "The modern-day country was founded by secession from the Persian Empire in 1709. Since then, there have been several dynasties and at times the Afghans ruled what are now Iran, Iraq, most of Pakistan and parts of India"
+    },
+    {
+      "id": "fact_06",
+      "topic": "Country context",
+      "fact": "In the late 19th century, Afghanistan became a buffer state in the \"Great Game\" between the British Empire and the Russian Empire . After the Second Anglo-Afghan War Britain gained control of Afghanistan's foreign relations as part of the Treaty of Gandamak of 1879. In 1893, the ethnic Pashtun and Baloch territories were divided between Britain and Afghanistan by the Durand Line, which forms the"
+    },
+    {
+      "id": "fact_07",
+      "topic": "Country context",
+      "fact": "A coup in 1978, overthrowing the monarchy, brought a socialist regime to power, but they were by no means universally accepted; some of their officials and Soviet advisers were killed. The Soviet Union invaded in December 1979 to support the regime and a long messy war ensued, with the Soviet and their Afghan government allies on one side and several groups known as the Mujahedeen on the other."
+    },
+    {
+      "id": "fact_08",
+      "topic": "Country context",
+      "fact": "The June 1985 cover of National Geographic showed the most haunting image of the Afghan War: a young Afghan girl, with piercing sea-green eyes and a dilapidated hijab. The photo, taken in Pakistan in 1984, became the icon of the troubles in Afghanistan. Following the defeat of the Taliban, in 2002, the magazine finally searched up the girl and learnt her name: Sharbat Gula. She vividly recalled"
+    }
+  ],
+  "hotels": [
+    {
+      "id": "base_kabul",
+      "name": "Suggested base area: Kabul",
+      "neighborhood": "Kabul",
+      "tier": "Area suggestion, not a hotel listing",
+      "price_night": "Rates and availability vary by property; check providers directly.",
+      "description": "Kabul is one of the guide-listed cities to consider as a base. Compare location, transport and current reviews.",
+      "tips": "Verify current prices and availability with the property or booking provider."
+    },
+    {
+      "id": "base_balkh",
+      "name": "Suggested base area: Balkh",
+      "neighborhood": "Balkh",
+      "tier": "Area suggestion, not a hotel listing",
+      "price_night": "Rates and availability vary by property; check providers directly.",
+      "description": "Balkh is one of the guide-listed cities to consider as a base. Compare location, transport and current reviews.",
+      "tips": "Verify current prices and availability with the property or booking provider."
+    },
+    {
+      "id": "base_bamiyan",
+      "name": "Suggested base area: Bamiyan",
+      "neighborhood": "Bamiyan",
+      "tier": "Area suggestion, not a hotel listing",
+      "price_night": "Rates and availability vary by property; check providers directly.",
+      "description": "Bamiyan is one of the guide-listed cities to consider as a base. Compare location, transport and current reviews.",
+      "tips": "Verify current prices and availability with the property or booking provider."
+    }
+  ],
+  "airports": [],
+  "content_sources": [
+    {
+      "id": "wikivoyage_country",
+      "title": "Wikivoyage: Afghanistan country guide and revision history",
+      "publisher": "Wikivoyage contributors",
+      "url": "https://en.wikivoyage.org/wiki/Afghanistan",
+      "history_url": "https://en.wikivoyage.org/w/index.php?title=Afghanistan&action=history",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "changes_made": "Selected entries and descriptions were shortened and structured into an offline guide.",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "wikivoyage_phrasebook",
+      "title": "Wikivoyage phrasebook: Dari phrasebook",
+      "publisher": "Wikivoyage contributors",
+      "url": "https://en.wikivoyage.org/wiki/Dari_phrasebook",
+      "history_url": "https://en.wikivoyage.org/w/index.php?title=Dari_phrasebook&action=history",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "changes_made": "Selected phrasebook entries were shortened and structured for offline use.",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "image_kabul",
+      "title": "Wikimedia Commons image: Kabul TV Hill view.jpg",
+      "publisher": "Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:Kabul_TV_Hill_view.jpg",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "image_naan",
+      "title": "Wikimedia Commons image: Naan shiva.jpg",
+      "publisher": "Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:Naan_shiva.jpg",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "country_metadata_reference",
+      "title": "CountryInfo and pycountry reference data",
+      "publisher": "CountryInfo contributors; pycountry contributors",
+      "url": "https://github.com/porimol/countryinfo",
+      "history_url": "https://github.com/porimol/countryinfo/commits/main",
+      "license": "CountryInfo MIT; ISO reference values from pycountry",
+      "changes_made": "Country currency code, language code and timezone fields copied from packaged reference data; confirm before travel."
+    }
+  ]
+}

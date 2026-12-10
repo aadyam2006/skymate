@@ -1,0 +1,690 @@
+{
+  "manifest": {
+    "package_id": "haiti_ha_v1",
+    "destination_id": "haiti",
+    "name": "Haiti",
+    "country": "Haiti",
+    "region": null,
+    "coverage_scope": "country",
+    "version": 4,
+    "schema_version": "1.0.0",
+    "created_at": "2026-12-10T00:00:00Z",
+    "size_bytes": 135168,
+    "checksum_sha256": "2daa693780c1c17566d39f6db90d17b902bef15700d278c3df6b4e32cd65f2a5",
+    "checksum_file": "haiti_ha_v1.sqlite",
+    "capabilities": {
+      "offline_fts": true,
+      "offline_maps": true,
+      "audio_phrases": false
+    },
+    "content_license": "CC BY-SA 4.0 for reused Wikivoyage text; see content_sources for attribution and history links."
+  },
+  "overview": {
+    "tagline": "Haiti: country-wide travel guide",
+    "summary": "Haiti ( Haitian Creole : Ayiti , French : Haïti ) is a Caribbean country on the western half of the island of Hispaniola . The poorest country in the Western Hemisphere, the country suffers from a myriad of social, economic, and political problems and since the 1950s, it has been in the news for all the wrong reasons. However, for those with patience and an open mind, Haiti reveals a rich culture that is unique among post-colonial nations. This is the only country in the world that was established by a successful slave revolt, the first country in the Americas to abolish slavery, and all of the country's first leaders were former slaves. Haiti has a sizeable diaspora around the world, and many influential figures including W.E.B. Du Bois, Jean Baptiste Point du Sable (the founder of Chicago ) and former Canadian Governor-General Michaëlle Jean were of Haitian origin",
+    "currency": {
+      "name": "Gourde",
+      "code": "HTG",
+      "symbol": "—",
+      "tipping_culture": "Tipping customs vary by service and region; check the bill and ask locally."
+    },
+    "language": "French, Haitian",
+    "timezone": "UTC−05:00",
+    "emergency_numbers": {},
+    "cultural_dos_and_donts": {
+      "dos": [
+        "Follow posted guidance at cultural, religious and protected sites.",
+        "Ask permission before photographing people or private places."
+      ],
+      "donts": [
+        "Do not enter sacred, protected or private areas without permission.",
+        "Check current local travel and safety guidance before setting out."
+      ]
+    }
+  },
+  "landmarks": [
+    {
+      "id": "port_au_prince",
+      "name": "Port-au-Prince",
+      "category": "City in the country guide",
+      "neighborhood": "Haiti",
+      "description": "Haiti's big, crowded, and chaotic capital city",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Haiti",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 18.546944,
+        "lng": -72.340278
+      },
+      "image_asset": "assets/packages/guides/haiti/images/port_au_prince.webp",
+      "image_author": "Gonzoanthropologist",
+      "image_license": "CC BY-SA 4.0",
+      "image_license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "image_source_url": "https://commons.wikimedia.org/wiki/File:With_Pipe_in_Port-au-Prince.jpg",
+      "image_credit": "Gonzoanthropologist, CC BY-SA 4.0; “With Pipe in Port-au-Prince.jpg” — https://commons.wikimedia.org/wiki/File:With_Pipe_in_Port-au-Prince.jpg; license: https://creativecommons.org/licenses/by-sa/4.0"
+    },
+    {
+      "id": "cap_haitien",
+      "name": "Cap-Haïtien",
+      "category": "City in the country guide",
+      "neighborhood": "Haiti",
+      "description": "the country's second biggest city, on the Atlantic coast near some beautiful beaches and interesting old forts",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Haiti",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 19.75,
+        "lng": -72.2
+      }
+    },
+    {
+      "id": "gonaives",
+      "name": "Gonaïves",
+      "category": "City in the country guide",
+      "neighborhood": "Haiti",
+      "description": "here, on 1 January 1804, Jean-Jacques Dessalines signed Haiti's Act of Independence , establishing the world's first black republic",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Haiti",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 19.445556,
+        "lng": -72.688333
+      }
+    },
+    {
+      "id": "jacmel",
+      "name": "Jacmel",
+      "category": "City in the country guide",
+      "neighborhood": "Haiti",
+      "description": "a relaxed town with a beautiful historic center and a claim not easily dismissed to be the country's artistic and cultural capital, albeit in ruins following the earthquake",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Haiti",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 18.234167,
+        "lng": -72.534722
+      }
+    },
+    {
+      "id": "jeremie",
+      "name": "Jérémie",
+      "category": "City in the country guide",
+      "neighborhood": "Haiti",
+      "description": "Haiti's westernmost and profoundly isolated town is a sleepy little charming place",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Haiti",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 18.647222,
+        "lng": -74.113889
+      }
+    },
+    {
+      "id": "les_cayes",
+      "name": "Les Cayes",
+      "category": "City in the country guide",
+      "neighborhood": "Haiti",
+      "description": "Southern Haiti's principal port and a popular jumping off point for Île à Vache",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Haiti",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 18.2,
+        "lng": -73.75
+      }
+    },
+    {
+      "id": "petionville",
+      "name": "Petionville",
+      "category": "City in the country guide",
+      "neighborhood": "Haiti",
+      "description": "a wealthy and much safer suburb of Port-au-Prince, where you will find most of the capital's nightlife, restaurants, wealthy Haitians, and foreigners",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Haiti",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 18.509831,
+        "lng": -72.285553
+      }
+    },
+    {
+      "id": "port_de_paix",
+      "name": "Port-de-Paix",
+      "category": "City in the country guide",
+      "neighborhood": "Haiti",
+      "description": "the main city in Haiti's drug-smuggling coast, with the opportunity to hail a ferry to Tortuga Island , a virtually undiscovered tropical paradise—albeit well discovered through the centuries by any famous pirate worth his salt and not a few wealthy drug lords",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Haiti",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 19.95,
+        "lng": -72.833333
+      }
+    },
+    {
+      "id": "port_salut",
+      "name": "Port-Salut",
+      "category": "City in the country guide",
+      "neighborhood": "Haiti",
+      "description": "President Aristide's birthplace, home to miles of gorgeous, empty white sand beaches",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Haiti",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 18.093908,
+        "lng": -73.925694
+      }
+    },
+    {
+      "id": "labadie",
+      "name": "Labadie",
+      "category": "Region in the country guide",
+      "neighborhood": "Haiti",
+      "description": "a private port used by cruise ships",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Haiti",
+        "region",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 19.786389,
+        "lng": -72.245556
+      }
+    }
+  ],
+  "foods": [
+    {
+      "id": "barbacoa",
+      "name": "barbacoa",
+      "category": "Local food",
+      "description": "barbacoa is listed as a local food in the cited cuisine reference. Recipes and ingredients vary by region and cook.",
+      "where_to_try": "Ask at local restaurants or markets; availability varies by region and season.",
+      "dietary_notes": "Ingredients and cross-contact vary by recipe and venue. Ask staff about allergens and preparation.",
+      "source_id": "wikipedia_cuisine",
+      "image_asset": "assets/packages/guides/haiti/images/barbacoa.webp",
+      "image_author": "Elton Rodriguez",
+      "image_license": "CC BY-SA 3.0",
+      "image_license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "image_source_url": "https://commons.wikimedia.org/wiki/File:Barbacoa_(en_Hidalgo).JPG",
+      "image_credit": "Elton Rodriguez, CC BY-SA 3.0; “Barbacoa (en Hidalgo).JPG” — https://commons.wikimedia.org/wiki/File:Barbacoa_(en_Hidalgo).JPG; license: https://creativecommons.org/licenses/by-sa/3.0"
+    },
+    {
+      "id": "oxford_english_dictionary",
+      "name": "Oxford English Dictionary",
+      "category": "Local food",
+      "description": "Oxford English Dictionary is listed as a local food in the cited cuisine reference. Recipes and ingredients vary by region and cook.",
+      "where_to_try": "Ask at local restaurants or markets; availability varies by region and season.",
+      "dietary_notes": "Ingredients and cross-contact vary by recipe and venue. Ask staff about allergens and preparation.",
+      "source_id": "wikipedia_cuisine"
+    },
+    {
+      "id": "poul_nan_s_s",
+      "name": "Poul nan sòs",
+      "category": "Local food",
+      "description": "Poul nan sòs is listed as a local food in the cited cuisine reference. Recipes and ingredients vary by region and cook.",
+      "where_to_try": "Ask at local restaurants or markets; availability varies by region and season.",
+      "dietary_notes": "Ingredients and cross-contact vary by recipe and venue. Ask staff about allergens and preparation.",
+      "source_id": "wikipedia_cuisine"
+    },
+    {
+      "id": "la_isla_espanola",
+      "name": "La Isla Espanola",
+      "category": "Local food",
+      "description": "La Isla Espanola is listed as a local food in the cited cuisine reference. Recipes and ingredients vary by region and cook.",
+      "where_to_try": "Ask at local restaurants or markets; availability varies by region and season.",
+      "dietary_notes": "Ingredients and cross-contact vary by recipe and venue. Ask staff about allergens and preparation.",
+      "source_id": "wikipedia_cuisine"
+    },
+    {
+      "id": "gumbo",
+      "name": "gumbo",
+      "category": "Local food",
+      "description": "gumbo is listed as a local food in the cited cuisine reference. Recipes and ingredients vary by region and cook.",
+      "where_to_try": "Ask at local restaurants or markets; availability varies by region and season.",
+      "dietary_notes": "Ingredients and cross-contact vary by recipe and venue. Ask staff about allergens and preparation.",
+      "source_id": "wikipedia_cuisine"
+    },
+    {
+      "id": "affranchis",
+      "name": "affranchis",
+      "category": "Local food",
+      "description": "affranchis is listed as a local food in the cited cuisine reference. Recipes and ingredients vary by region and cook.",
+      "where_to_try": "Ask at local restaurants or markets; availability varies by region and season.",
+      "dietary_notes": "Ingredients and cross-contact vary by recipe and venue. Ask staff about allergens and preparation.",
+      "source_id": "wikipedia_cuisine"
+    },
+    {
+      "id": "gens_de_couleur_libres",
+      "name": "gens de couleur libres",
+      "category": "Local food",
+      "description": "gens de couleur libres is listed as a local food in the cited cuisine reference. Recipes and ingredients vary by region and cook.",
+      "where_to_try": "Ask at local restaurants or markets; availability varies by region and season.",
+      "dietary_notes": "Ingredients and cross-contact vary by recipe and venue. Ask staff about allergens and preparation.",
+      "source_id": "wikipedia_cuisine"
+    },
+    {
+      "id": "bay_leaf",
+      "name": "Bay leaf",
+      "category": "Local food",
+      "description": "Bay leaf is listed as a local food in the cited cuisine reference. Recipes and ingredients vary by region and cook.",
+      "where_to_try": "Ask at local restaurants or markets; availability varies by region and season.",
+      "dietary_notes": "Ingredients and cross-contact vary by recipe and venue. Ask staff about allergens and preparation.",
+      "source_id": "wikipedia_cuisine"
+    }
+  ],
+  "phrases": [
+    {
+      "id": "phrase_a_a_a",
+      "category": "Travel basics",
+      "english": "a, à, â",
+      "translated": "like f a ther (U.S. English) or c a t (UK English); ( IPA : a ). In Quebec French, sometimes more like \"aw\" as in the standard UK pronunciation of n o t",
+      "phonetic": " IPA : ɔ ",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_e_ai_er_es_ez_et",
+      "category": "Travel basics",
+      "english": "é, ai, -er, -es, -ez, -et",
+      "translated": "similar to d ay but shorter",
+      "phonetic": " IPA : e ",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_e_e",
+      "category": "Travel basics",
+      "english": "è, ê",
+      "translated": "more open, like s e t ( IPA : ɛ ). Sometimes diphthongised in Quebec French",
+      "phonetic": " IPA : ɛɪ̯ ",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_i_i",
+      "category": "Travel basics",
+      "english": "i, î",
+      "translated": "like s ee , but shorter and tenser",
+      "phonetic": " IPA : i ",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_o_o_au_eau",
+      "category": "Travel basics",
+      "english": "o, ô, au, eau",
+      "translated": "generally like b oa t",
+      "phonetic": " IPA : o ",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_l_ll",
+      "category": "Travel basics",
+      "english": "l, ll",
+      "translated": "light L (higher-pitched, non-dental), like British l ight ( IPA : l ); some exceptions for \"ll\" in the combination \"ille\" (sometimes pronounced ee-yuh, IPA : j ), or in \"guillotine\"",
+      "phonetic": "sometimes pronounced ee-yuh, IPA : j ",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_q_u",
+      "category": "Travel basics",
+      "english": "q(u)",
+      "translated": "most of the time k, like qu ick only in loanwords",
+      "phonetic": "most of the time k, like qu ick only in loanwords",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_t_th",
+      "category": "Travel basics",
+      "english": "t, th",
+      "translated": "like s t ill but pronounced with the tongue touching the teeth ( IPA : t̪ ); in Quebec, like ca ts ( IPA : t͡s ) when before \"i\" or \"y\"; like the second pronunciation of c in tion",
+      "phonetic": "tion",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_an_en_em",
+      "category": "Travel basics",
+      "english": "an, en, em",
+      "translated": "nasal a ( IPA : ɑ̃ ). Not always pronounced as a nasal, especially if the n or m is doubled: Emmanuel is pronounced as a normal \"emm\" sound",
+      "phonetic": "Emmanuel",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_in_ain",
+      "category": "Travel basics",
+      "english": "in, ain",
+      "translated": "nasal è",
+      "phonetic": " IPA : ɛ̃ ",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_ai_ail",
+      "category": "Travel basics",
+      "english": "aï, ail",
+      "translated": "like the English pronoun I",
+      "phonetic": " IPA : aj ",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_ay_ei",
+      "category": "Travel basics",
+      "english": "ay, éi",
+      "translated": "é and i smooshed together",
+      "phonetic": "é",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    }
+  ],
+  "quizzes": [
+    {
+      "id": "haiti_country_quiz_v1",
+      "title": "Haiti Places and Phrases Quiz",
+      "difficulty": "easy",
+      "questions": [
+        {
+          "id": "haiti_q01",
+          "question": "Which destination is described this way: Haiti's big, crowded, and chaotic capital city",
+          "options": [
+            "Port-au-Prince",
+            "Cap-Haïtien",
+            "Gonaïves",
+            "Jacmel"
+          ],
+          "correct_index": 0,
+          "explanation": "Port-au-Prince: Haiti's big, crowded, and chaotic capital city"
+        },
+        {
+          "id": "haiti_q02",
+          "question": "Which destination is described this way: the country's second biggest city, on the Atlantic coast near some beautiful beaches and interesting old forts",
+          "options": [
+            "Jacmel",
+            "Cap-Haïtien",
+            "Jérémie",
+            "Les Cayes"
+          ],
+          "correct_index": 1,
+          "explanation": "Cap-Haïtien: the country's second biggest city, on the Atlantic coast near some beautiful beaches and interesting old forts"
+        },
+        {
+          "id": "haiti_q03",
+          "question": "Which destination is described this way: here, on 1 January 1804, Jean-Jacques Dessalines signed Haiti's Act of Independence , establishing the world's first black republic",
+          "options": [
+            "Jacmel",
+            "Les Cayes",
+            "Gonaïves",
+            "Petionville"
+          ],
+          "correct_index": 2,
+          "explanation": "Gonaïves: here, on 1 January 1804, Jean-Jacques Dessalines signed Haiti's Act of Independence , establishing the world's first black republic"
+        },
+        {
+          "id": "haiti_q04",
+          "question": "Which destination is described this way: a relaxed town with a beautiful historic center and a claim not easily dismissed to be the country's artistic and cultural capital, albeit in ruins following the earthquake",
+          "options": [
+            "Jérémie",
+            "Les Cayes",
+            "Port-de-Paix",
+            "Jacmel"
+          ],
+          "correct_index": 3,
+          "explanation": "Jacmel: a relaxed town with a beautiful historic center and a claim not easily dismissed to be the country's artistic and cultural capital, albeit in ruins following the earthquake"
+        },
+        {
+          "id": "haiti_q05",
+          "question": "Which destination is described this way: Haiti's westernmost and profoundly isolated town is a sleepy little charming place",
+          "options": [
+            "Jérémie",
+            "Les Cayes",
+            "Petionville",
+            "Port-de-Paix"
+          ],
+          "correct_index": 0,
+          "explanation": "Jérémie: Haiti's westernmost and profoundly isolated town is a sleepy little charming place"
+        },
+        {
+          "id": "haiti_q06",
+          "question": "Which destination is described this way: Southern Haiti's principal port and a popular jumping off point for Île à Vache",
+          "options": [
+            "Port-de-Paix",
+            "Les Cayes",
+            "Port-Salut",
+            "Labadie"
+          ],
+          "correct_index": 1,
+          "explanation": "Les Cayes: Southern Haiti's principal port and a popular jumping off point for Île à Vache"
+        },
+        {
+          "id": "haiti_q07",
+          "question": "Which destination is described this way: a wealthy and much safer suburb of Port-au-Prince, where you will find most of the capital's nightlife, restaurants, wealthy Haitians, and foreigners",
+          "options": [
+            "Port-de-Paix",
+            "Labadie",
+            "Petionville",
+            "Port-au-Prince"
+          ],
+          "correct_index": 2,
+          "explanation": "Petionville: a wealthy and much safer suburb of Port-au-Prince, where you will find most of the capital's nightlife, restaurants, wealthy Haitians, and foreigners"
+        },
+        {
+          "id": "haiti_q08",
+          "question": "Which destination is described this way: the main city in Haiti's drug-smuggling coast, with the opportunity to hail a ferry to Tortuga Island , a virtually undiscovered tropical paradise—albeit well discovered through the centuries by any famous pirate worth his salt and not a few wealthy drug lords",
+          "options": [
+            "Port-Salut",
+            "Labadie",
+            "Cap-Haïtien",
+            "Port-de-Paix"
+          ],
+          "correct_index": 3,
+          "explanation": "Port-de-Paix: the main city in Haiti's drug-smuggling coast, with the opportunity to hail a ferry to Tortuga Island , a virtually undiscovered tropical paradise—albeit well discovered through the centuries by any famous pirate worth his salt and not a few wealthy drug lords"
+        },
+        {
+          "id": "haiti_q09",
+          "question": "Which destination is described this way: President Aristide's birthplace, home to miles of gorgeous, empty white sand beaches",
+          "options": [
+            "Port-Salut",
+            "Labadie",
+            "Port-au-Prince",
+            "Cap-Haïtien"
+          ],
+          "correct_index": 0,
+          "explanation": "Port-Salut: President Aristide's birthplace, home to miles of gorgeous, empty white sand beaches"
+        },
+        {
+          "id": "haiti_q10",
+          "question": "Which destination is described this way: a private port used by cruise ships",
+          "options": [
+            "Cap-Haïtien",
+            "Labadie",
+            "Gonaïves",
+            "Jacmel"
+          ],
+          "correct_index": 1,
+          "explanation": "Labadie: a private port used by cruise ships"
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "id": "fact_01",
+      "topic": "Country context",
+      "fact": "It is extremely helpful when traveling in Haiti to have a local contact, through a church, a hotel, or just through making friends with someone. Experiences like dining locally, riding on a tap-tap, or strolling through one of the insanely crowded outdoor markets are great fun and very worth doing but are much safer and easier if you have a trusted Haitian to go along as a guide and interpreter"
+    },
+    {
+      "id": "fact_02",
+      "topic": "Country context",
+      "fact": "Much of Haiti is struggling. It is the poorest country in the Western hemisphere, long beset by government corruption, and now imperiled by violent criminal gangs. Hurricanes are fairly frequent and there are some earthquakes"
+    },
+    {
+      "id": "fact_03",
+      "topic": "Country context",
+      "fact": "Tropical and semiarid where mountains in the east cut off trade winds, Haiti lies in the middle of the hurricane belt and is subject to severe storms from June to November. Experiences occasional flooding, earthquakes and droughts"
+    },
+    {
+      "id": "fact_04",
+      "topic": "Country context",
+      "fact": "When traveling to Haiti it is very important that you bring a first aid kit. Be sure to include a lighter, flashlight (due to Haiti’s constant power outages), an antacid such as Pepto-Bismol (Bismuth subsalicylate), instant ice packs, an analgesic such as ibuprofen (known for example as Motrin), and paracetamol, water purifying tablets (just in case), bug spray, sunscreen, antihistamine"
+    },
+    {
+      "id": "fact_05",
+      "topic": "Country context",
+      "fact": "Mostly mountainous, with a wide, flat central plain to the north. The highest point is Chaine de la Selle at 2,777 m (9,111 ft). Deforestation is extensive, and the mountains appear positively denuded compared to those of the neighbouring Dominican Republic. Deforestation began in the colonial period when the French demanded extensive monocropping of cash crops. This problem was exacerbated by"
+    },
+    {
+      "id": "fact_06",
+      "topic": "Country context",
+      "fact": "Haiti was inhabited by the native Taino Indians when Christopher Columbus landed on December 5, 1492 at Mole St Nicolas; see Voyages of Columbus . Columbus named the island Hispaniola. The Taino were a branch of the Arawak Indians, a peaceful tribe that was weakened by frequent violent invasions by the supposedly cannibalistic Carib Indians. Later, Spanish settlers brought smallpox and other"
+    },
+    {
+      "id": "fact_07",
+      "topic": "Country context",
+      "fact": "In the early 17th century, the French established a presence on Hispaniola and in 1697 Spain ceded the western third of the island to France. Through the development of sugar and coffee plantations, the French colony of Saint-Domingue flourished, becoming one of the wealthiest in the Caribbean. Enslaved Africans were brought to Haiti to work on these French plantations. Work conditions for slaves"
+    },
+    {
+      "id": "fact_08",
+      "topic": "Country context",
+      "fact": "In August 1791, Saint-Domingue's nearly 500,000 slaves revolted, triggering an almost continuous civil war in which the inherent tensions between the various groups of Haitian society erupted. After a bloody 13-year struggle, that was influenced and in turn influenced the Napoleonic Wars as well as the American War of 1812, the former slaves ousted the French and created Haiti, the first black"
+    }
+  ],
+  "hotels": [
+    {
+      "id": "base_port_au_prince",
+      "name": "Suggested base area: Port-au-Prince",
+      "neighborhood": "Port-au-Prince",
+      "tier": "Area suggestion, not a hotel listing",
+      "price_night": "Rates and availability vary by property; check providers directly.",
+      "description": "Port-au-Prince is one of the guide-listed cities to consider as a base. Compare location, transport and current reviews.",
+      "tips": "Verify current prices and availability with the property or booking provider."
+    },
+    {
+      "id": "base_cap_haitien",
+      "name": "Suggested base area: Cap-Haïtien",
+      "neighborhood": "Cap-Haïtien",
+      "tier": "Area suggestion, not a hotel listing",
+      "price_night": "Rates and availability vary by property; check providers directly.",
+      "description": "Cap-Haïtien is one of the guide-listed cities to consider as a base. Compare location, transport and current reviews.",
+      "tips": "Verify current prices and availability with the property or booking provider."
+    },
+    {
+      "id": "base_gonaives",
+      "name": "Suggested base area: Gonaïves",
+      "neighborhood": "Gonaïves",
+      "tier": "Area suggestion, not a hotel listing",
+      "price_night": "Rates and availability vary by property; check providers directly.",
+      "description": "Gonaïves is one of the guide-listed cities to consider as a base. Compare location, transport and current reviews.",
+      "tips": "Verify current prices and availability with the property or booking provider."
+    }
+  ],
+  "airports": [],
+  "content_sources": [
+    {
+      "id": "wikivoyage_country",
+      "title": "Wikivoyage: Haiti country guide and revision history",
+      "publisher": "Wikivoyage contributors",
+      "url": "https://en.wikivoyage.org/wiki/Haiti",
+      "history_url": "https://en.wikivoyage.org/w/index.php?title=Haiti&action=history",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "changes_made": "Selected entries and descriptions were shortened and structured into an offline guide.",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "wikivoyage_phrasebook",
+      "title": "Wikivoyage phrasebook: French phrasebook",
+      "publisher": "Wikivoyage contributors",
+      "url": "https://en.wikivoyage.org/wiki/French_phrasebook",
+      "history_url": "https://en.wikivoyage.org/w/index.php?title=French_phrasebook&action=history",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "changes_made": "Selected phrasebook entries were shortened and structured for offline use.",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "image_port_au_prince",
+      "title": "Wikimedia Commons image: With Pipe in Port-au-Prince.jpg",
+      "publisher": "Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:With_Pipe_in_Port-au-Prince.jpg",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "country_metadata_reference",
+      "title": "CountryInfo and pycountry reference data",
+      "publisher": "CountryInfo contributors; pycountry contributors",
+      "url": "https://github.com/porimol/countryinfo",
+      "history_url": "https://github.com/porimol/countryinfo/commits/main",
+      "license": "CountryInfo MIT; ISO reference values from pycountry",
+      "changes_made": "Country currency code, language code and timezone fields copied from packaged reference data; confirm before travel."
+    },
+    {
+      "id": "wikipedia_cuisine",
+      "title": "Wikipedia: Haitian cuisine",
+      "publisher": "Wikipedia contributors",
+      "url": "https://en.wikipedia.org/wiki/Haitian_cuisine",
+      "history_url": "https://en.wikipedia.org/w/index.php?title=Haitian_cuisine&action=history",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "changes_made": "Selected local dish names were structured for the offline guide.",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "image_barbacoa",
+      "title": "Wikimedia Commons image: Barbacoa (en Hidalgo).JPG",
+      "publisher": "Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:Barbacoa_(en_Hidalgo).JPG",
+      "checked_on": "2026-12-10"
+    }
+  ]
+}

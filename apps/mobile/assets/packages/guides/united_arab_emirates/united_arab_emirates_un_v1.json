@@ -1,0 +1,730 @@
+{
+  "manifest": {
+    "package_id": "united_arab_emirates_un_v1",
+    "destination_id": "united_arab_emirates",
+    "name": "United Arab Emirates",
+    "country": "United Arab Emirates",
+    "region": null,
+    "coverage_scope": "country",
+    "version": 3,
+    "schema_version": "1.0.0",
+    "created_at": "2026-12-10T00:00:00Z",
+    "size_bytes": 143360,
+    "checksum_sha256": "9b1c268c80531b9dce19292144df7b2613b06a5fb75384f1dc10e7a1c9be9d53",
+    "checksum_file": "united_arab_emirates_un_v1.sqlite",
+    "capabilities": {
+      "offline_fts": true,
+      "offline_maps": true,
+      "audio_phrases": false
+    },
+    "content_license": "CC BY-SA 4.0 for reused Wikivoyage text; see content_sources for attribution and history links."
+  },
+  "overview": {
+    "tagline": "United Arab Emirates: country-wide travel guide",
+    "summary": "The United Arab Emirates ( Arabic : الإمارات العربية المتحدة al-ʾImārāt al-ʿArabīyah al-Muttaḥidah ) or simply the Emirates (الإمارات al-ʾImārāt ) is a country rich in history and culture at the entrance to the Persian Gulf. Boasting attractions ranging from the glittering and cosmopolitan cities of Dubai and Abu Dhabi , to the vast and unforgiving desert landscapes of the Empty Quarter , it makes an easy starting point for travels in the Middle East",
+    "currency": {
+      "name": "UAE Dirham",
+      "code": "AED",
+      "symbol": "د.إ",
+      "tipping_culture": "Tipping customs vary by service and region; check the bill and ask locally."
+    },
+    "language": "Arabic",
+    "timezone": "UTC+04",
+    "emergency_numbers": {},
+    "cultural_dos_and_donts": {
+      "dos": [
+        "Follow posted guidance at cultural, religious and protected sites.",
+        "Ask permission before photographing people or private places."
+      ],
+      "donts": [
+        "Do not enter sacred, protected or private areas without permission.",
+        "Check current local travel and safety guidance before setting out."
+      ]
+    }
+  },
+  "landmarks": [
+    {
+      "id": "abu_dhabi",
+      "name": "Abu Dhabi",
+      "category": "City in the country guide",
+      "neighborhood": "United Arab Emirates",
+      "description": "(Arabic: أبو ظبي‎‎) – The nation's capital, filled with major museums and monuments",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "United Arab Emirates",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 24.451111,
+        "lng": 54.396944
+      },
+      "image_asset": "assets/packages/guides/united_arab_emirates/images/abu_dhabi.webp",
+      "image_author": "Wikimedia Commons contributor",
+      "image_license": "CC BY 2.0",
+      "image_license_url": "https://creativecommons.org/licenses/by/2.0",
+      "image_source_url": "https://commons.wikimedia.org/wiki/File:Abu_Dhabi_Corniche_Mall.jpg",
+      "image_credit": "Wikimedia Commons contributor, CC BY 2.0; “Abu Dhabi Corniche Mall.jpg” — https://commons.wikimedia.org/wiki/File:Abu_Dhabi_Corniche_Mall.jpg; license: https://creativecommons.org/licenses/by/2.0"
+    },
+    {
+      "id": "dubai",
+      "name": "Dubai",
+      "category": "City in the country guide",
+      "neighborhood": "United Arab Emirates",
+      "description": "(Arabic: دبي‎‎) – The financial capital and commerce center and largest city of the UAE",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "United Arab Emirates",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 25.269722,
+        "lng": 55.309444
+      }
+    },
+    {
+      "id": "sharjah",
+      "name": "Sharjah",
+      "category": "City in the country guide",
+      "neighborhood": "United Arab Emirates",
+      "description": "(Arabic: الشارقة) – The nation's cultural hub famous for its Arabic and Islamic architecture",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "United Arab Emirates",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 25.3375,
+        "lng": 55.411944
+      }
+    },
+    {
+      "id": "ajman",
+      "name": "Ajman",
+      "category": "City in the country guide",
+      "neighborhood": "United Arab Emirates",
+      "description": "(Arabic: عجمان) – The smallest emirate, one of the quiet destinations with a relaxed atmosphere",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "United Arab Emirates",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 25.4,
+        "lng": 55.5
+      }
+    },
+    {
+      "id": "umm_al_quwain",
+      "name": "Umm al Quwain",
+      "category": "City in the country guide",
+      "neighborhood": "United Arab Emirates",
+      "description": "(Arabic: أم القيوين) – A peninsular town extending into the gulf with multiple beach resorts",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "United Arab Emirates",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 25.55,
+        "lng": 55.55
+      }
+    },
+    {
+      "id": "ras_al_khaimah",
+      "name": "Ras al Khaimah",
+      "category": "City in the country guide",
+      "neighborhood": "United Arab Emirates",
+      "description": "(Arabic: راس الخيمة) – An adventure hub of the Middle East, with the highest mountain in UAE and many thrill activities",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "United Arab Emirates",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 25.7851,
+        "lng": 55.9479
+      }
+    },
+    {
+      "id": "fujairah",
+      "name": "Fujairah",
+      "category": "City in the country guide",
+      "neighborhood": "United Arab Emirates",
+      "description": "(Arabic: الفجيرة) – Popular tourist and stay-cation destination on the gulf of Oman. Nicknamed as The Bride of the Eastern Coast",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "United Arab Emirates",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 25.133056,
+        "lng": 56.333056
+      }
+    },
+    {
+      "id": "al_ain",
+      "name": "Al Ain",
+      "category": "Region in the country guide",
+      "neighborhood": "United Arab Emirates",
+      "description": "(Arabic: العين‎‎) – Once a small oasis and now a major town close to the Omani border town of Buraimi",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "United Arab Emirates",
+        "region",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 24.2075,
+        "lng": 55.744722
+      }
+    },
+    {
+      "id": "hatta",
+      "name": "Hatta",
+      "category": "Region in the country guide",
+      "neighborhood": "United Arab Emirates",
+      "description": "(Arabic: حتا‎‎) – Once a mountainous village, but now a major adventure destination for kayaking and hiking",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "United Arab Emirates",
+        "region",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 24.80073,
+        "lng": 56.12726
+      }
+    },
+    {
+      "id": "khor_fakkan",
+      "name": "Khor Fakkan",
+      "category": "Region in the country guide",
+      "neighborhood": "United Arab Emirates",
+      "description": "(Arabic: خورفكان‎‎) – A town set on a picturesque bay with multiple historical watch towers and a traditional Friday's Market",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "United Arab Emirates",
+        "region",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 25.339167,
+        "lng": 56.356111
+      }
+    },
+    {
+      "id": "liwa_oasis",
+      "name": "Liwa Oasis",
+      "category": "Region in the country guide",
+      "neighborhood": "United Arab Emirates",
+      "description": "(Arabic: واحة ليوا‎‎‎) – A crescent of farms around an oasis on the edge of the Empty Quarter . Provides an easy access to the Empty Quarter and famous for off road adventures across sand dunes",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "United Arab Emirates",
+        "region",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 23.133333,
+        "lng": 53.783333
+      }
+    },
+    {
+      "id": "ruwais",
+      "name": "Ruwais",
+      "category": "Region in the country guide",
+      "neighborhood": "United Arab Emirates",
+      "description": "(Arabic: الرويس) – An industrial and energy town located in the western region in the emirate of Abu Dhabi",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "United Arab Emirates",
+        "region",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 24.116855,
+        "lng": 52.73302
+      }
+    }
+  ],
+  "foods": [
+    {
+      "id": "kofta",
+      "name": "kofta",
+      "category": "Local food",
+      "description": "A fancy Arabic-cuisine mixed grill. Clockwise from top: lamb , chicken shish tawuk , beef shish kebab , pilaf (Arabic rice), vegetables",
+      "where_to_try": "Look for kofta at restaurants and markets in United Arab Emirates; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country",
+      "image_asset": "assets/packages/guides/united_arab_emirates/images/kofta.webp",
+      "image_author": "Super nabla",
+      "image_license": "CC BY-SA 4.0",
+      "image_license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "image_source_url": "https://commons.wikimedia.org/wiki/File:Kuskuso_kofta.jpg",
+      "image_credit": "Super nabla, CC BY-SA 4.0; “Kuskuso kofta.jpg” — https://commons.wikimedia.org/wiki/File:Kuskuso_kofta.jpg; license: https://creativecommons.org/licenses/by-sa/4.0"
+    },
+    {
+      "id": "shish_tawuk",
+      "name": "shish tawuk",
+      "category": "Local food",
+      "description": "A fancy Arabic-cuisine mixed grill. Clockwise from top: lamb kofta , chicken , beef shish kebab , pilaf (Arabic rice), vegetables",
+      "where_to_try": "Look for shish tawuk at restaurants and markets in United Arab Emirates; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "shish_kebab",
+      "name": "shish kebab",
+      "category": "Local food",
+      "description": "A fancy Arabic-cuisine mixed grill. Clockwise from top: lamb kofta , chicken shish tawuk , beef , pilaf (Arabic rice), vegetables",
+      "where_to_try": "Look for shish kebab at restaurants and markets in United Arab Emirates; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "pilaf",
+      "name": "pilaf",
+      "category": "Local food",
+      "description": "A fancy Arabic-cuisine mixed grill. Clockwise from top: lamb kofta , chicken shish tawuk , beef shish kebab , (Arabic rice), vegetables",
+      "where_to_try": "Look for pilaf at restaurants and markets in United Arab Emirates; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "balaleet",
+      "name": "Balaleet",
+      "category": "Local food",
+      "description": "Balaleet is listed as a local food in the cited cuisine reference. Recipes and ingredients vary by region and cook.",
+      "where_to_try": "Ask at local restaurants or markets; availability varies by region and season.",
+      "dietary_notes": "Ingredients and cross-contact vary by recipe and venue. Ask staff about allergens and preparation.",
+      "source_id": "wikipedia_cuisine"
+    },
+    {
+      "id": "biryani",
+      "name": "Biryani",
+      "category": "Local food",
+      "description": "Biryani is listed as a local food in the cited cuisine reference. Recipes and ingredients vary by region and cook.",
+      "where_to_try": "Ask at local restaurants or markets; availability varies by region and season.",
+      "dietary_notes": "Ingredients and cross-contact vary by recipe and venue. Ask staff about allergens and preparation.",
+      "source_id": "wikipedia_cuisine"
+    },
+    {
+      "id": "lugaimat",
+      "name": "Lugaimat",
+      "category": "Local food",
+      "description": "Lugaimat is listed as a local food in the cited cuisine reference. Recipes and ingredients vary by region and cook.",
+      "where_to_try": "Ask at local restaurants or markets; availability varies by region and season.",
+      "dietary_notes": "Ingredients and cross-contact vary by recipe and venue. Ask staff about allergens and preparation.",
+      "source_id": "wikipedia_cuisine"
+    },
+    {
+      "id": "machboos",
+      "name": "Machboos",
+      "category": "Local food",
+      "description": "Machboos is listed as a local food in the cited cuisine reference. Recipes and ingredients vary by region and cook.",
+      "where_to_try": "Ask at local restaurants or markets; availability varies by region and season.",
+      "dietary_notes": "Ingredients and cross-contact vary by recipe and venue. Ask staff about allergens and preparation.",
+      "source_id": "wikipedia_cuisine"
+    }
+  ],
+  "phrases": [
+    {
+      "id": "phrase_hello_informal",
+      "category": "Basics",
+      "english": "Hello (informal)",
+      "translated": "سَلاَم ( salām ) , مَرْحَبًا",
+      "phonetic": "( salām )",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_peace_be_with_you_formal",
+      "category": "Basics",
+      "english": "Peace be with you. (formal)",
+      "translated": "السَّلَامُ عَلَيْكُمْ",
+      "phonetic": "( 'as-salaamu 'alaikum )",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_how_are_you",
+      "category": "Basics",
+      "english": "How are you?",
+      "translated": "كيف حالك؟ kayfa haalak? (male singular) kayfa haalik? (female singular) kayfa haalukum?",
+      "phonetic": "kayfa haalak? (male singular)",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_leave_me_alone",
+      "category": "Problems",
+      "english": "Leave me alone",
+      "translated": "اتركني / اتركيني utrukni (to a male) / utrukiini",
+      "phonetic": "utrukni",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_turn_left",
+      "category": "Transportation",
+      "english": "Turn left",
+      "translated": "لف يسار lif yassar",
+      "phonetic": "لف يسار lif yassar",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_turn_right",
+      "category": "Transportation",
+      "english": "Turn right",
+      "translated": "لف يمين lif yameen",
+      "phonetic": "لف يمين lif yameen",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_straight_ahead",
+      "category": "Transportation",
+      "english": "straight ahead",
+      "translated": "على طول Ala Tool (Egyptian) or illal amaama الى الامام; dughri (Jordan); quduman",
+      "phonetic": "general",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_wait_or_stay",
+      "category": "Transportation",
+      "english": "Wait or Stay",
+      "translated": "انتظر",
+      "phonetic": "intadhir",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_show_me",
+      "category": "Transportation",
+      "english": "Show me",
+      "translated": "ارني",
+      "phonetic": "areni",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_to_or_at_a_place",
+      "category": "Transportation",
+      "english": "to or at ( a place )",
+      "translated": "الى ilah",
+      "phonetic": "الى ilah",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_wait_one_minute",
+      "category": "Transportation",
+      "english": "Wait one minute",
+      "translated": "إنتظر دقيقه واحده intadhir daqeeqa waaheda",
+      "phonetic": "إنتظر دقيقه واحده intadhir daqeeqa waaheda",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_just_a_moment",
+      "category": "Transportation",
+      "english": "Just a moment",
+      "translated": "لحظة /laH-dha",
+      "phonetic": "لحظة /laH-dha",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    }
+  ],
+  "quizzes": [
+    {
+      "id": "united_arab_emirates_country_quiz_v1",
+      "title": "United Arab Emirates Places and Phrases Quiz",
+      "difficulty": "easy",
+      "questions": [
+        {
+          "id": "united_arab_emirates_q01",
+          "question": "Which destination is described this way: (Arabic: أبو ظبي‎‎) – The nation's capital, filled with major museums and monuments",
+          "options": [
+            "Abu Dhabi",
+            "Dubai",
+            "Sharjah",
+            "Ajman"
+          ],
+          "correct_index": 0,
+          "explanation": "Abu Dhabi: (Arabic: أبو ظبي‎‎) – The nation's capital, filled with major museums and monuments"
+        },
+        {
+          "id": "united_arab_emirates_q02",
+          "question": "Which destination is described this way: (Arabic: دبي‎‎) – The financial capital and commerce center and largest city of the UAE",
+          "options": [
+            "Ajman",
+            "Dubai",
+            "Umm al Quwain",
+            "Ras al Khaimah"
+          ],
+          "correct_index": 1,
+          "explanation": "Dubai: (Arabic: دبي‎‎) – The financial capital and commerce center and largest city of the UAE"
+        },
+        {
+          "id": "united_arab_emirates_q03",
+          "question": "Which destination is described this way: (Arabic: الشارقة) – The nation's cultural hub famous for its Arabic and Islamic architecture",
+          "options": [
+            "Ajman",
+            "Ras al Khaimah",
+            "Sharjah",
+            "Fujairah"
+          ],
+          "correct_index": 2,
+          "explanation": "Sharjah: (Arabic: الشارقة) – The nation's cultural hub famous for its Arabic and Islamic architecture"
+        },
+        {
+          "id": "united_arab_emirates_q04",
+          "question": "Which destination is described this way: (Arabic: عجمان) – The smallest emirate, one of the quiet destinations with a relaxed atmosphere",
+          "options": [
+            "Umm al Quwain",
+            "Ras al Khaimah",
+            "Al Ain",
+            "Ajman"
+          ],
+          "correct_index": 3,
+          "explanation": "Ajman: (Arabic: عجمان) – The smallest emirate, one of the quiet destinations with a relaxed atmosphere"
+        },
+        {
+          "id": "united_arab_emirates_q05",
+          "question": "Which destination is described this way: (Arabic: أم القيوين) – A peninsular town extending into the gulf with multiple beach resorts",
+          "options": [
+            "Umm al Quwain",
+            "Ras al Khaimah",
+            "Fujairah",
+            "Al Ain"
+          ],
+          "correct_index": 0,
+          "explanation": "Umm al Quwain: (Arabic: أم القيوين) – A peninsular town extending into the gulf with multiple beach resorts"
+        },
+        {
+          "id": "united_arab_emirates_q06",
+          "question": "Which destination is described this way: (Arabic: راس الخيمة) – An adventure hub of the Middle East, with the highest mountain in UAE and many thrill activities",
+          "options": [
+            "Al Ain",
+            "Ras al Khaimah",
+            "Hatta",
+            "Khor Fakkan"
+          ],
+          "correct_index": 1,
+          "explanation": "Ras al Khaimah: (Arabic: راس الخيمة) – An adventure hub of the Middle East, with the highest mountain in UAE and many thrill activities"
+        },
+        {
+          "id": "united_arab_emirates_q07",
+          "question": "Which destination is described this way: (Arabic: الفجيرة) – Popular tourist and stay-cation destination on the gulf of Oman. Nicknamed as The Bride of the Eastern Coast",
+          "options": [
+            "Al Ain",
+            "Khor Fakkan",
+            "Fujairah",
+            "Liwa Oasis"
+          ],
+          "correct_index": 2,
+          "explanation": "Fujairah: (Arabic: الفجيرة) – Popular tourist and stay-cation destination on the gulf of Oman. Nicknamed as The Bride of the Eastern Coast"
+        },
+        {
+          "id": "united_arab_emirates_q08",
+          "question": "Which destination is described this way: (Arabic: العين‎‎) – Once a small oasis and now a major town close to the Omani border town of Buraimi",
+          "options": [
+            "Hatta",
+            "Khor Fakkan",
+            "Ruwais",
+            "Al Ain"
+          ],
+          "correct_index": 3,
+          "explanation": "Al Ain: (Arabic: العين‎‎) – Once a small oasis and now a major town close to the Omani border town of Buraimi"
+        },
+        {
+          "id": "united_arab_emirates_q09",
+          "question": "Which destination is described this way: (Arabic: حتا‎‎) – Once a mountainous village, but now a major adventure destination for kayaking and hiking",
+          "options": [
+            "Hatta",
+            "Khor Fakkan",
+            "Liwa Oasis",
+            "Ruwais"
+          ],
+          "correct_index": 0,
+          "explanation": "Hatta: (Arabic: حتا‎‎) – Once a mountainous village, but now a major adventure destination for kayaking and hiking"
+        },
+        {
+          "id": "united_arab_emirates_q10",
+          "question": "Which destination is described this way: (Arabic: خورفكان‎‎) – A town set on a picturesque bay with multiple historical watch towers and a traditional Friday's Market",
+          "options": [
+            "Ruwais",
+            "Khor Fakkan",
+            "Abu Dhabi",
+            "Dubai"
+          ],
+          "correct_index": 1,
+          "explanation": "Khor Fakkan: (Arabic: خورفكان‎‎) – A town set on a picturesque bay with multiple historical watch towers and a traditional Friday's Market"
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "id": "fact_01",
+      "topic": "Country context",
+      "fact": "Located on the coastlines of the Persian Gulf and the Gulf of Oman, the United Arab Emirates covers an area of 83,600 km², slightly smaller than Austria. As a tribal federation, the country is like a visionary fairy tale of the One Thousand and One Nights ; however, in recent times, it has developed into an international financial centre"
+    },
+    {
+      "id": "fact_02",
+      "topic": "Country context",
+      "fact": "Even well into the 20th century, the UAE was not on anybody's tourist itinerary. But investment of its fabulous oil and gas wealth, as well as a comparatively liberal interpretation of Islam (if you are a wealthy foreigner, that is), have changed that in a big way – megaprojects including artificial islands, gargantuan malls with everything on offer for those with wallets large enough, and the"
+    },
+    {
+      "id": "fact_03",
+      "topic": "Country context",
+      "fact": "Beneath the glittering façade, however, there is a vast underclass of poorly-paid migrant workers who are often horribly mistreated, not to mention a rather authoritarian set of ruling families who won't brook criticism from anyone – not even \"unruly\" members of their own families"
+    },
+    {
+      "id": "fact_04",
+      "topic": "Country context",
+      "fact": "The arrival of envoys from the Islamic prophet Muhammad in 630 heralded the conversion of the region to Islam . After Muhammad, one of the major battles fought at Dibba resulted in the defeat of the non-Muslims and the triumph of Islam in the Arabian Peninsula. Historically as a collection of port towns on the coast and oases in the desert, the Emirates is a collection of seven tribal"
+    },
+    {
+      "id": "fact_05",
+      "topic": "Country context",
+      "fact": "The country is mostly desert , however, other terrains can also be found. In multiple emirates, particularly Ras Al Khaimah, mountains and wadis can be seen everywhere. The different landscape gives the northern emirates their own distinct features. Water dams and local wildlife can be experienced around the country. Several mangrove swamps are present around the coast, particularly in Abu Dhabi"
+    },
+    {
+      "id": "fact_06",
+      "topic": "Country context",
+      "fact": "There are three different groups that have influenced the Emirati cultural landscape. The first is the traditional Islamic Bedouin culture including the traditional items of clothing. Men wear white garments called kandora, while women wear black clothing called abaya. Slavery was integral to this society, and its legacy survives in the second group: many poorly-paid immigrants (mostly from South"
+    },
+    {
+      "id": "fact_07",
+      "topic": "Country context",
+      "fact": "Nightlife is evident in major cities such as Dubai. The nightlife continues into the night in all emirates (except maybe in small villages or towns). Illumination isn't turned off. Most restaurants, retail shops, malls, and other services continue to operate till approximately 10PM during weekdays and sometimes midnight during weekends. Alcohol is widely available at many restaurants and bars in"
+    },
+    {
+      "id": "fact_08",
+      "topic": "Country context",
+      "fact": "The United Arab Emirates is a federation of seven emirates, each of which is an absolute monarchy headed by its own sheikh. Each emirate retains considerable autonomy, each with its own laws. Each emirate's sheikh is the driving force for its emirate's most well-known attribute. For example, Dubai is progressive and has become more cosmopolitan and a major tourist destination as the result of its"
+    }
+  ],
+  "hotels": [
+    {
+      "id": "base_abu_dhabi",
+      "name": "Suggested base area: Abu Dhabi",
+      "neighborhood": "Abu Dhabi",
+      "tier": "Area suggestion, not a hotel listing",
+      "price_night": "Rates and availability vary by property; check providers directly.",
+      "description": "Abu Dhabi is one of the guide-listed cities to consider as a base. Compare location, transport and current reviews.",
+      "tips": "Verify current prices and availability with the property or booking provider."
+    },
+    {
+      "id": "base_dubai",
+      "name": "Suggested base area: Dubai",
+      "neighborhood": "Dubai",
+      "tier": "Area suggestion, not a hotel listing",
+      "price_night": "Rates and availability vary by property; check providers directly.",
+      "description": "Dubai is one of the guide-listed cities to consider as a base. Compare location, transport and current reviews.",
+      "tips": "Verify current prices and availability with the property or booking provider."
+    },
+    {
+      "id": "base_sharjah",
+      "name": "Suggested base area: Sharjah",
+      "neighborhood": "Sharjah",
+      "tier": "Area suggestion, not a hotel listing",
+      "price_night": "Rates and availability vary by property; check providers directly.",
+      "description": "Sharjah is one of the guide-listed cities to consider as a base. Compare location, transport and current reviews.",
+      "tips": "Verify current prices and availability with the property or booking provider."
+    }
+  ],
+  "airports": [],
+  "content_sources": [
+    {
+      "id": "wikivoyage_country",
+      "title": "Wikivoyage: United Arab Emirates country guide and revision history",
+      "publisher": "Wikivoyage contributors",
+      "url": "https://en.wikivoyage.org/wiki/United_Arab_Emirates",
+      "history_url": "https://en.wikivoyage.org/w/index.php?title=United_Arab_Emirates&action=history",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "changes_made": "Selected entries and descriptions were shortened and structured into an offline guide.",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "wikivoyage_phrasebook",
+      "title": "Wikivoyage phrasebook: Arabic phrasebook",
+      "publisher": "Wikivoyage contributors",
+      "url": "https://en.wikivoyage.org/wiki/Arabic_phrasebook",
+      "history_url": "https://en.wikivoyage.org/w/index.php?title=Arabic_phrasebook&action=history",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "changes_made": "Selected phrasebook entries were shortened and structured for offline use.",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "image_abu_dhabi",
+      "title": "Wikimedia Commons image: Abu Dhabi Corniche Mall.jpg",
+      "publisher": "Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:Abu_Dhabi_Corniche_Mall.jpg",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "image_kofta",
+      "title": "Wikimedia Commons image: Kuskuso kofta.jpg",
+      "publisher": "Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:Kuskuso_kofta.jpg",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "country_metadata_reference",
+      "title": "CountryInfo and pycountry reference data",
+      "publisher": "CountryInfo contributors; pycountry contributors",
+      "url": "https://github.com/porimol/countryinfo",
+      "history_url": "https://github.com/porimol/countryinfo/commits/main",
+      "license": "CountryInfo MIT; ISO reference values from pycountry",
+      "changes_made": "Country currency code, language code and timezone fields copied from packaged reference data; confirm before travel."
+    },
+    {
+      "id": "wikipedia_cuisine",
+      "title": "Wikipedia: Emirati cuisine",
+      "publisher": "Wikipedia contributors",
+      "url": "https://en.wikipedia.org/wiki/Emirati_cuisine",
+      "history_url": "https://en.wikipedia.org/w/index.php?title=Emirati_cuisine&action=history",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "changes_made": "Selected local dish names were structured for the offline guide.",
+      "checked_on": "2026-12-10"
+    }
+  ]
+}

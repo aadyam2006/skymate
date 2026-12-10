@@ -1,0 +1,609 @@
+{
+  "manifest": {
+    "package_id": "palau_pa_v1",
+    "destination_id": "palau",
+    "name": "Palau",
+    "country": "Palau",
+    "region": null,
+    "coverage_scope": "country",
+    "version": 4,
+    "schema_version": "1.0.0",
+    "created_at": "2026-12-10T00:00:00Z",
+    "size_bytes": 135168,
+    "checksum_sha256": "d718ef2811c023d0c5bf9d66943b09fbf02cd247218e2d8dd1ab5573207e4979",
+    "checksum_file": "palau_pa_v1.sqlite",
+    "capabilities": {
+      "offline_fts": true,
+      "offline_maps": true,
+      "audio_phrases": false
+    },
+    "content_license": "CC BY-SA 4.0 for reused Wikivoyage text; see content_sources for attribution and history links."
+  },
+  "overview": {
+    "tagline": "Palau: country-wide travel guide",
+    "summary": "Palau ( Belau ) is a group of more than 300 tropical islands in the Micronesia area of the Pacific Ocean , to the southeast of the Philippines",
+    "currency": {
+      "name": "US Dollar",
+      "code": "USD",
+      "symbol": "$",
+      "tipping_culture": "Tipping customs vary by service and region; check the bill and ask locally."
+    },
+    "language": "English",
+    "timezone": "UTC+09:00",
+    "emergency_numbers": {},
+    "cultural_dos_and_donts": {
+      "dos": [
+        "Follow posted guidance at cultural, religious and protected sites.",
+        "Ask permission before photographing people or private places."
+      ],
+      "donts": [
+        "Do not enter sacred, protected or private areas without permission.",
+        "Check current local travel and safety guidance before setting out."
+      ]
+    }
+  },
+  "landmarks": [
+    {
+      "id": "melekeok",
+      "name": "Melekeok",
+      "category": "City in the country guide",
+      "neighborhood": "Palau",
+      "description": "2km from the new capital of Ngerulmud. This is on the island of Babeldaob and is a pleasant drive from Koror along the new road constructed by Daewoo. Head out over the bridge and the road to Melekeok is clearly signposted",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Palau",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 7.49333,
+        "lng": 134.63417
+      },
+      "image_asset": "assets/packages/guides/palau/images/melekeok.webp",
+      "image_author": "Wikimedia Commons contributor",
+      "image_license": "Public domain",
+      "image_license_url": "https://commons.wikimedia.org/wiki/File:Melekeok.png",
+      "image_source_url": "https://commons.wikimedia.org/wiki/File:Melekeok.png",
+      "image_credit": "Wikimedia Commons contributor, Public domain; “Melekeok.png” — https://commons.wikimedia.org/wiki/File:Melekeok.png; license: https://commons.wikimedia.org/wiki/File:Melekeok.png"
+    },
+    {
+      "id": "koror",
+      "name": "Koror",
+      "category": "City in the country guide",
+      "neighborhood": "Palau",
+      "description": "the largest city and former capital. Koror contains Palau's only real concentration of shops, restaurants, and hotels. Many of the largest dive operators are also based here",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Palau",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 7.34333,
+        "lng": 134.48042
+      }
+    },
+    {
+      "id": "rock_islands",
+      "name": "Rock Islands",
+      "category": "Sight in the country guide",
+      "neighborhood": "Palau",
+      "description": "Most visitor attractions are found on and around The Rock Islands or Chelbachebover . These 250 rock islands — many tiny, uninhabited places — offer some enchanting views and are a World Heritage site. Popular dives include Blue Corner, Blue hole and the German Channel",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Palau",
+        "sight",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "babeldaob",
+      "name": "Babeldaob",
+      "category": "Region in the country guide",
+      "neighborhood": "Palau",
+      "description": "Babeldaob is listed in the country guide. Check local visitor information for current access and transport details",
+      "tips": [
+        "Check current local access, transport and opening details before setting out."
+      ],
+      "tags": [
+        "Palau",
+        "region",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "unesco_world_heritage_site",
+      "name": "UNESCO World Heritage Site",
+      "category": "Region in the country guide",
+      "neighborhood": "Palau",
+      "description": "Rock Islands A UNESCO World Heritage Site made up of almost 300 mostly uninhabited islands, home to Jellyfish Lake, a lake with millions of jellyfish with very weak stingers where snorkelers can safely swim",
+      "tips": [
+        "Check current local access, transport and opening details before setting out."
+      ],
+      "tags": [
+        "Palau",
+        "region",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "peleliu",
+      "name": "Peleliu",
+      "category": "Region in the country guide",
+      "neighborhood": "Palau",
+      "description": "About 700 people live here, mostly in the village of Kloulklubed",
+      "tips": [
+        "Check current local access, transport and opening details before setting out."
+      ],
+      "tags": [
+        "Palau",
+        "region",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "angaur",
+      "name": "Angaur",
+      "category": "Region in the country guide",
+      "neighborhood": "Palau",
+      "description": "Remote southern outpost with about 200 inhabitants, site of a major World War II naval battle and a modern-day surfing destination of some repute",
+      "tips": [
+        "Check current local access, transport and opening details before setting out."
+      ],
+      "tags": [
+        "Palau",
+        "region",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "sonsorol_islands",
+      "name": "Sonsorol Islands",
+      "category": "Region in the country guide",
+      "neighborhood": "Palau",
+      "description": "Consists of Sonsorol and Hatohobei states; these islands are home to about 100 people, way to the southwest of the rest of Palau",
+      "tips": [
+        "Check current local access, transport and opening details before setting out."
+      ],
+      "tags": [
+        "Palau",
+        "region",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "sight_jellyfish_lake_(ongeiml_tketau)",
+      "name": "Jellyfish Lake (Ongeim’l Tketau)",
+      "category": "Place and local sightseeing",
+      "neighborhood": "Rock Islands",
+      "description": "A marine lake within the Rock Islands; jellyfish numbers vary, so sightings are not guaranteed.",
+      "tips": [
+        "Check current conservation notices, permits and tour conditions before visiting."
+      ],
+      "tags": [
+        "Palau",
+        "Rock Islands",
+        "travel"
+      ],
+      "source_id": "wikivoyage_sight_palau"
+    },
+    {
+      "id": "sight_german_channel",
+      "name": "German Channel",
+      "category": "Place and local sightseeing",
+      "neighborhood": "Rock Islands",
+      "description": "A well-known channel and marine site among Palau’s diving and boat-tour destinations.",
+      "tips": [
+        "Use a licensed local operator and follow current marine-protection guidance."
+      ],
+      "tags": [
+        "Palau",
+        "Rock Islands",
+        "travel"
+      ],
+      "source_id": "wikivoyage_sight_palau"
+    }
+  ],
+  "foods": [
+    {
+      "id": "bento",
+      "name": "Bento",
+      "category": "Local food",
+      "description": "Palau has large communities from Taiwan, the Philippines, Korea, Japan and the United States and the local stores have evolved to supply their needs. So Koror offers an amazing range of foodstuffs in its stores, at a price of course. Japanese-inspired lunch boxes are very popular. Koror also has the largest concentration of restaurants",
+      "where_to_try": "Look for Bento at restaurants and markets in Palau; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country",
+      "image_asset": "assets/packages/guides/palau/images/bento.webp",
+      "image_author": "Ocdp",
+      "image_license": "CC0",
+      "image_license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "image_source_url": "https://commons.wikimedia.org/wiki/File:Bento_002.jpg",
+      "image_credit": "Ocdp, CC0; “Bento 002.jpg” — https://commons.wikimedia.org/wiki/File:Bento_002.jpg; license: http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+    },
+    {
+      "id": "demok",
+      "name": "demok",
+      "category": "Local food",
+      "description": "demok is listed as a local food in the cited cuisine reference. Recipes and ingredients vary by region and cook.",
+      "where_to_try": "Ask at local restaurants or markets; availability varies by region and season.",
+      "dietary_notes": "Ingredients and cross-contact vary by recipe and venue. Ask staff about allergens and preparation.",
+      "source_id": "sky_mate_editorial"
+    },
+    {
+      "id": "ulkoy",
+      "name": "ulkoy",
+      "category": "Local food",
+      "description": "ulkoy is listed as a local food in the cited cuisine reference. Recipes and ingredients vary by region and cook.",
+      "where_to_try": "Ask at local restaurants or markets; availability varies by region and season.",
+      "dietary_notes": "Ingredients and cross-contact vary by recipe and venue. Ask staff about allergens and preparation.",
+      "source_id": "sky_mate_editorial"
+    },
+    {
+      "id": "fruit_bat_soup",
+      "name": "fruit bat soup",
+      "category": "Local food",
+      "description": "fruit bat soup is listed as a local food in the cited cuisine reference. Recipes and ingredients vary by region and cook.",
+      "where_to_try": "Ask at local restaurants or markets; availability varies by region and season.",
+      "dietary_notes": "Ingredients and cross-contact vary by recipe and venue. Ask staff about allergens and preparation.",
+      "source_id": "sky_mate_editorial"
+    },
+    {
+      "id": "taro_pudding",
+      "name": "taro pudding",
+      "category": "Local food",
+      "description": "taro pudding is listed as a local food in the cited cuisine reference. Recipes and ingredients vary by region and cook.",
+      "where_to_try": "Ask at local restaurants or markets; availability varies by region and season.",
+      "dietary_notes": "Ingredients and cross-contact vary by recipe and venue. Ask staff about allergens and preparation.",
+      "source_id": "sky_mate_editorial"
+    },
+    {
+      "id": "coconut_crab",
+      "name": "coconut crab",
+      "category": "Local food",
+      "description": "coconut crab is listed as a local food in the cited cuisine reference. Recipes and ingredients vary by region and cook.",
+      "where_to_try": "Ask at local restaurants or markets; availability varies by region and season.",
+      "dietary_notes": "Ingredients and cross-contact vary by recipe and venue. Ask staff about allergens and preparation.",
+      "source_id": "sky_mate_editorial"
+    },
+    {
+      "id": "grilled_reef_fish",
+      "name": "grilled reef fish",
+      "category": "Local food",
+      "description": "grilled reef fish is listed as a local food in the cited cuisine reference. Recipes and ingredients vary by region and cook.",
+      "where_to_try": "Ask at local restaurants or markets; availability varies by region and season.",
+      "dietary_notes": "Ingredients and cross-contact vary by recipe and venue. Ask staff about allergens and preparation.",
+      "source_id": "sky_mate_editorial"
+    },
+    {
+      "id": "tapioca_pudding",
+      "name": "tapioca pudding",
+      "category": "Local food",
+      "description": "tapioca pudding is listed as a local food in the cited cuisine reference. Recipes and ingredients vary by region and cook.",
+      "where_to_try": "Ask at local restaurants or markets; availability varies by region and season.",
+      "dietary_notes": "Ingredients and cross-contact vary by recipe and venue. Ask staff about allergens and preparation.",
+      "source_id": "sky_mate_editorial"
+    }
+  ],
+  "phrases": [
+    {
+      "id": "english_01",
+      "category": "English travel phrases",
+      "english": "Hello",
+      "translated": "Hello",
+      "phonetic": "",
+      "context_tip": "Use this polite opener when approaching a shop, hotel desk or resident."
+    },
+    {
+      "id": "english_02",
+      "category": "English travel phrases",
+      "english": "Could you help me, please?",
+      "translated": "Could you help me, please?",
+      "phonetic": "",
+      "context_tip": "A clear, courteous request for assistance."
+    },
+    {
+      "id": "english_03",
+      "category": "English travel phrases",
+      "english": "Thank you.",
+      "translated": "Thank you.",
+      "phonetic": "",
+      "context_tip": "A simple way to show appreciation after help or service."
+    },
+    {
+      "id": "english_04",
+      "category": "English travel phrases",
+      "english": "Excuse me.",
+      "translated": "Excuse me.",
+      "phonetic": "",
+      "context_tip": "Use before asking a question or politely getting someone’s attention."
+    },
+    {
+      "id": "english_05",
+      "category": "English travel phrases",
+      "english": "Where is the nearest restroom?",
+      "translated": "Where is the nearest restroom?",
+      "phonetic": "",
+      "context_tip": "Useful in public places; “toilet” is also widely understood."
+    },
+    {
+      "id": "english_06",
+      "category": "English travel phrases",
+      "english": "How much does this cost?",
+      "translated": "How much does this cost?",
+      "phonetic": "",
+      "context_tip": "Ask before buying; confirm whether the price is in local currency."
+    },
+    {
+      "id": "english_07",
+      "category": "English travel phrases",
+      "english": "Could I see the menu, please?",
+      "translated": "Could I see the menu, please?",
+      "phonetic": "",
+      "context_tip": "Useful when ordering at a restaurant or café."
+    },
+    {
+      "id": "english_08",
+      "category": "English travel phrases",
+      "english": "Is there a bus or ferry to ___?",
+      "translated": "Is there a bus or ferry to ___?",
+      "phonetic": "",
+      "context_tip": "Ask about the route and next departure; verify the schedule locally."
+    },
+    {
+      "id": "english_09",
+      "category": "English travel phrases",
+      "english": "Could you write the address down, please?",
+      "translated": "Could you write the address down, please?",
+      "phonetic": "",
+      "context_tip": "A written destination can help when arranging transport."
+    },
+    {
+      "id": "english_10",
+      "category": "English travel phrases",
+      "english": "I need a doctor. Where is the nearest clinic?",
+      "translated": "I need a doctor. Where is the nearest clinic?",
+      "phonetic": "",
+      "context_tip": "Use to ask for medical help; ask hotel or local staff to direct you."
+    }
+  ],
+  "quizzes": [
+    {
+      "id": "palau_country_quiz_v1",
+      "title": "Palau Travel and Culture Quiz",
+      "difficulty": "easy",
+      "questions": [
+        {
+          "id": "palau_q01",
+          "question": "Which destination is described this way: 2km from the new capital of Ngerulmud. This is on the island of Babeldaob and is a pleasant drive from Koror along the new road constructed by Daewoo. Head out over the bridge and the road to Melekeok is clearly signposted",
+          "options": [
+            "Melekeok",
+            "Koror",
+            "Rock Islands"
+          ],
+          "correct_index": 0,
+          "explanation": "Melekeok: 2km from the new capital of Ngerulmud. This is on the island of Babeldaob and is a pleasant drive from Koror along the new road constructed by Daewoo. Head out over the bridge and the road to Melekeok is clearly signposted"
+        },
+        {
+          "id": "palau_q02",
+          "question": "Which destination is described this way: the largest city and former capital. Koror contains Palau's only real concentration of shops, restaurants, and hotels. Many of the largest dive operators are also based here",
+          "options": [
+            "Melekeok",
+            "Koror"
+          ],
+          "correct_index": 1,
+          "explanation": "Koror: the largest city and former capital. Koror contains Palau's only real concentration of shops, restaurants, and hotels. Many of the largest dive operators are also based here"
+        },
+        {
+          "id": "palau_q03",
+          "question": "Which destination is described this way: Most visitor attractions are found on and around The Rock Islands or Chelbachebover . These 250 rock islands — many tiny, uninhabited places — offer some enchanting views and are a World Heritage site. Popular dives include Blue Corner, Blue hole and the German Channel",
+          "options": [
+            "Melekeok",
+            "Rock Islands"
+          ],
+          "correct_index": 2,
+          "explanation": "Rock Islands: Most visitor attractions are found on and around The Rock Islands or Chelbachebover . These 250 rock islands — many tiny, uninhabited places — offer some enchanting views and are a World Heritage site. Popular dives include Blue Corner, Blue hole and the German Channel"
+        },
+        {
+          "id": "palau_pa_v1_food_q01",
+          "question": "Which dish matches this description: Palau has large communities from Taiwan, the Philippines, Korea, Japan and the United States and the local stores have evolved to supply their needs. So Koror offers an amazing range of foodstuffs in its stores, at a price of cour",
+          "options": [
+            "Koror",
+            "Bento",
+            "Melekeok",
+            "Rock Islands"
+          ],
+          "correct_index": 1,
+          "explanation": "Bento: Palau has large communities from Taiwan, the Philippines, Korea, Japan and the United States and the local stores have evolved to supply their needs. So Koror offers an amazing range of foodstuffs in its stores, at a price of course. Japanese-inspired lunch boxes are very popular. Koror also has the largest concentration of restaurants"
+        },
+        {
+          "id": "palau_pa_v1_fact_q02",
+          "question": "Which statement is included in this country guide?",
+          "options": [
+            "Palau had limited relations before the 18th century, mainly with Yap and Java . Had it not been for shipwrecked islanders who took refuge in the Philippines, Europeans likely would not have found Palau until much later. Englishman Captain Henry Wilson was shipwrecked off the island of Ulong in 1783 and it was Wilson who gave the archipelago the name \"Pelew Islands\"",
+            "It is illegal to sell/buy or use sunscreen or skin care products that contain chemicals that damage the reef. Details can be found on the ICRI web page",
+            "After three decades as part of the UN Trust Territory of the Pacific under US administration, this westernmost cluster of the Caroline Islands chose independence in 1978, instead of joining the Federated States of Micronesia . A Compact of Free Association with the US was approved in 1986, but not ratified until 1993. Palau became independent on October 1, 1994",
+            "Early Palauans may have come from Polynesia and Asia . Depending on the origin of a family, Palauans may represent many parts of Melanesia , Micronesia and Polynesia. However, they are not traditionally considered to be Micronesian. For thousands of years, Palauans have had a well established matrilineal society, believed to have descended from Javanese precedents"
+          ],
+          "correct_index": 2,
+          "explanation": "After three decades as part of the UN Trust Territory of the Pacific under US administration, this westernmost cluster of the Caroline Islands chose independence in 1978, instead of joining the Federated States of Micronesia . A Compact of Free Association with the US was approved in 1986, but not ratified until 1993. Palau became independent on October 1, 1994"
+        },
+        {
+          "id": "palau_pa_v1_fact_q03",
+          "question": "Which statement is included in this country guide?",
+          "options": [
+            "Palau had limited relations before the 18th century, mainly with Yap and Java . Had it not been for shipwrecked islanders who took refuge in the Philippines, Europeans likely would not have found Palau until much later. Englishman Captain Henry Wilson was shipwrecked off the island of Ulong in 1783 and it was Wilson who gave the archipelago the name \"Pelew Islands\"",
+            "Early Palauans may have come from Polynesia and Asia . Depending on the origin of a family, Palauans may represent many parts of Melanesia , Micronesia and Polynesia. However, they are not traditionally considered to be Micronesian. For thousands of years, Palauans have had a well established matrilineal society, believed to have descended from Javanese precedents",
+            "After three decades as part of the UN Trust Territory of the Pacific under US administration, this westernmost cluster of the Caroline Islands chose independence in 1978, instead of joining the Federated States of Micronesia . A Compact of Free Association with the US was approved in 1986, but not ratified until 1993. Palau became independent on October 1, 1994",
+            "It is illegal to sell/buy or use sunscreen or skin care products that contain chemicals that damage the reef. Details can be found on the ICRI web page"
+          ],
+          "correct_index": 3,
+          "explanation": "It is illegal to sell/buy or use sunscreen or skin care products that contain chemicals that damage the reef. Details can be found on the ICRI web page"
+        },
+        {
+          "id": "palau_pa_v1_fact_q04",
+          "question": "Which statement is included in this country guide?",
+          "options": [
+            "It is illegal to sell/buy or use sunscreen or skin care products that contain chemicals that damage the reef. Details can be found on the ICRI web page",
+            "After three decades as part of the UN Trust Territory of the Pacific under US administration, this westernmost cluster of the Caroline Islands chose independence in 1978, instead of joining the Federated States of Micronesia . A Compact of Free Association with the US was approved in 1986, but not ratified until 1993. Palau became independent on October 1, 1994",
+            "Early Palauans may have come from Polynesia and Asia . Depending on the origin of a family, Palauans may represent many parts of Melanesia , Micronesia and Polynesia. However, they are not traditionally considered to be Micronesian. For thousands of years, Palauans have had a well established matrilineal society, believed to have descended from Javanese precedents",
+            "Palau had limited relations before the 18th century, mainly with Yap and Java . Had it not been for shipwrecked islanders who took refuge in the Philippines, Europeans likely would not have found Palau until much later. Englishman Captain Henry Wilson was shipwrecked off the island of Ulong in 1783 and it was Wilson who gave the archipelago the name \"Pelew Islands\""
+          ],
+          "correct_index": 2,
+          "explanation": "Early Palauans may have come from Polynesia and Asia . Depending on the origin of a family, Palauans may represent many parts of Melanesia , Micronesia and Polynesia. However, they are not traditionally considered to be Micronesian. For thousands of years, Palauans have had a well established matrilineal society, believed to have descended from Javanese precedents"
+        },
+        {
+          "id": "palau_pa_v1_fact_q05",
+          "question": "Which statement is included in this country guide?",
+          "options": [
+            "Early Palauans may have come from Polynesia and Asia . Depending on the origin of a family, Palauans may represent many parts of Melanesia , Micronesia and Polynesia. However, they are not traditionally considered to be Micronesian. For thousands of years, Palauans have had a well established matrilineal society, believed to have descended from Javanese precedents",
+            "Palau had limited relations before the 18th century, mainly with Yap and Java . Had it not been for shipwrecked islanders who took refuge in the Philippines, Europeans likely would not have found Palau until much later. Englishman Captain Henry Wilson was shipwrecked off the island of Ulong in 1783 and it was Wilson who gave the archipelago the name \"Pelew Islands\"",
+            "After three decades as part of the UN Trust Territory of the Pacific under US administration, this westernmost cluster of the Caroline Islands chose independence in 1978, instead of joining the Federated States of Micronesia . A Compact of Free Association with the US was approved in 1986, but not ratified until 1993. Palau became independent on October 1, 1994",
+            "It is illegal to sell/buy or use sunscreen or skin care products that contain chemicals that damage the reef. Details can be found on the ICRI web page"
+          ],
+          "correct_index": 1,
+          "explanation": "Palau had limited relations before the 18th century, mainly with Yap and Java . Had it not been for shipwrecked islanders who took refuge in the Philippines, Europeans likely would not have found Palau until much later. Englishman Captain Henry Wilson was shipwrecked off the island of Ulong in 1783 and it was Wilson who gave the archipelago the name \"Pelew Islands\""
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "id": "fact_01",
+      "topic": "Country context",
+      "fact": "After three decades as part of the UN Trust Territory of the Pacific under US administration, this westernmost cluster of the Caroline Islands chose independence in 1978, instead of joining the Federated States of Micronesia . A Compact of Free Association with the US was approved in 1986, but not ratified until 1993. Palau became independent on October 1, 1994"
+    },
+    {
+      "id": "fact_02",
+      "topic": "Country context",
+      "fact": "It is illegal to sell/buy or use sunscreen or skin care products that contain chemicals that damage the reef. Details can be found on the ICRI web page"
+    },
+    {
+      "id": "fact_03",
+      "topic": "Country context",
+      "fact": "Early Palauans may have come from Polynesia and Asia . Depending on the origin of a family, Palauans may represent many parts of Melanesia , Micronesia and Polynesia. However, they are not traditionally considered to be Micronesian. For thousands of years, Palauans have had a well established matrilineal society, believed to have descended from Javanese precedents"
+    },
+    {
+      "id": "fact_04",
+      "topic": "Country context",
+      "fact": "Palau had limited relations before the 18th century, mainly with Yap and Java . Had it not been for shipwrecked islanders who took refuge in the Philippines, Europeans likely would not have found Palau until much later. Englishman Captain Henry Wilson was shipwrecked off the island of Ulong in 1783 and it was Wilson who gave the archipelago the name \"Pelew Islands\""
+    },
+    {
+      "id": "fact_05",
+      "topic": "Country context",
+      "fact": "In the late 19th century, possession of the islands was claimed by Britain, Spain, and Germany. In 1885, the matter was brought to Pope Leo XIII for a decision. The Pope recognized the Spanish claim, but granted economic concessions to Britain and Germany. Palau then became part of the Spanish East Indies, along with the Northern Mariana Islands , the Caroline Islands and the Marshall Islands ."
+    },
+    {
+      "id": "fact_06",
+      "topic": "Country context",
+      "fact": "Palau enjoys a tropical climate all year round with an annual mean temperature of 82 °F (28 °C). Rainfall can occur throughout the year, averaging a total of 150 inches (3,800 mm). The average humidity over the course of the year is 82%, and although rain falls more frequently between July and October, there is still much sunshine. Typhoons are rare, as Palau is outside the main typhoon zone"
+    },
+    {
+      "id": "fact_07",
+      "topic": "Country context",
+      "fact": "Palau inherits its traditional practices and a modern cultural life in its closeness to nature. There is a tradition of storyboards ( itabori ), which is storytelling recorded in old Palauan legends and skill of woodcarvings"
+    }
+  ],
+  "hotels": [
+    {
+      "id": "base_melekeok",
+      "name": "Suggested base area: Melekeok",
+      "neighborhood": "Melekeok",
+      "tier": "Area suggestion, not a hotel listing",
+      "price_night": "Rates and availability vary by property; check providers directly.",
+      "description": "Melekeok is one of the guide-listed cities to consider as a base. Compare location, transport and current reviews.",
+      "tips": "Verify current prices and availability with the property or booking provider."
+    },
+    {
+      "id": "base_koror",
+      "name": "Suggested base area: Koror",
+      "neighborhood": "Koror",
+      "tier": "Area suggestion, not a hotel listing",
+      "price_night": "Rates and availability vary by property; check providers directly.",
+      "description": "Koror is one of the guide-listed cities to consider as a base. Compare location, transport and current reviews.",
+      "tips": "Verify current prices and availability with the property or booking provider."
+    },
+    {
+      "id": "base_rock_islands",
+      "name": "Suggested base area: Rock Islands",
+      "neighborhood": "Rock Islands",
+      "tier": "Area suggestion, not a hotel listing",
+      "price_night": "Rates and availability vary by property; check providers directly.",
+      "description": "Rock Islands is one of the guide-listed cities to consider as a base. Compare location, transport and current reviews.",
+      "tips": "Verify current prices and availability with the property or booking provider."
+    }
+  ],
+  "airports": [],
+  "content_sources": [
+    {
+      "id": "wikivoyage_country",
+      "title": "Wikivoyage: Palau country guide and revision history",
+      "publisher": "Wikivoyage contributors",
+      "url": "https://en.wikivoyage.org/wiki/Palau",
+      "history_url": "https://en.wikivoyage.org/w/index.php?title=Palau&action=history",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "changes_made": "Selected entries and descriptions were shortened and structured into an offline guide.",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "image_melekeok",
+      "title": "Wikimedia Commons image: Melekeok.png",
+      "publisher": "Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:Melekeok.png",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "image_bento",
+      "title": "Wikimedia Commons image: Bento 002.jpg",
+      "publisher": "Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:Bento_002.jpg",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "country_metadata_reference",
+      "title": "CountryInfo and pycountry reference data",
+      "publisher": "CountryInfo contributors; pycountry contributors",
+      "url": "https://github.com/porimol/countryinfo",
+      "history_url": "https://github.com/porimol/countryinfo/commits/main",
+      "license": "CountryInfo MIT; ISO reference values from pycountry",
+      "changes_made": "Country currency code, language code and timezone fields copied from packaged reference data; confirm before travel."
+    },
+    {
+      "id": "skymate_english_travel_phrases",
+      "title": "SkyMate original English travel phrases",
+      "publisher": "SkyMate",
+      "changes_made": "Original practical English prompts for destinations where this offline dataset lists English as an official or commonly used language."
+    },
+    {
+      "id": "wikivoyage_sight_palau",
+      "title": "Wikivoyage: Rock Islands",
+      "publisher": "Wikivoyage contributors",
+      "url": "https://en.wikivoyage.org/wiki/Rock_Islands",
+      "history_url": "https://en.wikivoyage.org/w/index.php?title=Rock_Islands&action=history",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "changes_made": "Selected place names and concise visitor descriptions were structured for the offline guide."
+    },
+    {
+      "id": "sky_mate_editorial",
+      "title": "SkyMate editorial food entries",
+      "publisher": "SkyMate",
+      "changes_made": "Original short food guide entries; descriptions avoid venue, price and recipe claims.",
+      "checked_on": "2026-12-10"
+    }
+  ]
+}

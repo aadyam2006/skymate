@@ -29,7 +29,6 @@ class GuidePackageService {
   static final instance = GuidePackageService._();
   static const _rawRepository =
       'https://raw.githubusercontent.com/aadyam2006/skymate/main';
-  static const _publishedIndexPath = 'shared/packages/index.json';
 
   List<Map<String, dynamic>>? _publishedPackages;
 
@@ -45,20 +44,29 @@ class GuidePackageService {
         _publishedPackages = [];
       }
     }
-
-    if (refresh) {
-      try {
-        final response = await http
-            .get(_repositoryUri(_publishedIndexPath))
-            .timeout(const Duration(seconds: 5));
-        if (response.statusCode == 200) {
-          _publishedPackages = _readPackageIndex(response.body);
-        }
-      } catch (_) {
-        // The bundled index still supports offline search.
-      }
-    }
+    // The bundled catalog is authoritative for this installation. Refreshing
+    // from the repository could expose packages that are not inside this APK.
     return List.unmodifiable(_publishedPackages ?? const []);
+  }
+
+  Future<Map<String, dynamic>?> bundledPackage(String destinationId) async {
+    final packages = await publishedPackages();
+    for (final package in packages) {
+      if (package['destination_id'] == destinationId) return package;
+    }
+    return null;
+  }
+
+  Future<Map<String, dynamic>?> bundledManifest(String destinationId) async {
+    final package = await bundledPackage(destinationId);
+    if (package == null) return null;
+    final assetPath = path.posix.join(
+      'assets/packages/guides',
+      '${package['folder']}',
+      '${package['manifest_file']}',
+    );
+    return jsonDecode(await rootBundle.loadString(assetPath))
+        as Map<String, dynamic>;
   }
 
   List<Map<String, dynamic>> _readPackageIndex(String source) {

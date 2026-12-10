@@ -1,0 +1,723 @@
+{
+  "manifest": {
+    "package_id": "guinea_gu_v1",
+    "destination_id": "guinea",
+    "name": "Guinea",
+    "country": "Guinea",
+    "region": null,
+    "coverage_scope": "country",
+    "version": 5,
+    "schema_version": "1.0.0",
+    "created_at": "2026-12-10T00:00:00Z",
+    "size_bytes": 126976,
+    "checksum_sha256": "5c3f7ac410afaf9912260d6c0a57ddb76a5bb19aa1b05a86e9bf150797751499",
+    "checksum_file": "guinea_gu_v1.sqlite",
+    "capabilities": {
+      "offline_fts": true,
+      "offline_maps": true,
+      "audio_phrases": false
+    },
+    "content_license": "CC BY-SA 4.0 for reused Wikivoyage text; see content_sources for attribution and history links."
+  },
+  "overview": {
+    "tagline": "Guinea: country-wide travel guide",
+    "summary": "Guinea (officially the Republic of Guinea; French: République de Guinée ) is a former French colony in West Africa . Guinea has some spectacular landscapes with a few tropical, dry forests remaining, and the rainforests in the south are lush, verdant and full of wildlife — much of it destined for the cooking pot",
+    "currency": {
+      "name": "Guinean Franc",
+      "code": "GNF",
+      "symbol": "—",
+      "tipping_culture": "Tipping customs vary by service and region; check the bill and ask locally."
+    },
+    "language": "French, Fulah",
+    "timezone": "UTC",
+    "emergency_numbers": {},
+    "cultural_dos_and_donts": {
+      "dos": [
+        "18 February – 19 March 2026 ( 1447 AH )",
+        "8 February – 8 March 2027 ( 1448 AH )",
+        "28 January – 25 February 2028 ( 1449 AH )",
+        "16 January – 12 February 2029 ( 1450 AH )"
+      ],
+      "donts": [
+        "Do not enter sacred, protected or private areas without permission.",
+        "Check current local travel and safety guidance before setting out."
+      ]
+    }
+  },
+  "landmarks": [
+    {
+      "id": "conakry",
+      "name": "Conakry",
+      "category": "City in the country guide",
+      "neighborhood": "Guinea",
+      "description": "capital",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Guinea",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 9.509167,
+        "lng": -13.712222
+      },
+      "image_asset": "assets/packages/guides/guinea/images/conakry.webp",
+      "image_author": "Mohamed Finando",
+      "image_license": "CC BY 4.0",
+      "image_license_url": "https://creativecommons.org/licenses/by/4.0",
+      "image_source_url": "https://commons.wikimedia.org/wiki/File:Palm_Camayenne_Hotel_Conakry.jpg",
+      "image_credit": "Mohamed Finando, CC BY 4.0; “Palm Camayenne Hotel Conakry.jpg” — https://commons.wikimedia.org/wiki/File:Palm_Camayenne_Hotel_Conakry.jpg; license: https://creativecommons.org/licenses/by/4.0"
+    },
+    {
+      "id": "beyla",
+      "name": "Beyla]",
+      "category": "City in the country guide",
+      "neighborhood": "Guinea",
+      "description": "Beyla] is listed as a destination in the country guide. Check current local visitor information before traveling.",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Guinea",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 8.683333,
+        "lng": -8.8
+      }
+    },
+    {
+      "id": "boke",
+      "name": "Boke",
+      "category": "City in the country guide",
+      "neighborhood": "Guinea",
+      "description": "Boke is listed as a destination in the country guide. Check current local visitor information before traveling.",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Guinea",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 10.941017,
+        "lng": -14.280132
+      }
+    },
+    {
+      "id": "dalaba",
+      "name": "Dalaba",
+      "category": "City in the country guide",
+      "neighborhood": "Guinea",
+      "description": "a small town often dubbed the \"Switzerland of Guinea\" because of its relatively mild temperatures and nice scenery",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Guinea",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 10.691667,
+        "lng": -12.25
+      }
+    },
+    {
+      "id": "faranah",
+      "name": "Faranah",
+      "category": "City in the country guide",
+      "neighborhood": "Guinea",
+      "description": "Faranah is listed as a destination in the country guide. Check current local visitor information before traveling.",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Guinea",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 10.033333,
+        "lng": -10.733333
+      }
+    },
+    {
+      "id": "forecariah",
+      "name": "Forécariah",
+      "category": "City in the country guide",
+      "neighborhood": "Guinea",
+      "description": "Forécariah is listed as a destination in the country guide. Check current local visitor information before traveling.",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Guinea",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 9.716667,
+        "lng": -13.166667
+      }
+    },
+    {
+      "id": "kankan",
+      "name": "Kankan",
+      "category": "City in the country guide",
+      "neighborhood": "Guinea",
+      "description": "the second city",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Guinea",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 10.383333,
+        "lng": -9.3
+      }
+    },
+    {
+      "id": "kindia",
+      "name": "Kindia",
+      "category": "City in the country guide",
+      "neighborhood": "Guinea",
+      "description": "Kindia is listed as a destination in the country guide. Check current local visitor information before traveling.",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Guinea",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 10.049722,
+        "lng": -12.854167
+      }
+    },
+    {
+      "id": "koundara",
+      "name": "Koundara",
+      "category": "City in the country guide",
+      "neighborhood": "Guinea",
+      "description": "Koundara is listed as a destination in the country guide. Check current local visitor information before traveling.",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Guinea",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 12.486061,
+        "lng": -13.296363
+      }
+    },
+    {
+      "id": "labe",
+      "name": "Labé",
+      "category": "City in the country guide",
+      "neighborhood": "Guinea",
+      "description": "Labé is listed as a destination in the country guide. Check current local visitor information before traveling.",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Guinea",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 11.316667,
+        "lng": -12.283333
+      }
+    },
+    {
+      "id": "mamou",
+      "name": "Mamou",
+      "category": "City in the country guide",
+      "neighborhood": "Guinea",
+      "description": "Mamou is listed as a destination in the country guide. Check current local visitor information before traveling.",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Guinea",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 10.383333,
+        "lng": -12.083333
+      }
+    },
+    {
+      "id": "fouta_djalon",
+      "name": "Fouta Djalon]",
+      "category": "Region in the country guide",
+      "neighborhood": "Guinea",
+      "description": "scenic region of forests and cultivated valleys ideal for hiking through Fulani villages or in search of waterfalls",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Guinea",
+        "region",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 11.315,
+        "lng": -12.2975
+      }
+    }
+  ],
+  "foods": [
+    {
+      "id": "riz_gras",
+      "name": "riz gras",
+      "category": "Local food",
+      "description": "riz gras is listed as a local food in the cited cuisine reference. Recipes and ingredients vary by region and cook.",
+      "where_to_try": "Ask at local restaurants or markets; availability varies by region and season.",
+      "dietary_notes": "Ingredients and cross-contact vary by recipe and venue. Ask staff about allergens and preparation.",
+      "source_id": "sky_mate_editorial",
+      "image_asset": "assets/packages/guides/guinea/images/riz_gras.webp",
+      "image_author": "Jacquitoz",
+      "image_license": "CC BY-SA 4.0",
+      "image_license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "image_source_url": "https://commons.wikimedia.org/wiki/File:Riz_gras_au_legumes.JPG",
+      "image_credit": "Jacquitoz, CC BY-SA 4.0; “Riz gras au legumes.JPG” — https://commons.wikimedia.org/wiki/File:Riz_gras_au_legumes.JPG; license: https://creativecommons.org/licenses/by-sa/4.0"
+    },
+    {
+      "id": "maafe",
+      "name": "maafe",
+      "category": "Local food",
+      "description": "maafe is listed as a local food in the cited cuisine reference. Recipes and ingredients vary by region and cook.",
+      "where_to_try": "Ask at local restaurants or markets; availability varies by region and season.",
+      "dietary_notes": "Ingredients and cross-contact vary by recipe and venue. Ask staff about allergens and preparation.",
+      "source_id": "sky_mate_editorial"
+    },
+    {
+      "id": "fouti",
+      "name": "fouti",
+      "category": "Local food",
+      "description": "fouti is listed as a local food in the cited cuisine reference. Recipes and ingredients vary by region and cook.",
+      "where_to_try": "Ask at local restaurants or markets; availability varies by region and season.",
+      "dietary_notes": "Ingredients and cross-contact vary by recipe and venue. Ask staff about allergens and preparation.",
+      "source_id": "sky_mate_editorial"
+    },
+    {
+      "id": "tiga",
+      "name": "tiga",
+      "category": "Local food",
+      "description": "tiga is listed as a local food in the cited cuisine reference. Recipes and ingredients vary by region and cook.",
+      "where_to_try": "Ask at local restaurants or markets; availability varies by region and season.",
+      "dietary_notes": "Ingredients and cross-contact vary by recipe and venue. Ask staff about allergens and preparation.",
+      "source_id": "sky_mate_editorial"
+    },
+    {
+      "id": "kossan",
+      "name": "kossan",
+      "category": "Local food",
+      "description": "kossan is listed as a local food in the cited cuisine reference. Recipes and ingredients vary by region and cook.",
+      "where_to_try": "Ask at local restaurants or markets; availability varies by region and season.",
+      "dietary_notes": "Ingredients and cross-contact vary by recipe and venue. Ask staff about allergens and preparation.",
+      "source_id": "sky_mate_editorial"
+    },
+    {
+      "id": "laakh",
+      "name": "laakh",
+      "category": "Local food",
+      "description": "laakh is listed as a local food in the cited cuisine reference. Recipes and ingredients vary by region and cook.",
+      "where_to_try": "Ask at local restaurants or markets; availability varies by region and season.",
+      "dietary_notes": "Ingredients and cross-contact vary by recipe and venue. Ask staff about allergens and preparation.",
+      "source_id": "sky_mate_editorial"
+    },
+    {
+      "id": "grilled_fish",
+      "name": "grilled fish",
+      "category": "Local food",
+      "description": "grilled fish is listed as a local food in the cited cuisine reference. Recipes and ingredients vary by region and cook.",
+      "where_to_try": "Ask at local restaurants or markets; availability varies by region and season.",
+      "dietary_notes": "Ingredients and cross-contact vary by recipe and venue. Ask staff about allergens and preparation.",
+      "source_id": "sky_mate_editorial"
+    },
+    {
+      "id": "poulet_yassa",
+      "name": "poulet yassa",
+      "category": "Local food",
+      "description": "poulet yassa is listed as a local food in the cited cuisine reference. Recipes and ingredients vary by region and cook.",
+      "where_to_try": "Ask at local restaurants or markets; availability varies by region and season.",
+      "dietary_notes": "Ingredients and cross-contact vary by recipe and venue. Ask staff about allergens and preparation.",
+      "source_id": "sky_mate_editorial"
+    }
+  ],
+  "phrases": [
+    {
+      "id": "phrase_a_a_a",
+      "category": "Travel basics",
+      "english": "a, à, â",
+      "translated": "like f a ther (U.S. English) or c a t (UK English); ( IPA : a ). In Quebec French, sometimes more like \"aw\" as in the standard UK pronunciation of n o t",
+      "phonetic": " IPA : ɔ ",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_e_ai_er_es_ez_et",
+      "category": "Travel basics",
+      "english": "é, ai, -er, -es, -ez, -et",
+      "translated": "similar to d ay but shorter",
+      "phonetic": " IPA : e ",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_e_e",
+      "category": "Travel basics",
+      "english": "è, ê",
+      "translated": "more open, like s e t ( IPA : ɛ ). Sometimes diphthongised in Quebec French",
+      "phonetic": " IPA : ɛɪ̯ ",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_i_i",
+      "category": "Travel basics",
+      "english": "i, î",
+      "translated": "like s ee , but shorter and tenser",
+      "phonetic": " IPA : i ",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_o_o_au_eau",
+      "category": "Travel basics",
+      "english": "o, ô, au, eau",
+      "translated": "generally like b oa t",
+      "phonetic": " IPA : o ",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_l_ll",
+      "category": "Travel basics",
+      "english": "l, ll",
+      "translated": "light L (higher-pitched, non-dental), like British l ight ( IPA : l ); some exceptions for \"ll\" in the combination \"ille\" (sometimes pronounced ee-yuh, IPA : j ), or in \"guillotine\"",
+      "phonetic": "sometimes pronounced ee-yuh, IPA : j ",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_q_u",
+      "category": "Travel basics",
+      "english": "q(u)",
+      "translated": "most of the time k, like qu ick only in loanwords",
+      "phonetic": "most of the time k, like qu ick only in loanwords",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_t_th",
+      "category": "Travel basics",
+      "english": "t, th",
+      "translated": "like s t ill but pronounced with the tongue touching the teeth ( IPA : t̪ ); in Quebec, like ca ts ( IPA : t͡s ) when before \"i\" or \"y\"; like the second pronunciation of c in tion",
+      "phonetic": "tion",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_an_en_em",
+      "category": "Travel basics",
+      "english": "an, en, em",
+      "translated": "nasal a ( IPA : ɑ̃ ). Not always pronounced as a nasal, especially if the n or m is doubled: Emmanuel is pronounced as a normal \"emm\" sound",
+      "phonetic": "Emmanuel",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_in_ain",
+      "category": "Travel basics",
+      "english": "in, ain",
+      "translated": "nasal è",
+      "phonetic": " IPA : ɛ̃ ",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_ai_ail",
+      "category": "Travel basics",
+      "english": "aï, ail",
+      "translated": "like the English pronoun I",
+      "phonetic": " IPA : aj ",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_ay_ei",
+      "category": "Travel basics",
+      "english": "ay, éi",
+      "translated": "é and i smooshed together",
+      "phonetic": "é",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    }
+  ],
+  "quizzes": [
+    {
+      "id": "guinea_country_quiz_v1",
+      "title": "Guinea Places and Phrases Quiz",
+      "difficulty": "easy",
+      "questions": [
+        {
+          "id": "guinea_q01",
+          "question": "Which destination is described this way: capital",
+          "options": [
+            "Conakry",
+            "Beyla]",
+            "Boke",
+            "Dalaba"
+          ],
+          "correct_index": 0,
+          "explanation": "Conakry: capital"
+        },
+        {
+          "id": "guinea_q02",
+          "question": "Which destination is described this way: Beyla] is listed as a destination in the country guide. Check current local visitor information before traveling.",
+          "options": [
+            "Dalaba",
+            "Beyla]",
+            "Faranah",
+            "Forécariah"
+          ],
+          "correct_index": 1,
+          "explanation": "Beyla]: Beyla] is listed as a destination in the country guide. Check current local visitor information before traveling."
+        },
+        {
+          "id": "guinea_q03",
+          "question": "Which destination is described this way: Boke is listed as a destination in the country guide. Check current local visitor information before traveling.",
+          "options": [
+            "Dalaba",
+            "Forécariah",
+            "Boke",
+            "Kankan"
+          ],
+          "correct_index": 2,
+          "explanation": "Boke: Boke is listed as a destination in the country guide. Check current local visitor information before traveling."
+        },
+        {
+          "id": "guinea_q04",
+          "question": "Which destination is described this way: a small town often dubbed the \"Switzerland of Guinea\" because of its relatively mild temperatures and nice scenery",
+          "options": [
+            "Faranah",
+            "Forécariah",
+            "Kindia",
+            "Dalaba"
+          ],
+          "correct_index": 3,
+          "explanation": "Dalaba: a small town often dubbed the \"Switzerland of Guinea\" because of its relatively mild temperatures and nice scenery"
+        },
+        {
+          "id": "guinea_q05",
+          "question": "Which destination is described this way: Faranah is listed as a destination in the country guide. Check current local visitor information before traveling.",
+          "options": [
+            "Faranah",
+            "Forécariah",
+            "Kankan",
+            "Kindia"
+          ],
+          "correct_index": 0,
+          "explanation": "Faranah: Faranah is listed as a destination in the country guide. Check current local visitor information before traveling."
+        },
+        {
+          "id": "guinea_q06",
+          "question": "Which destination is described this way: Forécariah is listed as a destination in the country guide. Check current local visitor information before traveling.",
+          "options": [
+            "Kindia",
+            "Forécariah",
+            "Koundara",
+            "Labé"
+          ],
+          "correct_index": 1,
+          "explanation": "Forécariah: Forécariah is listed as a destination in the country guide. Check current local visitor information before traveling."
+        },
+        {
+          "id": "guinea_q07",
+          "question": "Which destination is described this way: the second city",
+          "options": [
+            "Kindia",
+            "Labé",
+            "Kankan",
+            "Mamou"
+          ],
+          "correct_index": 2,
+          "explanation": "Kankan: the second city"
+        },
+        {
+          "id": "guinea_q08",
+          "question": "Which destination is described this way: Kindia is listed as a destination in the country guide. Check current local visitor information before traveling.",
+          "options": [
+            "Koundara",
+            "Labé",
+            "Fouta Djalon]",
+            "Kindia"
+          ],
+          "correct_index": 3,
+          "explanation": "Kindia: Kindia is listed as a destination in the country guide. Check current local visitor information before traveling."
+        },
+        {
+          "id": "guinea_q09",
+          "question": "Which destination is described this way: Koundara is listed as a destination in the country guide. Check current local visitor information before traveling.",
+          "options": [
+            "Koundara",
+            "Labé",
+            "Mamou",
+            "Fouta Djalon]"
+          ],
+          "correct_index": 0,
+          "explanation": "Koundara: Koundara is listed as a destination in the country guide. Check current local visitor information before traveling."
+        },
+        {
+          "id": "guinea_q10",
+          "question": "Which destination is described this way: Labé is listed as a destination in the country guide. Check current local visitor information before traveling.",
+          "options": [
+            "Fouta Djalon]",
+            "Labé",
+            "Conakry",
+            "Beyla]"
+          ],
+          "correct_index": 1,
+          "explanation": "Labé: Labé is listed as a destination in the country guide. Check current local visitor information before traveling."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "id": "fact_01",
+      "topic": "Country context",
+      "fact": "Guinea is a remarkable country with very warm, genuine people but little infrastructure. While they have tremendous natural resources (which include around one half of the world's reserves of bauxite, and many major deposits of jewels, as well as gold and other metals), they rate very poorly in the UN's quality of life index. Guinea is roughly the size of the United Kingdom"
+    },
+    {
+      "id": "fact_02",
+      "topic": "Country context",
+      "fact": "Guinea belonged to a series of empires until France colonized it in the 1890s, and made it part of French West Africa. Guinea declared its independence from France on 2 October 1958. The first president, socialist Ahmed Sékou Touré, faced a lot of criticism from the West for alleged human rights violations and suppression of opposition parties. He believed in building a powerful, self-sufficient"
+    },
+    {
+      "id": "fact_03",
+      "topic": "Country context",
+      "fact": "When Touré died in 1984, General Lansana Conté took over. Under Conté's rule, things did not improve and the ideals of Touré were soon left behind. Conté made too many political promises and most of them were never fulfilled. In 1993, the first elections were held, though their results were disputed - as have those in all subsequent elections. Conté died in December 2008 without appointing a"
+    },
+    {
+      "id": "fact_04",
+      "topic": "Country context",
+      "fact": "In 2010, opposition leader Alpha Condé was elected as president. In 2021, Condé's attempt to run for a third term, considered by many to be unconstitutional, led to more protests, and a military coup that brought Lieutenant Colonel Mamady Doumbouya to power"
+    },
+    {
+      "id": "fact_05",
+      "topic": "Country context",
+      "fact": "The coastal region of Guinea and most of the inland have a tropical climate, with a rainy season lasting from April to November, relatively high and uniform temperatures, and high humidity. Conakry's year-round average high is 29°C (84.2°F), and the low is 23°C (73.4°F); its average annual rainfall is 4,300mm (169.3 in). The Sahelian Haute Guinee region has a shorter rainy season and greater"
+    },
+    {
+      "id": "fact_06",
+      "topic": "Country context",
+      "fact": "Guinea's population comprises more than 20 ethnic groups"
+    },
+    {
+      "id": "fact_07",
+      "topic": "Country context",
+      "fact": "The Fulas or Fulani (French: Peuls; Fula: Fulɓe), comprise 30% of the population and are mostly found in the Futa Djallon region. The Mandinka, also known as Mandingo or Malinké, comprise 40% of the population and are mostly found in eastern Guinea concentrated around the Kankan and Kissidougou prefectures. The Soussou, comprising 20%, are predominantly in western areas around the capital"
+    }
+  ],
+  "hotels": [
+    {
+      "id": "base_conakry",
+      "name": "Suggested base area: Conakry",
+      "neighborhood": "Conakry",
+      "tier": "Area suggestion, not a hotel listing",
+      "price_night": "Rates and availability vary by property; check providers directly.",
+      "description": "Conakry is one of the guide-listed cities to consider as a base. Compare location, transport and current reviews.",
+      "tips": "Verify current prices and availability with the property or booking provider."
+    },
+    {
+      "id": "base_beyla",
+      "name": "Suggested base area: Beyla]",
+      "neighborhood": "Beyla]",
+      "tier": "Area suggestion, not a hotel listing",
+      "price_night": "Rates and availability vary by property; check providers directly.",
+      "description": "Beyla] is one of the guide-listed cities to consider as a base. Compare location, transport and current reviews.",
+      "tips": "Verify current prices and availability with the property or booking provider."
+    },
+    {
+      "id": "base_boke",
+      "name": "Suggested base area: Boke",
+      "neighborhood": "Boke",
+      "tier": "Area suggestion, not a hotel listing",
+      "price_night": "Rates and availability vary by property; check providers directly.",
+      "description": "Boke is one of the guide-listed cities to consider as a base. Compare location, transport and current reviews.",
+      "tips": "Verify current prices and availability with the property or booking provider."
+    }
+  ],
+  "airports": [],
+  "content_sources": [
+    {
+      "id": "wikivoyage_country",
+      "title": "Wikivoyage: Guinea country guide and revision history",
+      "publisher": "Wikivoyage contributors",
+      "url": "https://en.wikivoyage.org/wiki/Guinea",
+      "history_url": "https://en.wikivoyage.org/w/index.php?title=Guinea&action=history",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "changes_made": "Selected entries and descriptions were shortened and structured into an offline guide.",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "wikivoyage_phrasebook",
+      "title": "Wikivoyage phrasebook: French phrasebook",
+      "publisher": "Wikivoyage contributors",
+      "url": "https://en.wikivoyage.org/wiki/French_phrasebook",
+      "history_url": "https://en.wikivoyage.org/w/index.php?title=French_phrasebook&action=history",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "changes_made": "Selected phrasebook entries were shortened and structured for offline use.",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "image_conakry",
+      "title": "Wikimedia Commons image: Palm Camayenne Hotel Conakry.jpg",
+      "publisher": "Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:Palm_Camayenne_Hotel_Conakry.jpg",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "country_metadata_reference",
+      "title": "CountryInfo and pycountry reference data",
+      "publisher": "CountryInfo contributors; pycountry contributors",
+      "url": "https://github.com/porimol/countryinfo",
+      "history_url": "https://github.com/porimol/countryinfo/commits/main",
+      "license": "CountryInfo MIT; ISO reference values from pycountry",
+      "changes_made": "Country currency code, language code and timezone fields copied from packaged reference data; confirm before travel."
+    },
+    {
+      "id": "image_riz_gras",
+      "title": "Wikimedia Commons image: Riz gras au legumes.JPG",
+      "publisher": "Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:Riz_gras_au_legumes.JPG",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "sky_mate_editorial",
+      "title": "SkyMate editorial food entries",
+      "publisher": "SkyMate",
+      "changes_made": "Original short food guide entries; descriptions avoid venue, price and recipe claims.",
+      "checked_on": "2026-12-10"
+    }
+  ]
+}

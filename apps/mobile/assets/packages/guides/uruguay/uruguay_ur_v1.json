@@ -1,0 +1,746 @@
+{
+  "manifest": {
+    "package_id": "uruguay_ur_v1",
+    "destination_id": "uruguay",
+    "name": "Uruguay",
+    "country": "Uruguay",
+    "region": null,
+    "coverage_scope": "country",
+    "version": 3,
+    "schema_version": "1.0.0",
+    "created_at": "2026-12-10T00:00:00Z",
+    "size_bytes": 147456,
+    "checksum_sha256": "0c06650721d384c8b57c72ea1e9d2f89aae7b77a65cdc5063d03013bfebd471e",
+    "checksum_file": "uruguay_ur_v1.sqlite",
+    "capabilities": {
+      "offline_fts": true,
+      "offline_maps": true,
+      "audio_phrases": false
+    },
+    "content_license": "CC BY-SA 4.0 for reused Wikivoyage text; see content_sources for attribution and history links."
+  },
+  "overview": {
+    "tagline": "Uruguay: country-wide travel guide",
+    "summary": "Uruguay is the second-smallest country in South America , wedged between two of the world's largest countries ― Argentina and Brazil",
+    "currency": {
+      "name": "Uruguay Peso en Unidades Indexadas (UI)",
+      "code": "UYI",
+      "symbol": "—",
+      "tipping_culture": "Tipping customs vary by service and region; check the bill and ask locally."
+    },
+    "language": "Spanish",
+    "timezone": "UTC−03:00",
+    "emergency_numbers": {},
+    "cultural_dos_and_donts": {
+      "dos": [
+        "Follow posted guidance at cultural, religious and protected sites.",
+        "Ask permission before photographing people or private places."
+      ],
+      "donts": [
+        "Do not enter sacred, protected or private areas without permission.",
+        "Check current local travel and safety guidance before setting out."
+      ]
+    }
+  },
+  "landmarks": [
+    {
+      "id": "montevideo",
+      "name": "Montevideo",
+      "category": "City in the country guide",
+      "neighborhood": "Uruguay",
+      "description": "Uruguay's capital and largest city. A third of the country's population lives here and it is replete with stunning architecture, as well as beaches, museums, and festivals",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Uruguay",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": -34.905917,
+        "lng": -56.191311
+      },
+      "image_asset": "assets/packages/guides/uruguay/images/montevideo.webp",
+      "image_author": "Ana Raquel S. Hernandes from Sao Paulo, Brazil",
+      "image_license": "CC BY-SA 2.0",
+      "image_license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+      "image_source_url": "https://commons.wikimedia.org/wiki/File:MonteviDeo_(6063467172).jpg",
+      "image_credit": "Ana Raquel S. Hernandes from Sao Paulo, Brazil, CC BY-SA 2.0; “MonteviDeo (6063467172).jpg” — https://commons.wikimedia.org/wiki/File:MonteviDeo_(6063467172).jpg; license: https://creativecommons.org/licenses/by-sa/2.0"
+    },
+    {
+      "id": "punta_del_este",
+      "name": "Punta del Este",
+      "category": "City in the country guide",
+      "neighborhood": "Uruguay",
+      "description": "a super-popular beach resort town known as the \" Monaco of the South\"",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Uruguay",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": -34.955739,
+        "lng": -54.938115
+      }
+    },
+    {
+      "id": "colonia",
+      "name": "Colonia",
+      "category": "City in the country guide",
+      "neighborhood": "Uruguay",
+      "description": "(Colonia del Sacramento) - a well preserved old colonial town and UNESCO World Heritage Site",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Uruguay",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": -34.469886,
+        "lng": -57.843369
+      }
+    },
+    {
+      "id": "piriapolis",
+      "name": "Piriapolis",
+      "category": "City in the country guide",
+      "neighborhood": "Uruguay",
+      "description": "a beach resort, a bit more laid back than Punta del Este",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Uruguay",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": -34.866111,
+        "lng": -55.274722
+      }
+    },
+    {
+      "id": "rivera",
+      "name": "Rivera",
+      "category": "City in the country guide",
+      "neighborhood": "Uruguay",
+      "description": "a hilly city in the north, right on the border with Brazil",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Uruguay",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": -30.900086,
+        "lng": -55.540817
+      }
+    },
+    {
+      "id": "la_paloma",
+      "name": "La Paloma",
+      "category": "City in the country guide",
+      "neighborhood": "Uruguay",
+      "description": "another summer beach town",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Uruguay",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": -34.66245,
+        "lng": -54.155605
+      }
+    },
+    {
+      "id": "paysandu",
+      "name": "Paysandú",
+      "category": "City in the country guide",
+      "neighborhood": "Uruguay",
+      "description": "across the river from Argentina, with hot springs, riverside beaches, and more",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Uruguay",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": -32.321753,
+        "lng": -58.089214
+      }
+    },
+    {
+      "id": "salto",
+      "name": "Salto",
+      "category": "City in the country guide",
+      "neighborhood": "Uruguay",
+      "description": "located on the border with Argentina and known for its hot springs and historic buildings",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Uruguay",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": -31.388917,
+        "lng": -57.960886
+      }
+    },
+    {
+      "id": "barra_de_valizas",
+      "name": "Barra de Valizas",
+      "category": "Region in the country guide",
+      "neighborhood": "Uruguay",
+      "description": "Beaches on the Atlantic Coast – in addition to the major beach towns mentioned above, there are some quieter spots worth a visit: 1 Barra de Valizas 2 Cabo Polonio 3 Punta del Diablo 4 Santa Teresa National Park , including the colonial fortress Fortaleza de Santa Teresa",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Uruguay",
+        "region",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": -34.336111,
+        "lng": -53.794444
+      }
+    },
+    {
+      "id": "cabo_polonio",
+      "name": "Cabo Polonio",
+      "category": "Region in the country guide",
+      "neighborhood": "Uruguay",
+      "description": "Cabo Polonio is listed as a destination in the country guide. Check current local visitor information before traveling.",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Uruguay",
+        "region",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": -34.3975,
+        "lng": -53.789167
+      }
+    },
+    {
+      "id": "punta_del_diablo",
+      "name": "Punta del Diablo",
+      "category": "Region in the country guide",
+      "neighborhood": "Uruguay",
+      "description": "Punta del Diablo is listed as a destination in the country guide. Check current local visitor information before traveling.",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Uruguay",
+        "region",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": -34.045833,
+        "lng": -53.538889
+      }
+    },
+    {
+      "id": "santa_teresa_national_park",
+      "name": "Santa Teresa National Park",
+      "category": "Region in the country guide",
+      "neighborhood": "Uruguay",
+      "description": "including the colonial fortress Fortaleza de Santa Teresa",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Uruguay",
+        "region",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": -33.997453,
+        "lng": -53.566954
+      }
+    }
+  ],
+  "foods": [
+    {
+      "id": "markets",
+      "name": "markets",
+      "category": "Local food",
+      "description": "There are many public where you can get a hundred varieties of meat . Vegetarians can order ravioli or other pasta just about anywhere, but check to make sure the sauce doesn't contain meat. Vegans may have trouble as meat and dairy are nearly ubiquitous; restaurants with good vegan options exist, but they're few and far between",
+      "where_to_try": "Look for markets at restaurants and markets in Uruguay; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country",
+      "image_asset": "assets/packages/guides/uruguay/images/markets.webp",
+      "image_author": "Шухрат Саъдиев",
+      "image_license": "CC BY-SA 4.0",
+      "image_license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "image_source_url": "https://commons.wikimedia.org/wiki/File:Markets_in_Sharm_el-Sheikh_04.jpg",
+      "image_credit": "Шухрат Саъдиев, CC BY-SA 4.0; “Markets in Sharm el-Sheikh 04.jpg” — https://commons.wikimedia.org/wiki/File:Markets_in_Sharm_el-Sheikh_04.jpg; license: https://creativecommons.org/licenses/by-sa/4.0"
+    },
+    {
+      "id": "vegetarians",
+      "name": "Vegetarians",
+      "category": "Local food",
+      "description": "There are many public markets where you can get a hundred varieties of meat . can order ravioli or other pasta just about anywhere, but check to make sure the sauce doesn't contain meat. Vegans may have trouble as meat and dairy are nearly ubiquitous; restaurants with good vegan options exist, but they're few and far between",
+      "where_to_try": "Look for Vegetarians at restaurants and markets in Uruguay; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "ravioli",
+      "name": "ravioli",
+      "category": "Local food",
+      "description": "There are many public markets where you can get a hundred varieties of meat . Vegetarians can order or other pasta just about anywhere, but check to make sure the sauce doesn't contain meat. Vegans may have trouble as meat and dairy are nearly ubiquitous; restaurants with good vegan options exist, but they're few and far between",
+      "where_to_try": "Look for ravioli at restaurants and markets in Uruguay; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "pasta",
+      "name": "pasta",
+      "category": "Local food",
+      "description": "There are many public markets where you can get a hundred varieties of meat . Vegetarians can order ravioli or other just about anywhere, but check to make sure the sauce doesn't contain meat. Vegans may have trouble as meat and dairy are nearly ubiquitous; restaurants with good vegan options exist, but they're few and far between",
+      "where_to_try": "Look for pasta at restaurants and markets in Uruguay; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "vegans",
+      "name": "Vegans",
+      "category": "Local food",
+      "description": "There are many public markets where you can get a hundred varieties of meat . Vegetarians can order ravioli or other pasta just about anywhere, but check to make sure the sauce doesn't contain meat. may have trouble as meat and dairy are nearly ubiquitous; restaurants with good vegan options exist, but they're few and far between",
+      "where_to_try": "Look for Vegans at restaurants and markets in Uruguay; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "empanadas",
+      "name": "Empanadas",
+      "category": "Local food",
+      "description": "(hand-sized meat or cheese pies) make an excellent portable, inexpensive, and delicious snack or lunch. You can find them easily at many corner bakeries",
+      "where_to_try": "Look for Empanadas at restaurants and markets in Uruguay; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "steaks",
+      "name": "steaks",
+      "category": "Local food",
+      "description": "Uruguay has traditionally been a ranching country, with cattle outnumbering people more than two-to-one, and therefore features excellent (and affordable) . One dish that should not be missed is chivito , a heart-attack-on-a-platter sandwich (some guidebooks call it a \"cholesterol bomb\") that is made of a combination of grilled tenderloin steak, tomato, lettuce, onion, eggs (hard-boiled and then sliced), ham, bacon,",
+      "where_to_try": "Look for steaks at restaurants and markets in Uruguay; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "chivito",
+      "name": "chivito",
+      "category": "Local food",
+      "description": "Uruguay has traditionally been a ranching country, with cattle outnumbering people more than two-to-one, and therefore features excellent (and affordable) steaks . One dish that should not be missed is , a heart-attack-on-a-platter sandwich (some guidebooks call it a \"cholesterol bomb\") that is made of a combination of grilled tenderloin steak, tomato, lettuce, onion, eggs (hard-boiled and then sliced), ham, bacon,",
+      "where_to_try": "Look for chivito at restaurants and markets in Uruguay; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "al_pan",
+      "name": "Al pan",
+      "category": "Local food",
+      "description": "Uruguay has traditionally been a ranching country, with cattle outnumbering people more than two-to-one, and therefore features excellent (and affordable) steaks . One dish that should not be missed is chivito , a heart-attack-on-a-platter sandwich (some guidebooks call it a \"cholesterol bomb\") that is made of a combination of grilled tenderloin steak, tomato, lettuce, onion, eggs (hard-boiled and then sliced), ham,",
+      "where_to_try": "Look for Al pan at restaurants and markets in Uruguay; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "al_plato",
+      "name": "al plato",
+      "category": "Local food",
+      "description": "Uruguay has traditionally been a ranching country, with cattle outnumbering people more than two-to-one, and therefore features excellent (and affordable) steaks . One dish that should not be missed is chivito , a heart-attack-on-a-platter sandwich (some guidebooks call it a \"cholesterol bomb\") that is made of a combination of grilled tenderloin steak, tomato, lettuce, onion, eggs (hard-boiled and then sliced), ham,",
+      "where_to_try": "Look for al plato at restaurants and markets in Uruguay; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "asado",
+      "name": "Asado",
+      "category": "Local food",
+      "description": "is a typical Uruguayan barbeque, consisting of a variety of grilled meats (beef short ribs, sausage, blood sausage and sweetbreads and other offal) over wood coals. Almost all Uruguayans know how to make it and its variations appear on most restaurant menus. For a traditional experience, try it at the \"Mercado del Puerto\" market, in Montevideo's port area. As many of the European immigrants to the area around Rio de",
+      "where_to_try": "Look for Asado at restaurants and markets in Uruguay; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country"
+    }
+  ],
+  "phrases": [
+    {
+      "id": "phrase_ai_ay",
+      "category": "Travel basics",
+      "english": "ai, ay",
+      "translated": "like 'eye': baile",
+      "phonetic": "baile",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_ei_ey",
+      "category": "Travel basics",
+      "english": "ei, ey",
+      "translated": "like 'ay' in \"say\": reina, rey.",
+      "phonetic": "reina, rey",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_don_t_smoke",
+      "category": "Basics",
+      "english": "DON'T SMOKE",
+      "translated": "No fumar/fume",
+      "phonetic": "noh foo-MAHR/FOO-meh",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_leave_me_alone",
+      "category": "Problems",
+      "english": "Leave me alone",
+      "translated": "Déjame en paz.",
+      "phonetic": "DEH-hah-meh ehn PAHS",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_don_t_touch_me",
+      "category": "Problems",
+      "english": "Don't touch me!",
+      "translated": "¡No me toques!",
+      "phonetic": "noh meh TOH-kehs!",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_i_ll_call_the_police",
+      "category": "Problems",
+      "english": "I'll call the police",
+      "translated": "Llamaré a la policía.",
+      "phonetic": "yah-mah-REH ah lah poh-lee-SEE-ah",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_stop_thief",
+      "category": "Problems",
+      "english": "Stop! Thief!",
+      "translated": "¡Alto, ladrón!",
+      "phonetic": "AHL-toh, lah-DROHN!",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_i_need_help",
+      "category": "Problems",
+      "english": "I need help",
+      "translated": "Necesito ayuda.",
+      "phonetic": "neh-seh-SEE-toh ah-YOO-dah",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_it_s_an_emergency",
+      "category": "Problems",
+      "english": "It's an emergency",
+      "translated": "Es una emergencia.",
+      "phonetic": "ehs OO-nah eh-mehr-HEHN-syah",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_i_m_lost",
+      "category": "Problems",
+      "english": "I'm lost",
+      "translated": "Estoy perdido/a",
+      "phonetic": "ehs-TOY pehr-DEE-doh/dah",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_i_lost_my_purse_handbag",
+      "category": "Problems",
+      "english": "I lost my purse/handbag",
+      "translated": "Perdí mi bolsa/bolso/cartera.",
+      "phonetic": "pehr-DEE mee BOHL-sah / BOHL-soh / kahr-TEH-rah",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_i_lost_my_wallet",
+      "category": "Problems",
+      "english": "I lost my wallet",
+      "translated": "Perdí la cartera/billetera.",
+      "phonetic": "pehr-DEE lah kahr-TEH-rah / bee-yeh-TEH-rah",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    }
+  ],
+  "quizzes": [
+    {
+      "id": "uruguay_country_quiz_v1",
+      "title": "Uruguay Places and Phrases Quiz",
+      "difficulty": "easy",
+      "questions": [
+        {
+          "id": "uruguay_q01",
+          "question": "Which destination is described this way: Uruguay's capital and largest city. A third of the country's population lives here and it is replete with stunning architecture, as well as beaches, museums, and festivals",
+          "options": [
+            "Montevideo",
+            "Punta del Este",
+            "Colonia",
+            "Piriapolis"
+          ],
+          "correct_index": 0,
+          "explanation": "Montevideo: Uruguay's capital and largest city. A third of the country's population lives here and it is replete with stunning architecture, as well as beaches, museums, and festivals"
+        },
+        {
+          "id": "uruguay_q02",
+          "question": "Which destination is described this way: a super-popular beach resort town known as the \" Monaco of the South\"",
+          "options": [
+            "Piriapolis",
+            "Punta del Este",
+            "Rivera",
+            "La Paloma"
+          ],
+          "correct_index": 1,
+          "explanation": "Punta del Este: a super-popular beach resort town known as the \" Monaco of the South\""
+        },
+        {
+          "id": "uruguay_q03",
+          "question": "Which destination is described this way: (Colonia del Sacramento) - a well preserved old colonial town and UNESCO World Heritage Site",
+          "options": [
+            "Piriapolis",
+            "La Paloma",
+            "Colonia",
+            "Paysandú"
+          ],
+          "correct_index": 2,
+          "explanation": "Colonia: (Colonia del Sacramento) - a well preserved old colonial town and UNESCO World Heritage Site"
+        },
+        {
+          "id": "uruguay_q04",
+          "question": "Which destination is described this way: a beach resort, a bit more laid back than Punta del Este",
+          "options": [
+            "Rivera",
+            "La Paloma",
+            "Salto",
+            "Piriapolis"
+          ],
+          "correct_index": 3,
+          "explanation": "Piriapolis: a beach resort, a bit more laid back than Punta del Este"
+        },
+        {
+          "id": "uruguay_q05",
+          "question": "Which destination is described this way: a hilly city in the north, right on the border with Brazil",
+          "options": [
+            "Rivera",
+            "La Paloma",
+            "Paysandú",
+            "Salto"
+          ],
+          "correct_index": 0,
+          "explanation": "Rivera: a hilly city in the north, right on the border with Brazil"
+        },
+        {
+          "id": "uruguay_q06",
+          "question": "Which destination is described this way: another summer beach town",
+          "options": [
+            "Salto",
+            "La Paloma",
+            "Barra de Valizas",
+            "Cabo Polonio"
+          ],
+          "correct_index": 1,
+          "explanation": "La Paloma: another summer beach town"
+        },
+        {
+          "id": "uruguay_q07",
+          "question": "Which destination is described this way: across the river from Argentina, with hot springs, riverside beaches, and more",
+          "options": [
+            "Salto",
+            "Cabo Polonio",
+            "Paysandú",
+            "Punta del Diablo"
+          ],
+          "correct_index": 2,
+          "explanation": "Paysandú: across the river from Argentina, with hot springs, riverside beaches, and more"
+        },
+        {
+          "id": "uruguay_q08",
+          "question": "Which destination is described this way: located on the border with Argentina and known for its hot springs and historic buildings",
+          "options": [
+            "Barra de Valizas",
+            "Cabo Polonio",
+            "Santa Teresa National Park",
+            "Salto"
+          ],
+          "correct_index": 3,
+          "explanation": "Salto: located on the border with Argentina and known for its hot springs and historic buildings"
+        },
+        {
+          "id": "uruguay_q09",
+          "question": "Which destination is described this way: Beaches on the Atlantic Coast – in addition to the major beach towns mentioned above, there are some quieter spots worth a visit: 1 Barra de Valizas 2 Cabo Polonio 3 Punta del Diablo 4 Santa Teresa National Park , including the colonial fortress Fortaleza de Santa Teresa",
+          "options": [
+            "Barra de Valizas",
+            "Cabo Polonio",
+            "Punta del Diablo",
+            "Santa Teresa National Park"
+          ],
+          "correct_index": 0,
+          "explanation": "Barra de Valizas: Beaches on the Atlantic Coast – in addition to the major beach towns mentioned above, there are some quieter spots worth a visit: 1 Barra de Valizas 2 Cabo Polonio 3 Punta del Diablo 4 Santa Teresa National Park , including the colonial fortress Fortaleza de Santa Teresa"
+        },
+        {
+          "id": "uruguay_q10",
+          "question": "Which destination is described this way: Cabo Polonio is listed as a destination in the country guide. Check current local visitor information before traveling.",
+          "options": [
+            "Santa Teresa National Park",
+            "Cabo Polonio",
+            "Montevideo",
+            "Punta del Este"
+          ],
+          "correct_index": 1,
+          "explanation": "Cabo Polonio: Cabo Polonio is listed as a destination in the country guide. Check current local visitor information before traveling."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "id": "fact_01",
+      "topic": "Country context",
+      "fact": "Uruguay is formally known as the Oriental Republic of Uruguay ( República Oriental del Uruguay )"
+    },
+    {
+      "id": "fact_02",
+      "topic": "Country context",
+      "fact": "The name Uruguay means river of the colorful birds . It is related to the name Guyana : Arawak Guayana, land of many waters"
+    },
+    {
+      "id": "fact_03",
+      "topic": "Country context",
+      "fact": "Often called the Switzerland of South America not for geographical features, but for a stable democracy and social benefits such as free education. In 2002, Uruguay faced one of its biggest economic crises which had very negative effects on safety due to the rise in crime, and although the activity levels in 2008 were at pre-crisis levels, crime is still relatively high, but still low for the"
+    },
+    {
+      "id": "fact_04",
+      "topic": "Country context",
+      "fact": "Uruguay has a rich agricultural and civic history. It has more than three times as many cattle as people (the highest ratio of any country in the world by far). The dominant pre-20th century live stock driving techniques are still utilized in some areas, and are less visited tourist attractions than the pleasant beaches and city centers. The country has a mostly low-lying landscape. Cerro"
+    },
+    {
+      "id": "fact_05",
+      "topic": "Country context",
+      "fact": "Uruguay is the only South American country located entirely in the temperate zone. The country is flat grassland and all locations are particularly vulnerable to rapid changes from weather fronts and forceful winds as there are no high mountains that could act as shields. As Uruguay is located south of the Equator (approximately at the same latitude as Johannesburg and Sydney ), summer and winter"
+    },
+    {
+      "id": "fact_06",
+      "topic": "Country context",
+      "fact": "Uruguay, like many countries in the Western Hemisphere, is a melting pot of cultures. Most Uruguayans are descendants of Spanish and Italian immigrants who migrated to the country centuries ago"
+    },
+    {
+      "id": "fact_07",
+      "topic": "Country context",
+      "fact": "Uruguay has one of the largest Italian communities in the world ― it is believed that 44% of the population are of full or partial Italian descent"
+    },
+    {
+      "id": "fact_08",
+      "topic": "Country context",
+      "fact": "Uruguay was discovered by Spanish Adelantados in the late 16th century, and was part of the United Provinces of the River Plate until 1811. (Although plata literally means \"silver\" in Spanish, \"plate\" is the traditional and correct translation as it was used as a synonym for precious metals up until the 19th century.) Originally, Uruguay was simply known as the Banda Oriental, or Eastern Band, of"
+    }
+  ],
+  "hotels": [
+    {
+      "id": "base_montevideo",
+      "name": "Suggested base area: Montevideo",
+      "neighborhood": "Montevideo",
+      "tier": "Area suggestion, not a hotel listing",
+      "price_night": "Rates and availability vary by property; check providers directly.",
+      "description": "Montevideo is one of the guide-listed cities to consider as a base. Compare location, transport and current reviews.",
+      "tips": "Verify current prices and availability with the property or booking provider."
+    },
+    {
+      "id": "base_punta_del_este",
+      "name": "Suggested base area: Punta del Este",
+      "neighborhood": "Punta del Este",
+      "tier": "Area suggestion, not a hotel listing",
+      "price_night": "Rates and availability vary by property; check providers directly.",
+      "description": "Punta del Este is one of the guide-listed cities to consider as a base. Compare location, transport and current reviews.",
+      "tips": "Verify current prices and availability with the property or booking provider."
+    },
+    {
+      "id": "base_colonia",
+      "name": "Suggested base area: Colonia",
+      "neighborhood": "Colonia",
+      "tier": "Area suggestion, not a hotel listing",
+      "price_night": "Rates and availability vary by property; check providers directly.",
+      "description": "Colonia is one of the guide-listed cities to consider as a base. Compare location, transport and current reviews.",
+      "tips": "Verify current prices and availability with the property or booking provider."
+    }
+  ],
+  "airports": [],
+  "content_sources": [
+    {
+      "id": "wikivoyage_country",
+      "title": "Wikivoyage: Uruguay country guide and revision history",
+      "publisher": "Wikivoyage contributors",
+      "url": "https://en.wikivoyage.org/wiki/Uruguay",
+      "history_url": "https://en.wikivoyage.org/w/index.php?title=Uruguay&action=history",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "changes_made": "Selected entries and descriptions were shortened and structured into an offline guide.",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "wikivoyage_phrasebook",
+      "title": "Wikivoyage phrasebook: Spanish phrasebook",
+      "publisher": "Wikivoyage contributors",
+      "url": "https://en.wikivoyage.org/wiki/Spanish_phrasebook",
+      "history_url": "https://en.wikivoyage.org/w/index.php?title=Spanish_phrasebook&action=history",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "changes_made": "Selected phrasebook entries were shortened and structured for offline use.",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "image_montevideo",
+      "title": "Wikimedia Commons image: MonteviDeo (6063467172).jpg",
+      "publisher": "Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:MonteviDeo_(6063467172).jpg",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "image_markets",
+      "title": "Wikimedia Commons image: Markets in Sharm el-Sheikh 04.jpg",
+      "publisher": "Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:Markets_in_Sharm_el-Sheikh_04.jpg",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "country_metadata_reference",
+      "title": "CountryInfo and pycountry reference data",
+      "publisher": "CountryInfo contributors; pycountry contributors",
+      "url": "https://github.com/porimol/countryinfo",
+      "history_url": "https://github.com/porimol/countryinfo/commits/main",
+      "license": "CountryInfo MIT; ISO reference values from pycountry",
+      "changes_made": "Country currency code, language code and timezone fields copied from packaged reference data; confirm before travel."
+    }
+  ]
+}

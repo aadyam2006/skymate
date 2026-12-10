@@ -1,0 +1,748 @@
+{
+  "manifest": {
+    "package_id": "malaysia_ma_v1",
+    "destination_id": "malaysia",
+    "name": "Malaysia",
+    "country": "Malaysia",
+    "region": null,
+    "coverage_scope": "country",
+    "version": 4,
+    "schema_version": "1.0.0",
+    "created_at": "2026-12-10T00:00:00Z",
+    "size_bytes": 143360,
+    "checksum_sha256": "47d98206030c9e7a04e872d7eb1cbf0e5523e90afcdb8e4cf6ce033c601f527b",
+    "checksum_file": "malaysia_ma_v1.sqlite",
+    "capabilities": {
+      "offline_fts": true,
+      "offline_maps": true,
+      "audio_phrases": false
+    },
+    "content_license": "CC BY-SA 4.0 for reused Wikivoyage text; see content_sources for attribution and history links."
+  },
+  "overview": {
+    "tagline": "Malaysia: country-wide travel guide",
+    "summary": "Malaysia is a country in Southeast Asia , on the Malay Peninsula, as well as on northern Borneo . The country is one of Asia's tiger economies, having seen great economic and human development during the last several decades. While the capital Kuala Lumpur is a cosmopolitan city, deep jungles cover vast swaths of the land, and the offshore islands are home to pristine beaches and some of the world's best scuba diving sites. Malaysia is also a foodie's paradise, with its diverse ethnic groups contributing to an incredibly rich culinary heritage",
+    "currency": {
+      "name": "Malaysian Ringgit",
+      "code": "MYR",
+      "symbol": "—",
+      "tipping_culture": "Tipping customs vary by service and region; check the bill and ask locally."
+    },
+    "language": "Malay (macrolanguage), English",
+    "timezone": "UTC+08:00",
+    "emergency_numbers": {},
+    "cultural_dos_and_donts": {
+      "dos": [
+        "Malaysian Malay names are usually given name + bin or binti (son/daughter) + father's name. Mohammed bin Abdullah would usually be called Mohammed by his friends, and Mr. Mohammed for business. Sometimes, the person's given name appears after the Mohammed or",
+        "Chinese place their family name first, so Tan Ah Heng is Mr Tan for business and Ah Heng to his friends. Many have Western names, so he may also be known as John Tan",
+        "Indian names are complex, but the south Indian (Tamil) names usually found in Malaysia have two patterns: either given name + a/l or a/p ( anak lelaki (son of)/ anak perempuan (daughter of)) + father's name, or father's initial + given name. Given names are",
+        "Other ethnic minorities , such as the Iban and Kadazan have their own naming conventions"
+      ],
+      "donts": [
+        "Do not enter sacred, protected or private areas without permission.",
+        "Check current local travel and safety guidance before setting out."
+      ]
+    }
+  },
+  "landmarks": [
+    {
+      "id": "kuala_lumpur",
+      "name": "Kuala Lumpur",
+      "category": "City in the country guide",
+      "neighborhood": "Malaysia",
+      "description": "the multi-cultural national capital, home of the Petronas Twin Towers",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Malaysia",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 3.147778,
+        "lng": 101.695278
+      },
+      "image_asset": "assets/packages/guides/malaysia/images/kuala_lumpur.webp",
+      "image_author": "thomasgl",
+      "image_license": "Public domain",
+      "image_license_url": "https://commons.wikimedia.org/wiki/File:Kuala_Lumpur_with_Petronas_Towers.jpg",
+      "image_source_url": "https://commons.wikimedia.org/wiki/File:Kuala_Lumpur_with_Petronas_Towers.jpg",
+      "image_credit": "thomasgl, Public domain; “Kuala Lumpur with Petronas Towers.jpg” — https://commons.wikimedia.org/wiki/File:Kuala_Lumpur_with_Petronas_Towers.jpg; license: https://commons.wikimedia.org/wiki/File:Kuala_Lumpur_with_Petronas_Towers.jpg"
+    },
+    {
+      "id": "george_town",
+      "name": "George Town",
+      "category": "City in the country guide",
+      "neighborhood": "Malaysia",
+      "description": "the capital of Penang and hub of Malaysia's second largest metropolitan area, famed for its colonial-era architecture, multi-cultural populace, food and arts scene",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Malaysia",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 5.4145,
+        "lng": 100.3292
+      }
+    },
+    {
+      "id": "malacca",
+      "name": "Malacca",
+      "category": "City in the country guide",
+      "neighborhood": "Malaysia",
+      "description": "the historical city of Malaysia with colonial-style architecture",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Malaysia",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 2.188889,
+        "lng": 102.251111
+      }
+    },
+    {
+      "id": "ipoh",
+      "name": "Ipoh",
+      "category": "City in the country guide",
+      "neighborhood": "Malaysia",
+      "description": "the capital of Perak , with a historic colonial old town and tin mining area",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Malaysia",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 4.6,
+        "lng": 101.07
+      }
+    },
+    {
+      "id": "johor_bahru",
+      "name": "Johor Bahru",
+      "category": "City in the country guide",
+      "neighborhood": "Malaysia",
+      "description": "capital of Johor and Malaysia's third largest city, at the border with Singapore",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Malaysia",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 1.455556,
+        "lng": 103.761111
+      }
+    },
+    {
+      "id": "kuantan",
+      "name": "Kuantan",
+      "category": "City in the country guide",
+      "neighborhood": "Malaysia",
+      "description": "capital of Pahang and largest city on the East Coast of Peninsular Malaysia",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Malaysia",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 3.816667,
+        "lng": 103.333333
+      }
+    },
+    {
+      "id": "kota_kinabalu",
+      "name": "Kota Kinabalu",
+      "category": "City in the country guide",
+      "neighborhood": "Malaysia",
+      "description": "close to tropical islands, lush rain forest and Mount Kinabalu",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Malaysia",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 5.975,
+        "lng": 116.0725
+      }
+    },
+    {
+      "id": "kuching",
+      "name": "Kuching",
+      "category": "City in the country guide",
+      "neighborhood": "Malaysia",
+      "description": "capital of Sarawak , and largest city in East Malaysia",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Malaysia",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 1.5575,
+        "lng": 110.343889
+      }
+    },
+    {
+      "id": "miri",
+      "name": "Miri",
+      "category": "City in the country guide",
+      "neighborhood": "Malaysia",
+      "description": "resort city of Sarawak near the border with Brunei and gateway to UNESCO World Heritage Site , Gunung Mulu National Park",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Malaysia",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 4.414722,
+        "lng": 114.008889
+      }
+    },
+    {
+      "id": "cameron_highlands",
+      "name": "Cameron Highlands",
+      "category": "Region in the country guide",
+      "neighborhood": "Malaysia",
+      "description": "famous for its tea plantations",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Malaysia",
+        "region",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 4.529167,
+        "lng": 101.338889
+      }
+    },
+    {
+      "id": "perhentian_islands",
+      "name": "Perhentian Islands",
+      "category": "Region in the country guide",
+      "neighborhood": "Malaysia",
+      "description": "( Pulau Perhentian ) — glittering jewels off the East Coast still undiscovered by mass tourism",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Malaysia",
+        "region",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 5.916667,
+        "lng": 102.733333
+      }
+    },
+    {
+      "id": "taman_negara",
+      "name": "Taman Negara",
+      "category": "Region in the country guide",
+      "neighborhood": "Malaysia",
+      "description": "a large area of rainforest national park spanning Kelantan , Pahang and Terengganu",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Malaysia",
+        "region",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 4.7,
+        "lng": 102.466667
+      }
+    }
+  ],
+  "foods": [
+    {
+      "id": "nasi_lemak",
+      "name": "Nasi lemak",
+      "category": "Local food",
+      "description": "coconut rice with sotong pedas (spicy squid), sambal chili paste, boiled egg, slices of cucumber, ikan bilis fried anchovies and peanuts served at a restaurant in Penang",
+      "where_to_try": "Look for Nasi lemak at restaurants and markets in Malaysia; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country",
+      "image_asset": "assets/packages/guides/malaysia/images/nasi_lemak.webp",
+      "image_author": "Mw12310",
+      "image_license": "CC BY-SA 3.0",
+      "image_license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "image_source_url": "https://commons.wikimedia.org/wiki/File:Nasi_Lemak,_Mamak,_Sydney.jpg",
+      "image_credit": "Mw12310, CC BY-SA 3.0; “Nasi Lemak, Mamak, Sydney.jpg” — https://commons.wikimedia.org/wiki/File:Nasi_Lemak,_Mamak,_Sydney.jpg; license: https://creativecommons.org/licenses/by-sa/3.0"
+    },
+    {
+      "id": "sotong_pedas",
+      "name": "sotong pedas",
+      "category": "Local food",
+      "description": "Nasi lemak coconut rice with (spicy squid), sambal chili paste, boiled egg, slices of cucumber, ikan bilis fried anchovies and peanuts served at a restaurant in Penang",
+      "where_to_try": "Look for sotong pedas at restaurants and markets in Malaysia; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "sambal",
+      "name": "sambal",
+      "category": "Local food",
+      "description": "Nasi lemak coconut rice with sotong pedas (spicy squid), chili paste, boiled egg, slices of cucumber, ikan bilis fried anchovies and peanuts served at a restaurant in Penang",
+      "where_to_try": "Look for sambal at restaurants and markets in Malaysia; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "ikan_bilis",
+      "name": "ikan bilis",
+      "category": "Local food",
+      "description": "Nasi lemak coconut rice with sotong pedas (spicy squid), sambal chili paste, boiled egg, slices of cucumber, fried anchovies and peanuts served at a restaurant in Penang",
+      "where_to_try": "Look for ikan bilis at restaurants and markets in Malaysia; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "makan",
+      "name": "makan",
+      "category": "Local food",
+      "description": "The crossroads of Malay, Chinese and Indian cuisine , Malaysia is an excellent place to eat ( in Malay). Look out for regional specialities and Nyonya (Peranakan) cuisine, the fusion between Malay and Chinese cooking . There is even unique Eurasian cooking to be found in the Portuguese Settlement in Malacca, the heartland of the Portuguese Eurasian community",
+      "where_to_try": "Look for makan at restaurants and markets in Malaysia; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "char_kway_teow",
+      "name": "char kway teow",
+      "category": "Local food",
+      "description": "Malaysians are very proud of their cooking and most towns or even villages have their own delicious specialities such as Penang , Kajang satay, Ipoh bean sprout chicken, Sarawak laksa , Kelantanese nasi dagang and Sabahan hinava . Most eateries rely on word of mouth for advertising and are frequently located in the most inconvenient, out-of-the-way places, so you might want to try asking the locals for their",
+      "where_to_try": "Look for char kway teow at restaurants and markets in Malaysia; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "laksa",
+      "name": "laksa",
+      "category": "Local food",
+      "description": "Malaysians are very proud of their cooking and most towns or even villages have their own delicious specialities such as Penang char kway teow , Kajang satay, Ipoh bean sprout chicken, Sarawak , Kelantanese nasi dagang and Sabahan hinava . Most eateries rely on word of mouth for advertising and are frequently located in the most inconvenient, out-of-the-way places, so you might want to try asking the locals for",
+      "where_to_try": "Look for laksa at restaurants and markets in Malaysia; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "nasi_dagang",
+      "name": "nasi dagang",
+      "category": "Local food",
+      "description": "Malaysians are very proud of their cooking and most towns or even villages have their own delicious specialities such as Penang char kway teow , Kajang satay, Ipoh bean sprout chicken, Sarawak laksa , Kelantanese and Sabahan hinava . Most eateries rely on word of mouth for advertising and are frequently located in the most inconvenient, out-of-the-way places, so you might want to try asking the locals for their",
+      "where_to_try": "Look for nasi dagang at restaurants and markets in Malaysia; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "hinava",
+      "name": "hinava",
+      "category": "Local food",
+      "description": "Malaysians are very proud of their cooking and most towns or even villages have their own delicious specialities such as Penang char kway teow , Kajang satay, Ipoh bean sprout chicken, Sarawak laksa , Kelantanese nasi dagang and Sabahan . Most eateries rely on word of mouth for advertising and are frequently located in the most inconvenient, out-of-the-way places, so you might want to try asking the locals for their",
+      "where_to_try": "Look for hinava at restaurants and markets in Malaysia; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "mamak",
+      "name": "mamak",
+      "category": "Local food",
+      "description": "Generally, you can eat pretty much anywhere in Malaysia. Food outlets are comparatively clean – the only thing you might avoid when you frequent the street or hawker stalls is ice for your drinks, since the blocks of ice used there might not be up to your hygienic standards. In actual restaurants this is not a problem. Also you might want to avoid ordering water from hawker stalls or the restaurants as you may be",
+      "where_to_try": "Look for mamak at restaurants and markets in Malaysia; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "fork_and_spoon",
+      "name": "fork and spoon",
+      "category": "Local food",
+      "description": "Eating habits run the gamut, but most foods are eaten by : push and cut with the fork in the left hand, and eat with the spoon in the right",
+      "where_to_try": "Look for fork and spoon at restaurants and markets in Malaysia; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country"
+    }
+  ],
+  "phrases": [
+    {
+      "id": "phrase_e_e",
+      "category": "Travel basics",
+      "english": "e, é",
+      "translated": "like 'e' in 'bed'; the difference between a schwa and an e used to be indicated in writing a long time ago but has not been since the 1960s or earlier",
+      "phonetic": "like 'e' in 'bed'; the difference between a schwa and an e used to be indicated in writing a long time ago but has not been since the 1960s or earlier",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_wanita_or_perempuan",
+      "category": "Basics",
+      "english": "WANITA or PEREMPUAN",
+      "translated": "Women",
+      "phonetic": "Women",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_dilarang_masuk",
+      "category": "Basics",
+      "english": "DILARANG MASUK",
+      "translated": "No Entry",
+      "phonetic": "No Entry",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_i_me_my",
+      "category": "Basics",
+      "english": "I/me/my",
+      "translated": "Saya ( SAH-yuh ) (formal); aku ( AH-koo ) (familiar). You might also hear the non-standard Hokkien-derived \"gua\", particularly among Peranakan communities",
+      "phonetic": "SAH-yuh",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_we_us_our",
+      "category": "Basics",
+      "english": "We/us/our",
+      "translated": "Kami ( KAH-mee ), Kita ( KEE-tuh ). Usage note: Kami is used for 'us but not you'; kita is used for 'everyone present'",
+      "phonetic": "KAH-mee",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_he_she_it_him_his_her_its",
+      "category": "Basics",
+      "english": "He/she/it/him/his/her/its",
+      "translated": "Dia",
+      "phonetic": "DEE-uh",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_they_them_their",
+      "category": "Basics",
+      "english": "They/them/their",
+      "translated": "Mereka",
+      "phonetic": "muh-REH-kuh",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_don_t_bother_me",
+      "category": "Problems",
+      "english": "Don't bother me",
+      "translated": "Jangan ganggu saya.",
+      "phonetic": "JAH-ngahn GAHN-goo SAH-yuh",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_get_lost",
+      "category": "Problems",
+      "english": "Get lost!",
+      "translated": "Berambus!",
+      "phonetic": " ... ",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_don_t_touch_me",
+      "category": "Problems",
+      "english": "Don't touch me!",
+      "translated": "Jangan jamah saya!",
+      "phonetic": "JAH-ngahn JAH-mah SAH-yuh",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_i_ll_call_the_police",
+      "category": "Problems",
+      "english": "I'll call the police",
+      "translated": "Saya akan panggil polis.",
+      "phonetic": "SAH-yuh AH-kahn PANG-geel po-LEES",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_stop_rapist",
+      "category": "Problems",
+      "english": "Stop! Rapist!",
+      "translated": "Berhenti! Perogol!",
+      "phonetic": "bur-HEHN-tee! puh-ROH-gohl!",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    }
+  ],
+  "quizzes": [
+    {
+      "id": "malaysia_country_quiz_v1",
+      "title": "Malaysia Places and Phrases Quiz",
+      "difficulty": "easy",
+      "questions": [
+        {
+          "id": "malaysia_q01",
+          "question": "Which destination is described this way: the multi-cultural national capital, home of the Petronas Twin Towers",
+          "options": [
+            "Kuala Lumpur",
+            "George Town",
+            "Malacca",
+            "Ipoh"
+          ],
+          "correct_index": 0,
+          "explanation": "Kuala Lumpur: the multi-cultural national capital, home of the Petronas Twin Towers"
+        },
+        {
+          "id": "malaysia_q02",
+          "question": "Which destination is described this way: the capital of Penang and hub of Malaysia's second largest metropolitan area, famed for its colonial-era architecture, multi-cultural populace, food and arts scene",
+          "options": [
+            "Ipoh",
+            "George Town",
+            "Johor Bahru",
+            "Kuantan"
+          ],
+          "correct_index": 1,
+          "explanation": "George Town: the capital of Penang and hub of Malaysia's second largest metropolitan area, famed for its colonial-era architecture, multi-cultural populace, food and arts scene"
+        },
+        {
+          "id": "malaysia_q03",
+          "question": "Which destination is described this way: the historical city of Malaysia with colonial-style architecture",
+          "options": [
+            "Ipoh",
+            "Kuantan",
+            "Malacca",
+            "Kota Kinabalu"
+          ],
+          "correct_index": 2,
+          "explanation": "Malacca: the historical city of Malaysia with colonial-style architecture"
+        },
+        {
+          "id": "malaysia_q04",
+          "question": "Which destination is described this way: the capital of Perak , with a historic colonial old town and tin mining area",
+          "options": [
+            "Johor Bahru",
+            "Kuantan",
+            "Kuching",
+            "Ipoh"
+          ],
+          "correct_index": 3,
+          "explanation": "Ipoh: the capital of Perak , with a historic colonial old town and tin mining area"
+        },
+        {
+          "id": "malaysia_q05",
+          "question": "Which destination is described this way: capital of Johor and Malaysia's third largest city, at the border with Singapore",
+          "options": [
+            "Johor Bahru",
+            "Kuantan",
+            "Kota Kinabalu",
+            "Kuching"
+          ],
+          "correct_index": 0,
+          "explanation": "Johor Bahru: capital of Johor and Malaysia's third largest city, at the border with Singapore"
+        },
+        {
+          "id": "malaysia_q06",
+          "question": "Which destination is described this way: capital of Pahang and largest city on the East Coast of Peninsular Malaysia",
+          "options": [
+            "Kuching",
+            "Kuantan",
+            "Miri",
+            "Cameron Highlands"
+          ],
+          "correct_index": 1,
+          "explanation": "Kuantan: capital of Pahang and largest city on the East Coast of Peninsular Malaysia"
+        },
+        {
+          "id": "malaysia_q07",
+          "question": "Which destination is described this way: close to tropical islands, lush rain forest and Mount Kinabalu",
+          "options": [
+            "Kuching",
+            "Cameron Highlands",
+            "Kota Kinabalu",
+            "Perhentian Islands"
+          ],
+          "correct_index": 2,
+          "explanation": "Kota Kinabalu: close to tropical islands, lush rain forest and Mount Kinabalu"
+        },
+        {
+          "id": "malaysia_q08",
+          "question": "Which destination is described this way: capital of Sarawak , and largest city in East Malaysia",
+          "options": [
+            "Miri",
+            "Cameron Highlands",
+            "Taman Negara",
+            "Kuching"
+          ],
+          "correct_index": 3,
+          "explanation": "Kuching: capital of Sarawak , and largest city in East Malaysia"
+        },
+        {
+          "id": "malaysia_q09",
+          "question": "Which destination is described this way: resort city of Sarawak near the border with Brunei and gateway to UNESCO World Heritage Site , Gunung Mulu National Park",
+          "options": [
+            "Miri",
+            "Cameron Highlands",
+            "Perhentian Islands",
+            "Taman Negara"
+          ],
+          "correct_index": 0,
+          "explanation": "Miri: resort city of Sarawak near the border with Brunei and gateway to UNESCO World Heritage Site , Gunung Mulu National Park"
+        },
+        {
+          "id": "malaysia_q10",
+          "question": "Which destination is described this way: famous for its tea plantations",
+          "options": [
+            "Taman Negara",
+            "Cameron Highlands",
+            "Kuala Lumpur",
+            "George Town"
+          ],
+          "correct_index": 1,
+          "explanation": "Cameron Highlands: famous for its tea plantations"
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "id": "fact_01",
+      "topic": "Country context",
+      "fact": "Malaysia is a mix of the modern world and a developing nation. With its investment in high technology industries and moderate oil wealth, it has become a rich nation in Southeast Asia. Malaysia, for most visitors, presents a happy mix: there is high-tech infrastructure and things generally work well and more or less on schedule, but prices remain more reasonable than in, say, Singapore . The"
+    },
+    {
+      "id": "fact_02",
+      "topic": "Country context",
+      "fact": "In terms of attractions, peninsular (West) Malaysia contains islands with gorgeous beaches and a fraction of visitors found in Thailand 's most popular beaches, mountain retreats surrounded by tea plantations, interesting historical cities, world-famous food, and the highly modern, multi-cultural capital of Kuala Lumpur . East Malaysia contains lush jungles with diverse native population and"
+    },
+    {
+      "id": "fact_03",
+      "topic": "Country context",
+      "fact": "Before the rise of the European colonial powers, the Malay Peninsula and the Malay archipelago were home to empires such as the Srivijaya (whose capital was near modern Palembang , Sumatra , but which included the entire Malay Peninsula and lands further north at its greatest extent), the Majapahit (centred in Java , now part of Indonesia, but believed by most scholars to have included the entire"
+    },
+    {
+      "id": "fact_04",
+      "topic": "Country context",
+      "fact": "During the 16th century the Portuguese established the first European colony in Southeast Asia by defeating the Malacca Sultanate. The Portuguese were religiously intolerant and cruel, so the Sultan of Johor assisted the Dutch in defeating them, and the Netherlands took control of the city. The British also established their first colony on the Malay peninsula in Penang when it was ceded by the"
+    },
+    {
+      "id": "fact_05",
+      "topic": "Country context",
+      "fact": "Before World War II, the royal states of the Malay Peninsula were governed as the Federated Malay States (Selangor, Perak, Negeri Sembilan and Pahang), which were governed as a single protectorate, and the Unfederated Malay States (Johor, Kedah, Perlis, Terengganu and Kelantan), which were each governed as separate protectorates. The Straits Settlements (Malacca, Penang and Singapore) were crown"
+    },
+    {
+      "id": "fact_06",
+      "topic": "Country context",
+      "fact": "World War II was disastrous for the British Malayan Command. The Japanese swept down both coasts of the Malay Peninsula and despite fierce fighting, much of the British military was tied down fighting the Germans in Europe and those that remained in Malaya simply could not cope with the Japanese onslaught. The British military equipment left to defend Malaya was outdated and no match for the"
+    },
+    {
+      "id": "fact_07",
+      "topic": "Country context",
+      "fact": "After World War II, the Federated Malay States, Unfederated Malay States and the Straits Settlements of Malacca and Penang were federated to form a single British colony known as the Malayan Union, with Singapore being split off to form a separate colony. In the Malayan Union, the sultans of the various states ceded all their powers except those in religious affairs to the British crown. However,"
+    },
+    {
+      "id": "fact_08",
+      "topic": "Country context",
+      "fact": "On 31 August 1957, Malaya gained independence from the British. At midnight, the Union Jack was lowered, and the Malayan flag raised in its place at what is today Dataran Merdeka (Independence Square) in Kuala Lumpur . The crowd, led by the first Prime Minister of Malaya, Tunku Abdul Rahman, then proceeded to chant \" Merdeka \" seven times. On 16 September 1963, Malaysia was formed through the"
+    }
+  ],
+  "hotels": [
+    {
+      "id": "base_kuala_lumpur",
+      "name": "Suggested base area: Kuala Lumpur",
+      "neighborhood": "Kuala Lumpur",
+      "tier": "Area suggestion, not a hotel listing",
+      "price_night": "Rates and availability vary by property; check providers directly.",
+      "description": "Kuala Lumpur is one of the guide-listed cities to consider as a base. Compare location, transport and current reviews.",
+      "tips": "Verify current prices and availability with the property or booking provider."
+    },
+    {
+      "id": "base_george_town",
+      "name": "Suggested base area: George Town",
+      "neighborhood": "George Town",
+      "tier": "Area suggestion, not a hotel listing",
+      "price_night": "Rates and availability vary by property; check providers directly.",
+      "description": "George Town is one of the guide-listed cities to consider as a base. Compare location, transport and current reviews.",
+      "tips": "Verify current prices and availability with the property or booking provider."
+    },
+    {
+      "id": "base_malacca",
+      "name": "Suggested base area: Malacca",
+      "neighborhood": "Malacca",
+      "tier": "Area suggestion, not a hotel listing",
+      "price_night": "Rates and availability vary by property; check providers directly.",
+      "description": "Malacca is one of the guide-listed cities to consider as a base. Compare location, transport and current reviews.",
+      "tips": "Verify current prices and availability with the property or booking provider."
+    }
+  ],
+  "airports": [],
+  "content_sources": [
+    {
+      "id": "wikivoyage_country",
+      "title": "Wikivoyage: Malaysia country guide and revision history",
+      "publisher": "Wikivoyage contributors",
+      "url": "https://en.wikivoyage.org/wiki/Malaysia",
+      "history_url": "https://en.wikivoyage.org/w/index.php?title=Malaysia&action=history",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "changes_made": "Selected entries and descriptions were shortened and structured into an offline guide.",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "wikivoyage_phrasebook",
+      "title": "Wikivoyage phrasebook: Malay phrasebook",
+      "publisher": "Wikivoyage contributors",
+      "url": "https://en.wikivoyage.org/wiki/Malay_phrasebook",
+      "history_url": "https://en.wikivoyage.org/w/index.php?title=Malay_phrasebook&action=history",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "changes_made": "Selected phrasebook entries were shortened and structured for offline use.",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "image_kuala_lumpur",
+      "title": "Wikimedia Commons image: Kuala Lumpur with Petronas Towers.jpg",
+      "publisher": "Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:Kuala_Lumpur_with_Petronas_Towers.jpg",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "image_nasi_lemak",
+      "title": "Wikimedia Commons image: Nasi Lemak, Mamak, Sydney.jpg",
+      "publisher": "Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:Nasi_Lemak,_Mamak,_Sydney.jpg",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "country_metadata_reference",
+      "title": "CountryInfo and pycountry reference data",
+      "publisher": "CountryInfo contributors; pycountry contributors",
+      "url": "https://github.com/porimol/countryinfo",
+      "history_url": "https://github.com/porimol/countryinfo/commits/main",
+      "license": "CountryInfo MIT; ISO reference values from pycountry",
+      "changes_made": "Country currency code, language code and timezone fields copied from packaged reference data; confirm before travel."
+    }
+  ]
+}

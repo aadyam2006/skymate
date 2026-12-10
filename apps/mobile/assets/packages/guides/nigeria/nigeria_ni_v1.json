@@ -1,0 +1,739 @@
+{
+  "manifest": {
+    "package_id": "nigeria_ni_v1",
+    "destination_id": "nigeria",
+    "name": "Nigeria",
+    "country": "Nigeria",
+    "region": null,
+    "coverage_scope": "country",
+    "version": 4,
+    "schema_version": "1.0.0",
+    "created_at": "2026-12-10T00:00:00Z",
+    "size_bytes": 126976,
+    "checksum_sha256": "9db12d85d603d10a6d622b91b1973c99ed4c36f8c043b6c9ad1fb0e07468db55",
+    "checksum_file": "nigeria_ni_v1.sqlite",
+    "capabilities": {
+      "offline_fts": true,
+      "offline_maps": true,
+      "audio_phrases": false
+    },
+    "content_license": "CC BY-SA 4.0 for reused Wikivoyage text; see content_sources for attribution and history links."
+  },
+  "overview": {
+    "tagline": "Nigeria: country-wide travel guide",
+    "summary": "Nigeria ( Hausa : Najeriya , Igbo : Naíjíríà , Nigerian Pidgin : Naijá , Tyap : Naijeriya , Yoruba : Nàìjíríà ) is a large country in equatorial West Africa , the most populous country of the continent, with about 216 million people in 2022. Rich in diversity and landscapes, the country is home to more than 250 ethnic groups and 500 languages",
+    "currency": {
+      "name": "Naira",
+      "code": "NGN",
+      "symbol": "—",
+      "tipping_culture": "Tipping customs vary by service and region; check the bill and ask locally."
+    },
+    "language": "English",
+    "timezone": "UTC+01:00",
+    "emergency_numbers": {},
+    "cultural_dos_and_donts": {
+      "dos": [
+        "18 February – 19 March 2026 ( 1447 AH )",
+        "8 February – 8 March 2027 ( 1448 AH )",
+        "28 January – 25 February 2028 ( 1449 AH )",
+        "16 January – 12 February 2029 ( 1450 AH )"
+      ],
+      "donts": [
+        "Do not enter sacred, protected or private areas without permission.",
+        "Check current local travel and safety guidance before setting out."
+      ]
+    }
+  },
+  "landmarks": [
+    {
+      "id": "abuja",
+      "name": "Abuja",
+      "category": "City in the country guide",
+      "neighborhood": "Nigeria",
+      "description": "the capital, with beautiful rolling terrain and modern Nigerian architecture",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Nigeria",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 9.055556,
+        "lng": 7.491389
+      },
+      "image_asset": "assets/packages/guides/nigeria/images/abuja.webp",
+      "image_author": "Fawaz.tairou",
+      "image_license": "CC BY-SA 4.0",
+      "image_license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "image_source_url": "https://commons.wikimedia.org/wiki/File:Abuja_city_gate.jpg",
+      "image_credit": "Fawaz.tairou, CC BY-SA 4.0; “Abuja city gate.jpg” — https://commons.wikimedia.org/wiki/File:Abuja_city_gate.jpg; license: https://creativecommons.org/licenses/by-sa/4.0"
+    },
+    {
+      "id": "benin_city",
+      "name": "Benin City",
+      "category": "City in the country guide",
+      "neighborhood": "Nigeria",
+      "description": "city of the Edo people and rich cultural state",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Nigeria",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 6.3176,
+        "lng": 5.6145
+      }
+    },
+    {
+      "id": "calabar",
+      "name": "Calabar",
+      "category": "City in the country guide",
+      "neighborhood": "Nigeria",
+      "description": "oil region, with the world's highest concentration of butterflies in the surrounding regions",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Nigeria",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 4.95,
+        "lng": 8.325
+      }
+    },
+    {
+      "id": "enugu",
+      "name": "Enugu",
+      "category": "City in the country guide",
+      "neighborhood": "Nigeria",
+      "description": "the coal city",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Nigeria",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 6.440278,
+        "lng": 7.494167
+      }
+    },
+    {
+      "id": "ibadan",
+      "name": "Ibadan",
+      "category": "City in the country guide",
+      "neighborhood": "Nigeria",
+      "description": "geographically the largest city in Africa",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Nigeria",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 7.3775,
+        "lng": 3.905833
+      }
+    },
+    {
+      "id": "kano",
+      "name": "Kano",
+      "category": "City in the country guide",
+      "neighborhood": "Nigeria",
+      "description": "important Hausa city, commercial hub of the north",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Nigeria",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 12,
+        "lng": 8.516667
+      }
+    },
+    {
+      "id": "lagos",
+      "name": "Lagos",
+      "category": "City in the country guide",
+      "neighborhood": "Nigeria",
+      "description": "second most populous city in Africa, former colonial capital and huge commercial hub, economic capital of Nigeria",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Nigeria",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 6.456111,
+        "lng": 3.393611
+      }
+    },
+    {
+      "id": "osogbo",
+      "name": "Osogbo",
+      "category": "City in the country guide",
+      "neighborhood": "Nigeria",
+      "description": "home of the Sacred Grove of Osun, a UNESCO World Heritage Site",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Nigeria",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 7.766667,
+        "lng": 4.566667
+      }
+    },
+    {
+      "id": "port_harcourt",
+      "name": "Port Harcourt",
+      "category": "City in the country guide",
+      "neighborhood": "Nigeria",
+      "description": "capital of Rivers State and largest city in the oil-rich region, primarily belonging to the Ikwerre",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Nigeria",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 4.765466,
+        "lng": 7.016316
+      }
+    },
+    {
+      "id": "agbokim_waterfalls",
+      "name": "Agbokim Waterfalls",
+      "category": "Region in the country guide",
+      "neighborhood": "Nigeria",
+      "description": "a seven-part waterfalls in an area of tropical rainforest",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Nigeria",
+        "region",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 5.906944,
+        "lng": 8.912778
+      }
+    },
+    {
+      "id": "chad_basin_national_park",
+      "name": "Chad Basin National Park",
+      "category": "Region in the country guide",
+      "neighborhood": "Nigeria",
+      "description": "inside the old Kanem-Borno Empire (present-day Borno and the Yobe states)",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Nigeria",
+        "region",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 11.5,
+        "lng": 13
+      }
+    },
+    {
+      "id": "cross_river_national_park",
+      "name": "Cross River National Park",
+      "category": "Region in the country guide",
+      "neighborhood": "Nigeria",
+      "description": "primary moist tropical rainforests in the north and central parts, with mangrove swamps on the coastal zones",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Nigeria",
+        "region",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 5.416667,
+        "lng": 8.583333
+      }
+    }
+  ],
+  "foods": [
+    {
+      "id": "suya",
+      "name": "Suya",
+      "category": "Local food",
+      "description": "Suya is listed as a local food in the cited cuisine reference. Recipes and ingredients vary by region and cook.",
+      "where_to_try": "Ask at local restaurants or markets; availability varies by region and season.",
+      "dietary_notes": "Ingredients and cross-contact vary by recipe and venue. Ask staff about allergens and preparation.",
+      "source_id": "wikipedia_cuisine",
+      "image_asset": "assets/packages/guides/nigeria/images/suya.webp",
+      "image_author": "FischerFotos",
+      "image_license": "CC BY-SA 4.0",
+      "image_license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "image_source_url": "https://commons.wikimedia.org/wiki/File:Suya_Seller.jpg",
+      "image_credit": "FischerFotos, CC BY-SA 4.0; “Suya Seller.jpg” — https://commons.wikimedia.org/wiki/File:Suya_Seller.jpg; license: https://creativecommons.org/licenses/by-sa/4.0"
+    },
+    {
+      "id": "tsire",
+      "name": "Tsire",
+      "category": "Local food",
+      "description": "Tsire is listed as a local food in the cited cuisine reference. Recipes and ingredients vary by region and cook.",
+      "where_to_try": "Ask at local restaurants or markets; availability varies by region and season.",
+      "dietary_notes": "Ingredients and cross-contact vary by recipe and venue. Ask staff about allergens and preparation.",
+      "source_id": "wikipedia_cuisine"
+    },
+    {
+      "id": "kilishi",
+      "name": "Kilishi",
+      "category": "Local food",
+      "description": "Kilishi is listed as a local food in the cited cuisine reference. Recipes and ingredients vary by region and cook.",
+      "where_to_try": "Ask at local restaurants or markets; availability varies by region and season.",
+      "dietary_notes": "Ingredients and cross-contact vary by recipe and venue. Ask staff about allergens and preparation.",
+      "source_id": "wikipedia_cuisine"
+    },
+    {
+      "id": "dambu_nama",
+      "name": "Dambu nama",
+      "category": "Local food",
+      "description": "Dambu nama is listed as a local food in the cited cuisine reference. Recipes and ingredients vary by region and cook.",
+      "where_to_try": "Ask at local restaurants or markets; availability varies by region and season.",
+      "dietary_notes": "Ingredients and cross-contact vary by recipe and venue. Ask staff about allergens and preparation.",
+      "source_id": "wikipedia_cuisine"
+    },
+    {
+      "id": "nkwobi",
+      "name": "Nkwobi",
+      "category": "Local food",
+      "description": "Nkwobi is listed as a local food in the cited cuisine reference. Recipes and ingredients vary by region and cook.",
+      "where_to_try": "Ask at local restaurants or markets; availability varies by region and season.",
+      "dietary_notes": "Ingredients and cross-contact vary by recipe and venue. Ask staff about allergens and preparation.",
+      "source_id": "wikipedia_cuisine"
+    },
+    {
+      "id": "asun",
+      "name": "Asun",
+      "category": "Local food",
+      "description": "Asun is listed as a local food in the cited cuisine reference. Recipes and ingredients vary by region and cook.",
+      "where_to_try": "Ask at local restaurants or markets; availability varies by region and season.",
+      "dietary_notes": "Ingredients and cross-contact vary by recipe and venue. Ask staff about allergens and preparation.",
+      "source_id": "wikipedia_cuisine"
+    },
+    {
+      "id": "bushmeat",
+      "name": "Bushmeat",
+      "category": "Local food",
+      "description": "Bushmeat is listed as a local food in the cited cuisine reference. Recipes and ingredients vary by region and cook.",
+      "where_to_try": "Ask at local restaurants or markets; availability varies by region and season.",
+      "dietary_notes": "Ingredients and cross-contact vary by recipe and venue. Ask staff about allergens and preparation.",
+      "source_id": "wikipedia_cuisine"
+    },
+    {
+      "id": "ponmo",
+      "name": "ponmo",
+      "category": "Local food",
+      "description": "ponmo is listed as a local food in the cited cuisine reference. Recipes and ingredients vary by region and cook.",
+      "where_to_try": "Ask at local restaurants or markets; availability varies by region and season.",
+      "dietary_notes": "Ingredients and cross-contact vary by recipe and venue. Ask staff about allergens and preparation.",
+      "source_id": "wikipedia_cuisine"
+    }
+  ],
+  "phrases": [
+    {
+      "id": "phrase_hello",
+      "category": "Basics",
+      "english": "Hello",
+      "translated": "Sannu, but the commonest polite greeting is Assalamu alaikum, Peace be upon you. Assalamu alaikum is a Muslim greeting, more commonly used by both men and women",
+      "phonetic": "Sannu, but the commonest polite greeting is Assalamu alaikum, Peace be upon you. Assalamu alaikum is a Muslim greeting, more commonly used by both men and women",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_how_are_you",
+      "category": "Basics",
+      "english": "How are you?",
+      "translated": "ا نا لافييا /Kana Lafiya (addressing males) or Kina lafiya (addressing females) ?",
+      "phonetic": "addressing females",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_what_is_your_name",
+      "category": "Basics",
+      "english": "What is your name?",
+      "translated": "yaya sunan ka?",
+      "phonetic": "yaya sunan ka?",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_my_name_is",
+      "category": "Basics",
+      "english": "My name is ______",
+      "translated": "suna na _____",
+      "phonetic": "suna na _____",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_let_s_go",
+      "category": "Basics",
+      "english": "Let's go",
+      "translated": "Mu je",
+      "phonetic": "Mu je",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_let_s_go_to_the_market",
+      "category": "Basics",
+      "english": "Let's go to the market",
+      "translated": "Mu tafi kasuwa",
+      "phonetic": "Mu tafi kasuwa",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_let_s_go_home",
+      "category": "Basics",
+      "english": "Let's go home",
+      "translated": "Mu tahi gida",
+      "phonetic": "Mu tahi gida",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_where_are_you_going",
+      "category": "Basics",
+      "english": "Where are you going?",
+      "translated": "Ina za ka je? (Masculine), Ina za ki je",
+      "phonetic": "Feminine",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_small_boy",
+      "category": "Basics",
+      "english": "Small boy",
+      "translated": "'yaro",
+      "phonetic": "'yaro",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_where_do_you_come_from",
+      "category": "Basics",
+      "english": "Where do you come from?",
+      "translated": "Daga ina ka zo? or ina ka zo daga?",
+      "phonetic": "Daga ina ka zo? or ina ka zo daga?",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_what_country_do_you_come_from",
+      "category": "Basics",
+      "english": "What country do you come from?",
+      "translated": "Wani gari kafai to?",
+      "phonetic": "Wani gari kafai to?",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_where_did_you_going",
+      "category": "Basics",
+      "english": "Where did you going?",
+      "translated": "ina ka na je",
+      "phonetic": "ina ka na je",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    }
+  ],
+  "quizzes": [
+    {
+      "id": "nigeria_country_quiz_v1",
+      "title": "Nigeria Places and Phrases Quiz",
+      "difficulty": "easy",
+      "questions": [
+        {
+          "id": "nigeria_q01",
+          "question": "Which destination is described this way: the capital, with beautiful rolling terrain and modern Nigerian architecture",
+          "options": [
+            "Abuja",
+            "Benin City",
+            "Calabar",
+            "Enugu"
+          ],
+          "correct_index": 0,
+          "explanation": "Abuja: the capital, with beautiful rolling terrain and modern Nigerian architecture"
+        },
+        {
+          "id": "nigeria_q02",
+          "question": "Which destination is described this way: city of the Edo people and rich cultural state",
+          "options": [
+            "Enugu",
+            "Benin City",
+            "Ibadan",
+            "Kano"
+          ],
+          "correct_index": 1,
+          "explanation": "Benin City: city of the Edo people and rich cultural state"
+        },
+        {
+          "id": "nigeria_q03",
+          "question": "Which destination is described this way: oil region, with the world's highest concentration of butterflies in the surrounding regions",
+          "options": [
+            "Enugu",
+            "Kano",
+            "Calabar",
+            "Lagos"
+          ],
+          "correct_index": 2,
+          "explanation": "Calabar: oil region, with the world's highest concentration of butterflies in the surrounding regions"
+        },
+        {
+          "id": "nigeria_q04",
+          "question": "Which destination is described this way: the coal city",
+          "options": [
+            "Ibadan",
+            "Kano",
+            "Osogbo",
+            "Enugu"
+          ],
+          "correct_index": 3,
+          "explanation": "Enugu: the coal city"
+        },
+        {
+          "id": "nigeria_q05",
+          "question": "Which destination is described this way: geographically the largest city in Africa",
+          "options": [
+            "Ibadan",
+            "Kano",
+            "Lagos",
+            "Osogbo"
+          ],
+          "correct_index": 0,
+          "explanation": "Ibadan: geographically the largest city in Africa"
+        },
+        {
+          "id": "nigeria_q06",
+          "question": "Which destination is described this way: important Hausa city, commercial hub of the north",
+          "options": [
+            "Osogbo",
+            "Kano",
+            "Port Harcourt",
+            "Agbokim Waterfalls"
+          ],
+          "correct_index": 1,
+          "explanation": "Kano: important Hausa city, commercial hub of the north"
+        },
+        {
+          "id": "nigeria_q07",
+          "question": "Which destination is described this way: second most populous city in Africa, former colonial capital and huge commercial hub, economic capital of Nigeria",
+          "options": [
+            "Osogbo",
+            "Agbokim Waterfalls",
+            "Lagos",
+            "Chad Basin National Park"
+          ],
+          "correct_index": 2,
+          "explanation": "Lagos: second most populous city in Africa, former colonial capital and huge commercial hub, economic capital of Nigeria"
+        },
+        {
+          "id": "nigeria_q08",
+          "question": "Which destination is described this way: home of the Sacred Grove of Osun, a UNESCO World Heritage Site",
+          "options": [
+            "Port Harcourt",
+            "Agbokim Waterfalls",
+            "Cross River National Park",
+            "Osogbo"
+          ],
+          "correct_index": 3,
+          "explanation": "Osogbo: home of the Sacred Grove of Osun, a UNESCO World Heritage Site"
+        },
+        {
+          "id": "nigeria_q09",
+          "question": "Which destination is described this way: capital of Rivers State and largest city in the oil-rich region, primarily belonging to the Ikwerre",
+          "options": [
+            "Port Harcourt",
+            "Agbokim Waterfalls",
+            "Chad Basin National Park",
+            "Cross River National Park"
+          ],
+          "correct_index": 0,
+          "explanation": "Port Harcourt: capital of Rivers State and largest city in the oil-rich region, primarily belonging to the Ikwerre"
+        },
+        {
+          "id": "nigeria_q10",
+          "question": "Which destination is described this way: a seven-part waterfalls in an area of tropical rainforest",
+          "options": [
+            "Cross River National Park",
+            "Agbokim Waterfalls",
+            "Abuja",
+            "Benin City"
+          ],
+          "correct_index": 1,
+          "explanation": "Agbokim Waterfalls: a seven-part waterfalls in an area of tropical rainforest"
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "id": "fact_01",
+      "topic": "Country context",
+      "fact": "The Nok culture of northern Nigeria flourished between 1000 BC and 500 AD producing life-sized terracotta figures which are some of the earliest known sculptures in Sub-Saharan Africa"
+    },
+    {
+      "id": "fact_02",
+      "topic": "Country context",
+      "fact": "Tiv culture in the north central region of Nigeria dates to 6 BC. Some of the famous bronze terracotta sculpture heads from this culture have been shown around the world"
+    },
+    {
+      "id": "fact_03",
+      "topic": "Country context",
+      "fact": "In the northern part of the country, Kano and Katsina have recorded history which dates back to around 999"
+    },
+    {
+      "id": "fact_04",
+      "topic": "Country context",
+      "fact": "The kingdoms of Ifẹ and Oyo in the western block of Nigeria became prominent about 700–900 and 1400 respectively. The Yoruba mythology believes that Ile-Ife is the source of the human race and that it predates any other civilisation. Another prominent kingdom in south western Nigeria was the Kingdom of Benin whose power lasted between the 15th and 19th century. Their dominance reached as far as"
+    },
+    {
+      "id": "fact_05",
+      "topic": "Country context",
+      "fact": "In southeastern Nigeria the Kingdom of Nri of the Igbo people flourished from around the 10th century until 1911 and the city of Nri is considered to be the foundation of Igbo culture"
+    },
+    {
+      "id": "fact_06",
+      "topic": "Country context",
+      "fact": "In northeastern Nigeria, the Kanem Empire ruled from the 8th century to 1376 and was succeeded by the Bornu Empire, which was a powerful Islamic monarchy until it was defeated by the Fulani in the early 19th century"
+    },
+    {
+      "id": "fact_07",
+      "topic": "Country context",
+      "fact": "The first Hausa kingdom was ruled by a queen, Amina, in the 11th century. Hausa kingdoms, based in what's now northern Nigeria, flourished from the 15th to 18th centuries, before eventually being defeated by the Fulani, who proclaimed the Sokoto Caliphate in 1809. The Sokoto Caliphate ruled for less than 100 years before being abolished by the British"
+    },
+    {
+      "id": "fact_08",
+      "topic": "Country context",
+      "fact": "Although the Bornu Empire, Sokoto Caliphate and Kingdom of Benin were eventually absorbed into British Nigeria, the descendants of the rulers retained their titles and influence through the colonial period and maintain them to this day"
+    }
+  ],
+  "hotels": [
+    {
+      "id": "base_abuja",
+      "name": "Suggested base area: Abuja",
+      "neighborhood": "Abuja",
+      "tier": "Area suggestion, not a hotel listing",
+      "price_night": "Rates and availability vary by property; check providers directly.",
+      "description": "Abuja is one of the guide-listed cities to consider as a base. Compare location, transport and current reviews.",
+      "tips": "Verify current prices and availability with the property or booking provider."
+    },
+    {
+      "id": "base_benin_city",
+      "name": "Suggested base area: Benin City",
+      "neighborhood": "Benin City",
+      "tier": "Area suggestion, not a hotel listing",
+      "price_night": "Rates and availability vary by property; check providers directly.",
+      "description": "Benin City is one of the guide-listed cities to consider as a base. Compare location, transport and current reviews.",
+      "tips": "Verify current prices and availability with the property or booking provider."
+    },
+    {
+      "id": "base_calabar",
+      "name": "Suggested base area: Calabar",
+      "neighborhood": "Calabar",
+      "tier": "Area suggestion, not a hotel listing",
+      "price_night": "Rates and availability vary by property; check providers directly.",
+      "description": "Calabar is one of the guide-listed cities to consider as a base. Compare location, transport and current reviews.",
+      "tips": "Verify current prices and availability with the property or booking provider."
+    }
+  ],
+  "airports": [],
+  "content_sources": [
+    {
+      "id": "wikivoyage_country",
+      "title": "Wikivoyage: Nigeria country guide and revision history",
+      "publisher": "Wikivoyage contributors",
+      "url": "https://en.wikivoyage.org/wiki/Nigeria",
+      "history_url": "https://en.wikivoyage.org/w/index.php?title=Nigeria&action=history",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "changes_made": "Selected entries and descriptions were shortened and structured into an offline guide.",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "wikivoyage_phrasebook",
+      "title": "Wikivoyage phrasebook: Hausa phrasebook",
+      "publisher": "Wikivoyage contributors",
+      "url": "https://en.wikivoyage.org/wiki/Hausa_phrasebook",
+      "history_url": "https://en.wikivoyage.org/w/index.php?title=Hausa_phrasebook&action=history",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "changes_made": "Selected phrasebook entries were shortened and structured for offline use.",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "image_abuja",
+      "title": "Wikimedia Commons image: Abuja city gate.jpg",
+      "publisher": "Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:Abuja_city_gate.jpg",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "image_nigerian_cuisine",
+      "title": "Wikimedia Commons image: Nigerian Cuisine Writing Contest.png",
+      "publisher": "Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:Nigerian_Cuisine_Writing_Contest.png",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "country_metadata_reference",
+      "title": "CountryInfo and pycountry reference data",
+      "publisher": "CountryInfo contributors; pycountry contributors",
+      "url": "https://github.com/porimol/countryinfo",
+      "history_url": "https://github.com/porimol/countryinfo/commits/main",
+      "license": "CountryInfo MIT; ISO reference values from pycountry",
+      "changes_made": "Country currency code, language code and timezone fields copied from packaged reference data; confirm before travel."
+    },
+    {
+      "id": "wikipedia_cuisine",
+      "title": "Wikipedia: Nigerian cuisine",
+      "publisher": "Wikipedia contributors",
+      "url": "https://en.wikipedia.org/wiki/Nigerian_cuisine",
+      "history_url": "https://en.wikipedia.org/w/index.php?title=Nigerian_cuisine&action=history",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "changes_made": "Selected local dish names were structured for the offline guide.",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "image_suya",
+      "title": "Wikimedia Commons image: Suya Seller.jpg",
+      "publisher": "Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:Suya_Seller.jpg",
+      "checked_on": "2026-12-10"
+    }
+  ]
+}

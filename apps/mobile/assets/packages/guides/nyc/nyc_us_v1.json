@@ -1,0 +1,712 @@
+{
+  "manifest": {
+    "package_id": "nyc_us_v1",
+    "destination_id": "nyc",
+    "name": "New York City",
+    "country": "USA",
+    "version": 6,
+    "schema_version": "1.0.0",
+    "created_at": "2026-11-19T12:00:00Z",
+    "size_bytes": 131072,
+    "checksum_sha256": "5d860ae17a11dffc7856234eec02b13efc0a6b205060e3cf597fc5da078697a8",
+    "capabilities": {
+      "offline_fts": true,
+      "offline_slm_rag": true,
+      "offline_maps": true,
+      "audio_phrases": false
+    },
+    "checksum_file": "nyc_us_v1.sqlite",
+    "coverage_scope": "city"
+  },
+  "overview": {
+    "tagline": "The City That Never Sleeps: iconic skylines, world-class theater, and endless culture across five boroughs.",
+    "summary": "New York City comprises 5 boroughs sitting where the Hudson River meets the Atlantic Ocean. At its core is Manhattan, among the world's major commercial, financial and cultural centers.",
+    "currency": {
+      "name": "US Dollar",
+      "code": "USD",
+      "symbol": "$",
+      "tipping_culture": "Tipping is customary and expected. 18% to 22% is standard in sit-down restaurants, 10-15% for yellow cabs, and $1-$2 per drink at bars."
+    },
+    "language": "English",
+    "timezone": "EST (UTC-5)",
+    "emergency_numbers": {
+      "police": "911",
+      "ambulance": "911",
+      "tourist_helpline": "311 (NYC City Services)"
+    },
+    "cultural_dos_and_donts": {
+      "dos": [
+        "Walk briskly and keep to the right on sidewalks and subway stairs.",
+        "Tip 18-20% at restaurants, diners, and yellow cabs.",
+        "Use OMNY contactless payment by tapping your phone or credit card at subway turnstiles.",
+        "Let people exit subway cars before boarding and keep clear of closing doors.",
+        "Use marked crosswalks and follow pedestrian signals at busy intersections."
+      ],
+      "donts": [
+        "Do not stop abruptly in the middle of busy Manhattan sidewalks to look at your phone.",
+        "Do not enter an empty subway car on a crowded train—it usually means the AC is broken or there is a strong odor.",
+        "Do not accept rides from unlicensed gypsy cab touts inside JFK or LGA airport terminals; always use the official taxi dispatch stand.",
+        "Do not stop suddenly in crowded sidewalks or station entrances.",
+        "Do not leave bags unattended in public places or transit stations."
+      ]
+    },
+    "best_time_to_visit": "Spring and autumn are often comfortable for walking; summer can be hot and winter cold.",
+    "getting_around": "Use the subway, buses, commuter rail, walking, and ferries; check MTA service alerts.",
+    "local_payment_tip": "OMNY contactless payment is common on MTA transit; verify current fare rules.",
+    "climate_by_season": {
+      "spring": "Milder days are common; pack a light layer and check the forecast.",
+      "summer": "Plan for warmer weather; take water and check local heat or rain advisories.",
+      "autumn": "Often comfortable for walking; bring a light layer.",
+      "winter": "Expect cooler conditions; check the forecast before outdoor plans."
+    }
+  },
+  "airports": [
+    {
+      "id": "jfk_nyc",
+      "name": "John F. Kennedy International Airport",
+      "code": "JFK",
+      "distance_to_center": "26 km southeast of Midtown Manhattan",
+      "express_train": "AirTrain ($8.50) + Long Island Rail Road (LIRR) to Grand Central or Penn Station (35 mins total, $5-$11 off-peak) or E subway line.",
+      "taxi_estimate": "Official Yellow Cab flat rate to Manhattan: $70.00 + $2.50 peak surcharge + tolls and tip (~$95-$105 total).",
+      "arrival_tips": "Tap your phone or credit card at OMNY gates when exiting the AirTrain; ignore unlicensed drivers calling out 'Taxi?' in the terminal."
+    },
+    {
+      "id": "lga_nyc",
+      "name": "LaGuardia Airport",
+      "code": "LGA",
+      "distance_to_center": "15 km east of Midtown Manhattan",
+      "express_train": "Free Q70-SBS LaGuardia Link bus direct to Jackson Heights subway hub (10 mins, free transfer to E/F/7 subway trains).",
+      "taxi_estimate": "Metered taxi to Midtown: $45 - $65 (plus tolls and 20% tip).",
+      "arrival_tips": "LaGuardia was recently rebuilt and Terminal B is rated among the best in North America. The free Q70 bus is the fastest and cheapest route into Manhattan."
+    }
+  ],
+  "hotels": [
+    {
+      "id": "citizenm_bowery",
+      "name": "citizenM New York Bowery",
+      "neighborhood": "Lower East Side / Bowery",
+      "tier": "Modern Tech Boutique • 4-Star",
+      "price_night": "$220 - $380",
+      "rating": 4.8,
+      "airport_distance": "22 km from JFK (45m via AirTrain + J train to Bowery Station) | 16 km from LGA",
+      "nearest_transit": "Bowery Station (J/Z trains, 1m walk) or Grand St (B/D trains)",
+      "description": "Tallest modular hotel in the world featuring CloudM 360-degree rooftop bar overlooking the Manhattan skyline, MoodPad room controls, and XL king beds.",
+      "tips": "Head up to the CloudM rooftop bar at sunset for panoramic views without paying $40 observation deck fees."
+    },
+    {
+      "id": "arlo_midtown",
+      "name": "Arlo Midtown Manhattan",
+      "neighborhood": "Hell's Kitchen / Midtown West",
+      "tier": "Design Lifestyle • 4-Star",
+      "price_night": "$240 - $420",
+      "rating": 4.7,
+      "airport_distance": "25 km from JFK (40m via LIRR into Penn Station, then 6m walk) | 15 km from LGA",
+      "nearest_transit": "34th St - Penn Station (A/C/E, 1/2/3 lines, 5m walk)",
+      "description": "Chic Midtown hub with sunlit outdoor terraces, artisan coffee shop, and walking access to Broadway theaters and High Line park.",
+      "tips": "Request a room above the 18th floor for quiet nights away from Midtown street sirens."
+    },
+    {
+      "id": "pod_51",
+      "name": "Pod 51 Hotel",
+      "neighborhood": "Midtown East",
+      "tier": "Smart Micro-Budget • 3-Star",
+      "price_night": "$120 - $190",
+      "rating": 4.5,
+      "airport_distance": "24 km from JFK (45m direct via E train to Lexington Ave/53rd St) | 14 km from LGA",
+      "nearest_transit": "Lexington Ave / 51st-53rd St (E/M/6 lines, 2m walk)",
+      "description": "Efficient, colorful micro-rooms in an ultra-prime location near Rockefeller Center with a leafy rooftop terrace and Clinton Hall beer garden.",
+      "tips": "Incredible value for solo travelers or budget duos who want Manhattan location at half normal prices."
+    },
+    {
+      "id": "twa_hotel_jfk",
+      "name": "TWA Hotel at JFK Airport",
+      "neighborhood": "JFK Airport Terminal 5",
+      "tier": "Iconic Jet-Age Transit • 4-Star",
+      "price_night": "$280 - $450",
+      "rating": 4.8,
+      "airport_distance": "0 km (Directly connected to JFK Terminal 5 via vintage flight tubes)",
+      "nearest_transit": "JFK AirTrain (Terminal 5 station)",
+      "description": "Eero Saarinen's 1962 flight center transformed into a retro masterpiece with a rooftop infinity pool overlooking active jet runways, and cocktail lounge inside a 1958 Lockheed Constellation 'Connie'.",
+      "tips": "Book runway-view rooms for floor-to-ceiling ultra-thick glass that blocks 100% of jet engine noise."
+    },
+    {
+      "id": "stay_area_nyc_midtown_manhattan",
+      "name": "Stay in Midtown Manhattan",
+      "neighborhood": "Midtown Manhattan",
+      "tier": "Neighborhood guide",
+      "guide_type": "area",
+      "price_night": "Compare current provider rates",
+      "rating": null,
+      "airport_distance": "Varies by property; check the current route from your airport.",
+      "nearest_transit": "Choose a property near the transit line that fits your itinerary.",
+      "description": "Central for major sights, theater, and multiple subway lines.",
+      "tips": "Rates and street noise vary widely by block; check recent reviews."
+    },
+    {
+      "id": "stay_area_nyc_lower_manhattan",
+      "name": "Stay in Lower Manhattan",
+      "neighborhood": "Lower Manhattan",
+      "tier": "Neighborhood guide",
+      "guide_type": "area",
+      "price_night": "Compare current provider rates",
+      "rating": null,
+      "airport_distance": "Varies by property; check the current route from your airport.",
+      "nearest_transit": "Choose a property near the transit line that fits your itinerary.",
+      "description": "Useful for the Financial District, ferries, and southern Manhattan sights.",
+      "tips": "Check weekend services and the walk to your nearest subway entrance."
+    },
+    {
+      "id": "stay_area_nyc_queens_long_island_city",
+      "name": "Stay in Long Island City",
+      "neighborhood": "Queens — Long Island City",
+      "tier": "Neighborhood guide",
+      "guide_type": "area",
+      "price_night": "Compare current provider rates",
+      "rating": null,
+      "airport_distance": "Varies by property; check the current route from your airport.",
+      "nearest_transit": "Choose a property near the transit line that fits your itinerary.",
+      "description": "A Queens base with subway connections to Manhattan.",
+      "tips": "Verify the exact subway line and late-night route before booking."
+    },
+    {
+      "id": "stay_area_nyc_brooklyn",
+      "name": "Stay in Downtown Brooklyn",
+      "neighborhood": "Brooklyn",
+      "tier": "Neighborhood guide",
+      "guide_type": "area",
+      "price_night": "Compare current provider rates",
+      "rating": null,
+      "airport_distance": "Varies by property; check the current route from your airport.",
+      "nearest_transit": "Choose a property near the transit line that fits your itinerary.",
+      "description": "A transit-connected base for Brooklyn and Manhattan visits.",
+      "tips": "Check which subway lines are closest to the property and your planned stops."
+    }
+  ],
+  "landmarks": [
+    {
+      "id": "statue_of_liberty",
+      "name": "Statue of Liberty & Ellis Island",
+      "local_name": "Lady Liberty",
+      "category": "Historical Monument",
+      "neighborhood": "New York Harbor",
+      "description": "A colossal neoclassical sculpture on Liberty Island, gifted by France in 1886 to commemorate the centenary of the US Declaration of Independence.",
+      "coordinates": {
+        "lat": 40.6892,
+        "lng": -74.0445
+      },
+      "tips": [
+        "Take the free Staten Island Ferry from Whitehall Terminal for incredible skyline and Statue views without paying tour boat fees."
+      ],
+      "tags": [
+        "monument",
+        "historic",
+        "viewpoint"
+      ],
+      "image_asset": "assets/packages/guides/nyc/images/nyc_statue_of_liberty.jpg",
+      "visitor_attributes": {
+        "best_time_to_visit": "Early ferry",
+        "time_needed": "About 1.5 hours; allow extra time for queues and walking.",
+        "planning_note": "Check the official venue’s latest opening, access, and ticket information.",
+        "photography_tip": "Take the free Staten Island Ferry from Whitehall Terminal for incredible skyline and Statue views without paying tour boat fees."
+      }
+    },
+    {
+      "id": "central_park",
+      "name": "Central Park",
+      "local_name": "Central Park",
+      "category": "Urban Park",
+      "neighborhood": "Manhattan",
+      "description": "843 acres of tranquil green landscape nestled between the Upper West and Upper East Sides of Manhattan.",
+      "coordinates": {
+        "lat": 40.785091,
+        "lng": -73.968285
+      },
+      "tips": [
+        "Visit Bethesda Terrace, Bow Bridge, and the Strawberry Fields Imagine mosaic honoring John Lennon."
+      ],
+      "tags": [
+        "park",
+        "nature",
+        "walk"
+      ],
+      "image_asset": "assets/packages/guides/nyc/images/nyc_central_park.jpg",
+      "visitor_attributes": {
+        "best_time_to_visit": "Morning or late afternoon",
+        "time_needed": "About 1.5 hours; allow extra time for queues and walking.",
+        "planning_note": "Check the official venue’s latest opening, access, and ticket information.",
+        "photography_tip": "Visit Bethesda Terrace, Bow Bridge, and the Strawberry Fields Imagine mosaic honoring John Lennon."
+      }
+    },
+    {
+      "id": "brooklyn_bridge",
+      "name": "Brooklyn Bridge",
+      "local_name": "Brooklyn Bridge",
+      "category": "Historic Suspension Bridge",
+      "neighborhood": "Lower Manhattan to DUMBO",
+      "description": "A hybrid cable-stayed/suspension bridge completed in 1883, connecting Manhattan and Brooklyn over the East River.",
+      "coordinates": {
+        "lat": 40.7061,
+        "lng": -73.9969
+      },
+      "tips": [
+        "Walk from Brooklyn toward Manhattan at golden hour for stunning views of the Lower Manhattan skyline."
+      ],
+      "tags": [
+        "architecture",
+        "views",
+        "bridge"
+      ],
+      "image_asset": "assets/packages/guides/nyc/images/nyc_brooklyn_bridge.jpg",
+      "visitor_attributes": {
+        "best_time_to_visit": "Early morning",
+        "time_needed": "About 1.5 hours; allow extra time for queues and walking.",
+        "planning_note": "Check the official venue’s latest opening, access, and ticket information.",
+        "photography_tip": "Walk from Brooklyn toward Manhattan at golden hour for stunning views of the Lower Manhattan skyline."
+      }
+    },
+    {
+      "id": "empire_state_building",
+      "name": "Empire State Building",
+      "local_name": "Empire State Building",
+      "category": "Observation Deck and Landmark",
+      "neighborhood": "Midtown Manhattan",
+      "description": "Art Deco skyscraper completed in 1931, with observatories on the 86th and 102nd floors and views across Manhattan.",
+      "coordinates": {
+        "lat": 40.7484,
+        "lng": -73.9857
+      },
+      "tips": [
+        "Book a timed ticket ahead on busy days; sunset slots are popular."
+      ],
+      "tags": [
+        "architecture",
+        "observation deck",
+        "midtown"
+      ],
+      "visitor_attributes": {
+        "best_time_to_visit": "Around sunset",
+        "time_needed": "About 1.5 hours; allow extra time for queues and walking.",
+        "planning_note": "Check the official venue’s latest opening, access, and ticket information.",
+        "photography_tip": "Book a timed ticket ahead on busy days; sunset slots are popular."
+      },
+      "image_asset": "assets/packages/guides/nyc/images/guide_empire_state_building.jpg",
+      "image_credit": "Jakub Hałun · CC BY 4.0 · Wikimedia Commons",
+      "image_source": "https://commons.wikimedia.org/wiki/File:Alexandria_Center_and_Empire_State_Building,_New_York_City,_20231001_1100_0997.jpg",
+      "image_license": "CC BY 4.0"
+    },
+    {
+      "id": "9_11_memorial",
+      "name": "National September 11 Memorial",
+      "local_name": "9/11 Memorial",
+      "category": "Memorial",
+      "neighborhood": "Lower Manhattan",
+      "description": "Two reflecting pools mark the footprints of the original World Trade Center towers; the outdoor memorial is open to visitors.",
+      "coordinates": {
+        "lat": 40.7115,
+        "lng": -74.0134
+      },
+      "tips": [
+        "Allow time to read the names around the pools and keep the memorial quiet and respectful."
+      ],
+      "tags": [
+        "history",
+        "memorial",
+        "lower manhattan"
+      ],
+      "visitor_attributes": {
+        "best_time_to_visit": "A quieter morning",
+        "time_needed": "About 1.5 hours; allow extra time for queues and walking.",
+        "planning_note": "Check the official venue’s latest opening, access, and ticket information.",
+        "photography_tip": "Allow time to read the names around the pools and keep the memorial quiet and respectful."
+      },
+      "image_asset": "assets/packages/guides/nyc/images/guide_9_11_memorial.jpg",
+      "image_credit": "Ken Lund · CC BY-SA 2.0 · Wikimedia Commons",
+      "image_source": "https://commons.wikimedia.org/wiki/File:National_September_11_Memorial,_World_Trade_Center,_New_York,_New_York_-_Flickr_id_32584500217.jpg",
+      "image_license": "CC BY-SA 2.0"
+    }
+  ],
+  "foods": [
+    {
+      "id": "ny_pizza",
+      "name": "New York Style Pizza",
+      "local_name": "NY Slice",
+      "category": "Iconic Street Food",
+      "description": "Wide, thin-crust, foldable slices topped with tomato sauce and shredded mozzarella cheese, baked in gas deck ovens.",
+      "image_asset": "assets/packages/guides/nyc/images/nyc_ny_pizza.jpg",
+      "food_attributes": {
+        "key_ingredients": "Thin, foldable crust with tomato and mozzarella",
+        "flavor_profile": "Savory and cheesy",
+        "dietary_note": "Vegetarian option readily available"
+      },
+      "where_to_try": "Joe's Pizza (Greenwich Village), Scarr's Pizza (Lower East Side)",
+      "price_range": "$3.00 - $5.00 per slice",
+      "dietary_notes": "Vegetarian option readily available"
+    },
+    {
+      "id": "ny_bagel",
+      "name": "New York Bagel with Schmear & Lox",
+      "local_name": "Bagel and Lox",
+      "category": "Breakfast & Deli",
+      "description": "Kettle-boiled then baked malt bagel with cream cheese, thinly sliced smoked salmon, capers, and red onion.",
+      "image_asset": "assets/packages/guides/nyc/images/nyc_ny_bagel.jpg",
+      "food_attributes": {
+        "key_ingredients": "Boiled-then-baked bread with cream cheese and optional smoked fish",
+        "flavor_profile": "Chewy and savory",
+        "dietary_note": "Pescatarian; Dairy; Pescatarian; Dairy"
+      },
+      "where_to_try": "Ess-a-Bagel, Russ & Daughters (Houston St)",
+      "price_range": "$5.00 - $16.00",
+      "dietary_notes": "Pescatarian; Dairy; Pescatarian; Dairy"
+    },
+    {
+      "id": "ny_hot_dog",
+      "name": "New York Street Hot Dog",
+      "local_name": "Hot dog with city toppings",
+      "category": "Street Food",
+      "price_range": "Varies by cart",
+      "description": "A griddled or steamed frankfurter in a soft bun, often topped with mustard, sauerkraut, or onion sauce.",
+      "where_to_try": "Licensed street carts; check the posted price before ordering.",
+      "dietary_notes": "Ask about ingredients if you have dietary restrictions.",
+      "food_attributes": {
+        "key_ingredients": "Sausage in a soft bun with optional toppings",
+        "flavor_profile": "Savory and salty",
+        "dietary_note": "Ask about ingredients if you have dietary restrictions."
+      },
+      "image_asset": "assets/packages/guides/nyc/images/guide_ny_hot_dog.jpg",
+      "image_credit": "Julian Lupyan · CC0 · Wikimedia Commons",
+      "image_source": "https://commons.wikimedia.org/wiki/File:Hot_Dog_Stand_in_Times_Square,_2025.jpg",
+      "image_license": "CC0"
+    },
+    {
+      "id": "ny_cheesecake",
+      "name": "New York Cheesecake",
+      "local_name": "NY cheesecake",
+      "category": "Dessert",
+      "price_range": "Varies by bakery",
+      "description": "Dense, smooth baked cheesecake traditionally made with cream cheese and served in a simple slice.",
+      "where_to_try": "Neighborhood bakeries and classic diners.",
+      "dietary_notes": "Contains dairy, eggs, and usually wheat.",
+      "food_attributes": {
+        "key_ingredients": "Cream cheese, eggs, sugar, and a crumb base",
+        "flavor_profile": "Dense, creamy, sweet",
+        "dietary_note": "Contains dairy, eggs, and usually wheat."
+      },
+      "image_asset": "assets/packages/guides/nyc/images/guide_ny_cheesecake.jpg",
+      "image_credit": "Famartin · CC BY-SA 4.0 · Wikimedia Commons",
+      "image_source": "https://commons.wikimedia.org/wiki/File:2020-06-19_08_58_20_A_slice_of_New_York-style_cheesecake_at_the_Walmart_in_Fair_Lakes,_Fairfax_County,_Virginia.jpg",
+      "image_license": "CC BY-SA 4.0"
+    }
+  ],
+  "transit": {
+    "metro": {
+      "name": "MTA New York City Subway",
+      "payment": "OMNY contactless tap-to-pay ($2.90 per ride with 7-day fare cap).",
+      "operating_hours": "Operates 24/7, 365 days a year.",
+      "etiquette": [
+        "Stand on the right on escalators.",
+        "Let arriving passengers exit the train before stepping on."
+      ]
+    }
+  },
+  "phrases": [
+    {
+      "english": "Regular coffee",
+      "category": "Diner Slang",
+      "translated": "Coffee with milk and sugar",
+      "phonetic": "In NYC diners, 'regular' implies milk and two sugars",
+      "context_tip": "",
+      "id": "phrase_nyc_regular_coffee"
+    },
+    {
+      "english": "Where is the subway?",
+      "category": "Transit",
+      "translated": "Where's the nearest train station?",
+      "phonetic": "New Yorkers say 'train' or 'subway', not 'metro'",
+      "context_tip": "",
+      "id": "phrase_nyc_where_is_the_subway"
+    },
+    {
+      "english": "To go or for here?",
+      "category": "Dining",
+      "translated": "Take out or dine in?",
+      "phonetic": "Standard question at deli and bodega counters",
+      "context_tip": "",
+      "id": "phrase_nyc_to_go_or_for_here"
+    },
+    {
+      "id": "phrase_nyc_04",
+      "category": "Polite basics",
+      "english": "Excuse me, could you help me?",
+      "translated": "Excuse me, could you help me?",
+      "phonetic": "ik-SKYOOZ mee kud yoo help mee",
+      "context_tip": "Polite opener for asking directions."
+    },
+    {
+      "id": "phrase_nyc_05",
+      "category": "Getting around",
+      "english": "Where is the subway entrance?",
+      "translated": "Where is the subway entrance?",
+      "phonetic": "wair iz thuh SUB-way EN-truhns",
+      "context_tip": "New Yorkers usually say subway, not metro."
+    },
+    {
+      "id": "phrase_nyc_06",
+      "category": "Transit",
+      "english": "Does this train go to…?",
+      "translated": "Does this train go to…?",
+      "phonetic": "duz this trayn goh too",
+      "context_tip": "Name the station or neighborhood."
+    },
+    {
+      "id": "phrase_nyc_07",
+      "category": "Transit",
+      "english": "Is this local or express?",
+      "translated": "Is this local or express?",
+      "phonetic": "iz this LOH-kul or ik-SPRESS",
+      "context_tip": "Check the line and direction signs."
+    },
+    {
+      "id": "phrase_nyc_08",
+      "category": "Dining",
+      "english": "Could I get the check, please?",
+      "translated": "Could I get the check, please?",
+      "phonetic": "kud eye get thuh chek pleez",
+      "context_tip": "In the US, check is more common than bill."
+    },
+    {
+      "id": "phrase_nyc_09",
+      "category": "Shopping",
+      "english": "Can I tap to pay?",
+      "translated": "Can I tap to pay?",
+      "phonetic": "kan eye tap tuh pay",
+      "context_tip": "Ask before boarding if you are unsure about payment."
+    },
+    {
+      "id": "phrase_nyc_10",
+      "category": "Dining",
+      "english": "Could I get a slice to go?",
+      "translated": "Could I get a slice to go?",
+      "phonetic": "kud eye get uh slyce tuh goh",
+      "context_tip": "Useful at a New York pizza counter."
+    },
+    {
+      "id": "phrase_nyc_11",
+      "category": "Getting around",
+      "english": "Where is the nearest restroom?",
+      "translated": "Where is the nearest restroom?",
+      "phonetic": "wair iz thuh NEER-ist REST-room",
+      "context_tip": "Restroom is common wording in public venues."
+    },
+    {
+      "id": "phrase_nyc_12",
+      "category": "Polite basics",
+      "english": "No, thank you",
+      "translated": "No, thank you",
+      "phonetic": "noh thank yoo",
+      "context_tip": "Direct, polite response to an offer."
+    },
+    {
+      "id": "phrase_nyc_13",
+      "category": "Safety",
+      "english": "Could you call a licensed taxi?",
+      "translated": "Could you call a licensed taxi?",
+      "phonetic": "kud yoo kawl uh LYE-senst TAK-see",
+      "context_tip": "Use hotel staff or an official taxi stand."
+    }
+  ],
+  "quizzes": [
+    {
+      "id": "quiz_nyc_guide",
+      "title": "New York City Travel & Culture Quiz",
+      "difficulty": "medium",
+      "questions": [
+        {
+          "id": "q_nyc_1",
+          "question": "What is the standard tipping percentage expected at sit-down restaurants in New York City?",
+          "options": [
+            "No tipping required",
+            "5% to 10%",
+            "18% to 22%",
+            "Round up loose coins only"
+          ],
+          "correct_index": 2,
+          "explanation": "In New York City, 18% to 22% is the standard social expectation for restaurant service staff."
+        },
+        {
+          "id": "q_nyc_02",
+          "question": "How many boroughs make up New York City?",
+          "options": [
+            "Five",
+            "Three",
+            "Four",
+            "Seven"
+          ],
+          "correct_index": 0,
+          "explanation": "The boroughs are Manhattan, Brooklyn, Queens, the Bronx, and Staten Island."
+        },
+        {
+          "id": "q_nyc_03",
+          "question": "What is the US emergency number?",
+          "options": [
+            "911",
+            "999",
+            "1122",
+            "311"
+          ],
+          "correct_index": 0,
+          "explanation": "Call 911 for emergencies in the United States."
+        },
+        {
+          "id": "q_nyc_04",
+          "question": "Which ferry offers free harbor and Statue of Liberty views?",
+          "options": [
+            "Staten Island Ferry",
+            "East River Ferry",
+            "Roosevelt Island Tram",
+            "NY Waterway"
+          ],
+          "correct_index": 0,
+          "explanation": "The Staten Island Ferry offers harbor and Statue of Liberty views."
+        },
+        {
+          "id": "q_nyc_05",
+          "question": "What is the MTA’s contactless fare system called?",
+          "options": [
+            "OMNY",
+            "Oyster",
+            "Navigo",
+            "Suica"
+          ],
+          "correct_index": 0,
+          "explanation": "OMNY is the MTA’s contactless payment system; check current fare rules."
+        },
+        {
+          "id": "q_nyc_06",
+          "question": "Which large public park is in Manhattan?",
+          "options": [
+            "Central Park",
+            "Prospect Park",
+            "Flushing Meadows",
+            "Pelham Bay Park"
+          ],
+          "correct_index": 0,
+          "explanation": "Central Park stretches through Manhattan and contains many paths and landmarks."
+        },
+        {
+          "id": "q_nyc_07",
+          "question": "Which is a classic New York deli sandwich?",
+          "options": [
+            "Pastrami on rye",
+            "Croissant jambon",
+            "Fish taco",
+            "Banh mi"
+          ],
+          "correct_index": 0,
+          "explanation": "Pastrami on rye is a familiar deli classic; menus vary."
+        },
+        {
+          "id": "q_nyc_08",
+          "question": "What is a common local term for one serving of pizza?",
+          "options": [
+            "A slice",
+            "A cob",
+            "A pasty",
+            "A roll"
+          ],
+          "correct_index": 0,
+          "explanation": "Many New York pizzerias sell pizza by the slice."
+        },
+        {
+          "id": "q_nyc_09",
+          "question": "New York City is in which US state?",
+          "options": [
+            "New York",
+            "New Jersey",
+            "Connecticut",
+            "Massachusetts"
+          ],
+          "correct_index": 0,
+          "explanation": "New York City is in New York State."
+        },
+        {
+          "id": "q_nyc_10",
+          "question": "Times Square is in which borough?",
+          "options": [
+            "Manhattan",
+            "Queens",
+            "Brooklyn",
+            "Staten Island"
+          ],
+          "correct_index": 0,
+          "explanation": "Times Square is in Midtown Manhattan."
+        },
+        {
+          "id": "q_nyc_11",
+          "question": "What was Ellis Island historically used for?",
+          "options": [
+            "Immigration inspection station",
+            "City hall",
+            "Railway terminal",
+            "Public beach"
+          ],
+          "correct_index": 0,
+          "explanation": "Ellis Island was a major immigration inspection station from 1892 to 1954."
+        },
+        {
+          "id": "q_nyc_12",
+          "question": "What is Broadway especially associated with?",
+          "options": [
+            "Theatre",
+            "Surfing",
+            "Skiing",
+            "Wine production"
+          ],
+          "correct_index": 0,
+          "explanation": "Broadway is widely associated with professional theatre in Manhattan."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "id": "fact_nyc_1",
+      "topic": "Five boroughs",
+      "fact": "New York City is made up of Manhattan, Brooklyn, Queens, the Bronx, and Staten Island."
+    },
+    {
+      "id": "fact_nyc_2",
+      "topic": "Statue of Liberty",
+      "fact": "The Statue of Liberty was a gift from France and was dedicated in 1886."
+    },
+    {
+      "id": "fact_nyc_3",
+      "topic": "Transit",
+      "fact": "OMNY is the MTA’s contactless payment system; check current fare rules."
+    },
+    {
+      "id": "fact_nyc_4",
+      "topic": "Emergency",
+      "fact": "911 is the emergency number in the United States."
+    },
+    {
+      "id": "fact_nyc_5",
+      "topic": "Central Park",
+      "fact": "Central Park is a large public park in Manhattan."
+    },
+    {
+      "id": "fact_nyc_06",
+      "topic": "Broadway",
+      "fact": "Broadway is a major theatre district in Manhattan, though the street itself runs much farther."
+    },
+    {
+      "id": "fact_nyc_07",
+      "topic": "Ellis Island",
+      "fact": "Ellis Island served as a major US immigration inspection station from 1892 to 1954."
+    },
+    {
+      "id": "fact_nyc_08",
+      "topic": "Harbor",
+      "fact": "The Staten Island Ferry is a public ferry service across New York Harbor."
+    }
+  ]
+}

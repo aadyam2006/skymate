@@ -1,0 +1,847 @@
+{
+  "manifest": {
+    "package_id": "mexico_es_v1",
+    "destination_id": "mexico",
+    "name": "Mexico",
+    "country": "Mexico",
+    "version": 3,
+    "schema_version": "1.0.0",
+    "created_at": "2026-12-09T00:00:00Z",
+    "size_bytes": 143360,
+    "checksum_sha256": "aba0d37dbae43073c96eae19f43183b5d639da5260d83b615ff2d176a6ec6f4c",
+    "checksum_file": "mexico_es_v1.sqlite",
+    "capabilities": {
+      "offline_fts": true,
+      "offline_maps": true,
+      "audio_phrases": false
+    },
+    "coverage_scope": "country"
+  },
+  "overview": {
+    "tagline": "Ancient cities, living traditions, and regional food from coast to highland.",
+    "summary": "A country-level starter guide sampling destinations across Mexico. Travel distances are large and local languages, foods, climate and access rules vary widely. Use official attraction and transport sources for current opening, ticket, safety and route information.",
+    "currency": {
+      "name": "Mexican peso",
+      "code": "MXN",
+      "symbol": "$",
+      "tipping_culture": "Tipping customs vary by service and venue. Check the bill and decide based on the service; this guide does not prescribe a universal rate."
+    },
+    "language": "Spanish is widely used for travel; Mexico is multilingual and many Indigenous languages are spoken. These phrases are general Mexican Spanish, and local language and usage can vary.",
+    "timezone": "Mexico spans multiple time zones. Check the local time for each destination and travel date.",
+    "emergency_numbers": {
+      "national_emergency": "911 (Mexico's national emergency number; official government source linked in this pack)"
+    },
+    "getting_around": "Mexico has intercity buses, rail services on selected routes, urban transit, domestic flights and licensed taxis. Modes and availability vary by region; confirm routes, fares and service notices with current official operators.",
+    "travel_permits": "Entry requirements depend on nationality, passport and trip details. Check current Mexican government and airline guidance. Archaeological zones, parks and protected areas can have separate access rules; verify with INAH or the site authority.",
+    "cultural_dos_and_donts": {
+      "dos": [
+        "Greet people politely; use usted with people you do not know when unsure.",
+        "Ask permission before photographing people, ceremonies or private property.",
+        "Check current entry rules and opening information with INAH or the official site operator.",
+        "Carry the destination address written down and confirm it with your driver or transit route.",
+        "Ask about ingredients and cross-contact if you have a food allergy or dietary restriction.",
+        "Use 911 for emergencies and give the operator your location and what happened."
+      ],
+      "donts": [
+        "Do not assume one itinerary or travel condition applies across this large country.",
+        "Do not touch archaeological structures or cross barriers at heritage sites.",
+        "Do not assume every dish is mild, vegetarian, or safe for an allergy; ask the vendor.",
+        "Do not rely on old screenshots for fares, schedules, closures or entry rules.",
+        "Do not photograph people or sacred activities without asking first.",
+        "Do not treat a country-level guide as a substitute for current local advisories."
+      ]
+    }
+  },
+  "landmarks": [
+    {
+      "id": "historic_centre_mexico_city",
+      "name": "Historic Centre of Mexico City",
+      "category": "Historic district",
+      "description": "A historic urban centre built over the former Aztec capital, with major civic, religious and cultural landmarks.",
+      "neighborhood": "Centro Histórico, Mexico City",
+      "coordinates": {
+        "lat": 19.4326,
+        "lng": -99.1332
+      },
+      "estimated_duration_hours": 4,
+      "tips": [
+        "UNESCO lists the Historic Centre and Xochimilco as a World Heritage property.",
+        "Plan walking time and check official museum and venue opening information."
+      ],
+      "tags": [
+        "Mexico City",
+        "historic centre",
+        "UNESCO"
+      ],
+      "source_id": "unesco_mexico_city",
+      "image_asset": "assets/packages/guides/mexico/images/historic_centre_mexico_city.webp",
+      "image_author": "Ralf Roletschek",
+      "image_license": "GFDL 1.2",
+      "image_license_url": "http://www.gnu.org/licenses/old-licenses/fdl-1.2.html",
+      "image_source_url": "https://commons.wikimedia.org/wiki/File:15-07-12-Mexico-D-F-RalfR-N3S_9012.jpg",
+      "image_credit": "Ralf Roletschek, GFDL 1.2; “15-07-12-Mexico-D-F-RalfR-N3S 9012.jpg” — https://commons.wikimedia.org/wiki/File:15-07-12-Mexico-D-F-RalfR-N3S_9012.jpg; license: http://www.gnu.org/licenses/old-licenses/fdl-1.2.html"
+    },
+    {
+      "id": "teotihuacan",
+      "name": "Teotihuacan Archaeological Zone",
+      "category": "Archaeological site",
+      "description": "The remains of a major ancient city in the Valley of Mexico, recognized on UNESCO's World Heritage List.",
+      "neighborhood": "San Juan Teotihuacán, State of Mexico",
+      "coordinates": {
+        "lat": 19.6925,
+        "lng": -98.8438
+      },
+      "estimated_duration_hours": 4,
+      "tips": [
+        "Check INAH's current access rules, hours and site notices before travel.",
+        "Bring sun protection and water; follow barriers and posted conservation rules."
+      ],
+      "tags": [
+        "Teotihuacan",
+        "archaeology",
+        "UNESCO"
+      ],
+      "source_id": "unesco_teotihuacan"
+    },
+    {
+      "id": "oaxaca_historic_centre",
+      "name": "Historic Centre of Oaxaca and Monte Albán",
+      "category": "Historic city and archaeological site",
+      "description": "A UNESCO-listed property combining Oaxaca de Juárez's historic centre with the nearby Zapotec archaeological centre of Monte Albán.",
+      "neighborhood": "Oaxaca de Juárez and Monte Albán, Oaxaca",
+      "coordinates": {
+        "lat": 17.0439,
+        "lng": -96.7677
+      },
+      "estimated_duration_hours": 5,
+      "tips": [
+        "Treat the city centre and Monte Albán as separate visits and confirm transport and entry details.",
+        "Check local guidance for heat, altitude and current site access."
+      ],
+      "tags": [
+        "Oaxaca",
+        "Monte Albán",
+        "Zapotec",
+        "UNESCO"
+      ],
+      "source_id": "unesco_oaxaca"
+    },
+    {
+      "id": "puebla_historic_centre",
+      "name": "Historic Centre of Puebla",
+      "category": "Historic district",
+      "description": "A UNESCO-listed historic centre known for its urban heritage and regional architecture.",
+      "neighborhood": "Centro Histórico, Puebla",
+      "coordinates": {
+        "lat": 19.0414,
+        "lng": -98.2063
+      },
+      "estimated_duration_hours": 3,
+      "tips": [
+        "Explore on foot where practical and check museum opening days before setting out.",
+        "Ask about local dishes and ingredients; recipes differ between restaurants."
+      ],
+      "tags": [
+        "Puebla",
+        "historic centre",
+        "UNESCO"
+      ],
+      "source_id": "unesco_puebla"
+    },
+    {
+      "id": "palenque",
+      "name": "Palenque Archaeological Zone",
+      "category": "Maya archaeological site",
+      "description": "A pre-Hispanic Maya city and national park in Chiapas, included on UNESCO's World Heritage List.",
+      "neighborhood": "Palenque, Chiapas",
+      "coordinates": {
+        "lat": 17.4849,
+        "lng": -92.046
+      },
+      "estimated_duration_hours": 4,
+      "tips": [
+        "Check current INAH and park access notices before travelling.",
+        "Expect humid conditions and uneven paths; wear suitable footwear."
+      ],
+      "tags": [
+        "Palenque",
+        "Maya",
+        "Chiapas",
+        "UNESCO"
+      ],
+      "source_id": "unesco_palenque"
+    },
+    {
+      "id": "chichen_itza",
+      "name": "Chichén Itzá",
+      "category": "Maya archaeological site",
+      "description": "A major Maya archaeological city on the Yucatán Peninsula and a UNESCO World Heritage property.",
+      "neighborhood": "Tinum, Yucatán",
+      "coordinates": {
+        "lat": 20.6843,
+        "lng": -88.5678
+      },
+      "estimated_duration_hours": 4,
+      "tips": [
+        "Check INAH's current ticket, entry and site rules; do not climb structures unless explicitly permitted.",
+        "Plan for strong sun and use marked paths."
+      ],
+      "tags": [
+        "Yucatán",
+        "Maya",
+        "archaeology",
+        "UNESCO"
+      ],
+      "source_id": "unesco_chichen"
+    },
+    {
+      "id": "sian_kaan",
+      "name": "Sian Ka'an Biosphere Reserve",
+      "category": "Protected natural area",
+      "description": "A UNESCO-listed protected area on the Caribbean coast of Quintana Roo, encompassing varied coastal and wetland habitats.",
+      "neighborhood": "Quintana Roo",
+      "coordinates": {
+        "lat": 19.3833,
+        "lng": -87.4833
+      },
+      "estimated_duration_hours": 6,
+      "tips": [
+        "Access can depend on zone, operator and conditions; confirm current rules with park authorities.",
+        "Use authorized operators and follow wildlife and habitat protection guidance."
+      ],
+      "tags": [
+        "Quintana Roo",
+        "nature",
+        "biosphere reserve",
+        "UNESCO"
+      ],
+      "source_id": "unesco_sian_kaan"
+    },
+    {
+      "id": "guanajuato_historic_town",
+      "name": "Historic Town of Guanajuato",
+      "category": "Historic city",
+      "description": "A historic city associated with silver mining and listed by UNESCO with its adjacent mines.",
+      "neighborhood": "Guanajuato, Guanajuato",
+      "coordinates": {
+        "lat": 21.019,
+        "lng": -101.2574
+      },
+      "estimated_duration_hours": 4,
+      "tips": [
+        "The historic centre has hills, stairs and narrow streets; choose footwear for uneven surfaces.",
+        "Confirm museum, mine and tour access with official operators."
+      ],
+      "tags": [
+        "Guanajuato",
+        "historic city",
+        "mining heritage",
+        "UNESCO"
+      ],
+      "source_id": "unesco_guanajuato"
+    },
+    {
+      "id": "san_miguel_de_allende",
+      "name": "San Miguel de Allende historic town",
+      "category": "Historic town",
+      "description": "A historic town whose UNESCO property also includes the Sanctuary of Jesús Nazareno de Atotonilco.",
+      "neighborhood": "San Miguel de Allende, Guanajuato",
+      "coordinates": {
+        "lat": 20.9144,
+        "lng": -100.7452
+      },
+      "estimated_duration_hours": 3,
+      "tips": [
+        "Allow for cobbled streets and changing elevation in the centre.",
+        "Check church and sanctuary visiting rules, especially during services."
+      ],
+      "tags": [
+        "Guanajuato",
+        "historic town",
+        "UNESCO"
+      ],
+      "source_id": "unesco_san_miguel"
+    },
+    {
+      "id": "xochimilco",
+      "name": "Xochimilco canals",
+      "category": "Cultural landscape",
+      "description": "A canal and chinampa landscape south of Mexico City's historic centre, included in the UNESCO-listed property.",
+      "neighborhood": "Xochimilco, Mexico City",
+      "coordinates": {
+        "lat": 19.257,
+        "lng": -99.103
+      },
+      "estimated_duration_hours": 3,
+      "tips": [
+        "Agree on route, duration and cost with an authorized embarcadero before boarding.",
+        "Respect local residents, waterways and posted environmental guidance."
+      ],
+      "tags": [
+        "Mexico City",
+        "canals",
+        "chinampas",
+        "UNESCO"
+      ],
+      "source_id": "unesco_mexico_city"
+    }
+  ],
+  "foods": [
+    {
+      "id": "tacos",
+      "name": "Tacos",
+      "category": "Street food and regional staple",
+      "description": "A broad family of dishes built around tortillas, with fillings, toppings and styles that vary by region and vendor.",
+      "where_to_try": "Look for busy, well-kept local taquerías; ask what the filling and salsa contain.",
+      "dietary_notes": "Often contain meat and may include dairy, gluten or shared-surface cross-contact. Confirm ingredients and preparation with the vendor.",
+      "source_id": "mexico_cuisine",
+      "image_asset": "assets/packages/guides/mexico/images/tacos.webp",
+      "image_author": "Popo le Chien",
+      "image_license": "CC BY-SA 3.0",
+      "image_license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "image_source_url": "https://commons.wikimedia.org/wiki/File:Tacos_2.jpg",
+      "image_credit": "Popo le Chien, CC BY-SA 3.0; “Tacos 2.jpg” — https://commons.wikimedia.org/wiki/File:Tacos_2.jpg; license: https://creativecommons.org/licenses/by-sa/3.0"
+    },
+    {
+      "id": "tamales",
+      "name": "Tamales",
+      "category": "Corn-based dish",
+      "description": "Seasoned masa with a filling, wrapped in plant leaves and steamed; recipes and fillings differ widely by region.",
+      "where_to_try": "Markets and breakfast stalls; ask which regional style and filling is available.",
+      "dietary_notes": "May contain pork fat, meat, dairy or other allergens; wrappers and fillings vary. Confirm ingredients.",
+      "source_id": "mexico_cuisine"
+    },
+    {
+      "id": "mole_poblano",
+      "name": "Mole poblano",
+      "category": "Sauce and main dish",
+      "description": "A complex Puebla-associated sauce served in different recipes; ingredients and heat levels vary by cook.",
+      "where_to_try": "Puebla restaurants and regional Mexican kitchens.",
+      "dietary_notes": "May contain nuts, seeds, sesame, chocolate or animal products, depending on recipe. Ask about allergens and preparation.",
+      "source_id": "mexico_cuisine"
+    },
+    {
+      "id": "pozole",
+      "name": "Pozole",
+      "category": "Hominy stew",
+      "description": "A hominy-based stew served in regional versions, commonly with garnishes added at the table.",
+      "where_to_try": "Local markets and restaurants; ask whether the broth is red, green or white and what meat it contains.",
+      "dietary_notes": "Often made with meat broth and may include pork or chicken; garnishes can include dairy. Confirm ingredients.",
+      "source_id": "mexico_cuisine"
+    },
+    {
+      "id": "cochinita_pibil",
+      "name": "Cochinita pibil",
+      "category": "Yucatecan slow-cooked dish",
+      "description": "A Yucatán-associated pork dish seasoned with achiote and citrus, traditionally cooked in an underground oven; contemporary preparation varies.",
+      "where_to_try": "Yucatán restaurants and markets.",
+      "dietary_notes": "Contains pork; marinades and accompaniments vary. Ask about ingredients and cross-contact.",
+      "source_id": "mexico_cuisine"
+    },
+    {
+      "id": "aguachile",
+      "name": "Aguachile",
+      "category": "Seafood dish",
+      "description": "A Sinaloa-associated chilled seafood dish often prepared with chile and citrus; recipes and seafood vary.",
+      "where_to_try": "Coastal seafood restaurants; ask how the seafood is handled and prepared.",
+      "dietary_notes": "Contains seafood and chile; citrus preparation is not a substitute for safe cooking. Avoid if advised to avoid raw or undercooked seafood.",
+      "source_id": "mexico_cuisine"
+    },
+    {
+      "id": "tlayuda",
+      "name": "Tlayuda",
+      "category": "Oaxacan corn dish",
+      "description": "A large crisp or toasted tortilla served with toppings that vary by cook and locality.",
+      "where_to_try": "Oaxaca markets and local restaurants.",
+      "dietary_notes": "Common toppings can include beans, cheese and meat; ingredients and shared cooking surfaces vary. Ask before ordering.",
+      "source_id": "mexico_cuisine"
+    },
+    {
+      "id": "carnitas",
+      "name": "Carnitas",
+      "category": "Michoacán-style pork dish",
+      "description": "Slow-cooked pork associated with Michoacán, served in different cuts and preparations.",
+      "where_to_try": "Michoacán-style carnitas shops and markets; ask which cuts are included.",
+      "dietary_notes": "Contains pork and may be cooked with shared utensils or surfaces. Confirm ingredients and cross-contact.",
+      "source_id": "mexico_cuisine"
+    },
+    {
+      "id": "chiles_en_nogada",
+      "name": "Chiles en nogada",
+      "category": "Seasonal Puebla dish",
+      "description": "A Puebla-associated dish of stuffed chile with walnut sauce and pomegranate; restaurant recipes and seasonal availability vary.",
+      "where_to_try": "Puebla restaurants, especially when the dish is in season.",
+      "dietary_notes": "Often contains nuts, dairy and meat; ask about allergens and recipe substitutions.",
+      "source_id": "mexico_cuisine"
+    },
+    {
+      "id": "pan_de_muerto",
+      "name": "Pan de muerto",
+      "category": "Seasonal bread",
+      "description": "A sweet bread associated with Día de Muertos; shapes and recipes vary by region and bakery.",
+      "where_to_try": "Bakeries during the seasonal period; availability varies by place and date.",
+      "dietary_notes": "Usually contains wheat and may contain dairy, eggs or other allergens. Check the bakery's ingredient information.",
+      "source_id": "mexico_cuisine"
+    }
+  ],
+  "phrases": [
+    {
+      "id": "mx_phrase_01",
+      "category": "Greetings",
+      "english": "Hello",
+      "translated": "Hola",
+      "phonetic": "OH-lah",
+      "context_tip": "A common greeting; add buenos días or buenas tardes for a more specific polite greeting."
+    },
+    {
+      "id": "mx_phrase_02",
+      "category": "Polite basics",
+      "english": "Please",
+      "translated": "Por favor",
+      "phonetic": "por fah-VOR",
+      "context_tip": "Use when making a request or ordering."
+    },
+    {
+      "id": "mx_phrase_03",
+      "category": "Polite basics",
+      "english": "Thank you",
+      "translated": "Gracias",
+      "phonetic": "GRAH-syahs",
+      "context_tip": "A simple polite expression after help or service."
+    },
+    {
+      "id": "mx_phrase_04",
+      "category": "Polite basics",
+      "english": "Excuse me",
+      "translated": "Disculpe",
+      "phonetic": "dees-KOOL-peh",
+      "context_tip": "Polite formal wording to get attention or pass; usage varies by context."
+    },
+    {
+      "id": "mx_phrase_05",
+      "category": "Shopping",
+      "english": "How much does this cost?",
+      "translated": "¿Cuánto cuesta esto?",
+      "phonetic": "KWAN-toh KWES-tah ES-toh",
+      "context_tip": "Useful in shops and markets; confirm the price and currency before paying."
+    },
+    {
+      "id": "mx_phrase_06",
+      "category": "Dining",
+      "english": "The bill, please",
+      "translated": "La cuenta, por favor",
+      "phonetic": "lah KWEN-tah por fah-VOR",
+      "context_tip": "Ask when you are ready to pay at a restaurant."
+    },
+    {
+      "id": "mx_phrase_07",
+      "category": "Getting around",
+      "english": "Where is the restroom?",
+      "translated": "¿Dónde está el baño?",
+      "phonetic": "DON-deh es-TAH el BAH-nyoh",
+      "context_tip": "A common way to ask for a restroom."
+    },
+    {
+      "id": "mx_phrase_08",
+      "category": "Getting around",
+      "english": "Where is the bus station?",
+      "translated": "¿Dónde está la estación de autobuses?",
+      "phonetic": "DON-deh es-TAH lah es-tah-SYON deh ow-toh-BOO-ses",
+      "context_tip": "Show the destination name on a map if you need a specific station."
+    },
+    {
+      "id": "mx_phrase_09",
+      "category": "Getting around",
+      "english": "Can you help me?",
+      "translated": "¿Me puede ayudar?",
+      "phonetic": "meh PWEH-deh ah-yoo-DAR",
+      "context_tip": "Polite request for assistance."
+    },
+    {
+      "id": "mx_phrase_10",
+      "category": "Safety",
+      "english": "I need a doctor",
+      "translated": "Necesito un médico",
+      "phonetic": "neh-seh-SEE-toh oon MEH-dee-koh",
+      "context_tip": "If it is an emergency, call 911 and state your location."
+    },
+    {
+      "id": "mx_phrase_11",
+      "category": "Dining",
+      "english": "I am allergic to…",
+      "translated": "Soy alérgico/alérgica a…",
+      "phonetic": "soy ah-LER-hee-koh / ah-LER-hee-kah ah",
+      "context_tip": "Choose the ending that fits your wording and name the allergen; confirm cross-contact with staff."
+    },
+    {
+      "id": "mx_phrase_12",
+      "category": "Dining",
+      "english": "Is this spicy?",
+      "translated": "¿Esto pica?",
+      "phonetic": "ES-toh PEE-kah",
+      "context_tip": "Ask about chile or heat before ordering."
+    }
+  ],
+  "quizzes": [
+    {
+      "id": "mexico_travel_quiz_v1",
+      "title": "Mexico Places, Food & Travel Basics",
+      "difficulty": "medium",
+      "questions": [
+        {
+          "id": "mx_q01",
+          "question": "What is Mexico's national emergency number?",
+          "options": [
+            "911",
+            "112",
+            "999",
+            "311"
+          ],
+          "correct_index": 0,
+          "explanation": "Mexico's government identifies 911 as the single national emergency number."
+        },
+        {
+          "id": "mx_q02",
+          "question": "Which site is paired with the Historic Centre of Oaxaca on UNESCO's list?",
+          "options": [
+            "Teotihuacan",
+            "Monte Albán",
+            "Palenque",
+            "Chichén Itzá"
+          ],
+          "correct_index": 1,
+          "explanation": "The UNESCO property includes the historic centre of Oaxaca and archaeological site of Monte Albán."
+        },
+        {
+          "id": "mx_q03",
+          "question": "Which archaeological city is in the Valley of Mexico?",
+          "options": [
+            "Palenque",
+            "Guanajuato",
+            "Teotihuacan",
+            "Xochimilco"
+          ],
+          "correct_index": 2,
+          "explanation": "Teotihuacan is a pre-Hispanic city in the Valley of Mexico."
+        },
+        {
+          "id": "mx_q04",
+          "question": "Which dish is associated with Puebla and made with a walnut sauce in many recipes?",
+          "options": [
+            "Aguachile",
+            "Tlayuda",
+            "Cochinita pibil",
+            "Chiles en nogada"
+          ],
+          "correct_index": 3,
+          "explanation": "Chiles en nogada is a Puebla-associated dish; recipes can vary and commonly include walnut sauce."
+        },
+        {
+          "id": "mx_q05",
+          "question": "What is a tamal commonly made from?",
+          "options": [
+            "Masa wrapped in leaves and steamed",
+            "Pasta baked with cheese",
+            "Raw fish cured in vinegar",
+            "Rice rolled in seaweed"
+          ],
+          "correct_index": 0,
+          "explanation": "Tamales commonly use masa with varied fillings, wrapped in plant leaves and steamed."
+        },
+        {
+          "id": "mx_q06",
+          "question": "Which region is closely associated with cochinita pibil?",
+          "options": [
+            "Oaxaca",
+            "Yucatán",
+            "Puebla",
+            "Chiapas"
+          ],
+          "correct_index": 1,
+          "explanation": "Cochinita pibil is associated with Yucatán; preparation differs among cooks."
+        },
+        {
+          "id": "mx_q07",
+          "question": "Which statement about Mexico's travel phrases is most accurate?",
+          "options": [
+            "One local language is used by everyone",
+            "English is the only official travel language",
+            "Spanish is widely used, and many Indigenous languages are also spoken",
+            "Every region uses identical local expressions"
+          ],
+          "correct_index": 2,
+          "explanation": "Mexico is multilingual; this pack's phrases are general Mexican Spanish, not a guide to all local languages."
+        },
+        {
+          "id": "mx_q08",
+          "question": "Which place is a protected coastal reserve in Quintana Roo?",
+          "options": [
+            "Puebla",
+            "Monte Albán",
+            "Guanajuato",
+            "Sian Ka'an"
+          ],
+          "correct_index": 3,
+          "explanation": "Sian Ka'an is a UNESCO-listed protected natural area in Quintana Roo."
+        },
+        {
+          "id": "mx_q09",
+          "question": "Which food is a seafood dish associated with Sinaloa?",
+          "options": [
+            "Aguachile",
+            "Pan de muerto",
+            "Mole poblano",
+            "Carnitas"
+          ],
+          "correct_index": 0,
+          "explanation": "Aguachile is associated with Sinaloa and is prepared in varied seafood recipes."
+        },
+        {
+          "id": "mx_q10",
+          "question": "Before visiting an archaeological zone, what should you do?",
+          "options": [
+            "Assume climbing is allowed",
+            "Check current INAH access rules and follow barriers",
+            "Use an old ticket screenshot",
+            "Ignore posted conservation signs"
+          ],
+          "correct_index": 1,
+          "explanation": "Entry and conservation rules can change; check INAH or the site's official operator."
+        },
+        {
+          "id": "mx_q11",
+          "question": "What is a tlayuda associated with?",
+          "options": [
+            "Chiapas",
+            "Yucatán",
+            "Oaxaca",
+            "Baja California"
+          ],
+          "correct_index": 2,
+          "explanation": "Tlayudas are associated with Oaxacan cuisine, with toppings varying by cook."
+        },
+        {
+          "id": "mx_q12",
+          "question": "Why should travelers ask about food ingredients?",
+          "options": [
+            "A translation removes cross-contact risk",
+            "All food has the same ingredients nationwide",
+            "A dish name guarantees it is vegetarian",
+            "Recipes and allergens can vary by vendor"
+          ],
+          "correct_index": 3,
+          "explanation": "Recipes and preparation vary; travelers with dietary needs should confirm ingredients and cross-contact directly."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "id": "mx_fact_01",
+      "topic": "Heritage",
+      "fact": "UNESCO lists the Historic Centre of Mexico City and Xochimilco as one World Heritage property."
+    },
+    {
+      "id": "mx_fact_02",
+      "topic": "Heritage",
+      "fact": "The UNESCO-listed Oaxaca property includes the city's historic centre and Monte Albán archaeological site."
+    },
+    {
+      "id": "mx_fact_03",
+      "topic": "Heritage",
+      "fact": "Teotihuacan, Palenque and Chichén Itzá are among Mexico's UNESCO-listed archaeological properties."
+    },
+    {
+      "id": "mx_fact_04",
+      "topic": "Food",
+      "fact": "Mexican regional dishes use diverse ingredients and recipes; corn is central to many traditional foods."
+    },
+    {
+      "id": "mx_fact_05",
+      "topic": "Food",
+      "fact": "Tamales have many regional variations in fillings, leaf wrappers and preparation."
+    },
+    {
+      "id": "mx_fact_06",
+      "topic": "Food",
+      "fact": "Aguachile is associated with Sinaloa, while cochinita pibil is associated with Yucatán."
+    },
+    {
+      "id": "mx_fact_07",
+      "topic": "Nature",
+      "fact": "Sian Ka'an is a protected natural area on the Caribbean coast of Quintana Roo."
+    },
+    {
+      "id": "mx_fact_08",
+      "topic": "Travel",
+      "fact": "Mexico spans multiple time zones; check local time for each destination and date."
+    }
+  ],
+  "hotels": [
+    {
+      "id": "mx_stay_centro",
+      "name": "Centro Histórico area guide",
+      "neighborhood": "Mexico City",
+      "tier": "Area guide",
+      "price_night": "Compare current rates with booking providers",
+      "rating": null,
+      "airport_distance": "Route and journey time depend on traffic and transit service",
+      "nearest_transit": "Check current Metro, Metrobús and other official transit information",
+      "description": "A central base for historic sites, museums and transit connections.",
+      "tips": "Compare your planned neighborhoods and arrival route; confirm current accommodation details directly."
+    },
+    {
+      "id": "mx_stay_oaxaca",
+      "name": "Centro area guide",
+      "neighborhood": "Oaxaca de Juárez",
+      "tier": "Area guide",
+      "price_night": "Compare current rates with booking providers",
+      "rating": null,
+      "airport_distance": "Confirm current route and travel time",
+      "nearest_transit": "Local connections vary; check with your accommodation and transport operator",
+      "description": "A walkable starting area for the historic centre and regional food markets.",
+      "tips": "Check noise, accessibility, seasonal availability and transport for any property before booking."
+    },
+    {
+      "id": "mx_stay_puebla",
+      "name": "Centro Histórico area guide",
+      "neighborhood": "Puebla",
+      "tier": "Area guide",
+      "price_night": "Compare current rates with booking providers",
+      "rating": null,
+      "airport_distance": "Confirm current route and travel time",
+      "nearest_transit": "Check current city transit and intercity connections",
+      "description": "An area guide for visitors interested in Puebla's historic centre and cuisine.",
+      "tips": "Compare the location with your itinerary and verify provider rates and availability."
+    },
+    {
+      "id": "mx_stay_merida",
+      "name": "Centro area guide",
+      "neighborhood": "Mérida, Yucatán",
+      "tier": "Area guide",
+      "price_night": "Compare current rates with booking providers",
+      "rating": null,
+      "airport_distance": "Confirm current route and travel time",
+      "nearest_transit": "Check current city transport and onward routes to archaeological sites",
+      "description": "A possible base for Mérida's historic centre and day trips around Yucatán.",
+      "tips": "Distances can be long; check current transport and tour arrangements before booking."
+    }
+  ],
+  "airports": [
+    {
+      "id": "mx_airport_mex",
+      "name": "Mexico City International Airport",
+      "code": "MEX",
+      "distance_to_center": "Route, terminal and traffic affect journey time; check a current map.",
+      "express_train": "Check current airport and city transit operator information for available connections.",
+      "taxi_estimate": "Use authorized airport taxi services or licensed ride providers; confirm current pricing before travel.",
+      "arrival_tips": "Confirm your terminal, onward route and current airport notices before departure."
+    },
+    {
+      "id": "mx_airport_cun",
+      "name": "Cancún International Airport",
+      "code": "CUN",
+      "distance_to_center": "Journey time varies by destination in the Cancún and Riviera Maya region.",
+      "express_train": "Check current airport and regional transport operator information for available services.",
+      "taxi_estimate": "Use authorized airport transport and confirm the destination and fare before boarding.",
+      "arrival_tips": "Cancún is a regional gateway; compare official bus, transfer and licensed transport options for your exact destination."
+    },
+    {
+      "id": "mx_airport_gdl",
+      "name": "Guadalajara International Airport",
+      "code": "GDL",
+      "distance_to_center": "Journey time varies with traffic and destination.",
+      "express_train": "Check current airport and city operator information for available transit connections.",
+      "taxi_estimate": "Use authorized airport transport or licensed providers; check current fare information.",
+      "arrival_tips": "Confirm your terminal and route before setting off; current services and traffic may affect travel."
+    }
+  ],
+  "content_sources": [
+    {
+      "id": "unesco_mexico_city",
+      "title": "UNESCO: Historic Centre of Mexico City and Xochimilco",
+      "url": "https://whc.unesco.org/en/list/412",
+      "checked_on": "2026-12-09"
+    },
+    {
+      "id": "unesco_teotihuacan",
+      "title": "UNESCO World Heritage List: Mexico properties",
+      "url": "https://whc.unesco.org/en/statesparties/mx",
+      "checked_on": "2026-12-09"
+    },
+    {
+      "id": "unesco_oaxaca",
+      "title": "UNESCO: Historic Centre of Oaxaca and Archaeological Site of Monte Albán",
+      "url": "https://whc.unesco.org/en/list/415",
+      "checked_on": "2026-12-09"
+    },
+    {
+      "id": "unesco_puebla",
+      "title": "UNESCO World Heritage List: Mexico properties",
+      "url": "https://whc.unesco.org/en/statesparties/mx",
+      "checked_on": "2026-12-09"
+    },
+    {
+      "id": "unesco_palenque",
+      "title": "UNESCO World Heritage List: Mexico properties",
+      "url": "https://whc.unesco.org/en/statesparties/mx",
+      "checked_on": "2026-12-09"
+    },
+    {
+      "id": "unesco_chichen",
+      "title": "UNESCO World Heritage List: Mexico properties",
+      "url": "https://whc.unesco.org/en/statesparties/mx",
+      "checked_on": "2026-12-09"
+    },
+    {
+      "id": "unesco_sian_kaan",
+      "title": "UNESCO World Heritage List: Mexico properties",
+      "url": "https://whc.unesco.org/en/statesparties/mx",
+      "checked_on": "2026-12-09"
+    },
+    {
+      "id": "unesco_guanajuato",
+      "title": "UNESCO World Heritage List: Mexico properties",
+      "url": "https://whc.unesco.org/en/statesparties/mx",
+      "checked_on": "2026-12-09"
+    },
+    {
+      "id": "unesco_san_miguel",
+      "title": "UNESCO World Heritage List: Mexico properties",
+      "url": "https://whc.unesco.org/en/statesparties/mx",
+      "checked_on": "2026-12-09"
+    },
+    {
+      "id": "inah_sites",
+      "title": "INAH: Archaeological Sites",
+      "url": "https://lugares.inah.gob.mx/en/zonas-arqueologicas",
+      "checked_on": "2026-12-09"
+    },
+    {
+      "id": "mexico_cuisine",
+      "title": "Mexico Agriculture Ministry: Nuestra cocina, nuestra identidad",
+      "url": "https://www.gob.mx/agricultura/es/articulos/nuestra-cocina-nuestra-identidad",
+      "checked_on": "2026-12-09"
+    },
+    {
+      "id": "mexico_emergency",
+      "title": "Mexico Government: What is the 9-1-1 emergency number?",
+      "url": "https://www.gob.mx/911/articulos/que-es-el-911emergencias?idiom=es",
+      "checked_on": "2026-12-09"
+    },
+    {
+      "id": "image_historic_centre_mexico_city",
+      "title": "Wikimedia Commons image: 15-07-12-Mexico-D-F-RalfR-N3S 9012.jpg",
+      "publisher": "Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:15-07-12-Mexico-D-F-RalfR-N3S_9012.jpg",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "image_tacos",
+      "title": "Wikimedia Commons image: Tacos 2.jpg",
+      "publisher": "Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:Tacos_2.jpg",
+      "checked_on": "2026-12-10"
+    }
+  ]
+}

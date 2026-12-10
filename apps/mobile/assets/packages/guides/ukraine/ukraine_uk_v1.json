@@ -1,0 +1,734 @@
+{
+  "manifest": {
+    "package_id": "ukraine_uk_v1",
+    "destination_id": "ukraine",
+    "name": "Ukraine",
+    "country": "Ukraine",
+    "region": null,
+    "coverage_scope": "country",
+    "version": 3,
+    "schema_version": "1.0.0",
+    "created_at": "2026-12-10T00:00:00Z",
+    "size_bytes": 139264,
+    "checksum_sha256": "fd91c5b63f87874e7eca7c35b78903f636887f00290a0876abbcd4172a55d7f4",
+    "checksum_file": "ukraine_uk_v1.sqlite",
+    "capabilities": {
+      "offline_fts": true,
+      "offline_maps": true,
+      "audio_phrases": false
+    },
+    "content_license": "CC BY-SA 4.0 for reused Wikivoyage text; see content_sources for attribution and history links."
+  },
+  "overview": {
+    "tagline": "Ukraine: country-wide travel guide",
+    "summary": "Ukraine ( Ukrainian : Україна , Ukraïna ) is a country in Eastern Europe , the largest country entirely within Europe, with a very rich culture and history. Ukraine has a range of great attractions to offer. The country's main draws include some great and quintessentially Slavic cities, impressive cultural heritage, and, of course, top-class natural areas",
+    "currency": {
+      "name": "Hryvnia",
+      "code": "UAH",
+      "symbol": "—",
+      "tipping_culture": "Tipping customs vary by service and region; check the bill and ask locally."
+    },
+    "language": "Ukrainian",
+    "timezone": "UTC+02:00",
+    "emergency_numbers": {},
+    "cultural_dos_and_donts": {
+      "dos": [
+        "Holodomor (a 1930s famine caused by Soviet policies) — most Ukrainian families have relatives among the millions who starved to death. The event is regarded by Ukrainians as a genocide and is still an open wound in Ukraine's national consciousness. Denying",
+        "Referring to World War II as the \"Great Patriotic War\", as it is referred to in Russia, is illegal in Ukraine",
+        "Although Stepan Bandera and the OUN are denounced in Russia and Poland for being Nazi collaborators who committed genocides of ethnic minorities during World War II , they are venerated by some Ukrainians as national heroes for their role in fighting for",
+        "Amongst Crimean Tatar neighbourhoods or communities in Crimea, Kherson oblast, or in major Ukrainian cities, it is not a good idea to make any mentions to Soviet rule or Stalin; many Crimean Tatar families were broken up, deported to Central Asia, or murdered"
+      ],
+      "donts": [
+        "Russian is often regarded as the \"language of the aggressor\" in Ukraine and some universities have completely banned the use of it. Be mindful of speaking it in public. If you speak both English and Russian but not Ukrainian, it will be appreciated to start",
+        "Do not refer to Ukrainian towns and places by their Russian names ; this may be regarded as intentionally offensive",
+        "Be sensitive to the country's situation . Offer sympathy and support when the opportunity arises; Ukrainians will appreciate it",
+        "Historiographical disputes between Russia and Ukraine are a sensitive issue, and Ukrainians often accuse Russians of appropriating their history. The Ukrainian view is that Kyivan Rus is part of Ukrainian history, and Russia has no right to claim it as part"
+      ]
+    }
+  },
+  "landmarks": [
+    {
+      "id": "kyiv",
+      "name": "Kyiv",
+      "category": "City in the country guide",
+      "neighborhood": "Ukraine",
+      "description": "(Київ) – the capital and most populous city of Ukraine, with nearly 3 million residents. It has world-famous Orthodox and Baroque architecture, as well as beautiful, leafy hills",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Ukraine",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 50.45,
+        "lng": 30.523333
+      },
+      "image_asset": "assets/packages/guides/ukraine/images/kyiv.webp",
+      "image_author": "Francisco Anzola",
+      "image_license": "CC BY 3.0",
+      "image_license_url": "https://creativecommons.org/licenses/by/3.0",
+      "image_source_url": "https://commons.wikimedia.org/wiki/File:Kyiv_(234807751).jpeg",
+      "image_credit": "Francisco Anzola, CC BY 3.0; “Kyiv (234807751).jpeg” — https://commons.wikimedia.org/wiki/File:Kyiv_(234807751).jpeg; license: https://creativecommons.org/licenses/by/3.0"
+    },
+    {
+      "id": "lviv",
+      "name": "Lviv",
+      "category": "City in the country guide",
+      "neighborhood": "Ukraine",
+      "description": "(Львів) – one of the main cultural centres of Ukraine and a Ukrainian language hotspot. It used to be a part of Poland until 1939",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Ukraine",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 49.83,
+        "lng": 24.014167
+      }
+    },
+    {
+      "id": "chernihiv",
+      "name": "Chernihiv",
+      "category": "City in the country guide",
+      "neighborhood": "Ukraine",
+      "description": "(Чернігів) – ancient city of Kyivan Rus', one of the oldest cities in Ukraine, has lots of medieval architecture",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Ukraine",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 51.5,
+        "lng": 31.3
+      }
+    },
+    {
+      "id": "chernivtsi",
+      "name": "Chernivtsi",
+      "category": "City in the country guide",
+      "neighborhood": "Ukraine",
+      "description": "(Чернівці) – the capital of Bukovina offers a Balkan atmosphere mixed with fine classical Habsburg architecture",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Ukraine",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 48.3,
+        "lng": 25.933333
+      }
+    },
+    {
+      "id": "dnipro",
+      "name": "Dnipro",
+      "category": "City in the country guide",
+      "neighborhood": "Ukraine",
+      "description": "(Дніпро) – the highlight is the mile long promenade on the Dnipro River",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Ukraine",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 48.45,
+        "lng": 34.983333
+      }
+    },
+    {
+      "id": "kamianets_podilskyi",
+      "name": "Kamianets-Podilskyi",
+      "category": "City in the country guide",
+      "neighborhood": "Ukraine",
+      "description": "(Кам’янець-Подільський) – ancient city-fortress",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Ukraine",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 48.6833,
+        "lng": 26.5833
+      }
+    },
+    {
+      "id": "kharkiv",
+      "name": "Kharkiv",
+      "category": "City in the country guide",
+      "neighborhood": "Ukraine",
+      "description": "(Харків) – The former capital of Ukraine and Ukraine's second largest city. Sadly, much of the city has been completely destroyed by the Russian military",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Ukraine",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 50.004444,
+        "lng": 36.231389
+      }
+    },
+    {
+      "id": "odesa",
+      "name": "Odesa",
+      "category": "City in the country guide",
+      "neighborhood": "Ukraine",
+      "description": "(Одеса) – a beautiful harbour city on the Black Sea with a mixture of different cultures",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Ukraine",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 46.485722,
+        "lng": 30.743444
+      }
+    },
+    {
+      "id": "uman",
+      "name": "Uman",
+      "category": "City in the country guide",
+      "neighborhood": "Ukraine",
+      "description": "(Умань) – city in central Ukraine with the famous Sofiyivka Park",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Ukraine",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 48.75,
+        "lng": 30.2166
+      }
+    },
+    {
+      "id": "carpathians",
+      "name": "Carpathians",
+      "category": "Region in the country guide",
+      "neighborhood": "Ukraine",
+      "description": "Carpathians is listed as a destination in the country guide. Check current local visitor information before traveling.",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Ukraine",
+        "region",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 47,
+        "lng": 25.5
+      }
+    },
+    {
+      "id": "chernobyl",
+      "name": "Chernobyl",
+      "category": "Region in the country guide",
+      "neighborhood": "Ukraine",
+      "description": "(Чорнобиль, Chornobyl ) – tour the site of the 1986 nuclear disaster",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Ukraine",
+        "region",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 51.272222,
+        "lng": 30.224167
+      }
+    },
+    {
+      "id": "wooden_tserkvas_of_the_carpathian_region",
+      "name": "Wooden tserkvas of the Carpathian region",
+      "category": "Region in the country guide",
+      "neighborhood": "Ukraine",
+      "description": "Orthodox churches",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Ukraine",
+        "region",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 49.347736,
+        "lng": 23.499667
+      }
+    }
+  ],
+  "foods": [
+    {
+      "id": "item",
+      "name": "солянка",
+      "category": "Local food",
+      "description": "Traditional Ukrainian cuisine is quite tasty, with some similarities to Polish and other Eastern European and Central European cuisines. It uses a lot of fat ingredients, especially in festive dishes. Traditional dishes include \"salo\" (salted lard) and soups like \"solianka\" ( in Ukrainian, meat soup) or \"borshch\" ( борщ in Ukrainian) a soup made of red beets and typically garnished with some sour cream. Western",
+      "where_to_try": "Look for солянка at restaurants and markets in Ukraine; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country",
+      "image_asset": "assets/packages/guides/ukraine/images/item.webp",
+      "image_author": "Pannet",
+      "image_license": "CC BY-SA 4.0",
+      "image_license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "image_source_url": "https://commons.wikimedia.org/wiki/File:%D0%A1%D0%BE%D0%BB%D1%8F%D0%BD%D0%BA%D0%B0_%D0%BC%D1%8F%D1%81%D0%BD%D0%B0%D1%8F_02.jpg",
+      "image_credit": "Pannet, CC BY-SA 4.0; “Солянка мясная 02.jpg” — https://commons.wikimedia.org/wiki/File:%D0%A1%D0%BE%D0%BB%D1%8F%D0%BD%D0%BA%D0%B0_%D0%BC%D1%8F%D1%81%D0%BD%D0%B0%D1%8F_02.jpg; license: https://creativecommons.org/licenses/by-sa/4.0"
+    },
+    {
+      "id": "polish",
+      "name": "Polish",
+      "category": "Local food",
+      "description": "Traditional Ukrainian cuisine is quite tasty, with some similarities to and other Eastern European and Central European cuisines. It uses a lot of fat ingredients, especially in festive dishes. Traditional dishes include \"salo\" (salted lard) and soups like \"solianka\" ( солянка in Ukrainian, meat soup) or \"borshch\" ( борщ in Ukrainian) a soup made of red beets and typically garnished with some sour cream. Western",
+      "where_to_try": "Look for Polish at restaurants and markets in Ukraine; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "radziwi_chronicle",
+      "name": "Radziwiłł Chronicle",
+      "category": "Local food",
+      "description": "Radziwiłł Chronicle is listed as a local food in the cited cuisine reference. Recipes and ingredients vary by region and cook.",
+      "where_to_try": "Ask at local restaurants or markets; availability varies by region and season.",
+      "dietary_notes": "Ingredients and cross-contact vary by recipe and venue. Ask staff about allergens and preparation.",
+      "source_id": "wikipedia_cuisine"
+    },
+    {
+      "id": "eneida",
+      "name": "Eneida",
+      "category": "Local food",
+      "description": "Eneida is listed as a local food in the cited cuisine reference. Recipes and ingredients vary by region and cook.",
+      "where_to_try": "Ask at local restaurants or markets; availability varies by region and season.",
+      "dietary_notes": "Ingredients and cross-contact vary by recipe and venue. Ask staff about allergens and preparation.",
+      "source_id": "wikipedia_cuisine"
+    },
+    {
+      "id": "avdiivka",
+      "name": "Avdiivka",
+      "category": "Local food",
+      "description": "Avdiivka is listed as a local food in the cited cuisine reference. Recipes and ingredients vary by region and cook.",
+      "where_to_try": "Ask at local restaurants or markets; availability varies by region and season.",
+      "dietary_notes": "Ingredients and cross-contact vary by recipe and venue. Ask staff about allergens and preparation.",
+      "source_id": "wikipedia_cuisine"
+    },
+    {
+      "id": "borscht",
+      "name": "Borscht",
+      "category": "Local food",
+      "description": "Borscht is listed as a local food in the cited cuisine reference. Recipes and ingredients vary by region and cook.",
+      "where_to_try": "Ask at local restaurants or markets; availability varies by region and season.",
+      "dietary_notes": "Ingredients and cross-contact vary by recipe and venue. Ask staff about allergens and preparation.",
+      "source_id": "wikipedia_cuisine"
+    },
+    {
+      "id": "elderberries",
+      "name": "elderberries",
+      "category": "Local food",
+      "description": "elderberries is listed as a local food in the cited cuisine reference. Recipes and ingredients vary by region and cook.",
+      "where_to_try": "Ask at local restaurants or markets; availability varies by region and season.",
+      "dietary_notes": "Ingredients and cross-contact vary by recipe and venue. Ask staff about allergens and preparation.",
+      "source_id": "wikipedia_cuisine"
+    },
+    {
+      "id": "iberek",
+      "name": "Çiberek",
+      "category": "Local food",
+      "description": "Çiberek is listed as a local food in the cited cuisine reference. Recipes and ingredients vary by region and cook.",
+      "where_to_try": "Ask at local restaurants or markets; availability varies by region and season.",
+      "dietary_notes": "Ingredients and cross-contact vary by recipe and venue. Ask staff about allergens and preparation.",
+      "source_id": "wikipedia_cuisine"
+    }
+  ],
+  "phrases": [
+    {
+      "id": "phrase_leave_me_alone",
+      "category": "Problems",
+      "english": "Leave me alone",
+      "translated": "Лиши мене в спокої.",
+      "phonetic": "li-SHIH meh-NEH v SPOH-koh-yee",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_don_t_touch_me",
+      "category": "Problems",
+      "english": "Don't touch me!",
+      "translated": "Не чіпай мене!",
+      "phonetic": "neh chee-PAI meh-NEH",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_i_ll_call_the_police",
+      "category": "Problems",
+      "english": "I'll call the police",
+      "translated": "Я зараз викличу поліцію.",
+      "phonetic": "yah ZAH-rahz VI-kli-choo poo-LEE-tsee-yoo",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_stop_thief",
+      "category": "Problems",
+      "english": "Stop! Thief!",
+      "translated": "Стій! Злодій!",
+      "phonetic": "STEEH! ZLO-deeh!",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_i_need_your_help",
+      "category": "Problems",
+      "english": "I need your help",
+      "translated": "Допоможіть мені, будь ласка.",
+      "phonetic": "do-po-mo-ZHEET meh-NEE, bood-LA-ska",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_it_s_an_emergency",
+      "category": "Problems",
+      "english": "It's an emergency",
+      "translated": "Це дуже терміново.",
+      "phonetic": "tse DOO-zhe ter-mee-NO-vo",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_i_m_lost",
+      "category": "Problems",
+      "english": "I'm lost",
+      "translated": "Я загубився/загубилася.. ( yah za-hoo-BI-vsyah ) [if you are male/female]",
+      "phonetic": "yah za-hoo-BI-vsyah",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_i_lost_my_bag",
+      "category": "Problems",
+      "english": "I lost my bag",
+      "translated": "Я загубив/загубила свої речі. ( yah za-hoo-BIV / za-hoo-BI-la svoh-YEE REH-chee ) [if you are male/female]",
+      "phonetic": "yah za-hoo-BIV / za-hoo-BI-la svoh-YEE REH-chee",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_i_lost_my_wallet",
+      "category": "Problems",
+      "english": "I lost my wallet",
+      "translated": "Я загубив/загубила свій гаманець. ( yah za-hoo-BIV / za-hoo-BI-la sviy ha-ma-NETS ) [if you are male/female]",
+      "phonetic": "yah za-hoo-BIV / za-hoo-BI-la sviy ha-ma-NETS",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_i_m_sick",
+      "category": "Problems",
+      "english": "I'm sick",
+      "translated": "Я захворів/захворіла. ( yah za-KHVO-riv / za-KHVO-ri-la ) [if you are male/female]",
+      "phonetic": "yah za-KHVO-riv / za-KHVO-ri-la",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_i_ve_been_injured",
+      "category": "Problems",
+      "english": "I've been injured",
+      "translated": "Мене було поранено.",
+      "phonetic": "me-NE boo-LO po-RA-ne-no",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_i_need_a_doctor",
+      "category": "Problems",
+      "english": "I need a doctor",
+      "translated": "Мені потрібен лікар.",
+      "phonetic": "me-NEE po-TREE-ben LEE-kar",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    }
+  ],
+  "quizzes": [
+    {
+      "id": "ukraine_country_quiz_v1",
+      "title": "Ukraine Places and Phrases Quiz",
+      "difficulty": "easy",
+      "questions": [
+        {
+          "id": "ukraine_q01",
+          "question": "Which destination is described this way: (Київ) – the capital and most populous city of Ukraine, with nearly 3 million residents. It has world-famous Orthodox and Baroque architecture, as well as beautiful, leafy hills",
+          "options": [
+            "Kyiv",
+            "Lviv",
+            "Chernihiv",
+            "Chernivtsi"
+          ],
+          "correct_index": 0,
+          "explanation": "Kyiv: (Київ) – the capital and most populous city of Ukraine, with nearly 3 million residents. It has world-famous Orthodox and Baroque architecture, as well as beautiful, leafy hills"
+        },
+        {
+          "id": "ukraine_q02",
+          "question": "Which destination is described this way: (Львів) – one of the main cultural centres of Ukraine and a Ukrainian language hotspot. It used to be a part of Poland until 1939",
+          "options": [
+            "Chernivtsi",
+            "Lviv",
+            "Dnipro",
+            "Kamianets-Podilskyi"
+          ],
+          "correct_index": 1,
+          "explanation": "Lviv: (Львів) – one of the main cultural centres of Ukraine and a Ukrainian language hotspot. It used to be a part of Poland until 1939"
+        },
+        {
+          "id": "ukraine_q03",
+          "question": "Which destination is described this way: (Чернігів) – ancient city of Kyivan Rus', one of the oldest cities in Ukraine, has lots of medieval architecture",
+          "options": [
+            "Chernivtsi",
+            "Kamianets-Podilskyi",
+            "Chernihiv",
+            "Kharkiv"
+          ],
+          "correct_index": 2,
+          "explanation": "Chernihiv: (Чернігів) – ancient city of Kyivan Rus', one of the oldest cities in Ukraine, has lots of medieval architecture"
+        },
+        {
+          "id": "ukraine_q04",
+          "question": "Which destination is described this way: (Чернівці) – the capital of Bukovina offers a Balkan atmosphere mixed with fine classical Habsburg architecture",
+          "options": [
+            "Dnipro",
+            "Kamianets-Podilskyi",
+            "Odesa",
+            "Chernivtsi"
+          ],
+          "correct_index": 3,
+          "explanation": "Chernivtsi: (Чернівці) – the capital of Bukovina offers a Balkan atmosphere mixed with fine classical Habsburg architecture"
+        },
+        {
+          "id": "ukraine_q05",
+          "question": "Which destination is described this way: (Дніпро) – the highlight is the mile long promenade on the Dnipro River",
+          "options": [
+            "Dnipro",
+            "Kamianets-Podilskyi",
+            "Kharkiv",
+            "Odesa"
+          ],
+          "correct_index": 0,
+          "explanation": "Dnipro: (Дніпро) – the highlight is the mile long promenade on the Dnipro River"
+        },
+        {
+          "id": "ukraine_q06",
+          "question": "Which destination is described this way: (Кам’янець-Подільський) – ancient city-fortress",
+          "options": [
+            "Odesa",
+            "Kamianets-Podilskyi",
+            "Uman",
+            "Carpathians"
+          ],
+          "correct_index": 1,
+          "explanation": "Kamianets-Podilskyi: (Кам’янець-Подільський) – ancient city-fortress"
+        },
+        {
+          "id": "ukraine_q07",
+          "question": "Which destination is described this way: (Харків) – The former capital of Ukraine and Ukraine's second largest city. Sadly, much of the city has been completely destroyed by the Russian military",
+          "options": [
+            "Odesa",
+            "Carpathians",
+            "Kharkiv",
+            "Chernobyl"
+          ],
+          "correct_index": 2,
+          "explanation": "Kharkiv: (Харків) – The former capital of Ukraine and Ukraine's second largest city. Sadly, much of the city has been completely destroyed by the Russian military"
+        },
+        {
+          "id": "ukraine_q08",
+          "question": "Which destination is described this way: (Одеса) – a beautiful harbour city on the Black Sea with a mixture of different cultures",
+          "options": [
+            "Uman",
+            "Carpathians",
+            "Wooden tserkvas of the Carpathian region",
+            "Odesa"
+          ],
+          "correct_index": 3,
+          "explanation": "Odesa: (Одеса) – a beautiful harbour city on the Black Sea with a mixture of different cultures"
+        },
+        {
+          "id": "ukraine_q09",
+          "question": "Which destination is described this way: (Умань) – city in central Ukraine with the famous Sofiyivka Park",
+          "options": [
+            "Uman",
+            "Carpathians",
+            "Chernobyl",
+            "Wooden tserkvas of the Carpathian region"
+          ],
+          "correct_index": 0,
+          "explanation": "Uman: (Умань) – city in central Ukraine with the famous Sofiyivka Park"
+        },
+        {
+          "id": "ukraine_q10",
+          "question": "Which destination is described this way: Carpathians is listed as a destination in the country guide. Check current local visitor information before traveling.",
+          "options": [
+            "Wooden tserkvas of the Carpathian region",
+            "Carpathians",
+            "Kyiv",
+            "Lviv"
+          ],
+          "correct_index": 1,
+          "explanation": "Carpathians: Carpathians is listed as a destination in the country guide. Check current local visitor information before traveling."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "id": "fact_01",
+      "topic": "Country context",
+      "fact": "Ukraine possesses fertile farmlands, a well-developed industrial base, and a well-developed educational system"
+    },
+    {
+      "id": "fact_02",
+      "topic": "Country context",
+      "fact": "As of 2025, Ukrainians love foreign tourists coming and visiting Ukraine. They believe tourists support their economy and have the potential to spread the word about the importance of American-European defence against Russian aggression. Ukrainians don't consider it insensitive or disrespectful for foreign tourists to visit Kyiv or Lviv . Quite the opposite"
+    },
+    {
+      "id": "fact_03",
+      "topic": "Country context",
+      "fact": "Millions of tourists visit Ukraine every year. 2.5 million visited in 2024 alone"
+    },
+    {
+      "id": "fact_04",
+      "topic": "Country context",
+      "fact": "With a land area of 603,550 square kilometres (233,030 sq mi), Ukraine is one of Europe's largest countries (although only 45th globally). It is much larger than metropolitan France . The country has borders with 7 countries ― Russia , Belarus , Moldova , Romania , Hungary , Slovakia , and Poland"
+    },
+    {
+      "id": "fact_05",
+      "topic": "Country context",
+      "fact": "Ukrainian history is long and proud, with the inception of Kyivan Rus (possibly founded by Swedish Vikings ) as one of the most powerful countries in medieval Europe. This state shaped the cultural and religious foundations of modern-day Russia, Ukraine and Belarus. It fell prey to Mongol conquest , and the western half of Ukraine was subsequently conquered from the Mongols by the Grand Duchy of"
+    },
+    {
+      "id": "fact_06",
+      "topic": "Country context",
+      "fact": "Despite a brief, but uncertain, flash of independence at the end of the Russian Empire, after losing the devastating Ukrainian–Soviet War, Ukraine was incorporated into the new USSR after the Russian Civil War in 1922. It suffered through two disastrous genocide famines (1932-33 and 1946) that killed 5 million Ukrainians and brutal fighting during World War II. As a Soviet republic, the Ukrainian"
+    },
+    {
+      "id": "fact_07",
+      "topic": "Country context",
+      "fact": "Increased cultural revival and political freedom by the late 1980s made it possible for Ukraine to declare the Ukrainian language as the only official language. The following year Ukraine declared its sovereignty within the Soviet Union in July 1990 as a prelude to unfolding events in the year to come. The dream of many generations of Ukrainians came true, and Verkhovna Rada (Ukraine's"
+    },
+    {
+      "id": "fact_08",
+      "topic": "Country context",
+      "fact": "Severe economic difficulties, hyperinflation, and oligarchic rule prevailed in the early years following independence. Ukraine was also deeply politically divided, largely along ethnic lines, as western and central Ukraine were predominantly ethnic Ukrainian, and wanted closer ties with the West , while eastern and southern Ukraine were predominantly ethnic Russian, and wanted closer ties with"
+    }
+  ],
+  "hotels": [
+    {
+      "id": "base_kyiv",
+      "name": "Suggested base area: Kyiv",
+      "neighborhood": "Kyiv",
+      "tier": "Area suggestion, not a hotel listing",
+      "price_night": "Rates and availability vary by property; check providers directly.",
+      "description": "Kyiv is one of the guide-listed cities to consider as a base. Compare location, transport and current reviews.",
+      "tips": "Verify current prices and availability with the property or booking provider."
+    },
+    {
+      "id": "base_lviv",
+      "name": "Suggested base area: Lviv",
+      "neighborhood": "Lviv",
+      "tier": "Area suggestion, not a hotel listing",
+      "price_night": "Rates and availability vary by property; check providers directly.",
+      "description": "Lviv is one of the guide-listed cities to consider as a base. Compare location, transport and current reviews.",
+      "tips": "Verify current prices and availability with the property or booking provider."
+    },
+    {
+      "id": "base_chernihiv",
+      "name": "Suggested base area: Chernihiv",
+      "neighborhood": "Chernihiv",
+      "tier": "Area suggestion, not a hotel listing",
+      "price_night": "Rates and availability vary by property; check providers directly.",
+      "description": "Chernihiv is one of the guide-listed cities to consider as a base. Compare location, transport and current reviews.",
+      "tips": "Verify current prices and availability with the property or booking provider."
+    }
+  ],
+  "airports": [],
+  "content_sources": [
+    {
+      "id": "wikivoyage_country",
+      "title": "Wikivoyage: Ukraine country guide and revision history",
+      "publisher": "Wikivoyage contributors",
+      "url": "https://en.wikivoyage.org/wiki/Ukraine",
+      "history_url": "https://en.wikivoyage.org/w/index.php?title=Ukraine&action=history",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "changes_made": "Selected entries and descriptions were shortened and structured into an offline guide.",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "wikivoyage_phrasebook",
+      "title": "Wikivoyage phrasebook: Ukrainian phrasebook",
+      "publisher": "Wikivoyage contributors",
+      "url": "https://en.wikivoyage.org/wiki/Ukrainian_phrasebook",
+      "history_url": "https://en.wikivoyage.org/w/index.php?title=Ukrainian_phrasebook&action=history",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "changes_made": "Selected phrasebook entries were shortened and structured for offline use.",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "image_kyiv",
+      "title": "Wikimedia Commons image: Kyiv (234807751).jpeg",
+      "publisher": "Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:Kyiv_(234807751).jpeg",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "image_item",
+      "title": "Wikimedia Commons image: Солянка мясная 02.jpg",
+      "publisher": "Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:%D0%A1%D0%BE%D0%BB%D1%8F%D0%BD%D0%BA%D0%B0_%D0%BC%D1%8F%D1%81%D0%BD%D0%B0%D1%8F_02.jpg",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "country_metadata_reference",
+      "title": "CountryInfo and pycountry reference data",
+      "publisher": "CountryInfo contributors; pycountry contributors",
+      "url": "https://github.com/porimol/countryinfo",
+      "history_url": "https://github.com/porimol/countryinfo/commits/main",
+      "license": "CountryInfo MIT; ISO reference values from pycountry",
+      "changes_made": "Country currency code, language code and timezone fields copied from packaged reference data; confirm before travel."
+    },
+    {
+      "id": "wikipedia_cuisine",
+      "title": "Wikipedia: Ukrainian cuisine",
+      "publisher": "Wikipedia contributors",
+      "url": "https://en.wikipedia.org/wiki/Ukrainian_cuisine",
+      "history_url": "https://en.wikipedia.org/w/index.php?title=Ukrainian_cuisine&action=history",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "changes_made": "Selected local dish names were structured for the offline guide.",
+      "checked_on": "2026-12-10"
+    }
+  ]
+}

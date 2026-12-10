@@ -1,0 +1,655 @@
+{
+  "manifest": {
+    "package_id": "singapore_sg_v1",
+    "destination_id": "singapore",
+    "name": "Singapore",
+    "country": "Singapore",
+    "region": null,
+    "coverage_scope": "country",
+    "version": 3,
+    "schema_version": "1.0.0",
+    "created_at": "2026-12-10T00:00:00Z",
+    "size_bytes": 122880,
+    "checksum_sha256": "68851caac4aeb77dda26bd7893b640ddf3c713d99bfbae32e8a76cde2dde840d",
+    "checksum_file": "singapore_sg_v1.sqlite",
+    "capabilities": {
+      "offline_fts": true,
+      "offline_maps": true,
+      "audio_phrases": false
+    }
+  },
+  "overview": {
+    "tagline": "Explore Singapore beyond one city, with a country-wide offline guide.",
+    "summary": "A practical country guide to major places, regional food, useful language and cultural context across Singapore.",
+    "currency": {
+      "name": "Singapore dollar",
+      "code": "SGD",
+      "symbol": "S$",
+      "tipping_culture": "Practices vary by service and region; check the bill and ask locally rather than assume a fixed percentage."
+    },
+    "language": "English, Mandarin, Malay and Tamil (official languages)",
+    "timezone": "Singapore Standard Time (UTC+8).",
+    "emergency_numbers": {
+      "police": "999",
+      "ambulance/fire": "995"
+    },
+    "cultural_dos_and_donts": {
+      "dos": [
+        "Queue patiently and keep walkways clear in crowded public places.",
+        "Follow signs and posted rules in public transport and parks.",
+        "Ask before photographing people or religious ceremonies."
+      ],
+      "donts": [
+        "Do not assume one city represents the whole country.",
+        "Do not enter sacred or private areas without permission.",
+        "Do not rely on old opening or transport schedules; confirm locally."
+      ]
+    }
+  },
+  "landmarks": [
+    {
+      "id": "gardens_bay",
+      "name": "Gardens by the Bay",
+      "category": "Cultural and natural destination",
+      "neighborhood": "Marina Bay",
+      "description": "A waterfront horticultural attraction with conservatories, Supertrees and outdoor gardens.",
+      "tips": [
+        "Some conservatories require tickets; check show and opening schedules.",
+        "Opening times, permits and access can change; verify with the official local operator."
+      ],
+      "tags": [
+        "Singapore",
+        "Marina Bay",
+        "travel"
+      ],
+      "source_id": "unesco",
+      "image_asset": "assets/packages/guides/singapore/images/gardens_bay.webp",
+      "image_author": "Uzoma Ozurumba",
+      "image_license": "CC BY-SA 4.0",
+      "image_license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "image_source_url": "https://commons.wikimedia.org/wiki/File:Food_place_at_Gardens_by_the_Bay.jpg",
+      "image_credit": "Uzoma Ozurumba, CC BY-SA 4.0; “Food place at Gardens by the Bay.jpg” — https://commons.wikimedia.org/wiki/File:Food_place_at_Gardens_by_the_Bay.jpg; license: https://creativecommons.org/licenses/by-sa/4.0"
+    },
+    {
+      "id": "botanic_gardens",
+      "name": "Singapore Botanic Gardens",
+      "category": "Cultural and natural destination",
+      "neighborhood": "Tanglin",
+      "description": "A tropical garden with lakes, plant collections and a National Orchid Garden.",
+      "tips": [
+        "Use shade and water on hot days; check admission for paid attractions.",
+        "Opening times, permits and access can change; verify with the official local operator."
+      ],
+      "tags": [
+        "Singapore",
+        "Tanglin",
+        "travel"
+      ],
+      "source_id": "unesco"
+    },
+    {
+      "id": "marina_bay",
+      "name": "Marina Bay",
+      "category": "Cultural and natural destination",
+      "neighborhood": "Downtown Core",
+      "description": "A modern waterfront precinct with skyline walks, cultural venues and civic spaces.",
+      "tips": [
+        "Evening events affect crowds; follow promenade access signs.",
+        "Opening times, permits and access can change; verify with the official local operator."
+      ],
+      "tags": [
+        "Singapore",
+        "Downtown Core",
+        "travel"
+      ],
+      "source_id": "unesco"
+    },
+    {
+      "id": "chinatown",
+      "name": "Chinatown",
+      "category": "Cultural and natural destination",
+      "neighborhood": "Outram",
+      "description": "A historic district with temples, conserved shophouses, markets and food centers.",
+      "tips": [
+        "Visit religious sites respectfully and keep clear of worship areas.",
+        "Opening times, permits and access can change; verify with the official local operator."
+      ],
+      "tags": [
+        "Singapore",
+        "Outram",
+        "travel"
+      ],
+      "source_id": "unesco"
+    },
+    {
+      "id": "little_india",
+      "name": "Little India",
+      "category": "Cultural and natural destination",
+      "neighborhood": "Rochor",
+      "description": "A lively district of temples, shops, street art and South Asian food traditions.",
+      "tips": [
+        "Explore on foot and be considerate in crowded residential streets.",
+        "Opening times, permits and access can change; verify with the official local operator."
+      ],
+      "tags": [
+        "Singapore",
+        "Rochor",
+        "travel"
+      ],
+      "source_id": "unesco"
+    },
+    {
+      "id": "kampong_gelam",
+      "name": "Kampong Gelam",
+      "category": "Cultural and natural destination",
+      "neighborhood": "Rochor",
+      "description": "A Malay-Muslim heritage quarter centered on Sultan Mosque and historic streets.",
+      "tips": [
+        "Dress respectfully when visiting places of worship.",
+        "Opening times, permits and access can change; verify with the official local operator."
+      ],
+      "tags": [
+        "Singapore",
+        "Rochor",
+        "travel"
+      ],
+      "source_id": "unesco"
+    },
+    {
+      "id": "sentosa",
+      "name": "Sentosa Island",
+      "category": "Cultural and natural destination",
+      "neighborhood": "Southern Islands",
+      "description": "An island destination with beaches, attractions, walking routes and coastal views.",
+      "tips": [
+        "Check attraction hours and transport links before crossing.",
+        "Opening times, permits and access can change; verify with the official local operator."
+      ],
+      "tags": [
+        "Singapore",
+        "Southern Islands",
+        "travel"
+      ],
+      "source_id": "unesco"
+    },
+    {
+      "id": "macritchie",
+      "name": "MacRitchie Reservoir",
+      "category": "Cultural and natural destination",
+      "neighborhood": "Central Catchment",
+      "description": "A forested reservoir park with walking trails and a treetop walkway.",
+      "tips": [
+        "Heat and rain can be intense; follow trail closures and wildlife guidance.",
+        "Opening times, permits and access can change; verify with the official local operator."
+      ],
+      "tags": [
+        "Singapore",
+        "Central Catchment",
+        "travel"
+      ],
+      "source_id": "tourism"
+    },
+    {
+      "id": "national_gallery",
+      "name": "National Gallery Singapore",
+      "category": "Cultural and natural destination",
+      "neighborhood": "Civic District",
+      "description": "A museum in former civic buildings presenting Singaporean and Southeast Asian art.",
+      "tips": [
+        "Check exhibitions and entry schedules before visiting.",
+        "Opening times, permits and access can change; verify with the official local operator."
+      ],
+      "tags": [
+        "Singapore",
+        "Civic District",
+        "travel"
+      ],
+      "source_id": "unesco"
+    },
+    {
+      "id": "merlion",
+      "name": "Merlion Park",
+      "category": "Cultural and natural destination",
+      "neighborhood": "Marina Bay",
+      "description": "A waterfront viewpoint featuring Singapore’s symbolic Merlion statue.",
+      "tips": [
+        "The area can be crowded; keep public paths clear.",
+        "Opening times, permits and access can change; verify with the official local operator."
+      ],
+      "tags": [
+        "Singapore",
+        "Marina Bay",
+        "travel"
+      ],
+      "source_id": "unesco"
+    }
+  ],
+  "foods": [
+    {
+      "id": "chicken_rice",
+      "name": "Hainanese chicken rice",
+      "category": "Local food",
+      "description": "Poached or roasted chicken with fragrant rice, sauces and soup.",
+      "where_to_try": "Hawker centers and restaurants.",
+      "dietary_notes": "Contains poultry; sauces may include chili, soy or sesame.",
+      "source_id": "tourism",
+      "image_asset": "assets/packages/guides/singapore/images/chicken_rice.webp",
+      "image_author": "No machine-readable author provided. Terence assumed (based on copyright claims).",
+      "image_license": "CC BY 2.5",
+      "image_license_url": "https://creativecommons.org/licenses/by/2.5",
+      "image_source_url": "https://commons.wikimedia.org/wiki/File:Hainanese_Chicken_Rice.jpg",
+      "image_credit": "No machine-readable author provided. Terence assumed (based on copyright claims)., CC BY 2.5; “Hainanese Chicken Rice.jpg” — https://commons.wikimedia.org/wiki/File:Hainanese_Chicken_Rice.jpg; license: https://creativecommons.org/licenses/by/2.5"
+    },
+    {
+      "id": "chili_crab",
+      "name": "Chilli crab",
+      "category": "Local food",
+      "description": "Crab served in a savory, sweet and spicy sauce, often with fried mantou.",
+      "where_to_try": "Seafood restaurants; check pricing by weight before ordering.",
+      "dietary_notes": "Contains shellfish and often chili.",
+      "source_id": "tourism"
+    },
+    {
+      "id": "laksa",
+      "name": "Laksa",
+      "category": "Local food",
+      "description": "A spiced noodle soup with regional variations, often featuring coconut broth and seafood.",
+      "where_to_try": "Hawker centers and neighborhood shops.",
+      "dietary_notes": "May contain shellfish, fish, peanuts or coconut.",
+      "source_id": "tourism"
+    },
+    {
+      "id": "satay",
+      "name": "Satay",
+      "category": "Local food",
+      "description": "Grilled meat skewers served with peanut sauce, cucumber and rice cakes.",
+      "where_to_try": "Hawker centers and satay streets.",
+      "dietary_notes": "Peanut sauce is standard; ask about cross-contact.",
+      "source_id": "tourism"
+    },
+    {
+      "id": "kaya_toast",
+      "name": "Kaya toast",
+      "category": "Local food",
+      "description": "Toast with coconut-egg jam and butter, often paired with soft-boiled eggs and coffee.",
+      "where_to_try": "Kopitiam coffee shops.",
+      "dietary_notes": "Contains gluten, dairy and egg.",
+      "source_id": "tourism"
+    },
+    {
+      "id": "char_kway_teow",
+      "name": "Char kway teow",
+      "category": "Local food",
+      "description": "Flat rice noodles stir-fried with egg, soy and variable seafood or meat.",
+      "where_to_try": "Hawker centers.",
+      "dietary_notes": "Often contains shellfish, egg, soy and pork.",
+      "source_id": "tourism"
+    },
+    {
+      "id": "roti_prata",
+      "name": "Roti prata",
+      "category": "Local food",
+      "description": "Flaky griddled flatbread served plain or with curry.",
+      "where_to_try": "Indian-Muslim eateries and hawker centers.",
+      "dietary_notes": "Contains wheat; curry ingredients vary.",
+      "source_id": "tourism"
+    },
+    {
+      "id": "ice_kachang",
+      "name": "Ice kachang",
+      "category": "Local food",
+      "description": "Shaved ice with sweet beans, jellies, syrup and varied toppings.",
+      "where_to_try": "Dessert stalls and hawker centers.",
+      "dietary_notes": "Toppings vary and may contain dairy or nuts.",
+      "source_id": "tourism"
+    }
+  ],
+  "phrases": [
+    {
+      "id": "phrase_01",
+      "category": "KOH-pee",
+      "english": "kopi",
+      "translated": "Coffee with condensed milk",
+      "phonetic": "Kopi",
+      "context_tip": "Use a polite tone; point to the text if pronunciation is difficult."
+    },
+    {
+      "id": "phrase_02",
+      "category": "KOH-pee oh",
+      "english": "kopi_o",
+      "translated": "Black coffee with sugar",
+      "phonetic": "Kopi O",
+      "context_tip": "Use a polite tone; point to the text if pronunciation is difficult."
+    },
+    {
+      "id": "phrase_03",
+      "category": "KOH-pee see",
+      "english": "kopi_c",
+      "translated": "Coffee with evaporated milk and sugar",
+      "phonetic": "Kopi C",
+      "context_tip": "Use a polite tone; point to the text if pronunciation is difficult."
+    },
+    {
+      "id": "phrase_04",
+      "category": "tay",
+      "english": "teh",
+      "translated": "Tea with condensed milk",
+      "phonetic": "Teh",
+      "context_tip": "Use a polite tone; point to the text if pronunciation is difficult."
+    },
+    {
+      "id": "phrase_05",
+      "category": "MAH-kan",
+      "english": "makan",
+      "translated": "Eat / meal",
+      "phonetic": "Makan",
+      "context_tip": "Use a polite tone; point to the text if pronunciation is difficult."
+    },
+    {
+      "id": "phrase_06",
+      "category": "shee-OHK",
+      "english": "shiok",
+      "translated": "Delicious / satisfying",
+      "phonetic": "Shiok",
+      "context_tip": "Use a polite tone; point to the text if pronunciation is difficult."
+    },
+    {
+      "id": "phrase_07",
+      "category": "dah-BAOW",
+      "english": "dabao",
+      "translated": "Take away / pack this",
+      "phonetic": "Dabao",
+      "context_tip": "Use a polite tone; point to the text if pronunciation is difficult."
+    },
+    {
+      "id": "phrase_08",
+      "category": "chohp",
+      "english": "chope",
+      "translated": "Reserve a seat",
+      "phonetic": "Chope",
+      "context_tip": "Use a polite tone; point to the text if pronunciation is difficult."
+    },
+    {
+      "id": "phrase_09",
+      "category": "local English",
+      "english": "hawker",
+      "translated": "Where is the nearest hawker centre?",
+      "phonetic": "Where is the nearest hawker centre?",
+      "context_tip": "Use a polite tone; point to the text if pronunciation is difficult."
+    },
+    {
+      "id": "phrase_10",
+      "category": "local English",
+      "english": "less_sugar",
+      "translated": "Less sugar, please",
+      "phonetic": "Less sugar, please",
+      "context_tip": "Use a polite tone; point to the text if pronunciation is difficult."
+    },
+    {
+      "id": "phrase_11",
+      "category": "local English",
+      "english": "no_chili",
+      "translated": "No chili, please",
+      "phonetic": "No chili, please",
+      "context_tip": "Use a polite tone; point to the text if pronunciation is difficult."
+    },
+    {
+      "id": "phrase_12",
+      "category": "local English",
+      "english": "thank_you",
+      "translated": "Thank you",
+      "phonetic": "Thank you",
+      "context_tip": "Use a polite tone; point to the text if pronunciation is difficult."
+    }
+  ],
+  "quizzes": [
+    {
+      "id": "singapore_country_quiz_v1",
+      "title": "Singapore Travel and Culture Quiz",
+      "difficulty": "easy",
+      "questions": [
+        {
+          "id": "sg_q01",
+          "question": "Which destination matches this guide note: A waterfront horticultural attraction with conservatories, Supertrees and outdoor gardens.",
+          "options": [
+            "Gardens by the Bay",
+            "Marina Bay",
+            "Chinatown",
+            "Little India"
+          ],
+          "correct_index": 0,
+          "explanation": "Gardens by the Bay: A waterfront horticultural attraction with conservatories, Supertrees and outdoor gardens."
+        },
+        {
+          "id": "sg_q02",
+          "question": "Which destination matches this guide note: A tropical garden with lakes, plant collections and a National Orchid Garden.",
+          "options": [
+            "Chinatown",
+            "Singapore Botanic Gardens",
+            "Little India",
+            "Kampong Gelam"
+          ],
+          "correct_index": 1,
+          "explanation": "Singapore Botanic Gardens: A tropical garden with lakes, plant collections and a National Orchid Garden."
+        },
+        {
+          "id": "sg_q03",
+          "question": "Which destination matches this guide note: A modern waterfront precinct with skyline walks, cultural venues and civic spaces.",
+          "options": [
+            "Little India",
+            "Kampong Gelam",
+            "Marina Bay",
+            "Sentosa Island"
+          ],
+          "correct_index": 2,
+          "explanation": "Marina Bay: A modern waterfront precinct with skyline walks, cultural venues and civic spaces."
+        },
+        {
+          "id": "sg_q04",
+          "question": "Which destination matches this guide note: A historic district with temples, conserved shophouses, markets and food centers.",
+          "options": [
+            "Kampong Gelam",
+            "Sentosa Island",
+            "MacRitchie Reservoir",
+            "Chinatown"
+          ],
+          "correct_index": 3,
+          "explanation": "Chinatown: A historic district with temples, conserved shophouses, markets and food centers."
+        },
+        {
+          "id": "sg_q05",
+          "question": "Which destination matches this guide note: A lively district of temples, shops, street art and South Asian food traditions.",
+          "options": [
+            "Little India",
+            "Sentosa Island",
+            "MacRitchie Reservoir",
+            "National Gallery Singapore"
+          ],
+          "correct_index": 0,
+          "explanation": "Little India: A lively district of temples, shops, street art and South Asian food traditions."
+        },
+        {
+          "id": "sg_q06",
+          "question": "Which destination matches this guide note: A Malay-Muslim heritage quarter centered on Sultan Mosque and historic streets.",
+          "options": [
+            "MacRitchie Reservoir",
+            "Kampong Gelam",
+            "National Gallery Singapore",
+            "Merlion Park"
+          ],
+          "correct_index": 1,
+          "explanation": "Kampong Gelam: A Malay-Muslim heritage quarter centered on Sultan Mosque and historic streets."
+        },
+        {
+          "id": "sg_q07",
+          "question": "Which destination matches this guide note: An island destination with beaches, attractions, walking routes and coastal views.",
+          "options": [
+            "National Gallery Singapore",
+            "Merlion Park",
+            "Sentosa Island",
+            "Gardens by the Bay"
+          ],
+          "correct_index": 2,
+          "explanation": "Sentosa Island: An island destination with beaches, attractions, walking routes and coastal views."
+        },
+        {
+          "id": "sg_q08",
+          "question": "Which destination matches this guide note: A forested reservoir park with walking trails and a treetop walkway.",
+          "options": [
+            "Merlion Park",
+            "Gardens by the Bay",
+            "Singapore Botanic Gardens",
+            "MacRitchie Reservoir"
+          ],
+          "correct_index": 3,
+          "explanation": "MacRitchie Reservoir: A forested reservoir park with walking trails and a treetop walkway."
+        },
+        {
+          "id": "sg_q09",
+          "question": "Which destination matches this guide note: A museum in former civic buildings presenting Singaporean and Southeast Asian art.",
+          "options": [
+            "National Gallery Singapore",
+            "Gardens by the Bay",
+            "Singapore Botanic Gardens",
+            "Marina Bay"
+          ],
+          "correct_index": 0,
+          "explanation": "National Gallery Singapore: A museum in former civic buildings presenting Singaporean and Southeast Asian art."
+        },
+        {
+          "id": "sg_q10",
+          "question": "Which destination matches this guide note: A waterfront viewpoint featuring Singapore’s symbolic Merlion statue.",
+          "options": [
+            "Singapore Botanic Gardens",
+            "Merlion Park",
+            "Marina Bay",
+            "Chinatown"
+          ],
+          "correct_index": 1,
+          "explanation": "Merlion Park: A waterfront viewpoint featuring Singapore’s symbolic Merlion statue."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "id": "fact_01",
+      "topic": "Places",
+      "fact": "Gardens by the Bay is in Marina Bay: A waterfront horticultural attraction with conservatories, Supertrees and outdoor gardens."
+    },
+    {
+      "id": "fact_02",
+      "topic": "Places",
+      "fact": "Singapore Botanic Gardens is in Tanglin: A tropical garden with lakes, plant collections and a National Orchid Garden."
+    },
+    {
+      "id": "fact_03",
+      "topic": "Places",
+      "fact": "Marina Bay is in Downtown Core: A modern waterfront precinct with skyline walks, cultural venues and civic spaces."
+    },
+    {
+      "id": "fact_04",
+      "topic": "Places",
+      "fact": "Chinatown is in Outram: A historic district with temples, conserved shophouses, markets and food centers."
+    },
+    {
+      "id": "fact_05",
+      "topic": "Places",
+      "fact": "Little India is in Rochor: A lively district of temples, shops, street art and South Asian food traditions."
+    },
+    {
+      "id": "fact_06",
+      "topic": "Places",
+      "fact": "Kampong Gelam is in Rochor: A Malay-Muslim heritage quarter centered on Sultan Mosque and historic streets."
+    },
+    {
+      "id": "fact_07",
+      "topic": "Places",
+      "fact": "Sentosa Island is in Southern Islands: An island destination with beaches, attractions, walking routes and coastal views."
+    },
+    {
+      "id": "fact_08",
+      "topic": "Places",
+      "fact": "MacRitchie Reservoir is in Central Catchment: A forested reservoir park with walking trails and a treetop walkway."
+    }
+  ],
+  "hotels": [
+    {
+      "id": "stay_marina_bay",
+      "name": "Suggested base area: Marina Bay",
+      "neighborhood": "Marina Bay",
+      "tier": "Stay-area suggestion, not a hotel listing",
+      "price_night": "Rates and availability vary by property; check providers directly.",
+      "description": "Use Marina Bay as one possible base for exploring this region; compare location, transport and current reviews.",
+      "tips": "Confirm accessibility, cancellation terms and the exact location before booking."
+    },
+    {
+      "id": "stay_chinatown",
+      "name": "Suggested base area: Chinatown",
+      "neighborhood": "Chinatown",
+      "tier": "Stay-area suggestion, not a hotel listing",
+      "price_night": "Rates and availability vary by property; check providers directly.",
+      "description": "Use Chinatown as one possible base for exploring this region; compare location, transport and current reviews.",
+      "tips": "Confirm accessibility, cancellation terms and the exact location before booking."
+    },
+    {
+      "id": "stay_orchard_road",
+      "name": "Suggested base area: Orchard Road",
+      "neighborhood": "Orchard Road",
+      "tier": "Stay-area suggestion, not a hotel listing",
+      "price_night": "Rates and availability vary by property; check providers directly.",
+      "description": "Use Orchard Road as one possible base for exploring this region; compare location, transport and current reviews.",
+      "tips": "Confirm accessibility, cancellation terms and the exact location before booking."
+    }
+  ],
+  "airports": [
+    {
+      "id": "airport_sg1",
+      "name": "Singapore Changi Airport",
+      "code": "SIN",
+      "distance_to_center": "Journey time and distance depend on the destination city and route.",
+      "express_train": "Check current official airport and transit information for available connections.",
+      "taxi_estimate": "Use official airport taxi or licensed ride-hailing information; fares change.",
+      "arrival_tips": "Confirm the correct terminal and current transport options using the airport’s official site."
+    },
+    {
+      "id": "airport_sg2",
+      "name": "Seletar Airport",
+      "code": "XSP",
+      "distance_to_center": "Journey time and distance depend on the destination city and route.",
+      "express_train": "Check current official airport and transit information for available connections.",
+      "taxi_estimate": "Use official airport taxi or licensed ride-hailing information; fares change.",
+      "arrival_tips": "Confirm the correct terminal and current transport options using the airport’s official site."
+    }
+  ],
+  "content_sources": [
+    {
+      "id": "tourism",
+      "title": "Singapore official tourism guide",
+      "publisher": "National or official tourism authority",
+      "url": "https://www.visitsingapore.com/",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "unesco",
+      "title": "Singapore World Heritage sites",
+      "publisher": "UNESCO World Heritage Centre",
+      "url": "https://whc.unesco.org/en/statesparties/sg",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "image_gardens_bay",
+      "title": "Wikimedia Commons image: Food place at Gardens by the Bay.jpg",
+      "publisher": "Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:Food_place_at_Gardens_by_the_Bay.jpg",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "image_chicken_rice",
+      "title": "Wikimedia Commons image: Hainanese Chicken Rice.jpg",
+      "publisher": "Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:Hainanese_Chicken_Rice.jpg",
+      "checked_on": "2026-12-10"
+    }
+  ]
+}

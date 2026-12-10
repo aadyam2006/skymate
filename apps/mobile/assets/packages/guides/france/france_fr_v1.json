@@ -1,0 +1,814 @@
+{
+  "manifest": {
+    "package_id": "france_fr_v1",
+    "destination_id": "france",
+    "name": "France",
+    "country": "France",
+    "version": 3,
+    "schema_version": "1.0.0",
+    "created_at": "2026-12-10T00:00:00Z",
+    "size_bytes": 139264,
+    "checksum_sha256": "9d53344c889ec09442ac072399c4aaca4004140dbee0a35fbb86c094205e36bf",
+    "checksum_file": "france_fr_v1.sqlite",
+    "coverage_scope": "country",
+    "capabilities": {
+      "offline_fts": true,
+      "offline_maps": true,
+      "audio_phrases": false
+    }
+  },
+  "overview": {
+    "tagline": "Historic regions, coastal towns, mountain landscapes and a deeply regional food culture.",
+    "summary": "A country-level starter guide across mainland France, beyond Paris alone. France also includes overseas regions and territories that this pack does not yet cover. Distances are substantial and transport, opening hours, weather and access vary by region; verify current official information. French is the national language; this guide provides basic standard French phrases.",
+    "currency": {
+      "name": "Euro",
+      "code": "EUR",
+      "symbol": "€",
+      "tipping_culture": "Service is generally included in listed prices, but tipping remains discretionary and customs vary by venue and situation. Check the bill; this guide does not prescribe a fixed percentage."
+    },
+    "language": "French is the national language. Regional languages and cultures are also part of France. This pack gives standard French phrases; local usage and pronunciation vary.",
+    "timezone": "Mainland France uses Central European Time and observes daylight saving seasonally. Overseas France spans additional time zones; confirm local time for each destination.",
+    "emergency_numbers": {
+      "national_emergency": "112 (European emergency number)",
+      "medical_emergency": "15 (SAMU medical emergency)",
+      "police": "17 (Police or Gendarmerie)",
+      "fire_rescue": "18 (Fire and rescue)"
+    },
+    "getting_around": "France has intercity rail, regional trains, coaches, urban transit, ferries and domestic flights. Routes and accessibility vary; check current operator schedules and strike or service alerts before travel.",
+    "travel_permits": "Entry requirements depend on nationality and trip details; verify current French and Schengen guidance. Monuments, national parks, beaches and mountain routes can have seasonal access rules or closures.",
+    "cultural_dos_and_donts": {
+      "dos": [
+        "Start a conversation with a polite “Bonjour” or “Bonsoir”.",
+        "Ask permission before photographing people, private property or religious services.",
+        "Check official monument, transport and mountain weather notices before setting out.",
+        "Ask restaurant staff directly about ingredients, allergens and cross-contact.",
+        "Use 112 for an emergency or the relevant national number; state your exact location."
+      ],
+      "donts": [
+        "Do not assume Paris represents all French regions, cuisine or customs.",
+        "Do not enter churches or religious sites in clothing that disregards posted visitor guidance.",
+        "Do not ignore trail, avalanche, fire, coastal or swimming warnings.",
+        "Do not rely on old screenshots for transport, strikes, opening hours or mountain conditions.",
+        "Do not assume a dish is allergy-safe based on its name alone."
+      ]
+    }
+  },
+  "landmarks": [
+    {
+      "id": "eiffel_tower",
+      "name": "Eiffel Tower",
+      "category": "Iron landmark",
+      "description": "A landmark on the Champ de Mars and part of the Paris Banks of the Seine World Heritage area.",
+      "neighborhood": "Paris, Île-de-France",
+      "coordinates": {
+        "lat": 48.8584,
+        "lng": 2.2945
+      },
+      "estimated_duration_hours": 3,
+      "tips": [
+        "Book through official channels and check security and access notices.",
+        "Check current official access, transport and opening information before visiting."
+      ],
+      "tags": [
+        "Paris",
+        "Iron landmark"
+      ],
+      "source_id": "unesco_france",
+      "image_asset": "assets/packages/guides/france/images/eiffel_tower.webp",
+      "image_author": "Gabriel Loppé",
+      "image_license": "Public domain",
+      "image_license_url": "https://commons.wikimedia.org/wiki/File:Lightning_striking_the_Eiffel_Tower_-_NOAA.jpg",
+      "image_source_url": "https://commons.wikimedia.org/wiki/File:Lightning_striking_the_Eiffel_Tower_-_NOAA.jpg",
+      "image_credit": "Gabriel Loppé, Public domain; “Lightning striking the Eiffel Tower - NOAA.jpg” — https://commons.wikimedia.org/wiki/File:Lightning_striking_the_Eiffel_Tower_-_NOAA.jpg; license: https://commons.wikimedia.org/wiki/File:Lightning_striking_the_Eiffel_Tower_-_NOAA.jpg"
+    },
+    {
+      "id": "mont_saint_michel",
+      "name": "Mont-Saint-Michel",
+      "category": "Island abbey and historic site",
+      "description": "A tidal island and abbey in Normandy; access conditions and visitor flows vary with tide and season.",
+      "neighborhood": "Normandy",
+      "coordinates": {
+        "lat": 48.6361,
+        "lng": -1.5115
+      },
+      "estimated_duration_hours": 3,
+      "tips": [
+        "Check official access, shuttle and tide guidance before visiting.",
+        "Check current official access, transport and opening information before visiting."
+      ],
+      "tags": [
+        "Normandy",
+        "Island abbey and historic site"
+      ],
+      "source_id": "unesco_france"
+    },
+    {
+      "id": "loire_valley",
+      "name": "Château de Chambord",
+      "category": "Renaissance château",
+      "description": "A major Loire Valley château within the wider UNESCO-listed cultural landscape.",
+      "neighborhood": "Loir-et-Cher, Centre-Val de Loire",
+      "coordinates": {
+        "lat": 47.6161,
+        "lng": 1.517
+      },
+      "estimated_duration_hours": 3,
+      "tips": [
+        "Check current admission and grounds access; allow time for the estate.",
+        "Check current official access, transport and opening information before visiting."
+      ],
+      "tags": [
+        "Loir-et-Cher",
+        "Renaissance château"
+      ],
+      "source_id": "unesco_france"
+    },
+    {
+      "id": "carcassonne",
+      "name": "Cité de Carcassonne",
+      "category": "Fortified historic city",
+      "description": "A fortified medieval city in southern France and a UNESCO World Heritage property.",
+      "neighborhood": "Occitanie",
+      "coordinates": {
+        "lat": 43.2065,
+        "lng": 2.3634
+      },
+      "estimated_duration_hours": 3,
+      "tips": [
+        "Respect residents and protected fabric; check event and visitor access notices.",
+        "Check current official access, transport and opening information before visiting."
+      ],
+      "tags": [
+        "Occitanie",
+        "Fortified historic city"
+      ],
+      "source_id": "unesco_france"
+    },
+    {
+      "id": "pont_du_gard",
+      "name": "Pont du Gard",
+      "category": "Roman aqueduct bridge",
+      "description": "A remarkably preserved Roman aqueduct bridge and UNESCO-listed site in the Gard.",
+      "neighborhood": "Occitanie",
+      "coordinates": {
+        "lat": 43.9475,
+        "lng": 4.535
+      },
+      "estimated_duration_hours": 3,
+      "tips": [
+        "Use marked paths and check seasonal opening and river safety guidance.",
+        "Check current official access, transport and opening information before visiting."
+      ],
+      "tags": [
+        "Occitanie",
+        "Roman aqueduct bridge"
+      ],
+      "source_id": "unesco_france"
+    },
+    {
+      "id": "verdon",
+      "name": "Gorges du Verdon",
+      "category": "Canyon and protected landscape",
+      "description": "A deep river canyon with viewpoints and outdoor routes. Conditions differ by trail, road and water activity.",
+      "neighborhood": "Provence-Alpes-Côte d’Azur",
+      "coordinates": {
+        "lat": 43.75,
+        "lng": 6.25
+      },
+      "estimated_duration_hours": 3,
+      "tips": [
+        "Check local road, heat, water and route advisories; use qualified operators.",
+        "Check current official access, transport and opening information before visiting."
+      ],
+      "tags": [
+        "Provence-Alpes-Côte d’Azur",
+        "Canyon and protected landscape"
+      ],
+      "source_id": "france_tourism"
+    },
+    {
+      "id": "calanques",
+      "name": "Calanques National Park",
+      "category": "Coastal national park",
+      "description": "A protected Mediterranean coastal area with cliffs, coves and hiking routes near Marseille.",
+      "neighborhood": "Marseille, Provence-Alpes-Côte d’Azur",
+      "coordinates": {
+        "lat": 43.213,
+        "lng": -5.447
+      },
+      "estimated_duration_hours": 3,
+      "tips": [
+        "Check official access restrictions, fire risk and heat conditions before travel.",
+        "Check current official access, transport and opening information before visiting."
+      ],
+      "tags": [
+        "Marseille",
+        "Coastal national park"
+      ],
+      "source_id": "france_tourism"
+    },
+    {
+      "id": "strasbourg",
+      "name": "Strasbourg historic centre",
+      "category": "Historic city district",
+      "description": "A historic Rhine city centre with a cathedral and canal-side neighbourhoods.",
+      "neighborhood": "Grand Est",
+      "coordinates": {
+        "lat": 48.5818,
+        "lng": 7.7509
+      },
+      "estimated_duration_hours": 3,
+      "tips": [
+        "Check cathedral visitor guidance and local transport for event periods.",
+        "Check current official access, transport and opening information before visiting."
+      ],
+      "tags": [
+        "Grand Est",
+        "Historic city district"
+      ],
+      "source_id": "france_tourism"
+    },
+    {
+      "id": "brittany",
+      "name": "Saint-Malo walled city",
+      "category": "Walled coastal town",
+      "description": "A historic walled port on Brittany’s coast, with tidal conditions affecting nearby shore access.",
+      "neighborhood": "Brittany",
+      "coordinates": {
+        "lat": 48.6493,
+        "lng": -2.0257
+      },
+      "estimated_duration_hours": 3,
+      "tips": [
+        "Check tide tables and coastal safety notices before walking on the shore.",
+        "Check current official access, transport and opening information before visiting."
+      ],
+      "tags": [
+        "Brittany",
+        "Walled coastal town"
+      ],
+      "source_id": "france_tourism"
+    },
+    {
+      "id": "annecy",
+      "name": "Lake Annecy",
+      "category": "Lake and alpine town",
+      "description": "An alpine lake and town setting with swimming, cycling and mountain routes that vary by season.",
+      "neighborhood": "Haute-Savoie, Auvergne-Rhône-Alpes",
+      "coordinates": {
+        "lat": 45.8992,
+        "lng": 6.1294
+      },
+      "estimated_duration_hours": 3,
+      "tips": [
+        "Use marked swim areas and check mountain weather and local access guidance.",
+        "Check current official access, transport and opening information before visiting."
+      ],
+      "tags": [
+        "Haute-Savoie",
+        "Lake and alpine town"
+      ],
+      "source_id": "france_tourism"
+    },
+    {
+      "id": "lascaux",
+      "name": "Lascaux IV International Centre",
+      "category": "Prehistoric art interpretation centre",
+      "description": "A visitor centre interpreting the nearby prehistoric cave art; the original cave is protected and not open for ordinary visits.",
+      "neighborhood": "Dordogne, Nouvelle-Aquitaine",
+      "coordinates": {
+        "lat": 45.053,
+        "lng": -1.167
+      },
+      "estimated_duration_hours": 3,
+      "tips": [
+        "Book timed entry via official channels and follow conservation rules.",
+        "Check current official access, transport and opening information before visiting."
+      ],
+      "tags": [
+        "Dordogne",
+        "Prehistoric art interpretation centre"
+      ],
+      "source_id": "france_tourism"
+    }
+  ],
+  "foods": [
+    {
+      "id": "croissant",
+      "name": "Croissant",
+      "category": "Viennoiserie",
+      "description": "Flaky crescent-shaped pastry made with layered dough and butter; bakery recipes vary.",
+      "where_to_try": "Bakeries across France.",
+      "dietary_notes": "Contains gluten and dairy; may contain egg and cross-contact.",
+      "source_id": "france_food",
+      "image_asset": "assets/packages/guides/france/images/croissant.webp",
+      "image_author": "JidGom",
+      "image_license": "CC BY-SA 3.0",
+      "image_license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "image_source_url": "https://commons.wikimedia.org/wiki/File:Croissant.jpg",
+      "image_credit": "JidGom, CC BY-SA 3.0; “Croissant.jpg” — https://commons.wikimedia.org/wiki/File:Croissant.jpg; license: http://creativecommons.org/licenses/by-sa/3.0/"
+    },
+    {
+      "id": "baguette",
+      "name": "Baguette tradition",
+      "category": "Bread",
+      "description": "A long crusty loaf; “tradition” recipes are regulated and bakeries have their own styles.",
+      "where_to_try": "Boulangeries.",
+      "dietary_notes": "Contains gluten; ask about ingredients and cross-contact.",
+      "source_id": "france_food"
+    },
+    {
+      "id": "ratatouille",
+      "name": "Ratatouille",
+      "category": "Vegetable dish",
+      "description": "A Provençal vegetable stew commonly made with aubergine, courgette, peppers and tomato.",
+      "where_to_try": "Restaurants and markets in Provence; recipes vary.",
+      "dietary_notes": "Often vegetarian and vegan, but confirm stock and preparation.",
+      "source_id": "france_food"
+    },
+    {
+      "id": "bouillabaisse",
+      "name": "Bouillabaisse",
+      "category": "Fish stew",
+      "description": "A fish-based stew associated with Marseille, with recipes and service styles varying by restaurant.",
+      "where_to_try": "Marseille seafood restaurants; ask about the specific preparation.",
+      "dietary_notes": "Contains fish and commonly shellfish; confirm allergens.",
+      "source_id": "france_food"
+    },
+    {
+      "id": "quiche_lorraine",
+      "name": "Quiche Lorraine",
+      "category": "Savoury tart",
+      "description": "A pastry tart associated with Lorraine, commonly made with egg, cream and lardons.",
+      "where_to_try": "Bakeries and cafes in Lorraine and nationwide.",
+      "dietary_notes": "Usually contains gluten, egg, dairy and pork.",
+      "source_id": "france_food"
+    },
+    {
+      "id": "crepes",
+      "name": "Crêpes",
+      "category": "Pancake",
+      "description": "Thin pancakes served with sweet or savoury fillings; fillings vary widely.",
+      "where_to_try": "Crêperies, especially in Brittany.",
+      "dietary_notes": "May contain gluten, egg and dairy; ask about fillings and cross-contact.",
+      "source_id": "france_food"
+    },
+    {
+      "id": "cassoulet",
+      "name": "Cassoulet",
+      "category": "Slow-cooked bean dish",
+      "description": "A slow-cooked white bean dish with regional versions and meat combinations.",
+      "where_to_try": "Restaurants in Occitanie; recipes vary.",
+      "dietary_notes": "Often contains meat; ask about ingredients and cooking fats.",
+      "source_id": "france_food"
+    },
+    {
+      "id": "tarte_tatin",
+      "name": "Tarte Tatin",
+      "category": "Apple dessert",
+      "description": "An upside-down caramelized apple tart, usually served with pastry.",
+      "where_to_try": "Bakeries and restaurants.",
+      "dietary_notes": "Usually contains gluten and dairy; ask about toppings.",
+      "source_id": "france_food"
+    },
+    {
+      "id": "macarons",
+      "name": "Macarons",
+      "category": "Almond confection",
+      "description": "Meringue-based almond biscuits filled with ganache, buttercream or fruit filling.",
+      "where_to_try": "Patisseries; flavors and ingredients vary.",
+      "dietary_notes": "Contains almond and often egg and dairy; check cross-contact.",
+      "source_id": "france_food"
+    },
+    {
+      "id": "cheese",
+      "name": "French regional cheeses",
+      "category": "Cheese",
+      "description": "France has many regional cheese styles made from different milks and methods.",
+      "where_to_try": "Fromageries and regional markets.",
+      "dietary_notes": "Contains dairy; check milk type, pasteurization and allergens.",
+      "source_id": "france_food"
+    }
+  ],
+  "phrases": [
+    {
+      "id": "fr_phrase_01",
+      "category": "French",
+      "english": "Hello",
+      "translated": "Bonjour",
+      "phonetic": "",
+      "context_tip": "Polite daytime greeting; greeting shop staff when entering is customary."
+    },
+    {
+      "id": "fr_phrase_02",
+      "category": "French",
+      "english": "Good evening",
+      "translated": "Bonsoir",
+      "phonetic": "",
+      "context_tip": "Common evening greeting."
+    },
+    {
+      "id": "fr_phrase_03",
+      "category": "French",
+      "english": "Goodbye",
+      "translated": "Au revoir",
+      "phonetic": "",
+      "context_tip": "Polite farewell."
+    },
+    {
+      "id": "fr_phrase_04",
+      "category": "French",
+      "english": "Please",
+      "translated": "S’il vous plaît",
+      "phonetic": "",
+      "context_tip": "Formal or polite request."
+    },
+    {
+      "id": "fr_phrase_05",
+      "category": "French",
+      "english": "Thank you",
+      "translated": "Merci",
+      "phonetic": "",
+      "context_tip": "Everyday thank you."
+    },
+    {
+      "id": "fr_phrase_06",
+      "category": "French",
+      "english": "Excuse me",
+      "translated": "Excusez-moi",
+      "phonetic": "",
+      "context_tip": "Use to get attention or pass politely."
+    },
+    {
+      "id": "fr_phrase_07",
+      "category": "French",
+      "english": "Do you speak English?",
+      "translated": "Parlez-vous anglais ?",
+      "phonetic": "",
+      "context_tip": "Polite question; English availability varies."
+    },
+    {
+      "id": "fr_phrase_08",
+      "category": "French",
+      "english": "Could I see the menu, please?",
+      "translated": "Puis-je voir le menu, s’il vous plaît ?",
+      "phonetic": "",
+      "context_tip": "Useful at a restaurant."
+    },
+    {
+      "id": "fr_phrase_09",
+      "category": "French",
+      "english": "Does this contain nuts?",
+      "translated": "Est-ce que cela contient des fruits à coque ?",
+      "phonetic": "",
+      "context_tip": "Explain the allergy clearly and ask about cross-contact."
+    },
+    {
+      "id": "fr_phrase_10",
+      "category": "French",
+      "english": "Where is the train station?",
+      "translated": "Où est la gare ?",
+      "phonetic": "",
+      "context_tip": "Ask for the nearest station."
+    },
+    {
+      "id": "fr_phrase_11",
+      "category": "French",
+      "english": "How much does this cost?",
+      "translated": "Combien ça coûte ?",
+      "phonetic": "",
+      "context_tip": "Ask before purchasing."
+    },
+    {
+      "id": "fr_phrase_12",
+      "category": "French",
+      "english": "I need help",
+      "translated": "J’ai besoin d’aide",
+      "phonetic": "",
+      "context_tip": "For serious emergencies use 112, or the appropriate service number."
+    }
+  ],
+  "quizzes": [
+    {
+      "id": "france_travel_quiz_v1",
+      "title": "France Regions, Food & Travel Basics",
+      "difficulty": "medium",
+      "questions": [
+        {
+          "id": "fr_q01",
+          "question": "Which number reaches emergency services throughout the EU, including France?",
+          "options": [
+            "112",
+            "911",
+            "999",
+            "111"
+          ],
+          "correct_index": 0,
+          "explanation": "The French government identifies 112 as the European emergency number."
+        },
+        {
+          "id": "fr_q02",
+          "question": "Which region is home to Mont-Saint-Michel?",
+          "options": [
+            "Brittany",
+            "Normandy",
+            "Alsace",
+            "Provence"
+          ],
+          "correct_index": 1,
+          "explanation": "Mont-Saint-Michel is in Normandy."
+        },
+        {
+          "id": "fr_q03",
+          "question": "What is a “boulangerie”?",
+          "options": [
+            "Museum",
+            "Train station",
+            "Bakery",
+            "Pharmacy"
+          ],
+          "correct_index": 2,
+          "explanation": "A boulangerie is a bakery."
+        },
+        {
+          "id": "fr_q04",
+          "question": "Which dish is associated with Provence and vegetables?",
+          "options": [
+            "Bouillabaisse",
+            "Cassoulet",
+            "Quiche Lorraine",
+            "Ratatouille"
+          ],
+          "correct_index": 3,
+          "explanation": "Ratatouille is a Provençal vegetable dish with many recipe variations."
+        },
+        {
+          "id": "fr_q05",
+          "question": "What should you check before visiting the Calanques?",
+          "options": [
+            "Official access and fire-risk notices",
+            "Only restaurant hours",
+            "Nothing",
+            "A past travel blog"
+          ],
+          "correct_index": 0,
+          "explanation": "Calanques access restrictions can change with fire risk and conditions."
+        },
+        {
+          "id": "fr_q06",
+          "question": "What is bouillabaisse?",
+          "options": [
+            "Apple tart",
+            "Fish stew",
+            "Cheese",
+            "Bread"
+          ],
+          "correct_index": 1,
+          "explanation": "Bouillabaisse is a fish-based stew associated with Marseille."
+        },
+        {
+          "id": "fr_q07",
+          "question": "Which phrase means “please”?",
+          "options": [
+            "Au revoir",
+            "Merci",
+            "S’il vous plaît",
+            "Bonjour"
+          ],
+          "correct_index": 2,
+          "explanation": "S’il vous plaît means please."
+        },
+        {
+          "id": "fr_q08",
+          "question": "What should you do when entering a small shop?",
+          "options": [
+            "Ignore everyone",
+            "Start shouting",
+            "Photograph staff without asking",
+            "Offer a polite greeting"
+          ],
+          "correct_index": 3,
+          "explanation": "A polite Bonjour or Bonsoir is a good way to begin an interaction."
+        },
+        {
+          "id": "fr_q09",
+          "question": "Where is the Château de Chambord?",
+          "options": [
+            "Loire Valley",
+            "Normandy coast",
+            "French Alps",
+            "Marseille"
+          ],
+          "correct_index": 0,
+          "explanation": "Chambord is in the Loire Valley cultural region."
+        },
+        {
+          "id": "fr_q10",
+          "question": "What is the original Lascaux cave?",
+          "options": [
+            "A public shopping arcade",
+            "Protected prehistoric art site",
+            "A beach",
+            "A railway station"
+          ],
+          "correct_index": 1,
+          "explanation": "The original cave is protected; visitors generally use the interpretation centre."
+        },
+        {
+          "id": "fr_q11",
+          "question": "What does “Où est la gare ?” mean?",
+          "options": [
+            "How much does it cost?",
+            "Where is the bakery?",
+            "Where is the train station?",
+            "Good evening"
+          ],
+          "correct_index": 2,
+          "explanation": "“Gare” means train station."
+        },
+        {
+          "id": "fr_q12",
+          "question": "How should allergy questions be handled?",
+          "options": [
+            "Only ask after eating",
+            "Assume names reveal all ingredients",
+            "Skip the question",
+            "Ask staff directly about ingredients and cross-contact"
+          ],
+          "correct_index": 3,
+          "explanation": "Recipes and cross-contact vary, so ask the venue before ordering."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "id": "fr_fact_01",
+      "topic": "Emergency",
+      "fact": "112 is the European emergency number and works in France."
+    },
+    {
+      "id": "fr_fact_02",
+      "topic": "Language",
+      "fact": "Standard French phrases are useful, while regional languages and identities also shape local culture."
+    },
+    {
+      "id": "fr_fact_03",
+      "topic": "Geography",
+      "fact": "This guide covers mainland France starter destinations; overseas regions are not yet included."
+    },
+    {
+      "id": "fr_fact_04",
+      "topic": "Food",
+      "fact": "French cuisine is highly regional, with local and seasonal specialties."
+    },
+    {
+      "id": "fr_fact_05",
+      "topic": "Transport",
+      "fact": "Rail and local transit coverage varies by region; check current service notices."
+    },
+    {
+      "id": "fr_fact_06",
+      "topic": "Coast",
+      "fact": "Tide, surf and swimming conditions vary along the Atlantic and Mediterranean coasts."
+    },
+    {
+      "id": "fr_fact_07",
+      "topic": "Mountains",
+      "fact": "Alpine weather and trail conditions can change quickly."
+    },
+    {
+      "id": "fr_fact_08",
+      "topic": "Heritage",
+      "fact": "Many monuments have timed entry, conservation limits or seasonal schedules."
+    }
+  ],
+  "hotels": [
+    {
+      "id": "fr_area_paris_region",
+      "name": "Paris and Île-de-France",
+      "neighborhood": "Paris and Île-de-France",
+      "tier": "Area guide",
+      "price_night": "Compare current rates with providers",
+      "rating": null,
+      "airport_distance": "Confirm route and journey time for the exact address",
+      "nearest_transit": "Check current local operator information",
+      "description": "Urban base for museums, monuments and regional rail connections.",
+      "tips": "Check timed entry, transit and service alerts."
+    },
+    {
+      "id": "fr_area_normandy_brittany",
+      "name": "Normandy and Brittany",
+      "neighborhood": "Normandy and Brittany",
+      "tier": "Area guide",
+      "price_night": "Compare current rates with providers",
+      "rating": null,
+      "airport_distance": "Confirm route and journey time for the exact address",
+      "nearest_transit": "Check current local operator information",
+      "description": "Northern coastal regions with historic sites, towns and tide-dependent shore access.",
+      "tips": "Check tide tables, weather and regional rail connections."
+    },
+    {
+      "id": "fr_area_loire",
+      "name": "Loire Valley",
+      "neighborhood": "Loire Valley",
+      "tier": "Area guide",
+      "price_night": "Compare current rates with providers",
+      "rating": null,
+      "airport_distance": "Confirm route and journey time for the exact address",
+      "nearest_transit": "Check current local operator information",
+      "description": "Base for châteaux, riverside towns and vineyard landscapes.",
+      "tips": "Plan transport between sites; opening hours and access vary."
+    },
+    {
+      "id": "fr_area_provence",
+      "name": "Provence and the Riviera",
+      "neighborhood": "Provence and the Riviera",
+      "tier": "Area guide",
+      "price_night": "Compare current rates with providers",
+      "rating": null,
+      "airport_distance": "Confirm route and journey time for the exact address",
+      "nearest_transit": "Check current local operator information",
+      "description": "Southern region with coastal, historic and inland destinations.",
+      "tips": "Check heat, fire restrictions, beach conditions and local transit."
+    }
+  ],
+  "airports": [
+    {
+      "id": "fr_airport_cdg",
+      "name": "Paris Charles de Gaulle Airport",
+      "code": "CDG",
+      "distance_to_center": "Route and journey time vary by traffic and exact destination.",
+      "express_train": "Check current rail, bus and shuttle services, terminals and operating hours.",
+      "taxi_estimate": "Use official airport taxi ranks or licensed providers; confirm destination and fare.",
+      "arrival_tips": "Confirm terminal and onward transport for Paris before arrival."
+    },
+    {
+      "id": "fr_airport_lys",
+      "name": "Lyon–Saint-Exupéry Airport",
+      "code": "LYS",
+      "distance_to_center": "Route and journey time vary by traffic and exact destination.",
+      "express_train": "Check current rail, bus and shuttle services, terminals and operating hours.",
+      "taxi_estimate": "Use official airport taxi ranks or licensed providers; confirm destination and fare.",
+      "arrival_tips": "Confirm terminal and onward transport for Lyon before arrival."
+    },
+    {
+      "id": "fr_airport_mrs",
+      "name": "Marseille Provence Airport",
+      "code": "MRS",
+      "distance_to_center": "Route and journey time vary by traffic and exact destination.",
+      "express_train": "Check current rail, bus and shuttle services, terminals and operating hours.",
+      "taxi_estimate": "Use official airport taxi ranks or licensed providers; confirm destination and fare.",
+      "arrival_tips": "Confirm terminal and onward transport for Marseille before arrival."
+    },
+    {
+      "id": "fr_airport_nce",
+      "name": "Nice Côte d’Azur Airport",
+      "code": "NCE",
+      "distance_to_center": "Route and journey time vary by traffic and exact destination.",
+      "express_train": "Check current rail, bus and shuttle services, terminals and operating hours.",
+      "taxi_estimate": "Use official airport taxi ranks or licensed providers; confirm destination and fare.",
+      "arrival_tips": "Confirm terminal and onward transport for Nice before arrival."
+    }
+  ],
+  "content_sources": [
+    {
+      "id": "france_tourism",
+      "title": "France.fr: Explore France destinations",
+      "url": "https://www.france.fr/en/destination/",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "france_food",
+      "title": "France.fr: French gastronomy",
+      "url": "https://www.france.fr/en/unmissable/journey-heart-french-gastronomy/",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "unesco_france",
+      "title": "UNESCO World Heritage Convention: France",
+      "url": "https://whc.unesco.org/en/statesparties/fr",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "france_emergency",
+      "title": "French Government Service-Public: Emergency numbers",
+      "url": "https://www.service-public.fr/particuliers/vosdroits/F33953",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "image_eiffel_tower",
+      "title": "Wikimedia Commons image: Lightning striking the Eiffel Tower - NOAA.jpg",
+      "publisher": "Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:Lightning_striking_the_Eiffel_Tower_-_NOAA.jpg",
+      "checked_on": "2026-12-09"
+    },
+    {
+      "id": "image_croissant",
+      "title": "Wikimedia Commons image: Croissant.jpg",
+      "publisher": "Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:Croissant.jpg",
+      "checked_on": "2026-12-09"
+    }
+  ]
+}

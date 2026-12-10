@@ -1,0 +1,717 @@
+{
+  "manifest": {
+    "package_id": "dominican_republic_do_v1",
+    "destination_id": "dominican_republic",
+    "name": "Dominican Republic",
+    "country": "Dominican Republic",
+    "region": null,
+    "coverage_scope": "country",
+    "version": 3,
+    "schema_version": "1.0.0",
+    "created_at": "2026-12-10T00:00:00Z",
+    "size_bytes": 126976,
+    "checksum_sha256": "d1fb8411a8f6895d2d00c9a427fbdff747bc58e568487cd1fc01d25544c0c812",
+    "checksum_file": "dominican_republic_do_v1.sqlite",
+    "capabilities": {
+      "offline_fts": true,
+      "offline_maps": true,
+      "audio_phrases": false
+    },
+    "content_license": "CC BY-SA 4.0 for reused Wikivoyage text; see content_sources for attribution and history links."
+  },
+  "overview": {
+    "tagline": "Dominican Republic: country-wide travel guide",
+    "summary": "The Dominican Republic ( Spanish : República Dominicana ) is a Caribbean country that occupies the eastern half of the island of Hispaniola , which it shares with Haiti . Besides white sand beaches and mountain landscapes, the country is home to the oldest European city in the Americas, now part of Santo Domingo . Due to its Hispanic heritage, the Dominican Republic is called the Cradle of the Americas",
+    "currency": {
+      "name": "Dominican Peso",
+      "code": "DOP",
+      "symbol": "—",
+      "tipping_culture": "Tipping customs vary by service and region; check the bill and ask locally."
+    },
+    "language": "Spanish",
+    "timezone": "UTC−04:00",
+    "emergency_numbers": {},
+    "cultural_dos_and_donts": {
+      "dos": [
+        "Follow posted guidance at cultural, religious and protected sites.",
+        "Ask permission before photographing people or private places."
+      ],
+      "donts": [
+        "Do not enter sacred, protected or private areas without permission.",
+        "Check current local travel and safety guidance before setting out."
+      ]
+    }
+  },
+  "landmarks": [
+    {
+      "id": "santo_domingo",
+      "name": "Santo Domingo",
+      "category": "City in the country guide",
+      "neighborhood": "Dominican Republic",
+      "description": "the capital city and the oldest European city in the Americas",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Dominican Republic",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 18.4625,
+        "lng": -69.936111
+      },
+      "image_asset": "assets/packages/guides/dominican_republic/images/santo_domingo.webp",
+      "image_author": "xiquinhosilva",
+      "image_license": "CC BY 4.0",
+      "image_license_url": "https://creativecommons.org/licenses/by/4.0",
+      "image_source_url": "https://commons.wikimedia.org/wiki/File:Santo_Domingo_-_55370469900.jpg",
+      "image_credit": "xiquinhosilva, CC BY 4.0; “Santo Domingo - 55370469900.jpg” — https://commons.wikimedia.org/wiki/File:Santo_Domingo_-_55370469900.jpg; license: https://creativecommons.org/licenses/by/4.0"
+    },
+    {
+      "id": "juan_dolio",
+      "name": "Juan Dolio",
+      "category": "City in the country guide",
+      "neighborhood": "Dominican Republic",
+      "description": "a luxury apartment resort with beaches, yacht harbours, golf courses",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Dominican Republic",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 18.425,
+        "lng": -69.424167
+      }
+    },
+    {
+      "id": "puerto_plata",
+      "name": "Puerto Plata",
+      "category": "City in the country guide",
+      "neighborhood": "Dominican Republic",
+      "description": "a popular resort destination known for its pretty sandy beaches",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Dominican Republic",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 19.795833,
+        "lng": -70.694444
+      }
+    },
+    {
+      "id": "punta_cana",
+      "name": "Punta Cana",
+      "category": "City in the country guide",
+      "neighborhood": "Dominican Republic",
+      "description": "home to a coastline of sandy white beaches at the eastern tip of the",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Dominican Republic",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 18.558611,
+        "lng": -68.369444
+      }
+    },
+    {
+      "id": "san_pedro_de_macoris",
+      "name": "San Pedro de Macoris",
+      "category": "City in the country guide",
+      "neighborhood": "Dominican Republic",
+      "description": "a sugarcane, baseball, university and tourist city",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Dominican Republic",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 18.457222,
+        "lng": -69.306111
+      }
+    },
+    {
+      "id": "santa_barbara_de_samana",
+      "name": "Santa Barbara De Samana",
+      "category": "City in the country guide",
+      "neighborhood": "Dominican Republic",
+      "description": "a cute harbor town on the Samaná Peninsula",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Dominican Republic",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 19.205278,
+        "lng": -69.336389
+      }
+    },
+    {
+      "id": "santiago_de_los_caballeros",
+      "name": "Santiago de los Caballeros",
+      "category": "City in the country guide",
+      "neighborhood": "Dominican Republic",
+      "description": "a city of old and classic Caribbean Spanish-style buildings",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Dominican Republic",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 19.45,
+        "lng": -70.7
+      }
+    },
+    {
+      "id": "sosua",
+      "name": "Sosua",
+      "category": "City in the country guide",
+      "neighborhood": "Dominican Republic",
+      "description": "a party destination for single men",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Dominican Republic",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 19.749444,
+        "lng": -70.517222
+      }
+    },
+    {
+      "id": "la_romana",
+      "name": "La Romana",
+      "category": "City in the country guide",
+      "neighborhood": "Dominican Republic",
+      "description": "3rd largest city it has a charming replica of the Italian village",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Dominican Republic",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 18.43,
+        "lng": -68.97
+      }
+    },
+    {
+      "id": "bayahibe",
+      "name": "Bayahibe",
+      "category": "Region in the country guide",
+      "neighborhood": "Dominican Republic",
+      "description": "Bayahibe is listed as a destination in the country guide. Check current local visitor information before traveling.",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Dominican Republic",
+        "region",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 18.366667,
+        "lng": -68.833333
+      }
+    },
+    {
+      "id": "bonao",
+      "name": "Bonao",
+      "category": "Region in the country guide",
+      "neighborhood": "Dominican Republic",
+      "description": "secluded village",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Dominican Republic",
+        "region",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 18.933333,
+        "lng": -70.4
+      }
+    },
+    {
+      "id": "cabarete",
+      "name": "Cabarete",
+      "category": "Region in the country guide",
+      "neighborhood": "Dominican Republic",
+      "description": "Cabarete is listed as a destination in the country guide. Check current local visitor information before traveling.",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Dominican Republic",
+        "region",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 19.749167,
+        "lng": -70.410556
+      }
+    }
+  ],
+  "foods": [
+    {
+      "id": "mab",
+      "name": "Mabí",
+      "category": "Local food",
+      "description": "Mabí is listed as a local food in the cited cuisine reference. Recipes and ingredients vary by region and cook.",
+      "where_to_try": "Ask at local restaurants or markets; availability varies by region and season.",
+      "dietary_notes": "Ingredients and cross-contact vary by recipe and venue. Ask staff about allergens and preparation.",
+      "source_id": "wikipedia_cuisine"
+    },
+    {
+      "id": "casabe",
+      "name": "Casabe",
+      "category": "Local food",
+      "description": "Casabe is listed as a local food in the cited cuisine reference. Recipes and ingredients vary by region and cook.",
+      "where_to_try": "Ask at local restaurants or markets; availability varies by region and season.",
+      "dietary_notes": "Ingredients and cross-contact vary by recipe and venue. Ask staff about allergens and preparation.",
+      "source_id": "wikipedia_cuisine"
+    },
+    {
+      "id": "pera_pi_a",
+      "name": "Pera piña",
+      "category": "Local food",
+      "description": "Pera piña is listed as a local food in the cited cuisine reference. Recipes and ingredients vary by region and cook.",
+      "where_to_try": "Ask at local restaurants or markets; availability varies by region and season.",
+      "dietary_notes": "Ingredients and cross-contact vary by recipe and venue. Ask staff about allergens and preparation.",
+      "source_id": "wikipedia_cuisine"
+    },
+    {
+      "id": "guarapo_de_pi_a",
+      "name": "Guarapo de piña",
+      "category": "Local food",
+      "description": "Guarapo de piña is listed as a local food in the cited cuisine reference. Recipes and ingredients vary by region and cook.",
+      "where_to_try": "Ask at local restaurants or markets; availability varies by region and season.",
+      "dietary_notes": "Ingredients and cross-contact vary by recipe and venue. Ask staff about allergens and preparation.",
+      "source_id": "wikipedia_cuisine"
+    },
+    {
+      "id": "tamales",
+      "name": "tamales",
+      "category": "Local food",
+      "description": "tamales is listed as a local food in the cited cuisine reference. Recipes and ingredients vary by region and cook.",
+      "where_to_try": "Ask at local restaurants or markets; availability varies by region and season.",
+      "dietary_notes": "Ingredients and cross-contact vary by recipe and venue. Ask staff about allergens and preparation.",
+      "source_id": "wikipedia_cuisine"
+    },
+    {
+      "id": "arroz_con_dulce",
+      "name": "Arroz con dulce",
+      "category": "Local food",
+      "description": "Arroz con dulce is listed as a local food in the cited cuisine reference. Recipes and ingredients vary by region and cook.",
+      "where_to_try": "Ask at local restaurants or markets; availability varies by region and season.",
+      "dietary_notes": "Ingredients and cross-contact vary by recipe and venue. Ask staff about allergens and preparation.",
+      "source_id": "wikipedia_cuisine"
+    },
+    {
+      "id": "bu_uelos_de_bacalao",
+      "name": "Buñuelos de bacalao",
+      "category": "Local food",
+      "description": "Buñuelos de bacalao is listed as a local food in the cited cuisine reference. Recipes and ingredients vary by region and cook.",
+      "where_to_try": "Ask at local restaurants or markets; availability varies by region and season.",
+      "dietary_notes": "Ingredients and cross-contact vary by recipe and venue. Ask staff about allergens and preparation.",
+      "source_id": "wikipedia_cuisine"
+    },
+    {
+      "id": "cr_me_caramel",
+      "name": "Crème caramel",
+      "category": "Local food",
+      "description": "Crème caramel is listed as a local food in the cited cuisine reference. Recipes and ingredients vary by region and cook.",
+      "where_to_try": "Ask at local restaurants or markets; availability varies by region and season.",
+      "dietary_notes": "Ingredients and cross-contact vary by recipe and venue. Ask staff about allergens and preparation.",
+      "source_id": "wikipedia_cuisine"
+    }
+  ],
+  "phrases": [
+    {
+      "id": "phrase_a_a_a",
+      "category": "Travel basics",
+      "english": "a, à, â",
+      "translated": "like f a ther (U.S. English) or c a t (UK English); ( IPA : a ). In Quebec French, sometimes more like \"aw\" as in the standard UK pronunciation of n o t",
+      "phonetic": " IPA : ɔ ",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_e_ai_er_es_ez_et",
+      "category": "Travel basics",
+      "english": "é, ai, -er, -es, -ez, -et",
+      "translated": "similar to d ay but shorter",
+      "phonetic": " IPA : e ",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_e_e",
+      "category": "Travel basics",
+      "english": "è, ê",
+      "translated": "more open, like s e t ( IPA : ɛ ). Sometimes diphthongised in Quebec French",
+      "phonetic": " IPA : ɛɪ̯ ",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_i_i",
+      "category": "Travel basics",
+      "english": "i, î",
+      "translated": "like s ee , but shorter and tenser",
+      "phonetic": " IPA : i ",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_o_o_au_eau",
+      "category": "Travel basics",
+      "english": "o, ô, au, eau",
+      "translated": "generally like b oa t",
+      "phonetic": " IPA : o ",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_l_ll",
+      "category": "Travel basics",
+      "english": "l, ll",
+      "translated": "light L (higher-pitched, non-dental), like British l ight ( IPA : l ); some exceptions for \"ll\" in the combination \"ille\" (sometimes pronounced ee-yuh, IPA : j ), or in \"guillotine\"",
+      "phonetic": "sometimes pronounced ee-yuh, IPA : j ",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_q_u",
+      "category": "Travel basics",
+      "english": "q(u)",
+      "translated": "most of the time k, like qu ick only in loanwords",
+      "phonetic": "most of the time k, like qu ick only in loanwords",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_t_th",
+      "category": "Travel basics",
+      "english": "t, th",
+      "translated": "like s t ill but pronounced with the tongue touching the teeth ( IPA : t̪ ); in Quebec, like ca ts ( IPA : t͡s ) when before \"i\" or \"y\"; like the second pronunciation of c in tion",
+      "phonetic": "tion",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_an_en_em",
+      "category": "Travel basics",
+      "english": "an, en, em",
+      "translated": "nasal a ( IPA : ɑ̃ ). Not always pronounced as a nasal, especially if the n or m is doubled: Emmanuel is pronounced as a normal \"emm\" sound",
+      "phonetic": "Emmanuel",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_in_ain",
+      "category": "Travel basics",
+      "english": "in, ain",
+      "translated": "nasal è",
+      "phonetic": " IPA : ɛ̃ ",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_ai_ail",
+      "category": "Travel basics",
+      "english": "aï, ail",
+      "translated": "like the English pronoun I",
+      "phonetic": " IPA : aj ",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_ay_ei",
+      "category": "Travel basics",
+      "english": "ay, éi",
+      "translated": "é and i smooshed together",
+      "phonetic": "é",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    }
+  ],
+  "quizzes": [
+    {
+      "id": "dominican_republic_country_quiz_v1",
+      "title": "Dominican Republic Places and Phrases Quiz",
+      "difficulty": "easy",
+      "questions": [
+        {
+          "id": "dominican_republic_q01",
+          "question": "Which destination is described this way: the capital city and the oldest European city in the Americas",
+          "options": [
+            "Santo Domingo",
+            "Juan Dolio",
+            "Puerto Plata",
+            "Punta Cana"
+          ],
+          "correct_index": 0,
+          "explanation": "Santo Domingo: the capital city and the oldest European city in the Americas"
+        },
+        {
+          "id": "dominican_republic_q02",
+          "question": "Which destination is described this way: a luxury apartment resort with beaches, yacht harbours, golf courses",
+          "options": [
+            "Punta Cana",
+            "Juan Dolio",
+            "San Pedro de Macoris",
+            "Santa Barbara De Samana"
+          ],
+          "correct_index": 1,
+          "explanation": "Juan Dolio: a luxury apartment resort with beaches, yacht harbours, golf courses"
+        },
+        {
+          "id": "dominican_republic_q03",
+          "question": "Which destination is described this way: a popular resort destination known for its pretty sandy beaches",
+          "options": [
+            "Punta Cana",
+            "Santa Barbara De Samana",
+            "Puerto Plata",
+            "Santiago de los Caballeros"
+          ],
+          "correct_index": 2,
+          "explanation": "Puerto Plata: a popular resort destination known for its pretty sandy beaches"
+        },
+        {
+          "id": "dominican_republic_q04",
+          "question": "Which destination is described this way: home to a coastline of sandy white beaches at the eastern tip of the",
+          "options": [
+            "San Pedro de Macoris",
+            "Santa Barbara De Samana",
+            "Sosua",
+            "Punta Cana"
+          ],
+          "correct_index": 3,
+          "explanation": "Punta Cana: home to a coastline of sandy white beaches at the eastern tip of the"
+        },
+        {
+          "id": "dominican_republic_q05",
+          "question": "Which destination is described this way: a sugarcane, baseball, university and tourist city",
+          "options": [
+            "San Pedro de Macoris",
+            "Santa Barbara De Samana",
+            "Santiago de los Caballeros",
+            "Sosua"
+          ],
+          "correct_index": 0,
+          "explanation": "San Pedro de Macoris: a sugarcane, baseball, university and tourist city"
+        },
+        {
+          "id": "dominican_republic_q06",
+          "question": "Which destination is described this way: a cute harbor town on the Samaná Peninsula",
+          "options": [
+            "Sosua",
+            "Santa Barbara De Samana",
+            "La Romana",
+            "Bayahibe"
+          ],
+          "correct_index": 1,
+          "explanation": "Santa Barbara De Samana: a cute harbor town on the Samaná Peninsula"
+        },
+        {
+          "id": "dominican_republic_q07",
+          "question": "Which destination is described this way: a city of old and classic Caribbean Spanish-style buildings",
+          "options": [
+            "Sosua",
+            "Bayahibe",
+            "Santiago de los Caballeros",
+            "Bonao"
+          ],
+          "correct_index": 2,
+          "explanation": "Santiago de los Caballeros: a city of old and classic Caribbean Spanish-style buildings"
+        },
+        {
+          "id": "dominican_republic_q08",
+          "question": "Which destination is described this way: a party destination for single men",
+          "options": [
+            "La Romana",
+            "Bayahibe",
+            "Cabarete",
+            "Sosua"
+          ],
+          "correct_index": 3,
+          "explanation": "Sosua: a party destination for single men"
+        },
+        {
+          "id": "dominican_republic_q09",
+          "question": "Which destination is described this way: 3rd largest city it has a charming replica of the Italian village",
+          "options": [
+            "La Romana",
+            "Bayahibe",
+            "Bonao",
+            "Cabarete"
+          ],
+          "correct_index": 0,
+          "explanation": "La Romana: 3rd largest city it has a charming replica of the Italian village"
+        },
+        {
+          "id": "dominican_republic_q10",
+          "question": "Which destination is described this way: Bayahibe is listed as a destination in the country guide. Check current local visitor information before traveling.",
+          "options": [
+            "Cabarete",
+            "Bayahibe",
+            "Santo Domingo",
+            "Juan Dolio"
+          ],
+          "correct_index": 1,
+          "explanation": "Bayahibe: Bayahibe is listed as a destination in the country guide. Check current local visitor information before traveling."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "id": "fact_01",
+      "topic": "Country context",
+      "fact": "Explored and claimed by Columbus on his first voyage on December 5, 1492, the island of Ayití, named by Columbus as La Hispaniola, became a springboard for Spanish conquest of the Caribbean and the American mainland"
+    },
+    {
+      "id": "fact_02",
+      "topic": "Country context",
+      "fact": "The island was first inhabited by the Taínos and Caribes. The Caribes were an Arawakan-speaking people who had arrived around 10,000 BCE. Within a few short years following the arrival of European explorers, the population of Tainos had significantly been reduced by the Spanish conquerors. Based on Fray Bartolomé de las Casas (Tratado de las Indias) between 1492 and 1498 the Spanish conquerors"
+    },
+    {
+      "id": "fact_03",
+      "topic": "Country context",
+      "fact": "The first European settlement founded on the American continent was on La Isabela, founded in 1493 using a 15th-century style in La Isabela, Puerto Plata (19°53'15.08\" N 71°04'48.41\" W). The City of Santo Domingo was founded by Bartolomé Colón, on August 5, 1496 and was moved by Frey Nicolás de Ovando to the west side of Ozama river in 1502"
+    },
+    {
+      "id": "fact_04",
+      "topic": "Country context",
+      "fact": "In 1606 the royal crown of Spain ordered the depopulation of the western end of the island due to high piracy and contraband. This led to the French invasion and the establishment of Haiti"
+    },
+    {
+      "id": "fact_05",
+      "topic": "Country context",
+      "fact": "In 1697, Spain recognized French dominion over the western third of the island, which in 1804 became Haiti. The remainder of the island, by then known as Santo Domingo, sought to gain its own independence in 1821, but was conquered and ruled by the Haitians for 22 years; it finally attained independence as the Dominican Republic in 1844"
+    },
+    {
+      "id": "fact_06",
+      "topic": "Country context",
+      "fact": "A legacy of unsettled, mostly non-representative rule for much of its subsequent history was brought to an end in 1966 when Joaquín Balaguer was elected president for his second, non-consecutive term (he had first served from 1960-1962). He maintained a tight grip on power for most of the next 30 years, until international reaction to flawed elections forced him to curtail his last term, hold new"
+    },
+    {
+      "id": "fact_07",
+      "topic": "Country context",
+      "fact": "The Dominican economy has had one of the fastest growth rates in the hemisphere"
+    },
+    {
+      "id": "fact_08",
+      "topic": "Country context",
+      "fact": "Tropical maritime with little seasonal temperature variation. There is a seasonal variation in rainfall. The island lies in the middle of the hurricane belt and is subject to severe storms from June to October. It experiences occasional flooding and periodic droughts"
+    }
+  ],
+  "hotels": [
+    {
+      "id": "base_santo_domingo",
+      "name": "Suggested base area: Santo Domingo",
+      "neighborhood": "Santo Domingo",
+      "tier": "Area suggestion, not a hotel listing",
+      "price_night": "Rates and availability vary by property; check providers directly.",
+      "description": "Santo Domingo is one of the guide-listed cities to consider as a base. Compare location, transport and current reviews.",
+      "tips": "Verify current prices and availability with the property or booking provider."
+    },
+    {
+      "id": "base_juan_dolio",
+      "name": "Suggested base area: Juan Dolio",
+      "neighborhood": "Juan Dolio",
+      "tier": "Area suggestion, not a hotel listing",
+      "price_night": "Rates and availability vary by property; check providers directly.",
+      "description": "Juan Dolio is one of the guide-listed cities to consider as a base. Compare location, transport and current reviews.",
+      "tips": "Verify current prices and availability with the property or booking provider."
+    },
+    {
+      "id": "base_puerto_plata",
+      "name": "Suggested base area: Puerto Plata",
+      "neighborhood": "Puerto Plata",
+      "tier": "Area suggestion, not a hotel listing",
+      "price_night": "Rates and availability vary by property; check providers directly.",
+      "description": "Puerto Plata is one of the guide-listed cities to consider as a base. Compare location, transport and current reviews.",
+      "tips": "Verify current prices and availability with the property or booking provider."
+    }
+  ],
+  "airports": [],
+  "content_sources": [
+    {
+      "id": "wikivoyage_country",
+      "title": "Wikivoyage: Dominican Republic country guide and revision history",
+      "publisher": "Wikivoyage contributors",
+      "url": "https://en.wikivoyage.org/wiki/Dominican_Republic",
+      "history_url": "https://en.wikivoyage.org/w/index.php?title=Dominican_Republic&action=history",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "changes_made": "Selected entries and descriptions were shortened and structured into an offline guide.",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "wikivoyage_phrasebook",
+      "title": "Wikivoyage phrasebook: French phrasebook",
+      "publisher": "Wikivoyage contributors",
+      "url": "https://en.wikivoyage.org/wiki/French_phrasebook",
+      "history_url": "https://en.wikivoyage.org/w/index.php?title=French_phrasebook&action=history",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "changes_made": "Selected phrasebook entries were shortened and structured for offline use.",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "image_santo_domingo",
+      "title": "Wikimedia Commons image: Santo Domingo - 55370469900.jpg",
+      "publisher": "Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:Santo_Domingo_-_55370469900.jpg",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "country_metadata_reference",
+      "title": "CountryInfo and pycountry reference data",
+      "publisher": "CountryInfo contributors; pycountry contributors",
+      "url": "https://github.com/porimol/countryinfo",
+      "history_url": "https://github.com/porimol/countryinfo/commits/main",
+      "license": "CountryInfo MIT; ISO reference values from pycountry",
+      "changes_made": "Country currency code, language code and timezone fields copied from packaged reference data; confirm before travel."
+    },
+    {
+      "id": "wikipedia_cuisine",
+      "title": "Wikipedia: Dominican Republic cuisine",
+      "publisher": "Wikipedia contributors",
+      "url": "https://en.wikipedia.org/wiki/Dominican_Republic_cuisine",
+      "history_url": "https://en.wikipedia.org/w/index.php?title=Dominican_Republic_cuisine&action=history",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "changes_made": "Selected local dish names were structured for the offline guide.",
+      "checked_on": "2026-12-10"
+    }
+  ]
+}

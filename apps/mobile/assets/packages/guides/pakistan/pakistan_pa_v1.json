@@ -1,0 +1,759 @@
+{
+  "manifest": {
+    "package_id": "pakistan_pa_v1",
+    "destination_id": "pakistan",
+    "name": "Pakistan",
+    "country": "Pakistan",
+    "region": null,
+    "coverage_scope": "country",
+    "version": 3,
+    "schema_version": "1.0.0",
+    "created_at": "2026-12-10T00:00:00Z",
+    "size_bytes": 143360,
+    "checksum_sha256": "740148d0b4c9d8885aec73b61cf2c1a32c3cc91c2f27b3cd0c9ffd32a4c718a8",
+    "checksum_file": "pakistan_pa_v1.sqlite",
+    "capabilities": {
+      "offline_fts": true,
+      "offline_maps": true,
+      "audio_phrases": false
+    },
+    "content_license": "CC BY-SA 4.0 for reused Wikivoyage text; see content_sources for attribution and history links."
+  },
+  "overview": {
+    "tagline": "Pakistan: country-wide travel guide",
+    "summary": "The Islamic Republic of Pakistan ( Urdu : پاکستان Pākistān ) is a country at the crossroads of Western , Central , South and East Asia . Conceived as a separate homeland for Muslims in South Asia, the country's tourism industry had its heyday during the 1960s thanks to the Hippie Trail . Unfortunately, the country has been in a state of flux since the 1970s, with many countries declaring it unsafe to visit",
+    "currency": {
+      "name": "Pakistan Rupee",
+      "code": "PKR",
+      "symbol": "—",
+      "tipping_culture": "Tipping customs vary by service and region; check the bill and ask locally."
+    },
+    "language": "English, Urdu",
+    "timezone": "UTC+05:00",
+    "emergency_numbers": {},
+    "cultural_dos_and_donts": {
+      "dos": [
+        "18 February – 19 March 2026 ( 1447 AH )",
+        "8 February – 8 March 2027 ( 1448 AH )",
+        "28 January – 25 February 2028 ( 1449 AH )",
+        "16 January – 12 February 2029 ( 1450 AH )"
+      ],
+      "donts": [
+        "Discussion about religion should always remain respectful and positive – many Pakistanis are strongly religious, and negative talk about religion can very easily elicit some strong responses",
+        "If at all possible, try not to schedule meetings during Ramadan. The workday is shortened, and since Muslims fast, they will not be able to offer you tea, which is a sign of hospitality. Meetings are also not scheduled during prayers. Refer to travelling",
+        "Remember to remove your shoes when entering a religious building. There are dedicated areas where your footwear may be stored for a small fee in shrines. There may be racks for them in mosques, otherwise just leave them where others do. Women aren't generally",
+        "Pakistanis, by and large, are neutral communicators . Although Pakistanis try to be respectful and courteous in social situations, words are often taken at face value. It's important to be explicitly clear and upfront about what you intend to say as"
+      ]
+    }
+  },
+  "landmarks": [
+    {
+      "id": "islamabad",
+      "name": "Islamabad",
+      "category": "City in the country guide",
+      "neighborhood": "Pakistan",
+      "description": "the federal capital, a relatively new planned city with a much more \"laid back\" feel than the other cities",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Pakistan",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 33.698889,
+        "lng": 73.036944
+      },
+      "image_asset": "assets/packages/guides/pakistan/images/islamabad.webp",
+      "image_author": "Kamranmangrio",
+      "image_license": "CC BY-SA 4.0",
+      "image_license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "image_source_url": "https://commons.wikimedia.org/wiki/File:Islamabad_skyline.jpg",
+      "image_credit": "Kamranmangrio, CC BY-SA 4.0; “Islamabad skyline.jpg” — https://commons.wikimedia.org/wiki/File:Islamabad_skyline.jpg; license: https://creativecommons.org/licenses/by-sa/4.0"
+    },
+    {
+      "id": "faisalabad",
+      "name": "Faisalabad",
+      "category": "City in the country guide",
+      "neighborhood": "Pakistan",
+      "description": "a major city in Punjab, famous for its textile industry",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Pakistan",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 31.418,
+        "lng": 73.079
+      }
+    },
+    {
+      "id": "karachi",
+      "name": "Karachi",
+      "category": "City in the country guide",
+      "neighborhood": "Pakistan",
+      "description": "the financial capital and the largest city of the country, it's an industrial port city and the provincial capital of Sindh",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Pakistan",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 24.86,
+        "lng": 67.01
+      }
+    },
+    {
+      "id": "lahore",
+      "name": "Lahore",
+      "category": "City in the country guide",
+      "neighborhood": "Pakistan",
+      "description": "city of the Mughals, it's a bustling and very historical city in the Punjab that shouldn't be missed",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Pakistan",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 31.549722,
+        "lng": 74.343611
+      }
+    },
+    {
+      "id": "multan",
+      "name": "Multan",
+      "category": "City in the country guide",
+      "neighborhood": "Pakistan",
+      "description": "the City of Saints, famous for blue pottery, ornamental glasswork, and Khussa – a type of shoes",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Pakistan",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 30.197778,
+        "lng": 71.471111
+      }
+    },
+    {
+      "id": "muzaffarabad",
+      "name": "Muzaffarabad",
+      "category": "City in the country guide",
+      "neighborhood": "Pakistan",
+      "description": "capital of Azad Kashmir and a very picturesque city",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Pakistan",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 34.37,
+        "lng": 73.471111
+      }
+    },
+    {
+      "id": "peshawar",
+      "name": "Peshawar",
+      "category": "City in the country guide",
+      "neighborhood": "Pakistan",
+      "description": "capital city of the Khyber Pakhtunkhwa and the gateway to Khyber Pass",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Pakistan",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 34.014444,
+        "lng": 71.5675
+      }
+    },
+    {
+      "id": "quetta",
+      "name": "Quetta",
+      "category": "City in the country guide",
+      "neighborhood": "Pakistan",
+      "description": "capital city of Balochistan",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Pakistan",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 30.195833,
+        "lng": 67.017222
+      }
+    },
+    {
+      "id": "sialkot",
+      "name": "Sialkot",
+      "category": "City in the country guide",
+      "neighborhood": "Pakistan",
+      "description": "the city of sports goods, famous for its exports industry, and one of the oldest cities in the region",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Pakistan",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 32.5,
+        "lng": 74.533333
+      }
+    },
+    {
+      "id": "karakoram_highway",
+      "name": "Karakoram Highway",
+      "category": "Region in the country guide",
+      "neighborhood": "Pakistan",
+      "description": "part of the historic Silk Road and the main artery running north to China",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Pakistan",
+        "region",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 36.850278,
+        "lng": 75.428333
+      }
+    },
+    {
+      "id": "murree",
+      "name": "Murree",
+      "category": "Region in the country guide",
+      "neighborhood": "Pakistan",
+      "description": "a popular Himalayan hill station one hours drive from Islamabad",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Pakistan",
+        "region",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 33.9042,
+        "lng": 73.3903
+      }
+    },
+    {
+      "id": "khewra_salt_mine",
+      "name": "Khewra Salt Mine",
+      "category": "Region in the country guide",
+      "neighborhood": "Pakistan",
+      "description": "the second largest salt mine of the world. Nearly two hours drive from Islamabad towards south via the motorway",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Pakistan",
+        "region",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 32.653056,
+        "lng": 73.01
+      }
+    }
+  ],
+  "foods": [
+    {
+      "id": "aloo",
+      "name": "aloo",
+      "category": "Local food",
+      "description": "or aalu — potato",
+      "where_to_try": "Look for aloo at restaurants and markets in Pakistan; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country",
+      "image_asset": "assets/packages/guides/pakistan/images/aloo.webp",
+      "image_author": "Ravi Dwivedi",
+      "image_license": "CC BY-SA 4.0",
+      "image_license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "image_source_url": "https://commons.wikimedia.org/wiki/File:Aloo_Tikki_2.jpg",
+      "image_credit": "Ravi Dwivedi, CC BY-SA 4.0; “Aloo Tikki 2.jpg” — https://commons.wikimedia.org/wiki/File:Aloo_Tikki_2.jpg; license: https://creativecommons.org/licenses/by-sa/4.0"
+    },
+    {
+      "id": "baigan",
+      "name": "baigan",
+      "category": "Local food",
+      "description": "or baingan — eggplant/aubergine",
+      "where_to_try": "Look for baigan at restaurants and markets in Pakistan; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "gobhi",
+      "name": "gobhi",
+      "category": "Local food",
+      "description": "or gobi — cauliflower (or other cabbage)",
+      "where_to_try": "Look for gobhi at restaurants and markets in Pakistan; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "mirch",
+      "name": "mirch",
+      "category": "Local food",
+      "description": "chilli pepper",
+      "where_to_try": "Look for mirch at restaurants and markets in Pakistan; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "murgh",
+      "name": "murgh",
+      "category": "Local food",
+      "description": "or murg — chicken",
+      "where_to_try": "Look for murgh at restaurants and markets in Pakistan; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "palak",
+      "name": "palak",
+      "category": "Local food",
+      "description": "or saag — spinach (or other greens)",
+      "where_to_try": "Look for palak at restaurants and markets in Pakistan; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "paneer",
+      "name": "paneer",
+      "category": "Local food",
+      "description": "Indian cottage cheese",
+      "where_to_try": "Look for paneer at restaurants and markets in Pakistan; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "naan",
+      "name": "Naan",
+      "category": "Local food",
+      "description": "A soft and thick flat bread that often requires special clay ovens (tandoor) and cannot be properly made on home stoves. Typically leavened with yeast and mainly made with white flour. Some varieties like the Roghani and Peshwari may also be sprinkled with sesame seeds. Authentic naans are seldom, if ever, made at home since they require a tandoor based cooking and require prep work. Numerous varieties of plain as",
+      "where_to_try": "Look for Naan at restaurants and markets in Pakistan; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "tandoori_roti",
+      "name": "Tandoori Roti",
+      "category": "Local food",
+      "description": "These are extremely popular all over Pakistan. Tandoori rotis are baked in a clay oven called tandoor and are consumed with just about anything. In rural Pakistan, many houses have their own tandoor while the ones without use a communal one. In urban Pakistan, bread shops or \"nanbai\"/\"tandoor\" shops are fairly common and supply fresh, tandoor baked breads to household customers as well. A homemade bread that doesn't",
+      "where_to_try": "Look for Tandoori Roti at restaurants and markets in Pakistan; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "roti_chipati",
+      "name": "Roti/Chipati",
+      "category": "Local food",
+      "description": "A homemade bread, much thinner than naan and usually made out of unrefined flour, and which is ready in minutes. Most common bread made in urban homes where a tandoor is not available. They are cooked over a flat or slightly convex dark colored pan known as 'tava'. Roti are made of whole wheat flour and are thin and unleavened. Wheat based Tortillas are probably the most common analogous to chapatis, through Roti is",
+      "where_to_try": "Look for Roti/Chipati at restaurants and markets in Pakistan; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "roti",
+      "name": "roti",
+      "category": "Local food",
+      "description": "Paratha - An extremely oily version of the roti . Usually excellent if you're going out to eat, but beware of health concerns; often it is literally dripping with oil because it is meant to be part of a rich meal. Paratha is commonly cooked in a pure oil like \"desi ghee\". A flat, layered bread made with ghee and generally cooked on a 'tava'. However, a 'tandoor' based version is also common in rural areas. Parathas",
+      "where_to_try": "Look for roti at restaurants and markets in Pakistan; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "sheer_mal",
+      "name": "Sheer Mal",
+      "category": "Local food",
+      "description": "This is a slightly sweetened, lightly oiled bread that has waffle-like squares punched in it. It is often considered the most desirable bread and is a delicacy to most people. Often paired with nihari. Another breakfast version of sheermal is very much like the Italian Panettone (albeit in a flat naan-like shape) with added dried fruits and candy. It is a festive bread prepared with milk ('sheer') and butter with",
+      "where_to_try": "Look for Sheer Mal at restaurants and markets in Pakistan; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country"
+    }
+  ],
+  "phrases": [
+    {
+      "id": "phrase_hello",
+      "category": "Basics",
+      "english": "Hello",
+      "translated": "السلام علیکم",
+      "phonetic": "as-SALAAM alaykum",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_how_are_you",
+      "category": "Basics",
+      "english": "How are you?",
+      "translated": "(آپ کا) کیا حال ہے؟ (AAP KAA) KYAA HAAL HAI?",
+      "phonetic": "(AAP KAA) KYAA HAAL HAI?",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_fine_thank_you",
+      "category": "Basics",
+      "english": "Fine, thank you",
+      "translated": "میں ٹھیک ہوں، الحمد اللہ۔",
+      "phonetic": "maIN Theek hoo, al-hamdulillah",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_what_is_your_name",
+      "category": "Basics",
+      "english": "What is your name?",
+      "translated": "آپ كا كيا نام ہے؟",
+      "phonetic": "AAP KAA KIYAA NAAM hai?",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_my_name_is",
+      "category": "Basics",
+      "english": "My name is ______",
+      "translated": "ميرا نام ______ ہے۔",
+      "phonetic": "Mera naam ______ hai",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_nice_to_meet_you",
+      "category": "Basics",
+      "english": "Nice to meet you",
+      "translated": "آپ سے مل کر خوشی ہوئی۔",
+      "phonetic": "AAP se mil kar xushi houee",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_please",
+      "category": "Basics",
+      "english": "Please",
+      "translated": "برائے مہربانی۔",
+      "phonetic": "Ba-raa-ay may-har-baa-ni",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_thank_you",
+      "category": "Basics",
+      "english": "Thank you",
+      "translated": "شکریہ۔",
+      "phonetic": "SHukriyaa",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_yes",
+      "category": "Basics",
+      "english": "Yes",
+      "translated": "جی/ہاں۔",
+      "phonetic": "Jee/Haa",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_no_not",
+      "category": "Basics",
+      "english": "No / not",
+      "translated": "نہیں۔",
+      "phonetic": "Nahee",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_excuse_me_getting_attention",
+      "category": "Basics",
+      "english": "Excuse me. ( getting attention )",
+      "translated": "سنئے۔",
+      "phonetic": "Sun-ni-ay",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_excuse_me_begging_pardon",
+      "category": "Basics",
+      "english": "Excuse me. (\"begging pardon\")",
+      "translated": "گستاخی معاف۔",
+      "phonetic": "Gus-taa-khi maaf",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    }
+  ],
+  "quizzes": [
+    {
+      "id": "pakistan_country_quiz_v1",
+      "title": "Pakistan Places and Phrases Quiz",
+      "difficulty": "easy",
+      "questions": [
+        {
+          "id": "pakistan_q01",
+          "question": "Which destination is described this way: the federal capital, a relatively new planned city with a much more \"laid back\" feel than the other cities",
+          "options": [
+            "Islamabad",
+            "Faisalabad",
+            "Karachi",
+            "Lahore"
+          ],
+          "correct_index": 0,
+          "explanation": "Islamabad: the federal capital, a relatively new planned city with a much more \"laid back\" feel than the other cities"
+        },
+        {
+          "id": "pakistan_q02",
+          "question": "Which destination is described this way: a major city in Punjab, famous for its textile industry",
+          "options": [
+            "Lahore",
+            "Faisalabad",
+            "Multan",
+            "Muzaffarabad"
+          ],
+          "correct_index": 1,
+          "explanation": "Faisalabad: a major city in Punjab, famous for its textile industry"
+        },
+        {
+          "id": "pakistan_q03",
+          "question": "Which destination is described this way: the financial capital and the largest city of the country, it's an industrial port city and the provincial capital of Sindh",
+          "options": [
+            "Lahore",
+            "Muzaffarabad",
+            "Karachi",
+            "Peshawar"
+          ],
+          "correct_index": 2,
+          "explanation": "Karachi: the financial capital and the largest city of the country, it's an industrial port city and the provincial capital of Sindh"
+        },
+        {
+          "id": "pakistan_q04",
+          "question": "Which destination is described this way: city of the Mughals, it's a bustling and very historical city in the Punjab that shouldn't be missed",
+          "options": [
+            "Multan",
+            "Muzaffarabad",
+            "Quetta",
+            "Lahore"
+          ],
+          "correct_index": 3,
+          "explanation": "Lahore: city of the Mughals, it's a bustling and very historical city in the Punjab that shouldn't be missed"
+        },
+        {
+          "id": "pakistan_q05",
+          "question": "Which destination is described this way: the City of Saints, famous for blue pottery, ornamental glasswork, and Khussa – a type of shoes",
+          "options": [
+            "Multan",
+            "Muzaffarabad",
+            "Peshawar",
+            "Quetta"
+          ],
+          "correct_index": 0,
+          "explanation": "Multan: the City of Saints, famous for blue pottery, ornamental glasswork, and Khussa – a type of shoes"
+        },
+        {
+          "id": "pakistan_q06",
+          "question": "Which destination is described this way: capital of Azad Kashmir and a very picturesque city",
+          "options": [
+            "Quetta",
+            "Muzaffarabad",
+            "Sialkot",
+            "Karakoram Highway"
+          ],
+          "correct_index": 1,
+          "explanation": "Muzaffarabad: capital of Azad Kashmir and a very picturesque city"
+        },
+        {
+          "id": "pakistan_q07",
+          "question": "Which destination is described this way: capital city of the Khyber Pakhtunkhwa and the gateway to Khyber Pass",
+          "options": [
+            "Quetta",
+            "Karakoram Highway",
+            "Peshawar",
+            "Murree"
+          ],
+          "correct_index": 2,
+          "explanation": "Peshawar: capital city of the Khyber Pakhtunkhwa and the gateway to Khyber Pass"
+        },
+        {
+          "id": "pakistan_q08",
+          "question": "Which destination is described this way: capital city of Balochistan",
+          "options": [
+            "Sialkot",
+            "Karakoram Highway",
+            "Khewra Salt Mine",
+            "Quetta"
+          ],
+          "correct_index": 3,
+          "explanation": "Quetta: capital city of Balochistan"
+        },
+        {
+          "id": "pakistan_q09",
+          "question": "Which destination is described this way: the city of sports goods, famous for its exports industry, and one of the oldest cities in the region",
+          "options": [
+            "Sialkot",
+            "Karakoram Highway",
+            "Murree",
+            "Khewra Salt Mine"
+          ],
+          "correct_index": 0,
+          "explanation": "Sialkot: the city of sports goods, famous for its exports industry, and one of the oldest cities in the region"
+        },
+        {
+          "id": "pakistan_q10",
+          "question": "Which destination is described this way: part of the historic Silk Road and the main artery running north to China",
+          "options": [
+            "Khewra Salt Mine",
+            "Karakoram Highway",
+            "Islamabad",
+            "Faisalabad"
+          ],
+          "correct_index": 1,
+          "explanation": "Karakoram Highway: part of the historic Silk Road and the main artery running north to China"
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "id": "fact_01",
+      "topic": "Country context",
+      "fact": "Pakistan is the world's 33rd largest country by size. With a population exceeding 207.2 million people, it is the fifth most populous country in the world"
+    },
+    {
+      "id": "fact_02",
+      "topic": "Country context",
+      "fact": "The history of Pakistan can be traced back to the earliest ancient human civilisations in South Asia. The earliest evidence of farming in South Asia is from 7,000 BCE in Mehrgarh . Mehrgarh in present-day Balochistan was a small farming village and centre of agriculture in South Asia during New Stone Age period which lasted until its abandonment around 2600 BCE due to climate change and was"
+    },
+    {
+      "id": "fact_03",
+      "topic": "Country context",
+      "fact": "Prior to the late 18th century, Pakistan was the main Islamic stronghold in the Mughal Empire , which at its peak covered the great majority of the Indian subcontinent. The area that now makes up Pakistan kept its status as one of the main cultural and political hubs of South Asia for over 300 years. From the late 18th century until 1947, Pakistan was part of the British Empire , and one can"
+    },
+    {
+      "id": "fact_04",
+      "topic": "Country context",
+      "fact": "The name Pakistan was used officially after the partition of (British) India into the two nation-states of India and Pakistan in 1947. However, the word Pakistan was first used by Choudhry Rahmat Ali back in 1933 in his declaration, Now or Never – calling for its separation from the Empire. Afterwards, British-ruled India was divided into the Islamic Republic of Pakistan (with two sections, West"
+    },
+    {
+      "id": "fact_05",
+      "topic": "Country context",
+      "fact": "After its independence, Pakistan struggled with massive migration across the Indian border and conflicts about the constitution, the status of different ethnic groups, minority religions and languages, among other issues, not helped by the conflicts with India about water and borders. The military has several times intervened in the politics, with several coups d'état. Despite the political"
+    },
+    {
+      "id": "fact_06",
+      "topic": "Country context",
+      "fact": "Pakistan's population is multicultural: their ancestors include Arabs from after the Islamic expeditions, Persians from Bukhara and Samarkand, Turks from Central Asia – and the native Sindhus, whose ancestors converted to Islam. Ethnic groups such as Punjabis, Sindhis, Seraikis, Pashtuns, Mohajirs and Balochs all have different native languages, cultures and histories"
+    },
+    {
+      "id": "fact_07",
+      "topic": "Country context",
+      "fact": "India and Pakistan have a bitter and long-standing dispute over Kashmir; each government claims territory that is under the control of the other. Put short, the dispute originated when the Muslim-majority princely state ruled by Hindu aristocrats remained undecided during the partition of British India. Both countries have fought 4 major wars and more skirmishes since their independence"
+    },
+    {
+      "id": "fact_08",
+      "topic": "Country context",
+      "fact": "Wikivoyage, however, deals only with the current situation on the ground; our maps show and our text describes that situation without taking sides in the dispute. If you can go there with a Pakistani visa today then we treat it as being in Pakistan, and if you need an Indian visa, we treat it as being in India. This is the most important distinction for travellers"
+    }
+  ],
+  "hotels": [
+    {
+      "id": "base_islamabad",
+      "name": "Suggested base area: Islamabad",
+      "neighborhood": "Islamabad",
+      "tier": "Area suggestion, not a hotel listing",
+      "price_night": "Rates and availability vary by property; check providers directly.",
+      "description": "Islamabad is one of the guide-listed cities to consider as a base. Compare location, transport and current reviews.",
+      "tips": "Verify current prices and availability with the property or booking provider."
+    },
+    {
+      "id": "base_faisalabad",
+      "name": "Suggested base area: Faisalabad",
+      "neighborhood": "Faisalabad",
+      "tier": "Area suggestion, not a hotel listing",
+      "price_night": "Rates and availability vary by property; check providers directly.",
+      "description": "Faisalabad is one of the guide-listed cities to consider as a base. Compare location, transport and current reviews.",
+      "tips": "Verify current prices and availability with the property or booking provider."
+    },
+    {
+      "id": "base_karachi",
+      "name": "Suggested base area: Karachi",
+      "neighborhood": "Karachi",
+      "tier": "Area suggestion, not a hotel listing",
+      "price_night": "Rates and availability vary by property; check providers directly.",
+      "description": "Karachi is one of the guide-listed cities to consider as a base. Compare location, transport and current reviews.",
+      "tips": "Verify current prices and availability with the property or booking provider."
+    }
+  ],
+  "airports": [],
+  "content_sources": [
+    {
+      "id": "wikivoyage_country",
+      "title": "Wikivoyage: Pakistan country guide and revision history",
+      "publisher": "Wikivoyage contributors",
+      "url": "https://en.wikivoyage.org/wiki/Pakistan",
+      "history_url": "https://en.wikivoyage.org/w/index.php?title=Pakistan&action=history",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "changes_made": "Selected entries and descriptions were shortened and structured into an offline guide.",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "wikivoyage_phrasebook",
+      "title": "Wikivoyage phrasebook: Urdu phrasebook",
+      "publisher": "Wikivoyage contributors",
+      "url": "https://en.wikivoyage.org/wiki/Urdu_phrasebook",
+      "history_url": "https://en.wikivoyage.org/w/index.php?title=Urdu_phrasebook&action=history",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "changes_made": "Selected phrasebook entries were shortened and structured for offline use.",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "image_islamabad",
+      "title": "Wikimedia Commons image: Islamabad skyline.jpg",
+      "publisher": "Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:Islamabad_skyline.jpg",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "image_aloo",
+      "title": "Wikimedia Commons image: Aloo Tikki 2.jpg",
+      "publisher": "Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:Aloo_Tikki_2.jpg",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "country_metadata_reference",
+      "title": "CountryInfo and pycountry reference data",
+      "publisher": "CountryInfo contributors; pycountry contributors",
+      "url": "https://github.com/porimol/countryinfo",
+      "history_url": "https://github.com/porimol/countryinfo/commits/main",
+      "license": "CountryInfo MIT; ISO reference values from pycountry",
+      "changes_made": "Country currency code, language code and timezone fields copied from packaged reference data; confirm before travel."
+    }
+  ]
+}
