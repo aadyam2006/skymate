@@ -115,9 +115,11 @@ def main():
     for entry in entries:
         source = ROOT / "shared/packages" / entry["folder"] / entry["manifest_file"]
         package = json.loads(source.read_text(encoding="utf-8"))
-        if not package.get("landmarks") or not package.get("foods"):
+        if not package.get("landmarks"):
             continue
         for section in ("landmarks", "foods"):
+            if not package.get(section):
+                continue
             item = package[section][0]
             if item.get("image_asset") and (source.parent / item["image_asset"]).is_file():
                 continue

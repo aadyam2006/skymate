@@ -2,6 +2,84 @@
   "schema_version": "1.0.0",
   "packages": [
     {
+      "destination_id": "afghanistan",
+      "package_id": "afghanistan_af_v1",
+      "name": "Afghanistan",
+      "country": "Afghanistan",
+      "region": null,
+      "coverage_scope": "country",
+      "version": 2,
+      "folder": "afghanistan",
+      "manifest_file": "afghanistan_af_v1.json",
+      "database_file": "afghanistan_af_v1.sqlite",
+      "checksum_sha256": "147195e31c809842a833cd9b3590a7a945da35b58a098afca49bbd5425c4e1de",
+      "size_bytes": 147456,
+      "image_assets": [
+        {
+          "asset_path": "images/kabul.webp",
+          "repository_path": "shared/packages/afghanistan/images/kabul.webp",
+          "size_bytes": 53952,
+          "checksum_sha256": "5780070ea1f50d8517035cf9c4729cb07efe8a67c0d30539cf850a0d382c97e8"
+        },
+        {
+          "asset_path": "images/naan.webp",
+          "repository_path": "shared/packages/afghanistan/images/naan.webp",
+          "size_bytes": 18894,
+          "checksum_sha256": "b07576cbaa12af2467ed0139ee075c08a37bd991d36d2a2b57c93e1eeb0f0451"
+        }
+      ]
+    },
+    {
+      "destination_id": "albania",
+      "package_id": "albania_al_v1",
+      "name": "Albania",
+      "country": "Albania",
+      "region": null,
+      "coverage_scope": "country",
+      "version": 2,
+      "folder": "albania",
+      "manifest_file": "albania_al_v1.json",
+      "database_file": "albania_al_v1.sqlite",
+      "checksum_sha256": "7dab3a04072dc9b151186b3e1557b8dc4684d6428607bdce6b023992b368b332",
+      "size_bytes": 159744,
+      "image_assets": [
+        {
+          "asset_path": "images/tirana.webp",
+          "repository_path": "shared/packages/albania/images/tirana.webp",
+          "size_bytes": 55660,
+          "checksum_sha256": "02409bc50e4c9bea432ac2a5fb4b99cd9f61ac7999725ef6ba3ad83d4b3e48f9"
+        },
+        {
+          "asset_path": "images/tasqebap.webp",
+          "repository_path": "shared/packages/albania/images/tasqebap.webp",
+          "size_bytes": 35114,
+          "checksum_sha256": "cd225fc2f3a123f57e7689063ec34c5e801a3e0b0e3df502adc339ade3b9b3a6"
+        }
+      ]
+    },
+    {
+      "destination_id": "algeria",
+      "package_id": "algeria_al_v1",
+      "name": "Algeria",
+      "country": "Algeria",
+      "region": null,
+      "coverage_scope": "country",
+      "version": 2,
+      "folder": "algeria",
+      "manifest_file": "algeria_al_v1.json",
+      "database_file": "algeria_al_v1.sqlite",
+      "checksum_sha256": "be4995d23c6cc8616a49ac75677aa7563f06315f90cbd87352f4062f37ee293d",
+      "size_bytes": 135168,
+      "image_assets": [
+        {
+          "asset_path": "images/algiers.webp",
+          "repository_path": "shared/packages/algeria/images/algiers.webp",
+          "size_bytes": 39650,
+          "checksum_sha256": "fa5bf793d46e9d444af79b549a2d92d63959318871383d849b427ec2ed62c64d"
+        }
+      ]
+    },
+    {
       "destination_id": "andhra_pradesh",
       "package_id": "andhra_pradesh_in_v1",
       "name": "Andhra Pradesh",
@@ -15,6 +93,84 @@
       "checksum_sha256": "ac2c5b142b50c824b6608bb6a19cfff1c6488087b25270d0485dcaafe372acff",
       "size_bytes": 143360,
       "image_assets": []
+    },
+    {
+      "destination_id": "andorra",
+      "package_id": "andorra_an_v1",
+      "name": "Andorra",
+      "country": "Andorra",
+      "region": null,
+      "coverage_scope": "country",
+      "version": 2,
+      "folder": "andorra",
+      "manifest_file": "andorra_an_v1.json",
+      "database_file": "andorra_an_v1.sqlite",
+      "checksum_sha256": "b8b22da268927ad6240befb7aeb06f371c6b0dd6b97bcab92edb68d7515934fb",
+      "size_bytes": 122880,
+      "image_assets": [
+        {
+          "asset_path": "images/andorra_la_vella.webp",
+          "repository_path": "shared/packages/andorra/images/andorra_la_vella.webp",
+          "size_bytes": 34944,
+          "checksum_sha256": "537a5973377202aec4b487e549d2763725d396d2909036b8f78e75e2ceee0296"
+        }
+      ]
+    },
+    {
+      "destination_id": "angola",
+      "package_id": "angola_an_v1",
+      "name": "Angola",
+      "country": "Angola",
+      "region": null,
+      "coverage_scope": "country",
+      "version": 2,
+      "folder": "angola",
+      "manifest_file": "angola_an_v1.json",
+      "database_file": "angola_an_v1.sqlite",
+      "checksum_sha256": "05a4dd0ec7881a4b205d3baa9b65f3434904942ecb2b08a013af1b531b0e7ab8",
+      "size_bytes": 135168,
+      "image_assets": [
+        {
+          "asset_path": "images/luanda.webp",
+          "repository_path": "shared/packages/angola/images/luanda.webp",
+          "size_bytes": 13608,
+          "checksum_sha256": "fea8cea201227f9d1867eb1d5eb8ab950f57e670e479574ac09fcfd3b1c7a6c9"
+        },
+        {
+          "asset_path": "images/muamba_de_galinha.webp",
+          "repository_path": "shared/packages/angola/images/muamba_de_galinha.webp",
+          "size_bytes": 17506,
+          "checksum_sha256": "f968f752786854f6bb3249100d88ba1118db2137eba4157e798184cd32b1ee76"
+        }
+      ]
+    },
+    {
+      "destination_id": "antigua_and_barbuda",
+      "package_id": "antigua_and_barbuda_an_v1",
+      "name": "Antigua and Barbuda",
+      "country": "Antigua and Barbuda",
+      "region": null,
+      "coverage_scope": "country",
+      "version": 2,
+      "folder": "antigua_and_barbuda",
+      "manifest_file": "antigua_and_barbuda_an_v1.json",
+      "database_file": "antigua_and_barbuda_an_v1.sqlite",
+      "checksum_sha256": "ea093e049f8c0bcdad2ec059141bb3640a1626a3508d234b4e9f44525108983d",
+      "size_bytes": 122880,
+      "image_assets": [
+        {
+          "asset_path": "images/saint_john_s.webp",
+          "repository_path": "shared/packages/antigua_and_barbuda/images/saint_john_s.webp",
+          "size_bytes": 75194,
+          "checksum_sha256": "717a537b7c3ae3f78770734ec55387578d1d56dc7fdaa39579ff4b1c639e8726"
+        },
+        {
+          "asset_path": "images/harmony_hall.webp",
+          "repository_path": "shared/packages/antigua_and_barbuda/images/harmony_hall.webp",
+          "size_bytes": 52710,
+          "checksum_sha256": "64ea1384a957e11eff32bd1c2f8e8cebe6e157e38d87fa9c88fe5bf1a8d5d7df"
+        }
+      ]
     },
     {
       "destination_id": "argentina",
@@ -41,6 +197,34 @@
           "repository_path": "shared/packages/argentina/images/asado.webp",
           "size_bytes": 60570,
           "checksum_sha256": "719d51ce5d0dc379ff1d693b3bfd0f647b14dfd89e46d2c6ed1786a7ff97f054"
+        }
+      ]
+    },
+    {
+      "destination_id": "armenia",
+      "package_id": "armenia_ar_v1",
+      "name": "Armenia",
+      "country": "Armenia",
+      "region": null,
+      "coverage_scope": "country",
+      "version": 2,
+      "folder": "armenia",
+      "manifest_file": "armenia_ar_v1.json",
+      "database_file": "armenia_ar_v1.sqlite",
+      "checksum_sha256": "13aad3d4c5f6205d29d82a1c09275339cf19436e1fa63f537270a635934e7221",
+      "size_bytes": 147456,
+      "image_assets": [
+        {
+          "asset_path": "images/yerevan.webp",
+          "repository_path": "shared/packages/armenia/images/yerevan.webp",
+          "size_bytes": 35728,
+          "checksum_sha256": "463de37ec91b0365d7b43a4d3146d977a5b52e5f76be40d8d5a74ccaa7831871"
+        },
+        {
+          "asset_path": "images/khorovats.webp",
+          "repository_path": "shared/packages/armenia/images/khorovats.webp",
+          "size_bytes": 29668,
+          "checksum_sha256": "9c41309fe5008b52533964fe495d891beafda2ac84c145c5043a1b4a12621ae9"
         }
       ]
     },
@@ -116,6 +300,78 @@
       ]
     },
     {
+      "destination_id": "azerbaijan",
+      "package_id": "azerbaijan_az_v1",
+      "name": "Azerbaijan",
+      "country": "Azerbaijan",
+      "region": null,
+      "coverage_scope": "country",
+      "version": 2,
+      "folder": "azerbaijan",
+      "manifest_file": "azerbaijan_az_v1.json",
+      "database_file": "azerbaijan_az_v1.sqlite",
+      "checksum_sha256": "c71917af39436f3224ffd852bb3a04a4911172c33cfdf908ffc2b8cbaae03368",
+      "size_bytes": 155648,
+      "image_assets": [
+        {
+          "asset_path": "images/baku.webp",
+          "repository_path": "shared/packages/azerbaijan/images/baku.webp",
+          "size_bytes": 74390,
+          "checksum_sha256": "7e5d5a7f3dcef915a1185b7125b11b211e37a848561d31112cb930bad745c206"
+        }
+      ]
+    },
+    {
+      "destination_id": "bahamas",
+      "package_id": "bahamas_ba_v1",
+      "name": "Bahamas",
+      "country": "Bahamas",
+      "region": null,
+      "coverage_scope": "country",
+      "version": 2,
+      "folder": "bahamas",
+      "manifest_file": "bahamas_ba_v1.json",
+      "database_file": "bahamas_ba_v1.sqlite",
+      "checksum_sha256": "d5cbd67b92067ad9b9a5107e64d8658ddd0cfe35597017253f29371e605528cd",
+      "size_bytes": 126976,
+      "image_assets": [
+        {
+          "asset_path": "images/nassau.webp",
+          "repository_path": "shared/packages/bahamas/images/nassau.webp",
+          "size_bytes": 34394,
+          "checksum_sha256": "69d3fb10703d54e926cb877e2460cd816adb1cf96ae3b7effbf9b7411b74dab2"
+        },
+        {
+          "asset_path": "images/conch.webp",
+          "repository_path": "shared/packages/bahamas/images/conch.webp",
+          "size_bytes": 16644,
+          "checksum_sha256": "09da0c22daad4362e63b93b4830055499e3f698a3cb33ba91941f376ade0e276"
+        }
+      ]
+    },
+    {
+      "destination_id": "bahrain",
+      "package_id": "bahrain_ba_v1",
+      "name": "Bahrain",
+      "country": "Bahrain",
+      "region": null,
+      "coverage_scope": "country",
+      "version": 2,
+      "folder": "bahrain",
+      "manifest_file": "bahrain_ba_v1.json",
+      "database_file": "bahrain_ba_v1.sqlite",
+      "checksum_sha256": "6623eba0f320ca2555a4c110c578f5f641d0812a4538ae22974f114ed6fccc2d",
+      "size_bytes": 155648,
+      "image_assets": [
+        {
+          "asset_path": "images/manama.webp",
+          "repository_path": "shared/packages/bahrain/images/manama.webp",
+          "size_bytes": 14318,
+          "checksum_sha256": "2960d8bebe64801b486a17ea0c034f3771ee539575b7fb0949f5a29ce77e7284"
+        }
+      ]
+    },
+    {
       "destination_id": "bali",
       "package_id": "bali_id_v1",
       "name": "Bali",
@@ -186,6 +442,268 @@
       ]
     },
     {
+      "destination_id": "bangladesh",
+      "package_id": "bangladesh_ba_v1",
+      "name": "Bangladesh",
+      "country": "Bangladesh",
+      "region": null,
+      "coverage_scope": "country",
+      "version": 2,
+      "folder": "bangladesh",
+      "manifest_file": "bangladesh_ba_v1.json",
+      "database_file": "bangladesh_ba_v1.sqlite",
+      "checksum_sha256": "4484caca4b4085434185d5f541c849600e64a345c0207d2c6629eb1e8ba8a127",
+      "size_bytes": 139264,
+      "image_assets": [
+        {
+          "asset_path": "images/dhaka.webp",
+          "repository_path": "shared/packages/bangladesh/images/dhaka.webp",
+          "size_bytes": 17374,
+          "checksum_sha256": "0a4e12bf2e50a7591ed27c13d0f25f03f0c3def0141afe1cad3d07a7e58a3525"
+        },
+        {
+          "asset_path": "images/hilsa.webp",
+          "repository_path": "shared/packages/bangladesh/images/hilsa.webp",
+          "size_bytes": 34610,
+          "checksum_sha256": "0a69a45615cef5e0f1138f44225ee2393d4dba098332900ad0de4d76bfad76f7"
+        }
+      ]
+    },
+    {
+      "destination_id": "barbados",
+      "package_id": "barbados_ba_v1",
+      "name": "Barbados",
+      "country": "Barbados",
+      "region": null,
+      "coverage_scope": "country",
+      "version": 2,
+      "folder": "barbados",
+      "manifest_file": "barbados_ba_v1.json",
+      "database_file": "barbados_ba_v1.sqlite",
+      "checksum_sha256": "29db8a356df832041403b2a7a320f9f72850fb85d4ec2452222d80c82cd58303",
+      "size_bytes": 122880,
+      "image_assets": [
+        {
+          "asset_path": "images/bridgetown.webp",
+          "repository_path": "shared/packages/barbados/images/bridgetown.webp",
+          "size_bytes": 26048,
+          "checksum_sha256": "5e3b1a4e167524f762817fbcda3854bd4d9a2d9a260df976f3ad4bcca69fe1fe"
+        },
+        {
+          "asset_path": "images/flying_fish.webp",
+          "repository_path": "shared/packages/barbados/images/flying_fish.webp",
+          "size_bytes": 39998,
+          "checksum_sha256": "5530b0a867fe862cb5d1762a8c6bf2fc49f3a3006ac51b1a87cd977c62006fd9"
+        }
+      ]
+    },
+    {
+      "destination_id": "belarus",
+      "package_id": "belarus_be_v1",
+      "name": "Belarus",
+      "country": "Belarus",
+      "region": null,
+      "coverage_scope": "country",
+      "version": 2,
+      "folder": "belarus",
+      "manifest_file": "belarus_be_v1.json",
+      "database_file": "belarus_be_v1.sqlite",
+      "checksum_sha256": "5e1616aaec78323fa2ee9a9f524c6c19c83b44fc57a1e0577291c2dec68f7ebb",
+      "size_bytes": 135168,
+      "image_assets": [
+        {
+          "asset_path": "images/minsk.webp",
+          "repository_path": "shared/packages/belarus/images/minsk.webp",
+          "size_bytes": 32760,
+          "checksum_sha256": "61dcc24f13d3ba91bad692956536d6c9cf68b7b2d1611668e1dd77c2f0512d17"
+        }
+      ]
+    },
+    {
+      "destination_id": "belgium",
+      "package_id": "belgium_be_v1",
+      "name": "Belgium",
+      "country": "Belgium",
+      "region": null,
+      "coverage_scope": "country",
+      "version": 2,
+      "folder": "belgium",
+      "manifest_file": "belgium_be_v1.json",
+      "database_file": "belgium_be_v1.sqlite",
+      "checksum_sha256": "6a4afaca8e7a43913464b58002244b90423ce1d1fde00e7d1be8b5eede4e97b5",
+      "size_bytes": 147456,
+      "image_assets": [
+        {
+          "asset_path": "images/brussels.webp",
+          "repository_path": "shared/packages/belgium/images/brussels.webp",
+          "size_bytes": 55492,
+          "checksum_sha256": "e102fafdf563f7ead5c5ed56e4f1faa3b0247a002b266d67304d6b1cd73c64d1"
+        }
+      ]
+    },
+    {
+      "destination_id": "belize",
+      "package_id": "belize_be_v1",
+      "name": "Belize",
+      "country": "Belize",
+      "region": null,
+      "coverage_scope": "country",
+      "version": 2,
+      "folder": "belize",
+      "manifest_file": "belize_be_v1.json",
+      "database_file": "belize_be_v1.sqlite",
+      "checksum_sha256": "2f4cddc9d31477f25e536f403dd5218d3c009b8404af5a626bac815cfa5454c7",
+      "size_bytes": 131072,
+      "image_assets": [
+        {
+          "asset_path": "images/belmopan.webp",
+          "repository_path": "shared/packages/belize/images/belmopan.webp",
+          "size_bytes": 60044,
+          "checksum_sha256": "a9353c9d07c601cabbe0bdf44ee7a8432ea6328af080bd4c24a46a16692e5d08"
+        },
+        {
+          "asset_path": "images/rice_and_beans.webp",
+          "repository_path": "shared/packages/belize/images/rice_and_beans.webp",
+          "size_bytes": 42236,
+          "checksum_sha256": "1414fc367eb495e238126da42ba33ed95cdc063a33d880cdccfff5b0b0142959"
+        }
+      ]
+    },
+    {
+      "destination_id": "benin",
+      "package_id": "benin_be_v1",
+      "name": "Benin",
+      "country": "Benin",
+      "region": null,
+      "coverage_scope": "country",
+      "version": 2,
+      "folder": "benin",
+      "manifest_file": "benin_be_v1.json",
+      "database_file": "benin_be_v1.sqlite",
+      "checksum_sha256": "6b925496c8521e991b5722c6c71283c7e04d4422aecd5e862d8382470ad80fcc",
+      "size_bytes": 126976,
+      "image_assets": [
+        {
+          "asset_path": "images/porto_novo.webp",
+          "repository_path": "shared/packages/benin/images/porto_novo.webp",
+          "size_bytes": 26152,
+          "checksum_sha256": "992f3ea4046218577588b2e992e876940be16b8016ce35373b1e7fe6f942c033"
+        }
+      ]
+    },
+    {
+      "destination_id": "bhutan",
+      "package_id": "bhutan_bh_v1",
+      "name": "Bhutan",
+      "country": "Bhutan",
+      "region": null,
+      "coverage_scope": "country",
+      "version": 2,
+      "folder": "bhutan",
+      "manifest_file": "bhutan_bh_v1.json",
+      "database_file": "bhutan_bh_v1.sqlite",
+      "checksum_sha256": "3608dec46cfb669a94ad50aae0e310fe49cbe21f46d20bf43bc9db7358597f78",
+      "size_bytes": 143360,
+      "image_assets": [
+        {
+          "asset_path": "images/thimphu.webp",
+          "repository_path": "shared/packages/bhutan/images/thimphu.webp",
+          "size_bytes": 62676,
+          "checksum_sha256": "ea31b0b03f006df83bcc27c21a0c59329981cf4671a289f8a5c4b6067d1a496c"
+        },
+        {
+          "asset_path": "images/ema_datshi.webp",
+          "repository_path": "shared/packages/bhutan/images/ema_datshi.webp",
+          "size_bytes": 18408,
+          "checksum_sha256": "1877f5f5254725af30c0d3d6a948f7ab251248965a4b7189e3b65d3306004aab"
+        }
+      ]
+    },
+    {
+      "destination_id": "bolivia",
+      "package_id": "bolivia_bo_v1",
+      "name": "Bolivia",
+      "country": "Bolivia",
+      "region": null,
+      "coverage_scope": "country",
+      "version": 2,
+      "folder": "bolivia",
+      "manifest_file": "bolivia_bo_v1.json",
+      "database_file": "bolivia_bo_v1.sqlite",
+      "checksum_sha256": "030fce4b23c046bd2c1c2284bbcb70324daef23914b368c410ecd8dc8d11a010",
+      "size_bytes": 139264,
+      "image_assets": [
+        {
+          "asset_path": "images/la_paz.webp",
+          "repository_path": "shared/packages/bolivia/images/la_paz.webp",
+          "size_bytes": 71398,
+          "checksum_sha256": "0c8041d62a84f4b16df78afcd093bbd7d647832fad54299afca5de5d9e75b802"
+        },
+        {
+          "asset_path": "images/pique_a_lo_macho.webp",
+          "repository_path": "shared/packages/bolivia/images/pique_a_lo_macho.webp",
+          "size_bytes": 32508,
+          "checksum_sha256": "1bc527dc30b68679c8b49a493e392072d435440fedd58037b3f8eb3289a07426"
+        }
+      ]
+    },
+    {
+      "destination_id": "bosnia_and_herzegovina",
+      "package_id": "bosnia_and_herzegovina_bo_v1",
+      "name": "Bosnia and Herzegovina",
+      "country": "Bosnia and Herzegovina",
+      "region": null,
+      "coverage_scope": "country",
+      "version": 2,
+      "folder": "bosnia_and_herzegovina",
+      "manifest_file": "bosnia_and_herzegovina_bo_v1.json",
+      "database_file": "bosnia_and_herzegovina_bo_v1.sqlite",
+      "checksum_sha256": "17352620501f48cc123a1fe12e8565d14094630950109825e715966091f741d7",
+      "size_bytes": 143360,
+      "image_assets": [
+        {
+          "asset_path": "images/sarajevo.webp",
+          "repository_path": "shared/packages/bosnia_and_herzegovina/images/sarajevo.webp",
+          "size_bytes": 60798,
+          "checksum_sha256": "5555b643dd9e1fd4f9be101e8b01a8eea4c42ef81bcd4f81b80fb75204239141"
+        },
+        {
+          "asset_path": "images/cevapi.webp",
+          "repository_path": "shared/packages/bosnia_and_herzegovina/images/cevapi.webp",
+          "size_bytes": 32826,
+          "checksum_sha256": "0bdc0bdd6d955c2d240b59d1a6ea6ce51b3624ed9a335f68963c698e48018dad"
+        }
+      ]
+    },
+    {
+      "destination_id": "botswana",
+      "package_id": "botswana_bo_v1",
+      "name": "Botswana",
+      "country": "Botswana",
+      "region": null,
+      "coverage_scope": "country",
+      "version": 2,
+      "folder": "botswana",
+      "manifest_file": "botswana_bo_v1.json",
+      "database_file": "botswana_bo_v1.sqlite",
+      "checksum_sha256": "93303d51dd58f14898b04827264dc092f6aede8d77b6540b349d1e8c0ffee307",
+      "size_bytes": 131072,
+      "image_assets": [
+        {
+          "asset_path": "images/gaborone.webp",
+          "repository_path": "shared/packages/botswana/images/gaborone.webp",
+          "size_bytes": 10372,
+          "checksum_sha256": "5f1c11ec140f2a879132736fa3796f86c38eab9615af6ddfcfd79d3a820549c8"
+        },
+        {
+          "asset_path": "images/pap.webp",
+          "repository_path": "shared/packages/botswana/images/pap.webp",
+          "size_bytes": 29642,
+          "checksum_sha256": "085b89b3ff99c2c943b0910c840ad0bb9fa605aa5ddf1513eb7e1388389f5b58"
+        }
+      ]
+    },
+    {
       "destination_id": "brazil",
       "package_id": "brazil_br_v1",
       "name": "Brazil",
@@ -214,6 +732,178 @@
       ]
     },
     {
+      "destination_id": "brunei",
+      "package_id": "brunei_br_v1",
+      "name": "Brunei",
+      "country": "Brunei",
+      "region": null,
+      "coverage_scope": "country",
+      "version": 2,
+      "folder": "brunei",
+      "manifest_file": "brunei_br_v1.json",
+      "database_file": "brunei_br_v1.sqlite",
+      "checksum_sha256": "e3a4037b23af35132ad473cd81d4ad9741be1935487757dace8fe0a49dc7ad3c",
+      "size_bytes": 143360,
+      "image_assets": [
+        {
+          "asset_path": "images/bandar_seri_begawan.webp",
+          "repository_path": "shared/packages/brunei/images/bandar_seri_begawan.webp",
+          "size_bytes": 17624,
+          "checksum_sha256": "7d70271d2ba819d5053ad13f630296706fc1c25d8331273498bd3d76ee7f47ad"
+        }
+      ]
+    },
+    {
+      "destination_id": "bulgaria",
+      "package_id": "bulgaria_bu_v1",
+      "name": "Bulgaria",
+      "country": "Bulgaria",
+      "region": null,
+      "coverage_scope": "country",
+      "version": 2,
+      "folder": "bulgaria",
+      "manifest_file": "bulgaria_bu_v1.json",
+      "database_file": "bulgaria_bu_v1.sqlite",
+      "checksum_sha256": "ce902db9a122eb0933702ca6e3a70e2df7b2a3c8e8cc4d90808e05bef7c3eae7",
+      "size_bytes": 167936,
+      "image_assets": [
+        {
+          "asset_path": "images/sofia.webp",
+          "repository_path": "shared/packages/bulgaria/images/sofia.webp",
+          "size_bytes": 31412,
+          "checksum_sha256": "c02b09360ae2484447f61af8bb3b10c20984115d178835302a25c8545fa3e730"
+        }
+      ]
+    },
+    {
+      "destination_id": "burkina_faso",
+      "package_id": "burkina_faso_bu_v1",
+      "name": "Burkina Faso",
+      "country": "Burkina Faso",
+      "region": null,
+      "coverage_scope": "country",
+      "version": 2,
+      "folder": "burkina_faso",
+      "manifest_file": "burkina_faso_bu_v1.json",
+      "database_file": "burkina_faso_bu_v1.sqlite",
+      "checksum_sha256": "8c4b671a102027b24ea1c495831e7b547d2988277e063dc0ace984b5a4995fd7",
+      "size_bytes": 122880,
+      "image_assets": [
+        {
+          "asset_path": "images/ouagadougou.webp",
+          "repository_path": "shared/packages/burkina_faso/images/ouagadougou.webp",
+          "size_bytes": 28496,
+          "checksum_sha256": "d207aca980babb14e28f5b316fde5c3d9aff6c92503f59d226783852e22ea27d"
+        },
+        {
+          "asset_path": "images/riz_sauce.webp",
+          "repository_path": "shared/packages/burkina_faso/images/riz_sauce.webp",
+          "size_bytes": 23432,
+          "checksum_sha256": "bf1e373f01986a66cae2e9ce28d2d129d1ff123982f77e5d5a1db6e4859fd0fe"
+        }
+      ]
+    },
+    {
+      "destination_id": "burundi",
+      "package_id": "burundi_bu_v1",
+      "name": "Burundi",
+      "country": "Burundi",
+      "region": null,
+      "coverage_scope": "country",
+      "version": 2,
+      "folder": "burundi",
+      "manifest_file": "burundi_bu_v1.json",
+      "database_file": "burundi_bu_v1.sqlite",
+      "checksum_sha256": "ac1104622b2c34842e21416a526143bbbbb983a0512e0d5a4cd6605f95a42806",
+      "size_bytes": 143360,
+      "image_assets": [
+        {
+          "asset_path": "images/gitega.webp",
+          "repository_path": "shared/packages/burundi/images/gitega.webp",
+          "size_bytes": 25656,
+          "checksum_sha256": "0788d7e6a35a8ee51a3fa2ef6729033d55861c79e74deccba73f0753ee9f90b4"
+        },
+        {
+          "asset_path": "images/lake_tanganyika.webp",
+          "repository_path": "shared/packages/burundi/images/lake_tanganyika.webp",
+          "size_bytes": 37366,
+          "checksum_sha256": "6c1fa77ce69b96f5e8e9ef0b1b07fadda7ba5a189f8233b650f6190dde5c831b"
+        }
+      ]
+    },
+    {
+      "destination_id": "cabo_verde",
+      "package_id": "cabo_verde_ca_v1",
+      "name": "Cabo Verde",
+      "country": "Cabo Verde",
+      "region": null,
+      "coverage_scope": "country",
+      "version": 2,
+      "folder": "cabo_verde",
+      "manifest_file": "cabo_verde_ca_v1.json",
+      "database_file": "cabo_verde_ca_v1.sqlite",
+      "checksum_sha256": "da88b32758e3512748f0a1554e293da94c50cbe868d61b985d6de8684c216c6e",
+      "size_bytes": 122880,
+      "image_assets": [
+        {
+          "asset_path": "images/praia.webp",
+          "repository_path": "shared/packages/cabo_verde/images/praia.webp",
+          "size_bytes": 46098,
+          "checksum_sha256": "7cd608fce8a2be9ecbd7c80ac2b057819fd9a4e7065cc5517f1496772b9ad3ac"
+        }
+      ]
+    },
+    {
+      "destination_id": "cambodia",
+      "package_id": "cambodia_ca_v1",
+      "name": "Cambodia",
+      "country": "Cambodia",
+      "region": null,
+      "coverage_scope": "country",
+      "version": 2,
+      "folder": "cambodia",
+      "manifest_file": "cambodia_ca_v1.json",
+      "database_file": "cambodia_ca_v1.sqlite",
+      "checksum_sha256": "ea9beab37be2b4e0a4698015b03c21225d52572bf27e00679a0255755acc5fe7",
+      "size_bytes": 131072,
+      "image_assets": [
+        {
+          "asset_path": "images/phnom_penh.webp",
+          "repository_path": "shared/packages/cambodia/images/phnom_penh.webp",
+          "size_bytes": 65676,
+          "checksum_sha256": "4600aee54768930d4d3a1f52f60dc3649d0eb6fb8ecadce63e69d3d6944dcf75"
+        },
+        {
+          "asset_path": "images/amok.webp",
+          "repository_path": "shared/packages/cambodia/images/amok.webp",
+          "size_bytes": 37864,
+          "checksum_sha256": "86d8db114996c9146749488c0d01d40753a36ccbc4e8d36b8ff2814a102eb2ca"
+        }
+      ]
+    },
+    {
+      "destination_id": "cameroon",
+      "package_id": "cameroon_ca_v1",
+      "name": "Cameroon",
+      "country": "Cameroon",
+      "region": null,
+      "coverage_scope": "country",
+      "version": 2,
+      "folder": "cameroon",
+      "manifest_file": "cameroon_ca_v1.json",
+      "database_file": "cameroon_ca_v1.sqlite",
+      "checksum_sha256": "0254a1695f89b36d7ffe8e2d93ad8aa11101e15958d30e1e88876891c137eacd",
+      "size_bytes": 131072,
+      "image_assets": [
+        {
+          "asset_path": "images/yaounde.webp",
+          "repository_path": "shared/packages/cameroon/images/yaounde.webp",
+          "size_bytes": 36348,
+          "checksum_sha256": "65b4fd140ca5d34c873f0fe51e78b79cba30d54a1286899fd209924a4bf6e7a9"
+        }
+      ]
+    },
+    {
       "destination_id": "canada",
       "package_id": "canada_ca_v1",
       "name": "Canada",
@@ -238,6 +928,50 @@
           "repository_path": "shared/packages/canada/images/poutine.webp",
           "size_bytes": 38606,
           "checksum_sha256": "35d622582c69c8d7e1a31708ac3718fb35eb1bbfe62864ba7cbb2170cebe8a70"
+        }
+      ]
+    },
+    {
+      "destination_id": "central_african_republic",
+      "package_id": "central_african_republic_ce_v1",
+      "name": "Central African Republic",
+      "country": "Central African Republic",
+      "region": null,
+      "coverage_scope": "country",
+      "version": 2,
+      "folder": "central_african_republic",
+      "manifest_file": "central_african_republic_ce_v1.json",
+      "database_file": "central_african_republic_ce_v1.sqlite",
+      "checksum_sha256": "e0afc5d3bd174a80d7b588160e494d86b5d002340c8bfab7c7024f2ebd49f9be",
+      "size_bytes": 126976,
+      "image_assets": [
+        {
+          "asset_path": "images/bangui.webp",
+          "repository_path": "shared/packages/central_african_republic/images/bangui.webp",
+          "size_bytes": 26200,
+          "checksum_sha256": "a13cbaeef9514ae9f3acbca9eb913b8affc17ebde2552dcd9303b1e6a846c821"
+        }
+      ]
+    },
+    {
+      "destination_id": "chad",
+      "package_id": "chad_ch_v1",
+      "name": "Chad",
+      "country": "Chad",
+      "region": null,
+      "coverage_scope": "country",
+      "version": 2,
+      "folder": "chad",
+      "manifest_file": "chad_ch_v1.json",
+      "database_file": "chad_ch_v1.sqlite",
+      "checksum_sha256": "be67139d424be1c9c4afb2ab1ce1850c7dc1d28a95346af587006c115ece6ceb",
+      "size_bytes": 122880,
+      "image_assets": [
+        {
+          "asset_path": "images/n_djamena.webp",
+          "repository_path": "shared/packages/chad/images/n_djamena.webp",
+          "size_bytes": 72008,
+          "checksum_sha256": "437870d4437abafb3b69fc337dc068be1a17388c2c18d71d49a9b25428fa7f68"
         }
       ]
     },
@@ -298,6 +1032,200 @@
       ]
     },
     {
+      "destination_id": "colombia",
+      "package_id": "colombia_co_v1",
+      "name": "Colombia",
+      "country": "Colombia",
+      "region": null,
+      "coverage_scope": "country",
+      "version": 2,
+      "folder": "colombia",
+      "manifest_file": "colombia_co_v1.json",
+      "database_file": "colombia_co_v1.sqlite",
+      "checksum_sha256": "f147181de05341dfd9bac0412eabdf2a1ea1e4d57d1b08bdc3c60ae3f67a8d1c",
+      "size_bytes": 163840,
+      "image_assets": [
+        {
+          "asset_path": "images/bogota.webp",
+          "repository_path": "shared/packages/colombia/images/bogota.webp",
+          "size_bytes": 63738,
+          "checksum_sha256": "126049ec72359f948e75e0723219041a20d0fb041781c1b03d4d7074a529c57f"
+        }
+      ]
+    },
+    {
+      "destination_id": "comoros",
+      "package_id": "comoros_co_v1",
+      "name": "Comoros",
+      "country": "Comoros",
+      "region": null,
+      "coverage_scope": "country",
+      "version": 2,
+      "folder": "comoros",
+      "manifest_file": "comoros_co_v1.json",
+      "database_file": "comoros_co_v1.sqlite",
+      "checksum_sha256": "72902c84e613afe653f3422b90ce7a563f28909e2277a9586139d3429431efe9",
+      "size_bytes": 126976,
+      "image_assets": [
+        {
+          "asset_path": "images/moroni.webp",
+          "repository_path": "shared/packages/comoros/images/moroni.webp",
+          "size_bytes": 41062,
+          "checksum_sha256": "a796889b77723ed021dda17f53e38f65f0391b1545ee80c8a6ce72c62aa3227b"
+        }
+      ]
+    },
+    {
+      "destination_id": "congo",
+      "package_id": "congo_co_v1",
+      "name": "Congo",
+      "country": "Congo",
+      "region": null,
+      "coverage_scope": "country",
+      "version": 2,
+      "folder": "congo",
+      "manifest_file": "congo_co_v1.json",
+      "database_file": "congo_co_v1.sqlite",
+      "checksum_sha256": "0a144bbab2772f6ee11bd8ddd57b4529c613e0e224cf74fa73a7ed36336dcd54",
+      "size_bytes": 122880,
+      "image_assets": [
+        {
+          "asset_path": "images/brazzaville.webp",
+          "repository_path": "shared/packages/congo/images/brazzaville.webp",
+          "size_bytes": 73152,
+          "checksum_sha256": "2b837bbf62099caae40f8df716a9ab4cf03a1ae9575b2ade570e05222c52f032"
+        }
+      ]
+    },
+    {
+      "destination_id": "costa_rica",
+      "package_id": "costa_rica_co_v1",
+      "name": "Costa Rica",
+      "country": "Costa Rica",
+      "region": null,
+      "coverage_scope": "country",
+      "version": 2,
+      "folder": "costa_rica",
+      "manifest_file": "costa_rica_co_v1.json",
+      "database_file": "costa_rica_co_v1.sqlite",
+      "checksum_sha256": "bbcab42e01026ab5c9204904fa74296b5a42cd05ba221b5519fd43db633836a6",
+      "size_bytes": 143360,
+      "image_assets": [
+        {
+          "asset_path": "images/san_jose.webp",
+          "repository_path": "shared/packages/costa_rica/images/san_jose.webp",
+          "size_bytes": 35746,
+          "checksum_sha256": "ec671b6e1304aeae9bc83994e8118bad1fefcdd384598b51dfb341587b713357"
+        },
+        {
+          "asset_path": "images/gallo_pinto.webp",
+          "repository_path": "shared/packages/costa_rica/images/gallo_pinto.webp",
+          "size_bytes": 25144,
+          "checksum_sha256": "7188390f64bc146c8aad7ada39e8d3c98852bef19e6c1918510ca515299f277e"
+        }
+      ]
+    },
+    {
+      "destination_id": "cote_divoire",
+      "package_id": "cote_divoire_co_v1",
+      "name": "Côte d’Ivoire",
+      "country": "Côte d’Ivoire",
+      "region": null,
+      "coverage_scope": "country",
+      "version": 2,
+      "folder": "cote_divoire",
+      "manifest_file": "cote_divoire_co_v1.json",
+      "database_file": "cote_divoire_co_v1.sqlite",
+      "checksum_sha256": "f280cb0baeb02c607b96f79e867834394332fd6f3aafc228308dd5cab206b167",
+      "size_bytes": 122880,
+      "image_assets": [
+        {
+          "asset_path": "images/abidjan.webp",
+          "repository_path": "shared/packages/cote_divoire/images/abidjan.webp",
+          "size_bytes": 23194,
+          "checksum_sha256": "8bb9f4d41a29419660dcaaf322544eecacdf6e8dffd3b1352bb20cb1f494d3de"
+        }
+      ]
+    },
+    {
+      "destination_id": "croatia",
+      "package_id": "croatia_cr_v1",
+      "name": "Croatia",
+      "country": "Croatia",
+      "region": null,
+      "coverage_scope": "country",
+      "version": 2,
+      "folder": "croatia",
+      "manifest_file": "croatia_cr_v1.json",
+      "database_file": "croatia_cr_v1.sqlite",
+      "checksum_sha256": "590fd6aded02c0c7760d0889f582261ac1424d7e26e11fabc34a5a862e3a48d3",
+      "size_bytes": 143360,
+      "image_assets": [
+        {
+          "asset_path": "images/zagreb.webp",
+          "repository_path": "shared/packages/croatia/images/zagreb.webp",
+          "size_bytes": 79608,
+          "checksum_sha256": "faf4ff9c8561a944abc254150650bfd89d2fd346660ddb80c77eacec2c666753"
+        }
+      ]
+    },
+    {
+      "destination_id": "cuba",
+      "package_id": "cuba_cu_v1",
+      "name": "Cuba",
+      "country": "Cuba",
+      "region": null,
+      "coverage_scope": "country",
+      "version": 2,
+      "folder": "cuba",
+      "manifest_file": "cuba_cu_v1.json",
+      "database_file": "cuba_cu_v1.sqlite",
+      "checksum_sha256": "1e6963d173df6791dc90ab4bad935e5b13cb5efc832acb2f32d7ea05a58f030a",
+      "size_bytes": 147456,
+      "image_assets": [
+        {
+          "asset_path": "images/havana.webp",
+          "repository_path": "shared/packages/cuba/images/havana.webp",
+          "size_bytes": 14524,
+          "checksum_sha256": "f0b0921d3c0889402a9689fca814d463e93858ce859e6974d6d2eff921f06aa6"
+        },
+        {
+          "asset_path": "images/fruits.webp",
+          "repository_path": "shared/packages/cuba/images/fruits.webp",
+          "size_bytes": 46146,
+          "checksum_sha256": "73c29233f3387da25a1385823a95580a55da4a763039a1b092c4f4ff1ee73a6e"
+        }
+      ]
+    },
+    {
+      "destination_id": "cyprus",
+      "package_id": "cyprus_cy_v1",
+      "name": "Cyprus",
+      "country": "Cyprus",
+      "region": null,
+      "coverage_scope": "country",
+      "version": 2,
+      "folder": "cyprus",
+      "manifest_file": "cyprus_cy_v1.json",
+      "database_file": "cyprus_cy_v1.sqlite",
+      "checksum_sha256": "00e44508e2caceba14862f09079f9f366cc116241a292b7d88652b7406809b4b",
+      "size_bytes": 135168,
+      "image_assets": [
+        {
+          "asset_path": "images/nicosia.webp",
+          "repository_path": "shared/packages/cyprus/images/nicosia.webp",
+          "size_bytes": 36498,
+          "checksum_sha256": "d7e873b784d1ec74290775d904ecbb140a513a839cd0002d6f1931160dc64932"
+        },
+        {
+          "asset_path": "images/meze.webp",
+          "repository_path": "shared/packages/cyprus/images/meze.webp",
+          "size_bytes": 32290,
+          "checksum_sha256": "10dab9127b052bd563630496f656eb34afca7b2aa64a13d123068d70679acf8f"
+        }
+      ]
+    },
+    {
       "destination_id": "czechia",
       "package_id": "czechia_cs_v1",
       "name": "Czechia",
@@ -326,6 +1254,34 @@
       ]
     },
     {
+      "destination_id": "democratic_republic_of_the_congo",
+      "package_id": "democratic_republic_of_the_congo_de_v1",
+      "name": "Democratic Republic of the Congo",
+      "country": "Democratic Republic of the Congo",
+      "region": null,
+      "coverage_scope": "country",
+      "version": 2,
+      "folder": "democratic_republic_of_the_congo",
+      "manifest_file": "democratic_republic_of_the_congo_de_v1.json",
+      "database_file": "democratic_republic_of_the_congo_de_v1.sqlite",
+      "checksum_sha256": "de8cdd33eebd4c881e45f364021ab3e4c6ca3bf79e3dcabc8547688c31bf0080",
+      "size_bytes": 139264,
+      "image_assets": [
+        {
+          "asset_path": "images/kinshasa.webp",
+          "repository_path": "shared/packages/democratic_republic_of_the_congo/images/kinshasa.webp",
+          "size_bytes": 25536,
+          "checksum_sha256": "95de39fef8449e3462b86962855c0f28b95fa67bcf9c215f4b8c53a257e19f92"
+        },
+        {
+          "asset_path": "images/moambe.webp",
+          "repository_path": "shared/packages/democratic_republic_of_the_congo/images/moambe.webp",
+          "size_bytes": 44578,
+          "checksum_sha256": "e762c6f76d51e43b79fb38ae402c6aa44cfd8834c3e15bc4043b1493d1bff1e4"
+        }
+      ]
+    },
+    {
       "destination_id": "denmark",
       "package_id": "denmark_da_v1",
       "name": "Denmark",
@@ -350,6 +1306,72 @@
           "repository_path": "shared/packages/denmark/images/dk_smorrebrod.webp",
           "size_bytes": 35020,
           "checksum_sha256": "742bf3457a55842035cb83e5a04573551e71b88c5ff74388fe809fef39f318e7"
+        }
+      ]
+    },
+    {
+      "destination_id": "djibouti",
+      "package_id": "djibouti_dj_v1",
+      "name": "Djibouti",
+      "country": "Djibouti",
+      "region": null,
+      "coverage_scope": "country",
+      "version": 2,
+      "folder": "djibouti",
+      "manifest_file": "djibouti_dj_v1.json",
+      "database_file": "djibouti_dj_v1.sqlite",
+      "checksum_sha256": "55f809b3a5b3df113bf716ed770b4f387efe72a613661360d952423281343fde",
+      "size_bytes": 118784,
+      "image_assets": [
+        {
+          "asset_path": "images/djibouti.webp",
+          "repository_path": "shared/packages/djibouti/images/djibouti.webp",
+          "size_bytes": 68554,
+          "checksum_sha256": "ef1d1405d8b92d6d48ab4386ffd90c8ad78eadb8382b838a9809cc4e9bb895b8"
+        }
+      ]
+    },
+    {
+      "destination_id": "dominica",
+      "package_id": "dominica_do_v1",
+      "name": "Dominica",
+      "country": "Dominica",
+      "region": null,
+      "coverage_scope": "country",
+      "version": 2,
+      "folder": "dominica",
+      "manifest_file": "dominica_do_v1.json",
+      "database_file": "dominica_do_v1.sqlite",
+      "checksum_sha256": "7f669bde272200ef556f55c3e479e4ca855190fe1ae3e7c24fb2b5625e021e36",
+      "size_bytes": 135168,
+      "image_assets": [
+        {
+          "asset_path": "images/roseau.webp",
+          "repository_path": "shared/packages/dominica/images/roseau.webp",
+          "size_bytes": 18088,
+          "checksum_sha256": "c634e59d112ab0f9a2db35fc87631024fadc924ccc5a24eb9e946df361a64d5b"
+        }
+      ]
+    },
+    {
+      "destination_id": "dominican_republic",
+      "package_id": "dominican_republic_do_v1",
+      "name": "Dominican Republic",
+      "country": "Dominican Republic",
+      "region": null,
+      "coverage_scope": "country",
+      "version": 2,
+      "folder": "dominican_republic",
+      "manifest_file": "dominican_republic_do_v1.json",
+      "database_file": "dominican_republic_do_v1.sqlite",
+      "checksum_sha256": "43d8ca6abf984adc476798653e7a0ba87102e40bc5dfd8c519785f653627bb9a",
+      "size_bytes": 122880,
+      "image_assets": [
+        {
+          "asset_path": "images/santo_domingo.webp",
+          "repository_path": "shared/packages/dominican_republic/images/santo_domingo.webp",
+          "size_bytes": 19762,
+          "checksum_sha256": "31c742472c6d7032819e9250c3f34cd1d83c5ba5a5495a31db20ca6acf028372"
         }
       ]
     },
@@ -418,6 +1440,28 @@
       ]
     },
     {
+      "destination_id": "ecuador",
+      "package_id": "ecuador_ec_v1",
+      "name": "Ecuador",
+      "country": "Ecuador",
+      "region": null,
+      "coverage_scope": "country",
+      "version": 2,
+      "folder": "ecuador",
+      "manifest_file": "ecuador_ec_v1.json",
+      "database_file": "ecuador_ec_v1.sqlite",
+      "checksum_sha256": "e29e6b69c25f5ebc271a13039796a901f4a766e0eed5ac816aedb14baaee7dd0",
+      "size_bytes": 126976,
+      "image_assets": [
+        {
+          "asset_path": "images/quito.webp",
+          "repository_path": "shared/packages/ecuador/images/quito.webp",
+          "size_bytes": 22284,
+          "checksum_sha256": "f1431a261d4eca5829817b3ff1b48ffe9ee3369acec7eb63191c8be4cc79ae01"
+        }
+      ]
+    },
+    {
       "destination_id": "egypt",
       "package_id": "egypt_ar_v1",
       "name": "Egypt",
@@ -446,6 +1490,72 @@
       ]
     },
     {
+      "destination_id": "el_salvador",
+      "package_id": "el_salvador_el_v1",
+      "name": "El Salvador",
+      "country": "El Salvador",
+      "region": null,
+      "coverage_scope": "country",
+      "version": 2,
+      "folder": "el_salvador",
+      "manifest_file": "el_salvador_el_v1.json",
+      "database_file": "el_salvador_el_v1.sqlite",
+      "checksum_sha256": "b5fae23b15e5f3c8b2ff1a7c0dfb54a522207d199430a16e62c5cf46789252d6",
+      "size_bytes": 131072,
+      "image_assets": [
+        {
+          "asset_path": "images/san_salvador.webp",
+          "repository_path": "shared/packages/el_salvador/images/san_salvador.webp",
+          "size_bytes": 4956,
+          "checksum_sha256": "3435fc2a9df0e0b713ab517591cefbb63a11beb8969fda2fec3eb1441e32ef69"
+        }
+      ]
+    },
+    {
+      "destination_id": "equatorial_guinea",
+      "package_id": "equatorial_guinea_eq_v1",
+      "name": "Equatorial Guinea",
+      "country": "Equatorial Guinea",
+      "region": null,
+      "coverage_scope": "country",
+      "version": 2,
+      "folder": "equatorial_guinea",
+      "manifest_file": "equatorial_guinea_eq_v1.json",
+      "database_file": "equatorial_guinea_eq_v1.sqlite",
+      "checksum_sha256": "1bef4001cd7ba754c5abc6a5f0203040ec0ea33a3ba3acad7c4a01edd445655c",
+      "size_bytes": 122880,
+      "image_assets": [
+        {
+          "asset_path": "images/acalayong.webp",
+          "repository_path": "shared/packages/equatorial_guinea/images/acalayong.webp",
+          "size_bytes": 3882,
+          "checksum_sha256": "bc18fe679f6571a55f0b0f5689dd6d56a0e9193699a5ec2be3473086394a4c3f"
+        }
+      ]
+    },
+    {
+      "destination_id": "eritrea",
+      "package_id": "eritrea_er_v1",
+      "name": "Eritrea",
+      "country": "Eritrea",
+      "region": null,
+      "coverage_scope": "country",
+      "version": 2,
+      "folder": "eritrea",
+      "manifest_file": "eritrea_er_v1.json",
+      "database_file": "eritrea_er_v1.sqlite",
+      "checksum_sha256": "aaa0fceb3c3f0444bf8e5fe2563dadc9eb654c546c2f27164012e875f2a051d6",
+      "size_bytes": 126976,
+      "image_assets": [
+        {
+          "asset_path": "images/asmara.webp",
+          "repository_path": "shared/packages/eritrea/images/asmara.webp",
+          "size_bytes": 23572,
+          "checksum_sha256": "d04c9d907ce6128bfb1c20f7093961beb2d9638fa37fb1d4ed880ed4c7752718"
+        }
+      ]
+    },
+    {
       "destination_id": "estonia",
       "package_id": "estonia_et_v1",
       "name": "Estonia",
@@ -470,6 +1580,78 @@
           "repository_path": "shared/packages/estonia/images/ee_black_bread.webp",
           "size_bytes": 21830,
           "checksum_sha256": "262195a34ac61866433a1d6fb5acceed7d92163a37f559426fb73a23b423f499"
+        }
+      ]
+    },
+    {
+      "destination_id": "eswatini",
+      "package_id": "eswatini_es_v1",
+      "name": "Eswatini",
+      "country": "Eswatini",
+      "region": null,
+      "coverage_scope": "country",
+      "version": 2,
+      "folder": "eswatini",
+      "manifest_file": "eswatini_es_v1.json",
+      "database_file": "eswatini_es_v1.sqlite",
+      "checksum_sha256": "df4582ef0a3939db0abc6156a42468c04aff0b29d55bf0d5e69c8284cb1bb017",
+      "size_bytes": 118784,
+      "image_assets": [
+        {
+          "asset_path": "images/mbabane.webp",
+          "repository_path": "shared/packages/eswatini/images/mbabane.webp",
+          "size_bytes": 10858,
+          "checksum_sha256": "9c519f4617aa75eb701ac93e4cdb56adbd81d1801d27cb1d4f0c43c7af392394"
+        }
+      ]
+    },
+    {
+      "destination_id": "ethiopia",
+      "package_id": "ethiopia_et_v1",
+      "name": "Ethiopia",
+      "country": "Ethiopia",
+      "region": null,
+      "coverage_scope": "country",
+      "version": 2,
+      "folder": "ethiopia",
+      "manifest_file": "ethiopia_et_v1.json",
+      "database_file": "ethiopia_et_v1.sqlite",
+      "checksum_sha256": "10053e968f6b60c89987a981a3608f3f31f6650af4d8595a391e4704696c393e",
+      "size_bytes": 131072,
+      "image_assets": [
+        {
+          "asset_path": "images/addis_ababa.webp",
+          "repository_path": "shared/packages/ethiopia/images/addis_ababa.webp",
+          "size_bytes": 31286,
+          "checksum_sha256": "573285bbd88cb43fc5182a46cee91f5c781c76a5a1b9ef83b8da92da3f6a79f6"
+        },
+        {
+          "asset_path": "images/birr.webp",
+          "repository_path": "shared/packages/ethiopia/images/birr.webp",
+          "size_bytes": 32222,
+          "checksum_sha256": "0be3b3fba178ea09ea0d9f8daea83ed9f45db0d6f8b6755e0084ef61004aa8c2"
+        }
+      ]
+    },
+    {
+      "destination_id": "fiji",
+      "package_id": "fiji_fi_v1",
+      "name": "Fiji",
+      "country": "Fiji",
+      "region": null,
+      "coverage_scope": "country",
+      "version": 2,
+      "folder": "fiji",
+      "manifest_file": "fiji_fi_v1.json",
+      "database_file": "fiji_fi_v1.sqlite",
+      "checksum_sha256": "35d0759527ce7b0c2d0fa38a9def69f8b49826fe8390882b0f038c6fd4ffe418",
+      "size_bytes": 151552,
+      "image_assets": [
+        {
+          "asset_path": "images/suva.webp",
+          "repository_path": "shared/packages/fiji/images/suva.webp",
+          "size_bytes": 50604,
+          "checksum_sha256": "ca1829e0737452ff7f9163668c22973942f73f82c238d648d36c47d4e82517f4"
         }
       ]
     },
@@ -530,6 +1712,65 @@
       ]
     },
     {
+      "destination_id": "gabon",
+      "package_id": "gabon_ga_v1",
+      "name": "Gabon",
+      "country": "Gabon",
+      "region": null,
+      "coverage_scope": "country",
+      "version": 1,
+      "folder": "gabon",
+      "manifest_file": "gabon_ga_v1.json",
+      "database_file": "gabon_ga_v1.sqlite",
+      "checksum_sha256": "cf941d184ac8a69d6078d0c14343b18de72d911bc483f4ca5c5af3930febdf75",
+      "size_bytes": 118784,
+      "image_assets": []
+    },
+    {
+      "destination_id": "gambia",
+      "package_id": "gambia_ga_v1",
+      "name": "Gambia",
+      "country": "Gambia",
+      "region": null,
+      "coverage_scope": "country",
+      "version": 2,
+      "folder": "gambia",
+      "manifest_file": "gambia_ga_v1.json",
+      "database_file": "gambia_ga_v1.sqlite",
+      "checksum_sha256": "360f626fce92c20055bf6e317c7f65f5b7edb0a21b3204b60c4ca4c180bfc150",
+      "size_bytes": 122880,
+      "image_assets": [
+        {
+          "asset_path": "images/banjul.webp",
+          "repository_path": "shared/packages/gambia/images/banjul.webp",
+          "size_bytes": 8664,
+          "checksum_sha256": "336148834acf61bd20169a37e254e72f4de449fae4be141114f1ebec8db29858"
+        }
+      ]
+    },
+    {
+      "destination_id": "georgia",
+      "package_id": "georgia_ge_v1",
+      "name": "Georgia",
+      "country": "Georgia",
+      "region": null,
+      "coverage_scope": "country",
+      "version": 2,
+      "folder": "georgia",
+      "manifest_file": "georgia_ge_v1.json",
+      "database_file": "georgia_ge_v1.sqlite",
+      "checksum_sha256": "25cb4444ac6f530feeba00cb0925077693f8a7ea3683fd88335aa3b6b03f62c2",
+      "size_bytes": 135168,
+      "image_assets": [
+        {
+          "asset_path": "images/tbilisi.webp",
+          "repository_path": "shared/packages/georgia/images/tbilisi.webp",
+          "size_bytes": 33278,
+          "checksum_sha256": "5ff0a5df6722e8df0201f1a3e06bc6b43c06d1e6383d1a212446a5eb1d1bae1e"
+        }
+      ]
+    },
+    {
       "destination_id": "germany",
       "package_id": "germany_de_v1",
       "name": "Germany",
@@ -554,6 +1795,28 @@
           "repository_path": "shared/packages/germany/images/currywurst.webp",
           "size_bytes": 23750,
           "checksum_sha256": "81a564a51c7115cb63f9ebcbe664124bc2342800eb34880ed4ad77f0de1506ac"
+        }
+      ]
+    },
+    {
+      "destination_id": "ghana",
+      "package_id": "ghana_gh_v1",
+      "name": "Ghana",
+      "country": "Ghana",
+      "region": null,
+      "coverage_scope": "country",
+      "version": 2,
+      "folder": "ghana",
+      "manifest_file": "ghana_gh_v1.json",
+      "database_file": "ghana_gh_v1.sqlite",
+      "checksum_sha256": "078a07b3db5f50aaee1b20c02b4ab905099ea491b0cd1191ce39d304a03150cc",
+      "size_bytes": 122880,
+      "image_assets": [
+        {
+          "asset_path": "images/accra.webp",
+          "repository_path": "shared/packages/ghana/images/accra.webp",
+          "size_bytes": 23338,
+          "checksum_sha256": "d543010ce5b73ea86bfd553e04c7fe4b53ad9237d549002989e2c8b9531860ea"
         }
       ]
     },
@@ -650,6 +1913,194 @@
       ]
     },
     {
+      "destination_id": "grenada",
+      "package_id": "grenada_gr_v1",
+      "name": "Grenada",
+      "country": "Grenada",
+      "region": null,
+      "coverage_scope": "country",
+      "version": 2,
+      "folder": "grenada",
+      "manifest_file": "grenada_gr_v1.json",
+      "database_file": "grenada_gr_v1.sqlite",
+      "checksum_sha256": "b80e0467041823b186ae84bea4a962b3268899903527c37d3fcb16b26c60df32",
+      "size_bytes": 122880,
+      "image_assets": [
+        {
+          "asset_path": "images/st_george_s.webp",
+          "repository_path": "shared/packages/grenada/images/st_george_s.webp",
+          "size_bytes": 42142,
+          "checksum_sha256": "85e97c379f00bb88291a5f1a47824db983e6410daa211bbce4fb7af630442877"
+        }
+      ]
+    },
+    {
+      "destination_id": "guatemala",
+      "package_id": "guatemala_gu_v1",
+      "name": "Guatemala",
+      "country": "Guatemala",
+      "region": null,
+      "coverage_scope": "country",
+      "version": 2,
+      "folder": "guatemala",
+      "manifest_file": "guatemala_gu_v1.json",
+      "database_file": "guatemala_gu_v1.sqlite",
+      "checksum_sha256": "d769b9f6c5a94c843572c93f5fec130dfcdf741b0763aaf50ad4e7789a412a45",
+      "size_bytes": 131072,
+      "image_assets": [
+        {
+          "asset_path": "images/guatemala_city.webp",
+          "repository_path": "shared/packages/guatemala/images/guatemala_city.webp",
+          "size_bytes": 61630,
+          "checksum_sha256": "fdbd32fef76796088df824ee6e16b81e42ee6ee323876147e613935589d62e2b"
+        }
+      ]
+    },
+    {
+      "destination_id": "guinea",
+      "package_id": "guinea_gu_v1",
+      "name": "Guinea",
+      "country": "Guinea",
+      "region": null,
+      "coverage_scope": "country",
+      "version": 2,
+      "folder": "guinea",
+      "manifest_file": "guinea_gu_v1.json",
+      "database_file": "guinea_gu_v1.sqlite",
+      "checksum_sha256": "ac7f539af85b56b1918e59c0999813521b910e3e607055f555e0460a907c71b2",
+      "size_bytes": 126976,
+      "image_assets": [
+        {
+          "asset_path": "images/conakry.webp",
+          "repository_path": "shared/packages/guinea/images/conakry.webp",
+          "size_bytes": 46048,
+          "checksum_sha256": "0db4c927f91d98fb0761c1de3d96ea61bef4af541abe5e414d21d83a4a62fc5b"
+        }
+      ]
+    },
+    {
+      "destination_id": "guinea_bissau",
+      "package_id": "guinea_bissau_gu_v1",
+      "name": "Guinea-Bissau",
+      "country": "Guinea-Bissau",
+      "region": null,
+      "coverage_scope": "country",
+      "version": 2,
+      "folder": "guinea_bissau",
+      "manifest_file": "guinea_bissau_gu_v1.json",
+      "database_file": "guinea_bissau_gu_v1.sqlite",
+      "checksum_sha256": "4f98f398a544f48715c504c6148fed5c0e5c3a5359b3ad0f475ba8b08943f1f9",
+      "size_bytes": 126976,
+      "image_assets": [
+        {
+          "asset_path": "images/bissau.webp",
+          "repository_path": "shared/packages/guinea_bissau/images/bissau.webp",
+          "size_bytes": 31014,
+          "checksum_sha256": "3ac8fd05b40dcb59b8c46934e72aff2673fb04ab02508c4611ae68b949169b6c"
+        }
+      ]
+    },
+    {
+      "destination_id": "guyana",
+      "package_id": "guyana_gu_v1",
+      "name": "Guyana",
+      "country": "Guyana",
+      "region": null,
+      "coverage_scope": "country",
+      "version": 2,
+      "folder": "guyana",
+      "manifest_file": "guyana_gu_v1.json",
+      "database_file": "guyana_gu_v1.sqlite",
+      "checksum_sha256": "99c48ef2a10e31e44f74760cd7cd60ea2f7829edfd07910cff0792b1fbb17ae3",
+      "size_bytes": 114688,
+      "image_assets": [
+        {
+          "asset_path": "images/georgetown.webp",
+          "repository_path": "shared/packages/guyana/images/georgetown.webp",
+          "size_bytes": 32832,
+          "checksum_sha256": "3dd2889db56ac7a551d8f2fb451106421f45e2415409012b7a383e754b3a1c64"
+        },
+        {
+          "asset_path": "images/lethem.webp",
+          "repository_path": "shared/packages/guyana/images/lethem.webp",
+          "size_bytes": 13006,
+          "checksum_sha256": "ab5b90e591910668b80d07595be02504b2b44d3c224865ce4518c72b8defefdb"
+        }
+      ]
+    },
+    {
+      "destination_id": "haiti",
+      "package_id": "haiti_ha_v1",
+      "name": "Haiti",
+      "country": "Haiti",
+      "region": null,
+      "coverage_scope": "country",
+      "version": 2,
+      "folder": "haiti",
+      "manifest_file": "haiti_ha_v1.json",
+      "database_file": "haiti_ha_v1.sqlite",
+      "checksum_sha256": "962d6575d7c16cb24f04ea5c4defbe399b52a9d95075ed365df74d7dbd0d9b60",
+      "size_bytes": 126976,
+      "image_assets": [
+        {
+          "asset_path": "images/port_au_prince.webp",
+          "repository_path": "shared/packages/haiti/images/port_au_prince.webp",
+          "size_bytes": 18140,
+          "checksum_sha256": "5cbb0093d644cf42e951cfd2f0534be7dce64a38865de234da45fee1cedc9e58"
+        }
+      ]
+    },
+    {
+      "destination_id": "honduras",
+      "package_id": "honduras_ho_v1",
+      "name": "Honduras",
+      "country": "Honduras",
+      "region": null,
+      "coverage_scope": "country",
+      "version": 2,
+      "folder": "honduras",
+      "manifest_file": "honduras_ho_v1.json",
+      "database_file": "honduras_ho_v1.sqlite",
+      "checksum_sha256": "10d7047e1274318ecde405dd436e91115402fc1ff91a0c69dcc6df17561566ed",
+      "size_bytes": 126976,
+      "image_assets": [
+        {
+          "asset_path": "images/tegucigalpa.webp",
+          "repository_path": "shared/packages/honduras/images/tegucigalpa.webp",
+          "size_bytes": 71070,
+          "checksum_sha256": "c660a38e05c4209fb649f0d1fc60a7e20183aeb26b6b246e395c0de71128715d"
+        }
+      ]
+    },
+    {
+      "destination_id": "hungary",
+      "package_id": "hungary_hu_v1",
+      "name": "Hungary",
+      "country": "Hungary",
+      "region": null,
+      "coverage_scope": "country",
+      "version": 2,
+      "folder": "hungary",
+      "manifest_file": "hungary_hu_v1.json",
+      "database_file": "hungary_hu_v1.sqlite",
+      "checksum_sha256": "10976fff238b9489bd4c084f98acb034af1cc9293d6a23a838683fc526465453",
+      "size_bytes": 147456,
+      "image_assets": [
+        {
+          "asset_path": "images/budapest.webp",
+          "repository_path": "shared/packages/hungary/images/budapest.webp",
+          "size_bytes": 36980,
+          "checksum_sha256": "1acab395545f5d08b516554b1c7657d328d54a551fc1f35a9467f94c80ab81f8"
+        },
+        {
+          "asset_path": "images/gulyas.webp",
+          "repository_path": "shared/packages/hungary/images/gulyas.webp",
+          "size_bytes": 6882,
+          "checksum_sha256": "3bd56ac5dba351e0bed2d5b2cce3c24242e556d9339442a5d951db13f2b5d2fe"
+        }
+      ]
+    },
+    {
       "destination_id": "iceland",
       "package_id": "iceland_is_v1",
       "name": "Iceland",
@@ -734,6 +2185,50 @@
       ]
     },
     {
+      "destination_id": "iran",
+      "package_id": "iran_ir_v1",
+      "name": "Iran",
+      "country": "Iran",
+      "region": null,
+      "coverage_scope": "country",
+      "version": 2,
+      "folder": "iran",
+      "manifest_file": "iran_ir_v1.json",
+      "database_file": "iran_ir_v1.sqlite",
+      "checksum_sha256": "05950088a681a53461453ba6be96f2dbc1c061376faa26f15065973e4092c8fe",
+      "size_bytes": 155648,
+      "image_assets": [
+        {
+          "asset_path": "images/tehran.webp",
+          "repository_path": "shared/packages/iran/images/tehran.webp",
+          "size_bytes": 48008,
+          "checksum_sha256": "edb18ac0c4b97e495cdcb36cd7ed76ff0b7b661aab5f14205a95bbc0f8ab05f0"
+        }
+      ]
+    },
+    {
+      "destination_id": "iraq",
+      "package_id": "iraq_ir_v1",
+      "name": "Iraq",
+      "country": "Iraq",
+      "region": null,
+      "coverage_scope": "country",
+      "version": 2,
+      "folder": "iraq",
+      "manifest_file": "iraq_ir_v1.json",
+      "database_file": "iraq_ir_v1.sqlite",
+      "checksum_sha256": "8a9d83fb234a2a689df354ee5d9c8401ca517489fac09ff6a1147adbc2a14198",
+      "size_bytes": 139264,
+      "image_assets": [
+        {
+          "asset_path": "images/masgouf.webp",
+          "repository_path": "shared/packages/iraq/images/masgouf.webp",
+          "size_bytes": 47502,
+          "checksum_sha256": "f5acf3528e2341f02ba2f7030f2e5d4807276af6160f30410c062d9f18b6053d"
+        }
+      ]
+    },
+    {
       "destination_id": "ireland",
       "package_id": "ireland_en_v1",
       "name": "Ireland",
@@ -758,6 +2253,28 @@
           "repository_path": "shared/packages/ireland/images/irish_stew.webp",
           "size_bytes": 22082,
           "checksum_sha256": "e056b8b7fae19c20470dab5143350f140ccacb121d324ca29b710945a5e75c58"
+        }
+      ]
+    },
+    {
+      "destination_id": "israel",
+      "package_id": "israel_is_v1",
+      "name": "Israel",
+      "country": "Israel",
+      "region": null,
+      "coverage_scope": "country",
+      "version": 2,
+      "folder": "israel",
+      "manifest_file": "israel_is_v1.json",
+      "database_file": "israel_is_v1.sqlite",
+      "checksum_sha256": "8f8b1fcb19e36e9d1528d76655838d5c2969e00538520100b161db72cc177ad5",
+      "size_bytes": 155648,
+      "image_assets": [
+        {
+          "asset_path": "images/jerusalem.webp",
+          "repository_path": "shared/packages/israel/images/jerusalem.webp",
+          "size_bytes": 53696,
+          "checksum_sha256": "f6e4b1d59faee207f831180d3738812f42c5a8fd1a9f3294d29fa5bb304f7323"
         }
       ]
     },

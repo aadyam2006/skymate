@@ -1,0 +1,742 @@
+{
+  "manifest": {
+    "package_id": "iraq_ir_v1",
+    "destination_id": "iraq",
+    "name": "Iraq",
+    "country": "Iraq",
+    "region": null,
+    "coverage_scope": "country",
+    "version": 2,
+    "schema_version": "1.0.0",
+    "created_at": "2026-12-10T00:00:00Z",
+    "size_bytes": 139264,
+    "checksum_sha256": "8a9d83fb234a2a689df354ee5d9c8401ca517489fac09ff6a1147adbc2a14198",
+    "checksum_file": "iraq_ir_v1.sqlite",
+    "capabilities": {
+      "offline_fts": true,
+      "offline_maps": true,
+      "audio_phrases": false
+    },
+    "content_license": "CC BY-SA 4.0 for reused Wikivoyage text; see content_sources for attribution and history links."
+  },
+  "overview": {
+    "tagline": "Iraq: country-wide travel guide",
+    "summary": "Iraq ( Arabic : العراق Al-Irāq , Kurdish : عێراق Êraq ) is a republic in the Middle East . It has an extremely rich history and culture that is still visible today, although accessing it may pose some challenges to visitors. It was once host to the region of ancient Mesopotamia , often called the \"cradle of civilisation\". After the rise of Islam, Baghdad became a center of learning and the arts during the Islamic Golden Age . Its holy cities of Najaf and Karbala now accept millions of pilgrims per year from throughout the Middle East",
+    "currency": {
+      "name": "Check local currency information",
+      "code": "",
+      "symbol": "—",
+      "tipping_culture": "Tipping customs vary by service and region; check the bill and ask locally."
+    },
+    "language": "See linked country guide",
+    "timezone": "Check local time information",
+    "emergency_numbers": {},
+    "cultural_dos_and_donts": {
+      "dos": [
+        "18 February – 19 March 2026 ( 1447 AH )",
+        "8 February – 8 March 2027 ( 1448 AH )",
+        "28 January – 25 February 2028 ( 1449 AH )",
+        "16 January – 12 February 2029 ( 1450 AH )"
+      ],
+      "donts": [
+        "Iraqis are indirect communicators. They are tempered by the need to save face and they will avoid saying anything that could be construed as critical, judgmental, or offensive",
+        "Sincerity and genuineness are highly valued in Iraq. Don't say something if you don't mean it. Don't say \"next time\" if there isn't going to be a \"next time\"",
+        "Iraqis are personable and often talk about themselves. Iraqi society values transparency",
+        "Never beckon an Iraqi person directly, even if you think they have done something wrong. Being beckoned directly is considered to be very rude"
+      ]
+    }
+  },
+  "landmarks": [
+    {
+      "id": "baghdad",
+      "name": "Baghdad",
+      "category": "City in the country guide",
+      "neighborhood": "Iraq",
+      "description": "(بغداد) — capital of Iraq, and one of the cultural capitals of the Arab world with a long and rich history",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Iraq",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 33.315278,
+        "lng": 44.366111
+      }
+    },
+    {
+      "id": "ar_rutba",
+      "name": "Ar Rutba",
+      "category": "City in the country guide",
+      "neighborhood": "Iraq",
+      "description": "(الرطبة) — most isolated town in Iraq, deep in the desert",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Iraq",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 33.033333,
+        "lng": 40.283333
+      }
+    },
+    {
+      "id": "basra",
+      "name": "Basra",
+      "category": "City in the country guide",
+      "neighborhood": "Iraq",
+      "description": "(البَصرة) — large port city with extremely hot climate",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Iraq",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 30.515,
+        "lng": 47.81
+      }
+    },
+    {
+      "id": "dahuk",
+      "name": "Dahuk",
+      "category": "City in the country guide",
+      "neighborhood": "Iraq",
+      "description": "(دهوك) — Kurdish city surrounded by mountains",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Iraq",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 36.85,
+        "lng": 42.983333
+      }
+    },
+    {
+      "id": "erbil",
+      "name": "Erbil",
+      "category": "City in the country guide",
+      "neighborhood": "Iraq",
+      "description": "(Arbil) (أربيل) — capital of Iraqi Kurdistan",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Iraq",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 36.191111,
+        "lng": 44.009444
+      }
+    },
+    {
+      "id": "fallujah",
+      "name": "Fallujah",
+      "category": "City in the country guide",
+      "neighborhood": "Iraq",
+      "description": "(الفلّوجة) — a city with over 200 mosques now better known for the sieges and battles fought here",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Iraq",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 33.35,
+        "lng": 43.783333
+      }
+    },
+    {
+      "id": "karbala",
+      "name": "Karbala",
+      "category": "City in the country guide",
+      "neighborhood": "Iraq",
+      "description": "(كربلاء) — one of the holiest cities in Shi'a Islam. The Arbaeen pilgrimage brings millions of Muslims to the Imam Husayn Shrine here every year",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Iraq",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 32.616667,
+        "lng": 44.033333
+      }
+    },
+    {
+      "id": "kirkuk",
+      "name": "Kirkuk",
+      "category": "City in the country guide",
+      "neighborhood": "Iraq",
+      "description": "(كركوك) — an important cultural capital to the Kurds, Turkmen and Iraqis",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Iraq",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 35.466667,
+        "lng": 44.4
+      }
+    },
+    {
+      "id": "mosul",
+      "name": "Mosul",
+      "category": "City in the country guide",
+      "neighborhood": "Iraq",
+      "description": "(موصل) — Once an important city in Iraq and containing the ancient ruins of Nineveh, now left mostly in ruins after battles with ISIL",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Iraq",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 36.341667,
+        "lng": 43.129167
+      }
+    },
+    {
+      "id": "ashur",
+      "name": "Ashur",
+      "category": "Region in the country guide",
+      "neighborhood": "Iraq",
+      "description": "former capital of the Assyrian Empire and UNESCO World Heritage site , this is one of the country's few great archaeological sites that has benefited from the latest invasion—the Hussein government planned to create a dam nearby that would have flooded and utterly destroyed the site",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Iraq",
+        "region",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 35.456667,
+        "lng": 43.2625
+      }
+    },
+    {
+      "id": "babylon",
+      "name": "Babylon",
+      "category": "Region in the country guide",
+      "neighborhood": "Iraq",
+      "description": "(بابل) — damaged by inept reconstruction, looting, and military negligence, the ruins of ancient Babylon are still some of the most impressive in the Cradle of Civilization",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Iraq",
+        "region",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 32.5425,
+        "lng": 44.421111
+      }
+    },
+    {
+      "id": "ctesiphon",
+      "name": "Ctesiphon",
+      "category": "Region in the country guide",
+      "neighborhood": "Iraq",
+      "description": "the ancient capital of the Parthian and Sassanid Empires left us with magnificent, towering ruins, most notably of the magnificent Arch of Ctesiphon; just across the Tigris is the archaeological site of the ancient Hellenistic city of Seleucia",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Iraq",
+        "region",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 33.093611,
+        "lng": 44.580833
+      }
+    }
+  ],
+  "foods": [
+    {
+      "id": "masgouf",
+      "name": "Masgouf",
+      "category": "Local food",
+      "description": "is considered the national dish of Iraq. It is an open-cut carp (a freshwater fish) roasted for hours after being marinated with olive oil, salt, curcuma and tamarind while keeping the skin on. Traditional garnishes include lime, chopped onions, and tomatoes. It is often served with flatbread. The best masgouf is found along the Tigris in Baghdad, particularly on Abu Nawas Street, where restaurants prepare the fish",
+      "where_to_try": "Look for Masgouf at restaurants and markets in Iraq; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country",
+      "image_asset": "images/masgouf.webp",
+      "image_author": "Hill93",
+      "image_license": "CC BY-SA 4.0",
+      "image_license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "image_source_url": "https://commons.wikimedia.org/wiki/File:Masgouf.jpg",
+      "image_credit": "Hill93, CC BY-SA 4.0; “Masgouf.jpg” — https://commons.wikimedia.org/wiki/File:Masgouf.jpg; license: https://creativecommons.org/licenses/by-sa/4.0"
+    },
+    {
+      "id": "tepsi_baytinijan",
+      "name": "Tepsi Baytinijan",
+      "category": "Local food",
+      "description": "is another very popular dish: a baked casserole typically consisting of meatballs, aubergine, tomatoes, garlic, onions, and potatoes",
+      "where_to_try": "Look for Tepsi Baytinijan at restaurants and markets in Iraq; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "quzi",
+      "name": "Quzi",
+      "category": "Local food",
+      "description": "(or ghoozi ) is slow-roasted lamb served over fragrant rice with almonds and raisins. It is the centrepiece of celebrations, weddings, and large family gatherings throughout Iraq",
+      "where_to_try": "Look for Quzi at restaurants and markets in Iraq; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "ghoozi",
+      "name": "ghoozi",
+      "category": "Local food",
+      "description": "Quzi (or ) is slow-roasted lamb served over fragrant rice with almonds and raisins. It is the centrepiece of celebrations, weddings, and large family gatherings throughout Iraq",
+      "where_to_try": "Look for ghoozi at restaurants and markets in Iraq; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "kubba",
+      "name": "Kubba",
+      "category": "Local food",
+      "description": "(كبة) are fried or boiled bulgur wheat shells stuffed with spiced minced meat. Varieties differ by region — Mosul is known for its kubba mosuliya, while Baghdad's version is typically deep-fried and served with lime",
+      "where_to_try": "Look for Kubba at restaurants and markets in Iraq; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "tashreeb",
+      "name": "Tashreeb",
+      "category": "Local food",
+      "description": "is a hearty stew poured over torn pieces of flatbread, allowing the bread to soak up the broth. Tashreeb dijaj (chicken) and tashreeb baamia (okra) are common varieties, often eaten for breakfast or lunch",
+      "where_to_try": "Look for Tashreeb at restaurants and markets in Iraq; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "samoon",
+      "name": "Samoon",
+      "category": "Local food",
+      "description": "is Iraq's ubiquitous diamond-shaped bread, baked in wood-fired ovens and served with virtually every meal. Freshly baked samoon from a neighbourhood bakery is a staple of Iraqi daily life",
+      "where_to_try": "Look for Samoon at restaurants and markets in Iraq; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "chai",
+      "name": "chai",
+      "category": "Local food",
+      "description": "Iraqi tea ( ) is served strong and sweet in small glasses called istikans , often accompanied by cardamom. It is offered everywhere — in shops, at checkpoints, and in homes — and is central to Iraqi hospitality",
+      "where_to_try": "Look for chai at restaurants and markets in Iraq; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "istikans",
+      "name": "istikans",
+      "category": "Local food",
+      "description": "Iraqi tea ( chai ) is served strong and sweet in small glasses called , often accompanied by cardamom. It is offered everywhere — in shops, at checkpoints, and in homes — and is central to Iraqi hospitality",
+      "where_to_try": "Look for istikans at restaurants and markets in Iraq; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country"
+    }
+  ],
+  "phrases": [
+    {
+      "id": "phrase_hello_informal",
+      "category": "Basics",
+      "english": "Hello (informal)",
+      "translated": "سَلاَم ( salām ) , مَرْحَبًا",
+      "phonetic": "( salām )",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_peace_be_with_you_formal",
+      "category": "Basics",
+      "english": "Peace be with you. (formal)",
+      "translated": "السَّلَامُ عَلَيْكُمْ",
+      "phonetic": "( 'as-salaamu 'alaikum )",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_how_are_you",
+      "category": "Basics",
+      "english": "How are you?",
+      "translated": "كيف حالك؟ kayfa haalak? (male singular) kayfa haalik? (female singular) kayfa haalukum?",
+      "phonetic": "kayfa haalak? (male singular)",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_leave_me_alone",
+      "category": "Problems",
+      "english": "Leave me alone",
+      "translated": "اتركني / اتركيني utrukni (to a male) / utrukiini",
+      "phonetic": "utrukni",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_turn_left",
+      "category": "Transportation",
+      "english": "Turn left",
+      "translated": "لف يسار lif yassar",
+      "phonetic": "لف يسار lif yassar",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_turn_right",
+      "category": "Transportation",
+      "english": "Turn right",
+      "translated": "لف يمين lif yameen",
+      "phonetic": "لف يمين lif yameen",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_straight_ahead",
+      "category": "Transportation",
+      "english": "straight ahead",
+      "translated": "على طول Ala Tool (Egyptian) or illal amaama الى الامام; dughri (Jordan); quduman",
+      "phonetic": "general",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_wait_or_stay",
+      "category": "Transportation",
+      "english": "Wait or Stay",
+      "translated": "انتظر",
+      "phonetic": "intadhir",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_show_me",
+      "category": "Transportation",
+      "english": "Show me",
+      "translated": "ارني",
+      "phonetic": "areni",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_to_or_at_a_place",
+      "category": "Transportation",
+      "english": "to or at ( a place )",
+      "translated": "الى ilah",
+      "phonetic": "الى ilah",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_wait_one_minute",
+      "category": "Transportation",
+      "english": "Wait one minute",
+      "translated": "إنتظر دقيقه واحده intadhir daqeeqa waaheda",
+      "phonetic": "إنتظر دقيقه واحده intadhir daqeeqa waaheda",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_just_a_moment",
+      "category": "Transportation",
+      "english": "Just a moment",
+      "translated": "لحظة /laH-dha",
+      "phonetic": "لحظة /laH-dha",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_you_m",
+      "category": "Transportation",
+      "english": "you (m)",
+      "translated": "انتَ anta",
+      "phonetic": "انتَ anta",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_you_f",
+      "category": "Transportation",
+      "english": "you (f)",
+      "translated": "انتِ anti",
+      "phonetic": "انتِ anti",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_you_two_people",
+      "category": "Transportation",
+      "english": "you (two people)",
+      "translated": "انتما antuma",
+      "phonetic": "انتما antuma",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_you_m_mixed",
+      "category": "Transportation",
+      "english": "you (m/mixed)",
+      "translated": "انتم antum",
+      "phonetic": "انتم antum",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    }
+  ],
+  "quizzes": [
+    {
+      "id": "iraq_country_quiz_v1",
+      "title": "Iraq Places and Phrases Quiz",
+      "difficulty": "easy",
+      "questions": [
+        {
+          "id": "iraq_q01",
+          "question": "Which destination is described this way: (بغداد) — capital of Iraq, and one of the cultural capitals of the Arab world with a long and rich history",
+          "options": [
+            "Baghdad",
+            "Ar Rutba",
+            "Basra",
+            "Dahuk"
+          ],
+          "correct_index": 0,
+          "explanation": "Baghdad: (بغداد) — capital of Iraq, and one of the cultural capitals of the Arab world with a long and rich history"
+        },
+        {
+          "id": "iraq_q02",
+          "question": "Which destination is described this way: (الرطبة) — most isolated town in Iraq, deep in the desert",
+          "options": [
+            "Dahuk",
+            "Ar Rutba",
+            "Erbil",
+            "Fallujah"
+          ],
+          "correct_index": 1,
+          "explanation": "Ar Rutba: (الرطبة) — most isolated town in Iraq, deep in the desert"
+        },
+        {
+          "id": "iraq_q03",
+          "question": "Which destination is described this way: (البَصرة) — large port city with extremely hot climate",
+          "options": [
+            "Dahuk",
+            "Fallujah",
+            "Basra",
+            "Karbala"
+          ],
+          "correct_index": 2,
+          "explanation": "Basra: (البَصرة) — large port city with extremely hot climate"
+        },
+        {
+          "id": "iraq_q04",
+          "question": "Which destination is described this way: (دهوك) — Kurdish city surrounded by mountains",
+          "options": [
+            "Erbil",
+            "Fallujah",
+            "Kirkuk",
+            "Dahuk"
+          ],
+          "correct_index": 3,
+          "explanation": "Dahuk: (دهوك) — Kurdish city surrounded by mountains"
+        },
+        {
+          "id": "iraq_q05",
+          "question": "Which destination is described this way: (Arbil) (أربيل) — capital of Iraqi Kurdistan",
+          "options": [
+            "Erbil",
+            "Fallujah",
+            "Karbala",
+            "Kirkuk"
+          ],
+          "correct_index": 0,
+          "explanation": "Erbil: (Arbil) (أربيل) — capital of Iraqi Kurdistan"
+        },
+        {
+          "id": "iraq_q06",
+          "question": "Which destination is described this way: (الفلّوجة) — a city with over 200 mosques now better known for the sieges and battles fought here",
+          "options": [
+            "Kirkuk",
+            "Fallujah",
+            "Mosul",
+            "Ashur"
+          ],
+          "correct_index": 1,
+          "explanation": "Fallujah: (الفلّوجة) — a city with over 200 mosques now better known for the sieges and battles fought here"
+        },
+        {
+          "id": "iraq_q07",
+          "question": "Which destination is described this way: (كربلاء) — one of the holiest cities in Shi'a Islam. The Arbaeen pilgrimage brings millions of Muslims to the Imam Husayn Shrine here every year",
+          "options": [
+            "Kirkuk",
+            "Ashur",
+            "Karbala",
+            "Babylon"
+          ],
+          "correct_index": 2,
+          "explanation": "Karbala: (كربلاء) — one of the holiest cities in Shi'a Islam. The Arbaeen pilgrimage brings millions of Muslims to the Imam Husayn Shrine here every year"
+        },
+        {
+          "id": "iraq_q08",
+          "question": "Which destination is described this way: (كركوك) — an important cultural capital to the Kurds, Turkmen and Iraqis",
+          "options": [
+            "Mosul",
+            "Ashur",
+            "Ctesiphon",
+            "Kirkuk"
+          ],
+          "correct_index": 3,
+          "explanation": "Kirkuk: (كركوك) — an important cultural capital to the Kurds, Turkmen and Iraqis"
+        },
+        {
+          "id": "iraq_q09",
+          "question": "Which destination is described this way: (موصل) — Once an important city in Iraq and containing the ancient ruins of Nineveh, now left mostly in ruins after battles with ISIL",
+          "options": [
+            "Mosul",
+            "Ashur",
+            "Babylon",
+            "Ctesiphon"
+          ],
+          "correct_index": 0,
+          "explanation": "Mosul: (موصل) — Once an important city in Iraq and containing the ancient ruins of Nineveh, now left mostly in ruins after battles with ISIL"
+        },
+        {
+          "id": "iraq_q10",
+          "question": "Which destination is described this way: former capital of the Assyrian Empire and UNESCO World Heritage site , this is one of the country's few great archaeological sites that has benefited from the latest invasion—the Hussein government planned to create a dam nearby that would have flooded and utterly destroyed the site",
+          "options": [
+            "Ctesiphon",
+            "Ashur",
+            "Baghdad",
+            "Ar Rutba"
+          ],
+          "correct_index": 1,
+          "explanation": "Ashur: former capital of the Assyrian Empire and UNESCO World Heritage site , this is one of the country's few great archaeological sites that has benefited from the latest invasion—the Hussein government planned to create a dam nearby that would have flooded and utterly destroyed the site"
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "id": "fact_01",
+      "topic": "Country context",
+      "fact": "A country with a federal democracy, Iraq has a growing population of 40 million. As a member of the Arab League, it has experienced modern economic and military growth and historic instability through wars. Iraq is the home of the world's first civilizations, with a development of writing, agriculture and urbanity"
+    },
+    {
+      "id": "fact_02",
+      "topic": "Country context",
+      "fact": "Iraq is the birthplace of many of the Earth's oldest civilizations, including the Sumerians, Akkadians, Assyrians and Babylonians. A part of the Persian Empire from the 6th century BCE, the Caliphates between the 7th and 13th centuries and the Ottoman Empire from 1534, the Treaty of Sèvres brought the area under British control in 1918. Iraq gained independence in 1932"
+    },
+    {
+      "id": "fact_03",
+      "topic": "Country context",
+      "fact": "On 14 July 1958, the long-time Hashemite monarchy was overthrown in a coup led by Abdul Kassem that paved way to radical political reforms, including the legalisation of political parties such as the Ba'ath and the Communist Party, both key players in the coup (also called the 14 July Revolution). Following the Revolution, the Soviet Union gradually became its main arms and commercial supplier"
+    },
+    {
+      "id": "fact_04",
+      "topic": "Country context",
+      "fact": "In February 1963, Kassem was overthrown and killed in a second coup that brought the Ba'ath Party into power. Internal divisions would follow for the next five years, until another coup on 17 July 1968 led by Ahmad Hassan al-Bakr (with Communist support) stabilised the party. Relations between the Communists and the Ba'athists ranged from mutual cooperation to violent mistrust, culminating in the"
+    },
+    {
+      "id": "fact_05",
+      "topic": "Country context",
+      "fact": "The next 25 years took a grinding toll on the country. Saddam Hussein's regime was notorious for its severe violation of human rights and many experts consider his regime to be among the worst of the worst in the world. Political dissent was not tolerated, freedom of speech was curtailed, and many Shia Muslims were routinely targeted and murdered by government forces, furthering the sectarian"
+    },
+    {
+      "id": "fact_06",
+      "topic": "Country context",
+      "fact": "The Ba'athist regime was also notorious for its brutal, harsh treatment of the ethnic Kurdish minority. The Ba'athist regime forcibly deported Feyli Kurds to Iran , engaged in forced disappearances of ethnic Kurds, and ruthlessly cracked down on uprisings in Iraqi Kurdistan by responding with full-scale massacres. Perhaps the most brutal campaign ever to be organised against the ethnic Kurds is"
+    },
+    {
+      "id": "fact_07",
+      "topic": "Country context",
+      "fact": "When Iran became an Islamic theocracy in 1979, Saddam Hussein feared that Iran would threaten his leadership and control in a Shia-majority country, so he launched a full-scale invasion against the country in the 1980s, which would soon culminate into open warfare. To fund its military objectives, the Ba'athist regime borrowed extensively from other countries, pushing the country to near"
+    },
+    {
+      "id": "fact_08",
+      "topic": "Country context",
+      "fact": "Shortly after the conclusion of the Iran-Iraq war, Saddam Hussein annexed and invaded Kuwait in the 1990s, claiming that Kuwait was an integral part of Iraq. Soon after, the Gulf War began and after a month, Saddam Hussein surrendered and retreated from Kuwait. International sanctions targeted Iraq, exacerbating the country's political, social and economic problems"
+    }
+  ],
+  "hotels": [
+    {
+      "id": "base_baghdad",
+      "name": "Suggested base area: Baghdad",
+      "neighborhood": "Baghdad",
+      "tier": "Area suggestion, not a hotel listing",
+      "price_night": "Rates and availability vary by property; check providers directly.",
+      "description": "Baghdad is one of the guide-listed cities to consider as a base. Compare location, transport and current reviews.",
+      "tips": "Verify current prices and availability with the property or booking provider."
+    },
+    {
+      "id": "base_ar_rutba",
+      "name": "Suggested base area: Ar Rutba",
+      "neighborhood": "Ar Rutba",
+      "tier": "Area suggestion, not a hotel listing",
+      "price_night": "Rates and availability vary by property; check providers directly.",
+      "description": "Ar Rutba is one of the guide-listed cities to consider as a base. Compare location, transport and current reviews.",
+      "tips": "Verify current prices and availability with the property or booking provider."
+    },
+    {
+      "id": "base_basra",
+      "name": "Suggested base area: Basra",
+      "neighborhood": "Basra",
+      "tier": "Area suggestion, not a hotel listing",
+      "price_night": "Rates and availability vary by property; check providers directly.",
+      "description": "Basra is one of the guide-listed cities to consider as a base. Compare location, transport and current reviews.",
+      "tips": "Verify current prices and availability with the property or booking provider."
+    }
+  ],
+  "airports": [],
+  "content_sources": [
+    {
+      "id": "wikivoyage_country",
+      "title": "Wikivoyage: Iraq country guide and revision history",
+      "publisher": "Wikivoyage contributors",
+      "url": "https://en.wikivoyage.org/wiki/Iraq",
+      "history_url": "https://en.wikivoyage.org/w/index.php?title=Iraq&action=history",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "changes_made": "Selected entries and descriptions were shortened and structured into an offline guide.",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "wikivoyage_phrasebook",
+      "title": "Wikivoyage phrasebook: Arabic phrasebook",
+      "publisher": "Wikivoyage contributors",
+      "url": "https://en.wikivoyage.org/wiki/Arabic_phrasebook",
+      "history_url": "https://en.wikivoyage.org/w/index.php?title=Arabic_phrasebook&action=history",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "changes_made": "Selected phrasebook entries were shortened and structured for offline use.",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "image_masgouf",
+      "title": "Wikimedia Commons image: Masgouf.jpg",
+      "publisher": "Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:Masgouf.jpg",
+      "checked_on": "2026-12-10"
+    }
+  ]
+}

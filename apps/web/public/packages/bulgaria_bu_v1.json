@@ -1,0 +1,765 @@
+{
+  "manifest": {
+    "package_id": "bulgaria_bu_v1",
+    "destination_id": "bulgaria",
+    "name": "Bulgaria",
+    "country": "Bulgaria",
+    "region": null,
+    "coverage_scope": "country",
+    "version": 2,
+    "schema_version": "1.0.0",
+    "created_at": "2026-12-10T00:00:00Z",
+    "size_bytes": 167936,
+    "checksum_sha256": "ce902db9a122eb0933702ca6e3a70e2df7b2a3c8e8cc4d90808e05bef7c3eae7",
+    "checksum_file": "bulgaria_bu_v1.sqlite",
+    "capabilities": {
+      "offline_fts": true,
+      "offline_maps": true,
+      "audio_phrases": false
+    },
+    "content_license": "CC BY-SA 4.0 for reused Wikivoyage text; see content_sources for attribution and history links."
+  },
+  "overview": {
+    "tagline": "Bulgaria: country-wide travel guide",
+    "summary": "Bulgaria ( Bulgarian : България), officially known as the Republic of Bulgaria (Република България), is a country in the Balkan region of Europe , west of the Black Sea and south of the Danube river",
+    "currency": {
+      "name": "Check local currency information",
+      "code": "",
+      "symbol": "—",
+      "tipping_culture": "Tipping customs vary by service and region; check the bill and ask locally."
+    },
+    "language": "See linked country guide",
+    "timezone": "Check local time information",
+    "emergency_numbers": {},
+    "cultural_dos_and_donts": {
+      "dos": [
+        "Follow posted guidance at cultural, religious and protected sites.",
+        "Ask permission before photographing people or private places."
+      ],
+      "donts": [
+        "Do not enter sacred, protected or private areas without permission.",
+        "Check current local travel and safety guidance before setting out."
+      ]
+    }
+  },
+  "landmarks": [
+    {
+      "id": "sofia",
+      "name": "Sofia",
+      "category": "City in the country guide",
+      "neighborhood": "Bulgaria",
+      "description": "(София) — the capital and largest city in Bulgaria, sprawling under the slopes of Vitosha Mountain. Its pedestrian-friendly central part features an eclectic mixture of architectural styles: 19th/20th century European revivalism, Communist Neo-Classicism and modern office buildings, as well as the ruins of ancient Roman Serdica",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Bulgaria",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 42.697886,
+        "lng": 23.321726
+      },
+      "image_asset": "images/sofia.webp",
+      "image_author": "Peter H. Feist",
+      "image_license": "CC BY-SA 4.0",
+      "image_license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "image_source_url": "https://commons.wikimedia.org/wiki/File:Blick_auf_Sofia_vom_Witoscha.jpg",
+      "image_credit": "Peter H. Feist, CC BY-SA 4.0; “Blick auf Sofia vom Witoscha.jpg” — https://commons.wikimedia.org/wiki/File:Blick_auf_Sofia_vom_Witoscha.jpg; license: https://creativecommons.org/licenses/by-sa/4.0"
+    },
+    {
+      "id": "burgas",
+      "name": "Burgas",
+      "category": "City in the country guide",
+      "neighborhood": "Bulgaria",
+      "description": "(Бургас) — a Black Sea port and the fourth largest city in Bulgaria, it serves as a hub for the southern seaside resorts (such as Sunny Beach ) and the picturesque towns Sozopol and Nesebar . The city hosts the popular music festival \"Spirit of Burgas\"",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Bulgaria",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 42.502965,
+        "lng": 27.470179
+      }
+    },
+    {
+      "id": "gabrovo",
+      "name": "Gabrovo",
+      "category": "City in the country guide",
+      "neighborhood": "Bulgaria",
+      "description": "(Габрово) — a mid-sized city at the foot of the Balkan Mountains , famous in Bulgarian jokes for the stinginess of its residents (hence the local Museum of Humor and Satire). The nearby Nature Park Bulgarka contains the Uzana mountain resort and the architectural-ethnographic reserve Etara",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Bulgaria",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 42.874242,
+        "lng": 25.31784
+      }
+    },
+    {
+      "id": "pleven",
+      "name": "Pleven",
+      "category": "City in the country guide",
+      "neighborhood": "Bulgaria",
+      "description": "(Плевен) — a major economic hub in Northwestern Bulgaria that played a key role during the liberation of Bulgaria, which is commemorated in various ways throughout the city. The most notable of those is the Pleven Panorama that houses a huge panoramic painting depicting the 1877 Siege of Pleven",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Bulgaria",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 43.413188,
+        "lng": 24.616916
+      }
+    },
+    {
+      "id": "plovdiv",
+      "name": "Plovdiv",
+      "category": "City in the country guide",
+      "neighborhood": "Bulgaria",
+      "description": "(Пловдив) — Bulgaria's second largest city and one of the oldest in Europe, it was chosen as the European Capital of Culture for 2019. Once known as Philippopolis , it holds an ancient Greek amphitheatre, a Roman stadium, an Old Town with Bulgarian Revival architecture, an artistic neighborhood covered in street art, and a large monument of a Soviet soldier overlooking the city",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Bulgaria",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 42.142086,
+        "lng": 24.741454
+      }
+    },
+    {
+      "id": "ruse",
+      "name": "Ruse",
+      "category": "City in the country guide",
+      "neighborhood": "Bulgaria",
+      "description": "(Русе, also romanized as Rousse ) — a port town on the Danube , a gateway to Romania (via the Danube Bridge) and the fifth largest city in Bulgaria. Because of the beautiful Neo-Baroque and Neo-Rococo architecture in its central part, it's sometimes called the \"Little Vienna \". The Rock-Hewn Churches of Ivanovo, a UNESCO World Heritage Site , is 20 km south of the city",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Bulgaria",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 43.844532,
+        "lng": 25.953907
+      }
+    },
+    {
+      "id": "varna",
+      "name": "Varna",
+      "category": "City in the country guide",
+      "neighborhood": "Bulgaria",
+      "description": "(Варна) — a Black Sea port and the nation's third largest city, it also serves as a tourism hub for the northern seaside resorts (such as Golden Sands ) and the historic towns Balchik and Kavarna , though it does also have beaches of its own and a large seaside park, the Sea Garden",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Bulgaria",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 43.211375,
+        "lng": 27.91108
+      }
+    },
+    {
+      "id": "veliko_tarnovo",
+      "name": "Veliko Tarnovo",
+      "category": "City in the country guide",
+      "neighborhood": "Bulgaria",
+      "description": "(Велико Търново) — a very picturesque city, with its Old Town built on the steep banks of the meandering Yantra river. In the Middle Ages, it was the capital of the Second Bulgarian Empire and the slightly restored ruins of its fortresses still crown two peninsulas right next to the modern city. A light-and-sound show is projected onto the fortress walls on certain dates",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Bulgaria",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 43.078652,
+        "lng": 25.628291
+      }
+    },
+    {
+      "id": "vidin",
+      "name": "Vidin",
+      "category": "City in the country guide",
+      "neighborhood": "Bulgaria",
+      "description": "(Видин) - a river port on the Danube and a gateway to Romania via the New Europe Bridge. Notable for one of the few well preserved medieval fortresses in Bulgaria, Baba Vida. Nearby is the town of Belogradchik , with its Belograchik Rocks and the fortress nested into them that look like something out of fantasy fiction",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Bulgaria",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 43.98869,
+        "lng": 22.874058
+      }
+    },
+    {
+      "id": "national_park_pirin",
+      "name": "National Park Pirin",
+      "category": "Region in the country guide",
+      "neighborhood": "Bulgaria",
+      "description": "(Национален парк \"Пирин\") — the second highest mountain in Bulgaria, and a UNESCO World Heritage Site . On its slopes you can find popular resorts such as Bansko and Sandanski , and little Melnik with its earth pyramids and traditional architecture",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Bulgaria",
+        "region",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 41.672222,
+        "lng": 23.487778
+      }
+    },
+    {
+      "id": "national_park_rila",
+      "name": "National Park Rila",
+      "category": "Region in the country guide",
+      "neighborhood": "Bulgaria",
+      "description": "(Национален парк \"Рила\") — the highest mountain in the country, home to the beautiful Seven Lakes of Rila and the largest and most venerated monastery in Bulgaria, the Rila Monastery, as well as the popular mountain resort Borovets",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Bulgaria",
+        "region",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 42.1833,
+        "lng": 23.5833
+      }
+    },
+    {
+      "id": "national_park_tsentralen_balkan_central_balkan",
+      "name": "National Park Tsentralen Balkan (Central Balkan)",
+      "category": "Region in the country guide",
+      "neighborhood": "Bulgaria",
+      "description": "(Национален парк „Централен Балкан“) — a representative strip of the Balkan Mountains that contains their highest peaks and a number of nature reserves",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Bulgaria",
+        "region",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 42.720278,
+        "lng": 24.781389
+      }
+    }
+  ],
+  "foods": [
+    {
+      "id": "shkembe_chorba_tripe_soup",
+      "name": "Shkembe chorba (tripe soup)",
+      "category": "Local food",
+      "description": "is widely believed to be a hangover remedy. There are a few 24/7 places in Sofia where young people go early in the morning after a party, to have a Shkembe",
+      "where_to_try": "Look for Shkembe chorba (tripe soup) at restaurants and markets in Bulgaria; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "bob_chorba",
+      "name": "Bob Chorba (боб чорба)",
+      "category": "Local food",
+      "description": "is a minty bean soup",
+      "where_to_try": "Look for Bob Chorba (боб чорба) at restaurants and markets in Bulgaria; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "leshta_chorba",
+      "name": "Leshta Chorba (Леща чорба)",
+      "category": "Local food",
+      "description": "is minty lentil soup",
+      "where_to_try": "Look for Leshta Chorba (Леща чорба) at restaurants and markets in Bulgaria; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "tarator",
+      "name": "Tarator",
+      "category": "Local food",
+      "description": "is a cold soup made of yoghurt and cucumber (dill, garlic, walnuts and sunflower oil are sometimes added) and is popular in the summer season",
+      "where_to_try": "Look for Tarator at restaurants and markets in Bulgaria; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "shopska_salad",
+      "name": "Shopska salad",
+      "category": "Local food",
+      "description": "is popular throughout the Balkans and Central Europe. Its name comes from the people born of Sofian descent called \"shopi\". It is made from tomatoes, cucumbers, onion/scallions, raw or roasted peppers, white brine cheese and parsley. The dressing is salt, sunflower oil and wine vinegar",
+      "where_to_try": "Look for Shopska salad at restaurants and markets in Bulgaria; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "ovcharska_salad",
+      "name": "Ovcharska salad",
+      "category": "Local food",
+      "description": "is a mix of tomatoes, cucumbers, peppers, onion, parsley and white cheese combined with mushrooms, boiled eggs, yellow cheese and most significantly – ham. The dressing again is salt, sunflower oil and wine vinegar. It's like a shopska salad with a distinct twist",
+      "where_to_try": "Look for Ovcharska salad at restaurants and markets in Bulgaria; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "snezhanka_salad_snow_white_salad",
+      "name": "Snezhanka salad (Snow White salad)",
+      "category": "Local food",
+      "description": "is made from yoghurt and cucumbers. It derives its name from the fairy tale character Snow White due to the predominantly white color of the salad",
+      "where_to_try": "Look for Snezhanka salad (Snow White salad) at restaurants and markets in Bulgaria; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "kyopolou_salad",
+      "name": "Kyopolou salad",
+      "category": "Local food",
+      "description": "is a Bulgarian and Turkish relish made principally from roasted eggplants and garlic. Bell peppers, tomatoes, parsley are added",
+      "where_to_try": "Look for Kyopolou salad at restaurants and markets in Bulgaria; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "green_salad",
+      "name": "Green salad",
+      "category": "Local food",
+      "description": "popular in the spring season and Easter, is made of lettuce, radish, cucumber. Boiled eggs are added on Easter. Sometimes it is served topped with yoghurt",
+      "where_to_try": "Look for Green salad at restaurants and markets in Bulgaria; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "trushia",
+      "name": "Trushia",
+      "category": "Local food",
+      "description": "pickled vegetables, is served predominantly in the winter season. It is a traditional appetizer (meze) to go with the alkoholi drink rakia. There are different recipes made with garlic, chili peppers, celery, cauliflower, carrots, cabbage and other vegetables, and dried aromatic herbs pickled in vinegar, salt, and different spice mixtures, which usually include whole black peppercorns and ginger",
+      "where_to_try": "Look for Trushia at restaurants and markets in Bulgaria; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "lyutenitsa_ljutenica_or_lutenica",
+      "name": "Lyutenitsa (Ljutenica or Lutenica)",
+      "category": "Local food",
+      "description": "is a vegetable relish. It comes in many varieties, but often includes tomatoes, peppers, eggplant, onion, garlic or black pepper. It is often used as a spread on toast and breads, and is also eaten with meat, meatballs and kebapcheta",
+      "where_to_try": "Look for Lyutenitsa (Ljutenica or Lutenica) at restaurants and markets in Bulgaria; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "sazdarma",
+      "name": "sazdarma",
+      "category": "Local food",
+      "description": "is made of chopped veal, lamb or mutton, and usually is seasoned with Daphne leaves and black pepper",
+      "where_to_try": "Look for sazdarma at restaurants and markets in Bulgaria; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country"
+    }
+  ],
+  "phrases": [
+    {
+      "id": "phrase_a_ah_a",
+      "category": "Travel basics",
+      "english": "a ah [a]",
+      "translated": "like in f a ther or c a r (when stressed); when at the end of the word sounds like st u b. Sounds like \"uh\" as in the Bulgarian letter 'ъ' when unstressed",
+      "phonetic": "when stressed",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_e_eh_e",
+      "category": "Travel basics",
+      "english": "e eh [e]",
+      "translated": "like in p e n or att e nd (when stressed); Sounds like a weak 'ee' when unstressed",
+      "phonetic": "when stressed",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_ee_i",
+      "category": "Travel basics",
+      "english": "и ee [i]",
+      "translated": "like in mach i ne or to b e (when stressed); Sounds like a weak 'eh' as in the Bulgarian letter 'e' when unstressed",
+      "phonetic": "when stressed",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_o_oh",
+      "category": "Travel basics",
+      "english": "o oh [כ]",
+      "translated": "like in m o re or sc o re (when stressed); Sounds like a weak 'oo' when unstressed",
+      "phonetic": "when stressed",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_oo_u",
+      "category": "Travel basics",
+      "english": "у oo [u]",
+      "translated": "like in r u le or m oo n (when stressed); Sounds like a weak 'oh' when unstressed",
+      "phonetic": "when stressed",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_o_yoh",
+      "category": "Travel basics",
+      "english": "йо/ьo yoh",
+      "translated": "like in yo gurt or co yo te. The latter is usually stressed",
+      "phonetic": "like in yo gurt or co yo te. The latter is usually stressed",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_go_away",
+      "category": "Problems",
+      "english": "Go away!",
+      "translated": "Махай се! ( makhay se! ). Remember the 'kh' in Bulgarian is not rough, more like English 'ck' in 'brick'",
+      "phonetic": "makhay se!",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_don_t_touch_me",
+      "category": "Problems",
+      "english": "Don't touch me!",
+      "translated": "Не ме пипай!",
+      "phonetic": "ne me pipay",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_i_ll_call_the_police",
+      "category": "Problems",
+      "english": "I'll call the police",
+      "translated": "Ще извикам полиция.",
+      "phonetic": "shte izvikam politsia",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_stop_thief",
+      "category": "Problems",
+      "english": "Stop! Thief!",
+      "translated": "Спри! Крадец!",
+      "phonetic": "spri kradets!",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_i_need_your_help",
+      "category": "Problems",
+      "english": "I need your help",
+      "translated": "Имам нужда от помощ.",
+      "phonetic": "imam nuzhda ot pomosh",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_it_s_an_emergency",
+      "category": "Problems",
+      "english": "It's an emergency!",
+      "translated": "Спешен случай!",
+      "phonetic": "speshen sluchay!",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_i_m_lost",
+      "category": "Problems",
+      "english": "I'm lost",
+      "translated": "Загубих се.",
+      "phonetic": "zagubikh se",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_i_lost_my_bag",
+      "category": "Problems",
+      "english": "I lost my bag",
+      "translated": "Изгубих си чантата.",
+      "phonetic": "izgubikh si chantata",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_i_lost_my_wallet",
+      "category": "Problems",
+      "english": "I lost my wallet",
+      "translated": "Изгубих си портфейла.",
+      "phonetic": "izgubikh si portfeyla",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_i_m_sick",
+      "category": "Problems",
+      "english": "I'm sick",
+      "translated": "Аз съм болен/болна. ( az some bolen/ bolna ) [male/female speaker]",
+      "phonetic": "az some bolen/ bolna",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    }
+  ],
+  "quizzes": [
+    {
+      "id": "bulgaria_country_quiz_v1",
+      "title": "Bulgaria Places and Phrases Quiz",
+      "difficulty": "easy",
+      "questions": [
+        {
+          "id": "bulgaria_q01",
+          "question": "Which destination is described this way: (София) — the capital and largest city in Bulgaria, sprawling under the slopes of Vitosha Mountain. Its pedestrian-friendly central part features an eclectic mixture of architectural styles: 19th/20th century European revivalism, Communist Neo-Classicism and modern office buildings, as well as the ruins of ancient Roman Serdica",
+          "options": [
+            "Sofia",
+            "Burgas",
+            "Gabrovo",
+            "Pleven"
+          ],
+          "correct_index": 0,
+          "explanation": "Sofia: (София) — the capital and largest city in Bulgaria, sprawling under the slopes of Vitosha Mountain. Its pedestrian-friendly central part features an eclectic mixture of architectural styles: 19th/20th century European revivalism, Communist Neo-Classicism and modern office buildings, as well as the ruins of ancient Roman Serdica"
+        },
+        {
+          "id": "bulgaria_q02",
+          "question": "Which destination is described this way: (Бургас) — a Black Sea port and the fourth largest city in Bulgaria, it serves as a hub for the southern seaside resorts (such as Sunny Beach ) and the picturesque towns Sozopol and Nesebar . The city hosts the popular music festival \"Spirit of Burgas\"",
+          "options": [
+            "Pleven",
+            "Burgas",
+            "Plovdiv",
+            "Ruse"
+          ],
+          "correct_index": 1,
+          "explanation": "Burgas: (Бургас) — a Black Sea port and the fourth largest city in Bulgaria, it serves as a hub for the southern seaside resorts (such as Sunny Beach ) and the picturesque towns Sozopol and Nesebar . The city hosts the popular music festival \"Spirit of Burgas\""
+        },
+        {
+          "id": "bulgaria_q03",
+          "question": "Which destination is described this way: (Габрово) — a mid-sized city at the foot of the Balkan Mountains , famous in Bulgarian jokes for the stinginess of its residents (hence the local Museum of Humor and Satire). The nearby Nature Park Bulgarka contains the Uzana mountain resort and the architectural-ethnographic reserve Etara",
+          "options": [
+            "Pleven",
+            "Ruse",
+            "Gabrovo",
+            "Varna"
+          ],
+          "correct_index": 2,
+          "explanation": "Gabrovo: (Габрово) — a mid-sized city at the foot of the Balkan Mountains , famous in Bulgarian jokes for the stinginess of its residents (hence the local Museum of Humor and Satire). The nearby Nature Park Bulgarka contains the Uzana mountain resort and the architectural-ethnographic reserve Etara"
+        },
+        {
+          "id": "bulgaria_q04",
+          "question": "Which destination is described this way: (Плевен) — a major economic hub in Northwestern Bulgaria that played a key role during the liberation of Bulgaria, which is commemorated in various ways throughout the city. The most notable of those is the Pleven Panorama that houses a huge panoramic painting depicting the 1877 Siege of Pleven",
+          "options": [
+            "Plovdiv",
+            "Ruse",
+            "Veliko Tarnovo",
+            "Pleven"
+          ],
+          "correct_index": 3,
+          "explanation": "Pleven: (Плевен) — a major economic hub in Northwestern Bulgaria that played a key role during the liberation of Bulgaria, which is commemorated in various ways throughout the city. The most notable of those is the Pleven Panorama that houses a huge panoramic painting depicting the 1877 Siege of Pleven"
+        },
+        {
+          "id": "bulgaria_q05",
+          "question": "Which destination is described this way: (Пловдив) — Bulgaria's second largest city and one of the oldest in Europe, it was chosen as the European Capital of Culture for 2019. Once known as Philippopolis , it holds an ancient Greek amphitheatre, a Roman stadium, an Old Town with Bulgarian Revival architecture, an artistic neighborhood covered in street art, and a large monument of a Soviet soldier overlooking the city",
+          "options": [
+            "Plovdiv",
+            "Ruse",
+            "Varna",
+            "Veliko Tarnovo"
+          ],
+          "correct_index": 0,
+          "explanation": "Plovdiv: (Пловдив) — Bulgaria's second largest city and one of the oldest in Europe, it was chosen as the European Capital of Culture for 2019. Once known as Philippopolis , it holds an ancient Greek amphitheatre, a Roman stadium, an Old Town with Bulgarian Revival architecture, an artistic neighborhood covered in street art, and a large monument of a Soviet soldier overlooking the city"
+        },
+        {
+          "id": "bulgaria_q06",
+          "question": "Which destination is described this way: (Русе, also romanized as Rousse ) — a port town on the Danube , a gateway to Romania (via the Danube Bridge) and the fifth largest city in Bulgaria. Because of the beautiful Neo-Baroque and Neo-Rococo architecture in its central part, it's sometimes called the \"Little Vienna \". The Rock-Hewn Churches of Ivanovo, a UNESCO World Heritage Site , is 20 km south of the city",
+          "options": [
+            "Veliko Tarnovo",
+            "Ruse",
+            "Vidin",
+            "National Park Pirin"
+          ],
+          "correct_index": 1,
+          "explanation": "Ruse: (Русе, also romanized as Rousse ) — a port town on the Danube , a gateway to Romania (via the Danube Bridge) and the fifth largest city in Bulgaria. Because of the beautiful Neo-Baroque and Neo-Rococo architecture in its central part, it's sometimes called the \"Little Vienna \". The Rock-Hewn Churches of Ivanovo, a UNESCO World Heritage Site , is 20 km south of the city"
+        },
+        {
+          "id": "bulgaria_q07",
+          "question": "Which destination is described this way: (Варна) — a Black Sea port and the nation's third largest city, it also serves as a tourism hub for the northern seaside resorts (such as Golden Sands ) and the historic towns Balchik and Kavarna , though it does also have beaches of its own and a large seaside park, the Sea Garden",
+          "options": [
+            "Veliko Tarnovo",
+            "National Park Pirin",
+            "Varna",
+            "National Park Rila"
+          ],
+          "correct_index": 2,
+          "explanation": "Varna: (Варна) — a Black Sea port and the nation's third largest city, it also serves as a tourism hub for the northern seaside resorts (such as Golden Sands ) and the historic towns Balchik and Kavarna , though it does also have beaches of its own and a large seaside park, the Sea Garden"
+        },
+        {
+          "id": "bulgaria_q08",
+          "question": "Which destination is described this way: (Велико Търново) — a very picturesque city, with its Old Town built on the steep banks of the meandering Yantra river. In the Middle Ages, it was the capital of the Second Bulgarian Empire and the slightly restored ruins of its fortresses still crown two peninsulas right next to the modern city. A light-and-sound show is projected onto the fortress walls on certain dates",
+          "options": [
+            "Vidin",
+            "National Park Pirin",
+            "National Park Tsentralen Balkan (Central Balkan)",
+            "Veliko Tarnovo"
+          ],
+          "correct_index": 3,
+          "explanation": "Veliko Tarnovo: (Велико Търново) — a very picturesque city, with its Old Town built on the steep banks of the meandering Yantra river. In the Middle Ages, it was the capital of the Second Bulgarian Empire and the slightly restored ruins of its fortresses still crown two peninsulas right next to the modern city. A light-and-sound show is projected onto the fortress walls on certain dates"
+        },
+        {
+          "id": "bulgaria_q09",
+          "question": "Which destination is described this way: (Видин) - a river port on the Danube and a gateway to Romania via the New Europe Bridge. Notable for one of the few well preserved medieval fortresses in Bulgaria, Baba Vida. Nearby is the town of Belogradchik , with its Belograchik Rocks and the fortress nested into them that look like something out of fantasy fiction",
+          "options": [
+            "Vidin",
+            "National Park Pirin",
+            "National Park Rila",
+            "National Park Tsentralen Balkan (Central Balkan)"
+          ],
+          "correct_index": 0,
+          "explanation": "Vidin: (Видин) - a river port on the Danube and a gateway to Romania via the New Europe Bridge. Notable for one of the few well preserved medieval fortresses in Bulgaria, Baba Vida. Nearby is the town of Belogradchik , with its Belograchik Rocks and the fortress nested into them that look like something out of fantasy fiction"
+        },
+        {
+          "id": "bulgaria_q10",
+          "question": "Which destination is described this way: (Национален парк \"Пирин\") — the second highest mountain in Bulgaria, and a UNESCO World Heritage Site . On its slopes you can find popular resorts such as Bansko and Sandanski , and little Melnik with its earth pyramids and traditional architecture",
+          "options": [
+            "National Park Tsentralen Balkan (Central Balkan)",
+            "National Park Pirin",
+            "Sofia",
+            "Burgas"
+          ],
+          "correct_index": 1,
+          "explanation": "National Park Pirin: (Национален парк \"Пирин\") — the second highest mountain in Bulgaria, and a UNESCO World Heritage Site . On its slopes you can find popular resorts such as Bansko and Sandanski , and little Melnik with its earth pyramids and traditional architecture"
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "id": "fact_01",
+      "topic": "Country context",
+      "fact": "Being close to the Turkish Straits, the key land routes from Europe to the Middle East and Asia pass through Bulgaria. Thanks to this location, many peoples that have left their impact on the land. Remains of various civilisations and epochs are scattered all across the country and can still be seen today, from the tombs of the mighty Thracian kings, through the theatres of the ancient Greeks and"
+    },
+    {
+      "id": "fact_02",
+      "topic": "Country context",
+      "fact": "The largest ethnic group in the country are ethnic Bulgarians, at around 85% of the population, followed by Bulgarian Turks (about 10%) and Roma (about 5%, locally often referred to with the exonym tsigani ). Smaller ethnic minorities (around 10,000 or less) include Russians (mostly 20th and 21st century immigrants) and Armenians (mostly dating back to the Ottoman Empire), as well as even smaller"
+    },
+    {
+      "id": "fact_03",
+      "topic": "Country context",
+      "fact": "The majority of Bulgarians are Eastern Orthodox Christians , represented by the autocephalous (self-headed) Bulgarian Orthodox Church. The second most popular religion is Islam (almost entirely Sunni), practised by the Turkish minority and the Bulgarian Muslims, an interesting Bulgarian-speaking sub-ethnic group that likely dates back to conversion attempts during the Ottoman reign and lives"
+    },
+    {
+      "id": "fact_04",
+      "topic": "Country context",
+      "fact": "With an area of 110,994 km 2 (42,855 sq mi), Bulgaria is about the size of Cuba and the U.S. state of Tennessee , and slightly smaller than England"
+    },
+    {
+      "id": "fact_05",
+      "topic": "Country context",
+      "fact": "In one word: varied. The green Balkan Mountains form the spine of the country, running along Bulgaria's length from its northwestern corner to the middle of the Black Sea coast in the east. They are a natural barrier that separates North from South Bulgaria. The Iskar is the only river that crosses them (at the picturesque Iskar Gorge), and the longest river that runs wholly in Bulgaria"
+    },
+    {
+      "id": "fact_06",
+      "topic": "Country context",
+      "fact": "In the north, a rolling plain spreads between the foothills of the Balkan Mountains and the mighty river Danube that forms the border with Romania . This is the Bulgarian part of the Danubian Plain. It features numerous low hills and plateaus, as well as a number of smaller rivers that run from the Balkans to the Danube"
+    },
+    {
+      "id": "fact_07",
+      "topic": "Country context",
+      "fact": "In the south, a chain of smaller mountains runs parallel to the main Balkan Mountains, forming a series of large valleys between the two ranges - the Sub-Balkan Valleys. Further down south, in the south-western corner of the country, the valley of the Struma river runs north-south and separates the mountains on the western border from the rugged Rila and Pirin , the tallest mountains in Bulgaria."
+    },
+    {
+      "id": "fact_08",
+      "topic": "Country context",
+      "fact": "The landscape of the country's Black Sea coast is also varied, featuring both rugged cliffs and sandy beaches, as well as marshy river estuaries and brackish sandbar lakes (limans). The highest point of the country is Mount Musala in the Rila mountains. At 2,925 m (9,596 ft), it is both slightly taller than Olympus and the highest peak on the whole Balkan Peninsula"
+    }
+  ],
+  "hotels": [
+    {
+      "id": "base_sofia",
+      "name": "Suggested base area: Sofia",
+      "neighborhood": "Sofia",
+      "tier": "Area suggestion, not a hotel listing",
+      "price_night": "Rates and availability vary by property; check providers directly.",
+      "description": "Sofia is one of the guide-listed cities to consider as a base. Compare location, transport and current reviews.",
+      "tips": "Verify current prices and availability with the property or booking provider."
+    },
+    {
+      "id": "base_burgas",
+      "name": "Suggested base area: Burgas",
+      "neighborhood": "Burgas",
+      "tier": "Area suggestion, not a hotel listing",
+      "price_night": "Rates and availability vary by property; check providers directly.",
+      "description": "Burgas is one of the guide-listed cities to consider as a base. Compare location, transport and current reviews.",
+      "tips": "Verify current prices and availability with the property or booking provider."
+    },
+    {
+      "id": "base_gabrovo",
+      "name": "Suggested base area: Gabrovo",
+      "neighborhood": "Gabrovo",
+      "tier": "Area suggestion, not a hotel listing",
+      "price_night": "Rates and availability vary by property; check providers directly.",
+      "description": "Gabrovo is one of the guide-listed cities to consider as a base. Compare location, transport and current reviews.",
+      "tips": "Verify current prices and availability with the property or booking provider."
+    }
+  ],
+  "airports": [],
+  "content_sources": [
+    {
+      "id": "wikivoyage_country",
+      "title": "Wikivoyage: Bulgaria country guide and revision history",
+      "publisher": "Wikivoyage contributors",
+      "url": "https://en.wikivoyage.org/wiki/Bulgaria",
+      "history_url": "https://en.wikivoyage.org/w/index.php?title=Bulgaria&action=history",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "changes_made": "Selected entries and descriptions were shortened and structured into an offline guide.",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "wikivoyage_phrasebook",
+      "title": "Wikivoyage phrasebook: Bulgarian phrasebook",
+      "publisher": "Wikivoyage contributors",
+      "url": "https://en.wikivoyage.org/wiki/Bulgarian_phrasebook",
+      "history_url": "https://en.wikivoyage.org/w/index.php?title=Bulgarian_phrasebook&action=history",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "changes_made": "Selected phrasebook entries were shortened and structured for offline use.",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "image_sofia",
+      "title": "Wikimedia Commons image: Blick auf Sofia vom Witoscha.jpg",
+      "publisher": "Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:Blick_auf_Sofia_vom_Witoscha.jpg",
+      "checked_on": "2026-12-10"
+    }
+  ]
+}

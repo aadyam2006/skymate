@@ -1,0 +1,592 @@
+{
+  "manifest": {
+    "package_id": "comoros_co_v1",
+    "destination_id": "comoros",
+    "name": "Comoros",
+    "country": "Comoros",
+    "region": null,
+    "coverage_scope": "country",
+    "version": 2,
+    "schema_version": "1.0.0",
+    "created_at": "2026-12-10T00:00:00Z",
+    "size_bytes": 126976,
+    "checksum_sha256": "72902c84e613afe653f3422b90ce7a563f28909e2277a9586139d3429431efe9",
+    "checksum_file": "comoros_co_v1.sqlite",
+    "capabilities": {
+      "offline_fts": true,
+      "offline_maps": true,
+      "audio_phrases": false
+    },
+    "content_license": "CC BY-SA 4.0 for reused Wikivoyage text; see content_sources for attribution and history links."
+  },
+  "overview": {
+    "tagline": "Comoros: country-wide travel guide",
+    "summary": "The Comoros ( French : Comores; Arabic: جزر القمر Juzur al-Qumur ) is an island nation off the coast of East Africa , in the Indian Ocean between northern Mozambique and northern Madagascar",
+    "currency": {
+      "name": "Check local currency information",
+      "code": "",
+      "symbol": "—",
+      "tipping_culture": "Tipping customs vary by service and region; check the bill and ask locally."
+    },
+    "language": "See linked country guide",
+    "timezone": "Check local time information",
+    "emergency_numbers": {},
+    "cultural_dos_and_donts": {
+      "dos": [
+        "18 February – 19 March 2026 ( 1447 AH )",
+        "8 February – 8 March 2027 ( 1448 AH )",
+        "28 January – 25 February 2028 ( 1449 AH )",
+        "16 January – 12 February 2029 ( 1450 AH )"
+      ],
+      "donts": [
+        "Do not enter sacred, protected or private areas without permission.",
+        "Check current local travel and safety guidance before setting out."
+      ]
+    }
+  },
+  "landmarks": [
+    {
+      "id": "moroni",
+      "name": "Moroni",
+      "category": "City in the country guide",
+      "neighborhood": "Comoros",
+      "description": "the country's capital, on Grande Comore",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Comoros",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": -11.703611,
+        "lng": 43.253611
+      },
+      "image_asset": "images/moroni.webp",
+      "image_author": "Woodlouse",
+      "image_license": "CC BY-SA 2.0",
+      "image_license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+      "image_source_url": "https://commons.wikimedia.org/wiki/File:Moroni_harbour_(2).jpg",
+      "image_credit": "Woodlouse, CC BY-SA 2.0; “Moroni harbour (2).jpg” — https://commons.wikimedia.org/wiki/File:Moroni_harbour_(2).jpg; license: https://creativecommons.org/licenses/by-sa/2.0"
+    },
+    {
+      "id": "domoni",
+      "name": "Domoni",
+      "category": "City in the country guide",
+      "neighborhood": "Comoros",
+      "description": "second largest city and former capital of Anjouan",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Comoros",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": -12.258611,
+        "lng": 44.530278
+      }
+    },
+    {
+      "id": "fomboni",
+      "name": "Fomboni",
+      "category": "City in the country guide",
+      "neighborhood": "Comoros",
+      "description": "the capital of Moheli",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Comoros",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": -12.282222,
+        "lng": 43.741944
+      }
+    },
+    {
+      "id": "nioumachoua",
+      "name": "Nioumachoua",
+      "category": "City in the country guide",
+      "neighborhood": "Comoros",
+      "description": "second largest town of Moheli, on the southern coast",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Comoros",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": -12.36666,
+        "lng": 43.716667
+      }
+    },
+    {
+      "id": "moutsamoudou",
+      "name": "Moutsamoudou",
+      "category": "City in the country guide",
+      "neighborhood": "Comoros",
+      "description": "the capital of Anjouan",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Comoros",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": -12.16672,
+        "lng": 44.39944
+      }
+    },
+    {
+      "id": "mount_karthala",
+      "name": "Mount Karthala",
+      "category": "Region in the country guide",
+      "neighborhood": "Comoros",
+      "description": "an active volcano and the highest peak in Comoros, famous for its crater",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Comoros",
+        "region",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": -11.76028,
+        "lng": 43.35306
+      }
+    },
+    {
+      "id": "mayotte",
+      "name": "Mayotte",
+      "category": "Region in the country guide",
+      "neighborhood": "Comoros",
+      "description": "is claimed by Comoros, but administered by France",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Comoros",
+        "region",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "france",
+      "name": "France",
+      "category": "Region in the country guide",
+      "neighborhood": "Comoros",
+      "description": "Mayotte is claimed by Comoros, but administered by France",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Comoros",
+        "region",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country"
+    }
+  ],
+  "foods": [
+    {
+      "id": "mabawa",
+      "name": "mabawa",
+      "category": "Local food",
+      "description": "chicken wings, usually coated in a marinade of dijon mustard, mayonnaise, peppers, garlic, salt, and onion, perhaps with other variations, and grilled. You'll find plenty of mabawa vendors at night in Moroni and many of the villages and especially around the Volovolo area. Often served with grilled breadfruit , cassava , or green bananas , as well as putu , a spicy pepper-based sauce that varies in heat, flavor, and",
+      "where_to_try": "Look for mabawa at restaurants and markets in Comoros; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "trama",
+      "name": "trama",
+      "category": "Local food",
+      "description": "grilled corn, most available from January to April",
+      "where_to_try": "Look for trama at restaurants and markets in Comoros; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "madaba",
+      "name": "madaba",
+      "category": "Local food",
+      "description": "cassava leaves, mashed with a huge mallet into a sort of paste with peppers, garlic, and other ingredients before being boiled and served with rice and sometimes with fish chopped up inside",
+      "where_to_try": "Look for madaba at restaurants and markets in Comoros; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "mkatre_foutra",
+      "name": "mkatre foutra",
+      "category": "Local food",
+      "description": "a small, round, savory bread eaten for breakfast, usually sold for CF100 each",
+      "where_to_try": "Look for mkatre foutra at restaurants and markets in Comoros; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "sambusa",
+      "name": "sambusa",
+      "category": "Local food",
+      "description": "the Comorian version of a samosa. Contains shredded fish and spices, though each person's sambusa will taste different. Depending on size and where you buy them, they can cost anywhere from CF25 to 100",
+      "where_to_try": "Look for sambusa at restaurants and markets in Comoros; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country"
+    }
+  ],
+  "phrases": [
+    {
+      "id": "phrase_a_a_a",
+      "category": "Travel basics",
+      "english": "a, à, â",
+      "translated": "like f a ther (U.S. English) or c a t (UK English); ( IPA : a ). In Quebec French, sometimes more like \"aw\" as in the standard UK pronunciation of n o t",
+      "phonetic": " IPA : ɔ ",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_e_ai_er_es_ez_et",
+      "category": "Travel basics",
+      "english": "é, ai, -er, -es, -ez, -et",
+      "translated": "similar to d ay but shorter",
+      "phonetic": " IPA : e ",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_e_e",
+      "category": "Travel basics",
+      "english": "è, ê",
+      "translated": "more open, like s e t ( IPA : ɛ ). Sometimes diphthongised in Quebec French",
+      "phonetic": " IPA : ɛɪ̯ ",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_i_i",
+      "category": "Travel basics",
+      "english": "i, î",
+      "translated": "like s ee , but shorter and tenser",
+      "phonetic": " IPA : i ",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_o_o_au_eau",
+      "category": "Travel basics",
+      "english": "o, ô, au, eau",
+      "translated": "generally like b oa t",
+      "phonetic": " IPA : o ",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_l_ll",
+      "category": "Travel basics",
+      "english": "l, ll",
+      "translated": "light L (higher-pitched, non-dental), like British l ight ( IPA : l ); some exceptions for \"ll\" in the combination \"ille\" (sometimes pronounced ee-yuh, IPA : j ), or in \"guillotine\"",
+      "phonetic": "sometimes pronounced ee-yuh, IPA : j ",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_q_u",
+      "category": "Travel basics",
+      "english": "q(u)",
+      "translated": "most of the time k, like qu ick only in loanwords",
+      "phonetic": "most of the time k, like qu ick only in loanwords",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_t_th",
+      "category": "Travel basics",
+      "english": "t, th",
+      "translated": "like s t ill but pronounced with the tongue touching the teeth ( IPA : t̪ ); in Quebec, like ca ts ( IPA : t͡s ) when before \"i\" or \"y\"; like the second pronunciation of c in tion",
+      "phonetic": "tion",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_an_en_em",
+      "category": "Travel basics",
+      "english": "an, en, em",
+      "translated": "nasal a ( IPA : ɑ̃ ). Not always pronounced as a nasal, especially if the n or m is doubled: Emmanuel is pronounced as a normal \"emm\" sound",
+      "phonetic": "Emmanuel",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_in_ain",
+      "category": "Travel basics",
+      "english": "in, ain",
+      "translated": "nasal è",
+      "phonetic": " IPA : ɛ̃ ",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_ai_ail",
+      "category": "Travel basics",
+      "english": "aï, ail",
+      "translated": "like the English pronoun I",
+      "phonetic": " IPA : aj ",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_ay_ei",
+      "category": "Travel basics",
+      "english": "ay, éi",
+      "translated": "é and i smooshed together",
+      "phonetic": "é",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_opening_hours",
+      "category": "Basics",
+      "english": "OPENING HOURS",
+      "translated": "Horaires d'ouverture",
+      "phonetic": "Oh-RAIR doo-VAIR-tuur",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_emergency_exit",
+      "category": "Basics",
+      "english": "EMERGENCY EXIT",
+      "translated": "Sortie de secours",
+      "phonetic": "sor-TEE duh suh-COOR",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_no_parking",
+      "category": "Basics",
+      "english": "NO PARKING",
+      "translated": "Stationnement interdit, Défense de stationner",
+      "phonetic": "STAH-syonn-mon an-tair-DEE, day-FAHNS duh STAH-syonn-ay",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_yield_give_way",
+      "category": "Basics",
+      "english": "YIELD / GIVE WAY",
+      "translated": "Cédez le passage",
+      "phonetic": "SAY-day luh pah-SAHZH",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    }
+  ],
+  "quizzes": [
+    {
+      "id": "comoros_country_quiz_v1",
+      "title": "Comoros Places and Phrases Quiz",
+      "difficulty": "easy",
+      "questions": [
+        {
+          "id": "comoros_q01",
+          "question": "Which destination is described this way: the country's capital, on Grande Comore",
+          "options": [
+            "Moroni",
+            "Domoni",
+            "Fomboni",
+            "Nioumachoua"
+          ],
+          "correct_index": 0,
+          "explanation": "Moroni: the country's capital, on Grande Comore"
+        },
+        {
+          "id": "comoros_q02",
+          "question": "Which destination is described this way: second largest city and former capital of Anjouan",
+          "options": [
+            "Nioumachoua",
+            "Domoni",
+            "Moutsamoudou",
+            "Mount Karthala"
+          ],
+          "correct_index": 1,
+          "explanation": "Domoni: second largest city and former capital of Anjouan"
+        },
+        {
+          "id": "comoros_q03",
+          "question": "Which destination is described this way: the capital of Moheli",
+          "options": [
+            "Nioumachoua",
+            "Mount Karthala",
+            "Fomboni",
+            "Mayotte"
+          ],
+          "correct_index": 2,
+          "explanation": "Fomboni: the capital of Moheli"
+        },
+        {
+          "id": "comoros_q04",
+          "question": "Which destination is described this way: second largest town of Moheli, on the southern coast",
+          "options": [
+            "Moutsamoudou",
+            "Mount Karthala",
+            "France",
+            "Nioumachoua"
+          ],
+          "correct_index": 3,
+          "explanation": "Nioumachoua: second largest town of Moheli, on the southern coast"
+        },
+        {
+          "id": "comoros_q05",
+          "question": "Which destination is described this way: the capital of Anjouan",
+          "options": [
+            "Moutsamoudou",
+            "Mount Karthala",
+            "Mayotte",
+            "France"
+          ],
+          "correct_index": 0,
+          "explanation": "Moutsamoudou: the capital of Anjouan"
+        },
+        {
+          "id": "comoros_q06",
+          "question": "Which destination is described this way: an active volcano and the highest peak in Comoros, famous for its crater",
+          "options": [
+            "France",
+            "Mount Karthala",
+            "Moroni",
+            "Domoni"
+          ],
+          "correct_index": 1,
+          "explanation": "Mount Karthala: an active volcano and the highest peak in Comoros, famous for its crater"
+        },
+        {
+          "id": "comoros_q07",
+          "question": "Which destination is described this way: is claimed by Comoros, but administered by France",
+          "options": [
+            "France",
+            "Domoni",
+            "Mayotte",
+            "Fomboni"
+          ],
+          "correct_index": 2,
+          "explanation": "Mayotte: is claimed by Comoros, but administered by France"
+        },
+        {
+          "id": "comoros_q08",
+          "question": "Which destination is described this way: Mayotte is claimed by Comoros, but administered by France",
+          "options": [
+            "Moroni",
+            "Domoni",
+            "Nioumachoua",
+            "France"
+          ],
+          "correct_index": 3,
+          "explanation": "France: Mayotte is claimed by Comoros, but administered by France"
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "id": "fact_01",
+      "topic": "Country context",
+      "fact": "Comoros is made up of three islands that have inadequate transportation links, a young and rapidly increasing population, and few natural resources. Comoros receives very few foreign tourists, and tourism infrastructure is basically non-existent, but some visitors liken it to a version of the Seychelles without the tourists"
+    },
+    {
+      "id": "fact_02",
+      "topic": "Country context",
+      "fact": "The Comoros constitute the smallest nation in the Arab World by population"
+    },
+    {
+      "id": "fact_03",
+      "topic": "Country context",
+      "fact": "The name Comoros originates from qamar , Arabic for moon"
+    },
+    {
+      "id": "fact_04",
+      "topic": "Country context",
+      "fact": "The economy of the Comoros is agrarian and based on subsistence agriculture and fishing. Due to the low level of education of the workforce, unemployment is high. The country's main exports are vanilla, cloves and ylang-ylang. More Comorians live outside the country than in ig, mainly in Mayotte , Réunion and in Metropolitan France , especially Marseille . Representing 25% of GDP, remittances"
+    },
+    {
+      "id": "fact_05",
+      "topic": "Country context",
+      "fact": "Located just south of the equator, the Comoros Islands have a tropical maritime climate, characterized by two seasons according to rainfall. The best season to visit the Comoros is between May and November, during the dry season when the climate is cool and relatively dry, while from December to April is hot and humid. The maximum temperature may vary between 31ºC in December and 27ºC in August,"
+    },
+    {
+      "id": "fact_06",
+      "topic": "Country context",
+      "fact": "Volcanic islands whose interiors vary from steep mountains to low hills, with the highest point, Le Karthala (on Grand Comore), at 2,361 m"
+    },
+    {
+      "id": "fact_07",
+      "topic": "Country context",
+      "fact": "The islands of Comoros have been settled by a succession of diverse groups from the coast of Africa, Persian Gulf, Malay Archipelago and Madagascar. Swahili settlers first reached the islands as part of the great Bantu expansion that took place throughout the first millennium"
+    },
+    {
+      "id": "fact_08",
+      "topic": "Country context",
+      "fact": "In 933 CE, Al-Masudi refers to Omani sailors, who call the Comoros \"The Perfume Islands\" and sing of waves that break rhythmically along broad, pearl-sand beaches, the light breezes scented with ylang-ylang, a component to many perfumes"
+    }
+  ],
+  "hotels": [
+    {
+      "id": "base_moroni",
+      "name": "Suggested base area: Moroni",
+      "neighborhood": "Moroni",
+      "tier": "Area suggestion, not a hotel listing",
+      "price_night": "Rates and availability vary by property; check providers directly.",
+      "description": "Moroni is one of the guide-listed cities to consider as a base. Compare location, transport and current reviews.",
+      "tips": "Verify current prices and availability with the property or booking provider."
+    },
+    {
+      "id": "base_domoni",
+      "name": "Suggested base area: Domoni",
+      "neighborhood": "Domoni",
+      "tier": "Area suggestion, not a hotel listing",
+      "price_night": "Rates and availability vary by property; check providers directly.",
+      "description": "Domoni is one of the guide-listed cities to consider as a base. Compare location, transport and current reviews.",
+      "tips": "Verify current prices and availability with the property or booking provider."
+    },
+    {
+      "id": "base_fomboni",
+      "name": "Suggested base area: Fomboni",
+      "neighborhood": "Fomboni",
+      "tier": "Area suggestion, not a hotel listing",
+      "price_night": "Rates and availability vary by property; check providers directly.",
+      "description": "Fomboni is one of the guide-listed cities to consider as a base. Compare location, transport and current reviews.",
+      "tips": "Verify current prices and availability with the property or booking provider."
+    }
+  ],
+  "airports": [],
+  "content_sources": [
+    {
+      "id": "wikivoyage_country",
+      "title": "Wikivoyage: Comoros country guide and revision history",
+      "publisher": "Wikivoyage contributors",
+      "url": "https://en.wikivoyage.org/wiki/Comoros",
+      "history_url": "https://en.wikivoyage.org/w/index.php?title=Comoros&action=history",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "changes_made": "Selected entries and descriptions were shortened and structured into an offline guide.",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "wikivoyage_phrasebook",
+      "title": "Wikivoyage phrasebook: French phrasebook",
+      "publisher": "Wikivoyage contributors",
+      "url": "https://en.wikivoyage.org/wiki/French_phrasebook",
+      "history_url": "https://en.wikivoyage.org/w/index.php?title=French_phrasebook&action=history",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "changes_made": "Selected phrasebook entries were shortened and structured for offline use.",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "image_moroni",
+      "title": "Wikimedia Commons image: Moroni harbour (2).jpg",
+      "publisher": "Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:Moroni_harbour_(2).jpg",
+      "checked_on": "2026-12-10"
+    }
+  ]
+}

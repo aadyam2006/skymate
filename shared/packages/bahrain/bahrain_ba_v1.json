@@ -1,0 +1,763 @@
+{
+  "manifest": {
+    "package_id": "bahrain_ba_v1",
+    "destination_id": "bahrain",
+    "name": "Bahrain",
+    "country": "Bahrain",
+    "region": null,
+    "coverage_scope": "country",
+    "version": 2,
+    "schema_version": "1.0.0",
+    "created_at": "2026-12-10T00:00:00Z",
+    "size_bytes": 155648,
+    "checksum_sha256": "6623eba0f320ca2555a4c110c578f5f641d0812a4538ae22974f114ed6fccc2d",
+    "checksum_file": "bahrain_ba_v1.sqlite",
+    "capabilities": {
+      "offline_fts": true,
+      "offline_maps": true,
+      "audio_phrases": false
+    },
+    "content_license": "CC BY-SA 4.0 for reused Wikivoyage text; see content_sources for attribution and history links."
+  },
+  "overview": {
+    "tagline": "Bahrain: country-wide travel guide",
+    "summary": "The Kingdom of Bahrain ( Arabic : البحرين‎ , al-Baḥrayn ) is a Middle Eastern archipelago in the Persian Gulf, tucked into a pocket of the sea flanked by Saudi Arabia and Qatar . The kingdom combines modern Arab culture and the archaeological legacy of 5,000 years of civilisation",
+    "currency": {
+      "name": "Check local currency information",
+      "code": "",
+      "symbol": "—",
+      "tipping_culture": "Tipping customs vary by service and region; check the bill and ask locally."
+    },
+    "language": "See linked country guide",
+    "timezone": "Check local time information",
+    "emergency_numbers": {},
+    "cultural_dos_and_donts": {
+      "dos": [
+        "18 February – 19 March 2026 ( 1447 AH )",
+        "8 February – 8 March 2027 ( 1448 AH )",
+        "28 January – 25 February 2028 ( 1449 AH )",
+        "16 January – 12 February 2029 ( 1450 AH )"
+      ],
+      "donts": [
+        "Do not enter sacred, protected or private areas without permission.",
+        "Check current local travel and safety guidance before setting out."
+      ]
+    }
+  },
+  "landmarks": [
+    {
+      "id": "manama",
+      "name": "Manama",
+      "category": "City in the country guide",
+      "neighborhood": "Bahrain",
+      "description": "(المنامة‎ , al-Manāma ) – the capital of Bahrain",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Bahrain",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 26.216667,
+        "lng": 50.583333
+      },
+      "image_asset": "images/manama.webp",
+      "image_author": "Meshari Alawfi",
+      "image_license": "CC BY 4.0",
+      "image_license_url": "https://creativecommons.org/licenses/by/4.0",
+      "image_source_url": "https://commons.wikimedia.org/wiki/File:Manama.jpg",
+      "image_credit": "Meshari Alawfi, CC BY 4.0; “Manama.jpg” — https://commons.wikimedia.org/wiki/File:Manama.jpg; license: https://creativecommons.org/licenses/by/4.0"
+    },
+    {
+      "id": "hamad_town",
+      "name": "Hamad Town",
+      "category": "City in the country guide",
+      "neighborhood": "Bahrain",
+      "description": "(مدينة حمد‎ , Madīnat Ḥamad )",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Bahrain",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 26.112778,
+        "lng": 50.513889
+      }
+    },
+    {
+      "id": "isa_town",
+      "name": "Isa Town",
+      "category": "City in the country guide",
+      "neighborhood": "Bahrain",
+      "description": "(مدينة عيسى‎ , Madīnat ʿĪsā )",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Bahrain",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 26.173611,
+        "lng": 50.547778
+      }
+    },
+    {
+      "id": "muharraq",
+      "name": "Muharraq",
+      "category": "City in the country guide",
+      "neighborhood": "Bahrain",
+      "description": "(المحرق‎ , Al-Muḥarraq ) – the kingdom's former capital",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Bahrain",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 26.25,
+        "lng": 50.616667
+      }
+    },
+    {
+      "id": "riffa",
+      "name": "Riffa",
+      "category": "City in the country guide",
+      "neighborhood": "Bahrain",
+      "description": "(الرفاع‎ , Ar-Rifāʿ )",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Bahrain",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 26.13,
+        "lng": 50.555
+      }
+    },
+    {
+      "id": "sitra",
+      "name": "Sitra",
+      "category": "City in the country guide",
+      "neighborhood": "Bahrain",
+      "description": "(سترة‎ or سِتْرَة , As-Sitra )",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Bahrain",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 26.12,
+        "lng": 50.65
+      }
+    },
+    {
+      "id": "southern_governorate",
+      "name": "Southern Governorate",
+      "category": "Region in the country guide",
+      "neighborhood": "Bahrain",
+      "description": "(المحافظة الجنوبية‎, Al-Muḥāfaẓat al-Janūbīyah ) is the sparsely populated southern part of Bahrain. The Formula One racetrack is here",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Bahrain",
+        "region",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 25.92,
+        "lng": 50.55
+      }
+    },
+    {
+      "id": "hawar_islands",
+      "name": "Hawar Islands",
+      "category": "Region in the country guide",
+      "neighborhood": "Bahrain",
+      "description": "(جزر حوار‎ , Juzur Ḩawār ) just off the coast of Qatar are popular with birdwatchers",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Bahrain",
+        "region",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 25.65,
+        "lng": 50.783333
+      }
+    },
+    {
+      "id": "unesco_world_heritage_list",
+      "name": "UNESCO World Heritage List",
+      "category": "Sight in the country guide",
+      "neighborhood": "Bahrain",
+      "description": "4 Dilmun Burial Mounds ( burial mounds of the Dilmun culture ). From the late 4th century BC onwards, 21 of them can be seen in Bahrain, mostly in and around the city of A'ali. They were inscribed on the UNESCO World Heritage List in 2019. ( updated Mar 2024 )",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Bahrain",
+        "sight",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "qala_at_al_bahrain",
+      "name": "Qala'at al-Bahrain",
+      "category": "Sight in the country guide",
+      "neighborhood": "Bahrain",
+      "description": "( Bahrain Fort ) ( located off the northern shore and is a five to ten minute drive away from Manama city ). It is restored and in good condition although it lacks furniture, signage, or exhibits. If you visit on a hot day, go to the museum afterwards where it is cool and has a cafe. Admission is free . ( updated Mar 2024 )",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Bahrain",
+        "sight",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 26.23334,
+        "lng": 50.52021
+      }
+    },
+    {
+      "id": "qal_at_al_bahrain_site_museum",
+      "name": "Qal'at Al-Bahrain Site Museum",
+      "category": "Sight in the country guide",
+      "neighborhood": "Bahrain",
+      "description": "( Next door to the fort ). . Museum, completed in February 2008, which contains many artefacts ranging from the ancient Dilmun periods through the Islamic era, many of which were found at the fort and additional ruins next door. The museum is a large rectangular and white building with absolutely no signs to indicate that it is a museum. Part of the building is a cafe with views over the sea. Take cash just in case",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Bahrain",
+        "sight",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 26.23515,
+        "lng": 50.52238
+      }
+    },
+    {
+      "id": "tree_of_life",
+      "name": "Tree of Life",
+      "category": "Sight in the country guide",
+      "neighborhood": "Bahrain",
+      "description": "( You need a car to reach the tree, as it is far from the main roads and not on any public transportation route. To reach the tree, take the Zallaq Highway heading east, which becomes the Al-Muaskar Highway. You will eventually see a sign for the Tree of Life indicating a right turn. (Although the sign seems to point you to turn onto a dirt road which actually goes nowhere, do not do so, instead wait until the next",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Bahrain",
+        "sight",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 25.99408,
+        "lng": 50.58293
+      }
+    }
+  ],
+  "foods": [
+    {
+      "id": "machboos",
+      "name": "Machboos",
+      "category": "Local food",
+      "description": "also known as kabsa",
+      "where_to_try": "Look for Machboos at restaurants and markets in Bahrain; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "muhammar",
+      "name": "Muhammar",
+      "category": "Local food",
+      "description": "a sweet rice dish which is typically served with fish",
+      "where_to_try": "Look for Muhammar at restaurants and markets in Bahrain; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "samosa",
+      "name": "Samosa",
+      "category": "Local food",
+      "description": "a fried or baked pastry with a savory filling, such as spiced potatoes, onions, peas, lentils, ground lamb or chicken",
+      "where_to_try": "Look for Samosa at restaurants and markets in Bahrain; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "halwa_showaiter",
+      "name": "Halwa Showaiter",
+      "category": "Local food",
+      "description": "The most popular traditional dessert is Halwa Showaiter , also known as Halwa Bahraini . It is a jelly-like halwa made with corn starch, saffron and various nuts",
+      "where_to_try": "Look for Halwa Showaiter at restaurants and markets in Bahrain; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "bahraini_food",
+      "name": "Bahraini food",
+      "category": "Local food",
+      "description": "Traditional is very hard to find in restaurants, and is typically confined to the homes of locals. If you have Bahraini friends, being invited home for a meal is the best chance you have to sample the local cuisine",
+      "where_to_try": "Look for Bahraini food at restaurants and markets in Bahrain; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "signature_dishes",
+      "name": "Signature dishes",
+      "category": "Local food",
+      "description": "Signature dishes is listed among foods in this country travel guide. Ask about ingredients and preparation locally",
+      "where_to_try": "Look for Signature dishes at restaurants and markets in Bahrain; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "snacks_and_bread",
+      "name": "Snacks and bread",
+      "category": "Local food",
+      "description": "Snacks and bread is listed among foods in this country travel guide. Ask about ingredients and preparation locally",
+      "where_to_try": "Look for Snacks and bread at restaurants and markets in Bahrain; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "desserts",
+      "name": "Desserts",
+      "category": "Local food",
+      "description": "Desserts is listed among foods in this country travel guide. Ask about ingredients and preparation locally",
+      "where_to_try": "Look for Desserts at restaurants and markets in Bahrain; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "halwa_bahraini",
+      "name": "Halwa Bahraini",
+      "category": "Local food",
+      "description": "The most popular traditional dessert is Halwa Showaiter , also known as . It is a jelly-like halwa made with corn starch, saffron and various nuts",
+      "where_to_try": "Look for Halwa Bahraini at restaurants and markets in Bahrain; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "not",
+      "name": "not",
+      "category": "Local food",
+      "description": "Home delivery (that is, having food delivered to your place of residence) is offered by the restaurants in some cases. With the pandemic, the popularity of third-party delivery services (the most popular being Talabat ) exploded and the majority of restaurants support home delivery today, if by the establishment themselves. Talabat, PizzaHut, KFC, etc. require either Bahrain phone number or GCC number to register.",
+      "where_to_try": "Look for not at restaurants and markets in Bahrain; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "pure_veg",
+      "name": "pure-veg",
+      "category": "Local food",
+      "description": "Vegetarian food is easy to get in Bahrain – considering the large Indian population, you can simply go to any Indian restaurant and you'll have a wide variety of vegetarian options (some of which are in that they do not have any non-vegetarian food). Supermarkets and fast-food chain restaurants will usually have some vegetarian options, too. Other than that, while non-Indian restaurants usually have something to",
+      "where_to_try": "Look for pure-veg at restaurants and markets in Bahrain; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "something",
+      "name": "something",
+      "category": "Local food",
+      "description": "Vegetarian food is easy to get in Bahrain – considering the large Indian population, you can simply go to any Indian restaurant and you'll have a wide variety of vegetarian options (some of which are pure-veg in that they do not have any non-vegetarian food). Supermarkets and fast-food chain restaurants will usually have some vegetarian options, too. Other than that, while non-Indian restaurants usually have to",
+      "where_to_try": "Look for something at restaurants and markets in Bahrain; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country"
+    }
+  ],
+  "phrases": [
+    {
+      "id": "phrase_hello_informal",
+      "category": "Basics",
+      "english": "Hello (informal)",
+      "translated": "سَلاَم ( salām ) , مَرْحَبًا",
+      "phonetic": "( salām )",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_peace_be_with_you_formal",
+      "category": "Basics",
+      "english": "Peace be with you. (formal)",
+      "translated": "السَّلَامُ عَلَيْكُمْ",
+      "phonetic": "( 'as-salaamu 'alaikum )",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_how_are_you",
+      "category": "Basics",
+      "english": "How are you?",
+      "translated": "كيف حالك؟ kayfa haalak? (male singular) kayfa haalik? (female singular) kayfa haalukum?",
+      "phonetic": "kayfa haalak? (male singular)",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_leave_me_alone",
+      "category": "Problems",
+      "english": "Leave me alone",
+      "translated": "اتركني / اتركيني utrukni (to a male) / utrukiini",
+      "phonetic": "utrukni",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_turn_left",
+      "category": "Transportation",
+      "english": "Turn left",
+      "translated": "لف يسار lif yassar",
+      "phonetic": "لف يسار lif yassar",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_turn_right",
+      "category": "Transportation",
+      "english": "Turn right",
+      "translated": "لف يمين lif yameen",
+      "phonetic": "لف يمين lif yameen",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_straight_ahead",
+      "category": "Transportation",
+      "english": "straight ahead",
+      "translated": "على طول Ala Tool (Egyptian) or illal amaama الى الامام; dughri (Jordan); quduman",
+      "phonetic": "general",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_wait_or_stay",
+      "category": "Transportation",
+      "english": "Wait or Stay",
+      "translated": "انتظر",
+      "phonetic": "intadhir",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_show_me",
+      "category": "Transportation",
+      "english": "Show me",
+      "translated": "ارني",
+      "phonetic": "areni",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_to_or_at_a_place",
+      "category": "Transportation",
+      "english": "to or at ( a place )",
+      "translated": "الى ilah",
+      "phonetic": "الى ilah",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_wait_one_minute",
+      "category": "Transportation",
+      "english": "Wait one minute",
+      "translated": "إنتظر دقيقه واحده intadhir daqeeqa waaheda",
+      "phonetic": "إنتظر دقيقه واحده intadhir daqeeqa waaheda",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_just_a_moment",
+      "category": "Transportation",
+      "english": "Just a moment",
+      "translated": "لحظة /laH-dha",
+      "phonetic": "لحظة /laH-dha",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_you_m",
+      "category": "Transportation",
+      "english": "you (m)",
+      "translated": "انتَ anta",
+      "phonetic": "انتَ anta",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_you_f",
+      "category": "Transportation",
+      "english": "you (f)",
+      "translated": "انتِ anti",
+      "phonetic": "انتِ anti",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_you_two_people",
+      "category": "Transportation",
+      "english": "you (two people)",
+      "translated": "انتما antuma",
+      "phonetic": "انتما antuma",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_you_m_mixed",
+      "category": "Transportation",
+      "english": "you (m/mixed)",
+      "translated": "انتم antum",
+      "phonetic": "انتم antum",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    }
+  ],
+  "quizzes": [
+    {
+      "id": "bahrain_country_quiz_v1",
+      "title": "Bahrain Places and Phrases Quiz",
+      "difficulty": "easy",
+      "questions": [
+        {
+          "id": "bahrain_q01",
+          "question": "Which destination is described this way: (المنامة‎ , al-Manāma ) – the capital of Bahrain",
+          "options": [
+            "Manama",
+            "Hamad Town",
+            "Isa Town",
+            "Muharraq"
+          ],
+          "correct_index": 0,
+          "explanation": "Manama: (المنامة‎ , al-Manāma ) – the capital of Bahrain"
+        },
+        {
+          "id": "bahrain_q02",
+          "question": "Which destination is described this way: (مدينة حمد‎ , Madīnat Ḥamad )",
+          "options": [
+            "Muharraq",
+            "Hamad Town",
+            "Riffa",
+            "Sitra"
+          ],
+          "correct_index": 1,
+          "explanation": "Hamad Town: (مدينة حمد‎ , Madīnat Ḥamad )"
+        },
+        {
+          "id": "bahrain_q03",
+          "question": "Which destination is described this way: (مدينة عيسى‎ , Madīnat ʿĪsā )",
+          "options": [
+            "Muharraq",
+            "Sitra",
+            "Isa Town",
+            "Southern Governorate"
+          ],
+          "correct_index": 2,
+          "explanation": "Isa Town: (مدينة عيسى‎ , Madīnat ʿĪsā )"
+        },
+        {
+          "id": "bahrain_q04",
+          "question": "Which destination is described this way: (المحرق‎ , Al-Muḥarraq ) – the kingdom's former capital",
+          "options": [
+            "Riffa",
+            "Sitra",
+            "Hawar Islands",
+            "Muharraq"
+          ],
+          "correct_index": 3,
+          "explanation": "Muharraq: (المحرق‎ , Al-Muḥarraq ) – the kingdom's former capital"
+        },
+        {
+          "id": "bahrain_q05",
+          "question": "Which destination is described this way: (الرفاع‎ , Ar-Rifāʿ )",
+          "options": [
+            "Riffa",
+            "Sitra",
+            "Southern Governorate",
+            "Hawar Islands"
+          ],
+          "correct_index": 0,
+          "explanation": "Riffa: (الرفاع‎ , Ar-Rifāʿ )"
+        },
+        {
+          "id": "bahrain_q06",
+          "question": "Which destination is described this way: (سترة‎ or سِتْرَة , As-Sitra )",
+          "options": [
+            "Hawar Islands",
+            "Sitra",
+            "UNESCO World Heritage List",
+            "Qala'at al-Bahrain"
+          ],
+          "correct_index": 1,
+          "explanation": "Sitra: (سترة‎ or سِتْرَة , As-Sitra )"
+        },
+        {
+          "id": "bahrain_q07",
+          "question": "Which destination is described this way: (المحافظة الجنوبية‎, Al-Muḥāfaẓat al-Janūbīyah ) is the sparsely populated southern part of Bahrain. The Formula One racetrack is here",
+          "options": [
+            "Hawar Islands",
+            "Qala'at al-Bahrain",
+            "Southern Governorate",
+            "Qal'at Al-Bahrain Site Museum"
+          ],
+          "correct_index": 2,
+          "explanation": "Southern Governorate: (المحافظة الجنوبية‎, Al-Muḥāfaẓat al-Janūbīyah ) is the sparsely populated southern part of Bahrain. The Formula One racetrack is here"
+        },
+        {
+          "id": "bahrain_q08",
+          "question": "Which destination is described this way: (جزر حوار‎ , Juzur Ḩawār ) just off the coast of Qatar are popular with birdwatchers",
+          "options": [
+            "UNESCO World Heritage List",
+            "Qala'at al-Bahrain",
+            "Tree of Life",
+            "Hawar Islands"
+          ],
+          "correct_index": 3,
+          "explanation": "Hawar Islands: (جزر حوار‎ , Juzur Ḩawār ) just off the coast of Qatar are popular with birdwatchers"
+        },
+        {
+          "id": "bahrain_q09",
+          "question": "Which destination is described this way: 4 Dilmun Burial Mounds ( burial mounds of the Dilmun culture ). From the late 4th century BC onwards, 21 of them can be seen in Bahrain, mostly in and around the city of A'ali. They were inscribed on the UNESCO World Heritage List in 2019. ( updated Mar 2024 )",
+          "options": [
+            "UNESCO World Heritage List",
+            "Qala'at al-Bahrain",
+            "Qal'at Al-Bahrain Site Museum",
+            "Tree of Life"
+          ],
+          "correct_index": 0,
+          "explanation": "UNESCO World Heritage List: 4 Dilmun Burial Mounds ( burial mounds of the Dilmun culture ). From the late 4th century BC onwards, 21 of them can be seen in Bahrain, mostly in and around the city of A'ali. They were inscribed on the UNESCO World Heritage List in 2019. ( updated Mar 2024 )"
+        },
+        {
+          "id": "bahrain_q10",
+          "question": "Which destination is described this way: ( Bahrain Fort ) ( located off the northern shore and is a five to ten minute drive away from Manama city ). It is restored and in good condition although it lacks furniture, signage, or exhibits. If you visit on a hot day, go to the museum afterwards where it is cool and has a cafe. Admission is free . ( updated Mar 2024 )",
+          "options": [
+            "Tree of Life",
+            "Qala'at al-Bahrain",
+            "Manama",
+            "Hamad Town"
+          ],
+          "correct_index": 1,
+          "explanation": "Qala'at al-Bahrain: ( Bahrain Fort ) ( located off the northern shore and is a five to ten minute drive away from Manama city ). It is restored and in good condition although it lacks furniture, signage, or exhibits. If you visit on a hot day, go to the museum afterwards where it is cool and has a cafe. Admission is free . ( updated Mar 2024 )"
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "id": "fact_01",
+      "topic": "Country context",
+      "fact": "Bahrain is the smallest of the independent Persian Gulf states, and has often had to walk a diplomatic tightrope in relation to its larger neighbours. The country has few oil reserves, but it has established itself as a hub for refining and for international banking, while also achieving a socially liberal monarchy. A string of political unrest culminating in the demonstrations in 2011 and the"
+    },
+    {
+      "id": "fact_02",
+      "topic": "Country context",
+      "fact": "Despite being much closer to Qatar , the Hawar Islands are part of Bahrain after a long, drawn-out sovereignty dispute between the two nations, with the International Court of Justice affirming sovereignty to Bahrain in 2002"
+    },
+    {
+      "id": "fact_03",
+      "topic": "Country context",
+      "fact": "It displays relative social liberalism compared with more conservative neighbouring countries, where Islamic law is applied in a much stricter way. For example, alcohol is legal here. Although Bahrain has a heavily petroleum-based economy, its political, social, and cultural peculiarities helped it develop a fairly cosmopolitan middle class and a politically conscious working class"
+    },
+    {
+      "id": "fact_04",
+      "topic": "Country context",
+      "fact": "The standard is 220 V 50 Hz. Most outlets are the British standard BS 1363 type. U.S., Canadian and Continental European travellers should pack converters/adapters for these outlets if they plan to use their electrical equipment in Bahrain"
+    },
+    {
+      "id": "fact_05",
+      "topic": "Country context",
+      "fact": "The best time to visit Bahrain is November–March, with October and April being just bearable. Take along a sweater during December–February as evenings can be cool (about 15 °C/60 °F). Bahrain's summer, May–September, is very hot and humid, though occasional cool northerly winds provide some relief. More frequent are the qaws , the hot, dry summer winds that can bring sandstorms"
+    },
+    {
+      "id": "fact_06",
+      "topic": "Country context",
+      "fact": "Rain is occasional, and happens only in the winter season"
+    },
+    {
+      "id": "fact_07",
+      "topic": "Country context",
+      "fact": "Bahrain has a rich history going back 5,000 years and was the site of the ancient Dilmun civilization"
+    },
+    {
+      "id": "fact_08",
+      "topic": "Country context",
+      "fact": "As one of the earliest places to convert to Islam , Bahrain was famous for its pearling industry. After a period of Arab and Persian rule, it was then ruled by the Portuguese Empire . The House of Khalifa has ruled Bahrain since 1783"
+    }
+  ],
+  "hotels": [
+    {
+      "id": "base_manama",
+      "name": "Suggested base area: Manama",
+      "neighborhood": "Manama",
+      "tier": "Area suggestion, not a hotel listing",
+      "price_night": "Rates and availability vary by property; check providers directly.",
+      "description": "Manama is one of the guide-listed cities to consider as a base. Compare location, transport and current reviews.",
+      "tips": "Verify current prices and availability with the property or booking provider."
+    },
+    {
+      "id": "base_hamad_town",
+      "name": "Suggested base area: Hamad Town",
+      "neighborhood": "Hamad Town",
+      "tier": "Area suggestion, not a hotel listing",
+      "price_night": "Rates and availability vary by property; check providers directly.",
+      "description": "Hamad Town is one of the guide-listed cities to consider as a base. Compare location, transport and current reviews.",
+      "tips": "Verify current prices and availability with the property or booking provider."
+    },
+    {
+      "id": "base_isa_town",
+      "name": "Suggested base area: Isa Town",
+      "neighborhood": "Isa Town",
+      "tier": "Area suggestion, not a hotel listing",
+      "price_night": "Rates and availability vary by property; check providers directly.",
+      "description": "Isa Town is one of the guide-listed cities to consider as a base. Compare location, transport and current reviews.",
+      "tips": "Verify current prices and availability with the property or booking provider."
+    }
+  ],
+  "airports": [],
+  "content_sources": [
+    {
+      "id": "wikivoyage_country",
+      "title": "Wikivoyage: Bahrain country guide and revision history",
+      "publisher": "Wikivoyage contributors",
+      "url": "https://en.wikivoyage.org/wiki/Bahrain",
+      "history_url": "https://en.wikivoyage.org/w/index.php?title=Bahrain&action=history",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "changes_made": "Selected entries and descriptions were shortened and structured into an offline guide.",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "wikivoyage_phrasebook",
+      "title": "Wikivoyage phrasebook: Arabic phrasebook",
+      "publisher": "Wikivoyage contributors",
+      "url": "https://en.wikivoyage.org/wiki/Arabic_phrasebook",
+      "history_url": "https://en.wikivoyage.org/w/index.php?title=Arabic_phrasebook&action=history",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "changes_made": "Selected phrasebook entries were shortened and structured for offline use.",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "image_manama",
+      "title": "Wikimedia Commons image: Manama.jpg",
+      "publisher": "Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:Manama.jpg",
+      "checked_on": "2026-12-10"
+    }
+  ]
+}

@@ -1,0 +1,656 @@
+{
+  "manifest": {
+    "package_id": "congo_co_v1",
+    "destination_id": "congo",
+    "name": "Congo",
+    "country": "Congo",
+    "region": null,
+    "coverage_scope": "country",
+    "version": 2,
+    "schema_version": "1.0.0",
+    "created_at": "2026-12-10T00:00:00Z",
+    "size_bytes": 122880,
+    "checksum_sha256": "0a144bbab2772f6ee11bd8ddd57b4529c613e0e224cf74fa73a7ed36336dcd54",
+    "checksum_file": "congo_co_v1.sqlite",
+    "capabilities": {
+      "offline_fts": true,
+      "offline_maps": true,
+      "audio_phrases": false
+    },
+    "content_license": "CC BY-SA 4.0 for reused Wikivoyage text; see content_sources for attribution and history links."
+  },
+  "overview": {
+    "tagline": "Congo: country-wide travel guide",
+    "summary": "The Republic of the Congo is a country in Central Africa . It is commonly referred to as Congo-Brazzaville to distinguish itself from its giant neighbour, the Democratic Republic of the Congo ( Congo-Kinshasa )",
+    "currency": {
+      "name": "Check local currency information",
+      "code": "",
+      "symbol": "—",
+      "tipping_culture": "Tipping customs vary by service and region; check the bill and ask locally."
+    },
+    "language": "See linked country guide",
+    "timezone": "Check local time information",
+    "emergency_numbers": {},
+    "cultural_dos_and_donts": {
+      "dos": [
+        "Follow posted guidance at cultural, religious and protected sites.",
+        "Ask permission before photographing people or private places."
+      ],
+      "donts": [
+        "Do not enter sacred, protected or private areas without permission.",
+        "Check current local travel and safety guidance before setting out."
+      ]
+    }
+  },
+  "landmarks": [
+    {
+      "id": "brazzaville",
+      "name": "Brazzaville",
+      "category": "City in the country guide",
+      "neighborhood": "Congo",
+      "description": "the capital is home to one third of the country's people, and has been designated a \"City of Music\" by UNESCO",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Congo",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": -4.269444,
+        "lng": 15.271111
+      },
+      "image_asset": "images/brazzaville.webp",
+      "image_author": "Wikimedia Commons contributor",
+      "image_license": "Public domain",
+      "image_license_url": "https://commons.wikimedia.org/wiki/File:Kinshasa_%26_Brazzaville_-_ISS007-E-6305.jpg",
+      "image_source_url": "https://commons.wikimedia.org/wiki/File:Kinshasa_%26_Brazzaville_-_ISS007-E-6305.jpg",
+      "image_credit": "Wikimedia Commons contributor, Public domain; “Kinshasa & Brazzaville - ISS007-E-6305.jpg” — https://commons.wikimedia.org/wiki/File:Kinshasa_%26_Brazzaville_-_ISS007-E-6305.jpg; license: https://commons.wikimedia.org/wiki/File:Kinshasa_%26_Brazzaville_-_ISS007-E-6305.jpg"
+    },
+    {
+      "id": "pointe_noire",
+      "name": "Pointe Noire",
+      "category": "City in the country guide",
+      "neighborhood": "Congo",
+      "description": "a port city",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Congo",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": -4.7975,
+        "lng": 11.850278
+      }
+    },
+    {
+      "id": "dolisie",
+      "name": "Dolisie",
+      "category": "City in the country guide",
+      "neighborhood": "Congo",
+      "description": "a busy logging town that attracts few foreigners",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Congo",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": -4.200556,
+        "lng": 12.679167
+      }
+    },
+    {
+      "id": "mossendjo",
+      "name": "Mossendjo",
+      "category": "City in the country guide",
+      "neighborhood": "Congo",
+      "description": "the regional hub city of the Chaillu Massif mountainous region",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Congo",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": -2.945278,
+        "lng": 12.715556
+      }
+    },
+    {
+      "id": "djambala",
+      "name": "Djambala",
+      "category": "City in the country guide",
+      "neighborhood": "Congo",
+      "description": "a good base for visiting the Léfini Faunal Reserve",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Congo",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": -2.54,
+        "lng": 14.751944
+      }
+    },
+    {
+      "id": "owando",
+      "name": "Owando",
+      "category": "City in the country guide",
+      "neighborhood": "Congo",
+      "description": "considered one of the best places to visit in the north of Republic of Congo",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Congo",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": -0.483333,
+        "lng": 15.8975
+      }
+    },
+    {
+      "id": "ouesso",
+      "name": "Ouésso",
+      "category": "City in the country guide",
+      "neighborhood": "Congo",
+      "description": "a transit hub in the remotest far north of the country, in a territory with many nearby Pygmy villages",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Congo",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 1.610556,
+        "lng": 16.051389
+      }
+    },
+    {
+      "id": "conkouati_reserve",
+      "name": "Conkouati Reserve",
+      "category": "Region in the country guide",
+      "neighborhood": "Congo",
+      "description": "the most bio-diverse park in the country and includes the only marine-protected area in Congo",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Congo",
+        "region",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": -3.905,
+        "lng": 11.47
+      }
+    },
+    {
+      "id": "tchimpounga_sanctuary",
+      "name": "Tchimpounga Sanctuary",
+      "category": "Region in the country guide",
+      "neighborhood": "Congo",
+      "description": "the largest chimpanzee sanctuary on the African continent",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Congo",
+        "region",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": -4.514,
+        "lng": 11.8438
+      }
+    },
+    {
+      "id": "dimonika_biosphere_reserve",
+      "name": "Dimonika Biosphere Reserve",
+      "category": "Region in the country guide",
+      "neighborhood": "Congo",
+      "description": "a reserve covering lowland rainforest and savanna",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Congo",
+        "region",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": -4.1667,
+        "lng": 12.4167
+      }
+    },
+    {
+      "id": "mount_fouari_national_reserve",
+      "name": "Mount Fouari National Reserve",
+      "category": "Region in the country guide",
+      "neighborhood": "Congo",
+      "description": "big game such as elephant, leopard and buffalo still roam here",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Congo",
+        "region",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": -2.775,
+        "lng": 11.625
+      }
+    },
+    {
+      "id": "ile_mbamou",
+      "name": "Ile Mbamou",
+      "category": "Region in the country guide",
+      "neighborhood": "Congo",
+      "description": "a government-owned island that is about one hour from Brazzaville",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Congo",
+        "region",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": -4.215278,
+        "lng": 15.414444
+      }
+    }
+  ],
+  "foods": [],
+  "phrases": [
+    {
+      "id": "phrase_a_a_a",
+      "category": "Travel basics",
+      "english": "a, à, â",
+      "translated": "like f a ther (U.S. English) or c a t (UK English); ( IPA : a ). In Quebec French, sometimes more like \"aw\" as in the standard UK pronunciation of n o t",
+      "phonetic": " IPA : ɔ ",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_e_ai_er_es_ez_et",
+      "category": "Travel basics",
+      "english": "é, ai, -er, -es, -ez, -et",
+      "translated": "similar to d ay but shorter",
+      "phonetic": " IPA : e ",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_e_e",
+      "category": "Travel basics",
+      "english": "è, ê",
+      "translated": "more open, like s e t ( IPA : ɛ ). Sometimes diphthongised in Quebec French",
+      "phonetic": " IPA : ɛɪ̯ ",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_i_i",
+      "category": "Travel basics",
+      "english": "i, î",
+      "translated": "like s ee , but shorter and tenser",
+      "phonetic": " IPA : i ",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_o_o_au_eau",
+      "category": "Travel basics",
+      "english": "o, ô, au, eau",
+      "translated": "generally like b oa t",
+      "phonetic": " IPA : o ",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_l_ll",
+      "category": "Travel basics",
+      "english": "l, ll",
+      "translated": "light L (higher-pitched, non-dental), like British l ight ( IPA : l ); some exceptions for \"ll\" in the combination \"ille\" (sometimes pronounced ee-yuh, IPA : j ), or in \"guillotine\"",
+      "phonetic": "sometimes pronounced ee-yuh, IPA : j ",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_q_u",
+      "category": "Travel basics",
+      "english": "q(u)",
+      "translated": "most of the time k, like qu ick only in loanwords",
+      "phonetic": "most of the time k, like qu ick only in loanwords",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_t_th",
+      "category": "Travel basics",
+      "english": "t, th",
+      "translated": "like s t ill but pronounced with the tongue touching the teeth ( IPA : t̪ ); in Quebec, like ca ts ( IPA : t͡s ) when before \"i\" or \"y\"; like the second pronunciation of c in tion",
+      "phonetic": "tion",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_an_en_em",
+      "category": "Travel basics",
+      "english": "an, en, em",
+      "translated": "nasal a ( IPA : ɑ̃ ). Not always pronounced as a nasal, especially if the n or m is doubled: Emmanuel is pronounced as a normal \"emm\" sound",
+      "phonetic": "Emmanuel",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_in_ain",
+      "category": "Travel basics",
+      "english": "in, ain",
+      "translated": "nasal è",
+      "phonetic": " IPA : ɛ̃ ",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_ai_ail",
+      "category": "Travel basics",
+      "english": "aï, ail",
+      "translated": "like the English pronoun I",
+      "phonetic": " IPA : aj ",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_ay_ei",
+      "category": "Travel basics",
+      "english": "ay, éi",
+      "translated": "é and i smooshed together",
+      "phonetic": "é",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_opening_hours",
+      "category": "Basics",
+      "english": "OPENING HOURS",
+      "translated": "Horaires d'ouverture",
+      "phonetic": "Oh-RAIR doo-VAIR-tuur",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_emergency_exit",
+      "category": "Basics",
+      "english": "EMERGENCY EXIT",
+      "translated": "Sortie de secours",
+      "phonetic": "sor-TEE duh suh-COOR",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_no_parking",
+      "category": "Basics",
+      "english": "NO PARKING",
+      "translated": "Stationnement interdit, Défense de stationner",
+      "phonetic": "STAH-syonn-mon an-tair-DEE, day-FAHNS duh STAH-syonn-ay",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_yield_give_way",
+      "category": "Basics",
+      "english": "YIELD / GIVE WAY",
+      "translated": "Cédez le passage",
+      "phonetic": "SAY-day luh pah-SAHZH",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    }
+  ],
+  "quizzes": [
+    {
+      "id": "congo_country_quiz_v1",
+      "title": "Congo Places and Phrases Quiz",
+      "difficulty": "easy",
+      "questions": [
+        {
+          "id": "congo_q01",
+          "question": "Which destination is described this way: the capital is home to one third of the country's people, and has been designated a \"City of Music\" by UNESCO",
+          "options": [
+            "Brazzaville",
+            "Pointe Noire",
+            "Dolisie",
+            "Mossendjo"
+          ],
+          "correct_index": 0,
+          "explanation": "Brazzaville: the capital is home to one third of the country's people, and has been designated a \"City of Music\" by UNESCO"
+        },
+        {
+          "id": "congo_q02",
+          "question": "Which destination is described this way: a port city",
+          "options": [
+            "Mossendjo",
+            "Pointe Noire",
+            "Djambala",
+            "Owando"
+          ],
+          "correct_index": 1,
+          "explanation": "Pointe Noire: a port city"
+        },
+        {
+          "id": "congo_q03",
+          "question": "Which destination is described this way: a busy logging town that attracts few foreigners",
+          "options": [
+            "Mossendjo",
+            "Owando",
+            "Dolisie",
+            "Ouésso"
+          ],
+          "correct_index": 2,
+          "explanation": "Dolisie: a busy logging town that attracts few foreigners"
+        },
+        {
+          "id": "congo_q04",
+          "question": "Which destination is described this way: the regional hub city of the Chaillu Massif mountainous region",
+          "options": [
+            "Djambala",
+            "Owando",
+            "Conkouati Reserve",
+            "Mossendjo"
+          ],
+          "correct_index": 3,
+          "explanation": "Mossendjo: the regional hub city of the Chaillu Massif mountainous region"
+        },
+        {
+          "id": "congo_q05",
+          "question": "Which destination is described this way: a good base for visiting the Léfini Faunal Reserve",
+          "options": [
+            "Djambala",
+            "Owando",
+            "Ouésso",
+            "Conkouati Reserve"
+          ],
+          "correct_index": 0,
+          "explanation": "Djambala: a good base for visiting the Léfini Faunal Reserve"
+        },
+        {
+          "id": "congo_q06",
+          "question": "Which destination is described this way: considered one of the best places to visit in the north of Republic of Congo",
+          "options": [
+            "Conkouati Reserve",
+            "Owando",
+            "Tchimpounga Sanctuary",
+            "Dimonika Biosphere Reserve"
+          ],
+          "correct_index": 1,
+          "explanation": "Owando: considered one of the best places to visit in the north of Republic of Congo"
+        },
+        {
+          "id": "congo_q07",
+          "question": "Which destination is described this way: a transit hub in the remotest far north of the country, in a territory with many nearby Pygmy villages",
+          "options": [
+            "Conkouati Reserve",
+            "Dimonika Biosphere Reserve",
+            "Ouésso",
+            "Mount Fouari National Reserve"
+          ],
+          "correct_index": 2,
+          "explanation": "Ouésso: a transit hub in the remotest far north of the country, in a territory with many nearby Pygmy villages"
+        },
+        {
+          "id": "congo_q08",
+          "question": "Which destination is described this way: the most bio-diverse park in the country and includes the only marine-protected area in Congo",
+          "options": [
+            "Tchimpounga Sanctuary",
+            "Dimonika Biosphere Reserve",
+            "Ile Mbamou",
+            "Conkouati Reserve"
+          ],
+          "correct_index": 3,
+          "explanation": "Conkouati Reserve: the most bio-diverse park in the country and includes the only marine-protected area in Congo"
+        },
+        {
+          "id": "congo_q09",
+          "question": "Which destination is described this way: the largest chimpanzee sanctuary on the African continent",
+          "options": [
+            "Tchimpounga Sanctuary",
+            "Dimonika Biosphere Reserve",
+            "Mount Fouari National Reserve",
+            "Ile Mbamou"
+          ],
+          "correct_index": 0,
+          "explanation": "Tchimpounga Sanctuary: the largest chimpanzee sanctuary on the African continent"
+        },
+        {
+          "id": "congo_q10",
+          "question": "Which destination is described this way: a reserve covering lowland rainforest and savanna",
+          "options": [
+            "Ile Mbamou",
+            "Dimonika Biosphere Reserve",
+            "Brazzaville",
+            "Pointe Noire"
+          ],
+          "correct_index": 1,
+          "explanation": "Dimonika Biosphere Reserve: a reserve covering lowland rainforest and savanna"
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "id": "fact_01",
+      "topic": "Country context",
+      "fact": "Following independence as the Congo Republic on August 15, 1960, Fulbert Youlou ruled as the country's first president until labour elements and rival political parties instigated a three-day uprising that ousted him. The Congolese military took charge of the country briefly and installed a civilian provisional government headed by Alphonse Massamba-Débat"
+    },
+    {
+      "id": "fact_02",
+      "topic": "Country context",
+      "fact": "Under the 1963 constitution, Massamba-Débat was elected President for a five-year term but it was ended abruptly with an August 1968 coup d'état. Captain Marien Ngouabi, who had participated in the coup, assumed the presidency on 31 December 1968. One year later, President Ngouabi proclaimed Congo to be Africa's first \"people's republic\" and announced the decision of the National Revolutionary"
+    },
+    {
+      "id": "fact_03",
+      "topic": "Country context",
+      "fact": "After decades of turbulent politics bolstered by Marxist-Leninist rhetoric, and with the collapse of the Soviet Union, Congo completed a transition to multi-party democracy with elections in August 1992. Denis Sassou Nguesso conceded defeat and Congo's new president, Prof. Pascal Lissouba, was inaugurated on 31 August 1992"
+    },
+    {
+      "id": "fact_04",
+      "topic": "Country context",
+      "fact": "However, Congo's democratic progress was derailed in 1997. As presidential elections scheduled for July 1997 approached, tensions between the Lissouba and Sassou camps mounted. On 5 June, President Lissouba's government forces surrounded Sassou's compound in Brazzaville and Sassou ordered members of his private militia, known as \"Cobras\", to resist. Thus began a 4-month conflict that destroyed or"
+    },
+    {
+      "id": "fact_05",
+      "topic": "Country context",
+      "fact": "In sham elections in 2002, Sassou won with almost 90% of the vote cast. His two main rivals Lissouba and Bernard Kolelas were prevented from competing and the only remaining credible rival, Andre Milongo, advised his supporters to boycott the elections and then withdrew from the race. A new constitution, agreed upon by referendum in January 2002, granted the president new powers and also extended"
+    },
+    {
+      "id": "fact_06",
+      "topic": "Country context",
+      "fact": "Elections in July 2009 were boycotted by opposition parties. Inevitably, Sassou was re-elected, but with a questionably high turnout. Demonstrations in Brazzaville were firmly put down by riot police"
+    },
+    {
+      "id": "fact_07",
+      "topic": "Country context",
+      "fact": "The Republic of the Congo's sparse population is concentrated in the southwestern portion of the country, leaving the vast areas of tropical jungle in the north virtually uninhabited. Thus, the Republic of the Congo is one of the most urbanized countries in Africa, with 85% of its total population living in a few urban areas, namely in Brazzaville, Pointe-Noire, or one of the small cities or"
+    },
+    {
+      "id": "fact_08",
+      "topic": "Country context",
+      "fact": "The country has large reserves of petroleum, the mainstay of the country's economy, and accounts for 80% of the country's exports. Although the country is one of the leading oil producers in Africa , this hasn't exactly translated into prosperity. Political instability, corruption, inadequate infrastructure, heavy dependence on oil, a neglected educational system, and the effects of the 1997"
+    }
+  ],
+  "hotels": [
+    {
+      "id": "base_brazzaville",
+      "name": "Suggested base area: Brazzaville",
+      "neighborhood": "Brazzaville",
+      "tier": "Area suggestion, not a hotel listing",
+      "price_night": "Rates and availability vary by property; check providers directly.",
+      "description": "Brazzaville is one of the guide-listed cities to consider as a base. Compare location, transport and current reviews.",
+      "tips": "Verify current prices and availability with the property or booking provider."
+    },
+    {
+      "id": "base_pointe_noire",
+      "name": "Suggested base area: Pointe Noire",
+      "neighborhood": "Pointe Noire",
+      "tier": "Area suggestion, not a hotel listing",
+      "price_night": "Rates and availability vary by property; check providers directly.",
+      "description": "Pointe Noire is one of the guide-listed cities to consider as a base. Compare location, transport and current reviews.",
+      "tips": "Verify current prices and availability with the property or booking provider."
+    },
+    {
+      "id": "base_dolisie",
+      "name": "Suggested base area: Dolisie",
+      "neighborhood": "Dolisie",
+      "tier": "Area suggestion, not a hotel listing",
+      "price_night": "Rates and availability vary by property; check providers directly.",
+      "description": "Dolisie is one of the guide-listed cities to consider as a base. Compare location, transport and current reviews.",
+      "tips": "Verify current prices and availability with the property or booking provider."
+    }
+  ],
+  "airports": [],
+  "content_sources": [
+    {
+      "id": "wikivoyage_country",
+      "title": "Wikivoyage: Republic of the Congo country guide and revision history",
+      "publisher": "Wikivoyage contributors",
+      "url": "https://en.wikivoyage.org/wiki/Republic_of_the_Congo",
+      "history_url": "https://en.wikivoyage.org/w/index.php?title=Republic_of_the_Congo&action=history",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "changes_made": "Selected entries and descriptions were shortened and structured into an offline guide.",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "wikivoyage_phrasebook",
+      "title": "Wikivoyage phrasebook: French phrasebook",
+      "publisher": "Wikivoyage contributors",
+      "url": "https://en.wikivoyage.org/wiki/French_phrasebook",
+      "history_url": "https://en.wikivoyage.org/w/index.php?title=French_phrasebook&action=history",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "changes_made": "Selected phrasebook entries were shortened and structured for offline use.",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "image_brazzaville",
+      "title": "Wikimedia Commons image: Kinshasa & Brazzaville - ISS007-E-6305.jpg",
+      "publisher": "Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:Kinshasa_%26_Brazzaville_-_ISS007-E-6305.jpg",
+      "checked_on": "2026-12-10"
+    }
+  ]
+}

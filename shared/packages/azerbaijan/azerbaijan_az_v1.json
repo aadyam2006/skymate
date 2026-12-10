@@ -1,0 +1,765 @@
+{
+  "manifest": {
+    "package_id": "azerbaijan_az_v1",
+    "destination_id": "azerbaijan",
+    "name": "Azerbaijan",
+    "country": "Azerbaijan",
+    "region": null,
+    "coverage_scope": "country",
+    "version": 2,
+    "schema_version": "1.0.0",
+    "created_at": "2026-12-10T00:00:00Z",
+    "size_bytes": 155648,
+    "checksum_sha256": "c71917af39436f3224ffd852bb3a04a4911172c33cfdf908ffc2b8cbaae03368",
+    "checksum_file": "azerbaijan_az_v1.sqlite",
+    "capabilities": {
+      "offline_fts": true,
+      "offline_maps": true,
+      "audio_phrases": false
+    },
+    "content_license": "CC BY-SA 4.0 for reused Wikivoyage text; see content_sources for attribution and history links."
+  },
+  "overview": {
+    "tagline": "Azerbaijan: country-wide travel guide",
+    "summary": "Azerbaijan ( Azerbaijani : Azərbaycan ) is a former Soviet republic in the Caucasus and is variously considered part of Europe or Asia",
+    "currency": {
+      "name": "Check local currency information",
+      "code": "",
+      "symbol": "—",
+      "tipping_culture": "Tipping customs vary by service and region; check the bill and ask locally."
+    },
+    "language": "See linked country guide",
+    "timezone": "Check local time information",
+    "emergency_numbers": {},
+    "cultural_dos_and_donts": {
+      "dos": [
+        "When you are invited into an Azerbaijani home, make sure to bring them a gift . Anything is fine from flowers (be sure to get an odd number of flowers, as an even number is associated with funerals), to chocolate (but not wine and other alcoholic beverages),",
+        "When you arrive at the house take off your shoes just outside or immediately inside the door, unless the owner explicitly allows you to keep them on. Even then, it might be more polite to remove your shoes. You may be offered slippers to wear",
+        "Azerbaijanis respect elderly people , so in a bus, tram, subway and in other forms of public transportation, young(er) people will always offer you a place to sit if you are an old(er) person as well as a handicapped person or a pregnant woman or have",
+        "It is respectful to bend slightly (not a complete bow) when greeting someone older or in a position of authority. Younger people always initiate greetings with older people or those in a position of authority"
+      ],
+      "donts": [
+        "If you do not know the person well, use their first name followed by an appropriate honorific. For women, use Xanım – pronounced \"hanm\" (\"Mrs.\"). For men, use Cənab – pronounced \"jenab\" (\"Mr\"). If they do speak English use their last name preceded by the",
+        "Women are traditionally treated with respect and chivalry. Female travellers should not be surprised or alarmed if their male Azeri friends take the initiative to pay the bills at a restaurant, open every door in front of them, or help them carry items or",
+        "Do not insult or speak badly of the Aliyev family . This is punishable by imprisonment",
+        "Do not mention or have a discussion about the Nagorno-Karabakh conflict. Almost every Azerbaijani family has at least one member among the thousands that have been killed in or internally displaced by the conflict. Discussing it can very easily arouse strong"
+      ]
+    }
+  },
+  "landmarks": [
+    {
+      "id": "baku",
+      "name": "Baku",
+      "category": "City in the country guide",
+      "neighborhood": "Azerbaijan",
+      "description": "(Bakı) — The capital and largest city of the Caucasus",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Azerbaijan",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 40.366656,
+        "lng": 49.835183
+      },
+      "image_asset": "images/baku.webp",
+      "image_author": "Diego Delso",
+      "image_license": "CC BY-SA 4.0",
+      "image_license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "image_source_url": "https://commons.wikimedia.org/wiki/File:Vista_de_Baku,_Azerbaiy%C3%A1n,_2016-09-26,_DD_138.jpg",
+      "image_credit": "Diego Delso, CC BY-SA 4.0; “Vista de Baku, Azerbaiyán, 2016-09-26, DD 138.jpg” — https://commons.wikimedia.org/wiki/File:Vista_de_Baku,_Azerbaiy%C3%A1n,_2016-09-26,_DD_138.jpg; license: https://creativecommons.org/licenses/by-sa/4.0"
+    },
+    {
+      "id": "ganja",
+      "name": "Ganja",
+      "category": "City in the country guide",
+      "neighborhood": "Azerbaijan",
+      "description": "(Gəncə) — Azerbaijan's second largest city has a long history, some important sites and an interesting and manifold architecture",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Azerbaijan",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 40.682778,
+        "lng": 46.360556
+      }
+    },
+    {
+      "id": "lankaran",
+      "name": "Lankaran",
+      "category": "City in the country guide",
+      "neighborhood": "Azerbaijan",
+      "description": "(Lənkəran) — Southern city near the Iranian border",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Azerbaijan",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 38.753611,
+        "lng": 48.851111
+      }
+    },
+    {
+      "id": "nakhchivan",
+      "name": "Nakhchivan",
+      "category": "City in the country guide",
+      "neighborhood": "Azerbaijan",
+      "description": "(Naxçıvan) — The administrative capital of Azerbaijan's Nakhchivan exclave",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Azerbaijan",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 39.208889,
+        "lng": 45.412222
+      }
+    },
+    {
+      "id": "qabala",
+      "name": "Qabala",
+      "category": "City in the country guide",
+      "neighborhood": "Azerbaijan",
+      "description": "A new resort town deep in Caucasian Mountains, which has taken its name given from the archaeological site about 20 km southwest",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Azerbaijan",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 40.981389,
+        "lng": 47.845833
+      }
+    },
+    {
+      "id": "sheki",
+      "name": "Sheki",
+      "category": "City in the country guide",
+      "neighborhood": "Azerbaijan",
+      "description": "A beautiful city in the forested Caucasus Mountains with lots to see and do. It has one of the largest densities of cultural resources and monuments that span 2,700 years of Azerbaijani history",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Azerbaijan",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 41.191944,
+        "lng": 47.170556
+      }
+    },
+    {
+      "id": "shemakha",
+      "name": "Shemakha",
+      "category": "City in the country guide",
+      "neighborhood": "Azerbaijan",
+      "description": "The capital city of Shirvanshahs before Baku",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Azerbaijan",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 40.633889,
+        "lng": 48.639167
+      }
+    },
+    {
+      "id": "sumqayit",
+      "name": "Sumqayit",
+      "category": "City in the country guide",
+      "neighborhood": "Azerbaijan",
+      "description": "Due to its industrial plants, the Blacksmith Institute, a US environmental pollution agency, ranked the city as the first in the most polluted cities of the planet, both in 2006 and 2007",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Azerbaijan",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 40.596111,
+        "lng": 49.67
+      }
+    },
+    {
+      "id": "qobustan_national_historical_artistic_reserve",
+      "name": "Qobustan National Historical-Artistic Reserve",
+      "category": "Region in the country guide",
+      "neighborhood": "Azerbaijan",
+      "description": "best known for its rock petroglyphs (a UNESCO World Heritage site) and mud volcanoes. Mud volcano wise, a better option might be the free site a little further south, see Baku Region",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Azerbaijan",
+        "region",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 40.080378,
+        "lng": 49.40484
+      }
+    },
+    {
+      "id": "goygol_national_park",
+      "name": "Göygöl National Park",
+      "category": "Region in the country guide",
+      "neighborhood": "Azerbaijan",
+      "description": "about 25 km further afield from Ganja, near Toğanalı. A hiking and leisure destination, whose lake was formed during a strong earthquake in 1139",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Azerbaijan",
+        "region",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 40.405833,
+        "lng": 46.3225
+      }
+    },
+    {
+      "id": "ismailli_state_reserve",
+      "name": "Ismailli State Reserve",
+      "category": "Region in the country guide",
+      "neighborhood": "Azerbaijan",
+      "description": "a national park, also offering some fancy hotels",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Azerbaijan",
+        "region",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "khinalug",
+      "name": "Khinalug",
+      "category": "Region in the country guide",
+      "neighborhood": "Azerbaijan",
+      "description": "(Xinaliq) — A scenic, remote and ancient mountain village, and the mountain of the same name nearby. Once a centre of Zoroastrianism; today the few inhabitants are an ethnic isolate believed to be descendants of the Caucasus Albanians (unrelated to modern-day Albanians of Albania)",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Azerbaijan",
+        "region",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 41.179128,
+        "lng": 48.125746
+      }
+    }
+  ],
+  "foods": [
+    {
+      "id": "azrbaycan_mtbxi",
+      "name": "azərbaycan mətbəxi",
+      "category": "Local food",
+      "description": "Azeri cuisine ( ) might not seem diverse to Western Europeans, but it is worth trying. Most of the dishes contain a lot of meat (including fat) and vegetables. Bread is a staple, and is quite revered by the people of Azerbaijan",
+      "where_to_try": "Look for azərbaycan mətbəxi at restaurants and markets in Azerbaijan; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "piti",
+      "name": "Piti",
+      "category": "Local food",
+      "description": "is a national dish. It is made with mutton and vegetables (tomatoes, potatoes, chickpeas), infused with saffron water to add flavour and colour, all covered by a lump of fat, and cooked in a sealed crock. Worth trying Şəki version of this dish (boiled chestnuts are used instead of potato), if you are there",
+      "where_to_try": "Look for Piti at restaurants and markets in Azerbaijan; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "kelem_yarpaq_badimjan_dolmasi",
+      "name": "kelem, yarpaq, badimjan - dolmasi",
+      "category": "Local food",
+      "description": "Cabbage, grape leaves, and eggplant wrapped meat ( ), kabab ( kebab ), rice with different variety of toppings ( plov - It is said that plov is the king of Azerbaijani cuisine), gutab s and meatballs ( kufta ) are some of the several specialties of Azerbaijan. Yarpaq dolmasi is often considered to be the national dish",
+      "where_to_try": "Look for kelem, yarpaq, badimjan - dolmasi at restaurants and markets in Azerbaijan; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "kebab",
+      "name": "kebab",
+      "category": "Local food",
+      "description": "Cabbage, grape leaves, and eggplant wrapped meat ( kelem, yarpaq, badimjan - dolmasi ), kabab ( ), rice with different variety of toppings ( plov - It is said that plov is the king of Azerbaijani cuisine), gutab s and meatballs ( kufta ) are some of the several specialties of Azerbaijan. Yarpaq dolmasi is often considered to be the national dish",
+      "where_to_try": "Look for kebab at restaurants and markets in Azerbaijan; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "plov",
+      "name": "plov",
+      "category": "Local food",
+      "description": "Cabbage, grape leaves, and eggplant wrapped meat ( kelem, yarpaq, badimjan - dolmasi ), kabab ( kebab ), rice with different variety of toppings ( - It is said that plov is the king of Azerbaijani cuisine), gutab s and meatballs ( kufta ) are some of the several specialties of Azerbaijan. Yarpaq dolmasi is often considered to be the national dish",
+      "where_to_try": "Look for plov at restaurants and markets in Azerbaijan; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "gutab",
+      "name": "gutab",
+      "category": "Local food",
+      "description": "Cabbage, grape leaves, and eggplant wrapped meat ( kelem, yarpaq, badimjan - dolmasi ), kabab ( kebab ), rice with different variety of toppings ( plov - It is said that plov is the king of Azerbaijani cuisine), s and meatballs ( kufta ) are some of the several specialties of Azerbaijan. Yarpaq dolmasi is often considered to be the national dish",
+      "where_to_try": "Look for gutab at restaurants and markets in Azerbaijan; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "kufta",
+      "name": "kufta",
+      "category": "Local food",
+      "description": "Cabbage, grape leaves, and eggplant wrapped meat ( kelem, yarpaq, badimjan - dolmasi ), kabab ( kebab ), rice with different variety of toppings ( plov - It is said that plov is the king of Azerbaijani cuisine), gutab s and meatballs ( ) are some of the several specialties of Azerbaijan. Yarpaq dolmasi is often considered to be the national dish",
+      "where_to_try": "Look for kufta at restaurants and markets in Azerbaijan; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "yarpaq_dolmasi",
+      "name": "Yarpaq dolmasi",
+      "category": "Local food",
+      "description": "Cabbage, grape leaves, and eggplant wrapped meat ( kelem, yarpaq, badimjan - dolmasi ), kabab ( kebab ), rice with different variety of toppings ( plov - It is said that plov is the king of Azerbaijani cuisine), gutab s and meatballs ( kufta ) are some of the several specialties of Azerbaijan. is often considered to be the national dish",
+      "where_to_try": "Look for Yarpaq dolmasi at restaurants and markets in Azerbaijan; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "bozbash",
+      "name": "bozbash",
+      "category": "Local food",
+      "description": "There are several soups that you might want to try: , buglama , ashgara (lamb with chestnut). Try Çoban qovurma (lamb stew with vegetables)",
+      "where_to_try": "Look for bozbash at restaurants and markets in Azerbaijan; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "buglama",
+      "name": "buglama",
+      "category": "Local food",
+      "description": "There are several soups that you might want to try: bozbash , , ashgara (lamb with chestnut). Try Çoban qovurma (lamb stew with vegetables)",
+      "where_to_try": "Look for buglama at restaurants and markets in Azerbaijan; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "ashgara",
+      "name": "ashgara",
+      "category": "Local food",
+      "description": "There are several soups that you might want to try: bozbash , buglama , (lamb with chestnut). Try Çoban qovurma (lamb stew with vegetables)",
+      "where_to_try": "Look for ashgara at restaurants and markets in Azerbaijan; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "coban_qovurma",
+      "name": "Çoban qovurma",
+      "category": "Local food",
+      "description": "There are several soups that you might want to try: bozbash , buglama , ashgara (lamb with chestnut). Try (lamb stew with vegetables)",
+      "where_to_try": "Look for Çoban qovurma at restaurants and markets in Azerbaijan; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country"
+    }
+  ],
+  "phrases": [
+    {
+      "id": "phrase_i_can_t_speak_azerbaijani_well",
+      "category": "Basics",
+      "english": "I can't speak Azerbaijani [well]",
+      "translated": "Mən Azərbaycanca [yaxşı] danışa bilmirəm",
+      "phonetic": "Mən Azərbaycanca [yaxşı] danışa bilmirəm",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_i_do_not_understand",
+      "category": "Basics",
+      "english": "I do not understand",
+      "translated": "Başa düşmədim",
+      "phonetic": "Başa düşmədim",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_do_you_speak_english_french_russian",
+      "category": "Basics",
+      "english": "Do you speak [English/French/Russian]?",
+      "translated": "[İngiliscə/fransızca/rusca] danışa bilirsiz\\bilirsən?",
+      "phonetic": "[İngiliscə/fransızca/rusca] danışa bilirsiz\\bilirsən?",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_is_there_someone_here_who_speaks_english",
+      "category": "Basics",
+      "english": "Is there someone here who speaks English?",
+      "translated": "Burada İngiliscə danışan var?",
+      "phonetic": "Burada İngiliscə danışan var?",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_look_out",
+      "category": "Basics",
+      "english": "Look out!",
+      "translated": "Ehtiyyatlı olun\\ol!",
+      "phonetic": "Ehtiyyatlı olun\\ol!",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_good_morning",
+      "category": "Basics",
+      "english": "Good morning",
+      "translated": "Sabahın xeyir",
+      "phonetic": "Sabahın xeyir",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_good_afternoon",
+      "category": "Basics",
+      "english": "Good afternoon",
+      "translated": "Günortan xeyir",
+      "phonetic": "Günortan xeyir",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_good_evening",
+      "category": "Basics",
+      "english": "Good evening",
+      "translated": "Axşamın xeyir",
+      "phonetic": "Axşamın xeyir",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_good_night",
+      "category": "Basics",
+      "english": "Good night",
+      "translated": "Gecən xeyrə",
+      "phonetic": "Gecən xeyrə",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_can_you_help_me",
+      "category": "Problems",
+      "english": "Can you help me?",
+      "translated": "Mənə kömək edə bilərsiniz?",
+      "phonetic": "Mənə kömək edə bilərsiniz?",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_i_feel_bad",
+      "category": "Problems",
+      "english": "I feel bad",
+      "translated": "Mən özümü pis hiss edirəm",
+      "phonetic": "Mən özümü pis hiss edirəm",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_i_am_lost",
+      "category": "Problems",
+      "english": "I am lost",
+      "translated": "Mən azmışam",
+      "phonetic": "Mən azmışam",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_where_is",
+      "category": "Problems",
+      "english": "Where is _____?",
+      "translated": "______ haradadır?",
+      "phonetic": "______ haradadır?",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_how_can_i_find_hotel",
+      "category": "Problems",
+      "english": "How can I find hotel _____?",
+      "translated": "Mən _____ otelini necə tapa bilərəm?",
+      "phonetic": "Mən _____ otelini necə tapa bilərəm?",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_are_there_any_vacancies_tonight",
+      "category": "Problems",
+      "english": "Are there any vacancies tonight?",
+      "translated": "Bu gün üçün boş otaq varmı?",
+      "phonetic": "Bu gün üçün boş otaq varmı?",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_where_is_the_toilet_bathroom",
+      "category": "Problems",
+      "english": "Where is the toilet (bathroom)?",
+      "translated": "Tualet (ayaq yolu) haradadır?",
+      "phonetic": "ayaq yolu",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    }
+  ],
+  "quizzes": [
+    {
+      "id": "azerbaijan_country_quiz_v1",
+      "title": "Azerbaijan Places and Phrases Quiz",
+      "difficulty": "easy",
+      "questions": [
+        {
+          "id": "azerbaijan_q01",
+          "question": "Which destination is described this way: (Bakı) — The capital and largest city of the Caucasus",
+          "options": [
+            "Baku",
+            "Ganja",
+            "Lankaran",
+            "Nakhchivan"
+          ],
+          "correct_index": 0,
+          "explanation": "Baku: (Bakı) — The capital and largest city of the Caucasus"
+        },
+        {
+          "id": "azerbaijan_q02",
+          "question": "Which destination is described this way: (Gəncə) — Azerbaijan's second largest city has a long history, some important sites and an interesting and manifold architecture",
+          "options": [
+            "Nakhchivan",
+            "Ganja",
+            "Qabala",
+            "Sheki"
+          ],
+          "correct_index": 1,
+          "explanation": "Ganja: (Gəncə) — Azerbaijan's second largest city has a long history, some important sites and an interesting and manifold architecture"
+        },
+        {
+          "id": "azerbaijan_q03",
+          "question": "Which destination is described this way: (Lənkəran) — Southern city near the Iranian border",
+          "options": [
+            "Nakhchivan",
+            "Sheki",
+            "Lankaran",
+            "Shemakha"
+          ],
+          "correct_index": 2,
+          "explanation": "Lankaran: (Lənkəran) — Southern city near the Iranian border"
+        },
+        {
+          "id": "azerbaijan_q04",
+          "question": "Which destination is described this way: (Naxçıvan) — The administrative capital of Azerbaijan's Nakhchivan exclave",
+          "options": [
+            "Qabala",
+            "Sheki",
+            "Sumqayit",
+            "Nakhchivan"
+          ],
+          "correct_index": 3,
+          "explanation": "Nakhchivan: (Naxçıvan) — The administrative capital of Azerbaijan's Nakhchivan exclave"
+        },
+        {
+          "id": "azerbaijan_q05",
+          "question": "Which destination is described this way: A new resort town deep in Caucasian Mountains, which has taken its name given from the archaeological site about 20 km southwest",
+          "options": [
+            "Qabala",
+            "Sheki",
+            "Shemakha",
+            "Sumqayit"
+          ],
+          "correct_index": 0,
+          "explanation": "Qabala: A new resort town deep in Caucasian Mountains, which has taken its name given from the archaeological site about 20 km southwest"
+        },
+        {
+          "id": "azerbaijan_q06",
+          "question": "Which destination is described this way: A beautiful city in the forested Caucasus Mountains with lots to see and do. It has one of the largest densities of cultural resources and monuments that span 2,700 years of Azerbaijani history",
+          "options": [
+            "Sumqayit",
+            "Sheki",
+            "Qobustan National Historical-Artistic Reserve",
+            "Göygöl National Park"
+          ],
+          "correct_index": 1,
+          "explanation": "Sheki: A beautiful city in the forested Caucasus Mountains with lots to see and do. It has one of the largest densities of cultural resources and monuments that span 2,700 years of Azerbaijani history"
+        },
+        {
+          "id": "azerbaijan_q07",
+          "question": "Which destination is described this way: The capital city of Shirvanshahs before Baku",
+          "options": [
+            "Sumqayit",
+            "Göygöl National Park",
+            "Shemakha",
+            "Ismailli State Reserve"
+          ],
+          "correct_index": 2,
+          "explanation": "Shemakha: The capital city of Shirvanshahs before Baku"
+        },
+        {
+          "id": "azerbaijan_q08",
+          "question": "Which destination is described this way: Due to its industrial plants, the Blacksmith Institute, a US environmental pollution agency, ranked the city as the first in the most polluted cities of the planet, both in 2006 and 2007",
+          "options": [
+            "Qobustan National Historical-Artistic Reserve",
+            "Göygöl National Park",
+            "Khinalug",
+            "Sumqayit"
+          ],
+          "correct_index": 3,
+          "explanation": "Sumqayit: Due to its industrial plants, the Blacksmith Institute, a US environmental pollution agency, ranked the city as the first in the most polluted cities of the planet, both in 2006 and 2007"
+        },
+        {
+          "id": "azerbaijan_q09",
+          "question": "Which destination is described this way: best known for its rock petroglyphs (a UNESCO World Heritage site) and mud volcanoes. Mud volcano wise, a better option might be the free site a little further south, see Baku Region",
+          "options": [
+            "Qobustan National Historical-Artistic Reserve",
+            "Göygöl National Park",
+            "Ismailli State Reserve",
+            "Khinalug"
+          ],
+          "correct_index": 0,
+          "explanation": "Qobustan National Historical-Artistic Reserve: best known for its rock petroglyphs (a UNESCO World Heritage site) and mud volcanoes. Mud volcano wise, a better option might be the free site a little further south, see Baku Region"
+        },
+        {
+          "id": "azerbaijan_q10",
+          "question": "Which destination is described this way: about 25 km further afield from Ganja, near Toğanalı. A hiking and leisure destination, whose lake was formed during a strong earthquake in 1139",
+          "options": [
+            "Khinalug",
+            "Göygöl National Park",
+            "Baku",
+            "Ganja"
+          ],
+          "correct_index": 1,
+          "explanation": "Göygöl National Park: about 25 km further afield from Ganja, near Toğanalı. A hiking and leisure destination, whose lake was formed during a strong earthquake in 1139"
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "id": "fact_01",
+      "topic": "Country context",
+      "fact": "Ever at the crossroads between east and west, Azerbaijan has seen the comings and goings of several great empires"
+    },
+    {
+      "id": "fact_02",
+      "topic": "Country context",
+      "fact": "Some of the country's best attractions are the Gobustan petroglyphs. These are the markings of people who lived in the area 40,000 - 5,000 years ago. Scythians and Iranian Medes occupied the area in around 900–700 BCE. The Achaemenids made things interesting by introducing Zoroastrianism in around 550 BCE. Later, the area was on the fringes of Alexander the Great's empire and the Roman Empire"
+    },
+    {
+      "id": "fact_03",
+      "topic": "Country context",
+      "fact": "Christianity came in the fourth century but disappeared when the area became part of the second Islamic (Umayyad) Caliphate in the 7th century. Various local kingdoms emerged after the Umayyad Caliphate fell in 750 CE, before the Mongols conquered Azerbaijan in the 11th century"
+    },
+    {
+      "id": "fact_04",
+      "topic": "Country context",
+      "fact": "After the various Mongol empires withdrew, the area fell to the Persians. Persian control was not tight and highly independent khanates controlled the region until the Russian Empire expanded southward in the early 19th century. The traditional Azeri lands ended up being split between Persia and the Russian Empire; today's Republic of Azerbaijan comprised the part of the Azeri lands that were"
+    },
+    {
+      "id": "fact_05",
+      "topic": "Country context",
+      "fact": "The fall of the Russian Empire saw the brief emergence of the Azerbaijan Democratic Republic in 1918. However, Lenin realized that the region's oil was vital to the Soviet army and, along with Georgia and Armenia , Azerbaijan was rolled into the USSR by the 1920s. Azerbaijan's oil was vital again to the Soviets in the Second World War, in which 250,000 of the country's 3.4 million people were"
+    },
+    {
+      "id": "fact_06",
+      "topic": "Country context",
+      "fact": "As Soviet control weakened in 1991, the mostly ethnic Armenian Nagorno-Karabakh region, backed by Armenia , fought for independence from Azerbaijan, and ethnically cleansed its Azeri population. Azerbaijan lost 14% of its territory and gained some 800,000 refugees and internally displaced, and also ethnically cleansed its Armenian population. Despite a 1994 cease-fire, the status of"
+    },
+    {
+      "id": "fact_07",
+      "topic": "Country context",
+      "fact": "The majority of the population (over 92%) is composed of Azeris, who share a culture very similar to Turkey. Azeris are also Iran's largest ethnic minority, with Iran having a larger Azeri population than independent Azerbaijan, although over time the influence of Russian and Persian culture produced some differences between the Azeris of Azerbaijan and the Azeris of Iran. In particular, almost"
+    },
+    {
+      "id": "fact_08",
+      "topic": "Country context",
+      "fact": "Following independence in 1991, Azerbaijan has allowed Western European companies to develop its extensive energy resources and its oil production has skyrocketed especially since the mid-2000s. Despite this and related investments, most of the new-found wealth remains in the hands of a few people. While downtown Baku is thriving with new buildings and a growing middle class, much of the"
+    }
+  ],
+  "hotels": [
+    {
+      "id": "base_baku",
+      "name": "Suggested base area: Baku",
+      "neighborhood": "Baku",
+      "tier": "Area suggestion, not a hotel listing",
+      "price_night": "Rates and availability vary by property; check providers directly.",
+      "description": "Baku is one of the guide-listed cities to consider as a base. Compare location, transport and current reviews.",
+      "tips": "Verify current prices and availability with the property or booking provider."
+    },
+    {
+      "id": "base_ganja",
+      "name": "Suggested base area: Ganja",
+      "neighborhood": "Ganja",
+      "tier": "Area suggestion, not a hotel listing",
+      "price_night": "Rates and availability vary by property; check providers directly.",
+      "description": "Ganja is one of the guide-listed cities to consider as a base. Compare location, transport and current reviews.",
+      "tips": "Verify current prices and availability with the property or booking provider."
+    },
+    {
+      "id": "base_lankaran",
+      "name": "Suggested base area: Lankaran",
+      "neighborhood": "Lankaran",
+      "tier": "Area suggestion, not a hotel listing",
+      "price_night": "Rates and availability vary by property; check providers directly.",
+      "description": "Lankaran is one of the guide-listed cities to consider as a base. Compare location, transport and current reviews.",
+      "tips": "Verify current prices and availability with the property or booking provider."
+    }
+  ],
+  "airports": [],
+  "content_sources": [
+    {
+      "id": "wikivoyage_country",
+      "title": "Wikivoyage: Azerbaijan country guide and revision history",
+      "publisher": "Wikivoyage contributors",
+      "url": "https://en.wikivoyage.org/wiki/Azerbaijan",
+      "history_url": "https://en.wikivoyage.org/w/index.php?title=Azerbaijan&action=history",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "changes_made": "Selected entries and descriptions were shortened and structured into an offline guide.",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "wikivoyage_phrasebook",
+      "title": "Wikivoyage phrasebook: Azerbaijani phrasebook",
+      "publisher": "Wikivoyage contributors",
+      "url": "https://en.wikivoyage.org/wiki/Azerbaijani_phrasebook",
+      "history_url": "https://en.wikivoyage.org/w/index.php?title=Azerbaijani_phrasebook&action=history",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "changes_made": "Selected phrasebook entries were shortened and structured for offline use.",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "image_baku",
+      "title": "Wikimedia Commons image: Vista de Baku, Azerbaiyán, 2016-09-26, DD 138.jpg",
+      "publisher": "Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:Vista_de_Baku,_Azerbaiy%C3%A1n,_2016-09-26,_DD_138.jpg",
+      "checked_on": "2026-12-10"
+    }
+  ]
+}

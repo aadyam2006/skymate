@@ -1,0 +1,769 @@
+{
+  "manifest": {
+    "package_id": "iran_ir_v1",
+    "destination_id": "iran",
+    "name": "Iran",
+    "country": "Iran",
+    "region": null,
+    "coverage_scope": "country",
+    "version": 2,
+    "schema_version": "1.0.0",
+    "created_at": "2026-12-10T00:00:00Z",
+    "size_bytes": 155648,
+    "checksum_sha256": "05950088a681a53461453ba6be96f2dbc1c061376faa26f15065973e4092c8fe",
+    "checksum_file": "iran_ir_v1.sqlite",
+    "capabilities": {
+      "offline_fts": true,
+      "offline_maps": true,
+      "audio_phrases": false
+    },
+    "content_license": "CC BY-SA 4.0 for reused Wikivoyage text; see content_sources for attribution and history links."
+  },
+  "overview": {
+    "tagline": "Iran: country-wide travel guide",
+    "summary": "Iran ( Persian : ایران ), formerly Persia , can be considered part of the Middle East or Central Asia ; indeed the Persian Empire was the dominant Central Asian power for many centuries. The wellspring of one of the world's great civilizations, Iran is a country of striking natural beauty and gorgeous tiled mosques. Once the centre of a pro-Western monarchy, it became an Islamic Republic in 1979, a modern Islamic theocracy whose laws are based on Ja'fari Shia Islam, and since then, its history has been tumultuous",
+    "currency": {
+      "name": "Check local currency information",
+      "code": "",
+      "symbol": "—",
+      "tipping_culture": "Tipping customs vary by service and region; check the bill and ask locally."
+    },
+    "language": "See linked country guide",
+    "timezone": "Check local time information",
+    "emergency_numbers": {},
+    "cultural_dos_and_donts": {
+      "dos": [
+        "18 February – 19 March 2026 ( 1447 AH )",
+        "8 February – 8 March 2027 ( 1448 AH )",
+        "28 January – 25 February 2028 ( 1449 AH )",
+        "16 January – 12 February 2029 ( 1450 AH )"
+      ],
+      "donts": [
+        "Do not bring your shoes to prayer areas; it is considered disrespectful. Leave your shoes outside",
+        "Do not take photographs inside a mosque; many will find it disrespectful",
+        "Try to avoid mosques on the holy day of Friday as they will usually be packed and busy during Friday prayers",
+        "Some holy sites are closed to non-Muslims. If you're in doubt, always ask"
+      ]
+    }
+  },
+  "landmarks": [
+    {
+      "id": "tehran",
+      "name": "Tehran",
+      "category": "City in the country guide",
+      "neighborhood": "Iran",
+      "description": "(Persian: تهران ) – the vibrant capital and a beautiful city",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Iran",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 35.696111,
+        "lng": 51.423056
+      },
+      "image_asset": "images/tehran.webp",
+      "image_author": "Amir Pashaei",
+      "image_license": "CC BY-SA 4.0",
+      "image_license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "image_source_url": "https://commons.wikimedia.org/wiki/File:North_of_tehran.jpg",
+      "image_credit": "Amir Pashaei, CC BY-SA 4.0; “North of tehran.jpg” — https://commons.wikimedia.org/wiki/File:North_of_tehran.jpg; license: https://creativecommons.org/licenses/by-sa/4.0"
+    },
+    {
+      "id": "hamedan",
+      "name": "Hamedan",
+      "category": "City in the country guide",
+      "neighborhood": "Iran",
+      "description": "(Persian: همدان ) – one of the oldest cities in Iran",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Iran",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 34.8,
+        "lng": 48.516667
+      }
+    },
+    {
+      "id": "isfahan",
+      "name": "Isfahan",
+      "category": "City in the country guide",
+      "neighborhood": "Iran",
+      "description": "(Persian: اصفهان‎ ) – a former capital with stunning architecture, great bazaar, and tree-lined boulevards. Most popular tourist destination in the country. There's a Persian saying that \"Isfahan is half the world.\"",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Iran",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 32.633333,
+        "lng": 51.65
+      }
+    },
+    {
+      "id": "kerman",
+      "name": "Kerman",
+      "category": "City in the country guide",
+      "neighborhood": "Iran",
+      "description": "(Persian: کرمان ) – this south-eastern city is one of the five historical cities of Iran",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Iran",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 30.17,
+        "lng": 57.05
+      }
+    },
+    {
+      "id": "mashad",
+      "name": "Mashad",
+      "category": "City in the country guide",
+      "neighborhood": "Iran",
+      "description": "(Persian: مشهد ‎‎) – the greatest city of eastern Iran, with an important Shi'a pilgrimage site, the shrine of the Imam Reza",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Iran",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 36.3,
+        "lng": 59.6
+      }
+    },
+    {
+      "id": "qom",
+      "name": "Qom",
+      "category": "City in the country guide",
+      "neighborhood": "Iran",
+      "description": "(Persian: قم ‎‎) – one of the holiest cities in the Middle East, considered the Jewel of Iran",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Iran",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 34.64,
+        "lng": 50.876389
+      }
+    },
+    {
+      "id": "shiraz",
+      "name": "Shiraz",
+      "category": "City in the country guide",
+      "neighborhood": "Iran",
+      "description": "(Persian: شیراز ) – a former capital, home of famous Persian poets such as Hafiz and Sa'di; known for gardens, especially roses. Very close to the famous ruins of Persepolis",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Iran",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 29.616667,
+        "lng": 52.533333
+      }
+    },
+    {
+      "id": "tabriz",
+      "name": "Tabriz",
+      "category": "City in the country guide",
+      "neighborhood": "Iran",
+      "description": "(Persian: تبریز ) – a former capital with a great historical bazaar, now a provincial capital in western Iran; it's been suggested that this is the site of the Biblical \"Garden of Eden\"",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Iran",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 38.066667,
+        "lng": 46.3
+      }
+    },
+    {
+      "id": "yazd",
+      "name": "Yazd",
+      "category": "City in the country guide",
+      "neighborhood": "Iran",
+      "description": "(Persian: یزد‎‎ ) – a remote desert city – circumstance influenced special architectural themes where water streams run in underground rooms in houses and wind-towers to keep them cool, and the main center for the Iranian Zoroastrians",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Iran",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 31.897222,
+        "lng": 54.367778
+      }
+    },
+    {
+      "id": "alamut",
+      "name": "Alamut",
+      "category": "Region in the country guide",
+      "neighborhood": "Iran",
+      "description": "(Persian: الموت‎‎ ), near Qazvin – castle of the legendary Assassins",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Iran",
+        "region",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 36.444722,
+        "lng": 50.586389
+      }
+    },
+    {
+      "id": "dizin",
+      "name": "Dizin",
+      "category": "Region in the country guide",
+      "neighborhood": "Iran",
+      "description": "(Persian: دیزین ) – one of the highest ski resorts in the world, two hours north of Tehran . Great powder snow, cheap prices and few international visitors makes this a great place for a ski holiday",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Iran",
+        "region",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 36.049167,
+        "lng": 51.417222
+      }
+    },
+    {
+      "id": "kish_island",
+      "name": "Kish Island",
+      "category": "Region in the country guide",
+      "neighborhood": "Iran",
+      "description": "(Persian: کیش‎‎ ) – a free trade zone in the Persian Gulf, it is regarded as a consumer's 'paradise', with numerous malls, shopping centres, tourist attractions, and resort hotels. There is also Iran's first marina on the east side of the island",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Iran",
+        "region",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 26.533333,
+        "lng": 53.966667
+      }
+    }
+  ],
+  "foods": [
+    {
+      "id": "kabab_bakhtiari",
+      "name": "Kabāb bakhtiāri",
+      "category": "Local food",
+      "description": "كباب ب‍ختیارِی",
+      "where_to_try": "Look for Kabāb bakhtiāri at restaurants and markets in Iran; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "meal_times",
+      "name": "Meal times",
+      "category": "Local food",
+      "description": "in Iran vary considerably from those in Europe and the US. Lunch can be served from 12:00-15:00. and dinner is often eaten after 20:00. These and other social occasions in Iran are often long, drawn-out affairs conducted in a relatively relaxed tempo, often involving pastries, fruit and possibly nuts. As it is considered rude to refuse what is served, visitors should accept the items offered, even if they do not",
+      "where_to_try": "Look for Meal times at restaurants and markets in Iran; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "pork",
+      "name": "pork",
+      "category": "Local food",
+      "description": "As in most Muslim-majority countries, and pig meat products are illegal, though shops serving the Christian community are allowed to sell pork",
+      "where_to_try": "Look for pork at restaurants and markets in Iran; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "small_gift",
+      "name": "small gift",
+      "category": "Local food",
+      "description": "The good news for travellers is that Iranian cuisine is superb. A wide range of influences from Central Asia, the Caucasus, Russia, Europe and the Middle East have created a diverse, relatively healthy range of dishes that focus on fresh produce and aromatic herbs. The bad news, however, is that Iranians prefer to eat at home, rather than in restaurants, so decent eateries are scarce and stick to a repetitive",
+      "where_to_try": "Look for small gift at restaurants and markets in Iran; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "rice",
+      "name": "rice",
+      "category": "Local food",
+      "description": "Fragrant (برنج, berenj ) is the staple of Iranian food. Boiled and then steamed, it is often coloured with saffron or flavoured with a variety of spices. When served plain as an accompaniment it is known as chelo (چلو). The two most common meat and chelo combinations are kebab variations ( chelo kabāb , چلو کباب) or rotisserie chicken ( chelo morgh , چلو مرغ). Flavoured rice, known as polo , is often served as a",
+      "where_to_try": "Look for rice at restaurants and markets in Iran; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "berenj",
+      "name": "berenj",
+      "category": "Local food",
+      "description": "Fragrant rice (برنج, ) is the staple of Iranian food. Boiled and then steamed, it is often coloured with saffron or flavoured with a variety of spices. When served plain as an accompaniment it is known as chelo (چلو). The two most common meat and chelo combinations are kebab variations ( chelo kabāb , چلو کباب) or rotisserie chicken ( chelo morgh , چلو مرغ). Flavoured rice, known as polo , is often served as a main",
+      "where_to_try": "Look for berenj at restaurants and markets in Iran; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "chelo",
+      "name": "chelo",
+      "category": "Local food",
+      "description": "Fragrant rice (برنج, berenj ) is the staple of Iranian food. Boiled and then steamed, it is often coloured with saffron or flavoured with a variety of spices. When served plain as an accompaniment it is known as (چلو). The two most common meat and chelo combinations are kebab variations ( chelo kabāb , چلو کباب) or rotisserie chicken ( chelo morgh , چلو مرغ). Flavoured rice, known as polo , is often served as a main",
+      "where_to_try": "Look for chelo at restaurants and markets in Iran; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "chelo_kabab",
+      "name": "chelo kabāb",
+      "category": "Local food",
+      "description": "Fragrant rice (برنج, berenj ) is the staple of Iranian food. Boiled and then steamed, it is often coloured with saffron or flavoured with a variety of spices. When served plain as an accompaniment it is known as chelo (چلو). The two most common meat and chelo combinations are kebab variations ( , چلو کباب) or rotisserie chicken ( chelo morgh , چلو مرغ). Flavoured rice, known as polo , is often served as a main",
+      "where_to_try": "Look for chelo kabāb at restaurants and markets in Iran; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "chelo_morgh",
+      "name": "chelo morgh",
+      "category": "Local food",
+      "description": "Fragrant rice (برنج, berenj ) is the staple of Iranian food. Boiled and then steamed, it is often coloured with saffron or flavoured with a variety of spices. When served plain as an accompaniment it is known as chelo (چلو). The two most common meat and chelo combinations are kebab variations ( chelo kabāb , چلو کباب) or rotisserie chicken ( , چلو مرغ). Flavoured rice, known as polo , is often served as a main",
+      "where_to_try": "Look for chelo morgh at restaurants and markets in Iran; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "polo",
+      "name": "polo",
+      "category": "Local food",
+      "description": "Fragrant rice (برنج, berenj ) is the staple of Iranian food. Boiled and then steamed, it is often coloured with saffron or flavoured with a variety of spices. When served plain as an accompaniment it is known as chelo (چلو). The two most common meat and chelo combinations are kebab variations ( chelo kabāb , چلو کباب) or rotisserie chicken ( chelo morgh , چلو مرغ). Flavoured rice, known as , is often served as a",
+      "where_to_try": "Look for polo at restaurants and markets in Iran; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "shirin_polo",
+      "name": "shirin polo",
+      "category": "Local food",
+      "description": "Fragrant rice (برنج, berenj ) is the staple of Iranian food. Boiled and then steamed, it is often coloured with saffron or flavoured with a variety of spices. When served plain as an accompaniment it is known as chelo (چلو). The two most common meat and chelo combinations are kebab variations ( chelo kabāb , چلو کباب) or rotisserie chicken ( chelo morgh , چلو مرغ). Flavoured rice, known as polo , is often served as",
+      "where_to_try": "Look for shirin polo at restaurants and markets in Iran; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "baghli_polo",
+      "name": "bāghli polo",
+      "category": "Local food",
+      "description": "Fragrant rice (برنج, berenj ) is the staple of Iranian food. Boiled and then steamed, it is often coloured with saffron or flavoured with a variety of spices. When served plain as an accompaniment it is known as chelo (چلو). The two most common meat and chelo combinations are kebab variations ( chelo kabāb , چلو کباب) or rotisserie chicken ( chelo morgh , چلو مرغ). Flavoured rice, known as polo , is often served as",
+      "where_to_try": "Look for bāghli polo at restaurants and markets in Iran; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country"
+    }
+  ],
+  "phrases": [
+    {
+      "id": "phrase_hello_hi",
+      "category": "Basics",
+      "english": "Hello, Hi",
+      "translated": "salâm",
+      "phonetic": "سَلام",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_how_are_you",
+      "category": "Basics",
+      "english": "How are you?",
+      "translated": "hâlè šomâ chetor ast?",
+      "phonetic": "حالِ شما چطور است؟",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_how_are_you_less_formal",
+      "category": "Basics",
+      "english": "How are you? (less formal)",
+      "translated": "chetorid?",
+      "phonetic": "چطورید؟",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_fine_thank_you",
+      "category": "Basics",
+      "english": "Fine, thank you",
+      "translated": "xubam, xeyli mamnun",
+      "phonetic": "خوبم، خیلی ممنون",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_what_is_your_name",
+      "category": "Basics",
+      "english": "What is your name?",
+      "translated": "esmetân chi'st?",
+      "phonetic": "نامتان چيست؟",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_my_name_is",
+      "category": "Basics",
+      "english": "My name is ~",
+      "translated": "esmam ~ ast",
+      "phonetic": "نام من ~ است",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_nice_to_meet_you",
+      "category": "Basics",
+      "english": "Nice to meet you",
+      "translated": "xošbaxtam",
+      "phonetic": "خوشبختم",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_please",
+      "category": "Basics",
+      "english": "Please",
+      "translated": "lotfan",
+      "phonetic": "لطفا",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_thank_you",
+      "category": "Basics",
+      "english": "Thank you",
+      "translated": "xeyli mamnun",
+      "phonetic": "خیلی ممنون",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_you_re_welcome",
+      "category": "Basics",
+      "english": "You're welcome",
+      "translated": "xâheš mikonam",
+      "phonetic": "خواهش می‌کنم",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_yes",
+      "category": "Basics",
+      "english": "Yes",
+      "translated": "bale (بله), areh",
+      "phonetic": "آره",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_excuse_me_getting_attention_or_begging_pardon",
+      "category": "Basics",
+      "english": "Excuse me ( getting attention or begging pardon )",
+      "translated": "bebaxšid (ببخشید), maøzerat mixâham",
+      "phonetic": "معذرت می‌خواهم",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_i_m_sorry",
+      "category": "Basics",
+      "english": "I'm sorry",
+      "translated": "bebaxšid (بِبَخشید), maøzerat mixâham",
+      "phonetic": "معذرت می‌خواهم",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_goodbye",
+      "category": "Basics",
+      "english": "Goodbye",
+      "translated": "xodâhâfez",
+      "phonetic": "خداحافظ",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_see_you",
+      "category": "Basics",
+      "english": "See you",
+      "translated": "formal : mibinametân (می‌بینمتان), informal : mibinamet",
+      "phonetic": "formal",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_i_can_t_speak_persian_well",
+      "category": "Basics",
+      "english": "I can't speak Persian [well]",
+      "translated": "nemitavânam [xub] Fârsi harf bezanam",
+      "phonetic": "نمی‌توانم [خوب] فارسی حرف بزنم",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    }
+  ],
+  "quizzes": [
+    {
+      "id": "iran_country_quiz_v1",
+      "title": "Iran Places and Phrases Quiz",
+      "difficulty": "easy",
+      "questions": [
+        {
+          "id": "iran_q01",
+          "question": "Which destination is described this way: (Persian: تهران ) – the vibrant capital and a beautiful city",
+          "options": [
+            "Tehran",
+            "Hamedan",
+            "Isfahan",
+            "Kerman"
+          ],
+          "correct_index": 0,
+          "explanation": "Tehran: (Persian: تهران ) – the vibrant capital and a beautiful city"
+        },
+        {
+          "id": "iran_q02",
+          "question": "Which destination is described this way: (Persian: همدان ) – one of the oldest cities in Iran",
+          "options": [
+            "Kerman",
+            "Hamedan",
+            "Mashad",
+            "Qom"
+          ],
+          "correct_index": 1,
+          "explanation": "Hamedan: (Persian: همدان ) – one of the oldest cities in Iran"
+        },
+        {
+          "id": "iran_q03",
+          "question": "Which destination is described this way: (Persian: اصفهان‎ ) – a former capital with stunning architecture, great bazaar, and tree-lined boulevards. Most popular tourist destination in the country. There's a Persian saying that \"Isfahan is half the world.\"",
+          "options": [
+            "Kerman",
+            "Qom",
+            "Isfahan",
+            "Shiraz"
+          ],
+          "correct_index": 2,
+          "explanation": "Isfahan: (Persian: اصفهان‎ ) – a former capital with stunning architecture, great bazaar, and tree-lined boulevards. Most popular tourist destination in the country. There's a Persian saying that \"Isfahan is half the world.\""
+        },
+        {
+          "id": "iran_q04",
+          "question": "Which destination is described this way: (Persian: کرمان ) – this south-eastern city is one of the five historical cities of Iran",
+          "options": [
+            "Mashad",
+            "Qom",
+            "Tabriz",
+            "Kerman"
+          ],
+          "correct_index": 3,
+          "explanation": "Kerman: (Persian: کرمان ) – this south-eastern city is one of the five historical cities of Iran"
+        },
+        {
+          "id": "iran_q05",
+          "question": "Which destination is described this way: (Persian: مشهد ‎‎) – the greatest city of eastern Iran, with an important Shi'a pilgrimage site, the shrine of the Imam Reza",
+          "options": [
+            "Mashad",
+            "Qom",
+            "Shiraz",
+            "Tabriz"
+          ],
+          "correct_index": 0,
+          "explanation": "Mashad: (Persian: مشهد ‎‎) – the greatest city of eastern Iran, with an important Shi'a pilgrimage site, the shrine of the Imam Reza"
+        },
+        {
+          "id": "iran_q06",
+          "question": "Which destination is described this way: (Persian: قم ‎‎) – one of the holiest cities in the Middle East, considered the Jewel of Iran",
+          "options": [
+            "Tabriz",
+            "Qom",
+            "Yazd",
+            "Alamut"
+          ],
+          "correct_index": 1,
+          "explanation": "Qom: (Persian: قم ‎‎) – one of the holiest cities in the Middle East, considered the Jewel of Iran"
+        },
+        {
+          "id": "iran_q07",
+          "question": "Which destination is described this way: (Persian: شیراز ) – a former capital, home of famous Persian poets such as Hafiz and Sa'di; known for gardens, especially roses. Very close to the famous ruins of Persepolis",
+          "options": [
+            "Tabriz",
+            "Alamut",
+            "Shiraz",
+            "Dizin"
+          ],
+          "correct_index": 2,
+          "explanation": "Shiraz: (Persian: شیراز ) – a former capital, home of famous Persian poets such as Hafiz and Sa'di; known for gardens, especially roses. Very close to the famous ruins of Persepolis"
+        },
+        {
+          "id": "iran_q08",
+          "question": "Which destination is described this way: (Persian: تبریز ) – a former capital with a great historical bazaar, now a provincial capital in western Iran; it's been suggested that this is the site of the Biblical \"Garden of Eden\"",
+          "options": [
+            "Yazd",
+            "Alamut",
+            "Kish Island",
+            "Tabriz"
+          ],
+          "correct_index": 3,
+          "explanation": "Tabriz: (Persian: تبریز ) – a former capital with a great historical bazaar, now a provincial capital in western Iran; it's been suggested that this is the site of the Biblical \"Garden of Eden\""
+        },
+        {
+          "id": "iran_q09",
+          "question": "Which destination is described this way: (Persian: یزد‎‎ ) – a remote desert city – circumstance influenced special architectural themes where water streams run in underground rooms in houses and wind-towers to keep them cool, and the main center for the Iranian Zoroastrians",
+          "options": [
+            "Yazd",
+            "Alamut",
+            "Dizin",
+            "Kish Island"
+          ],
+          "correct_index": 0,
+          "explanation": "Yazd: (Persian: یزد‎‎ ) – a remote desert city – circumstance influenced special architectural themes where water streams run in underground rooms in houses and wind-towers to keep them cool, and the main center for the Iranian Zoroastrians"
+        },
+        {
+          "id": "iran_q10",
+          "question": "Which destination is described this way: (Persian: الموت‎‎ ), near Qazvin – castle of the legendary Assassins",
+          "options": [
+            "Kish Island",
+            "Alamut",
+            "Tehran",
+            "Hamedan"
+          ],
+          "correct_index": 1,
+          "explanation": "Alamut: (Persian: الموت‎‎ ), near Qazvin – castle of the legendary Assassins"
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "id": "fact_01",
+      "topic": "Country context",
+      "fact": "Humans have inhabited the area that makes up modern Iran since the Stone Age. There are paintings in Dusheh cave that date back to 15,000 BC"
+    },
+    {
+      "id": "fact_02",
+      "topic": "Country context",
+      "fact": "The ancient Persians arrived about 1500 BC, one branch of the great movement of people that also brought northern India and most of Europe their modern populations. The name Iran is from the same root as \"Aryan\" which, until Hitler perverted it, was just an ancient name for those arriving peoples. Persian (natively known as Farsi) is an Indo-European language; ancient Persian was related to"
+    },
+    {
+      "id": "fact_03",
+      "topic": "Country context",
+      "fact": "Iran has many people other than ethnic Persians; there are substantial minorities with their own languages, Minorities with Indo-European languages related to Persian include Kurds in parts of the west and northwest, Baluchis in parts of the southeast, and Armenians in the north and in Isfahan where one of the Shahs transported them a few centuries back. Minorities with Turkic languages include"
+    },
+    {
+      "id": "fact_04",
+      "topic": "Country context",
+      "fact": "There are also two substantial communities of people of Iranian descent in India and Pakistan - Parsis who have been there for over 1,000 years, and Iranis who arrived in the 19th and 20th centuries - both Zoroastrians who fled religious persecution in Iran"
+    },
+    {
+      "id": "fact_05",
+      "topic": "Country context",
+      "fact": "Persia has always exerted a large cultural influence on its neighbours, especially Afghanistan and Pakistan , the Caucasus and Turkic Central Asia . Persian influence can be seen in the art, architecture and languages of these areas, and in the Indian Subcontinent"
+    },
+    {
+      "id": "fact_06",
+      "topic": "Country context",
+      "fact": "The Persian Empire existed over most of the time period from about 500 BCE until the revolution of 1979, but its fortunes varied enormously over the centuries. During the Achaemenid Empire, Persia controlled most of what we now call the Middle East , and after Cyrus the Great's conquest of Ionia, Persia came close to conquering Greece in the Greco-Persian Wars of 499-449 BC. In the 330s BCE,"
+    },
+    {
+      "id": "fact_07",
+      "topic": "Country context",
+      "fact": "Sassanid rule from 205 AD to 651 AD is considered to be the most influential period of ancient Persia. In 651 AD, immediately after the death of Muhammad, the brutal conquest of Persia by the Arabs brought an end to the Sasanian Empire. Persian and other languages of the region are still written with the Arabic alphabet. In 1221 AD, Persia was overrun by Genghis Khan and the Mongols . Marco Polo"
+    },
+    {
+      "id": "fact_08",
+      "topic": "Country context",
+      "fact": "The Safavid dynasty re-united Persia as an independent state in 1501, established Shi'a Islam as the official religion, and ushered in a golden age of Persian culture. The dynasty was overthrown in 1736 by Nader Shah, the last great Asian conqueror, who expanded the empire to again include Afghanistan and much of India. His short-lived dynasty and its successor, the Zand dynasty, lasted until 1795"
+    }
+  ],
+  "hotels": [
+    {
+      "id": "base_tehran",
+      "name": "Suggested base area: Tehran",
+      "neighborhood": "Tehran",
+      "tier": "Area suggestion, not a hotel listing",
+      "price_night": "Rates and availability vary by property; check providers directly.",
+      "description": "Tehran is one of the guide-listed cities to consider as a base. Compare location, transport and current reviews.",
+      "tips": "Verify current prices and availability with the property or booking provider."
+    },
+    {
+      "id": "base_hamedan",
+      "name": "Suggested base area: Hamedan",
+      "neighborhood": "Hamedan",
+      "tier": "Area suggestion, not a hotel listing",
+      "price_night": "Rates and availability vary by property; check providers directly.",
+      "description": "Hamedan is one of the guide-listed cities to consider as a base. Compare location, transport and current reviews.",
+      "tips": "Verify current prices and availability with the property or booking provider."
+    },
+    {
+      "id": "base_isfahan",
+      "name": "Suggested base area: Isfahan",
+      "neighborhood": "Isfahan",
+      "tier": "Area suggestion, not a hotel listing",
+      "price_night": "Rates and availability vary by property; check providers directly.",
+      "description": "Isfahan is one of the guide-listed cities to consider as a base. Compare location, transport and current reviews.",
+      "tips": "Verify current prices and availability with the property or booking provider."
+    }
+  ],
+  "airports": [],
+  "content_sources": [
+    {
+      "id": "wikivoyage_country",
+      "title": "Wikivoyage: Iran country guide and revision history",
+      "publisher": "Wikivoyage contributors",
+      "url": "https://en.wikivoyage.org/wiki/Iran",
+      "history_url": "https://en.wikivoyage.org/w/index.php?title=Iran&action=history",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "changes_made": "Selected entries and descriptions were shortened and structured into an offline guide.",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "wikivoyage_phrasebook",
+      "title": "Wikivoyage phrasebook: Persian phrasebook",
+      "publisher": "Wikivoyage contributors",
+      "url": "https://en.wikivoyage.org/wiki/Persian_phrasebook",
+      "history_url": "https://en.wikivoyage.org/w/index.php?title=Persian_phrasebook&action=history",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "changes_made": "Selected phrasebook entries were shortened and structured for offline use.",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "image_tehran",
+      "title": "Wikimedia Commons image: North of tehran.jpg",
+      "publisher": "Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:North_of_tehran.jpg",
+      "checked_on": "2026-12-10"
+    }
+  ]
+}

@@ -1,0 +1,756 @@
+{
+  "manifest": {
+    "package_id": "guatemala_gu_v1",
+    "destination_id": "guatemala",
+    "name": "Guatemala",
+    "country": "Guatemala",
+    "region": null,
+    "coverage_scope": "country",
+    "version": 2,
+    "schema_version": "1.0.0",
+    "created_at": "2026-12-10T00:00:00Z",
+    "size_bytes": 131072,
+    "checksum_sha256": "d769b9f6c5a94c843572c93f5fec130dfcdf741b0763aaf50ad4e7789a412a45",
+    "checksum_file": "guatemala_gu_v1.sqlite",
+    "capabilities": {
+      "offline_fts": true,
+      "offline_maps": true,
+      "audio_phrases": false
+    },
+    "content_license": "CC BY-SA 4.0 for reused Wikivoyage text; see content_sources for attribution and history links."
+  },
+  "overview": {
+    "tagline": "Guatemala: country-wide travel guide",
+    "summary": "Guatemala has a rich and distinctive culture from the extended mixing of Spanish settlers and the Maya people who are native to Central America . This diverse history and the natural beauty of the land have created a destination rich in interesting and scenic sites. Guatemala is very tough land—you can experience dense jungles, mountainous terrain with volcanic activity, other seismic activity ( earthquakes , mudslides), and hurricanes",
+    "currency": {
+      "name": "Check local currency information",
+      "code": "",
+      "symbol": "—",
+      "tipping_culture": "Tipping customs vary by service and region; check the bill and ask locally."
+    },
+    "language": "See linked country guide",
+    "timezone": "Check local time information",
+    "emergency_numbers": {},
+    "cultural_dos_and_donts": {
+      "dos": [
+        "day - \"buenos dias\", \"feliz dia\"",
+        "night - \"feliz noche\", \"buenas noches\""
+      ],
+      "donts": [
+        "Do not enter sacred, protected or private areas without permission.",
+        "Check current local travel and safety guidance before setting out."
+      ]
+    }
+  },
+  "landmarks": [
+    {
+      "id": "guatemala_city",
+      "name": "Guatemala City",
+      "category": "City in the country guide",
+      "neighborhood": "Guatemala",
+      "description": "The capital and most populous city of Guatemala. It is home to the country's main airport, La Aurora International Airport",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Guatemala",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 14.641667,
+        "lng": -90.513333
+      },
+      "image_asset": "images/guatemala_city.webp",
+      "image_author": "Carlosmanuel232",
+      "image_license": "CC BY-SA 4.0",
+      "image_license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "image_source_url": "https://commons.wikimedia.org/wiki/File:Guatemala_City_-_Guatemala.jpg",
+      "image_credit": "Carlosmanuel232, CC BY-SA 4.0; “Guatemala City - Guatemala.jpg” — https://commons.wikimedia.org/wiki/File:Guatemala_City_-_Guatemala.jpg; license: https://creativecommons.org/licenses/by-sa/4.0"
+    },
+    {
+      "id": "antigua_guatemala",
+      "name": "Antigua Guatemala",
+      "category": "City in the country guide",
+      "neighborhood": "Guatemala",
+      "description": "Colonial Spanish capital of Central America, a UNESCO World Heritage Site , and very popular among tourists",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Guatemala",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 14.5575,
+        "lng": -90.733333
+      }
+    },
+    {
+      "id": "flores",
+      "name": "Flores",
+      "category": "City in the country guide",
+      "neighborhood": "Guatemala",
+      "description": "Island city capital of Petén, good starting point to access Mayan ruins of Tikal",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Guatemala",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 16.933333,
+        "lng": -89.883333
+      }
+    },
+    {
+      "id": "melchor_de_mencos",
+      "name": "Melchor de Mencos",
+      "category": "City in the country guide",
+      "neighborhood": "Guatemala",
+      "description": "Border city which is the main crossing point to Belize",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Guatemala",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 17.066667,
+        "lng": -89.15
+      }
+    },
+    {
+      "id": "panajachel",
+      "name": "Panajachel",
+      "category": "City in the country guide",
+      "neighborhood": "Guatemala",
+      "description": "Gateway to Lake Atitlán , a beautiful and busy tourist area",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Guatemala",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 14.736051,
+        "lng": -91.15584
+      }
+    },
+    {
+      "id": "puerto_barrios",
+      "name": "Puerto Barrios",
+      "category": "City in the country guide",
+      "neighborhood": "Guatemala",
+      "description": "Caribbean seaport with speedboats to and from Belize",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Guatemala",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 15.73,
+        "lng": -88.6
+      }
+    },
+    {
+      "id": "puerto_san_jose",
+      "name": "Puerto San José",
+      "category": "City in the country guide",
+      "neighborhood": "Guatemala",
+      "description": "Pacific seaport",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Guatemala",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 13.933333,
+        "lng": -90.816667
+      }
+    },
+    {
+      "id": "quetzaltenango",
+      "name": "Quetzaltenango",
+      "category": "City in the country guide",
+      "neighborhood": "Guatemala",
+      "description": "Largest city in the western highlands. Commonly called \"Xela\" by locals",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Guatemala",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 14.833333,
+        "lng": -91.516667
+      }
+    },
+    {
+      "id": "sayaxche",
+      "name": "Sayaxché",
+      "category": "City in the country guide",
+      "neighborhood": "Guatemala",
+      "description": "River gateway in Petén",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Guatemala",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 16.516667,
+        "lng": -90.183333
+      }
+    },
+    {
+      "id": "aguateca",
+      "name": "Aguateca",
+      "category": "Region in the country guide",
+      "neighborhood": "Guatemala",
+      "description": "Guatemala's best-preserved Mayan ruins, where archaeologists outnumber tourists",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Guatemala",
+        "region",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 16.411944,
+        "lng": -90.188333
+      }
+    },
+    {
+      "id": "el_mirador",
+      "name": "El Mirador",
+      "category": "Region in the country guide",
+      "neighborhood": "Guatemala",
+      "description": "still being uncovered, the adventurous few who visit this massive early Maya site will discover a cradle of Mayan civilization",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Guatemala",
+        "region",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 17.75505,
+        "lng": -89.920431
+      }
+    },
+    {
+      "id": "iximche",
+      "name": "Iximché",
+      "category": "Region in the country guide",
+      "neighborhood": "Guatemala",
+      "description": "these Mayan ruins in the Central Highlands are an easy day trip from Guatemala City or Antigua",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Guatemala",
+        "region",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 14.7358,
+        "lng": -90.9962
+      }
+    }
+  ],
+  "foods": [
+    {
+      "id": "tortillas",
+      "name": "Tortillas",
+      "category": "Local food",
+      "description": "and tortillas de harina . Maize tortillas are served with most meals",
+      "where_to_try": "Look for Tortillas at restaurants and markets in Guatemala; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "frijoles_negros",
+      "name": "Frijoles negros",
+      "category": "Local food",
+      "description": "stewed black beans",
+      "where_to_try": "Look for Frijoles negros at restaurants and markets in Guatemala; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "tamales",
+      "name": "Tamales",
+      "category": "Local food",
+      "description": "steam-cooked corn meal, with a variety of fillings, wrapped in banana leaves",
+      "where_to_try": "Look for Tamales at restaurants and markets in Guatemala; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "rice_n_beans",
+      "name": "Rice 'n beans",
+      "category": "Local food",
+      "description": "Garifunafood in Puerto Barrios",
+      "where_to_try": "Look for Rice 'n beans at restaurants and markets in Guatemala; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "kaq_ik",
+      "name": "Kaq Ik",
+      "category": "Local food",
+      "description": "Kaq Ik is listed among foods in this country travel guide. Ask about ingredients and preparation locally",
+      "where_to_try": "Look for Kaq Ik at restaurants and markets in Guatemala; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "pepian",
+      "name": "Pepián",
+      "category": "Local food",
+      "description": "Pepián is listed among foods in this country travel guide. Ask about ingredients and preparation locally",
+      "where_to_try": "Look for Pepián at restaurants and markets in Guatemala; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "jocom",
+      "name": "Jocom",
+      "category": "Local food",
+      "description": "Jocom is listed among foods in this country travel guide. Ask about ingredients and preparation locally",
+      "where_to_try": "Look for Jocom at restaurants and markets in Guatemala; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "quichom",
+      "name": "Quichom",
+      "category": "Local food",
+      "description": "Quichom is listed among foods in this country travel guide. Ask about ingredients and preparation locally",
+      "where_to_try": "Look for Quichom at restaurants and markets in Guatemala; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "tortillas_de_harina",
+      "name": "tortillas de harina",
+      "category": "Local food",
+      "description": "Tortillas and . Maize tortillas are served with most meals",
+      "where_to_try": "Look for tortillas de harina at restaurants and markets in Guatemala; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "churrascos",
+      "name": "Churrascos",
+      "category": "Local food",
+      "description": "Churrascos is listed among foods in this country travel guide. Ask about ingredients and preparation locally",
+      "where_to_try": "Look for Churrascos at restaurants and markets in Guatemala; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "aldeas",
+      "name": "aldeas",
+      "category": "Local food",
+      "description": "The type of food really depends on how much you want to spend and what type of place you want to spend it at. You can get almost any type of food at the main tourist locations. In the (small towns) your choices are mostly limited to those items listed above. Guatemalan food differs from Mexican food in that it is a lot less spicy, and chillies are generally served in a separate dish from the main course to be added",
+      "where_to_try": "Look for aldeas at restaurants and markets in Guatemala; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country"
+    }
+  ],
+  "phrases": [
+    {
+      "id": "phrase_ai_ay",
+      "category": "Travel basics",
+      "english": "ai, ay",
+      "translated": "like 'eye': baile",
+      "phonetic": "baile",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_ei_ey",
+      "category": "Travel basics",
+      "english": "ei, ey",
+      "translated": "like 'ay' in \"say\": reina, rey.",
+      "phonetic": "reina, rey",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_don_t_smoke",
+      "category": "Basics",
+      "english": "DON'T SMOKE",
+      "translated": "No fumar/fume",
+      "phonetic": "noh foo-MAHR/FOO-meh",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_leave_me_alone",
+      "category": "Problems",
+      "english": "Leave me alone",
+      "translated": "Déjame en paz.",
+      "phonetic": "DEH-hah-meh ehn PAHS",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_don_t_touch_me",
+      "category": "Problems",
+      "english": "Don't touch me!",
+      "translated": "¡No me toques!",
+      "phonetic": "noh meh TOH-kehs!",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_i_ll_call_the_police",
+      "category": "Problems",
+      "english": "I'll call the police",
+      "translated": "Llamaré a la policía.",
+      "phonetic": "yah-mah-REH ah lah poh-lee-SEE-ah",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_stop_thief",
+      "category": "Problems",
+      "english": "Stop! Thief!",
+      "translated": "¡Alto, ladrón!",
+      "phonetic": "AHL-toh, lah-DROHN!",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_i_need_help",
+      "category": "Problems",
+      "english": "I need help",
+      "translated": "Necesito ayuda.",
+      "phonetic": "neh-seh-SEE-toh ah-YOO-dah",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_it_s_an_emergency",
+      "category": "Problems",
+      "english": "It's an emergency",
+      "translated": "Es una emergencia.",
+      "phonetic": "ehs OO-nah eh-mehr-HEHN-syah",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_i_m_lost",
+      "category": "Problems",
+      "english": "I'm lost",
+      "translated": "Estoy perdido/a",
+      "phonetic": "ehs-TOY pehr-DEE-doh/dah",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_i_lost_my_purse_handbag",
+      "category": "Problems",
+      "english": "I lost my purse/handbag",
+      "translated": "Perdí mi bolsa/bolso/cartera.",
+      "phonetic": "pehr-DEE mee BOHL-sah / BOHL-soh / kahr-TEH-rah",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_i_lost_my_wallet",
+      "category": "Problems",
+      "english": "I lost my wallet",
+      "translated": "Perdí la cartera/billetera.",
+      "phonetic": "pehr-DEE lah kahr-TEH-rah / bee-yeh-TEH-rah",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_i_m_sick",
+      "category": "Problems",
+      "english": "I'm sick",
+      "translated": "Estoy enfermo/a.",
+      "phonetic": "ehs-TOY ehn-FEHR-moh/mah",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_i_ve_been_injured",
+      "category": "Problems",
+      "english": "I've been injured",
+      "translated": "Estoy herido/a.",
+      "phonetic": "ehs-TOY heh-REE-doh/dah",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_i_need_a_doctor",
+      "category": "Problems",
+      "english": "I need a doctor",
+      "translated": "Necesito un médico.",
+      "phonetic": "neh-seh-SEE-toh OON MEH-dee-coh",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_can_i_use_your_phone",
+      "category": "Problems",
+      "english": "Can I use your phone?",
+      "translated": "¿Puedo usar su teléfono?",
+      "phonetic": "PWEH-doh oo-SAHR soo teh-LEH-foh-noh?",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    }
+  ],
+  "quizzes": [
+    {
+      "id": "guatemala_country_quiz_v1",
+      "title": "Guatemala Places and Phrases Quiz",
+      "difficulty": "easy",
+      "questions": [
+        {
+          "id": "guatemala_q01",
+          "question": "Which destination is described this way: The capital and most populous city of Guatemala. It is home to the country's main airport, La Aurora International Airport",
+          "options": [
+            "Guatemala City",
+            "Antigua Guatemala",
+            "Flores",
+            "Melchor de Mencos"
+          ],
+          "correct_index": 0,
+          "explanation": "Guatemala City: The capital and most populous city of Guatemala. It is home to the country's main airport, La Aurora International Airport"
+        },
+        {
+          "id": "guatemala_q02",
+          "question": "Which destination is described this way: Colonial Spanish capital of Central America, a UNESCO World Heritage Site , and very popular among tourists",
+          "options": [
+            "Melchor de Mencos",
+            "Antigua Guatemala",
+            "Panajachel",
+            "Puerto Barrios"
+          ],
+          "correct_index": 1,
+          "explanation": "Antigua Guatemala: Colonial Spanish capital of Central America, a UNESCO World Heritage Site , and very popular among tourists"
+        },
+        {
+          "id": "guatemala_q03",
+          "question": "Which destination is described this way: Island city capital of Petén, good starting point to access Mayan ruins of Tikal",
+          "options": [
+            "Melchor de Mencos",
+            "Puerto Barrios",
+            "Flores",
+            "Puerto San José"
+          ],
+          "correct_index": 2,
+          "explanation": "Flores: Island city capital of Petén, good starting point to access Mayan ruins of Tikal"
+        },
+        {
+          "id": "guatemala_q04",
+          "question": "Which destination is described this way: Border city which is the main crossing point to Belize",
+          "options": [
+            "Panajachel",
+            "Puerto Barrios",
+            "Quetzaltenango",
+            "Melchor de Mencos"
+          ],
+          "correct_index": 3,
+          "explanation": "Melchor de Mencos: Border city which is the main crossing point to Belize"
+        },
+        {
+          "id": "guatemala_q05",
+          "question": "Which destination is described this way: Gateway to Lake Atitlán , a beautiful and busy tourist area",
+          "options": [
+            "Panajachel",
+            "Puerto Barrios",
+            "Puerto San José",
+            "Quetzaltenango"
+          ],
+          "correct_index": 0,
+          "explanation": "Panajachel: Gateway to Lake Atitlán , a beautiful and busy tourist area"
+        },
+        {
+          "id": "guatemala_q06",
+          "question": "Which destination is described this way: Caribbean seaport with speedboats to and from Belize",
+          "options": [
+            "Quetzaltenango",
+            "Puerto Barrios",
+            "Sayaxché",
+            "Aguateca"
+          ],
+          "correct_index": 1,
+          "explanation": "Puerto Barrios: Caribbean seaport with speedboats to and from Belize"
+        },
+        {
+          "id": "guatemala_q07",
+          "question": "Which destination is described this way: Pacific seaport",
+          "options": [
+            "Quetzaltenango",
+            "Aguateca",
+            "Puerto San José",
+            "El Mirador"
+          ],
+          "correct_index": 2,
+          "explanation": "Puerto San José: Pacific seaport"
+        },
+        {
+          "id": "guatemala_q08",
+          "question": "Which destination is described this way: Largest city in the western highlands. Commonly called \"Xela\" by locals",
+          "options": [
+            "Sayaxché",
+            "Aguateca",
+            "Iximché",
+            "Quetzaltenango"
+          ],
+          "correct_index": 3,
+          "explanation": "Quetzaltenango: Largest city in the western highlands. Commonly called \"Xela\" by locals"
+        },
+        {
+          "id": "guatemala_q09",
+          "question": "Which destination is described this way: River gateway in Petén",
+          "options": [
+            "Sayaxché",
+            "Aguateca",
+            "El Mirador",
+            "Iximché"
+          ],
+          "correct_index": 0,
+          "explanation": "Sayaxché: River gateway in Petén"
+        },
+        {
+          "id": "guatemala_q10",
+          "question": "Which destination is described this way: Guatemala's best-preserved Mayan ruins, where archaeologists outnumber tourists",
+          "options": [
+            "Iximché",
+            "Aguateca",
+            "Guatemala City",
+            "Antigua Guatemala"
+          ],
+          "correct_index": 1,
+          "explanation": "Aguateca: Guatemala's best-preserved Mayan ruins, where archaeologists outnumber tourists"
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "id": "fact_01",
+      "topic": "Country context",
+      "fact": "The first evidence of human settlers in Guatemala goes back to at least 12,000 BC. Sites dating back to 6500 BC have been found in Quiché in the Central Highlands and Sipacate, Escuintla on the central Pacific coast . Archaeologists divide the pre-Columbian history of Mesoamerica into the Pre-Classic period (2000 BC to 250 AD), the Classic period (250 AD to 950 AD), and the Post-Classic period"
+    },
+    {
+      "id": "fact_02",
+      "topic": "Country context",
+      "fact": "El Mirador was by far the most populated city in pre-Columbian America. The El Tigre and Monos pyramids each have a volume greater than 250,000 cubic meters. Mirador was the first politically organized state in America"
+    },
+    {
+      "id": "fact_03",
+      "topic": "Country context",
+      "fact": "The Classic period of Mesoamerican civilization corresponds to the height of the Maya civilization, and is represented by countless sites throughout Guatemala, although the largest concentration is in Petén in the Northern Lowlands . This period is characterized by heavy city-building, the development of independent city-states, and contact with other Mesoamerican cultures. This lasted until"
+    },
+    {
+      "id": "fact_04",
+      "topic": "Country context",
+      "fact": "Spanish exploration of Guatemala began in 1519, shortly after the conquest of the Caribbean. These early encounters triggered devastating epidemics that decimated the indigenous population long before formal colonization took hold. Administratively, Guatemala served as the seat of a Captaincy General within the Viceroyalty of New Spain, governing a vast territory stretching from southern Mexico ("
+    },
+    {
+      "id": "fact_05",
+      "topic": "Country context",
+      "fact": "On September 15, 1821, the Captaincy-general of Guatemala (formed by Chiapas, Guatemala, El Salvador, Nicaragua, Costa Rica, and Honduras) proclaimed its independence from Spain and its incorporation into the Mexican Empire, which was dissolved two years later. After the collapse of the first Mexican Empire Guatemala formed part of the short-lived United Provinces of Central America. Guatemala's"
+    },
+    {
+      "id": "fact_06",
+      "topic": "Country context",
+      "fact": "On July 4, 1944, Dictator Jorge Ubico Castañeda was forced to resign his office in response to a wave of protests and a general strike, and from then until the end of a murderous civil war in 1996, Guatemala was subject to a series of coups with massive attendant civil rights abuses. State-sponsored murders of students, human rights activists and the ethnic Mayan peoples, gained Guatemala a"
+    },
+    {
+      "id": "fact_07",
+      "topic": "Country context",
+      "fact": "Since the peace accords in 1996, Guatemala has witnessed successive democratic elections"
+    },
+    {
+      "id": "fact_08",
+      "topic": "Country context",
+      "fact": "Guatemala's climate is diverse and varies according to the country's geography. In the lowlands, the climate is tropical and hot, with afternoon thunderstorms that usually reduce the heat a little. In Puerto Barrios , on the Caribbean coast, average temperatures range from 20.1 °C (68.3 °F) in January to 29.5 °C in March, reaching 3,075 mm (121.1 inches) of rain per year. In the mountains, the"
+    }
+  ],
+  "hotels": [
+    {
+      "id": "base_guatemala_city",
+      "name": "Suggested base area: Guatemala City",
+      "neighborhood": "Guatemala City",
+      "tier": "Area suggestion, not a hotel listing",
+      "price_night": "Rates and availability vary by property; check providers directly.",
+      "description": "Guatemala City is one of the guide-listed cities to consider as a base. Compare location, transport and current reviews.",
+      "tips": "Verify current prices and availability with the property or booking provider."
+    },
+    {
+      "id": "base_antigua_guatemala",
+      "name": "Suggested base area: Antigua Guatemala",
+      "neighborhood": "Antigua Guatemala",
+      "tier": "Area suggestion, not a hotel listing",
+      "price_night": "Rates and availability vary by property; check providers directly.",
+      "description": "Antigua Guatemala is one of the guide-listed cities to consider as a base. Compare location, transport and current reviews.",
+      "tips": "Verify current prices and availability with the property or booking provider."
+    },
+    {
+      "id": "base_flores",
+      "name": "Suggested base area: Flores",
+      "neighborhood": "Flores",
+      "tier": "Area suggestion, not a hotel listing",
+      "price_night": "Rates and availability vary by property; check providers directly.",
+      "description": "Flores is one of the guide-listed cities to consider as a base. Compare location, transport and current reviews.",
+      "tips": "Verify current prices and availability with the property or booking provider."
+    }
+  ],
+  "airports": [],
+  "content_sources": [
+    {
+      "id": "wikivoyage_country",
+      "title": "Wikivoyage: Guatemala country guide and revision history",
+      "publisher": "Wikivoyage contributors",
+      "url": "https://en.wikivoyage.org/wiki/Guatemala",
+      "history_url": "https://en.wikivoyage.org/w/index.php?title=Guatemala&action=history",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "changes_made": "Selected entries and descriptions were shortened and structured into an offline guide.",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "wikivoyage_phrasebook",
+      "title": "Wikivoyage phrasebook: Spanish phrasebook",
+      "publisher": "Wikivoyage contributors",
+      "url": "https://en.wikivoyage.org/wiki/Spanish_phrasebook",
+      "history_url": "https://en.wikivoyage.org/w/index.php?title=Spanish_phrasebook&action=history",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "changes_made": "Selected phrasebook entries were shortened and structured for offline use.",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "image_guatemala_city",
+      "title": "Wikimedia Commons image: Guatemala City - Guatemala.jpg",
+      "publisher": "Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:Guatemala_City_-_Guatemala.jpg",
+      "checked_on": "2026-12-10"
+    }
+  ]
+}

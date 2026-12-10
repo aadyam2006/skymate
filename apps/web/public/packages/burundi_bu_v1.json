@@ -1,0 +1,679 @@
+{
+  "manifest": {
+    "package_id": "burundi_bu_v1",
+    "destination_id": "burundi",
+    "name": "Burundi",
+    "country": "Burundi",
+    "region": null,
+    "coverage_scope": "country",
+    "version": 2,
+    "schema_version": "1.0.0",
+    "created_at": "2026-12-10T00:00:00Z",
+    "size_bytes": 143360,
+    "checksum_sha256": "ac1104622b2c34842e21416a526143bbbbb983a0512e0d5a4cd6605f95a42806",
+    "checksum_file": "burundi_bu_v1.sqlite",
+    "capabilities": {
+      "offline_fts": true,
+      "offline_maps": true,
+      "audio_phrases": false
+    },
+    "content_license": "CC BY-SA 4.0 for reused Wikivoyage text; see content_sources for attribution and history links."
+  },
+  "overview": {
+    "tagline": "Burundi: country-wide travel guide",
+    "summary": "Burundi is a small country in East Africa , although it has some cultural and geographical ties with Central Africa . It is surrounded by Rwanda , Tanzania and the Democratic Republic of the Congo . Although the country is rich in culture and history, the country has been in a state of instability since gaining independence in the 1960s. Burundi is one of the world's poorest and least developed countries and has a myriad of social, political, and economic problems",
+    "currency": {
+      "name": "Check local currency information",
+      "code": "",
+      "symbol": "—",
+      "tipping_culture": "Tipping customs vary by service and region; check the bill and ask locally."
+    },
+    "language": "See linked country guide",
+    "timezone": "Check local time information",
+    "emergency_numbers": {},
+    "cultural_dos_and_donts": {
+      "dos": [
+        "Follow posted guidance at cultural, religious and protected sites.",
+        "Ask permission before photographing people or private places."
+      ],
+      "donts": [
+        "Do not enter sacred, protected or private areas without permission.",
+        "Check current local travel and safety guidance before setting out."
+      ]
+    }
+  },
+  "landmarks": [
+    {
+      "id": "gitega",
+      "name": "Gitega",
+      "category": "City in the country guide",
+      "neighborhood": "Burundi",
+      "description": "the capital and second largest city, in the middle of the country",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Burundi",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": -3.4264,
+        "lng": 29.9306
+      },
+      "image_asset": "images/gitega.webp",
+      "image_author": "No machine-readable author provided. Tequendamia assumed (based on copyright claims).",
+      "image_license": "Public domain",
+      "image_license_url": "https://commons.wikimedia.org/wiki/File:Gitega.JPG",
+      "image_source_url": "https://commons.wikimedia.org/wiki/File:Gitega.JPG",
+      "image_credit": "No machine-readable author provided. Tequendamia assumed (based on copyright claims)., Public domain; “Gitega.JPG” — https://commons.wikimedia.org/wiki/File:Gitega.JPG; license: https://commons.wikimedia.org/wiki/File:Gitega.JPG"
+    },
+    {
+      "id": "bujumbura",
+      "name": "Bujumbura",
+      "category": "City in the country guide",
+      "neighborhood": "Burundi",
+      "description": "the largest city and longtime capital, situated on the north-eastern shore of Lake Tanganyika",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Burundi",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": -3.3825,
+        "lng": 29.3611
+      }
+    },
+    {
+      "id": "bururi",
+      "name": "Bururi",
+      "category": "City in the country guide",
+      "neighborhood": "Burundi",
+      "description": "southern city",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Burundi",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": -3.9333,
+        "lng": 29.6167
+      }
+    },
+    {
+      "id": "cibitoke",
+      "name": "Cibitoke",
+      "category": "City in the country guide",
+      "neighborhood": "Burundi",
+      "description": "north-western city",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Burundi",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": -2.8883,
+        "lng": 29.1197
+      }
+    },
+    {
+      "id": "kabezi",
+      "name": "Kabezi",
+      "category": "City in the country guide",
+      "neighborhood": "Burundi",
+      "description": "is a town in Bujumbura Rural Province in Burundi . Kabezi is in the Commune of Kabezi , just east of the RN 3 highway, which runs south from Bujumbura",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Burundi",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": -3.54031,
+        "lng": 29.35162
+      }
+    },
+    {
+      "id": "muyinga",
+      "name": "Muyinga",
+      "category": "City in the country guide",
+      "neighborhood": "Burundi",
+      "description": "north-eastern city",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Burundi",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": -2.85,
+        "lng": 30.3333
+      }
+    },
+    {
+      "id": "ngozi",
+      "name": "Ngozi",
+      "category": "City in the country guide",
+      "neighborhood": "Burundi",
+      "description": "northern city",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Burundi",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": -2.9075,
+        "lng": 29.8306
+      }
+    },
+    {
+      "id": "bururi_forest_natural_reserve",
+      "name": "Bururi Forest Natural Reserve",
+      "category": "Region in the country guide",
+      "neighborhood": "Burundi",
+      "description": "The Natural reserve of Bururi is a 3300 ha expanse of altitude damp forest. The town of Bururi offers visitors this wonderful panorama, to visit the park first go to the INECN office in Bururi, it's not common knowledge among Bururians that you have to do this first. If you are told that there is no entry fee and no guides are available, this is not true. At the office you can pay the entry fee (FBu5,000) and",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Burundi",
+        "region",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": -3.9389,
+        "lng": 29.5972
+      }
+    },
+    {
+      "id": "kibira_national_park",
+      "name": "Kibira National Park",
+      "category": "Region in the country guide",
+      "neighborhood": "Burundi",
+      "description": "At the apex of the Zaire-Nile, with its 40,000 ha of preserved forests, this the largest completely untouched natural area in Burundi. Its wild life constitutes a shelter for chimpanzees, baboons, cercophitecus (a monkey) and black colobes scattering away to the approach of human beings. The park is criss-crossed by a network of 180 km of tracks and paths mainly used by guard car patrols and motorized tourists. The",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Burundi",
+        "region",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": -2.9147,
+        "lng": 29.4336
+      }
+    },
+    {
+      "id": "nyakazu_break_and_the_karera_falls",
+      "name": "Nyakazu Break and the Karera Falls",
+      "category": "Region in the country guide",
+      "neighborhood": "Burundi",
+      "description": "The natural Forest Reserves of Roumonge, Kigwena and Mugara are in course of development to enable chimpanzees and cercopithecuses to find enough food to stay there and procreate. The thermal waterfalls situated in the Mugara reserve will enable you to lend yourselves to natural massage simply by taking showers under these waters raised from the earth’s bosom. The very near beaches of Tanganyika provide an",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Burundi",
+        "region",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": -3.8322,
+        "lng": 29.8898
+      }
+    },
+    {
+      "id": "rusizi_national_park",
+      "name": "Rusizi National Park",
+      "category": "Region in the country guide",
+      "neighborhood": "Burundi",
+      "description": "Home to Gustave, the infamous man-eating crocodile, Rusizi National Park will be your first visit in Burundi for the simple reason that it is very near the capital city of Bujumbura. The River Delta extends over 500 ha of vegetation made of Phragmites mauritianus . It is a natural shelter for few families of antelopes and hippopotamuses that come here in quest of grazing land. At the end of the track if you are",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Burundi",
+        "region",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": -3.2477,
+        "lng": 29.2307
+      }
+    },
+    {
+      "id": "ruvubu_national_park",
+      "name": "Ruvubu National Park",
+      "category": "Region in the country guide",
+      "neighborhood": "Burundi",
+      "description": "The National Park of Ruvubu lies on the banks of the Ruvubu River and is limited by high rise mountains. It was freed from human inhabitants and returned to complete wild life. The track and length of the path network is approximately 100 km and includes many observation lookouts. You will be accommodated in a newly erected camp and you will be able to tell your friends when you are back home about tracking",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Burundi",
+        "region",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": -3.111,
+        "lng": 30.373
+      }
+    }
+  ],
+  "foods": [
+    {
+      "id": "lake_tanganyika",
+      "name": "Lake Tanganyika",
+      "category": "Local food",
+      "description": "For the international visitor, Burundi offers some culinary surprises: fresh fish from and produce from the nation's rich volcanic soil are particularly notable. There is a sizeable South Asian community, offering curried dishes alongside the more traditional rice and beans, and French-inspired European offerings. For lighter meals, samosas and skewered meats are common, and bananas and fresh fruit are often served",
+      "where_to_try": "Look for Lake Tanganyika at restaurants and markets in Burundi; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country",
+      "image_asset": "images/lake_tanganyika.webp",
+      "image_author": "Orrling",
+      "image_license": "CC BY-SA 3.0",
+      "image_license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "image_source_url": "https://commons.wikimedia.org/wiki/File:Lake_Tanganyika.jpg",
+      "image_credit": "Orrling, CC BY-SA 3.0; “Lake Tanganyika.jpg” — https://commons.wikimedia.org/wiki/File:Lake_Tanganyika.jpg; license: https://creativecommons.org/licenses/by-sa/3.0"
+    }
+  ],
+  "phrases": [
+    {
+      "id": "phrase_leave_me_alone",
+      "category": "Problems",
+      "english": "Leave me alone",
+      "translated": "Ndeka jenyene.",
+      "phonetic": "nd-.ekah je-n-yen-eh",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_don_t_touch_me",
+      "category": "Problems",
+      "english": "Don't touch me!",
+      "translated": "Ntunkoreko !",
+      "phonetic": "nt-uh-n-kor-ei-kou !",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_i_ll_call_the_police",
+      "category": "Problems",
+      "english": "I'll call the police",
+      "translated": "Ndahamagara polisi.",
+      "phonetic": "Nda-ham-ag-arah po-li-s",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_stop_thief",
+      "category": "Problems",
+      "english": "Stop! Thief!",
+      "translated": "Reka ! Umusuma!",
+      "phonetic": "ra-ika! u-mu-sumah!",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_i_need_your_help",
+      "category": "Problems",
+      "english": "I need your help",
+      "translated": "Ndakeneye ubufasha bwawe.",
+      "phonetic": "Ndakei-ne-ye u-bufash-ah bu-awe",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_it_s_an_emergency",
+      "category": "Problems",
+      "english": "It's an emergency",
+      "translated": "Birihuta.",
+      "phonetic": "Bi-ri-huti-a",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_i_m_lost",
+      "category": "Problems",
+      "english": "I'm lost",
+      "translated": "Natakaye.",
+      "phonetic": "Na-ta-ka-yeh",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_i_lost_my_bag",
+      "category": "Problems",
+      "english": "I lost my bag",
+      "translated": "Nabuze isakoshi yanje.",
+      "phonetic": "Na-buz-eh i-sa-ko-shee yan-je",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_i_lost_my_wallet",
+      "category": "Problems",
+      "english": "I lost my wallet",
+      "translated": "Nabuze ikotomoni yanje.",
+      "phonetic": "Na-buz-eh i-kot-o-monee yan-je",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_i_m_sick",
+      "category": "Problems",
+      "english": "I'm sick",
+      "translated": "Ndagwaye.",
+      "phonetic": "Nda-gua-ye",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_i_ve_been_injured",
+      "category": "Problems",
+      "english": "I've been injured",
+      "translated": "Navunitse.",
+      "phonetic": "Ni-avu-nitseh",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_i_need_a_doctor",
+      "category": "Problems",
+      "english": "I need a doctor",
+      "translated": "Ndashaka muganga.",
+      "phonetic": "nda-shi-akah mu-ga-ngah",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_can_i_use_your_phone",
+      "category": "Problems",
+      "english": "Can I use your phone?",
+      "translated": "Nkoreshe telefone yawe?",
+      "phonetic": "N-kor-eish-e tele-fon-e ya-ue?",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_1_000",
+      "category": "Problems",
+      "english": "1,000",
+      "translated": "Igihumbi",
+      "phonetic": "Igihuumbih)",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_2_000",
+      "category": "Problems",
+      "english": "2,000",
+      "translated": "Ibihumbi bibiri",
+      "phonetic": "Ibihuumbih bibiriih",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_1_000_000",
+      "category": "Problems",
+      "english": "1,000,000",
+      "translated": "Umuliyoni",
+      "phonetic": "moollionih",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    }
+  ],
+  "quizzes": [
+    {
+      "id": "burundi_country_quiz_v1",
+      "title": "Burundi Places and Phrases Quiz",
+      "difficulty": "easy",
+      "questions": [
+        {
+          "id": "burundi_q01",
+          "question": "Which destination is described this way: the capital and second largest city, in the middle of the country",
+          "options": [
+            "Gitega",
+            "Bujumbura",
+            "Bururi",
+            "Cibitoke"
+          ],
+          "correct_index": 0,
+          "explanation": "Gitega: the capital and second largest city, in the middle of the country"
+        },
+        {
+          "id": "burundi_q02",
+          "question": "Which destination is described this way: the largest city and longtime capital, situated on the north-eastern shore of Lake Tanganyika",
+          "options": [
+            "Cibitoke",
+            "Bujumbura",
+            "Kabezi",
+            "Muyinga"
+          ],
+          "correct_index": 1,
+          "explanation": "Bujumbura: the largest city and longtime capital, situated on the north-eastern shore of Lake Tanganyika"
+        },
+        {
+          "id": "burundi_q03",
+          "question": "Which destination is described this way: southern city",
+          "options": [
+            "Cibitoke",
+            "Muyinga",
+            "Bururi",
+            "Ngozi"
+          ],
+          "correct_index": 2,
+          "explanation": "Bururi: southern city"
+        },
+        {
+          "id": "burundi_q04",
+          "question": "Which destination is described this way: north-western city",
+          "options": [
+            "Kabezi",
+            "Muyinga",
+            "Bururi Forest Natural Reserve",
+            "Cibitoke"
+          ],
+          "correct_index": 3,
+          "explanation": "Cibitoke: north-western city"
+        },
+        {
+          "id": "burundi_q05",
+          "question": "Which destination is described this way: is a town in Bujumbura Rural Province in Burundi . Kabezi is in the Commune of Kabezi , just east of the RN 3 highway, which runs south from Bujumbura",
+          "options": [
+            "Kabezi",
+            "Muyinga",
+            "Ngozi",
+            "Bururi Forest Natural Reserve"
+          ],
+          "correct_index": 0,
+          "explanation": "Kabezi: is a town in Bujumbura Rural Province in Burundi . Kabezi is in the Commune of Kabezi , just east of the RN 3 highway, which runs south from Bujumbura"
+        },
+        {
+          "id": "burundi_q06",
+          "question": "Which destination is described this way: north-eastern city",
+          "options": [
+            "Bururi Forest Natural Reserve",
+            "Muyinga",
+            "Kibira National Park",
+            "Nyakazu Break and the Karera Falls"
+          ],
+          "correct_index": 1,
+          "explanation": "Muyinga: north-eastern city"
+        },
+        {
+          "id": "burundi_q07",
+          "question": "Which destination is described this way: northern city",
+          "options": [
+            "Bururi Forest Natural Reserve",
+            "Nyakazu Break and the Karera Falls",
+            "Ngozi",
+            "Rusizi National Park"
+          ],
+          "correct_index": 2,
+          "explanation": "Ngozi: northern city"
+        },
+        {
+          "id": "burundi_q08",
+          "question": "Which destination is described this way: The Natural reserve of Bururi is a 3300 ha expanse of altitude damp forest. The town of Bururi offers visitors this wonderful panorama, to visit the park first go to the INECN office in Bururi, it's not common knowledge among Bururians that you have to do this first. If you are told that there is no entry fee and no guides are available, this is not true. At the office you can pay the entry fee (FBu5,000) and",
+          "options": [
+            "Kibira National Park",
+            "Nyakazu Break and the Karera Falls",
+            "Ruvubu National Park",
+            "Bururi Forest Natural Reserve"
+          ],
+          "correct_index": 3,
+          "explanation": "Bururi Forest Natural Reserve: The Natural reserve of Bururi is a 3300 ha expanse of altitude damp forest. The town of Bururi offers visitors this wonderful panorama, to visit the park first go to the INECN office in Bururi, it's not common knowledge among Bururians that you have to do this first. If you are told that there is no entry fee and no guides are available, this is not true. At the office you can pay the entry fee (FBu5,000) and"
+        },
+        {
+          "id": "burundi_q09",
+          "question": "Which destination is described this way: At the apex of the Zaire-Nile, with its 40,000 ha of preserved forests, this the largest completely untouched natural area in Burundi. Its wild life constitutes a shelter for chimpanzees, baboons, cercophitecus (a monkey) and black colobes scattering away to the approach of human beings. The park is criss-crossed by a network of 180 km of tracks and paths mainly used by guard car patrols and motorized tourists. The",
+          "options": [
+            "Kibira National Park",
+            "Nyakazu Break and the Karera Falls",
+            "Rusizi National Park",
+            "Ruvubu National Park"
+          ],
+          "correct_index": 0,
+          "explanation": "Kibira National Park: At the apex of the Zaire-Nile, with its 40,000 ha of preserved forests, this the largest completely untouched natural area in Burundi. Its wild life constitutes a shelter for chimpanzees, baboons, cercophitecus (a monkey) and black colobes scattering away to the approach of human beings. The park is criss-crossed by a network of 180 km of tracks and paths mainly used by guard car patrols and motorized tourists. The"
+        },
+        {
+          "id": "burundi_q10",
+          "question": "Which destination is described this way: The natural Forest Reserves of Roumonge, Kigwena and Mugara are in course of development to enable chimpanzees and cercopithecuses to find enough food to stay there and procreate. The thermal waterfalls situated in the Mugara reserve will enable you to lend yourselves to natural massage simply by taking showers under these waters raised from the earth’s bosom. The very near beaches of Tanganyika provide an",
+          "options": [
+            "Ruvubu National Park",
+            "Nyakazu Break and the Karera Falls",
+            "Gitega",
+            "Bujumbura"
+          ],
+          "correct_index": 1,
+          "explanation": "Nyakazu Break and the Karera Falls: The natural Forest Reserves of Roumonge, Kigwena and Mugara are in course of development to enable chimpanzees and cercopithecuses to find enough food to stay there and procreate. The thermal waterfalls situated in the Mugara reserve will enable you to lend yourselves to natural massage simply by taking showers under these waters raised from the earth’s bosom. The very near beaches of Tanganyika provide an"
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "id": "fact_01",
+      "topic": "Country context",
+      "fact": "Burundi is about 27,834 km 2 (10,747 sq mi) large and has a population of almost 12 million people, making it one of the smallest countries in the world. Although the country is landlocked, much of the south-western border is adjacent to Lake Tanganyika , one of the deepest lakes in the world"
+    },
+    {
+      "id": "fact_02",
+      "topic": "Country context",
+      "fact": "The region was colonised in the 19th century as part of German East Africa , then taken by Belgium after the First World War. It became independent in 1962"
+    },
+    {
+      "id": "fact_03",
+      "topic": "Country context",
+      "fact": "Burundi is one of the poorest and least developed nations in the world. The vast majority of Burundians live in poverty and work as subsistence farmers. There are many reasons behind Burundi's lack of development and poverty: civil wars, political instability, corruption, a lack of access to education, and the effects of HIV/AIDS"
+    },
+    {
+      "id": "fact_04",
+      "topic": "Country context",
+      "fact": "Cobalt and copper are among the nation's natural resources. Other resources include coffee, sugar and tea"
+    },
+    {
+      "id": "fact_05",
+      "topic": "Country context",
+      "fact": "Burundi's population today is mostly comprised of the Hutu ethnic group (85%) followed by the Tutsi (14%) and Twa (1%)"
+    },
+    {
+      "id": "fact_06",
+      "topic": "Country context",
+      "fact": "The earliest known people to live in Burundi were the Twa, a short \"pygmy\" people who remain as a minority group there. The Hutu and Tutsi people moved into the region several hundred years ago, and dominated it. Like much of Africa, Burundi then went through a period of European colonial rule. At the beginning of the twentieth century, Germany and Belgium occupied the region, and Burundi and"
+    },
+    {
+      "id": "fact_07",
+      "topic": "Country context",
+      "fact": "This ended with its independence from Belgium in 1962. In the decades since then, Burundi has known civil wars between the Hutu and Tutsi populations and genocides (much like the more notorious genocide in Rwanda to the north), and a series of political assassinations. Peace and the re-establishment of civil democracy took place in 2005 with a cease-fire and the election of former Hutu rebel"
+    },
+    {
+      "id": "fact_08",
+      "topic": "Country context",
+      "fact": "Burundi in general has a tropical highland climate, with a considerable daily temperature range in many areas. Temperature also varies considerably from one region to another, chiefly as a result of differences in altitude. The central plateau enjoys pleasantly cool weather, with an average temperature of 20 °C (68 °F). The area around Lake Tanganyika is warmer, averaging 23 °C (73 °F); the"
+    }
+  ],
+  "hotels": [
+    {
+      "id": "base_gitega",
+      "name": "Suggested base area: Gitega",
+      "neighborhood": "Gitega",
+      "tier": "Area suggestion, not a hotel listing",
+      "price_night": "Rates and availability vary by property; check providers directly.",
+      "description": "Gitega is one of the guide-listed cities to consider as a base. Compare location, transport and current reviews.",
+      "tips": "Verify current prices and availability with the property or booking provider."
+    },
+    {
+      "id": "base_bujumbura",
+      "name": "Suggested base area: Bujumbura",
+      "neighborhood": "Bujumbura",
+      "tier": "Area suggestion, not a hotel listing",
+      "price_night": "Rates and availability vary by property; check providers directly.",
+      "description": "Bujumbura is one of the guide-listed cities to consider as a base. Compare location, transport and current reviews.",
+      "tips": "Verify current prices and availability with the property or booking provider."
+    },
+    {
+      "id": "base_bururi",
+      "name": "Suggested base area: Bururi",
+      "neighborhood": "Bururi",
+      "tier": "Area suggestion, not a hotel listing",
+      "price_night": "Rates and availability vary by property; check providers directly.",
+      "description": "Bururi is one of the guide-listed cities to consider as a base. Compare location, transport and current reviews.",
+      "tips": "Verify current prices and availability with the property or booking provider."
+    }
+  ],
+  "airports": [],
+  "content_sources": [
+    {
+      "id": "wikivoyage_country",
+      "title": "Wikivoyage: Burundi country guide and revision history",
+      "publisher": "Wikivoyage contributors",
+      "url": "https://en.wikivoyage.org/wiki/Burundi",
+      "history_url": "https://en.wikivoyage.org/w/index.php?title=Burundi&action=history",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "changes_made": "Selected entries and descriptions were shortened and structured into an offline guide.",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "wikivoyage_phrasebook",
+      "title": "Wikivoyage phrasebook: Kirundi phrasebook",
+      "publisher": "Wikivoyage contributors",
+      "url": "https://en.wikivoyage.org/wiki/Kirundi_phrasebook",
+      "history_url": "https://en.wikivoyage.org/w/index.php?title=Kirundi_phrasebook&action=history",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "changes_made": "Selected phrasebook entries were shortened and structured for offline use.",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "image_gitega",
+      "title": "Wikimedia Commons image: Gitega.JPG",
+      "publisher": "Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:Gitega.JPG",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "image_lake_tanganyika",
+      "title": "Wikimedia Commons image: Lake Tanganyika.jpg",
+      "publisher": "Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:Lake_Tanganyika.jpg",
+      "checked_on": "2026-12-10"
+    }
+  ]
+}

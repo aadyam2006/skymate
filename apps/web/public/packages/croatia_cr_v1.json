@@ -1,0 +1,765 @@
+{
+  "manifest": {
+    "package_id": "croatia_cr_v1",
+    "destination_id": "croatia",
+    "name": "Croatia",
+    "country": "Croatia",
+    "region": null,
+    "coverage_scope": "country",
+    "version": 2,
+    "schema_version": "1.0.0",
+    "created_at": "2026-12-10T00:00:00Z",
+    "size_bytes": 143360,
+    "checksum_sha256": "590fd6aded02c0c7760d0889f582261ac1424d7e26e11fabc34a5a862e3a48d3",
+    "checksum_file": "croatia_cr_v1.sqlite",
+    "capabilities": {
+      "offline_fts": true,
+      "offline_maps": true,
+      "audio_phrases": false
+    },
+    "content_license": "CC BY-SA 4.0 for reused Wikivoyage text; see content_sources for attribution and history links."
+  },
+  "overview": {
+    "tagline": "Croatia: country-wide travel guide",
+    "summary": "Croatia ( Croatian : Hrvatska ) is a Mediterranean country in Southeastern Europe , and is a part of the Balkans . Much of the tourist industry is concentrated along the coast. Nautical tourism is supported by marinas, while cultural tourism relies on the appeal of medieval coastal cities and cultural events taking place during the summer. Inland areas offer agrotourism, mountain resorts, and spas. Zagreb is a significant destination, rivalling major coastal cities and resorts. Croatia has unpolluted marine areas with nature reserves and 116 Blue Flag beaches. Croatia was ranked first in Europe for swimming water quality in 2022 by the European Environmental Agency",
+    "currency": {
+      "name": "Check local currency information",
+      "code": "",
+      "symbol": "—",
+      "tipping_culture": "Tipping customs vary by service and region; check the bill and ask locally."
+    },
+    "language": "See linked country guide",
+    "timezone": "Check local time information",
+    "emergency_numbers": {},
+    "cultural_dos_and_donts": {
+      "dos": [
+        "Follow posted guidance at cultural, religious and protected sites.",
+        "Ask permission before photographing people or private places."
+      ],
+      "donts": [
+        "Do not enter sacred, protected or private areas without permission.",
+        "Check current local travel and safety guidance before setting out."
+      ]
+    }
+  },
+  "landmarks": [
+    {
+      "id": "zagreb",
+      "name": "Zagreb",
+      "category": "City in the country guide",
+      "neighborhood": "Croatia",
+      "description": "the capital, has a fine old city",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Croatia",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 45.816667,
+        "lng": 15.983333
+      },
+      "image_asset": "images/zagreb.webp",
+      "image_author": "Nick Savchenko from Kiev, Ukraine",
+      "image_license": "CC BY-SA 2.0",
+      "image_license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+      "image_source_url": "https://commons.wikimedia.org/wiki/File:Zagreb_(29255640143).jpg",
+      "image_credit": "Nick Savchenko from Kiev, Ukraine, CC BY-SA 2.0; “Zagreb (29255640143).jpg” — https://commons.wikimedia.org/wiki/File:Zagreb_(29255640143).jpg; license: https://creativecommons.org/licenses/by-sa/2.0"
+    },
+    {
+      "id": "dubrovnik",
+      "name": "Dubrovnik",
+      "category": "City in the country guide",
+      "neighborhood": "Croatia",
+      "description": "is a spectacular walled city and UNESCO World Heritage Site",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Croatia",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 42.640278,
+        "lng": 18.108333
+      }
+    },
+    {
+      "id": "osijek",
+      "name": "Osijek",
+      "category": "City in the country guide",
+      "neighborhood": "Croatia",
+      "description": "to the east is the chief city of Slavonia , with many budget flights",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Croatia",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 45.557531,
+        "lng": 18.679589
+      }
+    },
+    {
+      "id": "pula",
+      "name": "Pula",
+      "category": "City in the country guide",
+      "neighborhood": "Croatia",
+      "description": "is the main town of Istria with a well-preserved Roman amphitheatre",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Croatia",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 44.866667,
+        "lng": 13.85
+      }
+    },
+    {
+      "id": "rijeka",
+      "name": "Rijeka",
+      "category": "City in the country guide",
+      "neighborhood": "Croatia",
+      "description": "is Croatia's main port, with ferries across to Italy and to the Adriatic islands",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Croatia",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 45.316667,
+        "lng": 14.416667
+      }
+    },
+    {
+      "id": "split",
+      "name": "Split",
+      "category": "City in the country guide",
+      "neighborhood": "Croatia",
+      "description": "has an entire ancient city shoehorned into a Roman Imperial palace",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Croatia",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 43.51,
+        "lng": 16.45
+      }
+    },
+    {
+      "id": "zadar",
+      "name": "Zadar",
+      "category": "City in the country guide",
+      "neighborhood": "Croatia",
+      "description": "has a rich history and lies in a scenic area, yet is overlooked by most tourists",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Croatia",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 44.114167,
+        "lng": 15.227778
+      }
+    },
+    {
+      "id": "cres",
+      "name": "Cres",
+      "category": "Region in the country guide",
+      "neighborhood": "Croatia",
+      "description": "large and well-developed. Nearby Krk is nowadays connected to the mainland",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Croatia",
+        "region",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 44.96,
+        "lng": 14.408056
+      }
+    },
+    {
+      "id": "brac",
+      "name": "Brač",
+      "category": "Region in the country guide",
+      "neighborhood": "Croatia",
+      "description": "is a long thin island, with Supetar its main port",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Croatia",
+        "region",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 43.316667,
+        "lng": 16.633333
+      }
+    },
+    {
+      "id": "hvar",
+      "name": "Hvar",
+      "category": "Region in the country guide",
+      "neighborhood": "Croatia",
+      "description": "has a charming old port",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Croatia",
+        "region",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 43.133333,
+        "lng": 16.733333
+      }
+    },
+    {
+      "id": "korcula",
+      "name": "Korčula",
+      "category": "Region in the country guide",
+      "neighborhood": "Croatia",
+      "description": "has an attractive old town and string of little villages",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Croatia",
+        "region",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 42.95,
+        "lng": 17.116667
+      }
+    },
+    {
+      "id": "zumberak",
+      "name": "Žumberak",
+      "category": "Region in the country guide",
+      "neighborhood": "Croatia",
+      "description": "is the mountainous region between Slovenia and Croatia",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Croatia",
+        "region",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 45.7,
+        "lng": 15.46
+      }
+    }
+  ],
+  "foods": [
+    {
+      "id": "ja_sam_vegetarijanac",
+      "name": "\"Ja sam vegetarijanac.\"",
+      "category": "Local food",
+      "description": "\"I am vegetarian.\" – \"Ja sam vegetarijanac.\" IPA: [ja sam vegetarijanats]",
+      "where_to_try": "Look for \"Ja sam vegetarijanac.\" at restaurants and markets in Croatia; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "sadrzi_li_ovo_meso",
+      "name": "\"Sadrži li ovo meso?\"",
+      "category": "Local food",
+      "description": "\"Does this contain meat?\" – \"Sadrži li ovo meso?\" IPA: [sadrʒi li ovo meso]",
+      "where_to_try": "Look for \"Sadrži li ovo meso?\" at restaurants and markets in Croatia; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "molimo_vas_da_ne_koristite_zivotinjske_masti",
+      "name": "\"Molimo vas da ne koristite životinjske masti.\"",
+      "category": "Local food",
+      "description": "\"Please don't use animal fats.\" – \"Molimo vas da ne koristite životinjske masti.\" IPA: [molimo vas dane koristite ʒivotiɲske masti]",
+      "where_to_try": "Look for \"Molimo vas da ne koristite životinjske masti.\" at restaurants and markets in Croatia; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "mozete_li_molim_vas_kuhati_bez_masti",
+      "name": "\"Možete li, molim vas, kuhati bez masti?\"",
+      "category": "Local food",
+      "description": "\"Could you please cook without lard?\" – \"Možete li, molim vas, kuhati bez masti?\" IPA: [moʒete li, molim vas, kuxati bez masti]",
+      "where_to_try": "Look for \"Možete li, molim vas, kuhati bez masti?\" at restaurants and markets in Croatia; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "kulen",
+      "name": "kulen",
+      "category": "Local food",
+      "description": "Croatian cuisine is quite diverse so it is hard to say what meal is most typically Croatian. In the eastern continental regions (Slavonija and Baranja) spicy sausage such as or kulenova seka is a must try. Čobanac (\"shepherd's stew\") is a mixture of several kinds of meat with a lot of red spicy paprika. In Hrvatsko Zagorje and Central Croatia pasta filled with cheese called štrukli is a famous delicacy (it is said",
+      "where_to_try": "Look for kulen at restaurants and markets in Croatia; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "kulenova_seka",
+      "name": "kulenova seka",
+      "category": "Local food",
+      "description": "Croatian cuisine is quite diverse so it is hard to say what meal is most typically Croatian. In the eastern continental regions (Slavonija and Baranja) spicy sausage such as kulen or is a must try. Čobanac (\"shepherd's stew\") is a mixture of several kinds of meat with a lot of red spicy paprika. In Hrvatsko Zagorje and Central Croatia pasta filled with cheese called štrukli is a famous delicacy (it is said that the",
+      "where_to_try": "Look for kulenova seka at restaurants and markets in Croatia; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "cobanac",
+      "name": "Čobanac",
+      "category": "Local food",
+      "description": "Croatian cuisine is quite diverse so it is hard to say what meal is most typically Croatian. In the eastern continental regions (Slavonija and Baranja) spicy sausage such as kulen or kulenova seka is a must try. (\"shepherd's stew\") is a mixture of several kinds of meat with a lot of red spicy paprika. In Hrvatsko Zagorje and Central Croatia pasta filled with cheese called štrukli is a famous delicacy (it is said",
+      "where_to_try": "Look for Čobanac at restaurants and markets in Croatia; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "strukli",
+      "name": "štrukli",
+      "category": "Local food",
+      "description": "Croatian cuisine is quite diverse so it is hard to say what meal is most typically Croatian. In the eastern continental regions (Slavonija and Baranja) spicy sausage such as kulen or kulenova seka is a must try. Čobanac (\"shepherd's stew\") is a mixture of several kinds of meat with a lot of red spicy paprika. In Hrvatsko Zagorje and Central Croatia pasta filled with cheese called is a famous delicacy (it is said",
+      "where_to_try": "Look for štrukli at restaurants and markets in Croatia; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "purica_s_mlincima",
+      "name": "purica s mlincima",
+      "category": "Local food",
+      "description": "Croatian cuisine is quite diverse so it is hard to say what meal is most typically Croatian. In the eastern continental regions (Slavonija and Baranja) spicy sausage such as kulen or kulenova seka is a must try. Čobanac (\"shepherd's stew\") is a mixture of several kinds of meat with a lot of red spicy paprika. In Hrvatsko Zagorje and Central Croatia pasta filled with cheese called štrukli is a famous delicacy (it is",
+      "where_to_try": "Look for purica s mlincima at restaurants and markets in Croatia; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "sir_i_vrhnje",
+      "name": "Sir i vrhnje",
+      "category": "Local food",
+      "description": "Croatian cuisine is quite diverse so it is hard to say what meal is most typically Croatian. In the eastern continental regions (Slavonija and Baranja) spicy sausage such as kulen or kulenova seka is a must try. Čobanac (\"shepherd's stew\") is a mixture of several kinds of meat with a lot of red spicy paprika. In Hrvatsko Zagorje and Central Croatia pasta filled with cheese called štrukli is a famous delicacy (it is",
+      "where_to_try": "Look for Sir i vrhnje at restaurants and markets in Croatia; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "piroska",
+      "name": "piroška",
+      "category": "Local food",
+      "description": "Croatian cuisine is quite diverse so it is hard to say what meal is most typically Croatian. In the eastern continental regions (Slavonija and Baranja) spicy sausage such as kulen or kulenova seka is a must try. Čobanac (\"shepherd's stew\") is a mixture of several kinds of meat with a lot of red spicy paprika. In Hrvatsko Zagorje and Central Croatia pasta filled with cheese called štrukli is a famous delicacy (it is",
+      "where_to_try": "Look for piroška at restaurants and markets in Croatia; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "police",
+      "name": "police",
+      "category": "Local food",
+      "description": "Croatian cuisine is quite diverse so it is hard to say what meal is most typically Croatian. In the eastern continental regions (Slavonija and Baranja) spicy sausage such as kulen or kulenova seka is a must try. Čobanac (\"shepherd's stew\") is a mixture of several kinds of meat with a lot of red spicy paprika. In Hrvatsko Zagorje and Central Croatia pasta filled with cheese called štrukli is a famous delicacy (it is",
+      "where_to_try": "Look for police at restaurants and markets in Croatia; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country"
+    }
+  ],
+  "phrases": [
+    {
+      "id": "phrase_leave_me_alone",
+      "category": "Problems",
+      "english": "Leave me alone",
+      "translated": "Ostavite me na miru.",
+      "phonetic": "ohs-TAH-vee-teh meh nah MEE-roo",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_don_t_touch_me",
+      "category": "Problems",
+      "english": "Don't touch me!",
+      "translated": "Ne diraj me!",
+      "phonetic": "neh-DEE-rye meh",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_i_ll_call_the_police",
+      "category": "Problems",
+      "english": "I'll call the police",
+      "translated": "Zvat ću policiju.",
+      "phonetic": "zvaht tchoo poh-LEE-tsyoo",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_stop_thief",
+      "category": "Problems",
+      "english": "Stop! Thief!",
+      "translated": "Stanite! ( STAH-nee-teh! ) Lopov!",
+      "phonetic": "STAH-nee-teh!",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_i_need_your_help",
+      "category": "Problems",
+      "english": "I need your help",
+      "translated": "Trebam vašu pomoć.",
+      "phonetic": "TREH-bahm VAH-shoo POH-mohtch",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_it_s_an_emergency",
+      "category": "Problems",
+      "english": "It's an emergency",
+      "translated": "Hitno je.",
+      "phonetic": "HEET-noh yeh",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_i_m_lost",
+      "category": "Problems",
+      "english": "I'm lost",
+      "translated": "Izgubio [ m ] ( eez-GOO-bee-yoh ) izgubila ( eez-GOO-bee-lah )[ f ] sam se.",
+      "phonetic": "m",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_i_lost_my_bag",
+      "category": "Problems",
+      "english": "I lost my bag",
+      "translated": "Izgubio [ m ] ( eez-GOO-bee-yoh ) izgubila ( eez-GOO-bee-lah )[ f ] sam torbu.",
+      "phonetic": "m",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_i_lost_my_wallet",
+      "category": "Problems",
+      "english": "I lost my wallet",
+      "translated": "Izgubio ( eez-GOO-bee-yoh ) [ m ] izgubila ( eez-GOO-bee-lah ) [ f ] sam novčanik.",
+      "phonetic": "eez-GOO-bee-yoh",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_i_m_sick",
+      "category": "Problems",
+      "english": "I'm sick",
+      "translated": "Bolestan [ m ] ( BOH-lehs-tahn ) / bolesna ( BOH-lehs-nah )[ f ] sam.",
+      "phonetic": "m",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_i_ve_been_injured",
+      "category": "Problems",
+      "english": "I've been injured",
+      "translated": "Povrijedio [\"m\"] ( poh-vree-YEH-dyoh ) /povrijedila [\"f\"] ( poh-vree-YEH-dee-lah ) sam se.",
+      "phonetic": "poh-vree-YEH-dyoh",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_i_need_a_doctor",
+      "category": "Problems",
+      "english": "I need a doctor",
+      "translated": "Treba mi doktor.",
+      "phonetic": "TREH-bah mee DOHK-tohr",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_can_i_use_your_phone",
+      "category": "Problems",
+      "english": "Can I use your phone?",
+      "translated": "Mogu li se poslužiti telefonom?",
+      "phonetic": "MOH-goo lee seh pohs-LOO-zhee-tee teh-leh-FOH-nohm",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_1_000_000",
+      "category": "Problems",
+      "english": "1,000,000",
+      "translated": "milijun",
+      "phonetic": "MEE-lyoon",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_1_000_000_000",
+      "category": "Problems",
+      "english": "1,000,000,000",
+      "translated": "one thousand million in UK , one billion in USA : milijarda",
+      "phonetic": "mee-lee-YAHR-dah",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_1_000_000_000_000",
+      "category": "Problems",
+      "english": "1,000,000,000,000",
+      "translated": "one billion in UK , one trillion in USA : bilijun",
+      "phonetic": "bee-lee-YOON",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    }
+  ],
+  "quizzes": [
+    {
+      "id": "croatia_country_quiz_v1",
+      "title": "Croatia Places and Phrases Quiz",
+      "difficulty": "easy",
+      "questions": [
+        {
+          "id": "croatia_q01",
+          "question": "Which destination is described this way: the capital, has a fine old city",
+          "options": [
+            "Zagreb",
+            "Dubrovnik",
+            "Osijek",
+            "Pula"
+          ],
+          "correct_index": 0,
+          "explanation": "Zagreb: the capital, has a fine old city"
+        },
+        {
+          "id": "croatia_q02",
+          "question": "Which destination is described this way: is a spectacular walled city and UNESCO World Heritage Site",
+          "options": [
+            "Pula",
+            "Dubrovnik",
+            "Rijeka",
+            "Split"
+          ],
+          "correct_index": 1,
+          "explanation": "Dubrovnik: is a spectacular walled city and UNESCO World Heritage Site"
+        },
+        {
+          "id": "croatia_q03",
+          "question": "Which destination is described this way: to the east is the chief city of Slavonia , with many budget flights",
+          "options": [
+            "Pula",
+            "Split",
+            "Osijek",
+            "Zadar"
+          ],
+          "correct_index": 2,
+          "explanation": "Osijek: to the east is the chief city of Slavonia , with many budget flights"
+        },
+        {
+          "id": "croatia_q04",
+          "question": "Which destination is described this way: is the main town of Istria with a well-preserved Roman amphitheatre",
+          "options": [
+            "Rijeka",
+            "Split",
+            "Cres",
+            "Pula"
+          ],
+          "correct_index": 3,
+          "explanation": "Pula: is the main town of Istria with a well-preserved Roman amphitheatre"
+        },
+        {
+          "id": "croatia_q05",
+          "question": "Which destination is described this way: is Croatia's main port, with ferries across to Italy and to the Adriatic islands",
+          "options": [
+            "Rijeka",
+            "Split",
+            "Zadar",
+            "Cres"
+          ],
+          "correct_index": 0,
+          "explanation": "Rijeka: is Croatia's main port, with ferries across to Italy and to the Adriatic islands"
+        },
+        {
+          "id": "croatia_q06",
+          "question": "Which destination is described this way: has an entire ancient city shoehorned into a Roman Imperial palace",
+          "options": [
+            "Cres",
+            "Split",
+            "Brač",
+            "Hvar"
+          ],
+          "correct_index": 1,
+          "explanation": "Split: has an entire ancient city shoehorned into a Roman Imperial palace"
+        },
+        {
+          "id": "croatia_q07",
+          "question": "Which destination is described this way: has a rich history and lies in a scenic area, yet is overlooked by most tourists",
+          "options": [
+            "Cres",
+            "Hvar",
+            "Zadar",
+            "Korčula"
+          ],
+          "correct_index": 2,
+          "explanation": "Zadar: has a rich history and lies in a scenic area, yet is overlooked by most tourists"
+        },
+        {
+          "id": "croatia_q08",
+          "question": "Which destination is described this way: large and well-developed. Nearby Krk is nowadays connected to the mainland",
+          "options": [
+            "Brač",
+            "Hvar",
+            "Žumberak",
+            "Cres"
+          ],
+          "correct_index": 3,
+          "explanation": "Cres: large and well-developed. Nearby Krk is nowadays connected to the mainland"
+        },
+        {
+          "id": "croatia_q09",
+          "question": "Which destination is described this way: is a long thin island, with Supetar its main port",
+          "options": [
+            "Brač",
+            "Hvar",
+            "Korčula",
+            "Žumberak"
+          ],
+          "correct_index": 0,
+          "explanation": "Brač: is a long thin island, with Supetar its main port"
+        },
+        {
+          "id": "croatia_q10",
+          "question": "Which destination is described this way: has a charming old port",
+          "options": [
+            "Žumberak",
+            "Hvar",
+            "Zagreb",
+            "Dubrovnik"
+          ],
+          "correct_index": 1,
+          "explanation": "Hvar: has a charming old port"
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "id": "fact_01",
+      "topic": "Country context",
+      "fact": "The climate of Croatia is diverse. The continental part has a generally temperate continental climate, but with summers that are often very hot (average temperature: January -10°C to 5°C; August 19°C to 39°C), while mountainous areas at their highest elevation have a colder, alpine-like climate, and have the most precipitation. The coastal part has a Mediterranean climate which is on average"
+    },
+    {
+      "id": "fact_02",
+      "topic": "Country context",
+      "fact": "Croatia's geography is diverse with flat agricultural plains along the Hungarian border (Central European area), low mountains and highlands near the Adriatic coastline, and islands. There are 1,246 islands; the largest ones are Krk and Cres . The highest point is Dinara at 1,830 m"
+    },
+    {
+      "id": "fact_03",
+      "topic": "Country context",
+      "fact": "In ancient times, what is now Croatia was part of the regions of Illyria and Dalmatia. This region came under Roman control and became a province known as Illyricum from 27 BC. In the 5th century, Rome was declining and the Ostrogoths seized an opportunity to rule the area for a short period. The Avars arrived soon after, incorporating the land into the Avar Khaganate"
+    },
+    {
+      "id": "fact_04",
+      "topic": "Country context",
+      "fact": "In the early 7th century the Croats came and defeated the Avars, and formed two duchies: Croatia and Pannonia. The establishment of the Trpimirović Dynasty ca 850 strengthened the Dalmatian Croat Duchy, which together with the Pannonian principality became a kingdom in 925 under King Tomislav. The independent Croatian kingdom lasted until 1102 when Croatia, after a series of dynastic struggles"
+    },
+    {
+      "id": "fact_05",
+      "topic": "Country context",
+      "fact": "In 1918, a short-lived State of Slovenes, Croats and Serbs (carved out of south Slavic parts of Austria-Hungary) joined the Kingdom of Serbia to form the Kingdom of Serbs, Croats and Slovenes, later renamed Yugoslavia in 1929. The new state was unitarist in character, erasing all historical borders within its new territorial division, which resulted in a strong movement for more autonomy for"
+    },
+    {
+      "id": "fact_06",
+      "topic": "Country context",
+      "fact": "During the war, a strong resistance movement was formed, led by communist leader Josip Broz \"Tito\" (whose father was a Croat), which gained broad popular support. The Ustaše, which were Croat ultranationalists, collaborated with the Nazis and formed the Independent State of Croatia — a puppet state in all but name. Modelled on Nazi Nuremberg laws, the NDH in April 1941 passed legislation against"
+    },
+    {
+      "id": "fact_07",
+      "topic": "Country context",
+      "fact": "By early 1945, the Ustaše withdrew towards Zagreb with German and Cossack troops. They were overpowered and the advance of Tito's Partisan forces, joined by the Soviet Red Army, caused a mass retreat of the Ustaše towards Austria. The British Army, however, refused them entry and turned them over to the Partisan forces, starting the Bleiburg repatriations. Although NDH (1941–1945) was part of"
+    },
+    {
+      "id": "fact_08",
+      "topic": "Country context",
+      "fact": "After the end of World War II, the Constitution of 1946 made the People's Republic of Croatia and the People's Republic of Bosnia and Herzegovina two of the six constituent republics of the new Socialist Federal Republic of Yugoslavia. Communist Yugoslavia was formed with Tito becoming \"president for life\". Tito ruled with a strong hand, using political repression and secret police to quell any"
+    }
+  ],
+  "hotels": [
+    {
+      "id": "base_zagreb",
+      "name": "Suggested base area: Zagreb",
+      "neighborhood": "Zagreb",
+      "tier": "Area suggestion, not a hotel listing",
+      "price_night": "Rates and availability vary by property; check providers directly.",
+      "description": "Zagreb is one of the guide-listed cities to consider as a base. Compare location, transport and current reviews.",
+      "tips": "Verify current prices and availability with the property or booking provider."
+    },
+    {
+      "id": "base_dubrovnik",
+      "name": "Suggested base area: Dubrovnik",
+      "neighborhood": "Dubrovnik",
+      "tier": "Area suggestion, not a hotel listing",
+      "price_night": "Rates and availability vary by property; check providers directly.",
+      "description": "Dubrovnik is one of the guide-listed cities to consider as a base. Compare location, transport and current reviews.",
+      "tips": "Verify current prices and availability with the property or booking provider."
+    },
+    {
+      "id": "base_osijek",
+      "name": "Suggested base area: Osijek",
+      "neighborhood": "Osijek",
+      "tier": "Area suggestion, not a hotel listing",
+      "price_night": "Rates and availability vary by property; check providers directly.",
+      "description": "Osijek is one of the guide-listed cities to consider as a base. Compare location, transport and current reviews.",
+      "tips": "Verify current prices and availability with the property or booking provider."
+    }
+  ],
+  "airports": [],
+  "content_sources": [
+    {
+      "id": "wikivoyage_country",
+      "title": "Wikivoyage: Croatia country guide and revision history",
+      "publisher": "Wikivoyage contributors",
+      "url": "https://en.wikivoyage.org/wiki/Croatia",
+      "history_url": "https://en.wikivoyage.org/w/index.php?title=Croatia&action=history",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "changes_made": "Selected entries and descriptions were shortened and structured into an offline guide.",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "wikivoyage_phrasebook",
+      "title": "Wikivoyage phrasebook: Croatian phrasebook",
+      "publisher": "Wikivoyage contributors",
+      "url": "https://en.wikivoyage.org/wiki/Croatian_phrasebook",
+      "history_url": "https://en.wikivoyage.org/w/index.php?title=Croatian_phrasebook&action=history",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "changes_made": "Selected phrasebook entries were shortened and structured for offline use.",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "image_zagreb",
+      "title": "Wikimedia Commons image: Zagreb (29255640143).jpg",
+      "publisher": "Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:Zagreb_(29255640143).jpg",
+      "checked_on": "2026-12-10"
+    }
+  ]
+}

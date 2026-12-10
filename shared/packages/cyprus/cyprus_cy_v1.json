@@ -1,0 +1,716 @@
+{
+  "manifest": {
+    "package_id": "cyprus_cy_v1",
+    "destination_id": "cyprus",
+    "name": "Cyprus",
+    "country": "Cyprus",
+    "region": null,
+    "coverage_scope": "country",
+    "version": 2,
+    "schema_version": "1.0.0",
+    "created_at": "2026-12-10T00:00:00Z",
+    "size_bytes": 135168,
+    "checksum_sha256": "00e44508e2caceba14862f09079f9f366cc116241a292b7d88652b7406809b4b",
+    "checksum_file": "cyprus_cy_v1.sqlite",
+    "capabilities": {
+      "offline_fts": true,
+      "offline_maps": true,
+      "audio_phrases": false
+    },
+    "content_license": "CC BY-SA 4.0 for reused Wikivoyage text; see content_sources for attribution and history links."
+  },
+  "overview": {
+    "tagline": "Cyprus: country-wide travel guide",
+    "summary": "Cyprus ( Greek : Κύπρος , Turkish : Kıbrıs ) is an island in the eastern Mediterranean Sea , south of Turkey . It is one of the world’s oldest civilisations, with a history of over 11,000 years. Cyprus offers lots of archaeological sites, hiking trails through cedar forests, kilometres and kilometres of gorgeous beaches, and 300 days of sun a year",
+    "currency": {
+      "name": "Check local currency information",
+      "code": "",
+      "symbol": "—",
+      "tipping_culture": "Tipping customs vary by service and region; check the bill and ask locally."
+    },
+    "language": "See linked country guide",
+    "timezone": "Check local time information",
+    "emergency_numbers": {},
+    "cultural_dos_and_donts": {
+      "dos": [
+        "Cypriots are generally direct communicators . They are generally comfortable with expressing their opinions openly and clearly. Further, Cypriots often take their time when speaking and can draw out conversations",
+        "Show respect to the elderly and authority figures; do not yawn in front of them, do not use foul language in front of them, and do not do anything that would make them feel challenged",
+        "Cypriots place a huge emphasis on family values. Be mindful of that when conversing with Cypriots",
+        "It is common for Cypriots to ask you direct personal questions . Cypriots do this to get to know you better"
+      ],
+      "donts": [
+        "Cypriots value transparency and loyalty. Don't promise something if you don't plan on following through with it. Don't say something if you don't mean it. Don't say \"next time\" if there isn't going to be a \"next time\"",
+        "Try to demonstrate that you're dependable. If a Cypriot asks you for a favour, try to follow through with it",
+        "Try to be as honest as possible with Cypriots. Indirectness and wishy-washiness aren't appreciated in Cyprus. Remember: to Cypriots, their word is their bond and they will hold you to the same standard",
+        "Try to demonstrate interest in the people around you. You can easily make a friend or two by doing this"
+      ]
+    }
+  },
+  "landmarks": [
+    {
+      "id": "nicosia",
+      "name": "Nicosia",
+      "category": "City in the country guide",
+      "neighborhood": "Cyprus",
+      "description": "(Greek: Λευκωσία Lefkosia ; Turkish: Lefkoşa ) – the divided capital",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Cyprus",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 35.166667,
+        "lng": 33.366667
+      },
+      "image_asset": "images/nicosia.webp",
+      "image_author": "G-Lignum",
+      "image_license": "CC BY-SA 4.0",
+      "image_license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "image_source_url": "https://commons.wikimedia.org/wiki/File:Nicosia_downtown.jpg",
+      "image_credit": "G-Lignum, CC BY-SA 4.0; “Nicosia downtown.jpg” — https://commons.wikimedia.org/wiki/File:Nicosia_downtown.jpg; license: https://creativecommons.org/licenses/by-sa/4.0"
+    },
+    {
+      "id": "ayia_napa",
+      "name": "Ayia Napa",
+      "category": "City in the country guide",
+      "neighborhood": "Cyprus",
+      "description": "(Greek: Αγία Νάπα Agia Napa ; Turkish: Aya Napa) – in the far east of the Republic, considered by many to be the main party town of Cyprus",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Cyprus",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 34.98,
+        "lng": 34.0
+      }
+    },
+    {
+      "id": "larnaca",
+      "name": "Larnaca",
+      "category": "City in the country guide",
+      "neighborhood": "Cyprus",
+      "description": "(Greek: Λάρνακα Larnaka ; Turkish: İskele )",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Cyprus",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 34.916667,
+        "lng": 33.633333
+      }
+    },
+    {
+      "id": "limassol",
+      "name": "Limassol",
+      "category": "City in the country guide",
+      "neighborhood": "Cyprus",
+      "description": "(Greek: Λεμεσός Lemesos ; Turkish: Limasol or Leymosun )",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Cyprus",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 34.666667,
+        "lng": 33.033333
+      }
+    },
+    {
+      "id": "paphos",
+      "name": "Paphos",
+      "category": "City in the country guide",
+      "neighborhood": "Cyprus",
+      "description": "(Greek: Πάφος Pafos ; Turkish: Baf )",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Cyprus",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 34.766667,
+        "lng": 32.416667
+      }
+    },
+    {
+      "id": "akamas_peninsula",
+      "name": "Akamas Peninsula",
+      "category": "Region in the country guide",
+      "neighborhood": "Cyprus",
+      "description": "(Greek: Ακάμας, Turkish: Akama )",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Cyprus",
+        "region",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 35.04,
+        "lng": 32.32
+      }
+    },
+    {
+      "id": "troodos_mountains",
+      "name": "Troodos Mountains",
+      "category": "Region in the country guide",
+      "neighborhood": "Cyprus",
+      "description": "(Greek: Τρόοδος, Turkish: Trodos Dağları )",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Cyprus",
+        "region",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 34.916667,
+        "lng": 32.833333
+      }
+    },
+    {
+      "id": "lefkara",
+      "name": "Lefkara",
+      "category": "Region in the country guide",
+      "neighborhood": "Cyprus",
+      "description": "(Greek: Λεύκαρα) – The Lace village, in the foothills of the Troodos Mountains, a charming little town with lots of character, in the heart of Cyprus",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Cyprus",
+        "region",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 34.866667,
+        "lng": 33.306944
+      }
+    },
+    {
+      "id": "khirokitia",
+      "name": "Khirokitia",
+      "category": "Region in the country guide",
+      "neighborhood": "Cyprus",
+      "description": "(Greek:Χοιροκοιτία) – A world heritage listed archaeological site from the Neolithic age",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Cyprus",
+        "region",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 34.796725,
+        "lng": 33.343719
+      }
+    },
+    {
+      "id": "northern_cyprus",
+      "name": "Northern Cyprus",
+      "category": "Region in the country guide",
+      "neighborhood": "Cyprus",
+      "description": "Cyprus is divided into 6 provinces, each named after its provincial capital. Since 1974 after an invasion, the whole of Kyrenia province, most of Famagusta province, and the northern portion of Nicosia province have been under Turkish military control. The Turkish Republic of Northern Cyprus administers those areas. The Republic of Cyprus administers the following provinces",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Cyprus",
+        "region",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "world_heritage_listed",
+      "name": "world heritage listed",
+      "category": "Sight in the country guide",
+      "neighborhood": "Cyprus",
+      "description": "4 Khirokitia (Greek:Χοιροκοιτία) – A world heritage listed archaeological site from the Neolithic age",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Cyprus",
+        "sight",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "french",
+      "name": "French",
+      "category": "Sight in the country guide",
+      "neighborhood": "Cyprus",
+      "description": "Hamam Omerye in Nicosia is a 14th-century building restored to operate again as a hammam for all to enjoy, relax and rejuvenate. Dating back to French rule and located in the heart of Nicosia's old town is Hamam Omerye, a working example of Cyprus' rich culture and diversity, stone struggle, yet sense of freedom and flexibility. The site's history dates back to the 14th century, when it stood as an Augustinian",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Cyprus",
+        "sight",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country"
+    }
+  ],
+  "foods": [
+    {
+      "id": "meze",
+      "name": "meze",
+      "category": "Local food",
+      "description": "Cypriot meze (appetizers akin to Spanish tapas ) are an art form, and some restaurants serve nothing but. Meze are available in a meat variety or fish variety but quite often come as a mixed batch, which is rather pleasing",
+      "where_to_try": "Look for meze at restaurants and markets in Cyprus; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country",
+      "image_asset": "images/meze.webp",
+      "image_author": "Wikimedia Commons contributor",
+      "image_license": "CC BY-SA 2.0 de",
+      "image_license_url": "https://creativecommons.org/licenses/by-sa/2.0/de/deed.en",
+      "image_source_url": "https://commons.wikimedia.org/wiki/File:Meze.jpg",
+      "image_credit": "Wikimedia Commons contributor, CC BY-SA 2.0 de; “Meze.jpg” — https://commons.wikimedia.org/wiki/File:Meze.jpg; license: https://creativecommons.org/licenses/by-sa/2.0/de/deed.en"
+    },
+    {
+      "id": "kleftiko",
+      "name": "Kleftiko",
+      "category": "Local food",
+      "description": "roasted lamb with flavours of herbs and lemon",
+      "where_to_try": "Look for Kleftiko at restaurants and markets in Cyprus; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "taramosalata",
+      "name": "Taramosalata",
+      "category": "Local food",
+      "description": "is traditionally made out of taramas , the salted roe of the cod or carp. The roe is either mixed with bread crumbs or mashed potatoes. Parsley, onion, lemon juice, olive oil and vinegar are added and it is seasoned with salt and pepper",
+      "where_to_try": "Look for Taramosalata at restaurants and markets in Cyprus; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "tapas",
+      "name": "tapas",
+      "category": "Local food",
+      "description": "Cypriot meze (appetizers akin to Spanish ) are an art form, and some restaurants serve nothing but. Meze are available in a meat variety or fish variety but quite often come as a mixed batch, which is rather pleasing",
+      "where_to_try": "Look for tapas at restaurants and markets in Cyprus; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "taramas",
+      "name": "taramas",
+      "category": "Local food",
+      "description": "Taramosalata is traditionally made out of , the salted roe of the cod or carp. The roe is either mixed with bread crumbs or mashed potatoes. Parsley, onion, lemon juice, olive oil and vinegar are added and it is seasoned with salt and pepper",
+      "where_to_try": "Look for taramas at restaurants and markets in Cyprus; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "tahini",
+      "name": "Tahini",
+      "category": "Local food",
+      "description": "Tahini is listed among foods in this country travel guide. Ask about ingredients and preparation locally",
+      "where_to_try": "Look for Tahini at restaurants and markets in Cyprus; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country"
+    }
+  ],
+  "phrases": [
+    {
+      "id": "phrase_leave_me_alone",
+      "category": "Problems",
+      "english": "Leave me alone",
+      "translated": "Αφήστε με ήσυχο (male)/ ήσυχη (female).",
+      "phonetic": "a-FIS-te me EE-si-kho / EE-si-khee",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_don_t_touch_me",
+      "category": "Problems",
+      "english": "Don't touch me!",
+      "translated": "Μην με αγγίζεις!",
+      "phonetic": "meen meh ang-GEEH-zees",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_i_ll_call_the_police",
+      "category": "Problems",
+      "english": "I'll call the police",
+      "translated": "Θα καλέσω την αστυνομία.",
+      "phonetic": "Tha kah-LEH-soh teen ah-stih-noh-MIH-ah",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_stop_thief",
+      "category": "Problems",
+      "english": "Stop! Thief!",
+      "translated": "Σταματήστε τον κλέφτη!",
+      "phonetic": "Stah-mah-TIH-steh ton KLEH-ftee!",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_i_need_your_help",
+      "category": "Problems",
+      "english": "I need your help",
+      "translated": "Χρειάζομαι την βοήθειά σας.",
+      "phonetic": "hreeh-AH-zoh-meh teen voh-EEH-thih-AH sas",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_it_s_an_emergency",
+      "category": "Problems",
+      "english": "It's an emergency",
+      "translated": "Είναι επείγον.",
+      "phonetic": "EEH-neh eh-PEEH-ghon",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_i_m_lost",
+      "category": "Problems",
+      "english": "I'm lost",
+      "translated": "Έχω χαθεί.",
+      "phonetic": "EH-hoh hah-THEEH",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_i_lost_my_bag",
+      "category": "Problems",
+      "english": "I lost my bag",
+      "translated": "Έχασα την τσάντα μου.",
+      "phonetic": "EH-hah-sah teen TSAHN-dah mooh",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_i_lost_my_wallet",
+      "category": "Problems",
+      "english": "I lost my wallet",
+      "translated": "Έχασα το πορτοφόλι μου.",
+      "phonetic": "EH-hah-sah toh por-toh-FOH-leeh mooh",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_i_m_sick",
+      "category": "Problems",
+      "english": "I'm sick",
+      "translated": "Είμαι άρρωστος/τη .",
+      "phonetic": "EE-me hah-ROHS-tos/tee",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_i_ve_been_injured",
+      "category": "Problems",
+      "english": "I've been injured",
+      "translated": "Είμαι τραυματισμένος/νη.",
+      "phonetic": "EEH-meh trav-mah-tees-MEH-nos/nee",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_i_need_a_doctor",
+      "category": "Problems",
+      "english": "I need a doctor",
+      "translated": "Χρειάζομαι γιατρό.",
+      "phonetic": "hree-AH-zoh-meh yiah-TROH",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_can_i_use_your_phone",
+      "category": "Problems",
+      "english": "Can I use your phone?",
+      "translated": "Μπορώ να χρησιμοποιήσω το τηλέφωνό σας;",
+      "phonetic": "mboh-ROH nah khree-see-moh-pee-EEH-soh toh tee-LEH-foh-NOH sahs?",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_10_000",
+      "category": "Problems",
+      "english": "10,000",
+      "translated": "δέκα χιλιάδες",
+      "phonetic": "DHEH-kah khee-lyAH-dhes",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_1_000_000",
+      "category": "Problems",
+      "english": "1,000,000",
+      "translated": "ένα εκατομμύριο",
+      "phonetic": "EH-nah eh-kah-to-MEE-ryoh",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_number_train_bus_etc",
+      "category": "Problems",
+      "english": "number _____ ( train, bus, etc. )",
+      "translated": "αριθμός _____",
+      "phonetic": "ah-rith-MOS",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    }
+  ],
+  "quizzes": [
+    {
+      "id": "cyprus_country_quiz_v1",
+      "title": "Cyprus Places and Phrases Quiz",
+      "difficulty": "easy",
+      "questions": [
+        {
+          "id": "cyprus_q01",
+          "question": "Which destination is described this way: (Greek: Λευκωσία Lefkosia ; Turkish: Lefkoşa ) – the divided capital",
+          "options": [
+            "Nicosia",
+            "Ayia Napa",
+            "Larnaca",
+            "Limassol"
+          ],
+          "correct_index": 0,
+          "explanation": "Nicosia: (Greek: Λευκωσία Lefkosia ; Turkish: Lefkoşa ) – the divided capital"
+        },
+        {
+          "id": "cyprus_q02",
+          "question": "Which destination is described this way: (Greek: Αγία Νάπα Agia Napa ; Turkish: Aya Napa) – in the far east of the Republic, considered by many to be the main party town of Cyprus",
+          "options": [
+            "Limassol",
+            "Ayia Napa",
+            "Paphos",
+            "Akamas Peninsula"
+          ],
+          "correct_index": 1,
+          "explanation": "Ayia Napa: (Greek: Αγία Νάπα Agia Napa ; Turkish: Aya Napa) – in the far east of the Republic, considered by many to be the main party town of Cyprus"
+        },
+        {
+          "id": "cyprus_q03",
+          "question": "Which destination is described this way: (Greek: Λάρνακα Larnaka ; Turkish: İskele )",
+          "options": [
+            "Limassol",
+            "Akamas Peninsula",
+            "Larnaca",
+            "Troodos Mountains"
+          ],
+          "correct_index": 2,
+          "explanation": "Larnaca: (Greek: Λάρνακα Larnaka ; Turkish: İskele )"
+        },
+        {
+          "id": "cyprus_q04",
+          "question": "Which destination is described this way: (Greek: Λεμεσός Lemesos ; Turkish: Limasol or Leymosun )",
+          "options": [
+            "Paphos",
+            "Akamas Peninsula",
+            "Lefkara",
+            "Limassol"
+          ],
+          "correct_index": 3,
+          "explanation": "Limassol: (Greek: Λεμεσός Lemesos ; Turkish: Limasol or Leymosun )"
+        },
+        {
+          "id": "cyprus_q05",
+          "question": "Which destination is described this way: (Greek: Πάφος Pafos ; Turkish: Baf )",
+          "options": [
+            "Paphos",
+            "Akamas Peninsula",
+            "Troodos Mountains",
+            "Lefkara"
+          ],
+          "correct_index": 0,
+          "explanation": "Paphos: (Greek: Πάφος Pafos ; Turkish: Baf )"
+        },
+        {
+          "id": "cyprus_q06",
+          "question": "Which destination is described this way: (Greek: Ακάμας, Turkish: Akama )",
+          "options": [
+            "Lefkara",
+            "Akamas Peninsula",
+            "Khirokitia",
+            "Northern Cyprus"
+          ],
+          "correct_index": 1,
+          "explanation": "Akamas Peninsula: (Greek: Ακάμας, Turkish: Akama )"
+        },
+        {
+          "id": "cyprus_q07",
+          "question": "Which destination is described this way: (Greek: Τρόοδος, Turkish: Trodos Dağları )",
+          "options": [
+            "Lefkara",
+            "Northern Cyprus",
+            "Troodos Mountains",
+            "world heritage listed"
+          ],
+          "correct_index": 2,
+          "explanation": "Troodos Mountains: (Greek: Τρόοδος, Turkish: Trodos Dağları )"
+        },
+        {
+          "id": "cyprus_q08",
+          "question": "Which destination is described this way: (Greek: Λεύκαρα) – The Lace village, in the foothills of the Troodos Mountains, a charming little town with lots of character, in the heart of Cyprus",
+          "options": [
+            "Khirokitia",
+            "Northern Cyprus",
+            "French",
+            "Lefkara"
+          ],
+          "correct_index": 3,
+          "explanation": "Lefkara: (Greek: Λεύκαρα) – The Lace village, in the foothills of the Troodos Mountains, a charming little town with lots of character, in the heart of Cyprus"
+        },
+        {
+          "id": "cyprus_q09",
+          "question": "Which destination is described this way: (Greek:Χοιροκοιτία) – A world heritage listed archaeological site from the Neolithic age",
+          "options": [
+            "Khirokitia",
+            "Northern Cyprus",
+            "world heritage listed",
+            "French"
+          ],
+          "correct_index": 0,
+          "explanation": "Khirokitia: (Greek:Χοιροκοιτία) – A world heritage listed archaeological site from the Neolithic age"
+        },
+        {
+          "id": "cyprus_q10",
+          "question": "Which destination is described this way: Cyprus is divided into 6 provinces, each named after its provincial capital. Since 1974 after an invasion, the whole of Kyrenia province, most of Famagusta province, and the northern portion of Nicosia province have been under Turkish military control. The Turkish Republic of Northern Cyprus administers those areas. The Republic of Cyprus administers the following provinces",
+          "options": [
+            "French",
+            "Northern Cyprus",
+            "Nicosia",
+            "Ayia Napa"
+          ],
+          "correct_index": 1,
+          "explanation": "Northern Cyprus: Cyprus is divided into 6 provinces, each named after its provincial capital. Since 1974 after an invasion, the whole of Kyrenia province, most of Famagusta province, and the northern portion of Nicosia province have been under Turkish military control. The Turkish Republic of Northern Cyprus administers those areas. The Republic of Cyprus administers the following provinces"
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "id": "fact_01",
+      "topic": "Country context",
+      "fact": "Cyprus has a complex political history that has left a lasting impact on the island"
+    },
+    {
+      "id": "fact_02",
+      "topic": "Country context",
+      "fact": "After gaining independence from the United Kingdom in 1960, the Cypriot Constitution was created to ensure power-sharing between the Greek Cypriot majority and the Turkish Cypriot minority. However, tensions between the two groups escalated in 1974 when Greece and Turkey became involved in the conflict. As a result, Turkey ended up occupying 40% of the island, resulting in the establishment of"
+    },
+    {
+      "id": "fact_03",
+      "topic": "Country context",
+      "fact": "The TRNC is recognised only by Turkey, while all other governments and the United Nations recognise only the government of the Republic of Cyprus over the whole island. In order to maintain peace, the UN operates a peacekeeping force and a narrow buffer zone between the two Cypriot ethnic groups"
+    },
+    {
+      "id": "fact_04",
+      "topic": "Country context",
+      "fact": "Whilst hostilities have been absent for some time, the island remains divided. However, the involvement of the European Union has led to increased efforts towards reunification between the two sides"
+    },
+    {
+      "id": "fact_05",
+      "topic": "Country context",
+      "fact": "Subtropical Mediterranean with hot, dry summers and cool, wet winters in the lowlands. Continental with warm, dry summers and cold, snowy winters in the mountains"
+    },
+    {
+      "id": "fact_06",
+      "topic": "Country context",
+      "fact": "Central plain with mountains to north and south (often used for skiing); scattered but significant plains along southern coast"
+    },
+    {
+      "id": "fact_07",
+      "topic": "Country context",
+      "fact": "The two major ethnic groups in Cyprus are Greeks and Turks"
+    },
+    {
+      "id": "fact_08",
+      "topic": "Country context",
+      "fact": "The majority of Cypriots are Greek Cypriots, who have long controlled Cyprus's political, economic, and cultural sectors. Greek Cypriot culture is distinguished by a rich culinary legacy as well as a thriving music and dance scene. The majority of Greek Cypriots are Orthodox Christians"
+    }
+  ],
+  "hotels": [
+    {
+      "id": "base_nicosia",
+      "name": "Suggested base area: Nicosia",
+      "neighborhood": "Nicosia",
+      "tier": "Area suggestion, not a hotel listing",
+      "price_night": "Rates and availability vary by property; check providers directly.",
+      "description": "Nicosia is one of the guide-listed cities to consider as a base. Compare location, transport and current reviews.",
+      "tips": "Verify current prices and availability with the property or booking provider."
+    },
+    {
+      "id": "base_ayia_napa",
+      "name": "Suggested base area: Ayia Napa",
+      "neighborhood": "Ayia Napa",
+      "tier": "Area suggestion, not a hotel listing",
+      "price_night": "Rates and availability vary by property; check providers directly.",
+      "description": "Ayia Napa is one of the guide-listed cities to consider as a base. Compare location, transport and current reviews.",
+      "tips": "Verify current prices and availability with the property or booking provider."
+    },
+    {
+      "id": "base_larnaca",
+      "name": "Suggested base area: Larnaca",
+      "neighborhood": "Larnaca",
+      "tier": "Area suggestion, not a hotel listing",
+      "price_night": "Rates and availability vary by property; check providers directly.",
+      "description": "Larnaca is one of the guide-listed cities to consider as a base. Compare location, transport and current reviews.",
+      "tips": "Verify current prices and availability with the property or booking provider."
+    }
+  ],
+  "airports": [],
+  "content_sources": [
+    {
+      "id": "wikivoyage_country",
+      "title": "Wikivoyage: Cyprus country guide and revision history",
+      "publisher": "Wikivoyage contributors",
+      "url": "https://en.wikivoyage.org/wiki/Cyprus",
+      "history_url": "https://en.wikivoyage.org/w/index.php?title=Cyprus&action=history",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "changes_made": "Selected entries and descriptions were shortened and structured into an offline guide.",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "wikivoyage_phrasebook",
+      "title": "Wikivoyage phrasebook: Greek phrasebook",
+      "publisher": "Wikivoyage contributors",
+      "url": "https://en.wikivoyage.org/wiki/Greek_phrasebook",
+      "history_url": "https://en.wikivoyage.org/w/index.php?title=Greek_phrasebook&action=history",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "changes_made": "Selected phrasebook entries were shortened and structured for offline use.",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "image_nicosia",
+      "title": "Wikimedia Commons image: Nicosia downtown.jpg",
+      "publisher": "Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:Nicosia_downtown.jpg",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "image_meze",
+      "title": "Wikimedia Commons image: Meze.jpg",
+      "publisher": "Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:Meze.jpg",
+      "checked_on": "2026-12-10"
+    }
+  ]
+}

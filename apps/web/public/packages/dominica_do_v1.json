@@ -1,0 +1,566 @@
+{
+  "manifest": {
+    "package_id": "dominica_do_v1",
+    "destination_id": "dominica",
+    "name": "Dominica",
+    "country": "Dominica",
+    "region": null,
+    "coverage_scope": "country",
+    "version": 2,
+    "schema_version": "1.0.0",
+    "created_at": "2026-12-10T00:00:00Z",
+    "size_bytes": 135168,
+    "checksum_sha256": "7f669bde272200ef556f55c3e479e4ca855190fe1ae3e7c24fb2b5625e021e36",
+    "checksum_file": "dominica_do_v1.sqlite",
+    "capabilities": {
+      "offline_fts": true,
+      "offline_maps": true,
+      "audio_phrases": false
+    },
+    "content_license": "CC BY-SA 4.0 for reused Wikivoyage text; see content_sources for attribution and history links."
+  },
+  "overview": {
+    "tagline": "Dominica: country-wide travel guide",
+    "summary": "Dominica is a Caribbean island country. It is referred to as the \"Nature Island of the Caribbean\" due to its spectacular, lush, and varied flora and fauna, which are protected by an extensive national park system. The most mountainous island of the Lesser Antilles, its volcanic peaks are cones of lava craters and include Boiling Lake, the second-largest thermally active lake in the world",
+    "currency": {
+      "name": "Check local currency information",
+      "code": "",
+      "symbol": "—",
+      "tipping_culture": "Tipping customs vary by service and region; check the bill and ask locally."
+    },
+    "language": "See linked country guide",
+    "timezone": "Check local time information",
+    "emergency_numbers": {},
+    "cultural_dos_and_donts": {
+      "dos": [
+        "Follow posted guidance at cultural, religious and protected sites.",
+        "Ask permission before photographing people or private places."
+      ],
+      "donts": [
+        "Do not enter sacred, protected or private areas without permission.",
+        "Check current local travel and safety guidance before setting out."
+      ]
+    }
+  },
+  "landmarks": [
+    {
+      "id": "roseau",
+      "name": "Roseau",
+      "category": "City in the country guide",
+      "neighborhood": "Dominica",
+      "description": "Capital",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Dominica",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 15.3,
+        "lng": -61.383333
+      },
+      "image_asset": "images/roseau.webp",
+      "image_author": "McCIrishman",
+      "image_license": "CC BY 4.0",
+      "image_license_url": "https://creativecommons.org/licenses/by/4.0",
+      "image_source_url": "https://commons.wikimedia.org/wiki/File:Roseau_Memorial_Arena.jpg",
+      "image_credit": "McCIrishman, CC BY 4.0; “Roseau Memorial Arena.jpg” — https://commons.wikimedia.org/wiki/File:Roseau_Memorial_Arena.jpg; license: https://creativecommons.org/licenses/by/4.0"
+    },
+    {
+      "id": "portsmouth",
+      "name": "Portsmouth",
+      "category": "City in the country guide",
+      "neighborhood": "Dominica",
+      "description": "The second largest town in Dominica. Ross University, a large American medical school was situated nearby but moved to Barbados after Hurricane Maria in 2017 and has not yet returned",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Dominica",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 15.573611,
+        "lng": -61.459722
+      }
+    },
+    {
+      "id": "scott_s_head",
+      "name": "Scott's Head",
+      "category": "City in the country guide",
+      "neighborhood": "Dominica",
+      "description": "Beautiful village at the end of the road on the southwest corner. Scott's Head wraps around the lip of a gently curved bay that happens to be the ancient crater of a volcano. Luckily for divers you can bring your own snorkel or scuba gear and walk out and admire what remains, a 160 meter deep coral lined hole that stretches for hundreds of meters. Several quaint shacks serve decent fare for decent prices. Villagers",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Dominica",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 15.2125,
+        "lng": -61.366667
+      }
+    },
+    {
+      "id": "calibishie",
+      "name": "Calibishie",
+      "category": "City in the country guide",
+      "neighborhood": "Dominica",
+      "description": "Stretching from the rugged mountains of Pennville, through the picturesque fishing village of Calibishie to the crashing surf of the Marigot beaches, the Calibishie Coast is one of the few areas in the world where you can travel from the seashore to the littoral forest to the rain forest in little more than a mile. Experience palm-fringed beaches, freshwater rivers with secluded bathing pools, tumbling waterfalls",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Dominica",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 15.567,
+        "lng": -61.317
+      }
+    },
+    {
+      "id": "st_joseph",
+      "name": "St. Joseph",
+      "category": "City in the country guide",
+      "neighborhood": "Dominica",
+      "description": "Situated halfway up Dominica's West Coast, St. Joseph is one of the more urbanised villages on the island. Historically called \"Senjo,\" the village is known for its fishing, cricket playing and vibrant festivals. While not typically on the tourist trail, it is near the popular Mero Beach and Layou River. St. Joseph was featured in the 1988 Demi Moore movie, The Seventh Sign",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Dominica",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 15.406944,
+        "lng": -61.425
+      }
+    },
+    {
+      "id": "marigot_dominica",
+      "name": "Marigot (Dominica)",
+      "category": "Region in the country guide",
+      "neighborhood": "Dominica",
+      "description": "Melville Hall",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Dominica",
+        "region",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 15.533333,
+        "lng": -61.3
+      }
+    },
+    {
+      "id": "morne_trois_pitons_national_park",
+      "name": "Morne Trois Pitons National Park",
+      "category": "Region in the country guide",
+      "neighborhood": "Dominica",
+      "description": "A UNESCO World Heritage Site , it contains many attractions such as the Boiling Lake, the Freshwater Lake, Boeri Lake and Middleham Falls. Boiling Lake is a 12-mile round trip hike (8 hours), very steep mostly on steps and switchbacks. A guide is recommended for inexperienced back country hikers, the terrain is rough especially when wet (which it almost always is). The trail is well marked most of the way. The trail",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Dominica",
+        "region",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 15.266667,
+        "lng": -61.283333
+      }
+    },
+    {
+      "id": "hampstead_dominica",
+      "name": "Hampstead (Dominica)",
+      "category": "Sight in the country guide",
+      "neighborhood": "Dominica",
+      "description": "Hampstead (Dominica) is listed in the country guide. Check local visitor information for current access and transport details.",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Dominica",
+        "sight",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "unesco_world_heritage_site",
+      "name": "UNESCO World Heritage Site",
+      "category": "Sight in the country guide",
+      "neighborhood": "Dominica",
+      "description": "2 Morne Trois Pitons National Park — A UNESCO World Heritage Site , it contains many attractions such as the Boiling Lake, the Freshwater Lake, Boeri Lake and Middleham Falls. Boiling Lake is a 12-mile round trip hike (8 hours), very steep mostly on steps and switchbacks. A guide is recommended for inexperienced back country hikers, the terrain is rough especially when wet (which it almost always is). The trail is",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Dominica",
+        "sight",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country"
+    }
+  ],
+  "foods": [],
+  "phrases": [
+    {
+      "id": "phrase_a_a_a",
+      "category": "Travel basics",
+      "english": "a, à, â",
+      "translated": "like f a ther (U.S. English) or c a t (UK English); ( IPA : a ). In Quebec French, sometimes more like \"aw\" as in the standard UK pronunciation of n o t",
+      "phonetic": " IPA : ɔ ",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_e_ai_er_es_ez_et",
+      "category": "Travel basics",
+      "english": "é, ai, -er, -es, -ez, -et",
+      "translated": "similar to d ay but shorter",
+      "phonetic": " IPA : e ",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_e_e",
+      "category": "Travel basics",
+      "english": "è, ê",
+      "translated": "more open, like s e t ( IPA : ɛ ). Sometimes diphthongised in Quebec French",
+      "phonetic": " IPA : ɛɪ̯ ",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_i_i",
+      "category": "Travel basics",
+      "english": "i, î",
+      "translated": "like s ee , but shorter and tenser",
+      "phonetic": " IPA : i ",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_o_o_au_eau",
+      "category": "Travel basics",
+      "english": "o, ô, au, eau",
+      "translated": "generally like b oa t",
+      "phonetic": " IPA : o ",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_l_ll",
+      "category": "Travel basics",
+      "english": "l, ll",
+      "translated": "light L (higher-pitched, non-dental), like British l ight ( IPA : l ); some exceptions for \"ll\" in the combination \"ille\" (sometimes pronounced ee-yuh, IPA : j ), or in \"guillotine\"",
+      "phonetic": "sometimes pronounced ee-yuh, IPA : j ",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_q_u",
+      "category": "Travel basics",
+      "english": "q(u)",
+      "translated": "most of the time k, like qu ick only in loanwords",
+      "phonetic": "most of the time k, like qu ick only in loanwords",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_t_th",
+      "category": "Travel basics",
+      "english": "t, th",
+      "translated": "like s t ill but pronounced with the tongue touching the teeth ( IPA : t̪ ); in Quebec, like ca ts ( IPA : t͡s ) when before \"i\" or \"y\"; like the second pronunciation of c in tion",
+      "phonetic": "tion",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_an_en_em",
+      "category": "Travel basics",
+      "english": "an, en, em",
+      "translated": "nasal a ( IPA : ɑ̃ ). Not always pronounced as a nasal, especially if the n or m is doubled: Emmanuel is pronounced as a normal \"emm\" sound",
+      "phonetic": "Emmanuel",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_in_ain",
+      "category": "Travel basics",
+      "english": "in, ain",
+      "translated": "nasal è",
+      "phonetic": " IPA : ɛ̃ ",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_ai_ail",
+      "category": "Travel basics",
+      "english": "aï, ail",
+      "translated": "like the English pronoun I",
+      "phonetic": " IPA : aj ",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_ay_ei",
+      "category": "Travel basics",
+      "english": "ay, éi",
+      "translated": "é and i smooshed together",
+      "phonetic": "é",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_opening_hours",
+      "category": "Basics",
+      "english": "OPENING HOURS",
+      "translated": "Horaires d'ouverture",
+      "phonetic": "Oh-RAIR doo-VAIR-tuur",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_emergency_exit",
+      "category": "Basics",
+      "english": "EMERGENCY EXIT",
+      "translated": "Sortie de secours",
+      "phonetic": "sor-TEE duh suh-COOR",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_no_parking",
+      "category": "Basics",
+      "english": "NO PARKING",
+      "translated": "Stationnement interdit, Défense de stationner",
+      "phonetic": "STAH-syonn-mon an-tair-DEE, day-FAHNS duh STAH-syonn-ay",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_yield_give_way",
+      "category": "Basics",
+      "english": "YIELD / GIVE WAY",
+      "translated": "Cédez le passage",
+      "phonetic": "SAY-day luh pah-SAHZH",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    }
+  ],
+  "quizzes": [
+    {
+      "id": "dominica_country_quiz_v1",
+      "title": "Dominica Places and Phrases Quiz",
+      "difficulty": "easy",
+      "questions": [
+        {
+          "id": "dominica_q01",
+          "question": "Which destination is described this way: Capital",
+          "options": [
+            "Roseau",
+            "Portsmouth",
+            "Scott's Head",
+            "Calibishie"
+          ],
+          "correct_index": 0,
+          "explanation": "Roseau: Capital"
+        },
+        {
+          "id": "dominica_q02",
+          "question": "Which destination is described this way: The second largest town in Dominica. Ross University, a large American medical school was situated nearby but moved to Barbados after Hurricane Maria in 2017 and has not yet returned",
+          "options": [
+            "Calibishie",
+            "Portsmouth",
+            "St. Joseph",
+            "Marigot (Dominica)"
+          ],
+          "correct_index": 1,
+          "explanation": "Portsmouth: The second largest town in Dominica. Ross University, a large American medical school was situated nearby but moved to Barbados after Hurricane Maria in 2017 and has not yet returned"
+        },
+        {
+          "id": "dominica_q03",
+          "question": "Which destination is described this way: Beautiful village at the end of the road on the southwest corner. Scott's Head wraps around the lip of a gently curved bay that happens to be the ancient crater of a volcano. Luckily for divers you can bring your own snorkel or scuba gear and walk out and admire what remains, a 160 meter deep coral lined hole that stretches for hundreds of meters. Several quaint shacks serve decent fare for decent prices. Villagers",
+          "options": [
+            "Calibishie",
+            "Marigot (Dominica)",
+            "Scott's Head",
+            "Morne Trois Pitons National Park"
+          ],
+          "correct_index": 2,
+          "explanation": "Scott's Head: Beautiful village at the end of the road on the southwest corner. Scott's Head wraps around the lip of a gently curved bay that happens to be the ancient crater of a volcano. Luckily for divers you can bring your own snorkel or scuba gear and walk out and admire what remains, a 160 meter deep coral lined hole that stretches for hundreds of meters. Several quaint shacks serve decent fare for decent prices. Villagers"
+        },
+        {
+          "id": "dominica_q04",
+          "question": "Which destination is described this way: Stretching from the rugged mountains of Pennville, through the picturesque fishing village of Calibishie to the crashing surf of the Marigot beaches, the Calibishie Coast is one of the few areas in the world where you can travel from the seashore to the littoral forest to the rain forest in little more than a mile. Experience palm-fringed beaches, freshwater rivers with secluded bathing pools, tumbling waterfalls",
+          "options": [
+            "St. Joseph",
+            "Marigot (Dominica)",
+            "Hampstead (Dominica)",
+            "Calibishie"
+          ],
+          "correct_index": 3,
+          "explanation": "Calibishie: Stretching from the rugged mountains of Pennville, through the picturesque fishing village of Calibishie to the crashing surf of the Marigot beaches, the Calibishie Coast is one of the few areas in the world where you can travel from the seashore to the littoral forest to the rain forest in little more than a mile. Experience palm-fringed beaches, freshwater rivers with secluded bathing pools, tumbling waterfalls"
+        },
+        {
+          "id": "dominica_q05",
+          "question": "Which destination is described this way: Situated halfway up Dominica's West Coast, St. Joseph is one of the more urbanised villages on the island. Historically called \"Senjo,\" the village is known for its fishing, cricket playing and vibrant festivals. While not typically on the tourist trail, it is near the popular Mero Beach and Layou River. St. Joseph was featured in the 1988 Demi Moore movie, The Seventh Sign",
+          "options": [
+            "St. Joseph",
+            "Marigot (Dominica)",
+            "Morne Trois Pitons National Park",
+            "Hampstead (Dominica)"
+          ],
+          "correct_index": 0,
+          "explanation": "St. Joseph: Situated halfway up Dominica's West Coast, St. Joseph is one of the more urbanised villages on the island. Historically called \"Senjo,\" the village is known for its fishing, cricket playing and vibrant festivals. While not typically on the tourist trail, it is near the popular Mero Beach and Layou River. St. Joseph was featured in the 1988 Demi Moore movie, The Seventh Sign"
+        },
+        {
+          "id": "dominica_q06",
+          "question": "Which destination is described this way: Melville Hall",
+          "options": [
+            "Hampstead (Dominica)",
+            "Marigot (Dominica)",
+            "UNESCO World Heritage Site",
+            "Roseau"
+          ],
+          "correct_index": 1,
+          "explanation": "Marigot (Dominica): Melville Hall"
+        },
+        {
+          "id": "dominica_q07",
+          "question": "Which destination is described this way: A UNESCO World Heritage Site , it contains many attractions such as the Boiling Lake, the Freshwater Lake, Boeri Lake and Middleham Falls. Boiling Lake is a 12-mile round trip hike (8 hours), very steep mostly on steps and switchbacks. A guide is recommended for inexperienced back country hikers, the terrain is rough especially when wet (which it almost always is). The trail is well marked most of the way. The trail",
+          "options": [
+            "Hampstead (Dominica)",
+            "Roseau",
+            "Morne Trois Pitons National Park",
+            "Portsmouth"
+          ],
+          "correct_index": 2,
+          "explanation": "Morne Trois Pitons National Park: A UNESCO World Heritage Site , it contains many attractions such as the Boiling Lake, the Freshwater Lake, Boeri Lake and Middleham Falls. Boiling Lake is a 12-mile round trip hike (8 hours), very steep mostly on steps and switchbacks. A guide is recommended for inexperienced back country hikers, the terrain is rough especially when wet (which it almost always is). The trail is well marked most of the way. The trail"
+        },
+        {
+          "id": "dominica_q08",
+          "question": "Which destination is described this way: Hampstead (Dominica) is listed in the country guide. Check local visitor information for current access and transport details.",
+          "options": [
+            "UNESCO World Heritage Site",
+            "Roseau",
+            "Scott's Head",
+            "Hampstead (Dominica)"
+          ],
+          "correct_index": 3,
+          "explanation": "Hampstead (Dominica): Hampstead (Dominica) is listed in the country guide. Check local visitor information for current access and transport details."
+        },
+        {
+          "id": "dominica_q09",
+          "question": "Which destination is described this way: 2 Morne Trois Pitons National Park — A UNESCO World Heritage Site , it contains many attractions such as the Boiling Lake, the Freshwater Lake, Boeri Lake and Middleham Falls. Boiling Lake is a 12-mile round trip hike (8 hours), very steep mostly on steps and switchbacks. A guide is recommended for inexperienced back country hikers, the terrain is rough especially when wet (which it almost always is). The trail is",
+          "options": [
+            "UNESCO World Heritage Site",
+            "Roseau",
+            "Portsmouth",
+            "Scott's Head"
+          ],
+          "correct_index": 0,
+          "explanation": "UNESCO World Heritage Site: 2 Morne Trois Pitons National Park — A UNESCO World Heritage Site , it contains many attractions such as the Boiling Lake, the Freshwater Lake, Boeri Lake and Middleham Falls. Boiling Lake is a 12-mile round trip hike (8 hours), very steep mostly on steps and switchbacks. A guide is recommended for inexperienced back country hikers, the terrain is rough especially when wet (which it almost always is). The trail is"
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "id": "fact_01",
+      "topic": "Country context",
+      "fact": "The name of the island Dominica is derived from the Latin word for Sunday, the day on which Christopher Columbus saw the island in 1493. It lies in a fertile area of tropical mountains around 750 km 2 (290 sq mi), set along its coastline of black sand beaches"
+    },
+    {
+      "id": "fact_02",
+      "topic": "Country context",
+      "fact": "Administrative divisions . 10 parishes: Saint Andrew, Saint David, Saint George, Saint John, Saint Joseph, Saint Luke, Saint Mark, Saint Patrick, Saint Paul, Saint Peter"
+    },
+    {
+      "id": "fact_03",
+      "topic": "Country context",
+      "fact": "Tropical; moderated by northeast trade winds; heavy rainfall. Flash floods are a constant threat; destructive hurricanes can be expected during the late summer months and well into the fall"
+    },
+    {
+      "id": "fact_04",
+      "topic": "Country context",
+      "fact": "The island is mostly rainforest , however, volcanic terrain can be found. Along its coastline, black sand beaches can be seen everywhere. Coastal rivers are present across the island, where tourists can provide recreational water activities for tubing and boat tours, giving Dominica the nickname the \"Land of 365 Rivers.\""
+    },
+    {
+      "id": "fact_05",
+      "topic": "Country context",
+      "fact": "Rugged mountains of volcanic origin. Highest point Morne Diablotin 1,447 m"
+    },
+    {
+      "id": "fact_06",
+      "topic": "Country context",
+      "fact": "Dominica was the last of the Caribbean islands to be colonized by Europeans, due chiefly to the fierce resistance of the native Kalinago people (called \"Caribs\" by Europeans). France ceded possession to Great Britain in 1763, which made the island a colony in 1805. In 1980, two years after independence, Dominica's fortunes improved when a corrupt and tyrannical administration was replaced by that"
+    }
+  ],
+  "hotels": [
+    {
+      "id": "base_roseau",
+      "name": "Suggested base area: Roseau",
+      "neighborhood": "Roseau",
+      "tier": "Area suggestion, not a hotel listing",
+      "price_night": "Rates and availability vary by property; check providers directly.",
+      "description": "Roseau is one of the guide-listed cities to consider as a base. Compare location, transport and current reviews.",
+      "tips": "Verify current prices and availability with the property or booking provider."
+    },
+    {
+      "id": "base_portsmouth",
+      "name": "Suggested base area: Portsmouth",
+      "neighborhood": "Portsmouth",
+      "tier": "Area suggestion, not a hotel listing",
+      "price_night": "Rates and availability vary by property; check providers directly.",
+      "description": "Portsmouth is one of the guide-listed cities to consider as a base. Compare location, transport and current reviews.",
+      "tips": "Verify current prices and availability with the property or booking provider."
+    },
+    {
+      "id": "base_scott_s_head",
+      "name": "Suggested base area: Scott's Head",
+      "neighborhood": "Scott's Head",
+      "tier": "Area suggestion, not a hotel listing",
+      "price_night": "Rates and availability vary by property; check providers directly.",
+      "description": "Scott's Head is one of the guide-listed cities to consider as a base. Compare location, transport and current reviews.",
+      "tips": "Verify current prices and availability with the property or booking provider."
+    }
+  ],
+  "airports": [],
+  "content_sources": [
+    {
+      "id": "wikivoyage_country",
+      "title": "Wikivoyage: Dominica country guide and revision history",
+      "publisher": "Wikivoyage contributors",
+      "url": "https://en.wikivoyage.org/wiki/Dominica",
+      "history_url": "https://en.wikivoyage.org/w/index.php?title=Dominica&action=history",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "changes_made": "Selected entries and descriptions were shortened and structured into an offline guide.",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "wikivoyage_phrasebook",
+      "title": "Wikivoyage phrasebook: French phrasebook",
+      "publisher": "Wikivoyage contributors",
+      "url": "https://en.wikivoyage.org/wiki/French_phrasebook",
+      "history_url": "https://en.wikivoyage.org/w/index.php?title=French_phrasebook&action=history",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "changes_made": "Selected phrasebook entries were shortened and structured for offline use.",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "image_roseau",
+      "title": "Wikimedia Commons image: Roseau Memorial Arena.jpg",
+      "publisher": "Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:Roseau_Memorial_Arena.jpg",
+      "checked_on": "2026-12-10"
+    }
+  ]
+}

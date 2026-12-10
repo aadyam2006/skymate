@@ -1,0 +1,646 @@
+{
+  "manifest": {
+    "package_id": "benin_be_v1",
+    "destination_id": "benin",
+    "name": "Benin",
+    "country": "Benin",
+    "region": null,
+    "coverage_scope": "country",
+    "version": 2,
+    "schema_version": "1.0.0",
+    "created_at": "2026-12-10T00:00:00Z",
+    "size_bytes": 126976,
+    "checksum_sha256": "6b925496c8521e991b5722c6c71283c7e04d4422aecd5e862d8382470ad80fcc",
+    "checksum_file": "benin_be_v1.sqlite",
+    "capabilities": {
+      "offline_fts": true,
+      "offline_maps": true,
+      "audio_phrases": false
+    },
+    "content_license": "CC BY-SA 4.0 for reused Wikivoyage text; see content_sources for attribution and history links."
+  },
+  "overview": {
+    "tagline": "Benin: country-wide travel guide",
+    "summary": "Benin is a country in West Africa . You'll find culture through a large collection of palatial ruins and temples of the once powerful Kingdom of Dahomey (1800s–1894). Moreover, Benin is the birthplace of Vodun (Voodoo) and all that goes with it. Vodun is the official religion of the country, and an important part of the life of ordinary Beninese. Many important tourist sites are linked to Vodun or the slave trade. The national parks of Benin are well worth a visit for their wildlife. It is also one of the most stable and safest countries in the region. With its rich history, vibrant culture, protected wildlife, Grand Popo ocean beach, and artisan market in Se, Benin is one of the best kept tourist secrets in West Africa",
+    "currency": {
+      "name": "Check local currency information",
+      "code": "",
+      "symbol": "—",
+      "tipping_culture": "Tipping customs vary by service and region; check the bill and ask locally."
+    },
+    "language": "See linked country guide",
+    "timezone": "Check local time information",
+    "emergency_numbers": {},
+    "cultural_dos_and_donts": {
+      "dos": [
+        "18 February – 19 March 2026 ( 1447 AH )",
+        "8 February – 8 March 2027 ( 1448 AH )",
+        "28 January – 25 February 2028 ( 1449 AH )",
+        "16 January – 12 February 2029 ( 1450 AH )"
+      ],
+      "donts": [
+        "Do not enter sacred, protected or private areas without permission.",
+        "Check current local travel and safety guidance before setting out."
+      ]
+    }
+  },
+  "landmarks": [
+    {
+      "id": "porto_novo",
+      "name": "Porto-Novo",
+      "category": "City in the country guide",
+      "neighborhood": "Benin",
+      "description": "The capital, if only in name, hosting the parliament and a unique Afro-Portuguese heritage",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Benin",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 6.483333,
+        "lng": 2.616667
+      },
+      "image_asset": "images/porto_novo.webp",
+      "image_author": "Élisée.Adad",
+      "image_license": "CC BY-SA 4.0",
+      "image_license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "image_source_url": "https://commons.wikimedia.org/wiki/File:Porto-Novo_vue.jpg",
+      "image_credit": "Élisée.Adad, CC BY-SA 4.0; “Porto-Novo vue.jpg” — https://commons.wikimedia.org/wiki/File:Porto-Novo_vue.jpg; license: https://creativecommons.org/licenses/by-sa/4.0"
+    },
+    {
+      "id": "abomey",
+      "name": "Abomey",
+      "category": "City in the country guide",
+      "neighborhood": "Benin",
+      "description": "The pre-colonial capital whose Royal Palaces are on the UNESCO World Heritage List",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Benin",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 7.185278,
+        "lng": 1.991389
+      }
+    },
+    {
+      "id": "cotonou",
+      "name": "Cotonou",
+      "category": "City in the country guide",
+      "neighborhood": "Benin",
+      "description": "Benin's largest city and de facto capital, the hectic and cramped home to many government offices and the country's port",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Benin",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 6.366667,
+        "lng": 2.416667
+      }
+    },
+    {
+      "id": "grand_popo",
+      "name": "Grand-Popo",
+      "category": "City in the country guide",
+      "neighborhood": "Benin",
+      "description": "A sleepy beach resort town close to the Togolese border",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Benin",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 6.283333,
+        "lng": 1.833333
+      }
+    },
+    {
+      "id": "malanville",
+      "name": "Malanville",
+      "category": "City in the country guide",
+      "neighborhood": "Benin",
+      "description": "A border town with Niger, with not much else besides a border post",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Benin",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 6.283333,
+        "lng": 1.833333
+      }
+    },
+    {
+      "id": "natitingou",
+      "name": "Natitingou",
+      "category": "City in the country guide",
+      "neighborhood": "Benin",
+      "description": "Largest city on the way to northern Togo or Burkina Faso and a jumping-off point for exploring the Tata Somba",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Benin",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 10.3,
+        "lng": 1.366667
+      }
+    },
+    {
+      "id": "ouidah",
+      "name": "Ouidah",
+      "category": "City in the country guide",
+      "neighborhood": "Benin",
+      "description": "A former slave-trading port that is a center for the country's vodun heritage",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Benin",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 7.358056,
+        "lng": 2.6075
+      }
+    },
+    {
+      "id": "parakou",
+      "name": "Parakou",
+      "category": "City in the country guide",
+      "neighborhood": "Benin",
+      "description": "The largest city in the central region and the capital of the Borgou Department",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Benin",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 9.35,
+        "lng": 2.616667
+      }
+    },
+    {
+      "id": "pendjari_national_park",
+      "name": "Pendjari National Park",
+      "category": "Region in the country guide",
+      "neighborhood": "Benin",
+      "description": "Pendjari National Park is listed as a destination in the country guide. Check current local visitor information before traveling.",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Benin",
+        "region",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 11.05,
+        "lng": 1.516667
+      }
+    },
+    {
+      "id": "w_national_park",
+      "name": "W National Park",
+      "category": "Region in the country guide",
+      "neighborhood": "Benin",
+      "description": "W National Park is listed as a destination in the country guide. Check current local visitor information before traveling.",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Benin",
+        "region",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 12.350047,
+        "lng": 2.354984
+      }
+    }
+  ],
+  "foods": [
+    {
+      "id": "boulettes_de_poulet_avec_sauce_rouge",
+      "name": "Boulettes de Poulet avec Sauce Rouge",
+      "category": "Local food",
+      "description": "Chicken Meatballs with Red Sauce",
+      "where_to_try": "Look for Boulettes de Poulet avec Sauce Rouge at restaurants and markets in Benin; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "signature_dishes",
+      "name": "Signature dishes",
+      "category": "Local food",
+      "description": "Signature dishes is listed among foods in this country travel guide. Ask about ingredients and preparation locally",
+      "where_to_try": "Look for Signature dishes at restaurants and markets in Benin; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "kuli_kuli",
+      "name": "Kuli-Kuli",
+      "category": "Local food",
+      "description": "Kuli-Kuli is listed among foods in this country travel guide. Ask about ingredients and preparation locally",
+      "where_to_try": "Look for Kuli-Kuli at restaurants and markets in Benin; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country"
+    }
+  ],
+  "phrases": [
+    {
+      "id": "phrase_a_a_a",
+      "category": "Travel basics",
+      "english": "a, à, â",
+      "translated": "like f a ther (U.S. English) or c a t (UK English); ( IPA : a ). In Quebec French, sometimes more like \"aw\" as in the standard UK pronunciation of n o t",
+      "phonetic": " IPA : ɔ ",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_e_ai_er_es_ez_et",
+      "category": "Travel basics",
+      "english": "é, ai, -er, -es, -ez, -et",
+      "translated": "similar to d ay but shorter",
+      "phonetic": " IPA : e ",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_e_e",
+      "category": "Travel basics",
+      "english": "è, ê",
+      "translated": "more open, like s e t ( IPA : ɛ ). Sometimes diphthongised in Quebec French",
+      "phonetic": " IPA : ɛɪ̯ ",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_i_i",
+      "category": "Travel basics",
+      "english": "i, î",
+      "translated": "like s ee , but shorter and tenser",
+      "phonetic": " IPA : i ",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_o_o_au_eau",
+      "category": "Travel basics",
+      "english": "o, ô, au, eau",
+      "translated": "generally like b oa t",
+      "phonetic": " IPA : o ",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_l_ll",
+      "category": "Travel basics",
+      "english": "l, ll",
+      "translated": "light L (higher-pitched, non-dental), like British l ight ( IPA : l ); some exceptions for \"ll\" in the combination \"ille\" (sometimes pronounced ee-yuh, IPA : j ), or in \"guillotine\"",
+      "phonetic": "sometimes pronounced ee-yuh, IPA : j ",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_q_u",
+      "category": "Travel basics",
+      "english": "q(u)",
+      "translated": "most of the time k, like qu ick only in loanwords",
+      "phonetic": "most of the time k, like qu ick only in loanwords",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_t_th",
+      "category": "Travel basics",
+      "english": "t, th",
+      "translated": "like s t ill but pronounced with the tongue touching the teeth ( IPA : t̪ ); in Quebec, like ca ts ( IPA : t͡s ) when before \"i\" or \"y\"; like the second pronunciation of c in tion",
+      "phonetic": "tion",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_an_en_em",
+      "category": "Travel basics",
+      "english": "an, en, em",
+      "translated": "nasal a ( IPA : ɑ̃ ). Not always pronounced as a nasal, especially if the n or m is doubled: Emmanuel is pronounced as a normal \"emm\" sound",
+      "phonetic": "Emmanuel",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_in_ain",
+      "category": "Travel basics",
+      "english": "in, ain",
+      "translated": "nasal è",
+      "phonetic": " IPA : ɛ̃ ",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_ai_ail",
+      "category": "Travel basics",
+      "english": "aï, ail",
+      "translated": "like the English pronoun I",
+      "phonetic": " IPA : aj ",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_ay_ei",
+      "category": "Travel basics",
+      "english": "ay, éi",
+      "translated": "é and i smooshed together",
+      "phonetic": "é",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_opening_hours",
+      "category": "Basics",
+      "english": "OPENING HOURS",
+      "translated": "Horaires d'ouverture",
+      "phonetic": "Oh-RAIR doo-VAIR-tuur",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_emergency_exit",
+      "category": "Basics",
+      "english": "EMERGENCY EXIT",
+      "translated": "Sortie de secours",
+      "phonetic": "sor-TEE duh suh-COOR",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_no_parking",
+      "category": "Basics",
+      "english": "NO PARKING",
+      "translated": "Stationnement interdit, Défense de stationner",
+      "phonetic": "STAH-syonn-mon an-tair-DEE, day-FAHNS duh STAH-syonn-ay",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_yield_give_way",
+      "category": "Basics",
+      "english": "YIELD / GIVE WAY",
+      "translated": "Cédez le passage",
+      "phonetic": "SAY-day luh pah-SAHZH",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    }
+  ],
+  "quizzes": [
+    {
+      "id": "benin_country_quiz_v1",
+      "title": "Benin Places and Phrases Quiz",
+      "difficulty": "easy",
+      "questions": [
+        {
+          "id": "benin_q01",
+          "question": "Which destination is described this way: The capital, if only in name, hosting the parliament and a unique Afro-Portuguese heritage",
+          "options": [
+            "Porto-Novo",
+            "Abomey",
+            "Cotonou",
+            "Grand-Popo"
+          ],
+          "correct_index": 0,
+          "explanation": "Porto-Novo: The capital, if only in name, hosting the parliament and a unique Afro-Portuguese heritage"
+        },
+        {
+          "id": "benin_q02",
+          "question": "Which destination is described this way: The pre-colonial capital whose Royal Palaces are on the UNESCO World Heritage List",
+          "options": [
+            "Grand-Popo",
+            "Abomey",
+            "Malanville",
+            "Natitingou"
+          ],
+          "correct_index": 1,
+          "explanation": "Abomey: The pre-colonial capital whose Royal Palaces are on the UNESCO World Heritage List"
+        },
+        {
+          "id": "benin_q03",
+          "question": "Which destination is described this way: Benin's largest city and de facto capital, the hectic and cramped home to many government offices and the country's port",
+          "options": [
+            "Grand-Popo",
+            "Natitingou",
+            "Cotonou",
+            "Ouidah"
+          ],
+          "correct_index": 2,
+          "explanation": "Cotonou: Benin's largest city and de facto capital, the hectic and cramped home to many government offices and the country's port"
+        },
+        {
+          "id": "benin_q04",
+          "question": "Which destination is described this way: A sleepy beach resort town close to the Togolese border",
+          "options": [
+            "Malanville",
+            "Natitingou",
+            "Parakou",
+            "Grand-Popo"
+          ],
+          "correct_index": 3,
+          "explanation": "Grand-Popo: A sleepy beach resort town close to the Togolese border"
+        },
+        {
+          "id": "benin_q05",
+          "question": "Which destination is described this way: A border town with Niger, with not much else besides a border post",
+          "options": [
+            "Malanville",
+            "Natitingou",
+            "Ouidah",
+            "Parakou"
+          ],
+          "correct_index": 0,
+          "explanation": "Malanville: A border town with Niger, with not much else besides a border post"
+        },
+        {
+          "id": "benin_q06",
+          "question": "Which destination is described this way: Largest city on the way to northern Togo or Burkina Faso and a jumping-off point for exploring the Tata Somba",
+          "options": [
+            "Parakou",
+            "Natitingou",
+            "Pendjari National Park",
+            "W National Park"
+          ],
+          "correct_index": 1,
+          "explanation": "Natitingou: Largest city on the way to northern Togo or Burkina Faso and a jumping-off point for exploring the Tata Somba"
+        },
+        {
+          "id": "benin_q07",
+          "question": "Which destination is described this way: A former slave-trading port that is a center for the country's vodun heritage",
+          "options": [
+            "Parakou",
+            "W National Park",
+            "Ouidah",
+            "Porto-Novo"
+          ],
+          "correct_index": 2,
+          "explanation": "Ouidah: A former slave-trading port that is a center for the country's vodun heritage"
+        },
+        {
+          "id": "benin_q08",
+          "question": "Which destination is described this way: The largest city in the central region and the capital of the Borgou Department",
+          "options": [
+            "Pendjari National Park",
+            "W National Park",
+            "Abomey",
+            "Parakou"
+          ],
+          "correct_index": 3,
+          "explanation": "Parakou: The largest city in the central region and the capital of the Borgou Department"
+        },
+        {
+          "id": "benin_q09",
+          "question": "Which destination is described this way: Pendjari National Park is listed as a destination in the country guide. Check current local visitor information before traveling.",
+          "options": [
+            "Pendjari National Park",
+            "W National Park",
+            "Porto-Novo",
+            "Abomey"
+          ],
+          "correct_index": 0,
+          "explanation": "Pendjari National Park: Pendjari National Park is listed as a destination in the country guide. Check current local visitor information before traveling."
+        },
+        {
+          "id": "benin_q10",
+          "question": "Which destination is described this way: W National Park is listed as a destination in the country guide. Check current local visitor information before traveling.",
+          "options": [
+            "Abomey",
+            "W National Park",
+            "Cotonou",
+            "Grand-Popo"
+          ],
+          "correct_index": 1,
+          "explanation": "W National Park: W National Park is listed as a destination in the country guide. Check current local visitor information before traveling."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "id": "fact_01",
+      "topic": "Country context",
+      "fact": "Benin, known as Dahomey until 1960, was one of the few countries to transition from Marxist rule to a democratic system in the 1990s. The country enjoys an island of stability and provides a complex heritage, handful of spiritual traditions and endless tropical landscapes"
+    },
+    {
+      "id": "fact_02",
+      "topic": "Country context",
+      "fact": "To understand the roots of Benin, you must look at the Kingdom of Dahomey, whose origin story begins with the Adja of present-day Togo. Around the 12th or 13th century, the Adja people of Tado, a village on the banks of the Mono River, migrated to present-day Benin. Fighting for succession among three brothers split the Adja in the early 17th century. The brothers divided the territory and"
+    },
+    {
+      "id": "fact_03",
+      "topic": "Country context",
+      "fact": "The Portuguese arrived in Benin's territory in the fifteenth century, and established significant trading posts in Benin's coastal areas. Soon following the Portuguese came French, Dutch, and British traders. Over time, Benin's coast developed into the largest center of the slave trade in Africa, run by the Fon people, who founded the Kingdom of Dahomey, a highly militaristic kingdom that sold"
+    },
+    {
+      "id": "fact_04",
+      "topic": "Country context",
+      "fact": "The fall of the Dahomey Kingdom was precipitated by the banning of slavery throughout Europe in the mid-19th century, followed by the French annexation of the territory under colonial rule. Much of the Dahomey leadership broke even in the annexation, being appointed to top government posts throughout all the French colonies in West Africa. In 1960, Dahomey gained its independence, under the name"
+    },
+    {
+      "id": "fact_05",
+      "topic": "Country context",
+      "fact": "In 1972, Major Mathieu Kérékou, a staunch Marxist, organized the fourth of the military coups, and renamed the country the People's Republic of Benin. Kérékou's regime proved more successful at maintaining power, and reorganized the country on his interpretation of the Maoist model. In 1989, the French government, in exchange for financial support of Benin's flailing economy, persuaded the Benin"
+    },
+    {
+      "id": "fact_06",
+      "topic": "Country context",
+      "fact": "Benin remains as an extremely poor country, suffering from poverty and corruption. Infrastructure remains very poor in condition, and the struggling economy is recovering after decades of political unrest"
+    },
+    {
+      "id": "fact_07",
+      "topic": "Country context",
+      "fact": "The equatorial south of Benin experiences two rainy seasons of the year, from April to mid July and from mid-September until the end of October. The rainy period in the subequatorial north runs from March until October. The best time of the year to visit the country is from November to February, when the temperature moderates, and the weather is dry with low humidity"
+    },
+    {
+      "id": "fact_08",
+      "topic": "Country context",
+      "fact": "Benin is smaller than its neighbours, being 112,620 km² or a similar size to Honduras or the US state of Ohio . The country is divided into five geographic zones, from south to north: the Coastal plain, the plateau, the elevated plateau and savannah, hills in the northwest and fertile plains in the north"
+    }
+  ],
+  "hotels": [
+    {
+      "id": "base_porto_novo",
+      "name": "Suggested base area: Porto-Novo",
+      "neighborhood": "Porto-Novo",
+      "tier": "Area suggestion, not a hotel listing",
+      "price_night": "Rates and availability vary by property; check providers directly.",
+      "description": "Porto-Novo is one of the guide-listed cities to consider as a base. Compare location, transport and current reviews.",
+      "tips": "Verify current prices and availability with the property or booking provider."
+    },
+    {
+      "id": "base_abomey",
+      "name": "Suggested base area: Abomey",
+      "neighborhood": "Abomey",
+      "tier": "Area suggestion, not a hotel listing",
+      "price_night": "Rates and availability vary by property; check providers directly.",
+      "description": "Abomey is one of the guide-listed cities to consider as a base. Compare location, transport and current reviews.",
+      "tips": "Verify current prices and availability with the property or booking provider."
+    },
+    {
+      "id": "base_cotonou",
+      "name": "Suggested base area: Cotonou",
+      "neighborhood": "Cotonou",
+      "tier": "Area suggestion, not a hotel listing",
+      "price_night": "Rates and availability vary by property; check providers directly.",
+      "description": "Cotonou is one of the guide-listed cities to consider as a base. Compare location, transport and current reviews.",
+      "tips": "Verify current prices and availability with the property or booking provider."
+    }
+  ],
+  "airports": [],
+  "content_sources": [
+    {
+      "id": "wikivoyage_country",
+      "title": "Wikivoyage: Benin country guide and revision history",
+      "publisher": "Wikivoyage contributors",
+      "url": "https://en.wikivoyage.org/wiki/Benin",
+      "history_url": "https://en.wikivoyage.org/w/index.php?title=Benin&action=history",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "changes_made": "Selected entries and descriptions were shortened and structured into an offline guide.",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "wikivoyage_phrasebook",
+      "title": "Wikivoyage phrasebook: French phrasebook",
+      "publisher": "Wikivoyage contributors",
+      "url": "https://en.wikivoyage.org/wiki/French_phrasebook",
+      "history_url": "https://en.wikivoyage.org/w/index.php?title=French_phrasebook&action=history",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "changes_made": "Selected phrasebook entries were shortened and structured for offline use.",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "image_porto_novo",
+      "title": "Wikimedia Commons image: Porto-Novo vue.jpg",
+      "publisher": "Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:Porto-Novo_vue.jpg",
+      "checked_on": "2026-12-10"
+    }
+  ]
+}

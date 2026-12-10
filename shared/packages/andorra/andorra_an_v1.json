@@ -1,0 +1,655 @@
+{
+  "manifest": {
+    "package_id": "andorra_an_v1",
+    "destination_id": "andorra",
+    "name": "Andorra",
+    "country": "Andorra",
+    "region": null,
+    "coverage_scope": "country",
+    "version": 2,
+    "schema_version": "1.0.0",
+    "created_at": "2026-12-10T00:00:00Z",
+    "size_bytes": 122880,
+    "checksum_sha256": "b8b22da268927ad6240befb7aeb06f371c6b0dd6b97bcab92edb68d7515934fb",
+    "checksum_file": "andorra_an_v1.sqlite",
+    "capabilities": {
+      "offline_fts": true,
+      "offline_maps": true,
+      "audio_phrases": false
+    },
+    "content_license": "CC BY-SA 4.0 for reused Wikivoyage text; see content_sources for attribution and history links."
+  },
+  "overview": {
+    "tagline": "Andorra: country-wide travel guide",
+    "summary": "Andorra is a small, mountainous country in Western Europe , up in the Pyrenees between France and Spain . Full of beautiful mountains and charming old villages, the country thrives on tourism, mainly visitors from nearby countries who come for shopping, skiing, hiking, and banking",
+    "currency": {
+      "name": "Check local currency information",
+      "code": "",
+      "symbol": "—",
+      "tipping_culture": "Tipping customs vary by service and region; check the bill and ask locally."
+    },
+    "language": "See linked country guide",
+    "timezone": "Check local time information",
+    "emergency_numbers": {},
+    "cultural_dos_and_donts": {
+      "dos": [
+        "Follow posted guidance at cultural, religious and protected sites.",
+        "Ask permission before photographing people or private places."
+      ],
+      "donts": [
+        "Do not enter sacred, protected or private areas without permission.",
+        "Check current local travel and safety guidance before setting out."
+      ]
+    }
+  },
+  "landmarks": [
+    {
+      "id": "andorra_la_vella",
+      "name": "Andorra la Vella",
+      "category": "City in the country guide",
+      "neighborhood": "Andorra",
+      "description": "the capital's old town is characterized by old stone streets and houses. Escaldes-Engordany , next door, hosts a hot spa, a perfume museum and an art gallery",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Andorra",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 42.507222,
+        "lng": 1.522222
+      },
+      "image_asset": "images/andorra_la_vella.webp",
+      "image_author": "Jaakko.kulta",
+      "image_license": "CC0",
+      "image_license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "image_source_url": "https://commons.wikimedia.org/wiki/File:Tribunal_Constitucional,_Andorra_la_Vella.jpg",
+      "image_credit": "Jaakko.kulta, CC0; “Tribunal Constitucional, Andorra la Vella.jpg” — https://commons.wikimedia.org/wiki/File:Tribunal_Constitucional,_Andorra_la_Vella.jpg; license: http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+    },
+    {
+      "id": "santa_coloma_d_andorra",
+      "name": "Santa Coloma d'Andorra",
+      "category": "City in the country guide",
+      "neighborhood": "Andorra",
+      "description": "well known for its pre-Romanesque parish church",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Andorra",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 42.493897,
+        "lng": 1.497683
+      }
+    },
+    {
+      "id": "sant_julia_de_loria",
+      "name": "Sant Julia de Loria",
+      "category": "City in the country guide",
+      "neighborhood": "Andorra",
+      "description": "south of Santa Coloma towards the border with Spain",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Andorra",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 42.47,
+        "lng": 1.49
+      }
+    },
+    {
+      "id": "encamp",
+      "name": "Encamp",
+      "category": "City in the country guide",
+      "neighborhood": "Andorra",
+      "description": "has the ruins of a Romanesque church and several small museums",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Andorra",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 42.536111,
+        "lng": 1.582778
+      }
+    },
+    {
+      "id": "la_massana",
+      "name": "La Massana",
+      "category": "City in the country guide",
+      "neighborhood": "Andorra",
+      "description": "small town and parish about 5 miles north of Andorra La Vella. You can access Arinsal—Pal ski area from it directly",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Andorra",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 42.544167,
+        "lng": 1.516389
+      }
+    },
+    {
+      "id": "ordino",
+      "name": "Ordino",
+      "category": "City in the country guide",
+      "neighborhood": "Andorra",
+      "description": "over 10 km of cross-country ski trails, and some museums and churches to visit",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Andorra",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 42.555,
+        "lng": 1.533056
+      }
+    },
+    {
+      "id": "canillo",
+      "name": "Canillo",
+      "category": "City in the country guide",
+      "neighborhood": "Andorra",
+      "description": "has an Olympic size ice skating rink and entertainment complex",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Andorra",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 42.566378,
+        "lng": 1.60094
+      }
+    },
+    {
+      "id": "arinsal",
+      "name": "Arinsal",
+      "category": "City in the country guide",
+      "neighborhood": "Andorra",
+      "description": "small village and ski resort in the north west",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Andorra",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 42.57198,
+        "lng": 1.4847
+      }
+    },
+    {
+      "id": "pal",
+      "name": "Pal",
+      "category": "City in the country guide",
+      "neighborhood": "Andorra",
+      "description": "a town that preserves the typical appearance of the traditional Pyrenean village",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Andorra",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 42.55,
+        "lng": 1.483333
+      }
+    },
+    {
+      "id": "pas_de_la_casa",
+      "name": "Pas de la Casa",
+      "category": "City in the country guide",
+      "neighborhood": "Andorra",
+      "description": "a ski resort that has the best snow reliability in Andorra, and a variety of different bars to visit during the evening",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Andorra",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 42.543736,
+        "lng": 1.733736
+      }
+    },
+    {
+      "id": "soldeu",
+      "name": "Soldeu",
+      "category": "City in the country guide",
+      "neighborhood": "Andorra",
+      "description": "lively, good value for money, modern and friendly, with great skiing and snowboarding facilities, and popular with walkers and golfers in summer",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Andorra",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 42.576944,
+        "lng": 1.667222
+      }
+    }
+  ],
+  "foods": [
+    {
+      "id": "escudella_de_pages",
+      "name": "Escudella De Pages",
+      "category": "Local food",
+      "description": "(Catalan peasant soup) or Escudella i Carn d'Ollais is often considered the national dish. It is sometimes made with pilotas (giant spiced meatballs)",
+      "where_to_try": "Look for Escudella De Pages at restaurants and markets in Andorra; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "trinxat",
+      "name": "Trinxat",
+      "category": "Local food",
+      "description": "The , consisting of cabbage, potato and bacon or salted pork, is the other typical dish of the country's gastronomy and that can be tasted in most of Andorra's traditional restaurants, many of which are housed in former rustic huts",
+      "where_to_try": "Look for Trinxat at restaurants and markets in Andorra; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country"
+    }
+  ],
+  "phrases": [
+    {
+      "id": "phrase_leave_me_alone",
+      "category": "Problems",
+      "english": "Leave me alone",
+      "translated": "Deixa'm en pau!",
+      "phonetic": "DAY-shuhm uhn POW!",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_don_t_touch_me",
+      "category": "Problems",
+      "english": "Don't touch me!",
+      "translated": "No em toquis!",
+      "phonetic": "nom-TOH-kees",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_i_ll_call_the_police",
+      "category": "Problems",
+      "english": "I'll call the police",
+      "translated": "Trucaré a la policia.",
+      "phonetic": "troo-kuh-REH luh poo-lee-SEE-uh",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_stop_thief",
+      "category": "Problems",
+      "english": "Stop! Thief!",
+      "translated": "Al lladre!",
+      "phonetic": "ahl LLYAH-druh!",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_i_need_help",
+      "category": "Problems",
+      "english": "I need help",
+      "translated": "Necessito la teva ajuda.",
+      "phonetic": "nuh-suh-SSEE-too luh TEH-buh uh-ZHOO-thuh",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_it_s_an_emergency",
+      "category": "Problems",
+      "english": "It's an emergency",
+      "translated": "És una emergència.",
+      "phonetic": "Ehs OO-nuh uh-muhr-ZHEHN-syuh",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_i_m_lost",
+      "category": "Problems",
+      "english": "I'm lost",
+      "translated": "Estic perdut/perduda. (man/woman).",
+      "phonetic": "EHS-teek puhr-THOOT",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_i_lost_my_bag",
+      "category": "Problems",
+      "english": "I lost my bag",
+      "translated": "He perdut la meva bossa.",
+      "phonetic": "eh puhr-THOOT luh MEH-buh BOH-ssuh",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_i_lost_my_wallet",
+      "category": "Problems",
+      "english": "I lost my wallet",
+      "translated": "He perdut la meva cartera.",
+      "phonetic": "eh puhr-THOOT luh MEH-buh kuhr-TEH-ruh",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_i_m_sick",
+      "category": "Problems",
+      "english": "I'm sick",
+      "translated": "Estic malalt/malalta (man/woman)",
+      "phonetic": "ehs-TEEK muh-LAHL",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_i_ve_been_injured",
+      "category": "Problems",
+      "english": "I've been injured",
+      "translated": "Estic ferit/ferida. (man/woman)",
+      "phonetic": "ehs-TEEK fuh-REET/fuh-REE-thuh",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_i_need_a_doctor",
+      "category": "Problems",
+      "english": "I need a doctor",
+      "translated": "Necessito un metge.",
+      "phonetic": "nuh-ssuh-SSEE-too oon MEHT-zhuh",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_can_i_use_your_phone",
+      "category": "Problems",
+      "english": "Can I use your phone?",
+      "translated": "Puc utilitzar el seu telèfon?",
+      "phonetic": "pook oo-tee-leet-ZAH uhl seh-oo tuh-LEH-foon?",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_the_fire_department",
+      "category": "Problems",
+      "english": "The Fire Department",
+      "translated": "El Departament de Bombers:",
+      "phonetic": "uhl thuh-puhr-tuh-MEHN thuh boom-BEHS",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_1_000_000",
+      "category": "Problems",
+      "english": "1,000,000",
+      "translated": "un milió",
+      "phonetic": "oon mee-lee-OH",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_1_000_000_000",
+      "category": "Problems",
+      "english": "1,000,000,000",
+      "translated": "mil milions",
+      "phonetic": "meel mee-lee-OHNS",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    }
+  ],
+  "quizzes": [
+    {
+      "id": "andorra_country_quiz_v1",
+      "title": "Andorra Places and Phrases Quiz",
+      "difficulty": "easy",
+      "questions": [
+        {
+          "id": "andorra_q01",
+          "question": "Which destination is described this way: the capital's old town is characterized by old stone streets and houses. Escaldes-Engordany , next door, hosts a hot spa, a perfume museum and an art gallery",
+          "options": [
+            "Andorra la Vella",
+            "Santa Coloma d'Andorra",
+            "Sant Julia de Loria",
+            "Encamp"
+          ],
+          "correct_index": 0,
+          "explanation": "Andorra la Vella: the capital's old town is characterized by old stone streets and houses. Escaldes-Engordany , next door, hosts a hot spa, a perfume museum and an art gallery"
+        },
+        {
+          "id": "andorra_q02",
+          "question": "Which destination is described this way: well known for its pre-Romanesque parish church",
+          "options": [
+            "Encamp",
+            "Santa Coloma d'Andorra",
+            "La Massana",
+            "Ordino"
+          ],
+          "correct_index": 1,
+          "explanation": "Santa Coloma d'Andorra: well known for its pre-Romanesque parish church"
+        },
+        {
+          "id": "andorra_q03",
+          "question": "Which destination is described this way: south of Santa Coloma towards the border with Spain",
+          "options": [
+            "Encamp",
+            "Ordino",
+            "Sant Julia de Loria",
+            "Canillo"
+          ],
+          "correct_index": 2,
+          "explanation": "Sant Julia de Loria: south of Santa Coloma towards the border with Spain"
+        },
+        {
+          "id": "andorra_q04",
+          "question": "Which destination is described this way: has the ruins of a Romanesque church and several small museums",
+          "options": [
+            "La Massana",
+            "Ordino",
+            "Arinsal",
+            "Encamp"
+          ],
+          "correct_index": 3,
+          "explanation": "Encamp: has the ruins of a Romanesque church and several small museums"
+        },
+        {
+          "id": "andorra_q05",
+          "question": "Which destination is described this way: small town and parish about 5 miles north of Andorra La Vella. You can access Arinsal—Pal ski area from it directly",
+          "options": [
+            "La Massana",
+            "Ordino",
+            "Canillo",
+            "Arinsal"
+          ],
+          "correct_index": 0,
+          "explanation": "La Massana: small town and parish about 5 miles north of Andorra La Vella. You can access Arinsal—Pal ski area from it directly"
+        },
+        {
+          "id": "andorra_q06",
+          "question": "Which destination is described this way: over 10 km of cross-country ski trails, and some museums and churches to visit",
+          "options": [
+            "Arinsal",
+            "Ordino",
+            "Pal",
+            "Pas de la Casa"
+          ],
+          "correct_index": 1,
+          "explanation": "Ordino: over 10 km of cross-country ski trails, and some museums and churches to visit"
+        },
+        {
+          "id": "andorra_q07",
+          "question": "Which destination is described this way: has an Olympic size ice skating rink and entertainment complex",
+          "options": [
+            "Arinsal",
+            "Pas de la Casa",
+            "Canillo",
+            "Soldeu"
+          ],
+          "correct_index": 2,
+          "explanation": "Canillo: has an Olympic size ice skating rink and entertainment complex"
+        },
+        {
+          "id": "andorra_q08",
+          "question": "Which destination is described this way: small village and ski resort in the north west",
+          "options": [
+            "Pal",
+            "Pas de la Casa",
+            "Andorra la Vella",
+            "Arinsal"
+          ],
+          "correct_index": 3,
+          "explanation": "Arinsal: small village and ski resort in the north west"
+        },
+        {
+          "id": "andorra_q09",
+          "question": "Which destination is described this way: a town that preserves the typical appearance of the traditional Pyrenean village",
+          "options": [
+            "Pal",
+            "Pas de la Casa",
+            "Soldeu",
+            "Andorra la Vella"
+          ],
+          "correct_index": 0,
+          "explanation": "Pal: a town that preserves the typical appearance of the traditional Pyrenean village"
+        },
+        {
+          "id": "andorra_q10",
+          "question": "Which destination is described this way: a ski resort that has the best snow reliability in Andorra, and a variety of different bars to visit during the evening",
+          "options": [
+            "Andorra la Vella",
+            "Pas de la Casa",
+            "Santa Coloma d'Andorra",
+            "Sant Julia de Loria"
+          ],
+          "correct_index": 1,
+          "explanation": "Pas de la Casa: a ski resort that has the best snow reliability in Andorra, and a variety of different bars to visit during the evening"
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "id": "fact_01",
+      "topic": "Country context",
+      "fact": "For 715 years, from 1278 to 1993, Andorrans lived under a unique co-principality ruled by the French head of state and the Spanish bishop of Urgell. In 1993, this feudal system was modified with the titular heads of state retained, but the Andorra government transformed into a parliamentary democracy. The French claim goes back to the Counts of Foix, whose claim passed to the Kings of Navarre,"
+    },
+    {
+      "id": "fact_02",
+      "topic": "Country context",
+      "fact": "Tourism, the mainstay of Andorra's tiny, well-to-do economy, accounts for roughly 80% of GDP. An estimated 9 million tourists visit annually, attracted by Andorra's duty-free status and by its summer and winter resorts. Andorra's comparative advantage has eroded as the economies of neighbouring France and Spain have been opened up, providing broader availability of goods and lower tariffs. The"
+    },
+    {
+      "id": "fact_03",
+      "topic": "Country context",
+      "fact": "Electricity is supplied at 220 to 230 V 50 Hz. Outlets are the European standard CEE-7/7 \"Schukostecker\" or \"Schuko\" or the compatible, CEE-7/16 \"Europlug\" types"
+    },
+    {
+      "id": "fact_04",
+      "topic": "Country context",
+      "fact": "Andorra la Vella: the capital's old town is characterized by old stone streets and houses. Escaldes-Engordany , next door, hosts a hot spa, a perfume museum and an art gallery"
+    },
+    {
+      "id": "fact_05",
+      "topic": "Country context",
+      "fact": "Santa Coloma d'Andorra: well known for its pre-Romanesque parish church"
+    },
+    {
+      "id": "fact_06",
+      "topic": "Country context",
+      "fact": "Sant Julia de Loria: south of Santa Coloma towards the border with Spain"
+    },
+    {
+      "id": "fact_07",
+      "topic": "Country context",
+      "fact": "Encamp: has the ruins of a Romanesque church and several small museums"
+    },
+    {
+      "id": "fact_08",
+      "topic": "Country context",
+      "fact": "La Massana: small town and parish about 5 miles north of Andorra La Vella. You can access Arinsal—Pal ski area from it directly"
+    }
+  ],
+  "hotels": [
+    {
+      "id": "base_andorra_la_vella",
+      "name": "Suggested base area: Andorra la Vella",
+      "neighborhood": "Andorra la Vella",
+      "tier": "Area suggestion, not a hotel listing",
+      "price_night": "Rates and availability vary by property; check providers directly.",
+      "description": "Andorra la Vella is one of the guide-listed cities to consider as a base. Compare location, transport and current reviews.",
+      "tips": "Verify current prices and availability with the property or booking provider."
+    },
+    {
+      "id": "base_santa_coloma_d_andorra",
+      "name": "Suggested base area: Santa Coloma d'Andorra",
+      "neighborhood": "Santa Coloma d'Andorra",
+      "tier": "Area suggestion, not a hotel listing",
+      "price_night": "Rates and availability vary by property; check providers directly.",
+      "description": "Santa Coloma d'Andorra is one of the guide-listed cities to consider as a base. Compare location, transport and current reviews.",
+      "tips": "Verify current prices and availability with the property or booking provider."
+    },
+    {
+      "id": "base_sant_julia_de_loria",
+      "name": "Suggested base area: Sant Julia de Loria",
+      "neighborhood": "Sant Julia de Loria",
+      "tier": "Area suggestion, not a hotel listing",
+      "price_night": "Rates and availability vary by property; check providers directly.",
+      "description": "Sant Julia de Loria is one of the guide-listed cities to consider as a base. Compare location, transport and current reviews.",
+      "tips": "Verify current prices and availability with the property or booking provider."
+    }
+  ],
+  "airports": [],
+  "content_sources": [
+    {
+      "id": "wikivoyage_country",
+      "title": "Wikivoyage: Andorra country guide and revision history",
+      "publisher": "Wikivoyage contributors",
+      "url": "https://en.wikivoyage.org/wiki/Andorra",
+      "history_url": "https://en.wikivoyage.org/w/index.php?title=Andorra&action=history",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "changes_made": "Selected entries and descriptions were shortened and structured into an offline guide.",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "wikivoyage_phrasebook",
+      "title": "Wikivoyage phrasebook: Catalan phrasebook",
+      "publisher": "Wikivoyage contributors",
+      "url": "https://en.wikivoyage.org/wiki/Catalan_phrasebook",
+      "history_url": "https://en.wikivoyage.org/w/index.php?title=Catalan_phrasebook&action=history",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "changes_made": "Selected phrasebook entries were shortened and structured for offline use.",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "image_andorra_la_vella",
+      "title": "Wikimedia Commons image: Tribunal Constitucional, Andorra la Vella.jpg",
+      "publisher": "Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:Tribunal_Constitucional,_Andorra_la_Vella.jpg",
+      "checked_on": "2026-12-10"
+    }
+  ]
+}

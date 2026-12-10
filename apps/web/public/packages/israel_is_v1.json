@@ -1,0 +1,765 @@
+{
+  "manifest": {
+    "package_id": "israel_is_v1",
+    "destination_id": "israel",
+    "name": "Israel",
+    "country": "Israel",
+    "region": null,
+    "coverage_scope": "country",
+    "version": 2,
+    "schema_version": "1.0.0",
+    "created_at": "2026-12-10T00:00:00Z",
+    "size_bytes": 155648,
+    "checksum_sha256": "8f8b1fcb19e36e9d1528d76655838d5c2969e00538520100b161db72cc177ad5",
+    "checksum_file": "israel_is_v1.sqlite",
+    "capabilities": {
+      "offline_fts": true,
+      "offline_maps": true,
+      "audio_phrases": false
+    },
+    "content_license": "CC BY-SA 4.0 for reused Wikivoyage text; see content_sources for attribution and history links."
+  },
+  "overview": {
+    "tagline": "Israel: country-wide travel guide",
+    "summary": "Israel ( Hebrew : מדינת ישראל Medinat Yisra'el ; Arabic: دولة إسرائيل dawlat ʔisrāʔīl ) is a small yet diverse Middle Eastern country. The modern State of Israel was established in 1948 as a homeland for the Jewish people, but the region contains thousands of years of history for many peoples and religions in addition to the Jews. Israel is considered part of the Holy Land (together with areas of Jordan , Egypt and the Palestinian territories ), and of the Levant and in ancient history of the Fertile Crescent . The three major Abrahamic religions of Judaism , Christianity and Islam , as well as the Baha'i Faith , have strong ties to this land, and their holy and historic sites are major destinations for pilgrims and tourists from around the world. The Israeli population is about 74% Jews, 21% Arabs, and 5% non-Arab Christians and others. Most of the Jews are descended from Olim",
+    "currency": {
+      "name": "Check local currency information",
+      "code": "",
+      "symbol": "—",
+      "tipping_culture": "Tipping customs vary by service and region; check the bill and ask locally."
+    },
+    "language": "See linked country guide",
+    "timezone": "Check local time information",
+    "emergency_numbers": {},
+    "cultural_dos_and_donts": {
+      "dos": [
+        "Follow posted guidance at cultural, religious and protected sites.",
+        "Ask permission before photographing people or private places."
+      ],
+      "donts": [
+        "Do not enter sacred, protected or private areas without permission.",
+        "Check current local travel and safety guidance before setting out."
+      ]
+    }
+  },
+  "landmarks": [
+    {
+      "id": "jerusalem",
+      "name": "Jerusalem",
+      "category": "City in the country guide",
+      "neighborhood": "Israel",
+      "description": "the capital and largest city of Israel; a diverse city sacred for millennia to the three Abrahamic religions (Jews, Christians and Muslims). It has an abundance of historic sites from five millennia",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Israel",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 31.776679,
+        "lng": 35.234156
+      },
+      "image_asset": "images/jerusalem.webp",
+      "image_author": "Berthold Werner",
+      "image_license": "CC BY-SA 3.0",
+      "image_license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "image_source_url": "https://commons.wikimedia.org/wiki/File:Jerusalem_Damaskustor_BW_1.jpg",
+      "image_credit": "Berthold Werner, CC BY-SA 3.0; “Jerusalem Damaskustor BW 1.jpg” — https://commons.wikimedia.org/wiki/File:Jerusalem_Damaskustor_BW_1.jpg; license: https://creativecommons.org/licenses/by-sa/3.0"
+    },
+    {
+      "id": "tel_aviv",
+      "name": "Tel Aviv",
+      "category": "City in the country guide",
+      "neighborhood": "Israel",
+      "description": "the center of Israel's economy and modern culture, this vibrant city is known as the \"White City\" for its Bauhaus architecture. It is home to beautiful historic architecture in its Old Jaffa district, and towering skyscrapers, sandy beaches, bustling markets, a vibrant LGBT scene and the largest nightclub scene of the Middle East",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Israel",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 32.08,
+        "lng": 34.78
+      }
+    },
+    {
+      "id": "akko",
+      "name": "Akko",
+      "category": "City in the country guide",
+      "neighborhood": "Israel",
+      "description": "(Acre) – an ancient town with a historic port and the most sacred Baha'i site. Its coastal old town is particularly beautiful",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Israel",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 32.926111,
+        "lng": 35.083889
+      }
+    },
+    {
+      "id": "be_er_sheva",
+      "name": "Be'er Sheva",
+      "category": "City in the country guide",
+      "neighborhood": "Israel",
+      "description": "the de facto capital of the Negev region",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Israel",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 31.252222,
+        "lng": 34.786667
+      }
+    },
+    {
+      "id": "eilat",
+      "name": "Eilat",
+      "category": "City in the country guide",
+      "neighborhood": "Israel",
+      "description": "the 'Goa of the Middle East', Israel's window on the Red Sea, a vibrant resort city",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Israel",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 29.55,
+        "lng": 34.95
+      }
+    },
+    {
+      "id": "haifa",
+      "name": "Haifa",
+      "category": "City in the country guide",
+      "neighborhood": "Israel",
+      "description": "the largest city in northern Israel, this city possesses beautiful seaside views from its peak on Mount Carmel, as well as a rich heritage as a major port city. The city is home to historic Ottoman and Mediterranean-style architecture, with red rooftops, cobbled streets and palm trees. It is home to the ornate Baha'i World Center (a UNESCO World Heritage Site ), and its picturesque gardens, which are considered the",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Israel",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 32.819167,
+        "lng": 34.999167
+      }
+    },
+    {
+      "id": "nazareth",
+      "name": "Nazareth",
+      "category": "City in the country guide",
+      "neighborhood": "Israel",
+      "description": "the hometown of Jesus, now the largest Arab city in Israel",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Israel",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 32.702103,
+        "lng": 35.29785
+      }
+    },
+    {
+      "id": "safed",
+      "name": "Safed",
+      "category": "City in the country guide",
+      "neighborhood": "Israel",
+      "description": "(Tzfat) – a fascinating mountaintop city filled with artists and mystics, home to ARI school of Kabbalah",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Israel",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 32.965833,
+        "lng": 35.498333
+      }
+    },
+    {
+      "id": "tiberias",
+      "name": "Tiberias",
+      "category": "City in the country guide",
+      "neighborhood": "Israel",
+      "description": "a modern resort town with an ancient background, on the western shore of the Sea of Galilee",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Israel",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 32.789722,
+        "lng": 35.524722
+      }
+    },
+    {
+      "id": "masada",
+      "name": "Masada",
+      "category": "Region in the country guide",
+      "neighborhood": "Israel",
+      "description": "high on a plateau above the Dead Sea, the scene of the Zealots' last stand against the might of Rome. A UNESCO World Heritage site",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Israel",
+        "region",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 31.315556,
+        "lng": 35.353889
+      }
+    },
+    {
+      "id": "ein_avdat",
+      "name": "Ein Avdat",
+      "category": "Region in the country guide",
+      "neighborhood": "Israel",
+      "description": "beautiful steep canyon and a popular hiking spot",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Israel",
+        "region",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 30.826389,
+        "lng": 34.766389
+      }
+    },
+    {
+      "id": "caesarea_national_park",
+      "name": "Caesarea National Park",
+      "category": "Region in the country guide",
+      "neighborhood": "Israel",
+      "description": "an ancient Roman and Crusader city with well-preserved remains",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Israel",
+        "region",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 32.5,
+        "lng": 34.9
+      }
+    }
+  ],
+  "foods": [
+    {
+      "id": "krem",
+      "name": "KREM",
+      "category": "Local food",
+      "description": "bo ( קרמבו A hybrid of the words KREM and BO , \"Cream\" and \"In it\", respectively ). A favorite Israeli chocolate snack. It is composed of a round cookie, on which cream (most often vanilla-flavored, but there is also a mocha variety) lies, covered with a chocolate shell. Krembos come wrapped in aluminum foil, and are very delicate. They are rarely found in the summer due to their tendency to melt in hot weather",
+      "where_to_try": "Look for KREM at restaurants and markets in Israel; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "kosher_food",
+      "name": "Kosher food",
+      "category": "Local food",
+      "description": "While many popular dishes in Israel are typical of Middle Eastern cuisine , its cuisine is as diverse as the population. Food is generally of a very high standard, and immigrants from around the world brought almost every genre and type of food to Israel. is widely available. Even restaurants without Kosher certificates follow some guidelines of Kashrut to some extent. Tipping is very common in sit-in places that",
+      "where_to_try": "Look for Kosher food at restaurants and markets in Israel; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "lafa",
+      "name": "lafa",
+      "category": "Local food",
+      "description": "Israelis tend to consider falafel and hummus as national dishes, although these dishes do not originate in Israel and are eaten throughout the Levant region. A serving of Falafel includes falafel balls, which are small fried balls of mashed chickpeas and/or fava beans, usually served inside a pita bread (or its larger cousin, the bread) with hummus-chips-salat (hummus, French fries and vegetable salad) and tahini. A",
+      "where_to_try": "Look for lafa at restaurants and markets in Israel; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "hummus_chips_salat",
+      "name": "hummus-chips-salat",
+      "category": "Local food",
+      "description": "Israelis tend to consider falafel and hummus as national dishes, although these dishes do not originate in Israel and are eaten throughout the Levant region. A serving of Falafel includes falafel balls, which are small fried balls of mashed chickpeas and/or fava beans, usually served inside a pita bread (or its larger cousin, the lafa bread) with (hummus, French fries and vegetable salad) and tahini. A selection of",
+      "where_to_try": "Look for hummus-chips-salat at restaurants and markets in Israel; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "shawarma",
+      "name": "shawarma",
+      "category": "Local food",
+      "description": "Another popular option is – sliced turkey or lamb meat, also served inside a pita/lafa with hummus-chips-salat toppings. Many other things can fit your pita: for example, Me'orav Yerushalemi (Jerusalemite mix), which contain several types of offal meat, or perhaps even schnitzel, a batter fried chicken breast which is somewhat inspired by the Viennese original",
+      "where_to_try": "Look for shawarma at restaurants and markets in Israel; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "sabikh",
+      "name": "sabikh",
+      "category": "Local food",
+      "description": "Another street food gaining popularity is the Iraqi-origin : a pita bread stuffed with a hard boiled egg, batter-dipped deep fried eggplant, hummus, tehini, potatoes, and salad",
+      "where_to_try": "Look for sabikh at restaurants and markets in Israel; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "kosher",
+      "name": "kosher",
+      "category": "Local food",
+      "description": "Israeli cuisine is heavily influenced by the ancient Jewish laws of food. The word kosher means anything that is allowed by Jewish religious laws, in this case food laws. Among other things kashrut requires complete segregation of meat and dairy foods, dishes and utensils; select types of fish are kosher but most 'sea foods' are not; meat must undergo a ritual slaughter process; and all foods must be prepared under",
+      "where_to_try": "Look for kosher at restaurants and markets in Israel; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "kashrut",
+      "name": "kashrut",
+      "category": "Local food",
+      "description": "Israeli cuisine is heavily influenced by the ancient Jewish laws of kosher food. The word kosher means anything that is allowed by Jewish religious laws, in this case food laws. Among other things requires complete segregation of meat and dairy foods, dishes and utensils; select types of fish are kosher but most 'sea foods' are not; meat must undergo a ritual slaughter process; and all foods must be prepared under",
+      "where_to_try": "Look for kashrut at restaurants and markets in Israel; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "b_sari",
+      "name": "b'sari",
+      "category": "Local food",
+      "description": "Israeli cuisine is heavily influenced by the ancient Jewish laws of kosher food. The word kosher means anything that is allowed by Jewish religious laws, in this case food laws. Among other things kashrut requires complete segregation of meat and dairy foods, dishes and utensils; select types of fish are kosher but most 'sea foods' are not; meat must undergo a ritual slaughter process; and all foods must be prepared",
+      "where_to_try": "Look for b'sari at restaurants and markets in Israel; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "chalavi",
+      "name": "chalavi",
+      "category": "Local food",
+      "description": "Israeli cuisine is heavily influenced by the ancient Jewish laws of kosher food. The word kosher means anything that is allowed by Jewish religious laws, in this case food laws. Among other things kashrut requires complete segregation of meat and dairy foods, dishes and utensils; select types of fish are kosher but most 'sea foods' are not; meat must undergo a ritual slaughter process; and all foods must be prepared",
+      "where_to_try": "Look for chalavi at restaurants and markets in Israel; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "kasher",
+      "name": "kasher",
+      "category": "Local food",
+      "description": "The word for kosher is pronounced (כָּשֵר) in Modern Hebrew, while the Hebrew word for \"fitness\" is Kosher (in Israel, gyms are known as kheder kosher , i.e. fitness room ). The words have the same root – kosher food is food that is \"fit\" to eat for religious Jews",
+      "where_to_try": "Look for kasher at restaurants and markets in Israel; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "kheder_kosher",
+      "name": "kheder kosher",
+      "category": "Local food",
+      "description": "The word for kosher is pronounced kasher (כָּשֵר) in Modern Hebrew, while the Hebrew word for \"fitness\" is Kosher (in Israel, gyms are known as , i.e. fitness room ). The words have the same root – kosher food is food that is \"fit\" to eat for religious Jews",
+      "where_to_try": "Look for kheder kosher at restaurants and markets in Israel; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country"
+    }
+  ],
+  "phrases": [
+    {
+      "id": "phrase_hello_peace",
+      "category": "Basics",
+      "english": "Hello (Peace)",
+      "translated": "שלום ( shalom - shah-LOHM ) The Hebrew greeting, literally \"peace.\" The English \"Hi\" is also used",
+      "phonetic": "shalom - shah-LOHM",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_bye_peace",
+      "category": "Basics",
+      "english": "Bye (Peace)",
+      "translated": "שלום ( shalom - shah-LOHM ) Yes, the greeting is the same for the start and end of conversation. See also \"See you later\"",
+      "phonetic": "shalom - shah-LOHM",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_see_you_later",
+      "category": "Basics",
+      "english": "See you later",
+      "translated": "להתראות ( lehitra'ot - leh-hit-rah-'OHT ) The most common farewell greeting, besides the English \"Bye\". Again, the English \"Bye\" is also used",
+      "phonetic": "lehitra'ot - leh-hit-rah-'OHT",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_good_morning",
+      "category": "Basics",
+      "english": "Good morning",
+      "translated": "בוקר טוב",
+      "phonetic": "boker tov - BOH-ker TOHV",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_good_afternoon",
+      "category": "Basics",
+      "english": "Good afternoon",
+      "translated": "צהריים טובים ( tsohorayim tovim - tsoh-hoh-RAH-yeem toh-VEEM )",
+      "phonetic": "tsohorayim tovim - tsoh-hoh-RAH-yeem toh-VEEM",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_good_evening",
+      "category": "Basics",
+      "english": "Good evening",
+      "translated": "ערב טוב",
+      "phonetic": "`erev tov - EH-rev TOHV",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_good_night",
+      "category": "Basics",
+      "english": "Good night",
+      "translated": "לילה טוב",
+      "phonetic": "laylah tov - LIGH-lah TOHV",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_how_are_you_what_s_your_wellbeing_peace_addressing_to_a_man",
+      "category": "Basics",
+      "english": "How are you? (What's your wellbeing/peace?)- addressing to a man",
+      "translated": "‫מה שלומך?‬",
+      "phonetic": "mah shlomkha? - mah shlom-KHAH",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_how_are_you_what_s_your_wellbeing_peace_addressing_to_a_woman",
+      "category": "Basics",
+      "english": "How are you? (What's your wellbeing/peace?)- addressing to a woman",
+      "translated": "‫מה שלומך?‬",
+      "phonetic": "mah shlomekh? - mah shloh-MEKH",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_how_are_you_what_s_being_heard",
+      "category": "Basics",
+      "english": "How are you? (What's being heard?)",
+      "translated": "‫מה נשמע?‬",
+      "phonetic": "mah nishma[`]? - mah nish-MAH",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_what_s_up_what_s_happening",
+      "category": "Basics",
+      "english": "What's up? (What's happening?)",
+      "translated": "?מה קורה",
+      "phonetic": "mah koreh? - mah kor-EH",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_what_s_up_2_what_s_the_business",
+      "category": "Basics",
+      "english": "What's up #2? (What's the business?)",
+      "translated": "?מה העיניינים",
+      "phonetic": "mah ha-`inyanim? - mah ha-`in-ya-NIM?",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_thank_you",
+      "category": "Basics",
+      "english": "Thank you",
+      "translated": "תודה",
+      "phonetic": "todah - toh-DAH",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_please_you_re_welcome",
+      "category": "Basics",
+      "english": "Please/ You're welcome",
+      "translated": "בבקשה",
+      "phonetic": "bevakashah - be-vah-kuh-SHAH",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_excuse_me",
+      "category": "Basics",
+      "english": "Excuse me",
+      "translated": "סליחה",
+      "phonetic": "sli h ah - slee-KHAH",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_i_don_t_understand_said_by_a_man",
+      "category": "Basics",
+      "english": "I don't understand (said by a man)",
+      "translated": "אני לא מבין",
+      "phonetic": "ani lo mevin - ahni loh meh-VEEN",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    }
+  ],
+  "quizzes": [
+    {
+      "id": "israel_country_quiz_v1",
+      "title": "Israel Places and Phrases Quiz",
+      "difficulty": "easy",
+      "questions": [
+        {
+          "id": "israel_q01",
+          "question": "Which destination is described this way: the capital and largest city of Israel; a diverse city sacred for millennia to the three Abrahamic religions (Jews, Christians and Muslims). It has an abundance of historic sites from five millennia",
+          "options": [
+            "Jerusalem",
+            "Tel Aviv",
+            "Akko",
+            "Be'er Sheva"
+          ],
+          "correct_index": 0,
+          "explanation": "Jerusalem: the capital and largest city of Israel; a diverse city sacred for millennia to the three Abrahamic religions (Jews, Christians and Muslims). It has an abundance of historic sites from five millennia"
+        },
+        {
+          "id": "israel_q02",
+          "question": "Which destination is described this way: the center of Israel's economy and modern culture, this vibrant city is known as the \"White City\" for its Bauhaus architecture. It is home to beautiful historic architecture in its Old Jaffa district, and towering skyscrapers, sandy beaches, bustling markets, a vibrant LGBT scene and the largest nightclub scene of the Middle East",
+          "options": [
+            "Be'er Sheva",
+            "Tel Aviv",
+            "Eilat",
+            "Haifa"
+          ],
+          "correct_index": 1,
+          "explanation": "Tel Aviv: the center of Israel's economy and modern culture, this vibrant city is known as the \"White City\" for its Bauhaus architecture. It is home to beautiful historic architecture in its Old Jaffa district, and towering skyscrapers, sandy beaches, bustling markets, a vibrant LGBT scene and the largest nightclub scene of the Middle East"
+        },
+        {
+          "id": "israel_q03",
+          "question": "Which destination is described this way: (Acre) – an ancient town with a historic port and the most sacred Baha'i site. Its coastal old town is particularly beautiful",
+          "options": [
+            "Be'er Sheva",
+            "Haifa",
+            "Akko",
+            "Nazareth"
+          ],
+          "correct_index": 2,
+          "explanation": "Akko: (Acre) – an ancient town with a historic port and the most sacred Baha'i site. Its coastal old town is particularly beautiful"
+        },
+        {
+          "id": "israel_q04",
+          "question": "Which destination is described this way: the de facto capital of the Negev region",
+          "options": [
+            "Eilat",
+            "Haifa",
+            "Safed",
+            "Be'er Sheva"
+          ],
+          "correct_index": 3,
+          "explanation": "Be'er Sheva: the de facto capital of the Negev region"
+        },
+        {
+          "id": "israel_q05",
+          "question": "Which destination is described this way: the 'Goa of the Middle East', Israel's window on the Red Sea, a vibrant resort city",
+          "options": [
+            "Eilat",
+            "Haifa",
+            "Nazareth",
+            "Safed"
+          ],
+          "correct_index": 0,
+          "explanation": "Eilat: the 'Goa of the Middle East', Israel's window on the Red Sea, a vibrant resort city"
+        },
+        {
+          "id": "israel_q06",
+          "question": "Which destination is described this way: the largest city in northern Israel, this city possesses beautiful seaside views from its peak on Mount Carmel, as well as a rich heritage as a major port city. The city is home to historic Ottoman and Mediterranean-style architecture, with red rooftops, cobbled streets and palm trees. It is home to the ornate Baha'i World Center (a UNESCO World Heritage Site ), and its picturesque gardens, which are considered the",
+          "options": [
+            "Safed",
+            "Haifa",
+            "Tiberias",
+            "Masada"
+          ],
+          "correct_index": 1,
+          "explanation": "Haifa: the largest city in northern Israel, this city possesses beautiful seaside views from its peak on Mount Carmel, as well as a rich heritage as a major port city. The city is home to historic Ottoman and Mediterranean-style architecture, with red rooftops, cobbled streets and palm trees. It is home to the ornate Baha'i World Center (a UNESCO World Heritage Site ), and its picturesque gardens, which are considered the"
+        },
+        {
+          "id": "israel_q07",
+          "question": "Which destination is described this way: the hometown of Jesus, now the largest Arab city in Israel",
+          "options": [
+            "Safed",
+            "Masada",
+            "Nazareth",
+            "Ein Avdat"
+          ],
+          "correct_index": 2,
+          "explanation": "Nazareth: the hometown of Jesus, now the largest Arab city in Israel"
+        },
+        {
+          "id": "israel_q08",
+          "question": "Which destination is described this way: (Tzfat) – a fascinating mountaintop city filled with artists and mystics, home to ARI school of Kabbalah",
+          "options": [
+            "Tiberias",
+            "Masada",
+            "Caesarea National Park",
+            "Safed"
+          ],
+          "correct_index": 3,
+          "explanation": "Safed: (Tzfat) – a fascinating mountaintop city filled with artists and mystics, home to ARI school of Kabbalah"
+        },
+        {
+          "id": "israel_q09",
+          "question": "Which destination is described this way: a modern resort town with an ancient background, on the western shore of the Sea of Galilee",
+          "options": [
+            "Tiberias",
+            "Masada",
+            "Ein Avdat",
+            "Caesarea National Park"
+          ],
+          "correct_index": 0,
+          "explanation": "Tiberias: a modern resort town with an ancient background, on the western shore of the Sea of Galilee"
+        },
+        {
+          "id": "israel_q10",
+          "question": "Which destination is described this way: high on a plateau above the Dead Sea, the scene of the Zealots' last stand against the might of Rome. A UNESCO World Heritage site",
+          "options": [
+            "Caesarea National Park",
+            "Masada",
+            "Jerusalem",
+            "Tel Aviv"
+          ],
+          "correct_index": 1,
+          "explanation": "Masada: high on a plateau above the Dead Sea, the scene of the Zealots' last stand against the might of Rome. A UNESCO World Heritage site"
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "id": "fact_01",
+      "topic": "Country context",
+      "fact": "While the current state of Israel is a relatively new country founded in 1948, the \" land of Israel\" has a long, complex history stretching back thousands of years to the beginnings of human civilization. It's been invaded by virtually every Old World empire including the Egyptians, Assyrians, Babylonians, Persians, Greeks, Romans, Arabs, Crusaders, Mongols, Ottomans, French (with Napoleon as"
+    },
+    {
+      "id": "fact_02",
+      "topic": "Country context",
+      "fact": "Israel has been inhabited for tens of thousands of years, with Neanderthal remains from the region dating back 50,000 years. Its strategic location serving as a land bridge from Asia to Egypt and the rest of Africa made Israel an ideal target for conquerors through the ages. The first nation to conquer the land was Egypt , in the 16th century BC. In the Fifth Year of Pharaoh Merenptah (roughly"
+    },
+    {
+      "id": "fact_03",
+      "topic": "Country context",
+      "fact": "Several decades later, the Persian empire conquered Babylonia, and allowed the Jewish exiles to return and reestablish a province centered around Jerusalem. The Persian empire was in turn conquered in ~330 BC by Alexander the Great . In ~166 BC, the Maccabees rebelled against the Seleucid Greeks and established an independent Jewish state, but this state was conquered in 63 BC by the Roman Empire"
+    },
+    {
+      "id": "fact_04",
+      "topic": "Country context",
+      "fact": "Periodic Jewish revolts against the Romans had some temporary success, but eventually led to destruction and exile for the Jews. The Roman/Byzantine Empire continued to rule the area until the 7th century, when the area was conquered (very briefly) by the Persians , and then by the Muslim Arabs . In the Crusades (11th-13th centuries), Christians were temporarily able to conquer the Holy Land from"
+    },
+    {
+      "id": "fact_05",
+      "topic": "Country context",
+      "fact": "During the 1920s, the British were handed a mandate to prepare the region for a future Jewish state. Arab pressure led to the eastern part of the mandate being split off into the Arab kingdom of Transjordan (now Jordan ) and declared off-limits for Jews"
+    },
+    {
+      "id": "fact_06",
+      "topic": "Country context",
+      "fact": "The first two major waves of modern Jewish immigration were in 1882 and the early 1900s, under Ottoman rule, followed by refugees from Nazi Germany in the 1930s and 1940s. Before 1948, immigration was almost exclusively by Ashkenazi Jews, who spoke mostly Yiddish and/or the national languages of their countries of residence. Initially, religious Jews were largely opposed to the idea of Zionism,"
+    },
+    {
+      "id": "fact_07",
+      "topic": "Country context",
+      "fact": "While several Arab leaders and individuals welcomed Jewish immigration to develop the largely agricultural land, starting in the 1920s the Arab majority was vocally hostile to Zionism. Both Zionist and non-Zionist Jews were attacked during the riots of 1929 and the later Arab revolt of 1936-1939. During World War II, Haj Amin al-Husseini, the Grand Mufti of Jerusalem, openly allied with Nazi"
+    },
+    {
+      "id": "fact_08",
+      "topic": "Country context",
+      "fact": "After two years of growing violence between Jews, Arabs, and the British government, in the fall of 1947 the British decided to withdraw from the area. The UN recommended that the territory of Palestine be partitioned into separate Jewish and Arab states, which was agreed to by both the United States and the Soviet Union. The Jews accepted the plan, but the Arabs firmly rejected it. Nonetheless,"
+    }
+  ],
+  "hotels": [
+    {
+      "id": "base_jerusalem",
+      "name": "Suggested base area: Jerusalem",
+      "neighborhood": "Jerusalem",
+      "tier": "Area suggestion, not a hotel listing",
+      "price_night": "Rates and availability vary by property; check providers directly.",
+      "description": "Jerusalem is one of the guide-listed cities to consider as a base. Compare location, transport and current reviews.",
+      "tips": "Verify current prices and availability with the property or booking provider."
+    },
+    {
+      "id": "base_tel_aviv",
+      "name": "Suggested base area: Tel Aviv",
+      "neighborhood": "Tel Aviv",
+      "tier": "Area suggestion, not a hotel listing",
+      "price_night": "Rates and availability vary by property; check providers directly.",
+      "description": "Tel Aviv is one of the guide-listed cities to consider as a base. Compare location, transport and current reviews.",
+      "tips": "Verify current prices and availability with the property or booking provider."
+    },
+    {
+      "id": "base_akko",
+      "name": "Suggested base area: Akko",
+      "neighborhood": "Akko",
+      "tier": "Area suggestion, not a hotel listing",
+      "price_night": "Rates and availability vary by property; check providers directly.",
+      "description": "Akko is one of the guide-listed cities to consider as a base. Compare location, transport and current reviews.",
+      "tips": "Verify current prices and availability with the property or booking provider."
+    }
+  ],
+  "airports": [],
+  "content_sources": [
+    {
+      "id": "wikivoyage_country",
+      "title": "Wikivoyage: Israel country guide and revision history",
+      "publisher": "Wikivoyage contributors",
+      "url": "https://en.wikivoyage.org/wiki/Israel",
+      "history_url": "https://en.wikivoyage.org/w/index.php?title=Israel&action=history",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "changes_made": "Selected entries and descriptions were shortened and structured into an offline guide.",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "wikivoyage_phrasebook",
+      "title": "Wikivoyage phrasebook: Hebrew phrasebook",
+      "publisher": "Wikivoyage contributors",
+      "url": "https://en.wikivoyage.org/wiki/Hebrew_phrasebook",
+      "history_url": "https://en.wikivoyage.org/w/index.php?title=Hebrew_phrasebook&action=history",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "changes_made": "Selected phrasebook entries were shortened and structured for offline use.",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "image_jerusalem",
+      "title": "Wikimedia Commons image: Jerusalem Damaskustor BW 1.jpg",
+      "publisher": "Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:Jerusalem_Damaskustor_BW_1.jpg",
+      "checked_on": "2026-12-10"
+    }
+  ]
+}

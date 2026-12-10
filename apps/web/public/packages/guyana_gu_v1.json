@@ -1,0 +1,539 @@
+{
+  "manifest": {
+    "package_id": "guyana_gu_v1",
+    "destination_id": "guyana",
+    "name": "Guyana",
+    "country": "Guyana",
+    "region": null,
+    "coverage_scope": "country",
+    "version": 2,
+    "schema_version": "1.0.0",
+    "created_at": "2026-12-10T00:00:00Z",
+    "size_bytes": 114688,
+    "checksum_sha256": "99c48ef2a10e31e44f74760cd7cd60ea2f7829edfd07910cff0792b1fbb17ae3",
+    "checksum_file": "guyana_gu_v1.sqlite",
+    "capabilities": {
+      "offline_fts": true,
+      "offline_maps": true,
+      "audio_phrases": false
+    },
+    "content_license": "CC BY-SA 4.0 for reused Wikivoyage text; see content_sources for attribution and history links."
+  },
+  "overview": {
+    "tagline": "Guyana: country-wide travel guide",
+    "summary": "Guyana is an English-speaking country where you can find untouched South American nature, amazing wildlife and birding experiences, rich culture and heritage, and a multiethnic Caribbean vibe. 90% of the population live along the coast, leaving the country's interior untouched, and to be explored",
+    "currency": {
+      "name": "Check local currency information",
+      "code": "",
+      "symbol": "—",
+      "tipping_culture": "Tipping customs vary by service and region; check the bill and ask locally."
+    },
+    "language": "See linked country guide",
+    "timezone": "Check local time information",
+    "emergency_numbers": {},
+    "cultural_dos_and_donts": {
+      "dos": [
+        "Follow posted guidance at cultural, religious and protected sites.",
+        "Ask permission before photographing people or private places."
+      ],
+      "donts": [
+        "Do not enter sacred, protected or private areas without permission.",
+        "Check current local travel and safety guidance before setting out."
+      ]
+    }
+  },
+  "landmarks": [
+    {
+      "id": "georgetown",
+      "name": "Georgetown",
+      "category": "City in the country guide",
+      "neighborhood": "Guyana",
+      "description": "the largest city in and capital of Guyana with fascinating wooden colonial buildings",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Guyana",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 6.805833,
+        "lng": -58.150833
+      },
+      "image_asset": "images/georgetown.webp",
+      "image_author": "LLs",
+      "image_license": "CC BY-SA 4.0",
+      "image_license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "image_source_url": "https://commons.wikimedia.org/wiki/File:Georgetown_-_Guyana.png",
+      "image_credit": "LLs, CC BY-SA 4.0; “Georgetown - Guyana.png” — https://commons.wikimedia.org/wiki/File:Georgetown_-_Guyana.png; license: https://creativecommons.org/licenses/by-sa/4.0"
+    },
+    {
+      "id": "bartica",
+      "name": "Bartica",
+      "category": "City in the country guide",
+      "neighborhood": "Guyana",
+      "description": "the \"Gateway to the Interior\" and Guyana's rich gold and diamond mines",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Guyana",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 6.4,
+        "lng": -58.616667
+      }
+    },
+    {
+      "id": "charity",
+      "name": "Charity",
+      "category": "City in the country guide",
+      "neighborhood": "Guyana",
+      "description": "a port city",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Guyana",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 7.4,
+        "lng": -58.6
+      }
+    },
+    {
+      "id": "mabaruma",
+      "name": "Mabaruma",
+      "category": "City in the country guide",
+      "neighborhood": "Guyana",
+      "description": "a regional administrative centre near the Venezuelan border",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Guyana",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 8.2,
+        "lng": -59.783333
+      }
+    },
+    {
+      "id": "new_amsterdam",
+      "name": "New Amsterdam",
+      "category": "City in the country guide",
+      "neighborhood": "Guyana",
+      "description": "large town with old colonial buildings",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Guyana",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 6.25,
+        "lng": -57.516667
+      }
+    },
+    {
+      "id": "lethem",
+      "name": "Lethem",
+      "category": "City in the country guide",
+      "neighborhood": "Guyana",
+      "description": "a base for exploring the Kanuku and the Moco Moco mountains and falls",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Guyana",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 3.383333,
+        "lng": -59.8
+      }
+    },
+    {
+      "id": "linden",
+      "name": "Linden",
+      "category": "City in the country guide",
+      "neighborhood": "Guyana",
+      "description": "a mining town (bauxite) near Gluck Island, an uninhabited island that is an eco-tourist destination",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Guyana",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 6.0,
+        "lng": -58.3
+      }
+    },
+    {
+      "id": "parika",
+      "name": "Parika",
+      "category": "City in the country guide",
+      "neighborhood": "Guyana",
+      "description": "sits on the East Bank of the Essequibo River, the country's largest river",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Guyana",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 6.866667,
+        "lng": -58.416667
+      }
+    },
+    {
+      "id": "paramakatoi",
+      "name": "Paramakatoi",
+      "category": "City in the country guide",
+      "neighborhood": "Guyana",
+      "description": "an extremely remote and undeveloped town surrounded by unspoiled rainforest",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Guyana",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 4.716667,
+        "lng": -59.7
+      }
+    },
+    {
+      "id": "port_kaituma",
+      "name": "Port Kaituma",
+      "category": "City in the country guide",
+      "neighborhood": "Guyana",
+      "description": "a hub for the mining industry, near the Jonestown Massacre site, and the location of the airstrip shootings",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Guyana",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 7.726075,
+        "lng": -59.884039
+      }
+    },
+    {
+      "id": "essequibo_islands",
+      "name": "Essequibo Islands",
+      "category": "Region in the country guide",
+      "neighborhood": "Guyana",
+      "description": "home to the islands of Leguan, Wakenaam and a host of others, some of which are not inhabited. Parika is a busy spot on Sundays, and the kick-off point for travels down the Essequibo River. The Guyanese Heritage Museum which is a hotel and museum of all things Guyanese is at Kastev. Much of the area is protected by the World Wildlife Foundation, and has been designated an area of special natural importance. However,",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Guyana",
+        "region",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 6.715056,
+        "lng": -58.549019
+      }
+    },
+    {
+      "id": "kaieteur_national_park",
+      "name": "Kaieteur National Park",
+      "category": "Region in the country guide",
+      "neighborhood": "Guyana",
+      "description": "a genuine Amazonian experience for lovers of the jungle",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Guyana",
+        "region",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 5.216667,
+        "lng": -59.416667
+      }
+    }
+  ],
+  "foods": [
+    {
+      "id": "lethem",
+      "name": "Lethem",
+      "category": "Local food",
+      "description": "Chinese restaurants are common, with noodle dishes such as chow mein and lo mein along with meat and rice dishes. The growing Brazilian population have led to several outdoor BBQ restaurants and churrascarias opening in the capital and near the border in",
+      "where_to_try": "Look for Lethem at restaurants and markets in Guyana; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country",
+      "image_asset": "images/lethem.webp",
+      "image_author": "Larry D. Moore",
+      "image_license": "CC BY 4.0",
+      "image_license_url": "https://creativecommons.org/licenses/by/4.0",
+      "image_source_url": "https://commons.wikimedia.org/wiki/File:Jonathan_Lethem_2015.jpg",
+      "image_credit": "Larry D. Moore, CC BY 4.0; “Jonathan Lethem 2015.jpg” — https://commons.wikimedia.org/wiki/File:Jonathan_Lethem_2015.jpg; license: https://creativecommons.org/licenses/by/4.0"
+    }
+  ],
+  "phrases": [],
+  "quizzes": [
+    {
+      "id": "guyana_country_quiz_v1",
+      "title": "Guyana Places and Phrases Quiz",
+      "difficulty": "easy",
+      "questions": [
+        {
+          "id": "guyana_q01",
+          "question": "Which destination is described this way: the largest city in and capital of Guyana with fascinating wooden colonial buildings",
+          "options": [
+            "Georgetown",
+            "Bartica",
+            "Charity",
+            "Mabaruma"
+          ],
+          "correct_index": 0,
+          "explanation": "Georgetown: the largest city in and capital of Guyana with fascinating wooden colonial buildings"
+        },
+        {
+          "id": "guyana_q02",
+          "question": "Which destination is described this way: the \"Gateway to the Interior\" and Guyana's rich gold and diamond mines",
+          "options": [
+            "Mabaruma",
+            "Bartica",
+            "New Amsterdam",
+            "Lethem"
+          ],
+          "correct_index": 1,
+          "explanation": "Bartica: the \"Gateway to the Interior\" and Guyana's rich gold and diamond mines"
+        },
+        {
+          "id": "guyana_q03",
+          "question": "Which destination is described this way: a port city",
+          "options": [
+            "Mabaruma",
+            "Lethem",
+            "Charity",
+            "Linden"
+          ],
+          "correct_index": 2,
+          "explanation": "Charity: a port city"
+        },
+        {
+          "id": "guyana_q04",
+          "question": "Which destination is described this way: a regional administrative centre near the Venezuelan border",
+          "options": [
+            "New Amsterdam",
+            "Lethem",
+            "Parika",
+            "Mabaruma"
+          ],
+          "correct_index": 3,
+          "explanation": "Mabaruma: a regional administrative centre near the Venezuelan border"
+        },
+        {
+          "id": "guyana_q05",
+          "question": "Which destination is described this way: large town with old colonial buildings",
+          "options": [
+            "New Amsterdam",
+            "Lethem",
+            "Linden",
+            "Parika"
+          ],
+          "correct_index": 0,
+          "explanation": "New Amsterdam: large town with old colonial buildings"
+        },
+        {
+          "id": "guyana_q06",
+          "question": "Which destination is described this way: a base for exploring the Kanuku and the Moco Moco mountains and falls",
+          "options": [
+            "Parika",
+            "Lethem",
+            "Paramakatoi",
+            "Port Kaituma"
+          ],
+          "correct_index": 1,
+          "explanation": "Lethem: a base for exploring the Kanuku and the Moco Moco mountains and falls"
+        },
+        {
+          "id": "guyana_q07",
+          "question": "Which destination is described this way: a mining town (bauxite) near Gluck Island, an uninhabited island that is an eco-tourist destination",
+          "options": [
+            "Parika",
+            "Port Kaituma",
+            "Linden",
+            "Essequibo Islands"
+          ],
+          "correct_index": 2,
+          "explanation": "Linden: a mining town (bauxite) near Gluck Island, an uninhabited island that is an eco-tourist destination"
+        },
+        {
+          "id": "guyana_q08",
+          "question": "Which destination is described this way: sits on the East Bank of the Essequibo River, the country's largest river",
+          "options": [
+            "Paramakatoi",
+            "Port Kaituma",
+            "Kaieteur National Park",
+            "Parika"
+          ],
+          "correct_index": 3,
+          "explanation": "Parika: sits on the East Bank of the Essequibo River, the country's largest river"
+        },
+        {
+          "id": "guyana_q09",
+          "question": "Which destination is described this way: an extremely remote and undeveloped town surrounded by unspoiled rainforest",
+          "options": [
+            "Paramakatoi",
+            "Port Kaituma",
+            "Essequibo Islands",
+            "Kaieteur National Park"
+          ],
+          "correct_index": 0,
+          "explanation": "Paramakatoi: an extremely remote and undeveloped town surrounded by unspoiled rainforest"
+        },
+        {
+          "id": "guyana_q10",
+          "question": "Which destination is described this way: a hub for the mining industry, near the Jonestown Massacre site, and the location of the airstrip shootings",
+          "options": [
+            "Kaieteur National Park",
+            "Port Kaituma",
+            "Georgetown",
+            "Bartica"
+          ],
+          "correct_index": 1,
+          "explanation": "Port Kaituma: a hub for the mining industry, near the Jonestown Massacre site, and the location of the airstrip shootings"
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "id": "fact_01",
+      "topic": "Country context",
+      "fact": "The name Guyana (from Arawak Wayana) means \"Land of many waters.\""
+    },
+    {
+      "id": "fact_02",
+      "topic": "Country context",
+      "fact": "Guyana mostly consists of rolling highlands with a low coastal plain and savannah in the south. The highest point is Mount Roraima with 2,835 m, at the border tripoint with Brazil and Venezuela"
+    },
+    {
+      "id": "fact_03",
+      "topic": "Country context",
+      "fact": "Guyana's climate is tropical with the hot, humid conditions moderated by northeast trade winds. There are two distinct rainy seasons: May to mid-August and mid-November to mid-January. Flash floods are a constant threat during these rainy seasons"
+    },
+    {
+      "id": "fact_04",
+      "topic": "Country context",
+      "fact": "It was a Dutch colony in the 17th century, but by 1815 Guyana had become a British possession. The abolition of slavery led to the purchase of some villages such as Victoria and Anns Grove , as well as black settlement of urban areas and the importation of indentured servants from India to work the sugar plantations. Today, the descendants of these indentured Indian labourers form a plurality of"
+    },
+    {
+      "id": "fact_05",
+      "topic": "Country context",
+      "fact": "Guyana achieved independence from the UK in 1966. Until the early 1990s it was ruled mostly by socialist-oriented governments. In 1992, Cheddi Jagan was elected president, in what is considered the country's first free and fair election since independence. Upon his death five years later, he was succeeded by his wife, Janet, who resigned in 1999 due to poor health. Her successor, Bharrat Jagdeo,"
+    },
+    {
+      "id": "fact_06",
+      "topic": "Country context",
+      "fact": "The Jonestown Massacre (\"don't drink the cool-aid\"), led by Jim Jones occurred near the airport at w:Port Katuma"
+    },
+    {
+      "id": "fact_07",
+      "topic": "Country context",
+      "fact": "Venezuela claims all of the land west of the Essequibo River, about two thirds of Guyana's territory. In December 2023, Venezuela held a referendum asking the Venezuelan electorate whether the region should become a state of Venezuela, and declared that the results showed overwhelming support for such action. About half of Venezuelans voted. This dispute, which dates from 1899, remains unresolved"
+    },
+    {
+      "id": "fact_08",
+      "topic": "Country context",
+      "fact": "The primary wet season runs from May to July, so it’s best avoided if you’re looking for beach weather. But if you’re lucky, you may be able to spot a jaguar in the interior as they wander onto the roads searching for dry land"
+    }
+  ],
+  "hotels": [
+    {
+      "id": "base_georgetown",
+      "name": "Suggested base area: Georgetown",
+      "neighborhood": "Georgetown",
+      "tier": "Area suggestion, not a hotel listing",
+      "price_night": "Rates and availability vary by property; check providers directly.",
+      "description": "Georgetown is one of the guide-listed cities to consider as a base. Compare location, transport and current reviews.",
+      "tips": "Verify current prices and availability with the property or booking provider."
+    },
+    {
+      "id": "base_bartica",
+      "name": "Suggested base area: Bartica",
+      "neighborhood": "Bartica",
+      "tier": "Area suggestion, not a hotel listing",
+      "price_night": "Rates and availability vary by property; check providers directly.",
+      "description": "Bartica is one of the guide-listed cities to consider as a base. Compare location, transport and current reviews.",
+      "tips": "Verify current prices and availability with the property or booking provider."
+    },
+    {
+      "id": "base_charity",
+      "name": "Suggested base area: Charity",
+      "neighborhood": "Charity",
+      "tier": "Area suggestion, not a hotel listing",
+      "price_night": "Rates and availability vary by property; check providers directly.",
+      "description": "Charity is one of the guide-listed cities to consider as a base. Compare location, transport and current reviews.",
+      "tips": "Verify current prices and availability with the property or booking provider."
+    }
+  ],
+  "airports": [],
+  "content_sources": [
+    {
+      "id": "wikivoyage_country",
+      "title": "Wikivoyage: Guyana country guide and revision history",
+      "publisher": "Wikivoyage contributors",
+      "url": "https://en.wikivoyage.org/wiki/Guyana",
+      "history_url": "https://en.wikivoyage.org/w/index.php?title=Guyana&action=history",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "changes_made": "Selected entries and descriptions were shortened and structured into an offline guide.",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "image_georgetown",
+      "title": "Wikimedia Commons image: Georgetown - Guyana.png",
+      "publisher": "Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:Georgetown_-_Guyana.png",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "image_lethem",
+      "title": "Wikimedia Commons image: Jonathan Lethem 2015.jpg",
+      "publisher": "Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:Jonathan_Lethem_2015.jpg",
+      "checked_on": "2026-12-10"
+    }
+  ]
+}

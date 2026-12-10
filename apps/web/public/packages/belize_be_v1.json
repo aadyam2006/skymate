@@ -1,0 +1,715 @@
+{
+  "manifest": {
+    "package_id": "belize_be_v1",
+    "destination_id": "belize",
+    "name": "Belize",
+    "country": "Belize",
+    "region": null,
+    "coverage_scope": "country",
+    "version": 2,
+    "schema_version": "1.0.0",
+    "created_at": "2026-12-10T00:00:00Z",
+    "size_bytes": 131072,
+    "checksum_sha256": "2f4cddc9d31477f25e536f403dd5218d3c009b8404af5a626bac815cfa5454c7",
+    "checksum_file": "belize_be_v1.sqlite",
+    "capabilities": {
+      "offline_fts": true,
+      "offline_maps": true,
+      "audio_phrases": false
+    },
+    "content_license": "CC BY-SA 4.0 for reused Wikivoyage text; see content_sources for attribution and history links."
+  },
+  "overview": {
+    "tagline": "Belize: country-wide travel guide",
+    "summary": "Belize offers world-class attractions include exploring the lush jungles with exotic plants and animals, deep sea fishing, swimming, snorkelling and diving in the Caribbean Sea with its attractive reefs and visiting the Mayan ruins. While income levels are still very low and the infrastructure is very basic, Belizeans are very proud and friendly to visitors as the tourist industry grew greatly in the last decade. It is the only country in mainland Central America with English as its official language",
+    "currency": {
+      "name": "Check local currency information",
+      "code": "",
+      "symbol": "—",
+      "tipping_culture": "Tipping customs vary by service and region; check the bill and ask locally."
+    },
+    "language": "See linked country guide",
+    "timezone": "Check local time information",
+    "emergency_numbers": {},
+    "cultural_dos_and_donts": {
+      "dos": [
+        "Follow posted guidance at cultural, religious and protected sites.",
+        "Ask permission before photographing people or private places."
+      ],
+      "donts": [
+        "Do not enter sacred, protected or private areas without permission.",
+        "Check current local travel and safety guidance before setting out."
+      ]
+    }
+  },
+  "landmarks": [
+    {
+      "id": "belmopan",
+      "name": "Belmopan",
+      "category": "City in the country guide",
+      "neighborhood": "Belize",
+      "description": "inland capital",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Belize",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 17.25,
+        "lng": -88.7675
+      },
+      "image_asset": "images/belmopan.webp",
+      "image_author": "Haakon S. Krohn",
+      "image_license": "CC BY-SA 3.0",
+      "image_license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "image_source_url": "https://commons.wikimedia.org/wiki/File:Belmopan_Parliament.jpg",
+      "image_credit": "Haakon S. Krohn, CC BY-SA 3.0; “Belmopan Parliament.jpg” — https://commons.wikimedia.org/wiki/File:Belmopan_Parliament.jpg; license: https://creativecommons.org/licenses/by-sa/3.0"
+    },
+    {
+      "id": "belize_city",
+      "name": "Belize City",
+      "category": "City in the country guide",
+      "neighborhood": "Belize",
+      "description": "Belize's largest city, on the Caribbean Sea",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Belize",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 17.498611,
+        "lng": -88.188611
+      }
+    },
+    {
+      "id": "corozal_town",
+      "name": "Corozal Town",
+      "category": "City in the country guide",
+      "neighborhood": "Belize",
+      "description": "Corozal Town is listed as a destination in the country guide. Check current local visitor information before traveling.",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Belize",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 18.4,
+        "lng": -88.4
+      }
+    },
+    {
+      "id": "crooked_tree",
+      "name": "Crooked Tree",
+      "category": "City in the country guide",
+      "neighborhood": "Belize",
+      "description": "Crooked Tree is listed as a destination in the country guide. Check current local visitor information before traveling.",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Belize",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 17.773609,
+        "lng": -88.535552
+      }
+    },
+    {
+      "id": "dangriga",
+      "name": "Dangriga",
+      "category": "City in the country guide",
+      "neighborhood": "Belize",
+      "description": "Large Garifuna town in the south, formerly known as Stann Creek Town",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Belize",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 16.966337,
+        "lng": -88.224182
+      }
+    },
+    {
+      "id": "hopkins",
+      "name": "Hopkins",
+      "category": "City in the country guide",
+      "neighborhood": "Belize",
+      "description": "Garifuna village",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Belize",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 16.856148,
+        "lng": -88.281567
+      }
+    },
+    {
+      "id": "orange_walk_town",
+      "name": "Orange Walk Town",
+      "category": "City in the country guide",
+      "neighborhood": "Belize",
+      "description": "Orange Walk Town is listed as a destination in the country guide. Check current local visitor information before traveling.",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Belize",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 18.075,
+        "lng": -88.558333
+      }
+    },
+    {
+      "id": "punta_gorda",
+      "name": "Punta Gorda",
+      "category": "City in the country guide",
+      "neighborhood": "Belize",
+      "description": "Beautiful, quiet port town in the South; home to a complex and diverse Amerindian market on the weekends",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Belize",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 16.1,
+        "lng": -88.8
+      }
+    },
+    {
+      "id": "san_ignacio",
+      "name": "San Ignacio",
+      "category": "City in the country guide",
+      "neighborhood": "Belize",
+      "description": "Known as Cayo to locals, Maya and Hispanic influence near the Guatemala border",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Belize",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 17.1588,
+        "lng": -89.0696
+      }
+    },
+    {
+      "id": "ambergris_caye",
+      "name": "Ambergris Caye",
+      "category": "Region in the country guide",
+      "neighborhood": "Belize",
+      "description": "large barrier island in the north",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Belize",
+        "region",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 18.013947,
+        "lng": -87.931039
+      }
+    },
+    {
+      "id": "caye_caulker",
+      "name": "Caye Caulker",
+      "category": "Region in the country guide",
+      "neighborhood": "Belize",
+      "description": "smaller barrier island in the north",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Belize",
+        "region",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 17.7425,
+        "lng": -88.025
+      }
+    },
+    {
+      "id": "placencia_peninsula",
+      "name": "Placencia Peninsula",
+      "category": "Region in the country guide",
+      "neighborhood": "Belize",
+      "description": "long peninsula (almost an island) off Stann Creek",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Belize",
+        "region",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 16.593889,
+        "lng": -88.366667
+      }
+    }
+  ],
+  "foods": [
+    {
+      "id": "rice_and_beans",
+      "name": "Rice and beans",
+      "category": "Local food",
+      "description": "is a mixed dish with some spices and usually coconut milk added to make a sweet and hot staple of the Belizean diet. Beans and rice is white cooked rice with a side of stewed pinto beans",
+      "where_to_try": "Look for Rice and beans at restaurants and markets in Belize; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country",
+      "image_asset": "images/rice_and_beans.webp",
+      "image_author": "Lorena Galicia",
+      "image_license": "CC BY-SA 4.0",
+      "image_license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "image_source_url": "https://commons.wikimedia.org/wiki/File:Rice_and_Beans.jpg",
+      "image_credit": "Lorena Galicia, CC BY-SA 4.0; “Rice and Beans.jpg” — https://commons.wikimedia.org/wiki/File:Rice_and_Beans.jpg; license: https://creativecommons.org/licenses/by-sa/4.0"
+    },
+    {
+      "id": "fresh_oranges_and_grapefruit",
+      "name": "fresh oranges and grapefruit",
+      "category": "Local food",
+      "description": "Citrus plantations are numerous, so fresh oranges and grapefruit are abundant. Pineapples, papayas, bananas and plantains are also grown and sold in roadside markets",
+      "where_to_try": "Look for fresh oranges and grapefruit at restaurants and markets in Belize; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "marie_sharp_s",
+      "name": "Marie Sharp's",
+      "category": "Local food",
+      "description": "A famous hot sauce in Belize is Marie Sharp's made from the very spicy local habanero pepper. It comes in a variety of flavours (mild, hot, extremely hot)",
+      "where_to_try": "Look for Marie Sharp's at restaurants and markets in Belize; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "garnaches_salbutes_panades_and_tostadas_are_all_corn_based_street_foods",
+      "name": "Garnaches, Salbutes, Panades, and Tostadas are all corn-based street foods",
+      "category": "Local food",
+      "description": "try them each to find your favorite",
+      "where_to_try": "Look for Garnaches, Salbutes, Panades, and Tostadas are all corn-based street foods at restaurants and markets in Belize; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "beans_and_rice",
+      "name": "Beans and rice",
+      "category": "Local food",
+      "description": "Rice and beans is a mixed dish with some spices and usually coconut milk added to make a sweet and hot staple of the Belizean diet. is white cooked rice with a side of stewed pinto beans",
+      "where_to_try": "Look for Beans and rice at restaurants and markets in Belize; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country"
+    }
+  ],
+  "phrases": [
+    {
+      "id": "phrase_ai_ay",
+      "category": "Travel basics",
+      "english": "ai, ay",
+      "translated": "like 'eye': baile",
+      "phonetic": "baile",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_ei_ey",
+      "category": "Travel basics",
+      "english": "ei, ey",
+      "translated": "like 'ay' in \"say\": reina, rey.",
+      "phonetic": "reina, rey",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_don_t_smoke",
+      "category": "Basics",
+      "english": "DON'T SMOKE",
+      "translated": "No fumar/fume",
+      "phonetic": "noh foo-MAHR/FOO-meh",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_leave_me_alone",
+      "category": "Problems",
+      "english": "Leave me alone",
+      "translated": "Déjame en paz.",
+      "phonetic": "DEH-hah-meh ehn PAHS",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_don_t_touch_me",
+      "category": "Problems",
+      "english": "Don't touch me!",
+      "translated": "¡No me toques!",
+      "phonetic": "noh meh TOH-kehs!",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_i_ll_call_the_police",
+      "category": "Problems",
+      "english": "I'll call the police",
+      "translated": "Llamaré a la policía.",
+      "phonetic": "yah-mah-REH ah lah poh-lee-SEE-ah",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_stop_thief",
+      "category": "Problems",
+      "english": "Stop! Thief!",
+      "translated": "¡Alto, ladrón!",
+      "phonetic": "AHL-toh, lah-DROHN!",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_i_need_help",
+      "category": "Problems",
+      "english": "I need help",
+      "translated": "Necesito ayuda.",
+      "phonetic": "neh-seh-SEE-toh ah-YOO-dah",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_it_s_an_emergency",
+      "category": "Problems",
+      "english": "It's an emergency",
+      "translated": "Es una emergencia.",
+      "phonetic": "ehs OO-nah eh-mehr-HEHN-syah",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_i_m_lost",
+      "category": "Problems",
+      "english": "I'm lost",
+      "translated": "Estoy perdido/a",
+      "phonetic": "ehs-TOY pehr-DEE-doh/dah",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_i_lost_my_purse_handbag",
+      "category": "Problems",
+      "english": "I lost my purse/handbag",
+      "translated": "Perdí mi bolsa/bolso/cartera.",
+      "phonetic": "pehr-DEE mee BOHL-sah / BOHL-soh / kahr-TEH-rah",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_i_lost_my_wallet",
+      "category": "Problems",
+      "english": "I lost my wallet",
+      "translated": "Perdí la cartera/billetera.",
+      "phonetic": "pehr-DEE lah kahr-TEH-rah / bee-yeh-TEH-rah",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_i_m_sick",
+      "category": "Problems",
+      "english": "I'm sick",
+      "translated": "Estoy enfermo/a.",
+      "phonetic": "ehs-TOY ehn-FEHR-moh/mah",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_i_ve_been_injured",
+      "category": "Problems",
+      "english": "I've been injured",
+      "translated": "Estoy herido/a.",
+      "phonetic": "ehs-TOY heh-REE-doh/dah",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_i_need_a_doctor",
+      "category": "Problems",
+      "english": "I need a doctor",
+      "translated": "Necesito un médico.",
+      "phonetic": "neh-seh-SEE-toh OON MEH-dee-coh",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_can_i_use_your_phone",
+      "category": "Problems",
+      "english": "Can I use your phone?",
+      "translated": "¿Puedo usar su teléfono?",
+      "phonetic": "PWEH-doh oo-SAHR soo teh-LEH-foh-noh?",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    }
+  ],
+  "quizzes": [
+    {
+      "id": "belize_country_quiz_v1",
+      "title": "Belize Places and Phrases Quiz",
+      "difficulty": "easy",
+      "questions": [
+        {
+          "id": "belize_q01",
+          "question": "Which destination is described this way: inland capital",
+          "options": [
+            "Belmopan",
+            "Belize City",
+            "Corozal Town",
+            "Crooked Tree"
+          ],
+          "correct_index": 0,
+          "explanation": "Belmopan: inland capital"
+        },
+        {
+          "id": "belize_q02",
+          "question": "Which destination is described this way: Belize's largest city, on the Caribbean Sea",
+          "options": [
+            "Crooked Tree",
+            "Belize City",
+            "Dangriga",
+            "Hopkins"
+          ],
+          "correct_index": 1,
+          "explanation": "Belize City: Belize's largest city, on the Caribbean Sea"
+        },
+        {
+          "id": "belize_q03",
+          "question": "Which destination is described this way: Corozal Town is listed as a destination in the country guide. Check current local visitor information before traveling.",
+          "options": [
+            "Crooked Tree",
+            "Hopkins",
+            "Corozal Town",
+            "Orange Walk Town"
+          ],
+          "correct_index": 2,
+          "explanation": "Corozal Town: Corozal Town is listed as a destination in the country guide. Check current local visitor information before traveling."
+        },
+        {
+          "id": "belize_q04",
+          "question": "Which destination is described this way: Crooked Tree is listed as a destination in the country guide. Check current local visitor information before traveling.",
+          "options": [
+            "Dangriga",
+            "Hopkins",
+            "Punta Gorda",
+            "Crooked Tree"
+          ],
+          "correct_index": 3,
+          "explanation": "Crooked Tree: Crooked Tree is listed as a destination in the country guide. Check current local visitor information before traveling."
+        },
+        {
+          "id": "belize_q05",
+          "question": "Which destination is described this way: Large Garifuna town in the south, formerly known as Stann Creek Town",
+          "options": [
+            "Dangriga",
+            "Hopkins",
+            "Orange Walk Town",
+            "Punta Gorda"
+          ],
+          "correct_index": 0,
+          "explanation": "Dangriga: Large Garifuna town in the south, formerly known as Stann Creek Town"
+        },
+        {
+          "id": "belize_q06",
+          "question": "Which destination is described this way: Garifuna village",
+          "options": [
+            "Punta Gorda",
+            "Hopkins",
+            "San Ignacio",
+            "Ambergris Caye"
+          ],
+          "correct_index": 1,
+          "explanation": "Hopkins: Garifuna village"
+        },
+        {
+          "id": "belize_q07",
+          "question": "Which destination is described this way: Orange Walk Town is listed as a destination in the country guide. Check current local visitor information before traveling.",
+          "options": [
+            "Punta Gorda",
+            "Ambergris Caye",
+            "Orange Walk Town",
+            "Caye Caulker"
+          ],
+          "correct_index": 2,
+          "explanation": "Orange Walk Town: Orange Walk Town is listed as a destination in the country guide. Check current local visitor information before traveling."
+        },
+        {
+          "id": "belize_q08",
+          "question": "Which destination is described this way: Beautiful, quiet port town in the South; home to a complex and diverse Amerindian market on the weekends",
+          "options": [
+            "San Ignacio",
+            "Ambergris Caye",
+            "Placencia Peninsula",
+            "Punta Gorda"
+          ],
+          "correct_index": 3,
+          "explanation": "Punta Gorda: Beautiful, quiet port town in the South; home to a complex and diverse Amerindian market on the weekends"
+        },
+        {
+          "id": "belize_q09",
+          "question": "Which destination is described this way: Known as Cayo to locals, Maya and Hispanic influence near the Guatemala border",
+          "options": [
+            "San Ignacio",
+            "Ambergris Caye",
+            "Caye Caulker",
+            "Placencia Peninsula"
+          ],
+          "correct_index": 0,
+          "explanation": "San Ignacio: Known as Cayo to locals, Maya and Hispanic influence near the Guatemala border"
+        },
+        {
+          "id": "belize_q10",
+          "question": "Which destination is described this way: large barrier island in the north",
+          "options": [
+            "Placencia Peninsula",
+            "Ambergris Caye",
+            "Belmopan",
+            "Belize City"
+          ],
+          "correct_index": 1,
+          "explanation": "Ambergris Caye: large barrier island in the north"
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "id": "fact_01",
+      "topic": "Country context",
+      "fact": "Belize, formerly British Honduras , is the only country in Central America without a coastline on the Pacific Ocean (only the Caribbean Sea to its east). With its British colonial history and a long Caribbean coast, it's culturally similar to many of Britain's former West Indian island colonies, with a majority creole or Afro-Caribbean population. But it also includes a large native Mayan"
+    },
+    {
+      "id": "fact_02",
+      "topic": "Country context",
+      "fact": "After long journeys starting in what is now the Netherlands in 1790, via Germany, Southern Russia, Canada, the United States, and Mexico, several thousand German-speaking Mennonite Christians arrived in Belize in 1958 after long and detailed discussions with the government regarding specific exemptions and privileges. They are easily recognizable by their speech (somewhat distinctive from modern"
+    },
+    {
+      "id": "fact_03",
+      "topic": "Country context",
+      "fact": "Marine tourism is the cornerstone of Belize's economy, driven primarily by the Belize Barrier Reef, the second-largest coral reef system in the world and a UNESCO World Heritage Site . Key local marine attractions are primarily accessed via the Northern Cayes or the Southern Peninsula"
+    },
+    {
+      "id": "fact_04",
+      "topic": "Country context",
+      "fact": "Like the neighbouring parts of Guatemala and Mexico, this area was settled for thousands of years by the Maya people. They are still here, an important part of Belize's people and culture. While the Spanish Empire claimed the area in the 16th century, the Spanish made little progress in settling here. The British settled first on the coast and offshore islands for logging. In 1798 British"
+    },
+    {
+      "id": "fact_05",
+      "topic": "Country context",
+      "fact": "The colony of British Honduras grew in the 19th century. At first Africans were brought in as slaves, but slavery was abolished here in 1838. Following the abolition of slavery, the British would bring indentured Indian labourers to the colony to supplement the labour pool, and their descendants remain a significant minority to this day. Many refugees from the 19th-century Caste War of Yucatán"
+    },
+    {
+      "id": "fact_06",
+      "topic": "Country context",
+      "fact": "The government of Guatemala has long claimed to have inherited the 15th-century Spanish claim to Belize. Although the British were willing to grant independence to British Honduras as early as the mid-1960s, this ongoing dispute played a major role in delaying full Belizean independence until 1981, long after London granted independence to other former colonies in the region. Guatemala refused to"
+    },
+    {
+      "id": "fact_07",
+      "topic": "Country context",
+      "fact": "Belize escaped the bloody civil conflicts of the 1980s that engulfed much of Central America, and refugees from the conflict in Guatemala arrived, mostly settling in the west. While Belize has not been immune to the rampant drug crime and grinding poverty of its neighbours, it is a comparatively safe destination in a conflict-prone part of the world. Belize shares particularly close diplomatic"
+    },
+    {
+      "id": "fact_08",
+      "topic": "Country context",
+      "fact": "Tourism has become the mainstay of the economy as the old agricultural products — sugar, banana, and oranges — have lost ground. The country remains plagued by high unemployment, growing involvement in the South American drug trade, and increased urban crime. In 2006, commercial quantities of oil were discovered in the Spanish Lookout area"
+    }
+  ],
+  "hotels": [
+    {
+      "id": "base_belmopan",
+      "name": "Suggested base area: Belmopan",
+      "neighborhood": "Belmopan",
+      "tier": "Area suggestion, not a hotel listing",
+      "price_night": "Rates and availability vary by property; check providers directly.",
+      "description": "Belmopan is one of the guide-listed cities to consider as a base. Compare location, transport and current reviews.",
+      "tips": "Verify current prices and availability with the property or booking provider."
+    },
+    {
+      "id": "base_belize_city",
+      "name": "Suggested base area: Belize City",
+      "neighborhood": "Belize City",
+      "tier": "Area suggestion, not a hotel listing",
+      "price_night": "Rates and availability vary by property; check providers directly.",
+      "description": "Belize City is one of the guide-listed cities to consider as a base. Compare location, transport and current reviews.",
+      "tips": "Verify current prices and availability with the property or booking provider."
+    },
+    {
+      "id": "base_corozal_town",
+      "name": "Suggested base area: Corozal Town",
+      "neighborhood": "Corozal Town",
+      "tier": "Area suggestion, not a hotel listing",
+      "price_night": "Rates and availability vary by property; check providers directly.",
+      "description": "Corozal Town is one of the guide-listed cities to consider as a base. Compare location, transport and current reviews.",
+      "tips": "Verify current prices and availability with the property or booking provider."
+    }
+  ],
+  "airports": [],
+  "content_sources": [
+    {
+      "id": "wikivoyage_country",
+      "title": "Wikivoyage: Belize country guide and revision history",
+      "publisher": "Wikivoyage contributors",
+      "url": "https://en.wikivoyage.org/wiki/Belize",
+      "history_url": "https://en.wikivoyage.org/w/index.php?title=Belize&action=history",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "changes_made": "Selected entries and descriptions were shortened and structured into an offline guide.",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "wikivoyage_phrasebook",
+      "title": "Wikivoyage phrasebook: Spanish phrasebook",
+      "publisher": "Wikivoyage contributors",
+      "url": "https://en.wikivoyage.org/wiki/Spanish_phrasebook",
+      "history_url": "https://en.wikivoyage.org/w/index.php?title=Spanish_phrasebook&action=history",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "changes_made": "Selected phrasebook entries were shortened and structured for offline use.",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "image_belmopan",
+      "title": "Wikimedia Commons image: Belmopan Parliament.jpg",
+      "publisher": "Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:Belmopan_Parliament.jpg",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "image_rice_and_beans",
+      "title": "Wikimedia Commons image: Rice and Beans.jpg",
+      "publisher": "Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:Rice_and_Beans.jpg",
+      "checked_on": "2026-12-10"
+    }
+  ]
+}

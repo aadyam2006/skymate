@@ -1,0 +1,769 @@
+{
+  "manifest": {
+    "package_id": "costa_rica_co_v1",
+    "destination_id": "costa_rica",
+    "name": "Costa Rica",
+    "country": "Costa Rica",
+    "region": null,
+    "coverage_scope": "country",
+    "version": 2,
+    "schema_version": "1.0.0",
+    "created_at": "2026-12-10T00:00:00Z",
+    "size_bytes": 143360,
+    "checksum_sha256": "bbcab42e01026ab5c9204904fa74296b5a42cd05ba221b5519fd43db633836a6",
+    "checksum_file": "costa_rica_co_v1.sqlite",
+    "capabilities": {
+      "offline_fts": true,
+      "offline_maps": true,
+      "audio_phrases": false
+    },
+    "content_license": "CC BY-SA 4.0 for reused Wikivoyage text; see content_sources for attribution and history links."
+  },
+  "overview": {
+    "tagline": "Costa Rica: country-wide travel guide",
+    "summary": "Costa Rica has bewilderingly diverse culture, climates, flora, and fauna, and landscapes range from rainforests, to dry tropical and temperate forests, to volcanoes, to Caribbean and Pacific beaches, to high mountains, and marshy lowlands. Costa Rica is an exceptionally stable and peaceful country compared to the volatile region it's in, and is one of the world's top destinations for nature and ecotourism . Owing in part to its comparative wealth, it can be a bit more expensive than its northern neighbors in Central America",
+    "currency": {
+      "name": "Check local currency information",
+      "code": "",
+      "symbol": "—",
+      "tipping_culture": "Tipping customs vary by service and region; check the bill and ask locally."
+    },
+    "language": "See linked country guide",
+    "timezone": "Check local time information",
+    "emergency_numbers": {},
+    "cultural_dos_and_donts": {
+      "dos": [
+        "Follow posted guidance at cultural, religious and protected sites.",
+        "Ask permission before photographing people or private places."
+      ],
+      "donts": [
+        "Do not enter sacred, protected or private areas without permission.",
+        "Check current local travel and safety guidance before setting out."
+      ]
+    }
+  },
+  "landmarks": [
+    {
+      "id": "san_jose",
+      "name": "San José",
+      "category": "City in the country guide",
+      "neighborhood": "Costa Rica",
+      "description": "the capital",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Costa Rica",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 9.932739,
+        "lng": -84.079614
+      },
+      "image_asset": "images/san_jose.webp",
+      "image_author": "Xlionheartx",
+      "image_license": "CC BY 3.0",
+      "image_license_url": "https://creativecommons.org/licenses/by/3.0",
+      "image_source_url": "https://commons.wikimedia.org/wiki/File:Cityscape_of_San_Jos%C3%A9,_Costa_Rica_(253552473).jpg",
+      "image_credit": "Xlionheartx, CC BY 3.0; “Cityscape of San José, Costa Rica (253552473).jpg” — https://commons.wikimedia.org/wiki/File:Cityscape_of_San_Jos%C3%A9,_Costa_Rica_(253552473).jpg; license: https://creativecommons.org/licenses/by/3.0"
+    },
+    {
+      "id": "alajuela",
+      "name": "Alajuela",
+      "category": "City in the country guide",
+      "neighborhood": "Costa Rica",
+      "description": "location of Juan Santamaría International Airport",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Costa Rica",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 10.016475,
+        "lng": -84.213867
+      }
+    },
+    {
+      "id": "cartago",
+      "name": "Cartago",
+      "category": "City in the country guide",
+      "neighborhood": "Costa Rica",
+      "description": "Costa Rica's first capital",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Costa Rica",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 9.864292,
+        "lng": -83.920711
+      }
+    },
+    {
+      "id": "san_ramon",
+      "name": "San Ramón",
+      "category": "City in the country guide",
+      "neighborhood": "Costa Rica",
+      "description": "a Center for Agriculture and Tourism in Costa Rica",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Costa Rica",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 10.344069,
+        "lng": -84.419899
+      }
+    },
+    {
+      "id": "heredia",
+      "name": "Heredia",
+      "category": "City in the country guide",
+      "neighborhood": "Costa Rica",
+      "description": "coffee plantations",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Costa Rica",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 9.998394,
+        "lng": -84.117122
+      }
+    },
+    {
+      "id": "jaco",
+      "name": "Jacó",
+      "category": "City in the country guide",
+      "neighborhood": "Costa Rica",
+      "description": "the Central Pacific coast's largest city, among incredibly biodiversity and natural beauty, famous surf spot",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Costa Rica",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 9.62005,
+        "lng": -84.60444
+      }
+    },
+    {
+      "id": "liberia",
+      "name": "Liberia",
+      "category": "City in the country guide",
+      "neighborhood": "Costa Rica",
+      "description": "location of Guanacaste Airport and gateway to the beaches of Guanacaste, such as Samara, Nosara, Carillo",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Costa Rica",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 10.629639,
+        "lng": -85.438253
+      }
+    },
+    {
+      "id": "puerto_limon",
+      "name": "Puerto Limón",
+      "category": "City in the country guide",
+      "neighborhood": "Costa Rica",
+      "description": "main city on the Caribbean side",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Costa Rica",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 10.002216,
+        "lng": -83.084037
+      }
+    },
+    {
+      "id": "quesada",
+      "name": "Quesada",
+      "category": "City in the country guide",
+      "neighborhood": "Costa Rica",
+      "description": "the largest city by far in the north, surrounded by hot springs popular with Costa Rican vacationers; known locally as \"San Carlos\"",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Costa Rica",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 10.344069,
+        "lng": -84.419899
+      }
+    },
+    {
+      "id": "arenal_volcano",
+      "name": "Arenal Volcano",
+      "category": "Region in the country guide",
+      "neighborhood": "Costa Rica",
+      "description": "active volcano",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Costa Rica",
+        "region",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 10.4625,
+        "lng": -84.703333
+      }
+    },
+    {
+      "id": "cahuita_national_park",
+      "name": "Cahuita National Park",
+      "category": "Region in the country guide",
+      "neighborhood": "Costa Rica",
+      "description": "Cahuita National Park is listed as a destination in the country guide. Check current local visitor information before traveling.",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Costa Rica",
+        "region",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 9.729167,
+        "lng": -82.825
+      }
+    },
+    {
+      "id": "chirripo_national_park",
+      "name": "Chirripo National Park",
+      "category": "Region in the country guide",
+      "neighborhood": "Costa Rica",
+      "description": "Chirripo National Park is listed as a destination in the country guide. Check current local visitor information before traveling.",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Costa Rica",
+        "region",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 9.48,
+        "lng": -83.48
+      }
+    }
+  ],
+  "foods": [
+    {
+      "id": "gallo_pinto",
+      "name": "Gallo pinto",
+      "category": "Local food",
+      "description": "is a mixture of rice and beans with a little cilantro or onion thrown in. While more common at breakfast, it can also be served at lunch or dinner",
+      "where_to_try": "Look for Gallo pinto at restaurants and markets in Costa Rica; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country",
+      "image_asset": "images/gallo_pinto.webp",
+      "image_author": "Gmasmcal",
+      "image_license": "CC BY 4.0",
+      "image_license_url": "https://creativecommons.org/licenses/by/4.0",
+      "image_source_url": "https://commons.wikimedia.org/wiki/File:Gallo_Pinto.jpg",
+      "image_credit": "Gmasmcal, CC BY 4.0; “Gallo Pinto.jpg” — https://commons.wikimedia.org/wiki/File:Gallo_Pinto.jpg; license: https://creativecommons.org/licenses/by/4.0"
+    },
+    {
+      "id": "casado",
+      "name": "Casado",
+      "category": "Local food",
+      "description": "which means married, is the typical lunch in Costa Rica, containing rice and beans with meat, chicken or fish, always served with salad and fried plantain",
+      "where_to_try": "Look for Casado at restaurants and markets in Costa Rica; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "plato_del_dia",
+      "name": "Plato del dia",
+      "category": "Local food",
+      "description": "is the 'Plate of the Day' and is often a casado , but has the meat or fish selection of the day. Usually around US$5 and includes a natural juice",
+      "where_to_try": "Look for Plato del dia at restaurants and markets in Costa Rica; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "sopa_negra",
+      "name": "Sopa negra",
+      "category": "Local food",
+      "description": "literally \"black soup\", is a type of soup made with black beans, thus giving it its color, and often paired with some rice",
+      "where_to_try": "Look for Sopa negra at restaurants and markets in Costa Rica; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "tres_leches",
+      "name": "Tres leches",
+      "category": "Local food",
+      "description": "literally \"three milks\", is a cake that serves as the quintessential Costa Rican dessert. The \"three milks\" refer to condensed milk, evaporated milk and cream, all of which are used to make the dish. As the name suggests, it is rather rich, so beware if you are lactose intolerant",
+      "where_to_try": "Look for Tres leches at restaurants and markets in Costa Rica; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "chicharrones",
+      "name": "Chicharrones",
+      "category": "Local food",
+      "description": "refers to fried pork rinds. Unlike its better-known Mexican counterpart, which largely uses only the skin, Costa Rican chicharrones make use of the meat as well",
+      "where_to_try": "Look for Chicharrones at restaurants and markets in Costa Rica; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "salchichon",
+      "name": "Salchichón",
+      "category": "Local food",
+      "description": "is a type of pork sausage that often features in traditional Costa Rican dishes such as gallo pinto or casado",
+      "where_to_try": "Look for Salchichón at restaurants and markets in Costa Rica; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "fruit",
+      "name": "fruit",
+      "category": "Local food",
+      "description": "Good, fresh is abundant in variety and low cost. Mercados (markets) provide an excellent place to sample fruit and other Costa Rican fare, with many including sit-down snack bars. You are encouraged to experiment because some of the local fruits do not travel well as they are bruised easily and or have a short shelf life. The mangoes found in stores in North America are much more fibrous and less sweet than the",
+      "where_to_try": "Look for fruit at restaurants and markets in Costa Rica; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "mercados",
+      "name": "Mercados",
+      "category": "Local food",
+      "description": "Good, fresh fruit is abundant in variety and low cost. (markets) provide an excellent place to sample fruit and other Costa Rican fare, with many including sit-down snack bars. You are encouraged to experiment because some of the local fruits do not travel well as they are bruised easily and or have a short shelf life. The mangoes found in stores in North America are much more fibrous and less sweet than the mangoes",
+      "where_to_try": "Look for Mercados at restaurants and markets in Costa Rica; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "soda",
+      "name": "soda",
+      "category": "Local food",
+      "description": "A quintessentially Costa Rican place to have a meal is called a , which typically sells Costa Rican staples such as gallo pinto and casado, as well as fruit juices, milkshakes and other drinks",
+      "where_to_try": "Look for soda at restaurants and markets in Costa Rica; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "salsa_lizano",
+      "name": "Salsa Lizano",
+      "category": "Local food",
+      "description": "Don't forget to try the that you will surely find at any restaurant. It is a mild vegetable sauce that has a hint of curry and is slightly sweet. It's often referred to as Costa Rican ketchup, though many recipes suggest substituting Worcestershire sauce outside Costa Rica. Ticos eat it with almost anything. Bring some home with you. You can find smaller-sized bottles at any market",
+      "where_to_try": "Look for Salsa Lizano at restaurants and markets in Costa Rica; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country"
+    }
+  ],
+  "phrases": [
+    {
+      "id": "phrase_ai_ay",
+      "category": "Travel basics",
+      "english": "ai, ay",
+      "translated": "like 'eye': baile",
+      "phonetic": "baile",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_ei_ey",
+      "category": "Travel basics",
+      "english": "ei, ey",
+      "translated": "like 'ay' in \"say\": reina, rey.",
+      "phonetic": "reina, rey",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_don_t_smoke",
+      "category": "Basics",
+      "english": "DON'T SMOKE",
+      "translated": "No fumar/fume",
+      "phonetic": "noh foo-MAHR/FOO-meh",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_leave_me_alone",
+      "category": "Problems",
+      "english": "Leave me alone",
+      "translated": "Déjame en paz.",
+      "phonetic": "DEH-hah-meh ehn PAHS",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_don_t_touch_me",
+      "category": "Problems",
+      "english": "Don't touch me!",
+      "translated": "¡No me toques!",
+      "phonetic": "noh meh TOH-kehs!",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_i_ll_call_the_police",
+      "category": "Problems",
+      "english": "I'll call the police",
+      "translated": "Llamaré a la policía.",
+      "phonetic": "yah-mah-REH ah lah poh-lee-SEE-ah",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_stop_thief",
+      "category": "Problems",
+      "english": "Stop! Thief!",
+      "translated": "¡Alto, ladrón!",
+      "phonetic": "AHL-toh, lah-DROHN!",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_i_need_help",
+      "category": "Problems",
+      "english": "I need help",
+      "translated": "Necesito ayuda.",
+      "phonetic": "neh-seh-SEE-toh ah-YOO-dah",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_it_s_an_emergency",
+      "category": "Problems",
+      "english": "It's an emergency",
+      "translated": "Es una emergencia.",
+      "phonetic": "ehs OO-nah eh-mehr-HEHN-syah",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_i_m_lost",
+      "category": "Problems",
+      "english": "I'm lost",
+      "translated": "Estoy perdido/a",
+      "phonetic": "ehs-TOY pehr-DEE-doh/dah",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_i_lost_my_purse_handbag",
+      "category": "Problems",
+      "english": "I lost my purse/handbag",
+      "translated": "Perdí mi bolsa/bolso/cartera.",
+      "phonetic": "pehr-DEE mee BOHL-sah / BOHL-soh / kahr-TEH-rah",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_i_lost_my_wallet",
+      "category": "Problems",
+      "english": "I lost my wallet",
+      "translated": "Perdí la cartera/billetera.",
+      "phonetic": "pehr-DEE lah kahr-TEH-rah / bee-yeh-TEH-rah",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_i_m_sick",
+      "category": "Problems",
+      "english": "I'm sick",
+      "translated": "Estoy enfermo/a.",
+      "phonetic": "ehs-TOY ehn-FEHR-moh/mah",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_i_ve_been_injured",
+      "category": "Problems",
+      "english": "I've been injured",
+      "translated": "Estoy herido/a.",
+      "phonetic": "ehs-TOY heh-REE-doh/dah",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_i_need_a_doctor",
+      "category": "Problems",
+      "english": "I need a doctor",
+      "translated": "Necesito un médico.",
+      "phonetic": "neh-seh-SEE-toh OON MEH-dee-coh",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_can_i_use_your_phone",
+      "category": "Problems",
+      "english": "Can I use your phone?",
+      "translated": "¿Puedo usar su teléfono?",
+      "phonetic": "PWEH-doh oo-SAHR soo teh-LEH-foh-noh?",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    }
+  ],
+  "quizzes": [
+    {
+      "id": "costa_rica_country_quiz_v1",
+      "title": "Costa Rica Places and Phrases Quiz",
+      "difficulty": "easy",
+      "questions": [
+        {
+          "id": "costa_rica_q01",
+          "question": "Which destination is described this way: the capital",
+          "options": [
+            "San José",
+            "Alajuela",
+            "Cartago",
+            "San Ramón"
+          ],
+          "correct_index": 0,
+          "explanation": "San José: the capital"
+        },
+        {
+          "id": "costa_rica_q02",
+          "question": "Which destination is described this way: location of Juan Santamaría International Airport",
+          "options": [
+            "San Ramón",
+            "Alajuela",
+            "Heredia",
+            "Jacó"
+          ],
+          "correct_index": 1,
+          "explanation": "Alajuela: location of Juan Santamaría International Airport"
+        },
+        {
+          "id": "costa_rica_q03",
+          "question": "Which destination is described this way: Costa Rica's first capital",
+          "options": [
+            "San Ramón",
+            "Jacó",
+            "Cartago",
+            "Liberia"
+          ],
+          "correct_index": 2,
+          "explanation": "Cartago: Costa Rica's first capital"
+        },
+        {
+          "id": "costa_rica_q04",
+          "question": "Which destination is described this way: a Center for Agriculture and Tourism in Costa Rica",
+          "options": [
+            "Heredia",
+            "Jacó",
+            "Puerto Limón",
+            "San Ramón"
+          ],
+          "correct_index": 3,
+          "explanation": "San Ramón: a Center for Agriculture and Tourism in Costa Rica"
+        },
+        {
+          "id": "costa_rica_q05",
+          "question": "Which destination is described this way: coffee plantations",
+          "options": [
+            "Heredia",
+            "Jacó",
+            "Liberia",
+            "Puerto Limón"
+          ],
+          "correct_index": 0,
+          "explanation": "Heredia: coffee plantations"
+        },
+        {
+          "id": "costa_rica_q06",
+          "question": "Which destination is described this way: the Central Pacific coast's largest city, among incredibly biodiversity and natural beauty, famous surf spot",
+          "options": [
+            "Puerto Limón",
+            "Jacó",
+            "Quesada",
+            "Arenal Volcano"
+          ],
+          "correct_index": 1,
+          "explanation": "Jacó: the Central Pacific coast's largest city, among incredibly biodiversity and natural beauty, famous surf spot"
+        },
+        {
+          "id": "costa_rica_q07",
+          "question": "Which destination is described this way: location of Guanacaste Airport and gateway to the beaches of Guanacaste, such as Samara, Nosara, Carillo",
+          "options": [
+            "Puerto Limón",
+            "Arenal Volcano",
+            "Liberia",
+            "Cahuita National Park"
+          ],
+          "correct_index": 2,
+          "explanation": "Liberia: location of Guanacaste Airport and gateway to the beaches of Guanacaste, such as Samara, Nosara, Carillo"
+        },
+        {
+          "id": "costa_rica_q08",
+          "question": "Which destination is described this way: main city on the Caribbean side",
+          "options": [
+            "Quesada",
+            "Arenal Volcano",
+            "Chirripo National Park",
+            "Puerto Limón"
+          ],
+          "correct_index": 3,
+          "explanation": "Puerto Limón: main city on the Caribbean side"
+        },
+        {
+          "id": "costa_rica_q09",
+          "question": "Which destination is described this way: the largest city by far in the north, surrounded by hot springs popular with Costa Rican vacationers; known locally as \"San Carlos\"",
+          "options": [
+            "Quesada",
+            "Arenal Volcano",
+            "Cahuita National Park",
+            "Chirripo National Park"
+          ],
+          "correct_index": 0,
+          "explanation": "Quesada: the largest city by far in the north, surrounded by hot springs popular with Costa Rican vacationers; known locally as \"San Carlos\""
+        },
+        {
+          "id": "costa_rica_q10",
+          "question": "Which destination is described this way: active volcano",
+          "options": [
+            "Chirripo National Park",
+            "Arenal Volcano",
+            "San José",
+            "Alajuela"
+          ],
+          "correct_index": 1,
+          "explanation": "Arenal Volcano: active volcano"
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "id": "fact_01",
+      "topic": "Country context",
+      "fact": "Since the late 1980s, Costa Rica has been a popular nature travel destination, and its main competitive advantage is its well-established system of national parks and protected areas, covering almost 28% of the country's land area, the largest in the world as a percentage of the country's territory, and home to a rich variety of flora and fauna, in a country covering only 0.03% of the world's"
+    },
+    {
+      "id": "fact_02",
+      "topic": "Country context",
+      "fact": "Costa Rica has managed to avoid the political turmoil and violence plaguing the region. President Figueres constitutionally abolished the Costa Rican army permanently in 1948 after winning the 44-day civil war, the last significant political violence in the country. Costa Rica is Latin America's oldest democracy (since the Chilean coup d'etat in 1973) and one of only a handful of presidential"
+    },
+    {
+      "id": "fact_03",
+      "topic": "Country context",
+      "fact": "Costa Rica is ranked third in the world and first among the Americas in terms of the 2010 Environmental Performance Index. And the New Economics Foundation (NEF) ranked Costa Rica as the happiest nation in the world in 2009 and in 2012. NEF ranked Costa Rica as the \"greenest\" country in the world"
+    },
+    {
+      "id": "fact_04",
+      "topic": "Country context",
+      "fact": "Costa Rica has been home to a large Jamaican diaspora community in Limón Province since the 19th century, and an English-based creole similar to Jamaican patois continues to be spoken there. So don't be surprised to meet locals with English names (such as football [soccer] players Winston Parks, Joel Campbell, Ian Lawrence, and Kendall Watson) despite Costa Rica being a Spanish-speaking country."
+    },
+    {
+      "id": "fact_05",
+      "topic": "Country context",
+      "fact": "The name Costa Rica means 'Rich Coast' in Spanish"
+    },
+    {
+      "id": "fact_06",
+      "topic": "Country context",
+      "fact": "On the one hand, Costa Rica shares much of its history well into the 19th century with other Central American states (and gained independence from Spain on the same day as Nicaragua, Honduras, El Salvador and Guatemala), and their shared legacy is still visible in a shared blue-white-blue flag design. Costa Rica simply added a red stripe in the middle of the white one. On the other hand, there"
+    },
+    {
+      "id": "fact_07",
+      "topic": "Country context",
+      "fact": "The historical myth many Ticos (as Costa Ricans like to call themselves) hold onto about the early years of the Spanish colony which preceded the republic is one of \"coffee democracy,\" where everyone lived in the Central Valley and peacefully shared power. The national myth revolves around a self-image of early Ticos as very poor and barely surviving on subsistence agriculture on small farms. In"
+    },
+    {
+      "id": "fact_08",
+      "topic": "Country context",
+      "fact": "Like the rest of the Americas, indigenous people suffered greatly and died in large numbers from diseases brought by European colonists, while most of the survivors fell victim to enslavement, displacement or violence. At present, there are eight major indigenous groups in Costa Rica, but they make up only 1% of the population"
+    }
+  ],
+  "hotels": [
+    {
+      "id": "base_san_jose",
+      "name": "Suggested base area: San José",
+      "neighborhood": "San José",
+      "tier": "Area suggestion, not a hotel listing",
+      "price_night": "Rates and availability vary by property; check providers directly.",
+      "description": "San José is one of the guide-listed cities to consider as a base. Compare location, transport and current reviews.",
+      "tips": "Verify current prices and availability with the property or booking provider."
+    },
+    {
+      "id": "base_alajuela",
+      "name": "Suggested base area: Alajuela",
+      "neighborhood": "Alajuela",
+      "tier": "Area suggestion, not a hotel listing",
+      "price_night": "Rates and availability vary by property; check providers directly.",
+      "description": "Alajuela is one of the guide-listed cities to consider as a base. Compare location, transport and current reviews.",
+      "tips": "Verify current prices and availability with the property or booking provider."
+    },
+    {
+      "id": "base_cartago",
+      "name": "Suggested base area: Cartago",
+      "neighborhood": "Cartago",
+      "tier": "Area suggestion, not a hotel listing",
+      "price_night": "Rates and availability vary by property; check providers directly.",
+      "description": "Cartago is one of the guide-listed cities to consider as a base. Compare location, transport and current reviews.",
+      "tips": "Verify current prices and availability with the property or booking provider."
+    }
+  ],
+  "airports": [],
+  "content_sources": [
+    {
+      "id": "wikivoyage_country",
+      "title": "Wikivoyage: Costa Rica country guide and revision history",
+      "publisher": "Wikivoyage contributors",
+      "url": "https://en.wikivoyage.org/wiki/Costa_Rica",
+      "history_url": "https://en.wikivoyage.org/w/index.php?title=Costa_Rica&action=history",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "changes_made": "Selected entries and descriptions were shortened and structured into an offline guide.",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "wikivoyage_phrasebook",
+      "title": "Wikivoyage phrasebook: Spanish phrasebook",
+      "publisher": "Wikivoyage contributors",
+      "url": "https://en.wikivoyage.org/wiki/Spanish_phrasebook",
+      "history_url": "https://en.wikivoyage.org/w/index.php?title=Spanish_phrasebook&action=history",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "changes_made": "Selected phrasebook entries were shortened and structured for offline use.",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "image_san_jose",
+      "title": "Wikimedia Commons image: Cityscape of San José, Costa Rica (253552473).jpg",
+      "publisher": "Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:Cityscape_of_San_Jos%C3%A9,_Costa_Rica_(253552473).jpg",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "image_gallo_pinto",
+      "title": "Wikimedia Commons image: Gallo Pinto.jpg",
+      "publisher": "Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:Gallo_Pinto.jpg",
+      "checked_on": "2026-12-10"
+    }
+  ]
+}

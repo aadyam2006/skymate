@@ -1,0 +1,614 @@
+{
+  "manifest": {
+    "package_id": "chad_ch_v1",
+    "destination_id": "chad",
+    "name": "Chad",
+    "country": "Chad",
+    "region": null,
+    "coverage_scope": "country",
+    "version": 2,
+    "schema_version": "1.0.0",
+    "created_at": "2026-12-10T00:00:00Z",
+    "size_bytes": 122880,
+    "checksum_sha256": "be67139d424be1c9c4afb2ab1ce1850c7dc1d28a95346af587006c115ece6ceb",
+    "checksum_file": "chad_ch_v1.sqlite",
+    "capabilities": {
+      "offline_fts": true,
+      "offline_maps": true,
+      "audio_phrases": false
+    },
+    "content_license": "CC BY-SA 4.0 for reused Wikivoyage text; see content_sources for attribution and history links."
+  },
+  "overview": {
+    "tagline": "Chad: country-wide travel guide",
+    "summary": "Chad (Arabic: تشاد , French: Tchad ) is a landlocked country situated in the centre of Africa. Chad is home to more than 200 different ethnic groups (making it one of the most diverse countries in the world) and there are national parks, desert lakes, sand dunes, canyons and camel caravans that will interest the daring and adventurous",
+    "currency": {
+      "name": "Check local currency information",
+      "code": "",
+      "symbol": "—",
+      "tipping_culture": "Tipping customs vary by service and region; check the bill and ask locally."
+    },
+    "language": "See linked country guide",
+    "timezone": "Check local time information",
+    "emergency_numbers": {},
+    "cultural_dos_and_donts": {
+      "dos": [
+        "18 February – 19 March 2026 ( 1447 AH )",
+        "8 February – 8 March 2027 ( 1448 AH )",
+        "28 January – 25 February 2028 ( 1449 AH )",
+        "16 January – 12 February 2029 ( 1450 AH )"
+      ],
+      "donts": [
+        "Do not enter sacred, protected or private areas without permission.",
+        "Check current local travel and safety guidance before setting out."
+      ]
+    }
+  },
+  "landmarks": [
+    {
+      "id": "n_djamena",
+      "name": "N'Djamena",
+      "category": "City in the country guide",
+      "neighborhood": "Chad",
+      "description": "the national capital and largest city",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Chad",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 12.11,
+        "lng": 15.05
+      },
+      "image_asset": "images/n_djamena.webp",
+      "image_author": "Korom10",
+      "image_license": "CC BY 4.0",
+      "image_license_url": "https://creativecommons.org/licenses/by/4.0",
+      "image_source_url": "https://commons.wikimedia.org/wiki/File:%C3%89cole_du_centre_de_N%27djamena.jpg",
+      "image_credit": "Korom10, CC BY 4.0; “École du centre de N'djamena.jpg” — https://commons.wikimedia.org/wiki/File:%C3%89cole_du_centre_de_N%27djamena.jpg; license: https://creativecommons.org/licenses/by/4.0"
+    },
+    {
+      "id": "moundou",
+      "name": "Moundou",
+      "category": "City in the country guide",
+      "neighborhood": "Chad",
+      "description": "the country's second-largest city",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Chad",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 8.566667,
+        "lng": 16.083333
+      }
+    },
+    {
+      "id": "abeche",
+      "name": "Abéché",
+      "category": "City in the country guide",
+      "neighborhood": "Chad",
+      "description": "capital of Ouaddai province and historical capital of the Wadai Empire",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Chad",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 13.833056,
+        "lng": 20.834722
+      }
+    },
+    {
+      "id": "faya",
+      "name": "Faya",
+      "category": "City in the country guide",
+      "neighborhood": "Chad",
+      "description": "largest city in the north of the country",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Chad",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 17.93,
+        "lng": 19.103056
+      }
+    },
+    {
+      "id": "aouk_national_park",
+      "name": "Aouk National Park",
+      "category": "Region in the country guide",
+      "neighborhood": "Chad",
+      "description": "home to a huge and impressive mix of mammals and birds, and a popular place for safari excursions",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Chad",
+        "region",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 9.833056,
+        "lng": 20.166667
+      }
+    },
+    {
+      "id": "manda_national_park",
+      "name": "Manda National Park",
+      "category": "Region in the country guide",
+      "neighborhood": "Chad",
+      "description": "home to large mammals and a diverse bird population",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Chad",
+        "region",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 9.294167,
+        "lng": 17.940278
+      }
+    },
+    {
+      "id": "sena_oura_national_park",
+      "name": "Sena Oura National Park",
+      "category": "Region in the country guide",
+      "neighborhood": "Chad",
+      "description": "forms a biosphere corridor along with the Bouba Ndjida National Park of Cameroon",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Chad",
+        "region",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 9.095833,
+        "lng": 14.593889
+      }
+    },
+    {
+      "id": "siniaka_minia_national_park",
+      "name": "Siniaka-Minia National Park",
+      "category": "Region in the country guide",
+      "neighborhood": "Chad",
+      "description": "home to greater kudu, lions, and the reintroduced African buffalo",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Chad",
+        "region",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 10.571668,
+        "lng": 18.072351
+      }
+    },
+    {
+      "id": "zakouma_national_park",
+      "name": "Zakouma National Park",
+      "category": "Region in the country guide",
+      "neighborhood": "Chad",
+      "description": "home to half of the world's population of Kordofan giraffe, a critically endangered subspecies, and a birding paradise with nearly 400 species having been recorded",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Chad",
+        "region",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 10.847778,
+        "lng": 19.647778
+      }
+    },
+    {
+      "id": "cameroon",
+      "name": "Cameroon",
+      "category": "Sight in the country guide",
+      "neighborhood": "Chad",
+      "description": "3 Sena Oura National Park — forms a biosphere corridor along with the Bouba Ndjida National Park of Cameroon",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Chad",
+        "sight",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country"
+    }
+  ],
+  "foods": [],
+  "phrases": [
+    {
+      "id": "phrase_a_a_a",
+      "category": "Travel basics",
+      "english": "a, à, â",
+      "translated": "like f a ther (U.S. English) or c a t (UK English); ( IPA : a ). In Quebec French, sometimes more like \"aw\" as in the standard UK pronunciation of n o t",
+      "phonetic": " IPA : ɔ ",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_e_ai_er_es_ez_et",
+      "category": "Travel basics",
+      "english": "é, ai, -er, -es, -ez, -et",
+      "translated": "similar to d ay but shorter",
+      "phonetic": " IPA : e ",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_e_e",
+      "category": "Travel basics",
+      "english": "è, ê",
+      "translated": "more open, like s e t ( IPA : ɛ ). Sometimes diphthongised in Quebec French",
+      "phonetic": " IPA : ɛɪ̯ ",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_i_i",
+      "category": "Travel basics",
+      "english": "i, î",
+      "translated": "like s ee , but shorter and tenser",
+      "phonetic": " IPA : i ",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_o_o_au_eau",
+      "category": "Travel basics",
+      "english": "o, ô, au, eau",
+      "translated": "generally like b oa t",
+      "phonetic": " IPA : o ",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_l_ll",
+      "category": "Travel basics",
+      "english": "l, ll",
+      "translated": "light L (higher-pitched, non-dental), like British l ight ( IPA : l ); some exceptions for \"ll\" in the combination \"ille\" (sometimes pronounced ee-yuh, IPA : j ), or in \"guillotine\"",
+      "phonetic": "sometimes pronounced ee-yuh, IPA : j ",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_q_u",
+      "category": "Travel basics",
+      "english": "q(u)",
+      "translated": "most of the time k, like qu ick only in loanwords",
+      "phonetic": "most of the time k, like qu ick only in loanwords",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_t_th",
+      "category": "Travel basics",
+      "english": "t, th",
+      "translated": "like s t ill but pronounced with the tongue touching the teeth ( IPA : t̪ ); in Quebec, like ca ts ( IPA : t͡s ) when before \"i\" or \"y\"; like the second pronunciation of c in tion",
+      "phonetic": "tion",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_an_en_em",
+      "category": "Travel basics",
+      "english": "an, en, em",
+      "translated": "nasal a ( IPA : ɑ̃ ). Not always pronounced as a nasal, especially if the n or m is doubled: Emmanuel is pronounced as a normal \"emm\" sound",
+      "phonetic": "Emmanuel",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_in_ain",
+      "category": "Travel basics",
+      "english": "in, ain",
+      "translated": "nasal è",
+      "phonetic": " IPA : ɛ̃ ",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_ai_ail",
+      "category": "Travel basics",
+      "english": "aï, ail",
+      "translated": "like the English pronoun I",
+      "phonetic": " IPA : aj ",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_ay_ei",
+      "category": "Travel basics",
+      "english": "ay, éi",
+      "translated": "é and i smooshed together",
+      "phonetic": "é",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_opening_hours",
+      "category": "Basics",
+      "english": "OPENING HOURS",
+      "translated": "Horaires d'ouverture",
+      "phonetic": "Oh-RAIR doo-VAIR-tuur",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_emergency_exit",
+      "category": "Basics",
+      "english": "EMERGENCY EXIT",
+      "translated": "Sortie de secours",
+      "phonetic": "sor-TEE duh suh-COOR",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_no_parking",
+      "category": "Basics",
+      "english": "NO PARKING",
+      "translated": "Stationnement interdit, Défense de stationner",
+      "phonetic": "STAH-syonn-mon an-tair-DEE, day-FAHNS duh STAH-syonn-ay",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_yield_give_way",
+      "category": "Basics",
+      "english": "YIELD / GIVE WAY",
+      "translated": "Cédez le passage",
+      "phonetic": "SAY-day luh pah-SAHZH",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    }
+  ],
+  "quizzes": [
+    {
+      "id": "chad_country_quiz_v1",
+      "title": "Chad Places and Phrases Quiz",
+      "difficulty": "easy",
+      "questions": [
+        {
+          "id": "chad_q01",
+          "question": "Which destination is described this way: the national capital and largest city",
+          "options": [
+            "N'Djamena",
+            "Moundou",
+            "Abéché",
+            "Faya"
+          ],
+          "correct_index": 0,
+          "explanation": "N'Djamena: the national capital and largest city"
+        },
+        {
+          "id": "chad_q02",
+          "question": "Which destination is described this way: the country's second-largest city",
+          "options": [
+            "Faya",
+            "Moundou",
+            "Aouk National Park",
+            "Manda National Park"
+          ],
+          "correct_index": 1,
+          "explanation": "Moundou: the country's second-largest city"
+        },
+        {
+          "id": "chad_q03",
+          "question": "Which destination is described this way: capital of Ouaddai province and historical capital of the Wadai Empire",
+          "options": [
+            "Faya",
+            "Manda National Park",
+            "Abéché",
+            "Sena Oura National Park"
+          ],
+          "correct_index": 2,
+          "explanation": "Abéché: capital of Ouaddai province and historical capital of the Wadai Empire"
+        },
+        {
+          "id": "chad_q04",
+          "question": "Which destination is described this way: largest city in the north of the country",
+          "options": [
+            "Aouk National Park",
+            "Manda National Park",
+            "Siniaka-Minia National Park",
+            "Faya"
+          ],
+          "correct_index": 3,
+          "explanation": "Faya: largest city in the north of the country"
+        },
+        {
+          "id": "chad_q05",
+          "question": "Which destination is described this way: home to a huge and impressive mix of mammals and birds, and a popular place for safari excursions",
+          "options": [
+            "Aouk National Park",
+            "Manda National Park",
+            "Sena Oura National Park",
+            "Siniaka-Minia National Park"
+          ],
+          "correct_index": 0,
+          "explanation": "Aouk National Park: home to a huge and impressive mix of mammals and birds, and a popular place for safari excursions"
+        },
+        {
+          "id": "chad_q06",
+          "question": "Which destination is described this way: home to large mammals and a diverse bird population",
+          "options": [
+            "Siniaka-Minia National Park",
+            "Manda National Park",
+            "Zakouma National Park",
+            "Cameroon"
+          ],
+          "correct_index": 1,
+          "explanation": "Manda National Park: home to large mammals and a diverse bird population"
+        },
+        {
+          "id": "chad_q07",
+          "question": "Which destination is described this way: forms a biosphere corridor along with the Bouba Ndjida National Park of Cameroon",
+          "options": [
+            "Siniaka-Minia National Park",
+            "Cameroon",
+            "Sena Oura National Park",
+            "N'Djamena"
+          ],
+          "correct_index": 2,
+          "explanation": "Sena Oura National Park: forms a biosphere corridor along with the Bouba Ndjida National Park of Cameroon"
+        },
+        {
+          "id": "chad_q08",
+          "question": "Which destination is described this way: home to greater kudu, lions, and the reintroduced African buffalo",
+          "options": [
+            "Zakouma National Park",
+            "Cameroon",
+            "Moundou",
+            "Siniaka-Minia National Park"
+          ],
+          "correct_index": 3,
+          "explanation": "Siniaka-Minia National Park: home to greater kudu, lions, and the reintroduced African buffalo"
+        },
+        {
+          "id": "chad_q09",
+          "question": "Which destination is described this way: home to half of the world's population of Kordofan giraffe, a critically endangered subspecies, and a birding paradise with nearly 400 species having been recorded",
+          "options": [
+            "Zakouma National Park",
+            "Cameroon",
+            "N'Djamena",
+            "Moundou"
+          ],
+          "correct_index": 0,
+          "explanation": "Zakouma National Park: home to half of the world's population of Kordofan giraffe, a critically endangered subspecies, and a birding paradise with nearly 400 species having been recorded"
+        },
+        {
+          "id": "chad_q10",
+          "question": "Which destination is described this way: 3 Sena Oura National Park — forms a biosphere corridor along with the Bouba Ndjida National Park of Cameroon",
+          "options": [
+            "Moundou",
+            "Cameroon",
+            "Abéché",
+            "Faya"
+          ],
+          "correct_index": 1,
+          "explanation": "Cameroon: 3 Sena Oura National Park — forms a biosphere corridor along with the Bouba Ndjida National Park of Cameroon"
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "id": "fact_01",
+      "topic": "Country context",
+      "fact": "For more than 2,000 years, the Chadian Basin has been inhabited by agricultural and sedentary peoples. The earliest of these were the legendary Sao, known from artefacts and oral histories. The Sao fell to the Kanem Empire, the first and longest-lasting of the empires that developed in Chad's Sahelian strip by the end of the 1st millennium AD. The power of Kanem and its successors was based on"
+    },
+    {
+      "id": "fact_02",
+      "topic": "Country context",
+      "fact": "French colonial expansion led to the creation of the Territoire Militaire des Pays et Protectorats du Tchad in 1900. By 1920, France had secured full control of the colony and incorporated it as part of French Equatorial Africa. The French primarily viewed the colony as an unimportant source of untrained labour and raw cotton. The colonial administration in Chad was critically understaffed and"
+    },
+    {
+      "id": "fact_03",
+      "topic": "Country context",
+      "fact": "Fifteen thousand Chadian soldiers fought for Free France during World War II and after the war ended, France granted Chad the status of overseas territory and its inhabitants the right to elect representatives to both the French National Assembly and a Chadian assembly. Chad was granted independence on 11 August 1960 with François Tombalbaye, as its first president. Two years later, Tombalbaye"
+    },
+    {
+      "id": "fact_04",
+      "topic": "Country context",
+      "fact": "A semblance of peace was finally restored in 1990. The government eventually drafted a democratic constitution, and held flawed presidential elections in 1996 and 2001. In 1998, a rebellion broke out in northern Chad, which sporadically flares up despite several peace agreements between the government and the rebels. In 2005 new rebel groups emerged in western Sudan and have made probing attacks"
+    },
+    {
+      "id": "fact_05",
+      "topic": "Country context",
+      "fact": "Although the country is wealthy in natural resources, widespread corruption and political instability mean that only a small segment of the population receives the wealth. Since the 2000s, oil has become the country's largest industry, even superseding the traditional cotton industry. It is believed that the country has one of the largest oil deposits in the world"
+    },
+    {
+      "id": "fact_06",
+      "topic": "Country context",
+      "fact": "Each year a tropical weather system known as the inter-tropical front crosses Chad from south to north, bringing a wet season that lasts from May to October in the south, and from June to September in the Sahel"
+    },
+    {
+      "id": "fact_07",
+      "topic": "Country context",
+      "fact": "Chad's cultural landscape represents a millennia of human adaptation in the country's transitional hot environment. Its mosaic is defined by a melting pot of tribal cultures, languages, and overlapping Islamic and indigenous traditions, earning its reputation of being the Babel Tower of the World"
+    },
+    {
+      "id": "fact_08",
+      "topic": "Country context",
+      "fact": "The country's landscape comprises broad, arid plains in the centre, desert in the north, mountains in the northwest, and lowlands in the south. Lowest point: Djourab Depression (160 m/525 ft). Highest point: Emi Koussi (3,415 m/11,204 ft)"
+    }
+  ],
+  "hotels": [
+    {
+      "id": "base_n_djamena",
+      "name": "Suggested base area: N'Djamena",
+      "neighborhood": "N'Djamena",
+      "tier": "Area suggestion, not a hotel listing",
+      "price_night": "Rates and availability vary by property; check providers directly.",
+      "description": "N'Djamena is one of the guide-listed cities to consider as a base. Compare location, transport and current reviews.",
+      "tips": "Verify current prices and availability with the property or booking provider."
+    },
+    {
+      "id": "base_moundou",
+      "name": "Suggested base area: Moundou",
+      "neighborhood": "Moundou",
+      "tier": "Area suggestion, not a hotel listing",
+      "price_night": "Rates and availability vary by property; check providers directly.",
+      "description": "Moundou is one of the guide-listed cities to consider as a base. Compare location, transport and current reviews.",
+      "tips": "Verify current prices and availability with the property or booking provider."
+    },
+    {
+      "id": "base_abeche",
+      "name": "Suggested base area: Abéché",
+      "neighborhood": "Abéché",
+      "tier": "Area suggestion, not a hotel listing",
+      "price_night": "Rates and availability vary by property; check providers directly.",
+      "description": "Abéché is one of the guide-listed cities to consider as a base. Compare location, transport and current reviews.",
+      "tips": "Verify current prices and availability with the property or booking provider."
+    }
+  ],
+  "airports": [],
+  "content_sources": [
+    {
+      "id": "wikivoyage_country",
+      "title": "Wikivoyage: Chad country guide and revision history",
+      "publisher": "Wikivoyage contributors",
+      "url": "https://en.wikivoyage.org/wiki/Chad",
+      "history_url": "https://en.wikivoyage.org/w/index.php?title=Chad&action=history",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "changes_made": "Selected entries and descriptions were shortened and structured into an offline guide.",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "wikivoyage_phrasebook",
+      "title": "Wikivoyage phrasebook: French phrasebook",
+      "publisher": "Wikivoyage contributors",
+      "url": "https://en.wikivoyage.org/wiki/French_phrasebook",
+      "history_url": "https://en.wikivoyage.org/w/index.php?title=French_phrasebook&action=history",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "changes_made": "Selected phrasebook entries were shortened and structured for offline use.",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "image_n_djamena",
+      "title": "Wikimedia Commons image: École du centre de N'djamena.jpg",
+      "publisher": "Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:%C3%89cole_du_centre_de_N%27djamena.jpg",
+      "checked_on": "2026-12-10"
+    }
+  ]
+}

@@ -1,0 +1,778 @@
+{
+  "manifest": {
+    "package_id": "bolivia_bo_v1",
+    "destination_id": "bolivia",
+    "name": "Bolivia",
+    "country": "Bolivia",
+    "region": null,
+    "coverage_scope": "country",
+    "version": 2,
+    "schema_version": "1.0.0",
+    "created_at": "2026-12-10T00:00:00Z",
+    "size_bytes": 139264,
+    "checksum_sha256": "030fce4b23c046bd2c1c2284bbcb70324daef23914b368c410ecd8dc8d11a010",
+    "checksum_file": "bolivia_bo_v1.sqlite",
+    "capabilities": {
+      "offline_fts": true,
+      "offline_maps": true,
+      "audio_phrases": false
+    },
+    "content_license": "CC BY-SA 4.0 for reused Wikivoyage text; see content_sources for attribution and history links."
+  },
+  "overview": {
+    "tagline": "Bolivia: country-wide travel guide",
+    "summary": "Bolivia is a beautiful, geographically rich, and multiethnic country in the heart of South America , visited for its stunning mountain landscapes and vibrant indigenous culture",
+    "currency": {
+      "name": "Check local currency information",
+      "code": "",
+      "symbol": "—",
+      "tipping_culture": "Tipping customs vary by service and region; check the bill and ask locally."
+    },
+    "language": "See linked country guide",
+    "timezone": "Check local time information",
+    "emergency_numbers": {},
+    "cultural_dos_and_donts": {
+      "dos": [
+        "Follow posted guidance at cultural, religious and protected sites.",
+        "Ask permission before photographing people or private places."
+      ],
+      "donts": [
+        "Do not enter sacred, protected or private areas without permission.",
+        "Check current local travel and safety guidance before setting out."
+      ]
+    }
+  },
+  "landmarks": [
+    {
+      "id": "la_paz",
+      "name": "La Paz",
+      "category": "City in the country guide",
+      "neighborhood": "Bolivia",
+      "description": "The administrative capital and seat of the government. Gateway to the highest climbable mountains in Bolivia, Lake Titicaca and the Death Road",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Bolivia",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": -16.495833,
+        "lng": -68.133333
+      },
+      "image_asset": "images/la_paz.webp",
+      "image_author": "Wikimedia Commons contributor",
+      "image_license": "CC BY-SA 3.0",
+      "image_license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "image_source_url": "https://commons.wikimedia.org/wiki/File:La_Paz-center.jpg",
+      "image_credit": "Wikimedia Commons contributor, CC BY-SA 3.0; “La Paz-center.jpg” — https://commons.wikimedia.org/wiki/File:La_Paz-center.jpg; license: http://creativecommons.org/licenses/by-sa/3.0/"
+    },
+    {
+      "id": "cochabamba",
+      "name": "Cochabamba",
+      "category": "City in the country guide",
+      "neighborhood": "Bolivia",
+      "description": "The country's third-largest city, with a pleasant, moderate climate",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Bolivia",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": -17.393542,
+        "lng": -66.157014
+      }
+    },
+    {
+      "id": "oruro",
+      "name": "Oruro",
+      "category": "City in the country guide",
+      "neighborhood": "Bolivia",
+      "description": "Famous for its carnival and a good jumping-off if you intend to head towards Sajama National Park",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Bolivia",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": -17.966667,
+        "lng": -67.116667
+      }
+    },
+    {
+      "id": "potosi",
+      "name": "Potosí",
+      "category": "City in the country guide",
+      "neighborhood": "Bolivia",
+      "description": "A high-altitude mining town, once one of the wealthiest cities in the world due to its silver mines. Popular for its mining tours",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Bolivia",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": -19.589167,
+        "lng": -65.753333
+      }
+    },
+    {
+      "id": "quime",
+      "name": "Quime",
+      "category": "City in the country guide",
+      "neighborhood": "Bolivia",
+      "description": "Raunchy and friendly but sleepy mountain village surrounded by high mountains of the Cordillera Quimsa Cruz, with mines, waterfalls, native cloud forest and 31 Aimara indigenous communities",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Bolivia",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": -16.981389,
+        "lng": -67.217222
+      }
+    },
+    {
+      "id": "santa_cruz",
+      "name": "Santa Cruz",
+      "category": "City in the country guide",
+      "neighborhood": "Bolivia",
+      "description": "The second-largest and most affluent city of Bolivia",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Bolivia",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": -17.789167,
+        "lng": -63.1975
+      }
+    },
+    {
+      "id": "sorata",
+      "name": "Sorata",
+      "category": "City in the country guide",
+      "neighborhood": "Bolivia",
+      "description": "Go there for some of the best climbs (Illampu, Ancohuma) and mountain hikes. Similar to Quime but more vibrant and alive with vast hiking opportunities, ranging from 1-day Laguna to 12-day villages hikes",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Bolivia",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": -15.773611,
+        "lng": -68.648611
+      }
+    },
+    {
+      "id": "sucre",
+      "name": "Sucre",
+      "category": "City in the country guide",
+      "neighborhood": "Bolivia",
+      "description": "The constitutional capital and seat of judiciary. Also, a popular tourist magnet with lots to see and do including hiking, partying and seeing dinosaur footprints",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Bolivia",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": -19.0475,
+        "lng": -65.26
+      }
+    },
+    {
+      "id": "tarija",
+      "name": "Tarija",
+      "category": "City in the country guide",
+      "neighborhood": "Bolivia",
+      "description": "Famous for its wine production and pleasant climate. The Festival of Wine is held annually in Tarija",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Bolivia",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": -21.533889,
+        "lng": -64.734167
+      }
+    },
+    {
+      "id": "chacaltaya",
+      "name": "Chacaltaya",
+      "category": "Region in the country guide",
+      "neighborhood": "Bolivia",
+      "description": "& Huayna Potosi — once the world's highest ski resort and Bolivia's most popular mountain climb",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Bolivia",
+        "region",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": -16.353333,
+        "lng": -68.131389
+      }
+    },
+    {
+      "id": "isla_del_sol",
+      "name": "Isla del Sol",
+      "category": "Region in the country guide",
+      "neighborhood": "Bolivia",
+      "description": "in the south part of Lake Titicaca. A remote island in the middle of the lake. Astonishing landscapes and very old ruins from Inca period make this location a good place to find peace",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Bolivia",
+        "region",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": -16.020556,
+        "lng": -69.176389
+      }
+    },
+    {
+      "id": "jesuit_missions_of_the_chiquitos",
+      "name": "Jesuit Missions of the Chiquitos",
+      "category": "Region in the country guide",
+      "neighborhood": "Bolivia",
+      "description": "six remote towns of the Gran Chaco founded by the Jesuits in the 17th and 18th centuries. The region the towns are in is called Chiquitania and is well worth a visit not just for the Missions, but for the beautiful nature as well",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Bolivia",
+        "region",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": -16.2748,
+        "lng": -62.5072
+      }
+    }
+  ],
+  "foods": [
+    {
+      "id": "pique_a_lo_macho",
+      "name": "Pique a lo macho",
+      "category": "Local food",
+      "description": "grilled chunks of meat in a slightly spicy sauce with tomatoes and onion, on potatoes",
+      "where_to_try": "Look for Pique a lo macho at restaurants and markets in Bolivia; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country",
+      "image_asset": "images/pique_a_lo_macho.webp",
+      "image_author": "fabulousfabs",
+      "image_license": "CC BY 2.0",
+      "image_license_url": "https://creativecommons.org/licenses/by/2.0",
+      "image_source_url": "https://commons.wikimedia.org/wiki/File:Pique_macho.jpg",
+      "image_credit": "fabulousfabs, CC BY 2.0; “Pique macho.jpg” — https://commons.wikimedia.org/wiki/File:Pique_macho.jpg; license: https://creativecommons.org/licenses/by/2.0"
+    },
+    {
+      "id": "silpancho",
+      "name": "Silpancho",
+      "category": "Local food",
+      "description": "beef pounded to a thin, plate-sized patty, served on a bed of rice and potatoes, with a fried egg on top (Similar to wiener schnitzel)",
+      "where_to_try": "Look for Silpancho at restaurants and markets in Bolivia; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "picante_de_pollo",
+      "name": "Picante de Pollo",
+      "category": "Local food",
+      "description": "the degree of spiciness depends on the cook/chef",
+      "where_to_try": "Look for Picante de Pollo at restaurants and markets in Bolivia; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "fritanga",
+      "name": "Fritanga",
+      "category": "Local food",
+      "description": "Bolivian style fried pork",
+      "where_to_try": "Look for Fritanga at restaurants and markets in Bolivia; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "anticucho",
+      "name": "Anticucho",
+      "category": "Local food",
+      "description": "Beef hearts grilled on a skewer, served with potatoes and a spicy peanut sauce",
+      "where_to_try": "Look for Anticucho at restaurants and markets in Bolivia; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "salchipapa",
+      "name": "Salchipapa",
+      "category": "Local food",
+      "description": "Thinly sliced sausage fried with potatoes",
+      "where_to_try": "Look for Salchipapa at restaurants and markets in Bolivia; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "choripan",
+      "name": "Choripan",
+      "category": "Local food",
+      "description": "Chorizo (spicy sausage) sandwich, served with grilled onions and lots of sauce",
+      "where_to_try": "Look for Choripan at restaurants and markets in Bolivia; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "saltena",
+      "name": "Salteña",
+      "category": "Local food",
+      "description": "A baked bun filled with meat and potatoes in a slightly sweet or spicy sauce. Be careful when you take a bite, as the sauce will drip all over!",
+      "where_to_try": "Look for Salteña at restaurants and markets in Bolivia; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "tucumana",
+      "name": "Tucumana",
+      "category": "Local food",
+      "description": "Like a salteña but fried",
+      "where_to_try": "Look for Tucumana at restaurants and markets in Bolivia; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "empanada",
+      "name": "Empanada",
+      "category": "Local food",
+      "description": "Similar to a saltena, often filled with cheese as well as meat",
+      "where_to_try": "Look for Empanada at restaurants and markets in Bolivia; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "cunape",
+      "name": "Cuñape",
+      "category": "Local food",
+      "description": "A small roll filled with cheese, similar to Brazilian pão de queijo . The bread is made from cassava flour",
+      "where_to_try": "Look for Cuñape at restaurants and markets in Bolivia; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "ensalada_de_frutas",
+      "name": "Ensalada de frutas",
+      "category": "Local food",
+      "description": "Many different fruits chopped in a bowl of yogurt. Very filling. Some stalls may have honey, nuts or gelatin on top, if you like",
+      "where_to_try": "Look for Ensalada de frutas at restaurants and markets in Bolivia; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country"
+    }
+  ],
+  "phrases": [
+    {
+      "id": "phrase_ai_ay",
+      "category": "Travel basics",
+      "english": "ai, ay",
+      "translated": "like 'eye': baile",
+      "phonetic": "baile",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_ei_ey",
+      "category": "Travel basics",
+      "english": "ei, ey",
+      "translated": "like 'ay' in \"say\": reina, rey.",
+      "phonetic": "reina, rey",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_don_t_smoke",
+      "category": "Basics",
+      "english": "DON'T SMOKE",
+      "translated": "No fumar/fume",
+      "phonetic": "noh foo-MAHR/FOO-meh",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_leave_me_alone",
+      "category": "Problems",
+      "english": "Leave me alone",
+      "translated": "Déjame en paz.",
+      "phonetic": "DEH-hah-meh ehn PAHS",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_don_t_touch_me",
+      "category": "Problems",
+      "english": "Don't touch me!",
+      "translated": "¡No me toques!",
+      "phonetic": "noh meh TOH-kehs!",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_i_ll_call_the_police",
+      "category": "Problems",
+      "english": "I'll call the police",
+      "translated": "Llamaré a la policía.",
+      "phonetic": "yah-mah-REH ah lah poh-lee-SEE-ah",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_stop_thief",
+      "category": "Problems",
+      "english": "Stop! Thief!",
+      "translated": "¡Alto, ladrón!",
+      "phonetic": "AHL-toh, lah-DROHN!",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_i_need_help",
+      "category": "Problems",
+      "english": "I need help",
+      "translated": "Necesito ayuda.",
+      "phonetic": "neh-seh-SEE-toh ah-YOO-dah",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_it_s_an_emergency",
+      "category": "Problems",
+      "english": "It's an emergency",
+      "translated": "Es una emergencia.",
+      "phonetic": "ehs OO-nah eh-mehr-HEHN-syah",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_i_m_lost",
+      "category": "Problems",
+      "english": "I'm lost",
+      "translated": "Estoy perdido/a",
+      "phonetic": "ehs-TOY pehr-DEE-doh/dah",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_i_lost_my_purse_handbag",
+      "category": "Problems",
+      "english": "I lost my purse/handbag",
+      "translated": "Perdí mi bolsa/bolso/cartera.",
+      "phonetic": "pehr-DEE mee BOHL-sah / BOHL-soh / kahr-TEH-rah",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_i_lost_my_wallet",
+      "category": "Problems",
+      "english": "I lost my wallet",
+      "translated": "Perdí la cartera/billetera.",
+      "phonetic": "pehr-DEE lah kahr-TEH-rah / bee-yeh-TEH-rah",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_i_m_sick",
+      "category": "Problems",
+      "english": "I'm sick",
+      "translated": "Estoy enfermo/a.",
+      "phonetic": "ehs-TOY ehn-FEHR-moh/mah",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_i_ve_been_injured",
+      "category": "Problems",
+      "english": "I've been injured",
+      "translated": "Estoy herido/a.",
+      "phonetic": "ehs-TOY heh-REE-doh/dah",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_i_need_a_doctor",
+      "category": "Problems",
+      "english": "I need a doctor",
+      "translated": "Necesito un médico.",
+      "phonetic": "neh-seh-SEE-toh OON MEH-dee-coh",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_can_i_use_your_phone",
+      "category": "Problems",
+      "english": "Can I use your phone?",
+      "translated": "¿Puedo usar su teléfono?",
+      "phonetic": "PWEH-doh oo-SAHR soo teh-LEH-foh-noh?",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    }
+  ],
+  "quizzes": [
+    {
+      "id": "bolivia_country_quiz_v1",
+      "title": "Bolivia Places and Phrases Quiz",
+      "difficulty": "easy",
+      "questions": [
+        {
+          "id": "bolivia_q01",
+          "question": "Which destination is described this way: The administrative capital and seat of the government. Gateway to the highest climbable mountains in Bolivia, Lake Titicaca and the Death Road",
+          "options": [
+            "La Paz",
+            "Cochabamba",
+            "Oruro",
+            "Potosí"
+          ],
+          "correct_index": 0,
+          "explanation": "La Paz: The administrative capital and seat of the government. Gateway to the highest climbable mountains in Bolivia, Lake Titicaca and the Death Road"
+        },
+        {
+          "id": "bolivia_q02",
+          "question": "Which destination is described this way: The country's third-largest city, with a pleasant, moderate climate",
+          "options": [
+            "Potosí",
+            "Cochabamba",
+            "Quime",
+            "Santa Cruz"
+          ],
+          "correct_index": 1,
+          "explanation": "Cochabamba: The country's third-largest city, with a pleasant, moderate climate"
+        },
+        {
+          "id": "bolivia_q03",
+          "question": "Which destination is described this way: Famous for its carnival and a good jumping-off if you intend to head towards Sajama National Park",
+          "options": [
+            "Potosí",
+            "Santa Cruz",
+            "Oruro",
+            "Sorata"
+          ],
+          "correct_index": 2,
+          "explanation": "Oruro: Famous for its carnival and a good jumping-off if you intend to head towards Sajama National Park"
+        },
+        {
+          "id": "bolivia_q04",
+          "question": "Which destination is described this way: A high-altitude mining town, once one of the wealthiest cities in the world due to its silver mines. Popular for its mining tours",
+          "options": [
+            "Quime",
+            "Santa Cruz",
+            "Sucre",
+            "Potosí"
+          ],
+          "correct_index": 3,
+          "explanation": "Potosí: A high-altitude mining town, once one of the wealthiest cities in the world due to its silver mines. Popular for its mining tours"
+        },
+        {
+          "id": "bolivia_q05",
+          "question": "Which destination is described this way: Raunchy and friendly but sleepy mountain village surrounded by high mountains of the Cordillera Quimsa Cruz, with mines, waterfalls, native cloud forest and 31 Aimara indigenous communities",
+          "options": [
+            "Quime",
+            "Santa Cruz",
+            "Sorata",
+            "Sucre"
+          ],
+          "correct_index": 0,
+          "explanation": "Quime: Raunchy and friendly but sleepy mountain village surrounded by high mountains of the Cordillera Quimsa Cruz, with mines, waterfalls, native cloud forest and 31 Aimara indigenous communities"
+        },
+        {
+          "id": "bolivia_q06",
+          "question": "Which destination is described this way: The second-largest and most affluent city of Bolivia",
+          "options": [
+            "Sucre",
+            "Santa Cruz",
+            "Tarija",
+            "Chacaltaya"
+          ],
+          "correct_index": 1,
+          "explanation": "Santa Cruz: The second-largest and most affluent city of Bolivia"
+        },
+        {
+          "id": "bolivia_q07",
+          "question": "Which destination is described this way: Go there for some of the best climbs (Illampu, Ancohuma) and mountain hikes. Similar to Quime but more vibrant and alive with vast hiking opportunities, ranging from 1-day Laguna to 12-day villages hikes",
+          "options": [
+            "Sucre",
+            "Chacaltaya",
+            "Sorata",
+            "Isla del Sol"
+          ],
+          "correct_index": 2,
+          "explanation": "Sorata: Go there for some of the best climbs (Illampu, Ancohuma) and mountain hikes. Similar to Quime but more vibrant and alive with vast hiking opportunities, ranging from 1-day Laguna to 12-day villages hikes"
+        },
+        {
+          "id": "bolivia_q08",
+          "question": "Which destination is described this way: The constitutional capital and seat of judiciary. Also, a popular tourist magnet with lots to see and do including hiking, partying and seeing dinosaur footprints",
+          "options": [
+            "Tarija",
+            "Chacaltaya",
+            "Jesuit Missions of the Chiquitos",
+            "Sucre"
+          ],
+          "correct_index": 3,
+          "explanation": "Sucre: The constitutional capital and seat of judiciary. Also, a popular tourist magnet with lots to see and do including hiking, partying and seeing dinosaur footprints"
+        },
+        {
+          "id": "bolivia_q09",
+          "question": "Which destination is described this way: Famous for its wine production and pleasant climate. The Festival of Wine is held annually in Tarija",
+          "options": [
+            "Tarija",
+            "Chacaltaya",
+            "Isla del Sol",
+            "Jesuit Missions of the Chiquitos"
+          ],
+          "correct_index": 0,
+          "explanation": "Tarija: Famous for its wine production and pleasant climate. The Festival of Wine is held annually in Tarija"
+        },
+        {
+          "id": "bolivia_q10",
+          "question": "Which destination is described this way: & Huayna Potosi — once the world's highest ski resort and Bolivia's most popular mountain climb",
+          "options": [
+            "Jesuit Missions of the Chiquitos",
+            "Chacaltaya",
+            "La Paz",
+            "Cochabamba"
+          ],
+          "correct_index": 1,
+          "explanation": "Chacaltaya: & Huayna Potosi — once the world's highest ski resort and Bolivia's most popular mountain climb"
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "id": "fact_01",
+      "topic": "Country context",
+      "fact": "Sometimes referred to as the Tibet of South America, Bolivia is one of the most \"remote\" countries in the Western Hemisphere; except for the navigable Paraguay River stretching to the distant Atlantic, Bolivia and Paraguay are the only two landlocked nations in the Americas. It is also the most indigenous country in the Americas, with 60% of its population being of predominantly Native American"
+    },
+    {
+      "id": "fact_02",
+      "topic": "Country context",
+      "fact": "It shares control of Lake Titicaca ( Lago Titicaca ), the world's highest navigable lake (elevation 3,821 m), with Peru"
+    },
+    {
+      "id": "fact_03",
+      "topic": "Country context",
+      "fact": "Bolivia's geographical composition can be easily divided in three major terrains or regions: Lowlands; valleys; and high plateau or altiplano. Because of this country's history, from the times when the first humans arrived up until today, population distribution and land surface is inversely proportional in these three regions. The altiplano is the smallest and has the biggest portion of the"
+    },
+    {
+      "id": "fact_04",
+      "topic": "Country context",
+      "fact": "Bolivia, named after independence fighter Simón Bolívar, broke away from Spanish rule in 1825; much of its subsequent history has consisted of a series of nearly 200 coups and counter-coups. The loss of the Litoral Department and the port city of Antofagasta along the Pacific coastline to Chile in the aftermath of the 1878-1884 War of the Pacific dealt a major blow to the nascent country and"
+    },
+    {
+      "id": "fact_05",
+      "topic": "Country context",
+      "fact": "The country's recent past is largely inseparable from its former leader, Evo Morales. President Morales, who was the first Native leader to be elected since independence, held a long tenure in office from 2005 to 2019, after being inaugurated at the historical Tiwanaku archaeological sites, and with his Movement for Socialism, crafted a somewhat left governing policy that promoted the welfare of"
+    },
+    {
+      "id": "fact_06",
+      "topic": "Country context",
+      "fact": "Since the general election on October 20, 2019, the political climate of Bolivia has been thrown into uncertainty and chaos. The quick count results of the election showed a victory for President Evo Morales, earning him a fourth presidential term. The opposition candidates contested this result, claiming that Morales and his party had rigged the results of the election to bypass the democratic"
+    },
+    {
+      "id": "fact_07",
+      "topic": "Country context",
+      "fact": "Bolivia has a greater percentage of Native people than any other country in the Americas. They are mostly Quechua and Aymara people (the Spaniards wiped out the Incan aristocracy when they conquered the Andes). You may have seen Quechua people in your city selling colorful shawls and sweaters or heard a Quechua ensemble playing traditional music. But while many Andeans have to go abroad to seek a"
+    },
+    {
+      "id": "fact_08",
+      "topic": "Country context",
+      "fact": "Bolivia's climate remains relatively similar from one climatic zone to another. It ranges from humid and tropical to slightly humid and tropical. In most parts of the country winters are dry and summers are somewhat wet. Despite its tropical latitude, the altitude of cities like La Paz keeps things cool, and warm clothing is advised during the months of April and May. The summer months in Bolivia"
+    }
+  ],
+  "hotels": [
+    {
+      "id": "base_la_paz",
+      "name": "Suggested base area: La Paz",
+      "neighborhood": "La Paz",
+      "tier": "Area suggestion, not a hotel listing",
+      "price_night": "Rates and availability vary by property; check providers directly.",
+      "description": "La Paz is one of the guide-listed cities to consider as a base. Compare location, transport and current reviews.",
+      "tips": "Verify current prices and availability with the property or booking provider."
+    },
+    {
+      "id": "base_cochabamba",
+      "name": "Suggested base area: Cochabamba",
+      "neighborhood": "Cochabamba",
+      "tier": "Area suggestion, not a hotel listing",
+      "price_night": "Rates and availability vary by property; check providers directly.",
+      "description": "Cochabamba is one of the guide-listed cities to consider as a base. Compare location, transport and current reviews.",
+      "tips": "Verify current prices and availability with the property or booking provider."
+    },
+    {
+      "id": "base_oruro",
+      "name": "Suggested base area: Oruro",
+      "neighborhood": "Oruro",
+      "tier": "Area suggestion, not a hotel listing",
+      "price_night": "Rates and availability vary by property; check providers directly.",
+      "description": "Oruro is one of the guide-listed cities to consider as a base. Compare location, transport and current reviews.",
+      "tips": "Verify current prices and availability with the property or booking provider."
+    }
+  ],
+  "airports": [],
+  "content_sources": [
+    {
+      "id": "wikivoyage_country",
+      "title": "Wikivoyage: Bolivia country guide and revision history",
+      "publisher": "Wikivoyage contributors",
+      "url": "https://en.wikivoyage.org/wiki/Bolivia",
+      "history_url": "https://en.wikivoyage.org/w/index.php?title=Bolivia&action=history",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "changes_made": "Selected entries and descriptions were shortened and structured into an offline guide.",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "wikivoyage_phrasebook",
+      "title": "Wikivoyage phrasebook: Spanish phrasebook",
+      "publisher": "Wikivoyage contributors",
+      "url": "https://en.wikivoyage.org/wiki/Spanish_phrasebook",
+      "history_url": "https://en.wikivoyage.org/w/index.php?title=Spanish_phrasebook&action=history",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "changes_made": "Selected phrasebook entries were shortened and structured for offline use.",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "image_la_paz",
+      "title": "Wikimedia Commons image: La Paz-center.jpg",
+      "publisher": "Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:La_Paz-center.jpg",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "image_pique_a_lo_macho",
+      "title": "Wikimedia Commons image: Pique macho.jpg",
+      "publisher": "Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:Pique_macho.jpg",
+      "checked_on": "2026-12-10"
+    }
+  ]
+}

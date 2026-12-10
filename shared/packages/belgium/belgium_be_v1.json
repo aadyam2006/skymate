@@ -1,0 +1,765 @@
+{
+  "manifest": {
+    "package_id": "belgium_be_v1",
+    "destination_id": "belgium",
+    "name": "Belgium",
+    "country": "Belgium",
+    "region": null,
+    "coverage_scope": "country",
+    "version": 2,
+    "schema_version": "1.0.0",
+    "created_at": "2026-12-10T00:00:00Z",
+    "size_bytes": 147456,
+    "checksum_sha256": "6a4afaca8e7a43913464b58002244b90423ce1d1fde00e7d1be8b5eede4e97b5",
+    "checksum_file": "belgium_be_v1.sqlite",
+    "capabilities": {
+      "offline_fts": true,
+      "offline_maps": true,
+      "audio_phrases": false
+    },
+    "content_license": "CC BY-SA 4.0 for reused Wikivoyage text; see content_sources for attribution and history links."
+  },
+  "overview": {
+    "tagline": "Belgium: country-wide travel guide",
+    "summary": "A low-lying country in the Benelux , Belgium ( Dutch : België , French : Belgique , German : Belgien ) sits at the crossroads of Western Europe. It marries the historical landmarks for which the continent is famous with spectacular modern architecture and rural idylls. Its capital, Brussels , is home to the headquarters of the European Union",
+    "currency": {
+      "name": "Check local currency information",
+      "code": "",
+      "symbol": "—",
+      "tipping_culture": "Tipping customs vary by service and region; check the bill and ask locally."
+    },
+    "language": "See linked country guide",
+    "timezone": "Check local time information",
+    "emergency_numbers": {},
+    "cultural_dos_and_donts": {
+      "dos": [
+        "Follow posted guidance at cultural, religious and protected sites.",
+        "Ask permission before photographing people or private places."
+      ],
+      "donts": [
+        "Do not enter sacred, protected or private areas without permission.",
+        "Check current local travel and safety guidance before setting out."
+      ]
+    }
+  },
+  "landmarks": [
+    {
+      "id": "brussels",
+      "name": "Brussels",
+      "category": "City in the country guide",
+      "neighborhood": "Belgium",
+      "description": "Belgium's capital and the unofficial capital of the EU. Nice historic centre and several museums of interest. One of the most multicultural cities in Europe",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Belgium",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 50.85,
+        "lng": 4.35
+      },
+      "image_asset": "images/brussels.webp",
+      "image_author": "Martin Falbisoner",
+      "image_license": "CC BY-SA 3.0",
+      "image_license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "image_source_url": "https://commons.wikimedia.org/wiki/File:Royal_Palace_in_Brussels.JPG",
+      "image_credit": "Martin Falbisoner, CC BY-SA 3.0; “Royal Palace in Brussels.JPG” — https://commons.wikimedia.org/wiki/File:Royal_Palace_in_Brussels.JPG; license: https://creativecommons.org/licenses/by-sa/3.0"
+    },
+    {
+      "id": "antwerp",
+      "name": "Antwerp",
+      "category": "City in the country guide",
+      "neighborhood": "Belgium",
+      "description": "Belgium's second largest city, with a giant cathedral, medieval streets and artistic heritage, and a great place for fashion",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Belgium",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 51.216667,
+        "lng": 4.4
+      }
+    },
+    {
+      "id": "bruges",
+      "name": "Bruges",
+      "category": "City in the country guide",
+      "neighborhood": "Belgium",
+      "description": "one of Europe's wealthiest cities in the 14th century, it is touristy yet still very authentic, medieval and quiet at night, with small guest houses and family businesses greatly outnumbering chain hotels",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Belgium",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 51.216667,
+        "lng": 3.233333
+      }
+    },
+    {
+      "id": "ghent",
+      "name": "Ghent",
+      "category": "City in the country guide",
+      "neighborhood": "Belgium",
+      "description": "once one of Europe's largest cities, now a perfect mixture of Antwerp and Bruges: a cosy city with canals, yet with rich history and lively student population",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Belgium",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 51.05,
+        "lng": 3.733333
+      }
+    },
+    {
+      "id": "leuven",
+      "name": "Leuven",
+      "category": "City in the country guide",
+      "neighborhood": "Belgium",
+      "description": "a small city dominated by one of Europe's oldest universities. Beautiful historic centre and a lively nightlife",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Belgium",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 50.883333,
+        "lng": 4.7
+      }
+    },
+    {
+      "id": "liege",
+      "name": "Liège",
+      "category": "City in the country guide",
+      "neighborhood": "Belgium",
+      "description": "second largest city of Wallonia, along a wide river, industrial cityscape with hiking and resorts in the nearby hills, it has a very strong, independent character and an exciting night-life",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Belgium",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 50.633333,
+        "lng": 5.566667
+      }
+    },
+    {
+      "id": "mechelen",
+      "name": "Mechelen",
+      "category": "City in the country guide",
+      "neighborhood": "Belgium",
+      "description": "a small medieval city with a nice historic district around the cathedral",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Belgium",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 51.016667,
+        "lng": 4.466667
+      }
+    },
+    {
+      "id": "mons",
+      "name": "Mons",
+      "category": "City in the country guide",
+      "neighborhood": "Belgium",
+      "description": "has had the extraordinary privilege of having two sites inscribed on the UNESCO World Heritage Site List and one event on the Representative List of the Intangible Cultural Heritage of Humanity",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Belgium",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 50.45,
+        "lng": 3.95
+      }
+    },
+    {
+      "id": "namur",
+      "name": "Namur",
+      "category": "City in the country guide",
+      "neighborhood": "Belgium",
+      "description": "capital of Wallonia , at the confluence of Sambre and Meuse with the Citadel",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Belgium",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 50.466667,
+        "lng": 4.866667
+      }
+    },
+    {
+      "id": "kraainem",
+      "name": "Kraainem",
+      "category": "Region in the country guide",
+      "neighborhood": "Belgium",
+      "description": "a municipality with a rich industrial history on the outskirts of Brussels with many historical landmarks",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Belgium",
+        "region",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 50.866667,
+        "lng": 4.466667
+      }
+    },
+    {
+      "id": "tervuren",
+      "name": "Tervuren",
+      "category": "Region in the country guide",
+      "neighborhood": "Belgium",
+      "description": "known for its proximity to the lush Sonian Forest, its parks, and royal summer residence",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Belgium",
+        "region",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 50.816667,
+        "lng": 4.5
+      }
+    },
+    {
+      "id": "grimbergen",
+      "name": "Grimbergen",
+      "category": "Region in the country guide",
+      "neighborhood": "Belgium",
+      "description": "known for the beer with the same name, risen to worldwide fame, but still produced in its abbey",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Belgium",
+        "region",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 50.933333,
+        "lng": 4.383333
+      }
+    }
+  ],
+  "foods": [
+    {
+      "id": "frituur",
+      "name": "frituur",
+      "category": "Local food",
+      "description": "Quality has its price: since the introduction of the euro, the price for eating out in Belgium nearly doubled. Expensive food like lobster or turbot will always cost a lot of money at any restaurant. But you can also find some local and simple dishes, rather cheap and still very tasty (such as sausages, potatoes and spinach). Normally a dinner (3 dishes) will be around €30-50 depending on your choices of food and",
+      "where_to_try": "Look for frituur at restaurants and markets in Belgium; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "gaufres_de_bruxelles",
+      "name": "Gaufres de Bruxelles",
+      "category": "Local food",
+      "description": "/ Brusselse wafels : a light and airy variety. These are often topped with powdered sugar, and sometimes other toppings such as whipped cream or even fruits for a big dessert",
+      "where_to_try": "Look for Gaufres de Bruxelles at restaurants and markets in Belgium; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "gaufres_de_liege",
+      "name": "Gaufres de Liège",
+      "category": "Local food",
+      "description": "a heavier variety with a gooey centre known as Gaufres de Liège / Luikse wafels . These are often eaten without toppings as a street/ take-away snack while shopping and therefore can be found at stands on the streets of the cities. Shops aimed solely at tourists will try to put toppings like whipped cream on this type of waffle rather than the Gaufres de Bruxelles/Brusselse wafels, but this is not usually done by",
+      "where_to_try": "Look for Gaufres de Liège at restaurants and markets in Belgium; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "french_belgian",
+      "name": "French/Belgian",
+      "category": "Local food",
+      "description": "A traditional Belgian restaurant serves the kind of food you will also find in the best French restaurants. Of course there are local differences: at the coast (in France as well as in Belgium) you have a better chance of finding some good seafood, like mussels, turbot, sole or the famous North Sea shrimp. In the southern woods of the Ardennes (remember the battle of the Bulge?), you are better off choosing game or",
+      "where_to_try": "Look for French/Belgian at restaurants and markets in Belgium; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "english_irish",
+      "name": "English/Irish",
+      "category": "Local food",
+      "description": "There are Irish bars and pubs everywhere and Belgium is no exception, try the Schuman area of Brussels for more Irish pubs than you can shake a stick at. There is also an English pub just off of Place de la Monnaie in central Brussels",
+      "where_to_try": "Look for English/Irish at restaurants and markets in Belgium; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "american",
+      "name": "American",
+      "category": "Local food",
+      "description": "There are McDonald's or lookalikes in most towns. The Belgian variety is called \"Quick\". You may also find a local booth serving sausages, hot dogs or hamburgers. Try it: the meat tastes the same, but the bread is much better. Ketchup in this region is made with less sugar (even the Heinz brand). Pizza Hut, Domino's, and Subway also have establishments, but you won't find Burger King. There are no real American",
+      "where_to_try": "Look for American at restaurants and markets in Belgium; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "italian",
+      "name": "Italian",
+      "category": "Local food",
+      "description": "Roughly 500,000 people in Belgium are Italian or have Italian heritage, and ties have been historically close between Belgium and Italy, so finding a tasty pizza or mouth-watering pastas is not difficult, especially in Brussels and Wallonia",
+      "where_to_try": "Look for Italian at restaurants and markets in Belgium; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "mexican",
+      "name": "Mexican",
+      "category": "Local food",
+      "description": "Only in the cities and rather costly for only medium quality. ChiChi's (near Bourse) serves Mexican American food but would not be considered a good value by American standards. ChiChi's uses reconstituted meats",
+      "where_to_try": "Look for Mexican at restaurants and markets in Belgium; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "chinese",
+      "name": "Chinese",
+      "category": "Local food",
+      "description": "They have a long tradition of restaurants in Belgium. Rather cheap, but an acceptable quality",
+      "where_to_try": "Look for Chinese at restaurants and markets in Belgium; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "german_austrian",
+      "name": "German/Austrian",
+      "category": "Local food",
+      "description": "Maxburg in the Schuman area (next to Spicy Grill) makes a good schnitzel",
+      "where_to_try": "Look for German/Austrian at restaurants and markets in Belgium; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "greek_spanish_italian",
+      "name": "Greek/Spanish/Italian",
+      "category": "Local food",
+      "description": "Like all over the world, nice, rather cheap, with a good atmosphere and typical music (Greek: Choose meat, especially lamb) (Spanish: Choose paella and tapas) (Italian: Choose anything)",
+      "where_to_try": "Look for Greek/Spanish/Italian at restaurants and markets in Belgium; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "japanese_thai",
+      "name": "Japanese/Thai",
+      "category": "Local food",
+      "description": "You usually find them only in the cities and they are rather expensive, but they give you great quality. The prices and the quality are both satisfying in a concentrated cluster of Thai restaurants near Bourse station. Avoid Phat Thai though if you don't want disruptions - as they let pan handlers and flower pushers enter and carry out their \"work\"",
+      "where_to_try": "Look for Japanese/Thai at restaurants and markets in Belgium; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country"
+    }
+  ],
+  "phrases": [
+    {
+      "id": "phrase_a_ah",
+      "category": "Travel basics",
+      "english": "a 'ah'",
+      "translated": "/ɑ/ : like 'a' in \"calm\",",
+      "phonetic": "but shorter",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_e_ay",
+      "category": "Travel basics",
+      "english": "e 'ay'",
+      "translated": "/ɛ/ə/ : like 'e' in \"pen\" or 'e' in \"the\"",
+      "phonetic": "at word endings",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_i_ee",
+      "category": "Travel basics",
+      "english": "i 'ee'",
+      "translated": "/ɪ/ : like 'i' in \"pin\"",
+      "phonetic": "/ɪ/ : like 'i' in \"pin\"",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_o_oh",
+      "category": "Travel basics",
+      "english": "o 'oh'",
+      "translated": "/ɔ/ : like 'o' in \"fork\"",
+      "phonetic": "/ɔ/ : like 'o' in \"fork\"",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_u_ueh",
+      "category": "Travel basics",
+      "english": "u 'ueh'",
+      "translated": "/ʊ/ : like 'u' in \"shut\"",
+      "phonetic": "/ʊ/ : like 'u' in \"shut\"",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_y_ghreek_suh_ay_greek_y_ihp_see_lon_ypsilon_ee_greg",
+      "category": "Travel basics",
+      "english": "y 'GHREEK-suh ay' (\"Greek Y\") / 'IHP-see-lon' (\"ypsilon\") / 'EE-greg'",
+      "translated": "/ɪ/i/ : like 'i' in \"like\" or 'ee' in \"deep\"",
+      "phonetic": "/ɪ/i/ : like 'i' in \"like\" or 'ee' in \"deep\"",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_a_aa",
+      "category": "Travel basics",
+      "english": "a, aa",
+      "translated": "/aː/ : like 'aa' in \"Afrikaans\"",
+      "phonetic": "/aː/ : like 'aa' in \"Afrikaans\"",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_e_ee",
+      "category": "Travel basics",
+      "english": "e, ee",
+      "translated": "/eː/ : like 'a' in \"day\"",
+      "phonetic": "without pronouncing the 'y'-sound at the end, something in between b e d & t ea m",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_o_oo",
+      "category": "Travel basics",
+      "english": "o, oo",
+      "translated": "/oː/ : like 'o' in \"ago\"",
+      "phonetic": "without pronouncing the 'w'-sound at the end",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_u_uu",
+      "category": "Travel basics",
+      "english": "u, uu",
+      "translated": "/yː/ : like 'ü' in German \"München\"",
+      "phonetic": "/yː/ : like 'ü' in German \"München\"",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_au_ou",
+      "category": "Travel basics",
+      "english": "au, ou",
+      "translated": "/aʊ/ : like 'ow' in \"how\"",
+      "phonetic": "/aʊ/ : like 'ow' in \"how\"",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_ei_ij_khor_tuh_ay_short_ei_lang_uh_ay_long_ij",
+      "category": "Travel basics",
+      "english": "ei, ij 'KHOR-tuh ay' (\"short ei\"), 'LANG-uh ay' (\"long ij\")",
+      "translated": "/ɛɪ/ : doesn't exist in English, but somewhat resembles the 'y' in \"my\"",
+      "phonetic": "/ɛɪ/ : doesn't exist in English, but somewhat resembles the 'y' in \"my\"",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_b_bay",
+      "category": "Travel basics",
+      "english": "b 'bay'",
+      "translated": "/b/ : like 'b' in \"bed\"",
+      "phonetic": "/b/ : like 'b' in \"bed\"",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_c_say",
+      "category": "Travel basics",
+      "english": "c 'say'",
+      "translated": "/k/s/ : like 'c' in \"can\" (k) or the 'c' in \"certain\"",
+      "phonetic": "s",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_d_day",
+      "category": "Travel basics",
+      "english": "d 'day'",
+      "translated": "/d/ : like 'd' in \"do\"",
+      "phonetic": "/d/ : like 'd' in \"do\"",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_f_eff",
+      "category": "Travel basics",
+      "english": "f 'eff'",
+      "translated": "/f/ : like 'f' in \"feel\"",
+      "phonetic": "/f/ : like 'f' in \"feel\"",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    }
+  ],
+  "quizzes": [
+    {
+      "id": "belgium_country_quiz_v1",
+      "title": "Belgium Places and Phrases Quiz",
+      "difficulty": "easy",
+      "questions": [
+        {
+          "id": "belgium_q01",
+          "question": "Which destination is described this way: Belgium's capital and the unofficial capital of the EU. Nice historic centre and several museums of interest. One of the most multicultural cities in Europe",
+          "options": [
+            "Brussels",
+            "Antwerp",
+            "Bruges",
+            "Ghent"
+          ],
+          "correct_index": 0,
+          "explanation": "Brussels: Belgium's capital and the unofficial capital of the EU. Nice historic centre and several museums of interest. One of the most multicultural cities in Europe"
+        },
+        {
+          "id": "belgium_q02",
+          "question": "Which destination is described this way: Belgium's second largest city, with a giant cathedral, medieval streets and artistic heritage, and a great place for fashion",
+          "options": [
+            "Ghent",
+            "Antwerp",
+            "Leuven",
+            "Liège"
+          ],
+          "correct_index": 1,
+          "explanation": "Antwerp: Belgium's second largest city, with a giant cathedral, medieval streets and artistic heritage, and a great place for fashion"
+        },
+        {
+          "id": "belgium_q03",
+          "question": "Which destination is described this way: one of Europe's wealthiest cities in the 14th century, it is touristy yet still very authentic, medieval and quiet at night, with small guest houses and family businesses greatly outnumbering chain hotels",
+          "options": [
+            "Ghent",
+            "Liège",
+            "Bruges",
+            "Mechelen"
+          ],
+          "correct_index": 2,
+          "explanation": "Bruges: one of Europe's wealthiest cities in the 14th century, it is touristy yet still very authentic, medieval and quiet at night, with small guest houses and family businesses greatly outnumbering chain hotels"
+        },
+        {
+          "id": "belgium_q04",
+          "question": "Which destination is described this way: once one of Europe's largest cities, now a perfect mixture of Antwerp and Bruges: a cosy city with canals, yet with rich history and lively student population",
+          "options": [
+            "Leuven",
+            "Liège",
+            "Mons",
+            "Ghent"
+          ],
+          "correct_index": 3,
+          "explanation": "Ghent: once one of Europe's largest cities, now a perfect mixture of Antwerp and Bruges: a cosy city with canals, yet with rich history and lively student population"
+        },
+        {
+          "id": "belgium_q05",
+          "question": "Which destination is described this way: a small city dominated by one of Europe's oldest universities. Beautiful historic centre and a lively nightlife",
+          "options": [
+            "Leuven",
+            "Liège",
+            "Mechelen",
+            "Mons"
+          ],
+          "correct_index": 0,
+          "explanation": "Leuven: a small city dominated by one of Europe's oldest universities. Beautiful historic centre and a lively nightlife"
+        },
+        {
+          "id": "belgium_q06",
+          "question": "Which destination is described this way: second largest city of Wallonia, along a wide river, industrial cityscape with hiking and resorts in the nearby hills, it has a very strong, independent character and an exciting night-life",
+          "options": [
+            "Mons",
+            "Liège",
+            "Namur",
+            "Kraainem"
+          ],
+          "correct_index": 1,
+          "explanation": "Liège: second largest city of Wallonia, along a wide river, industrial cityscape with hiking and resorts in the nearby hills, it has a very strong, independent character and an exciting night-life"
+        },
+        {
+          "id": "belgium_q07",
+          "question": "Which destination is described this way: a small medieval city with a nice historic district around the cathedral",
+          "options": [
+            "Mons",
+            "Kraainem",
+            "Mechelen",
+            "Tervuren"
+          ],
+          "correct_index": 2,
+          "explanation": "Mechelen: a small medieval city with a nice historic district around the cathedral"
+        },
+        {
+          "id": "belgium_q08",
+          "question": "Which destination is described this way: has had the extraordinary privilege of having two sites inscribed on the UNESCO World Heritage Site List and one event on the Representative List of the Intangible Cultural Heritage of Humanity",
+          "options": [
+            "Namur",
+            "Kraainem",
+            "Grimbergen",
+            "Mons"
+          ],
+          "correct_index": 3,
+          "explanation": "Mons: has had the extraordinary privilege of having two sites inscribed on the UNESCO World Heritage Site List and one event on the Representative List of the Intangible Cultural Heritage of Humanity"
+        },
+        {
+          "id": "belgium_q09",
+          "question": "Which destination is described this way: capital of Wallonia , at the confluence of Sambre and Meuse with the Citadel",
+          "options": [
+            "Namur",
+            "Kraainem",
+            "Tervuren",
+            "Grimbergen"
+          ],
+          "correct_index": 0,
+          "explanation": "Namur: capital of Wallonia , at the confluence of Sambre and Meuse with the Citadel"
+        },
+        {
+          "id": "belgium_q10",
+          "question": "Which destination is described this way: a municipality with a rich industrial history on the outskirts of Brussels with many historical landmarks",
+          "options": [
+            "Grimbergen",
+            "Kraainem",
+            "Brussels",
+            "Antwerp"
+          ],
+          "correct_index": 1,
+          "explanation": "Kraainem: a municipality with a rich industrial history on the outskirts of Brussels with many historical landmarks"
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "id": "fact_01",
+      "topic": "Country context",
+      "fact": "Lying on the North Sea coast, Belgium's immediate neighbours are France to the south-west, Luxembourg to the south-east, Germany to the east and the Netherlands to the north"
+    },
+    {
+      "id": "fact_02",
+      "topic": "Country context",
+      "fact": "Belgium is a densely populated country trying to balance the conflicting demands of urbanization, transportation, industry, and commercial and intensive agriculture. It imports large quantities of raw materials and exports a large volume of manufactured goods, mostly to the EU"
+    },
+    {
+      "id": "fact_03",
+      "topic": "Country context",
+      "fact": "Visit Belgium provides tourist information for the country"
+    },
+    {
+      "id": "fact_04",
+      "topic": "Country context",
+      "fact": "Belgium is the heir of several former Medieval powers, and you will see traces of these everywhere during your trip in this country"
+    },
+    {
+      "id": "fact_05",
+      "topic": "Country context",
+      "fact": "After the collapse of the Carolingian Empire in the 9th century, the territory that is nowadays Belgium, Netherlands, and Luxembourg, was part of Lotharingia, an ephemeral kingdom soon to be absorbed into the (German) Holy Roman Empire; however, the area of Lower Lotharingia remained intact in the feudal empire: this is the origin of the Low Countries, a general term that encompasses present-day"
+    },
+    {
+      "id": "fact_06",
+      "topic": "Country context",
+      "fact": "The widely autonomous fiefdoms of the Low Countries were among the richest places in Medieval Europe and you will see traces of this past wealth in the rich buildings of Bruges, Brussels, Antwerp, Ghent, Leuven, Tournai, Mons, etc. These cities progressively fell under the control of a powerful and ambitious family: the Dukes of Burgundy. The whole realm of the dukes extended from the Low"
+    },
+    {
+      "id": "fact_07",
+      "topic": "Country context",
+      "fact": "The powerful Habsburg family then inherited from the Low Countries. Reformation is the reason that Belgium and the Netherlands were first taken apart: the northern half of the Low Countries embraced Protestantism and rebelled against the Habsburg rule, while the southern half remained faithful to both its ruler and the Catholic faith. These two halves roughly correspond to present-day Belgium and"
+    },
+    {
+      "id": "fact_08",
+      "topic": "Country context",
+      "fact": "Belgium was called the Austrian Netherlands, then the Spanish Netherlands, depending on which branch of the Habsburg ruled it. The powerful German emperor and Spanish king, Charles V, was born in the Belgian city of Ghent and ruled from Brussels. Many places in Belgium are named after him, including the city of Charleroi and even a brand of beer. Every year, the Brusselers emulate his first"
+    }
+  ],
+  "hotels": [
+    {
+      "id": "base_brussels",
+      "name": "Suggested base area: Brussels",
+      "neighborhood": "Brussels",
+      "tier": "Area suggestion, not a hotel listing",
+      "price_night": "Rates and availability vary by property; check providers directly.",
+      "description": "Brussels is one of the guide-listed cities to consider as a base. Compare location, transport and current reviews.",
+      "tips": "Verify current prices and availability with the property or booking provider."
+    },
+    {
+      "id": "base_antwerp",
+      "name": "Suggested base area: Antwerp",
+      "neighborhood": "Antwerp",
+      "tier": "Area suggestion, not a hotel listing",
+      "price_night": "Rates and availability vary by property; check providers directly.",
+      "description": "Antwerp is one of the guide-listed cities to consider as a base. Compare location, transport and current reviews.",
+      "tips": "Verify current prices and availability with the property or booking provider."
+    },
+    {
+      "id": "base_bruges",
+      "name": "Suggested base area: Bruges",
+      "neighborhood": "Bruges",
+      "tier": "Area suggestion, not a hotel listing",
+      "price_night": "Rates and availability vary by property; check providers directly.",
+      "description": "Bruges is one of the guide-listed cities to consider as a base. Compare location, transport and current reviews.",
+      "tips": "Verify current prices and availability with the property or booking provider."
+    }
+  ],
+  "airports": [],
+  "content_sources": [
+    {
+      "id": "wikivoyage_country",
+      "title": "Wikivoyage: Belgium country guide and revision history",
+      "publisher": "Wikivoyage contributors",
+      "url": "https://en.wikivoyage.org/wiki/Belgium",
+      "history_url": "https://en.wikivoyage.org/w/index.php?title=Belgium&action=history",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "changes_made": "Selected entries and descriptions were shortened and structured into an offline guide.",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "wikivoyage_phrasebook",
+      "title": "Wikivoyage phrasebook: Dutch phrasebook",
+      "publisher": "Wikivoyage contributors",
+      "url": "https://en.wikivoyage.org/wiki/Dutch_phrasebook",
+      "history_url": "https://en.wikivoyage.org/w/index.php?title=Dutch_phrasebook&action=history",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "changes_made": "Selected phrasebook entries were shortened and structured for offline use.",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "image_brussels",
+      "title": "Wikimedia Commons image: Royal Palace in Brussels.JPG",
+      "publisher": "Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:Royal_Palace_in_Brussels.JPG",
+      "checked_on": "2026-12-10"
+    }
+  ]
+}

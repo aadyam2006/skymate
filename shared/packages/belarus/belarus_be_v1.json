@@ -1,0 +1,673 @@
+{
+  "manifest": {
+    "package_id": "belarus_be_v1",
+    "destination_id": "belarus",
+    "name": "Belarus",
+    "country": "Belarus",
+    "region": null,
+    "coverage_scope": "country",
+    "version": 2,
+    "schema_version": "1.0.0",
+    "created_at": "2026-12-10T00:00:00Z",
+    "size_bytes": 135168,
+    "checksum_sha256": "5e1616aaec78323fa2ee9a9f524c6c19c83b44fc57a1e0577291c2dec68f7ebb",
+    "checksum_file": "belarus_be_v1.sqlite",
+    "capabilities": {
+      "offline_fts": true,
+      "offline_maps": true,
+      "audio_phrases": false
+    },
+    "content_license": "CC BY-SA 4.0 for reused Wikivoyage text; see content_sources for attribution and history links."
+  },
+  "overview": {
+    "tagline": "Belarus: country-wide travel guide",
+    "summary": "Belarus ( Belarusian and Russian : Белару́сь) is a former Soviet state whose history begins in the 10th century CE. While not on most tourists' radar, Belarus preserves beautiful castles, pristine nature, and Soviet heritage. It maintains close ties and an open border with its neighbor Russia",
+    "currency": {
+      "name": "Check local currency information",
+      "code": "",
+      "symbol": "—",
+      "tipping_culture": "Tipping customs vary by service and region; check the bill and ask locally."
+    },
+    "language": "See linked country guide",
+    "timezone": "Check local time information",
+    "emergency_numbers": {},
+    "cultural_dos_and_donts": {
+      "dos": [
+        "Follow posted guidance at cultural, religious and protected sites.",
+        "Ask permission before photographing people or private places."
+      ],
+      "donts": [
+        "Do not enter sacred, protected or private areas without permission.",
+        "Check current local travel and safety guidance before setting out."
+      ]
+    }
+  },
+  "landmarks": [
+    {
+      "id": "minsk",
+      "name": "Minsk",
+      "category": "City in the country guide",
+      "neighborhood": "Belarus",
+      "description": "(Мінск) — the Belarusian capital and largest city, with over 2 million inhabitants",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Belarus",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 53.9,
+        "lng": 27.566667
+      },
+      "image_asset": "images/minsk.webp",
+      "image_author": "Tess Mattew",
+      "image_license": "CC BY-SA 4.0",
+      "image_license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "image_source_url": "https://commons.wikimedia.org/wiki/File:2025.07.20_Miroshnichenko_street_Minsk_Belarus.jpg",
+      "image_credit": "Tess Mattew, CC BY-SA 4.0; “2025.07.20 Miroshnichenko street Minsk Belarus.jpg” — https://commons.wikimedia.org/wiki/File:2025.07.20_Miroshnichenko_street_Minsk_Belarus.jpg; license: https://creativecommons.org/licenses/by-sa/4.0"
+    },
+    {
+      "id": "brest",
+      "name": "Brest",
+      "category": "City in the country guide",
+      "neighborhood": "Belarus",
+      "description": "(Брэст) — regional capital on the Polish border with impressive architectural sights",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Belarus",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 52.097621,
+        "lng": 23.73405
+      }
+    },
+    {
+      "id": "polotsk",
+      "name": "Polotsk",
+      "category": "City in the country guide",
+      "neighborhood": "Belarus",
+      "description": "(Полацк Polack ) — the oldest Belarusian city, notable for interesting buildings",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Belarus",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 55.483157,
+        "lng": 28.799062
+      }
+    },
+    {
+      "id": "gomel",
+      "name": "Gomel",
+      "category": "City in the country guide",
+      "neighborhood": "Belarus",
+      "description": "(Гомель Homiel ) — the second largest city in Belarus; located in the east",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Belarus",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 52.441176,
+        "lng": 30.987846
+      }
+    },
+    {
+      "id": "pinsk",
+      "name": "Pinsk",
+      "category": "City in the country guide",
+      "neighborhood": "Belarus",
+      "description": "(Пінск) — informally known as the capital of Belarusian Polesie (Pinsk, or Pripyat, Marshes)",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Belarus",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 52.116667,
+        "lng": 26.1
+      }
+    },
+    {
+      "id": "grodno",
+      "name": "Grodno",
+      "category": "City in the country guide",
+      "neighborhood": "Belarus",
+      "description": "(Гродна Hrodna ) — the last capital city of the Polish-Lithuanian Commonwealth (18th cent.) with rich history and well-preserved architecture",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Belarus",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 53.669354,
+        "lng": 23.813131
+      }
+    },
+    {
+      "id": "mogilev",
+      "name": "Mogilev",
+      "category": "City in the country guide",
+      "neighborhood": "Belarus",
+      "description": "(Магілёў Magiliow ) — third largest city in Belarus",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Belarus",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 53.900716,
+        "lng": 30.33136
+      }
+    },
+    {
+      "id": "nesvizh",
+      "name": "Nesvizh",
+      "category": "City in the country guide",
+      "neighborhood": "Belarus",
+      "description": "(Нясвіж Niasviž ) — with a UNESCO listed castle",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Belarus",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 53.222604,
+        "lng": 26.676614
+      }
+    },
+    {
+      "id": "vitebsk",
+      "name": "Vitebsk",
+      "category": "City in the country guide",
+      "neighborhood": "Belarus",
+      "description": "(Віцебск Vitsyebsk ) — the city of Marc Chagall",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Belarus",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 55.184806,
+        "lng": 30.201622
+      }
+    },
+    {
+      "id": "belovezhskaya_pushcha_national_park",
+      "name": "Belovezhskaya Pushcha National Park",
+      "category": "Region in the country guide",
+      "neighborhood": "Belarus",
+      "description": "(Нацыянальны парк Белавежская пушча, Natsyyanal’ny park Byelavyezhskaya pushcha ) — on the border with Poland , this primeval forest is a UNESCO World Heritage Site",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Belarus",
+        "region",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 52.722885,
+        "lng": 23.655567
+      }
+    },
+    {
+      "id": "mir_castle_complex",
+      "name": "Mir Castle Complex",
+      "category": "Region in the country guide",
+      "neighborhood": "Belarus",
+      "description": "(Мірскі замак, Mirski zamak ) — another UNESCO World Heritage Site",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Belarus",
+        "region",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 53.451239,
+        "lng": 26.473
+      }
+    }
+  ],
+  "foods": [
+    {
+      "id": "take_fresh_bison_and_if_you_do_not_have_any_you_can_use_elk_instead",
+      "name": "Take fresh bison, and if you do not have any, you can use elk instead",
+      "category": "Local food",
+      "description": "From an 18th-century Belarusian cookbook",
+      "where_to_try": "Look for Take fresh bison, and if you do not have any, you can use elk instead at restaurants and markets in Belarus; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "pirazhki",
+      "name": "pirazhki",
+      "category": "Local food",
+      "description": "Dishes made with potatoes, which are called \"the second bread\", are common in Belarus. The Belarusians bring fame to their beloved potato in their verses, songs and dances. There are special potato cafes in the country where you can try various potato dishes. Many salads include potatoes; they are served together with mushrooms and/or meat; different (patties) and baked puddings are made from it. The most popular",
+      "where_to_try": "Look for pirazhki at restaurants and markets in Belarus; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "draniki",
+      "name": "draniki",
+      "category": "Local food",
+      "description": "Dishes made with potatoes, which are called \"the second bread\", are common in Belarus. The Belarusians bring fame to their beloved potato in their verses, songs and dances. There are special potato cafes in the country where you can try various potato dishes. Many salads include potatoes; they are served together with mushrooms and/or meat; different pirazhki (patties) and baked puddings are made from it. The most",
+      "where_to_try": "Look for draniki at restaurants and markets in Belarus; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "russian_cuisine",
+      "name": "Russian cuisine",
+      "category": "Local food",
+      "description": "Modern Belarusian cookery is based on old national traditions, which have undergone a long historical evolution, with similarities to the . But the main methods of traditional Belarusian cuisine are carefully maintained by the people",
+      "where_to_try": "Look for Russian cuisine at restaurants and markets in Belarus; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country"
+    }
+  ],
+  "phrases": [
+    {
+      "id": "phrase_jaja_ia_after_consonants",
+      "category": "Travel basics",
+      "english": "Яя (Jaja; ia after consonants)",
+      "translated": "like \"ya\" in \"yard\" or the \"ia\" in \"mia\"",
+      "phonetic": "like \"ya\" in \"yard\" or the \"ia\" in \"mia\"",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_jeje_ie_after_consonants",
+      "category": "Travel basics",
+      "english": "Ее (Jeje; ie after consonants)",
+      "translated": "like \"ye\" in \"yet\" or the \"ie\" in \"miedo\"",
+      "phonetic": "like \"ye\" in \"yet\" or the \"ie\" in \"miedo\"",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_jojo_io_after_consonants",
+      "category": "Travel basics",
+      "english": "Ёё (Jojo; io after consonants)",
+      "translated": "like \"yo\" in \"yonder\" or the \"io\" in \"frio\"",
+      "phonetic": "like \"yo\" in \"yonder\" or the \"io\" in \"frio\"",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_juju_iu_after_consonants",
+      "category": "Travel basics",
+      "english": "Юю (Juju; iu after consonants)",
+      "translated": "like the word \"you\"",
+      "phonetic": "like the word \"you\"",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_no_latin_equivalent",
+      "category": "Travel basics",
+      "english": "Ьь (No Latin equivalent)",
+      "translated": "soft sign",
+      "phonetic": "soft sign",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_no_smoking",
+      "category": "Basics",
+      "english": "NO SMOKING",
+      "translated": "не курыць",
+      "phonetic": "nyeh koo-RYTS'",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_in_the_afternoon",
+      "category": "Basics",
+      "english": "in the afternoon",
+      "translated": "папаўдні",
+      "phonetic": "pah-paw-DNI",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_light_blue",
+      "category": "Basics",
+      "english": "light blue",
+      "translated": "блакітны",
+      "phonetic": "blah-KEET-nyh",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_airplane_airline",
+      "category": "Transportation",
+      "english": "airplane/ airline",
+      "translated": "самалёт",
+      "phonetic": "samaliOt",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_ship_boat",
+      "category": "Transportation",
+      "english": "ship, boat",
+      "translated": "судна",
+      "phonetic": "sUdna",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_how_much_is_a_ticket_to",
+      "category": "Transportation",
+      "english": "How much is a ticket to _____?",
+      "translated": "Колькі каштуе білет да _____?",
+      "phonetic": "KOlki kashTUe BIlet da____?",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_one_ticket_to_please",
+      "category": "Transportation",
+      "english": "One ticket to _____, please",
+      "translated": "Адзін білет да _____,калі ласка.",
+      "phonetic": "ADzin BIlet da____,Kali LASka",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_where_does_this_train_bus_go",
+      "category": "Transportation",
+      "english": "Where does this train/bus go?",
+      "translated": "Куды едзе гэты цягнік / аўтобус?",
+      "phonetic": "koo-DY YE-dze HE-ty tsiagNIK/ awTObus",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_where_is_the_train_bus_to",
+      "category": "Transportation",
+      "english": "Where is the train/bus to _____?",
+      "translated": "Дзе цягніком / аўтобусам да______?",
+      "phonetic": "dze tsiagNIkom/ awTObusam da____?",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_does_this_train_bus_stop_in",
+      "category": "Transportation",
+      "english": "Does this train/bus stop in _____?",
+      "translated": "Ці спыняецца гэты цягнік / аўтобус на_______?",
+      "phonetic": "tsi spyNIAHyetstsah GEty tsiagNIK/awTObus na_____?",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_when_does_the_train_bus_for_leave",
+      "category": "Transportation",
+      "english": "When does the train/bus for _____ leave?",
+      "translated": "Калі цягнік / аўтобус у ______ адпраўляецца?",
+      "phonetic": "kah-LEE tsyahg-NEEK/ aw-TOH-boos oo ______ ahd-prahw-LIAH-yeh-tstsah?",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    }
+  ],
+  "quizzes": [
+    {
+      "id": "belarus_country_quiz_v1",
+      "title": "Belarus Places and Phrases Quiz",
+      "difficulty": "easy",
+      "questions": [
+        {
+          "id": "belarus_q01",
+          "question": "Which destination is described this way: (Мінск) — the Belarusian capital and largest city, with over 2 million inhabitants",
+          "options": [
+            "Minsk",
+            "Brest",
+            "Polotsk",
+            "Gomel"
+          ],
+          "correct_index": 0,
+          "explanation": "Minsk: (Мінск) — the Belarusian capital and largest city, with over 2 million inhabitants"
+        },
+        {
+          "id": "belarus_q02",
+          "question": "Which destination is described this way: (Брэст) — regional capital on the Polish border with impressive architectural sights",
+          "options": [
+            "Gomel",
+            "Brest",
+            "Pinsk",
+            "Grodno"
+          ],
+          "correct_index": 1,
+          "explanation": "Brest: (Брэст) — regional capital on the Polish border with impressive architectural sights"
+        },
+        {
+          "id": "belarus_q03",
+          "question": "Which destination is described this way: (Полацк Polack ) — the oldest Belarusian city, notable for interesting buildings",
+          "options": [
+            "Gomel",
+            "Grodno",
+            "Polotsk",
+            "Mogilev"
+          ],
+          "correct_index": 2,
+          "explanation": "Polotsk: (Полацк Polack ) — the oldest Belarusian city, notable for interesting buildings"
+        },
+        {
+          "id": "belarus_q04",
+          "question": "Which destination is described this way: (Гомель Homiel ) — the second largest city in Belarus; located in the east",
+          "options": [
+            "Pinsk",
+            "Grodno",
+            "Nesvizh",
+            "Gomel"
+          ],
+          "correct_index": 3,
+          "explanation": "Gomel: (Гомель Homiel ) — the second largest city in Belarus; located in the east"
+        },
+        {
+          "id": "belarus_q05",
+          "question": "Which destination is described this way: (Пінск) — informally known as the capital of Belarusian Polesie (Pinsk, or Pripyat, Marshes)",
+          "options": [
+            "Pinsk",
+            "Grodno",
+            "Mogilev",
+            "Nesvizh"
+          ],
+          "correct_index": 0,
+          "explanation": "Pinsk: (Пінск) — informally known as the capital of Belarusian Polesie (Pinsk, or Pripyat, Marshes)"
+        },
+        {
+          "id": "belarus_q06",
+          "question": "Which destination is described this way: (Гродна Hrodna ) — the last capital city of the Polish-Lithuanian Commonwealth (18th cent.) with rich history and well-preserved architecture",
+          "options": [
+            "Nesvizh",
+            "Grodno",
+            "Vitebsk",
+            "Belovezhskaya Pushcha National Park"
+          ],
+          "correct_index": 1,
+          "explanation": "Grodno: (Гродна Hrodna ) — the last capital city of the Polish-Lithuanian Commonwealth (18th cent.) with rich history and well-preserved architecture"
+        },
+        {
+          "id": "belarus_q07",
+          "question": "Which destination is described this way: (Магілёў Magiliow ) — third largest city in Belarus",
+          "options": [
+            "Nesvizh",
+            "Belovezhskaya Pushcha National Park",
+            "Mogilev",
+            "Mir Castle Complex"
+          ],
+          "correct_index": 2,
+          "explanation": "Mogilev: (Магілёў Magiliow ) — third largest city in Belarus"
+        },
+        {
+          "id": "belarus_q08",
+          "question": "Which destination is described this way: (Нясвіж Niasviž ) — with a UNESCO listed castle",
+          "options": [
+            "Vitebsk",
+            "Belovezhskaya Pushcha National Park",
+            "Minsk",
+            "Nesvizh"
+          ],
+          "correct_index": 3,
+          "explanation": "Nesvizh: (Нясвіж Niasviž ) — with a UNESCO listed castle"
+        },
+        {
+          "id": "belarus_q09",
+          "question": "Which destination is described this way: (Віцебск Vitsyebsk ) — the city of Marc Chagall",
+          "options": [
+            "Vitebsk",
+            "Belovezhskaya Pushcha National Park",
+            "Mir Castle Complex",
+            "Minsk"
+          ],
+          "correct_index": 0,
+          "explanation": "Vitebsk: (Віцебск Vitsyebsk ) — the city of Marc Chagall"
+        },
+        {
+          "id": "belarus_q10",
+          "question": "Which destination is described this way: (Нацыянальны парк Белавежская пушча, Natsyyanal’ny park Byelavyezhskaya pushcha ) — on the border with Poland , this primeval forest is a UNESCO World Heritage Site",
+          "options": [
+            "Minsk",
+            "Belovezhskaya Pushcha National Park",
+            "Brest",
+            "Polotsk"
+          ],
+          "correct_index": 1,
+          "explanation": "Belovezhskaya Pushcha National Park: (Нацыянальны парк Белавежская пушча, Natsyyanal’ny park Byelavyezhskaya pushcha ) — on the border with Poland , this primeval forest is a UNESCO World Heritage Site"
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "id": "fact_01",
+      "topic": "Country context",
+      "fact": "The territory of modern-day Belarus was once inhabited by Baltic tribes most of whom succumbed to Slavic invasions overtime. By the 9th century, the lands of present-day Belarus were inhabited by East Slavic tribes, such as the Krivichs, Dregovichs, and Radimichs as well as Baltic peoples in the northwest such as Yotvingians and Lithuanians. The East Slavic tribes gradually became part of the"
+    },
+    {
+      "id": "fact_02",
+      "topic": "Country context",
+      "fact": "In the 13th century, as Kievan Rus’ weakened due to Mongol invasions, Belarusian lands were gradually absorbed into the expanding Grand Duchy of Lithuania. Under Lithuanian rule, however, the conquered Belarusian regions retained a large degree of autonomy. Throughout the 13th and 14th centuries the Lithuanian state grew, encompassing the city of Smolensk (now in Russia) and the lands eastward to"
+    },
+    {
+      "id": "fact_03",
+      "topic": "Country context",
+      "fact": "In 1795, the whole territory of contemporary Belarus became part of the Russian Empire . The new country was by far more oppressive than Lithuania and Poland. The state machine promoted the idea of Belarusians, alongside with Ukrainians, being a constituent part of the grand Russian nation. For the first time, Jews were not free to live where they wished; they had to pay twice as much in taxes as"
+    },
+    {
+      "id": "fact_04",
+      "topic": "Country context",
+      "fact": "By the end of the 19th century, three-quarters of peasants spoke Belarusian and identified themselves as Belarusian. Fewer than 15% of the urban population spoke Belarusian which reflected the mass Polish and Russian assimilation, as well as the population move from the Russian to Belarusian towns. Interestingly, over half of the population of Belarusian cities and towns of that time were Jews"
+    },
+    {
+      "id": "fact_05",
+      "topic": "Country context",
+      "fact": "With the liberalisation of life in the Russian Empire at the beginning of the 20th century, Belarusians seized the opportunity to establish their first national party, newspapers and publishing houses. These first appeared in multi-ethnic Vilnius, which at that time was the main center of the Belarusian cultural life; also, in Petersburg , the capital of the Russian Empire, and Minsk"
+    },
+    {
+      "id": "fact_06",
+      "topic": "Country context",
+      "fact": "During the First World War and after the 1917 revolution, Russian political parties refused to contemplate an independent state for Belarusians. This changed in 1918 when the Germans occupied part of Belarus. Belarusian parties and organizations proclaimed the independent Belarusian Democratic Republic in Minsk on 25 March 1918. The republic was recognized by only a few governments. This forced"
+    },
+    {
+      "id": "fact_07",
+      "topic": "Country context",
+      "fact": "In the Soviet Union, Belarus gained a lot and lost a lot too. On the one hand, it developed economically: there were Belarusian schools, and Belarusian books were published widely. On the other hand, the Belarusian identity was partially suppressed and belittled. For example, no higher education in Belarusian was allowed"
+    },
+    {
+      "id": "fact_08",
+      "topic": "Country context",
+      "fact": "The Stalin terror was another catastrophe for Belarus. Between 600,000 and 1,400,000 Belarusians were killed in Belarus or sent to Siberia . In the political purges of the 1920-30s, Belarus lost 80% of its professional literary writers. Of 139 PhD students in 1934, only six survived. The Stalin terror virtually destroyed Belarusian science and arts"
+    }
+  ],
+  "hotels": [
+    {
+      "id": "base_minsk",
+      "name": "Suggested base area: Minsk",
+      "neighborhood": "Minsk",
+      "tier": "Area suggestion, not a hotel listing",
+      "price_night": "Rates and availability vary by property; check providers directly.",
+      "description": "Minsk is one of the guide-listed cities to consider as a base. Compare location, transport and current reviews.",
+      "tips": "Verify current prices and availability with the property or booking provider."
+    },
+    {
+      "id": "base_brest",
+      "name": "Suggested base area: Brest",
+      "neighborhood": "Brest",
+      "tier": "Area suggestion, not a hotel listing",
+      "price_night": "Rates and availability vary by property; check providers directly.",
+      "description": "Brest is one of the guide-listed cities to consider as a base. Compare location, transport and current reviews.",
+      "tips": "Verify current prices and availability with the property or booking provider."
+    },
+    {
+      "id": "base_polotsk",
+      "name": "Suggested base area: Polotsk",
+      "neighborhood": "Polotsk",
+      "tier": "Area suggestion, not a hotel listing",
+      "price_night": "Rates and availability vary by property; check providers directly.",
+      "description": "Polotsk is one of the guide-listed cities to consider as a base. Compare location, transport and current reviews.",
+      "tips": "Verify current prices and availability with the property or booking provider."
+    }
+  ],
+  "airports": [],
+  "content_sources": [
+    {
+      "id": "wikivoyage_country",
+      "title": "Wikivoyage: Belarus country guide and revision history",
+      "publisher": "Wikivoyage contributors",
+      "url": "https://en.wikivoyage.org/wiki/Belarus",
+      "history_url": "https://en.wikivoyage.org/w/index.php?title=Belarus&action=history",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "changes_made": "Selected entries and descriptions were shortened and structured into an offline guide.",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "wikivoyage_phrasebook",
+      "title": "Wikivoyage phrasebook: Belarusian phrasebook",
+      "publisher": "Wikivoyage contributors",
+      "url": "https://en.wikivoyage.org/wiki/Belarusian_phrasebook",
+      "history_url": "https://en.wikivoyage.org/w/index.php?title=Belarusian_phrasebook&action=history",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "changes_made": "Selected phrasebook entries were shortened and structured for offline use.",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "image_minsk",
+      "title": "Wikimedia Commons image: 2025.07.20 Miroshnichenko street Minsk Belarus.jpg",
+      "publisher": "Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:2025.07.20_Miroshnichenko_street_Minsk_Belarus.jpg",
+      "checked_on": "2026-12-10"
+    }
+  ]
+}

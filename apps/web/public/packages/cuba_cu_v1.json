@@ -1,0 +1,769 @@
+{
+  "manifest": {
+    "package_id": "cuba_cu_v1",
+    "destination_id": "cuba",
+    "name": "Cuba",
+    "country": "Cuba",
+    "region": null,
+    "coverage_scope": "country",
+    "version": 2,
+    "schema_version": "1.0.0",
+    "created_at": "2026-12-10T00:00:00Z",
+    "size_bytes": 147456,
+    "checksum_sha256": "1e6963d173df6791dc90ab4bad935e5b13cb5efc832acb2f32d7ea05a58f030a",
+    "checksum_file": "cuba_cu_v1.sqlite",
+    "capabilities": {
+      "offline_fts": true,
+      "offline_maps": true,
+      "audio_phrases": false
+    },
+    "content_license": "CC BY-SA 4.0 for reused Wikivoyage text; see content_sources for attribution and history links."
+  },
+  "overview": {
+    "tagline": "Cuba: country-wide travel guide",
+    "summary": "Cuba is the largest Caribbean island . The country has nine World Heritage Sites , as well as beaches, colonial architecture and distinct cultural history. It has had a communist government since the Cuban Revolution in 1959 and has been under a US embargo ever since",
+    "currency": {
+      "name": "Check local currency information",
+      "code": "",
+      "symbol": "—",
+      "tipping_culture": "Tipping customs vary by service and region; check the bill and ask locally."
+    },
+    "language": "See linked country guide",
+    "timezone": "Check local time information",
+    "emergency_numbers": {},
+    "cultural_dos_and_donts": {
+      "dos": [
+        "Follow posted guidance at cultural, religious and protected sites.",
+        "Ask permission before photographing people or private places."
+      ],
+      "donts": [
+        "Do not enter sacred, protected or private areas without permission.",
+        "Check current local travel and safety guidance before setting out."
+      ]
+    }
+  },
+  "landmarks": [
+    {
+      "id": "havana",
+      "name": "Havana",
+      "category": "City in the country guide",
+      "neighborhood": "Cuba",
+      "description": "cosmopolitan capital with swinging nightlife",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Cuba",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 23.136667,
+        "lng": -82.358889
+      },
+      "image_asset": "images/havana.webp",
+      "image_author": "Yasel90",
+      "image_license": "CC0",
+      "image_license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "image_source_url": "https://commons.wikimedia.org/wiki/File:Havana_Capitol_side.jpg",
+      "image_credit": "Yasel90, CC0; “Havana Capitol side.jpg” — https://commons.wikimedia.org/wiki/File:Havana_Capitol_side.jpg; license: http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+    },
+    {
+      "id": "baracoa",
+      "name": "Baracoa",
+      "category": "City in the country guide",
+      "neighborhood": "Cuba",
+      "description": "a quaint beach-side town, and Cuba's first capital",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Cuba",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 20.344444,
+        "lng": -74.495556
+      }
+    },
+    {
+      "id": "camaguey",
+      "name": "Camagüey",
+      "category": "City in the country guide",
+      "neighborhood": "Cuba",
+      "description": "Cuba's third-largest city is a maze of narrow alleyways, Catholic churches, and jars known as tinajones",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Cuba",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 21.378611,
+        "lng": -77.918611
+      }
+    },
+    {
+      "id": "cienfuegos",
+      "name": "Cienfuegos",
+      "category": "City in the country guide",
+      "neighborhood": "Cuba",
+      "description": "a French-founded city that rivaled (and eventually overtook) Trinidad as Cuba's main southern Port",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Cuba",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 22.145556,
+        "lng": -80.436389
+      }
+    },
+    {
+      "id": "matanzas",
+      "name": "Matanzas",
+      "category": "City in the country guide",
+      "neighborhood": "Cuba",
+      "description": "with a name that translates to \"massacres,\" this industrial port city at the end of the Hershey railway is a hidden gem of Afro-Cuban culture and history",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Cuba",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 23.049444,
+        "lng": -81.573611
+      }
+    },
+    {
+      "id": "pinar_del_rio",
+      "name": "Pinar del Rio",
+      "category": "City in the country guide",
+      "neighborhood": "Cuba",
+      "description": "center of the cigar industry",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Cuba",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 22.412222,
+        "lng": -83.671944
+      }
+    },
+    {
+      "id": "santa_clara",
+      "name": "Santa Clara",
+      "category": "City in the country guide",
+      "neighborhood": "Cuba",
+      "description": "site of the battle that won the Revolution and now home of the mausoleum to Ernesto \"Che\" Guevara",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Cuba",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 22.406667,
+        "lng": -79.953056
+      }
+    },
+    {
+      "id": "santiago_de_cuba",
+      "name": "Santiago de Cuba",
+      "category": "City in the country guide",
+      "neighborhood": "Cuba",
+      "description": "coastal city rich in Caribbean influence and steeped in revolutionary history",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Cuba",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 20.021667,
+        "lng": -75.829444
+      }
+    },
+    {
+      "id": "trinidad",
+      "name": "Trinidad",
+      "category": "City in the country guide",
+      "neighborhood": "Cuba",
+      "description": "World Heritage Site with charming, colonial-era buildings",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Cuba",
+        "city",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 21.8,
+        "lng": -79.966667
+      }
+    },
+    {
+      "id": "cayo_largo",
+      "name": "Cayo Largo",
+      "category": "Region in the country guide",
+      "neighborhood": "Cuba",
+      "description": "a small island with nudist facilities",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Cuba",
+        "region",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 21.606111,
+        "lng": -81.516667
+      }
+    },
+    {
+      "id": "gran_parque_natural_topes_de_collantes",
+      "name": "Gran Parque Natural Topes de Collantes",
+      "category": "Region in the country guide",
+      "neighborhood": "Cuba",
+      "description": "a national park in the Sierra del Emcambray mountains, straddling Cienfuegos, Villa Clara, and Sancti Spiritus provinces",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Cuba",
+        "region",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 21.883333,
+        "lng": -80.0
+      }
+    },
+    {
+      "id": "isla_de_la_juventud",
+      "name": "Isla de la Juventud",
+      "category": "Region in the country guide",
+      "neighborhood": "Cuba",
+      "description": "a large island south of Havana",
+      "tips": [
+        "Check current local transport, access and opening details before setting out."
+      ],
+      "tags": [
+        "Cuba",
+        "region",
+        "travel"
+      ],
+      "source_id": "wikivoyage_country",
+      "coordinates": {
+        "lat": 21.75,
+        "lng": -82.85
+      }
+    }
+  ],
+  "foods": [
+    {
+      "id": "fruits",
+      "name": "fruits",
+      "category": "Local food",
+      "description": "1 banana CUP1-2",
+      "where_to_try": "Look for fruits at restaurants and markets in Cuba; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country",
+      "image_asset": "images/fruits.webp",
+      "image_author": "روتانا",
+      "image_license": "CC BY 4.0",
+      "image_license_url": "https://creativecommons.org/licenses/by/4.0",
+      "image_source_url": "https://commons.wikimedia.org/wiki/File:Fruit_Platter-_Seasonal_Fruits.jpg",
+      "image_credit": "روتانا, CC BY 4.0; “Fruit Platter- Seasonal Fruits.jpg” — https://commons.wikimedia.org/wiki/File:Fruit_Platter-_Seasonal_Fruits.jpg; license: https://creativecommons.org/licenses/by/4.0"
+    },
+    {
+      "id": "refrescos",
+      "name": "refrescos",
+      "category": "Local food",
+      "description": "usually various juices",
+      "where_to_try": "Look for refrescos at restaurants and markets in Cuba; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "bland",
+      "name": "bland",
+      "category": "Local food",
+      "description": "Cuban cuisine has a partly deserved reputation for being , particularly compared with some neighbors like Jamaica. The national dish in Cuba is rice and beans ( moros y cristianos ), and the local spice repertoire rarely extends beyond salt and garlic. While the state-run restaurants many tourists ended up eating at had little incentive to improve flavor, the dining scene has improved considerably and the best food",
+      "where_to_try": "Look for bland at restaurants and markets in Cuba; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "rice_and_beans",
+      "name": "rice and beans",
+      "category": "Local food",
+      "description": "Cuban cuisine has a partly deserved reputation for being bland , particularly compared with some neighbors like Jamaica. The national dish in Cuba is ( moros y cristianos ), and the local spice repertoire rarely extends beyond salt and garlic. While the state-run restaurants many tourists ended up eating at had little incentive to improve flavor, the dining scene has improved considerably and the best food will",
+      "where_to_try": "Look for rice and beans at restaurants and markets in Cuba; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "moros_y_cristianos",
+      "name": "moros y cristianos",
+      "category": "Local food",
+      "description": "Cuban cuisine has a partly deserved reputation for being bland , particularly compared with some neighbors like Jamaica. The national dish in Cuba is rice and beans ( ), and the local spice repertoire rarely extends beyond salt and garlic. While the state-run restaurants many tourists ended up eating at had little incentive to improve flavor, the dining scene has improved considerably and the best food will",
+      "where_to_try": "Look for moros y cristianos at restaurants and markets in Cuba; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "paladares",
+      "name": "paladares",
+      "category": "Local food",
+      "description": "Cuban cuisine has a partly deserved reputation for being bland , particularly compared with some neighbors like Jamaica. The national dish in Cuba is rice and beans ( moros y cristianos ), and the local spice repertoire rarely extends beyond salt and garlic. While the state-run restaurants many tourists ended up eating at had little incentive to improve flavor, the dining scene has improved considerably and the best",
+      "where_to_try": "Look for paladares at restaurants and markets in Cuba; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "pork_and_chicken",
+      "name": "pork and chicken",
+      "category": "Local food",
+      "description": "Black beans are a main staple in Cuban households. Cubans eat mainly for meat. Beef and lobster are controlled by the state, and therefore illegal to sell outside of state owned hotels and restaurants, however special lobster lunch/supper offers are plentiful for tourists. You may see turtle on menus in paladares , but they are endangered and eating them is illegal. That an item is listed on a menu does not,",
+      "where_to_try": "Look for pork and chicken at restaurants and markets in Cuba; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "cajita",
+      "name": "cajita",
+      "category": "Local food",
+      "description": "There are private restaurants that cater for Cubans and are only allowed to take CUP. You will recognise them by a board that states the daily offers and prices. A tasty serving of rice, vegetables, plantains, and pork or beef will cost around CUP30-50. Some places even sell it to you in a [\"little box\" in English]",
+      "where_to_try": "Look for cajita at restaurants and markets in Cuba; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "restaurants",
+      "name": "Restaurants",
+      "category": "Local food",
+      "description": "are owned by the government and run by employees, and the food ranges from bland to spicy. Eating in state owned hotels and restaurants is significantly more expensive and compares with prices in many first world countries. An average supper with soup, dessert and a glass or two of wine could easily cost ~US$20-30 per person. In these establishments, the vast majority of the employees' income comes from tips (their",
+      "where_to_try": "Look for Restaurants at restaurants and markets in Cuba; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "casas_particulares",
+      "name": "casas particulares",
+      "category": "Local food",
+      "description": "Most serve their guests a large breakfast for around ~US$2-5 per person if requested (you can tell them what you want for breakfast). However, make sure you get value for money - often you can buy for much less money (in CUP) the same fruit, coffee bread/omelette, etc., out in the street that your casa particular owner will want to charge you 4 times more for just to present it to you in a more comfortable fashion.",
+      "where_to_try": "Look for casas particulares at restaurants and markets in Cuba; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country"
+    },
+    {
+      "id": "small_street_vendors",
+      "name": "small street vendors",
+      "category": "Local food",
+      "description": "You can also find selling a variety of foods. Many of these stores are run from people's living rooms, and buying from them is a good way to help provide some extra income to a Cuban family. While these meals are satisfying and cheap, long lines are common and the vendors are rarely in any rush to see everyone fed quickly",
+      "where_to_try": "Look for small street vendors at restaurants and markets in Cuba; individual listings change.",
+      "dietary_notes": "Recipe and cross-contact details vary by venue. Ask about allergens and preparation before ordering.",
+      "source_id": "wikivoyage_country"
+    }
+  ],
+  "phrases": [
+    {
+      "id": "phrase_ai_ay",
+      "category": "Travel basics",
+      "english": "ai, ay",
+      "translated": "like 'eye': baile",
+      "phonetic": "baile",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_ei_ey",
+      "category": "Travel basics",
+      "english": "ei, ey",
+      "translated": "like 'ay' in \"say\": reina, rey.",
+      "phonetic": "reina, rey",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_don_t_smoke",
+      "category": "Basics",
+      "english": "DON'T SMOKE",
+      "translated": "No fumar/fume",
+      "phonetic": "noh foo-MAHR/FOO-meh",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_leave_me_alone",
+      "category": "Problems",
+      "english": "Leave me alone",
+      "translated": "Déjame en paz.",
+      "phonetic": "DEH-hah-meh ehn PAHS",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_don_t_touch_me",
+      "category": "Problems",
+      "english": "Don't touch me!",
+      "translated": "¡No me toques!",
+      "phonetic": "noh meh TOH-kehs!",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_i_ll_call_the_police",
+      "category": "Problems",
+      "english": "I'll call the police",
+      "translated": "Llamaré a la policía.",
+      "phonetic": "yah-mah-REH ah lah poh-lee-SEE-ah",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_stop_thief",
+      "category": "Problems",
+      "english": "Stop! Thief!",
+      "translated": "¡Alto, ladrón!",
+      "phonetic": "AHL-toh, lah-DROHN!",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_i_need_help",
+      "category": "Problems",
+      "english": "I need help",
+      "translated": "Necesito ayuda.",
+      "phonetic": "neh-seh-SEE-toh ah-YOO-dah",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_it_s_an_emergency",
+      "category": "Problems",
+      "english": "It's an emergency",
+      "translated": "Es una emergencia.",
+      "phonetic": "ehs OO-nah eh-mehr-HEHN-syah",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_i_m_lost",
+      "category": "Problems",
+      "english": "I'm lost",
+      "translated": "Estoy perdido/a",
+      "phonetic": "ehs-TOY pehr-DEE-doh/dah",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_i_lost_my_purse_handbag",
+      "category": "Problems",
+      "english": "I lost my purse/handbag",
+      "translated": "Perdí mi bolsa/bolso/cartera.",
+      "phonetic": "pehr-DEE mee BOHL-sah / BOHL-soh / kahr-TEH-rah",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_i_lost_my_wallet",
+      "category": "Problems",
+      "english": "I lost my wallet",
+      "translated": "Perdí la cartera/billetera.",
+      "phonetic": "pehr-DEE lah kahr-TEH-rah / bee-yeh-TEH-rah",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_i_m_sick",
+      "category": "Problems",
+      "english": "I'm sick",
+      "translated": "Estoy enfermo/a.",
+      "phonetic": "ehs-TOY ehn-FEHR-moh/mah",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_i_ve_been_injured",
+      "category": "Problems",
+      "english": "I've been injured",
+      "translated": "Estoy herido/a.",
+      "phonetic": "ehs-TOY heh-REE-doh/dah",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_i_need_a_doctor",
+      "category": "Problems",
+      "english": "I need a doctor",
+      "translated": "Necesito un médico.",
+      "phonetic": "neh-seh-SEE-toh OON MEH-dee-coh",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    },
+    {
+      "id": "phrase_can_i_use_your_phone",
+      "category": "Problems",
+      "english": "Can I use your phone?",
+      "translated": "¿Puedo usar su teléfono?",
+      "phonetic": "PWEH-doh oo-SAHR soo teh-LEH-foh-noh?",
+      "context_tip": "Use a polite tone. The guide’s linked phrasebook includes pronunciation notes and regional variations."
+    }
+  ],
+  "quizzes": [
+    {
+      "id": "cuba_country_quiz_v1",
+      "title": "Cuba Places and Phrases Quiz",
+      "difficulty": "easy",
+      "questions": [
+        {
+          "id": "cuba_q01",
+          "question": "Which destination is described this way: cosmopolitan capital with swinging nightlife",
+          "options": [
+            "Havana",
+            "Baracoa",
+            "Camagüey",
+            "Cienfuegos"
+          ],
+          "correct_index": 0,
+          "explanation": "Havana: cosmopolitan capital with swinging nightlife"
+        },
+        {
+          "id": "cuba_q02",
+          "question": "Which destination is described this way: a quaint beach-side town, and Cuba's first capital",
+          "options": [
+            "Cienfuegos",
+            "Baracoa",
+            "Matanzas",
+            "Pinar del Rio"
+          ],
+          "correct_index": 1,
+          "explanation": "Baracoa: a quaint beach-side town, and Cuba's first capital"
+        },
+        {
+          "id": "cuba_q03",
+          "question": "Which destination is described this way: Cuba's third-largest city is a maze of narrow alleyways, Catholic churches, and jars known as tinajones",
+          "options": [
+            "Cienfuegos",
+            "Pinar del Rio",
+            "Camagüey",
+            "Santa Clara"
+          ],
+          "correct_index": 2,
+          "explanation": "Camagüey: Cuba's third-largest city is a maze of narrow alleyways, Catholic churches, and jars known as tinajones"
+        },
+        {
+          "id": "cuba_q04",
+          "question": "Which destination is described this way: a French-founded city that rivaled (and eventually overtook) Trinidad as Cuba's main southern Port",
+          "options": [
+            "Matanzas",
+            "Pinar del Rio",
+            "Santiago de Cuba",
+            "Cienfuegos"
+          ],
+          "correct_index": 3,
+          "explanation": "Cienfuegos: a French-founded city that rivaled (and eventually overtook) Trinidad as Cuba's main southern Port"
+        },
+        {
+          "id": "cuba_q05",
+          "question": "Which destination is described this way: with a name that translates to \"massacres,\" this industrial port city at the end of the Hershey railway is a hidden gem of Afro-Cuban culture and history",
+          "options": [
+            "Matanzas",
+            "Pinar del Rio",
+            "Santa Clara",
+            "Santiago de Cuba"
+          ],
+          "correct_index": 0,
+          "explanation": "Matanzas: with a name that translates to \"massacres,\" this industrial port city at the end of the Hershey railway is a hidden gem of Afro-Cuban culture and history"
+        },
+        {
+          "id": "cuba_q06",
+          "question": "Which destination is described this way: center of the cigar industry",
+          "options": [
+            "Santiago de Cuba",
+            "Pinar del Rio",
+            "Trinidad",
+            "Cayo Largo"
+          ],
+          "correct_index": 1,
+          "explanation": "Pinar del Rio: center of the cigar industry"
+        },
+        {
+          "id": "cuba_q07",
+          "question": "Which destination is described this way: site of the battle that won the Revolution and now home of the mausoleum to Ernesto \"Che\" Guevara",
+          "options": [
+            "Santiago de Cuba",
+            "Cayo Largo",
+            "Santa Clara",
+            "Gran Parque Natural Topes de Collantes"
+          ],
+          "correct_index": 2,
+          "explanation": "Santa Clara: site of the battle that won the Revolution and now home of the mausoleum to Ernesto \"Che\" Guevara"
+        },
+        {
+          "id": "cuba_q08",
+          "question": "Which destination is described this way: coastal city rich in Caribbean influence and steeped in revolutionary history",
+          "options": [
+            "Trinidad",
+            "Cayo Largo",
+            "Isla de la Juventud",
+            "Santiago de Cuba"
+          ],
+          "correct_index": 3,
+          "explanation": "Santiago de Cuba: coastal city rich in Caribbean influence and steeped in revolutionary history"
+        },
+        {
+          "id": "cuba_q09",
+          "question": "Which destination is described this way: World Heritage Site with charming, colonial-era buildings",
+          "options": [
+            "Trinidad",
+            "Cayo Largo",
+            "Gran Parque Natural Topes de Collantes",
+            "Isla de la Juventud"
+          ],
+          "correct_index": 0,
+          "explanation": "Trinidad: World Heritage Site with charming, colonial-era buildings"
+        },
+        {
+          "id": "cuba_q10",
+          "question": "Which destination is described this way: a small island with nudist facilities",
+          "options": [
+            "Isla de la Juventud",
+            "Cayo Largo",
+            "Havana",
+            "Baracoa"
+          ],
+          "correct_index": 1,
+          "explanation": "Cayo Largo: a small island with nudist facilities"
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "id": "fact_01",
+      "topic": "Country context",
+      "fact": "On 20 July 2015, the U.S. and Cuba restored diplomatic relations for the first time since 1960. Some financial and travel restrictions have been eased but ordinary tourism is still not permitted for U.S. citizens"
+    },
+    {
+      "id": "fact_02",
+      "topic": "Country context",
+      "fact": "Before the 1959 Cuban Revolution, Cuba was a popular tourist destination for U.S. citizens, largely due to its vibrant nightlife, casinos, and beaches. Many of the casinos were operated by American organized crime groups, and the country became a playground for wealthy visitors. The government of Fulgencio Batista, the military dictator in power at the time, was criticized for neglecting the"
+    },
+    {
+      "id": "fact_03",
+      "topic": "Country context",
+      "fact": "Following the Revolution, Cuba underwent significant changes. The new revolutionary government nationalized foreign-owned properties, leading to strained relations with the United States. In response, the U.S. imposed a trade and economic embargo (referred to in Cuba as el bloqueo , or \"the blockade\") that remains in place to this day. However, since 2009, U.S. citizens with family in Cuba have"
+    },
+    {
+      "id": "fact_04",
+      "topic": "Country context",
+      "fact": "After 1959, tourism in Cuba primarily catered to domestic visitors, and many facilities fell into disrepair. This changed in the 1990s when the collapse of the Soviet Union, a key ally and financial supporter, forced Cuba to seek new sources of revenue. The government reopened the country to international tourism, investing in modern hotels and resorts. Today, Cuba welcomes visitors from Europe,"
+    },
+    {
+      "id": "fact_05",
+      "topic": "Country context",
+      "fact": "Despite its appeal, Cuba faces ongoing challenges. Decades of economic sanctions, bureaucratic inefficiencies, and the loss of Soviet subsidies have left much of the country's infrastructure in need of repair. While major tourist areas generally have reliable electricity and water, power outages remain common in other parts of the country. To address this, the Cuban government launched the"
+    },
+    {
+      "id": "fact_06",
+      "topic": "Country context",
+      "fact": "Before Christopher Columbus's arrival in 1492 , Cuba was inhabited by the Taíno people, who had settled the island over millennia. Spanish colonization began in 1511 when Diego Velázquez de Cuéllar established Baracoa, the first European settlement. By 1515, San Cristóbal de la Habana (Havana) was founded, later becoming the capital. For nearly four centuries, Cuba remained a Spanish colony, its"
+    },
+    {
+      "id": "fact_07",
+      "topic": "Country context",
+      "fact": "In 1898, the sinking of the USS Maine in Havana Harbor—widely blamed on Spain at the time—sparked the Spanish-American War. The U.S. victory led to the Treaty of Paris, granting independence to Cuba while ceding Puerto Rico, Guam, and the Philippines to the U.S. Cuba then became a U.S. protectorate under the Platt Amendment (1901–1934), which permitted American intervention in Cuban affairs."
+    },
+    {
+      "id": "fact_08",
+      "topic": "Country context",
+      "fact": "Fidel Castro’s 26th of July Movement overthrew Batista in 1959, establishing a socialist state aligned with the Soviet Union. Tensions with the U.S. escalated into the 1961 Bay of Pigs invasion, a failed CIA-backed attempt to oust Castro, followed by a trade embargo that persists today. Despite economic strain, Castro’s government achieved notable progress in literacy and healthcare, with UNESCO"
+    }
+  ],
+  "hotels": [
+    {
+      "id": "base_havana",
+      "name": "Suggested base area: Havana",
+      "neighborhood": "Havana",
+      "tier": "Area suggestion, not a hotel listing",
+      "price_night": "Rates and availability vary by property; check providers directly.",
+      "description": "Havana is one of the guide-listed cities to consider as a base. Compare location, transport and current reviews.",
+      "tips": "Verify current prices and availability with the property or booking provider."
+    },
+    {
+      "id": "base_baracoa",
+      "name": "Suggested base area: Baracoa",
+      "neighborhood": "Baracoa",
+      "tier": "Area suggestion, not a hotel listing",
+      "price_night": "Rates and availability vary by property; check providers directly.",
+      "description": "Baracoa is one of the guide-listed cities to consider as a base. Compare location, transport and current reviews.",
+      "tips": "Verify current prices and availability with the property or booking provider."
+    },
+    {
+      "id": "base_camaguey",
+      "name": "Suggested base area: Camagüey",
+      "neighborhood": "Camagüey",
+      "tier": "Area suggestion, not a hotel listing",
+      "price_night": "Rates and availability vary by property; check providers directly.",
+      "description": "Camagüey is one of the guide-listed cities to consider as a base. Compare location, transport and current reviews.",
+      "tips": "Verify current prices and availability with the property or booking provider."
+    }
+  ],
+  "airports": [],
+  "content_sources": [
+    {
+      "id": "wikivoyage_country",
+      "title": "Wikivoyage: Cuba country guide and revision history",
+      "publisher": "Wikivoyage contributors",
+      "url": "https://en.wikivoyage.org/wiki/Cuba",
+      "history_url": "https://en.wikivoyage.org/w/index.php?title=Cuba&action=history",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "changes_made": "Selected entries and descriptions were shortened and structured into an offline guide.",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "wikivoyage_phrasebook",
+      "title": "Wikivoyage phrasebook: Spanish phrasebook",
+      "publisher": "Wikivoyage contributors",
+      "url": "https://en.wikivoyage.org/wiki/Spanish_phrasebook",
+      "history_url": "https://en.wikivoyage.org/w/index.php?title=Spanish_phrasebook&action=history",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "changes_made": "Selected phrasebook entries were shortened and structured for offline use.",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "image_havana",
+      "title": "Wikimedia Commons image: Havana Capitol side.jpg",
+      "publisher": "Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:Havana_Capitol_side.jpg",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "image_fruits",
+      "title": "Wikimedia Commons image: Fruit Platter- Seasonal Fruits.jpg",
+      "publisher": "Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:Fruit_Platter-_Seasonal_Fruits.jpg",
+      "checked_on": "2026-12-10"
+    }
+  ]
+}
